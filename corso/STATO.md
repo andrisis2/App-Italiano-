@@ -95,7 +95,7 @@ sorgenti e `corso.json`.
 ## Regioni e parole
 - Le venti schede delle regioni (`corso/regioni.txt`) sono **complete**: storia, date, gente, tavola, parole, quiz.
 - Le parole delle storie che non sono nel corso stanno in `knowledge.json` → `lessico` / `verbi`: restano senza
-  traduzione solo una cinquantina di occorrenze su oltre centomila (dialetto, inglese, onomatopee).
+  traduzione solo una ventina di occorrenze su oltre centomila (dialetto, inglese, singole lettere).
 
 ## Illustrazioni provvisorie
 Giorni che usano l'immagine di un altro luogo (la targhetta sull'immagine dice quale), da sostituire quando si fanno

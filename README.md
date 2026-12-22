@@ -11,8 +11,9 @@ live at **https://andrisis2.github.io/App-Italiano-/**.
 - **Read & listen**: city readings and C1 essays; tap any word for its translation and grammar, or open *Explain* for a word-by-word analysis.
 - **Dialogues and phrasebook**: B2/C1 conversations to listen to and act out with the microphone; 127 phrases by register.
 - **Grammar gym**: 14 topics (subjunctive, hypothetical sentences, combined pronouns, passato remoto…) with theory and 224 questions.
-- **Italy atlas**: 55 monuments, landscapes and dishes, each with a painted illustration, a text, key words and quizzes (image credits in Settings).
-- **Words and verbs**: about 2,000 flashcard words (B2 and C1) and 260 fully conjugated verbs, plus automatic conjugation of regular ones.
+- **The twenty regions**: a map to stamp day by day, and for each region its history in a few minutes, dates, people, food, words of the dialect and a quiz.
+- **Italy atlas**: 146 monuments, landscapes and dishes, each with an illustration, a text, key words and quizzes (image credits in Settings).
+- **Words and verbs**: about 2,000 flashcard words (B2 and C1) and 318 fully conjugated verbs, plus automatic conjugation of regular ones.
 - **Andrea**, an AI voice tutor (bring your own Gemini key): free conversation, corrections, role-play and debate.
 
 See `CLAUDE.md` for the architecture.
