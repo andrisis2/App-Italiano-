@@ -1,0 +1,553 @@
+# Settimana 40 | Calabria, mare greco | Words from names, body movements, imagining a world, time spans, justice, metaphors of taste | Calabria
+
+## 274 | Sibariti e pitagorici | Mecenate, cicerone, sibarita: dai nomi alle parole
+img: paestum
+goal: Riconoscere le persone nascoste dentro le parole.
+breve: ***un cicerone*** = una guida · ***un mecenate*** = chi paga l'arte · ***il sosia*** = chi ti somiglia
+breve: *una voce **stentorea** · un pranzo **pantagruelico** · una burocrazia **kafkiana***
+breve: Si scrivono con la minuscola: *Vi **faccio da cicerone** io.*
+vedi: gym:g07, luogo:paestum
+ok: kafkiana fantozziana Fantozzi Béchamel Bíró Palice cicer
+parla: Fai da cicerone: porta un gruppo di turisti nella via dove abiti e rendila interessante per un minuto.
+
+### Storia
+Arrivare a Sibari in autobus è *un'odissea|l'odissea*, ma il nostro *cicerone* ha una voce così *stentorea|stentoreo* che al ritorno, per ore, continueremo a sentirla. = Getting to Sybaris by bus is an odyssey, but our guide has such a booming voice that on the way back we'll go on hearing it for hours.
+
+«Signori, la città più ricca della Magna Grecia!» = "Ladies and gentlemen, the richest city in Magna Graecia!"
+Ci guardiamo intorno. Un prato, due cani, qualche colonna romana. = We look around. A meadow, two dogs, a few Roman columns.
+«Dov'è?» = "Where is it?"
+«Sotto i vostri piedi. Parecchi metri sotto.» = "Under your feet. A good many metres under."
+
+Poi comincia a raccontare, e la città torna su. Un vero *sibarita|il sibarita*, pare, passò la notte in bianco perché nel letto gli si era piegato un petalo di rosa. I galli erano vietati: svegliavano la gente. Chi inventava un piatto poteva cucinarlo solo lui, per un anno: il primo *brevetto|il brevetto* della storia, forse, fu una ricetta. I cavalli ballavano al suono del *flauto|il flauto*. = Then he starts telling the story, and the city comes back up. A true Sybarite, it seems, had a sleepless night because a rose petal had got creased in his bed. Roosters were banned: they woke people up. Whoever invented a dish was the only one allowed to cook it, for a year: the first patent in history was perhaps a recipe. The horses danced to the sound of the flute.
+
+«E poi, che cosa è successo?» = "And then what happened?"
+«È successa Crotone. Lì comandavano gli amici di Pitagora: niente fave, cinque anni di silenzio. Nel 510 avanti Cristo arrivarono con l'esercito e, si racconta, con i flauti. I cavalli di Sibari si misero a ballare.» = "Crotone happened. There Pythagoras's friends were in charge: no beans, five years of silence. In 510 BC they turned up with their army and, so the story goes, with flutes. The horses of Sybaris began to dance."
+
+Una signora alza la mano. «E Lei, scusi, da che parte sta?» = A lady raises her hand. "And you, if I may ask, whose side are you on?"
+Lui guarda l'orologio: le due del pomeriggio. = He looks at his watch: two in the afternoon.
+«Signora, a quest'ora io sono sibarita.» = "Madam, at this time of day I'm a Sybarite."
+? Perché all'inizio il gruppo è deluso? {Della città non si vede quasi niente | La guida non parla | Ci sono troppi cani}
+? Che cosa c'è di comico nella battaglia? {I cavalli ballano invece di combattere | I soldati dormono | I galli danno l'allarme}
+? Che cosa intende dire la guida alla fine? {Che vorrebbe riposare | Che è nato a Sibari | Che odia Crotone}
+
+### Lingua
+#### Persone diventate parole
+| chi era | che cosa vuol dire oggi |
+|---|---|
+| **Mecenate** manteneva i poeti di Augusto | *un **mecenate***: chi paga l'arte degli altri |
+| **Cicerone** parlava benissimo, e molto | *un **cicerone***: chi fa da guida |
+| **Stentore** gridava come cinquanta soldati | *una voce **stentorea*** |
+| **Sosia** è un servo di Plauto | *il **sosia***: chi ti somiglia come una goccia d'acqua |
+| **Perpetua** serve don Abbondio | *la **perpetua***: la domestica del prete |
+| **Don Giovanni** seduce tutte | *un **dongiovanni*** |
+---
+#### Libri diventati aggettivi
+- *un piano **machiavellico***: astuto, senza scrupoli
+- *un pranzo **pantagruelico***: enorme
+- *una burocrazia **kafkiana***: assurda, senza uscita
+- *una giornata **fantozziana***: un disastro da ridere, come quelli del ragionier Fantozzi, al cinema
+- *un amore **platonico***: senza baci
+- *una verità **lapalissiana***: *Un quarto d'ora prima di morire era ancora vivo.*
+---
+#### Come si usano
+- Articolo e minuscola: *Cicerone* faceva l'avvocato, ***un cicerone*** ha l'ombrellino alzato.
+- ***fare da*** *cicerone*, ***fare da*** *interprete*
+- Funziona anche con gli inventori: ***la biro*** (Bíró), ***la besciamella*** (Béchamel)
+
+> *Cicerone* viene da *cicer*, il cece. Le guide turistiche, dunque, sono ceci che parlano.
+
+### Parole
+l'odissea = odyssey; nightmare journey [f]
+il cicerone = tour guide [m; fare da cicerone a qualcuno]
+stentoreo = booming, stentorian [agg]
+il sibarita = sybarite, lover of luxury [mf]
+il brevetto = patent [m; brevettare]
+il flauto = flute [m; il flauto dolce, recorder]
+
+### Esercizi
+? La nuova sala del museo l'ha pagata ___. {un mecenate | un cicerone | una perpetua} = The museum's new room was paid for by a patron.
+? Mi chiedono l'autografo per strada: sono il ___ di un attore famoso. {sosia | sibarita | mecenate} = People ask me for my autograph in the street: I'm a famous actor's double.
+? Tre uffici, sei moduli, nessuna risposta: una burocrazia ___. {kafkiana | platonica | stentorea} = Three offices, six forms, no answer: a Kafkaesque bureaucracy.
+? Antipasti, tre primi, due secondi, sei dolci: un pranzo ___. {pantagruelico | machiavellico | platonico} = Starters, three pasta courses, two mains, six desserts: a gargantuan lunch.
+? «Se non piove, il tempo è asciutto.» Che verità è? {Lapalissiana | Machiavellica | Dolorosa} = "If it isn't raining, it's dry." What kind of truth is that?
+> Una parola: Domani vi faccio ___ cicerone io. → da = Tomorrow I'll be your guide.
+> Una parola: Il ritorno è stato un'___: diciotto ore e tre cambi. → odissea = The journey back was a nightmare: eighteen hours and three changes.
+> Una parola: Non gli servì il microfono: aveva una voce ___. → stentorea = He didn't need the microphone: he had a booming voice.
+! Mio zio è un vero sibarito: colazione a letto ogni giorno. → sibarito > sibarita = My uncle is a true sybarite: breakfast in bed every day.
+~ I cavalli di Sibari si misero a ballare. = The horses of Sybaris began to dance.
+@ Quell'uomo è il mio sosia. → Che cosa vuol dire? {Ci somigliamo moltissimo | È mio fratello | È la mia guida} = That man is my double.
+& mecenate = Paga gli artisti | cicerone = Guida i turisti | dongiovanni = Fa la corte a tutte | sibarita = Ama le comodità
+
+### Costruisci
+Vi faccio da cicerone io. | Io vi faccio da cicerone. | Vi farò da cicerone io. = I'll be your guide. (to several people)
+Il viaggio in autobus è stato un'odissea. | Il viaggio in pullman è stato un'odissea. = The bus journey was a nightmare.
+Si racconta che i galli fossero vietati. | Si racconta che fossero vietati i galli. | Si dice che i galli fossero vietati. = It is said that roosters were banned.
+Ha passato la notte in bianco per un petalo di rosa. | Passò la notte in bianco per un petalo di rosa. | Ha passato la notte in bianco per colpa di un petalo di rosa. = He had a sleepless night because of a rose petal.
+Ha brevettato una ricetta e adesso è ricca. | Ha brevettato una ricetta, e adesso è ricca. | Ha brevettato una ricetta e ora è ricca. = She patented a recipe, and now she's rich.
+A quest'ora sono un vero sibarita. | A quest'ora sono una vera sibarita. | Io a quest'ora sono un vero sibarita. = At this time of day I'm a true sybarite.
+
+## 275 | Due guerrieri dal mare | Chinarsi, sporgersi, accovacciarsi: il corpo in movimento
+img: tropea
+goal: Descrivere con precisione che cosa fa un corpo.
+breve: ***chinarsi*** (la schiena) · ***accovacciarsi*** (le ginocchia) · ***sporgersi*** (in avanti)
+breve: ***si siede*** è un attimo, ***sta seduto*** dura
+breve: *he was sitting* = ***era seduto***, non ~~si sedeva~~
+vedi: gym:g07, ref:r014
+ok: he was sitting
+parla: Descrivi una posizione difficile (di yoga, di uno sport, di chi cerca una lente sotto il letto) senza usare le mani.
+
+### Storia
+La professoressa di storia ha la febbre. Al museo di Reggio, la terza B ci va con il professore di ginnastica. = The history teacher has a temperature. Class 3B is going to the museum in Reggio with the PE teacher.
+
+La porta si apre. Due guerrieri di bronzo, alti quasi due metri, vecchi di venticinque secoli. = The door opens. Two bronze warriors, almost two metres tall, twenty-five centuries old.
+Il prof non legge il cartello. Gira intorno alle statue, *si china|chinarsi*, *si accovaccia|accovacciarsi*, si rialza. = The teacher doesn't read the sign. He walks round the statues, bends down, squats, stands up again.
+
+— Questi due si allenavano. Guardate: tutto il *peso|il peso* su una gamba, l'altra riposa. Stanno fermi, eppure sembrano sul punto di muoversi. Voi vi muovete, eppure sembrate fermi. = — These two worked out. Look: all the weight on one leg, the other at rest. They're standing still, yet they seem about to move. You're moving, yet you seem to be standing still.
+— Prof, ma chi sono? = — Sir, who are they?
+— Non lo sa nessuno. Stavano *sdraiati|sdraiarsi* in fondo al mare, davanti a Riace. Il 16 agosto del 1972 un sub vide una spalla che usciva dalla sabbia. Matteo, non *sporgerti|sporgersi*! = — Nobody knows. They were lying at the bottom of the sea, off Riace. On 16 August 1972 a diver saw a shoulder sticking out of the sand. Matteo, don't lean over!
+
+Poi batte le mani. = Then he claps his hands.
+— Adesso voi. Peso a destra. Ginocchio sinistro morbido. Dritta quella *schiena|la schiena*. Mento su. Giulia, il muro sta in piedi da solo: non *appoggiarti|appoggiarsi*. = — Now you. Weight on the right. Left knee loose. Straighten that back. Chin up. Giulia, the wall can stand up by itself: don't lean on it.
+
+Diciannove ragazzi, per un minuto, stanno in piedi come non ci sono mai stati. = Nineteen kids, for one minute, stand as they've never stood before.
+La custode posa il telefono. = The attendant puts down her phone.
+— Sono dieci anni che lavoro qui — dice. — È la prima volta che quei due hanno compagnia. = — I've been working here for ten years — she says. — It's the first time those two have had company.
+? Perché il professore non legge il cartello? {Gli interessano i corpi | Non sa leggere il greco | Ha dimenticato gli occhiali}
+? Che cosa rimprovera ai ragazzi? {Stanno in piedi male | Parlano troppo | Toccano le statue}
+? Che cosa intende la custode con «compagnia»? {Finalmente altri stanno in piedi come loro | Il museo è sempre vuoto | È arrivata una terza statua}
+
+### Lingua
+#### Verso il basso
+| | |
+|---|---|
+| **chinarsi** | piegare la schiena, per esempio per raccogliere una moneta |
+| **accovacciarsi** | piegare le ginocchia, quasi seduti sui talloni |
+| **inginocchiarsi** | mettere le ginocchia a terra |
+| **sdraiarsi** | mettersi lunghi: ***supino***, ***a pancia in giù***, ***su un fianco*** |
+| **rannicchiarsi** | farsi piccoli, come un gatto |
+---
+#### Verso l'alto, in avanti, di lato
+- ***raddrizzarsi***, ***stirarsi*** (la mattina), ***mettersi in punta di piedi***
+- ***sporgersi** dal finestrino* · ***appoggiarsi** al muro*
+- ***voltarsi**, **girarsi** verso qualcuno* · ***scansarsi*** per far passare
+---
+#### Il gesto e la posizione
+| il gesto: un attimo | la posizione: dura |
+|---|---|
+| *si siede* | *sta **seduto*** |
+| *si alza* | *sta **in piedi*** |
+| *si sdraia* | *sta **sdraiato*** |
+| *si appoggia* | *sta **appoggiato*** |
+- *He was sitting*: ~~si sedeva~~ → ***era seduto***.
+
+> Per decenni, sui treni di mezza Europa, c'era scritto *È pericoloso sporgersi*. Molti stranieri hanno cominciato l'italiano da lì.
+
+### Parole
+chinarsi = to bend down [v]
+accovacciarsi = to squat, to crouch [v]
+il peso = weight [m; pesare; pesante]
+sdraiarsi = to lie down [v; sdraiato, lying down]
+sporgersi = to lean out, to lean over [v; mi sono sporto]
+la schiena = back [f; il mal di schiena]
+appoggiarsi = to lean on [v; a, contro qualcosa]
+
+### Esercizi
+? Mi è caduta la chiave e mi sono ___ a raccoglierla. {chinato | sporto | sdraiato} = I dropped the key and bent down to pick it up.
+? Non ___ dal finestrino: è pericoloso. {sporgerti | accovacciarti | sdraiarti} = Don't lean out of the window: it's dangerous.
+? Quando sono entrata, lui ___ sul divano e leggeva. {era sdraiato | si sdraiava | si è sdraiato} = When I came in, he was lying on the sofa, reading.
+? La nonna ___ al bastone per salire le scale. {si appoggia | si china | si sporge} = Grandma leans on her stick to climb the stairs.
+? Per non farsi vedere, il gatto si ___ dietro il vaso. {rannicchia | stira | raddrizza} = So as not to be seen, the cat curls up behind the pot.
+> Una parola: Sull'autobus non c'era posto: sono stata ___ piedi per un'ora. → in = There was no seat on the bus: I stood for an hour.
+> Una preposizione: Dorme sempre ___ un fianco, mai supino. → su = He always sleeps on his side, never on his back.
+> Il participio: È rimasta ___ (sedere) per tutta la festa. → seduta = She stayed in her seat for the whole party.
+! La nonna si sedeva in poltrona già da due ore. → si sedeva > era seduta / stava seduta = Grandma had already been sitting in the armchair for two hours.
+~ Stanno fermi, eppure sembrano sul punto di muoversi. = They're standing still, yet they seem about to move.
+@ Scansati un attimo, per favore. → Che cosa deve fare chi ascolta? {Spostarsi | Sedersi | Chinarsi} = Move aside a moment, please.
+& chinarsi = Piegare la schiena | accovacciarsi = Piegare le ginocchia | sporgersi = Andare in avanti | stirarsi = Allungare braccia e gambe
+
+### Costruisci
+È seduta accanto alla finestra. | È seduta vicino alla finestra. | Sta seduta accanto alla finestra. | Sta seduta vicino alla finestra. = She's sitting by the window.
+Si è chinato a raccogliere una moneta. | Si è chinato per raccogliere una moneta. | Si chinò a raccogliere una moneta. | Si chinò per raccogliere una moneta. = He bent down to pick up a coin.
+Non sporgerti: è pericoloso. | Non ti sporgere: è pericoloso. | Non sporgerti, è pericoloso. | Non ti sporgere, è pericoloso. = Don't lean out: it's dangerous. (to a friend)
+Raddrizza la schiena e non appoggiarti al muro. | Raddrizza la schiena e non ti appoggiare al muro. | Stai dritto e non appoggiarti al muro. | Stai dritta e non appoggiarti al muro. = Straighten your back and don't lean on the wall. (to a friend)
+Erano sdraiati sulla sabbia da duemila anni. | Stavano sdraiati sulla sabbia da duemila anni. = They had been lying on the sand for two thousand years.
+Mi si è addormentata una gamba: devo alzarmi. | Mi si è addormentata una gamba, devo alzarmi. | Mi si è addormentata la gamba: devo alzarmi. | Mi si è addormentata una gamba: mi devo alzare. = My leg has gone to sleep: I have to get up.
+
+## 276 | La Città del Sole | Immaginare un mondo
+img: urbino
+goal: Costruire un mondo che non esiste, e poi criticarlo.
+breve: ***Mettiamo che** tu **vinca**: che cosa fai?* · ***E se** vincessi?*
+breve: *Vorrei una città **in cui** nessuno **avesse** paura.*
+breve: Bambini: ***Facciamo che** io **ero** il re.*
+vedi: gym:g03, ref:r002
+parla: Mettiamo che domani tu diventi sindaco per un giorno, con tutti i soldi del mondo. Che cosa cambieresti, dalla mattina alla sera?
+
+### Storia
+Città del Sole. Le domande dei nuovi abitanti. = City of the Sun. Questions from new residents.
+
+Quante ore si lavora? = How many hours do people work?
+Quattro al giorno. Lavorano tutti, perciò bastano. = Four a day. Everybody works, so that's enough.
+
+*Mettiamo che|mettiamo che* io voglia una casa tutta mia. = Let's say I want a house all of my own.
+Non si può. La *proprietà|la proprietà* non esiste, e nemmeno i ladri. = You can't. Property doesn't exist, and neither do thieves.
+
+Poniamo che il mio vestito non mi piaccia. = Suppose I don't like my clothes.
+Guardi quello del vicino: è uguale. = Look at your neighbour's: they're identical.
+
+E se mi innamorassi? = And what if I fell in love?
+Se ne occupa un ufficio, dopo aver consultato gli *astri|l'astro*. = An office deals with that, after consulting the stars.
+
+Posso almeno mangiare da solo? = Can I at least eat alone?
+C'è la *mensa*. Mentre si mangia, qualcuno legge un libro ad alta voce. = There's the canteen. While people eat, someone reads a book aloud.
+
+Dove sono le scuole? = Where are the schools?
+Sui muri. La città ha sette *cerchi|il cerchio* di mura, e sulle mura è dipinto tutto quello che si sa: i numeri, le piante, i popoli, i pesci. I bambini imparano camminando. = On the walls. The city has seven circles of walls, and on the walls is painted everything that's known: numbers, plants, peoples, fish. The children learn by walking.
+
+Chi ha fondato la città? = Who founded the city?
+Nessuno, per ora. L'ha immaginata un frate calabrese, Tommaso Campanella, nel 1602, in un carcere di Napoli. Per salvarsi la vita faceva finta di essere pazzo. = Nobody, so far. It was imagined by a Calabrian friar, Tommaso Campanella, in 1602, in a prison in Naples. To save his life he was pretending to be mad.
+
+Perché la scuola è proprio sui muri? = Why is the school on the walls, of all places?
+Suo padre era un *ciabattino* e non poteva pagare un maestro. Lui, da piccolo, seguiva le lezioni dalla finestra. Da fuori. = His father was a cobbler and couldn't pay a teacher. As a little boy, he followed the lessons through the window. From outside.
+? Che cosa manca, nella Città del Sole, a chi si innamora? {La libertà di scegliere | Il tempo | Una casa grande}
+? Dove si trova davvero questa città? {In un libro scritto in carcere | In Calabria | Vicino a Napoli}
+? Che cosa suggerisce l'ultima risposta? {Chi era rimasto fuori sognò una scuola per tutti | Il padre dipingeva i muri | A Campanella non piaceva studiare}
+
+### Lingua
+#### Aprire la porta
+- ***Mettiamo che*** / ***Poniamo che*** / ***Supponiamo che*** + congiuntivo presente: *Mettiamo che tu **vinca** alla lotteria…*
+- Un passo più lontano dalla realtà: ***E se** vincessi?* · ***Come sarebbe** il mondo **se** nessuno mentisse?*
+- I bambini giocano con l'imperfetto: ***Facciamo che** io **ero** il re e tu **eri** il drago.*
+---
+#### Arredare il mondo
+- Il condizionale costruisce: *Le scuole **sarebbero** sui muri. Si **lavorerebbe** quattro ore.*
+- Se la città non esiste, dopo *in cui* serve il congiuntivo imperfetto:
+| esiste | la sogno |
+|---|---|
+| *Vivo in una città **in cui** nessuno **ha** fretta.* | *Vorrei una città **in cui** nessuno **avesse** fretta.* |
+---
+#### Con i piedi per terra
+- ***Sarebbe bello se** tutti potessero studiare.* · ***Magari** fosse vero!*
+- ***Sulla carta** funziona, **ma chi** laverebbe i piatti?*
+- *Sono **castelli in aria**.*
+
+> La parola *utopia* la inventò Tommaso Moro nel 1516, con pezzi di greco: vuol dire «nessun luogo». Campanella, almeno, un indirizzo lo diede: un'isola dell'oceano Indiano.
+
+### Parole
+mettiamo che = let's say, suppose [espr; + congiuntivo; anche poniamo che]
+la proprietà = property; ownership [f; proprietà privata]
+l'astro = star, heavenly body [m; l'astrologo; l'astronomo]
+la mensa = canteen [f]
+il cerchio = circle [m; circolare]
+il ciabattino = cobbler, shoe mender [m; ripara le scarpe; il calzolaio le fa anche]
+
+### Esercizi
+? Mettiamo che il treno non ___: dove dormiamo? {parta | parte | partirà} = Let's say the train doesn't leave: where do we sleep?
+? Vorrei vivere in una città in cui nessuno ___ fretta. {avesse | ha | avrà} = I'd like to live in a city where nobody was in a hurry.
+? Facciamo che io ___ il pirata e tu la balena. {ero | sarei | sarò} = Let's pretend I'm the pirate and you're the whale.
+? Come ___ il mondo se non esistessero gli specchi? {sarebbe | fosse | sarà} = What would the world be like if mirrors didn't exist?
+? «Sulla carta il piano è perfetto.» Che cosa teme chi parla? {Che in pratica non funzioni | Che la carta sia finita | Che costi poco} = "On paper the plan is perfect." What is the speaker afraid of?
+> Il verbo: Poniamo che domani ___ (piovere): la festa si fa lo stesso? → piova = Suppose it rains tomorrow: is the party still on?
+> Il verbo: Sarebbe bello se tutti ___ (potere) studiare gratis. → potessero = It would be nice if everyone could study for free.
+> Una parola: Una casa sul mare? ___ fosse vero! → Magari = A house by the sea? If only it were true!
+! Se lavorerebbero tutti, basterebbero quattro ore. → lavorerebbero > lavorassero = If everybody worked, four hours would be enough.
+~ Sulle mura è dipinto tutto quello che si sa. = On the walls is painted everything that's known.
+@ Per me sono castelli in aria. → Che cosa pensa chi parla? {Che il progetto non è realistico | Che il castello è molto alto | Che la casa è bella} = To me they're castles in the air.
+& Mettiamo che = Tu vinca | E se = Vincessi? | Facciamo che = Io ero il re | Magari = Fosse vero!
+
+### Costruisci
+Mettiamo che tu perda il treno: dove dormi? | Poniamo che tu perda il treno: dove dormi? | Supponiamo che tu perda il treno: dove dormi? = Let's say you miss the train: where do you sleep? (to a friend)
+Vorrei una città in cui nessuno avesse paura. | Vorrei una città dove nessuno avesse paura. | Vorrei una città nella quale nessuno avesse paura. = I'd like a city where nobody was afraid.
+Se lavorassimo tutti, basterebbero quattro ore. | Se tutti lavorassimo, basterebbero quattro ore. | Basterebbero quattro ore, se lavorassimo tutti. = If we all worked, four hours would be enough.
+Le scuole sarebbero sui muri e i bambini imparerebbero camminando. | Le scuole sarebbero sui muri, e i bambini imparerebbero camminando. = The schools would be on the walls and the children would learn by walking.
+Sulla carta funziona, ma chi laverebbe i piatti? | Sulla carta funziona. Ma chi laverebbe i piatti? | Sulla carta funziona, ma i piatti chi li laverebbe? = On paper it works, but who would wash the dishes?
+Per salvarsi la vita faceva finta di essere pazzo. | Faceva finta di essere pazzo per salvarsi la vita. | Per salvarsi la vita fingeva di essere pazzo. | Per salvarsi la vita si fingeva pazzo. = To save his life he was pretending to be mad.
+
+## 277 | Trentasette secondi | Nel giro di, a distanza di, nell'arco di
+img: taormina
+goal: Misurare il tempo di una storia: quanto dura e quanto dopo.
+breve: ***nel giro di** un'ora* = in poco tempo · ***nell'arco di** un anno* = poco a poco
+breve: ***a distanza di** anni* = anni dopo
+breve: ***tra** due ore* comincio · ***in** due ore* ho finito · ***entro** le due* al massimo
+vedi: ref:r007, gym:g12
+parla: Che cosa è cambiato nella tua vita nel giro di un giorno? E che cosa, invece, nell'arco di dieci anni?
+
+### Storia
+Sono un orologio da tasca. Ho camminato bene fino alle cinque e venti del 28 dicembre 1908. = I'm a pocket watch. I ran perfectly until twenty past five on the morning of 28 December 1908.
+
+Stavo su un comodino, a Reggio. Il mio padrone, un farmacista, russava. *Nel giro di|nel giro di* trentasette secondi la casa non c'era più. = I was on a bedside table, in Reggio. My owner, a chemist, was snoring. In the space of thirty-seven seconds the house was gone.
+*A distanza di|a distanza di* una decina di minuti si mosse anche il mare. Prima *si ritirò|ritirarsi*, e lasciò le barche all'asciutto. Poi tornò, più alto delle case. Il *maremoto* si portò via chi era corso sulla spiaggia per salvarsi. = Ten minutes or so later the sea moved too. First it drew back, leaving the boats high and dry. Then it came back, higher than the houses. The tsunami swept away the people who had run to the beach for safety.
+
+Reggio e Messina, di qua e di là dello Stretto, erano finite. Nessuno riuscì mai a contare i morti: decine e decine di migliaia. A Messina i primi ad arrivare, nel giro di un giorno, furono dei *marinai|il marinaio* russi, che scavavano anche con le mani. = Reggio and Messina, on either side of the Strait, were finished. No one ever managed to count the dead: tens upon tens of thousands. In Messina the first to arrive, within a day, were some Russian sailors, who dug with their bare hands too.
+
+Il farmacista uscì dalle macerie a distanza di tre giorni, vivo, con me nel pugno. Non mi fece mai riparare. = The chemist came out of the rubble three days later, alive, with me in his fist. He never had me repaired.
+
+*Nell'arco di|nell'arco di* un secolo ho cambiato quattro cassetti e sei padroni. Un orologio fermo, si dice, segna l'ora giusta due volte al giorno. Ogni 28 dicembre, a una delle due, in casa nostra sono tutti svegli. = Over the course of a century I've had four drawers and six owners. A stopped clock, they say, tells the right time twice a day. Every 28 December, at one of those two times, everyone in our house is awake.
+? Perché tanta gente morì sulla spiaggia? {Si credeva al sicuro lontano dalle case | Stava pescando | Voleva vedere l'onda}
+? Perché il farmacista non fa riparare l'orologio? {Vuole ricordare quell'ora | Costa troppo | L'ha perso}
+? Che cosa succede ogni 28 dicembre alle cinque e venti? {La famiglia si alza a ricordare | L'orologio riparte | Suonano le campane}
+
+### Lingua
+#### Tre modi di misurare
+| | | |
+|---|---|---|
+| ***nel giro di*** | in poco tempo | *Nel giro di un'ora lo sapevano tutti.* |
+| ***nell'arco di*** | dentro un periodo, poco a poco | *Nell'arco di un anno ha letto trenta libri.* |
+| ***a distanza di*** | dopo, contando dal primo fatto | *A distanza di anni se ne parla ancora.* |
+---
+#### Ogni quanto? Quando?
+- *un giorno **sì** e uno **no*** = ***a giorni alterni***
+- ***di tanto in tanto***, ***ogni tanto***
+- ***a giorni*** = fra pochi giorni: *Il libro esce **a giorni**.*
+- ***da un momento all'altro*** = può succedere subito: *Arriva **da un momento all'altro**.*
+---
+#### Attenzione a *in*
+- *Ho finito **in** due ore.* = ci ho messo due ore
+- *Comincio **tra** due ore.* = non prima
+- *Consegno **entro** venerdì.* = venerdì al più tardi
+- *di anno **in** anno*, *di ora **in** ora* = sempre di più
+
+> In italiano il tempo si misura in spazio: *un lungo periodo*, *a distanza di anni*, *nel giro di un mese*. Forse perché, per secoli, le distanze si sono contate in giorni di cammino.
+
+### Parole
+nel giro di = within, in the space of [prep; nel giro di un'ora]
+a distanza di = (time) later; apart [prep; a distanza di anni]
+ritirarsi = to draw back, to withdraw [v; anche da una gara]
+il maremoto = tsunami, tidal wave [m]
+il marinaio = sailor [m; plurale i marinai]
+nell'arco di = over the course of [prep]
+
+### Esercizi
+? La notizia si è sparsa ___ di un'ora. {nel giro | a distanza | a giorni} = The news spread within an hour.
+? ___ di cinquant'anni si sono rincontrati sullo stesso treno. {A distanza | Nel giro | Entro} = Fifty years later they met again on the same train.
+? Corro un giorno sì e ___. {uno no | un altro | mai più} = I go running every other day.
+? Il treno parte ___ dieci minuti: corri! {tra | in | nell'arco di} = The train leaves in ten minutes: run!
+? «Il libro esce a giorni.» Quando? {Molto presto | Un giorno sì e uno no | Fra qualche anno} = "The book is coming out any day now." When?
+> Una parola: Devi consegnare il lavoro ___ venerdì, non più tardi. → entro = You have to hand in the work by Friday, no later.
+> Una parola: La situazione cambia di ora ___ ora. → in = The situation changes hour by hour.
+> Una parola: Nell'___ di un secolo la città è stata ricostruita due volte. → arco = Over the course of a century the city has been rebuilt twice.
+! Ieri ho scritto la lettera tra dieci minuti. → tra > in = Yesterday I wrote the letter in ten minutes.
+~ Il mare si ritirò e lasciò le barche all'asciutto. = The sea drew back and left the boats high and dry.
+@ Può suonare da un momento all'altro. → Quando suonerà? {Forse subito | Fra un anno | A ore fisse} = It could ring at any moment.
+& nel giro di = In poco tempo | a distanza di = Dopo | entro = Non più tardi di | di tanto in tanto = Qualche volta
+
+### Costruisci
+Nel giro di un'ora lo sapevano tutti. | Lo sapevano tutti nel giro di un'ora. | Nel giro di un'ora tutti lo sapevano. = Within an hour everybody knew.
+A distanza di anni ci penso ancora. | Ci penso ancora, a distanza di anni. | Ci penso ancora a distanza di anni. = Years later I still think about it.
+Vado in palestra un giorno sì e uno no. | Vado in palestra a giorni alterni. = I go to the gym every other day.
+Può arrivare da un momento all'altro. | Potrebbe arrivare da un momento all'altro. = She could arrive at any moment.
+Nell'arco di un secolo la città è cambiata molto. | La città è cambiata molto nell'arco di un secolo. = Over the course of a century the city has changed a lot.
+Non fece mai riparare l'orologio di suo padre. | Non ha mai fatto riparare l'orologio di suo padre. = She never had her father's watch repaired.
+
+## 278 | Chi dice no | Legge, processo, giustizia
+img: piazza
+goal: Seguire un processo dalla denuncia alla sentenza.
+breve: *accusato **di** furto · condannato **a** tre anni · assolto **da** ogni accusa*
+breve: ***sporgere denuncia*** → *le indagini* → *il processo* → *la sentenza* → ***fare appello***
+breve: ***presunto*** = forse, ma non ancora dimostrato
+vedi: gym:g08, ref:r005
+ok: 'ndrangheta
+parla: Racconta una volta in cui hai detto no, anche piccola, anche ridicola. Chi c'era? Che cosa è successo dopo?
+
+### Storia
+Una mattina d'ottobre del 2005 mi mancava un lenzuolo. Di lino, della nonna. Pensai ai ladri. = One October morning in 2005 I was missing a sheet. Linen, my grandmother's. I thought of thieves.
+
+A Locri avevano appena ucciso un politico, in un *seggio|il seggio*, davanti a tutti. Al funerale dei ragazzi avevano alzato uno striscione: «E adesso ammazzateci tutti». Quella sera, al telegiornale, c'erano migliaia di studenti in piazza. In mezzo a loro, il mio lenzuolo. Sopra c'era scritto: «Noi no». = In Locri they had just killed a politician, at a polling station, in front of everyone. At the funeral some young people had held up a banner: "And now kill us all". That evening, on the news, there were thousands of students in the squares. In the middle of them, my sheet. On it was written: "Not us".
+
+Avevo una *merceria*. Da undici anni pagavo il *pizzo*: una busta al mese, a un giovanotto educatissimo. Mia figlia non lo sapeva. O così credevo. = I had a haberdasher's shop. For eleven years I'd been paying protection money: an envelope a month, to an extremely polite young man. My daughter didn't know. Or so I thought.
+La mattina dopo andai dai carabinieri. = The next morning I went to the carabinieri.
+«È sicura, signora?» = "Are you sure, madam?"
+«No. Scriva lo stesso.» = "No. Write it down anyway."
+
+Al *processo* il *giudice* mi chiese di indicarlo. Lui mi sorrideva: sempre educatissimo. Lo indicai. Per la *sentenza* ci vollero quattro anni. = At the trial the judge asked me to point him out. He was smiling at me: as polite as ever. I pointed. The sentence took four years.
+
+Intanto, in negozio, non entrava più nessuno. Finché un giorno la fornaia comprò un bottone. Il giorno dopo vennero in quattro. Quell'inverno, in paese, non mancava un bottone a nessuno. = Meanwhile, nobody came into the shop any more. Until one day the baker bought a button. The next day four people came. That winter, in our village, nobody was missing a button.
+
+Il lenzuolo è tornato nell'armadio. Le lettere non sono andate via, neanche a novanta gradi. = The sheet is back in the wardrobe. The letters haven't come out, not even at ninety degrees.
+
+(La merceria è inventata. Lo striscione di Locri no.) = (The haberdasher's is made up. The banner in Locri isn't.)
+? Dove ritrova il suo lenzuolo la madre? {In televisione | In lavatrice | Dai carabinieri}
+? Perché comprare un bottone era un gesto importante? {Mostrava da che parte si stava | I bottoni erano rari | Costava moltissimo}
+? Che cosa capiamo da «O così credevo»? {La figlia sapeva tutto | La madre è distratta | La figlia pagava il pizzo}
+
+### Lingua
+#### Chi fa che cosa
+| | |
+|---|---|
+| **la vittima** | **sporge denuncia** |
+| **il pubblico ministero** | dirige le **indagini** e accusa |
+| **l'avvocato** | difende **l'imputato** |
+| **il testimone** | racconta che cosa ha visto |
+| **il giudice** | **emette** la sentenza: **condanna** o **assolve** |
+---
+#### Tre preposizioni
+- *È **accusato di** furto.* · *È stato **condannato a** tre anni.* · *È stata **assolta da** ogni accusa.*
+- Chi perde può ***fare appello***, e poi ***ricorrere in Cassazione***. Fino all'ultima sentenza si è innocenti: perciò i giornali scrivono *il **presunto** ladro*.
+---
+#### La legge in bocca a tutti
+- ***Fatta la legge, trovato l'inganno.*** · ***L'ha passata liscia.***
+- ***farsi giustizia da sé*** · ***rendere giustizia a** qualcuno*
+- ***l'omertà***: il silenzio di chi sa e non parla
+
+> Nei tribunali italiani c'è scritto: *La legge è uguale per tutti*. La scritta è alle spalle dei giudici: chi la vede meglio è l'imputato.
+
+### Parole
+il seggio = polling station; seat (in parliament) [m]
+la merceria = haberdasher's shop [f; bottoni, filo, nastri]
+il pizzo = protection money; lace; goatee [m; pagare il pizzo]
+il processo = trial [m; essere sotto processo]
+il giudice = judge [mf; giudicare]
+la sentenza = sentence, verdict [f; emettere una sentenza]
+
+### Esercizi
+? È stato ___ da tutte le accuse: adesso è libero. {assolto | condannato | accusato} = He has been acquitted of all charges: he's free now.
+? È stata condannata ___ sei mesi. {a | di | da} = She was sentenced to six months.
+? È accusato ___ aver rubato un quadro. {di | a | da} = He's accused of having stolen a painting.
+? Tutti sanno, nessuno parla. Come si chiama questo silenzio? {Omertà | Sentenza | Appello} = Everybody knows, nobody talks. What is this silence called?
+? «Il presunto ladro». Che cosa sappiamo di lui? {Che forse ha rubato | Che è un ladro famoso | Che è presuntuoso} = "The alleged thief". What do we know about him?
+> Una parola: Dopo il furto siamo andati a ___ denuncia. → sporgere / fare / presentare = After the burglary we went to report it.
+> Una parola: Contro la sentenza l'avvocato farà ___. → appello / ricorso = The lawyer will appeal against the sentence.
+> Una parola: Non l'hanno mai scoperto: l'ha passata ___. → liscia = They never caught him: he got away with it.
+! Il giudice l'ha condannato per tre anni di carcere. → per > a = The judge sentenced him to three years in prison.
+~ Il giudice mi chiese di indicarlo. = The judge asked me to point him out.
+@ Fatta la legge, trovato l'inganno. → Che cosa vuol dire? {C'è sempre chi aggira le regole | Le leggi sono perfette | I giudici sbagliano spesso} = Every law has its loophole.
+& il giudice = Emette la sentenza | il testimone = Racconta che cosa ha visto | l'avvocato = Difende l'imputato | la vittima = Sporge denuncia
+
+### Costruisci
+È stato assolto da tutte le accuse. | Fu assolto da tutte le accuse. | Venne assolto da tutte le accuse. | È stato assolto da ogni accusa. = He was acquitted of all charges.
+È stata condannata a due anni per furto. | L'hanno condannata a due anni per furto. | Fu condannata a due anni per furto. = She was sentenced to two years for theft.
+Ho visto tutto e sono pronta a testimoniare. | Ho visto tutto e sono pronto a testimoniare. | Ho visto tutto, e sono pronta a testimoniare. | Ho visto tutto, e sono pronto a testimoniare. = I saw everything and I'm ready to testify.
+Non ho nessuna intenzione di pagare il pizzo. | Non ho alcuna intenzione di pagare il pizzo. | Non ho intenzione di pagare il pizzo. = I have no intention of paying protection money.
+È andata a denunciarlo, anche se aveva paura. | Andò a denunciarlo, anche se aveva paura. | È andata a denunciarlo anche se aveva paura. | Andò a denunciarlo anche se aveva paura. = She went and reported him, even though she was afraid.
+Chi tace per paura non è per forza un complice. | Chi tace per paura non è necessariamente un complice. | Chi sta zitto per paura non è per forza un complice. = Someone who keeps quiet out of fear isn't necessarily an accomplice.
+
+## 279 | Oro giallo e oro rosso | Dolce, amaro, piccante: metafore del gusto
+img: nduja
+goal: Usare i sapori per parlare di persone, conti, scontri e battute.
+breve: *una risposta **acida** · uno scontro **aspro** · una battuta **piccante***
+breve: ***addolcire la pillola** · **mandare giù un boccone amaro***
+breve: ***avere l'acquolina in bocca** · **restare a bocca asciutta***
+vedi: luogo:nduja, luogo:tropea
+ok: nduja eau
+parla: Se la tua regione fosse un sapore, quale sarebbe? E tu, quale saresti? Convinci chi ti ascolta.
+
+### Storia
+Tre calabresi viaggiano nella stessa valigia. Direzione: Londra. = Three Calabrians are travelling in the same suitcase. Destination: London.
+
+— Piano con le curve! — dice il *bergamotto*. — Ho la *scorza* delicata. = — Easy on the bends! — says the bergamot. — My peel is delicate.
+— E il carattere *aspro* — risponde la 'nduja. — Infatti non ti mangia nessuno. = — And your character is sour — answers the 'nduja. — That's why nobody eats you.
+— Mangiarmi? Io *profumo|profumare*. Senza di me non esisterebbe l'acqua di Colonia. E a Londra, ogni pomeriggio, migliaia di persone mi bevono nel tè senza sapere come mi chiamo. = — Eat me? I give scent. Without me there'd be no eau de Cologne. And in London, every afternoon, thousands of people drink me in their tea without knowing my name.
+— Che boccone amaro! — sospira il *cedro*. — Io invece piaccio ai rabbini. Vengono ogni estate e ci guardano con la lente, uno per uno. Se ho una macchia, mi lasciano sull'albero. = — What a bitter pill! — sighs the citron. — Rabbis, on the other hand, like me. They come every summer and look at us through a magnifying glass, one by one. If I have a blemish, they leave me on the tree.
+— Quante storie! — dice la 'nduja. — A me, basta il pane. Mi si *spalma|spalmare* e via. Maiale, *peperoncino|il peperoncino* e nessun segreto. Pare che il mio nome sia francese, ma non ditelo in giro. = — What a fuss! — says the 'nduja. — All I need is bread. You spread me and that's that. Pork, chilli and no secrets. It seems my name is French, but don't go telling people.
+
+— Ci riconosceranno, almeno? — chiede il cedro. = — Will they recognise us, at least? — asks the citron.
+— Figurati! Siamo calabresi: siamo dappertutto, e nessuno sa da dove veniamo. = — Not a chance! We're Calabrians: we're everywhere, and nobody knows where we come from.
+
+La valigia si apre. Luce grigia, la mano di un doganiere. = The suitcase opens. Grey light, a customs officer's hand.
+— Carne di maiale? = — Pork?
+La 'nduja arrossisce. Per fortuna non si vede. = The 'nduja blushes. Luckily, it doesn't show.
+? Di che cosa si lamenta il bergamotto? {Tutti lo usano e nessuno lo conosce | Nessuno lo compra | Il viaggio costa troppo}
+? Perché i rabbini usano la lente? {Cercano un cedro senza difetti | Sono molto anziani | Vogliono trovare i semi}
+? Perché non si vede che la 'nduja arrossisce? {È già rossa | È buio | È chiusa in un barattolo}
+
+### Lingua
+#### Dolce e amaro
+- ***il dolce far niente***, ***la dolce vita***, *la mia **dolce metà*** (marito o moglie)
+- *una **verità amara*** · ***mandare giù un boccone amaro***
+- ***addolcire la pillola***: dare una brutta notizia con garbo
+---
+#### Gli altri sapori
+| sapore | fuori dal piatto |
+|---|---|
+| **acido** | *una risposta **acida***: antipatica |
+| **aspro** | *uno scontro **aspro***: duro |
+| **piccante** | *una battuta **piccante***: un po' maliziosa |
+| **insipido** | *un film **insipido***: noioso |
+| **gustoso** | *un aneddoto **gustoso***: divertente |
+---
+#### La bocca che aspetta
+- ***avere l'acquolina in bocca***: non vedere l'ora di mangiare
+- ***leccarsi i baffi***: è squisito
+- ***restare a bocca asciutta***: non ottenere niente
+- ***Non è pane per i suoi denti.*** = È troppo difficile, per lui.
+
+> *Sapere* e *sapore* sono parenti stretti: in latino *sapere* voleva dire «avere sapore», e solo dopo «avere giudizio». Chi non sa niente, in fondo, non sa di niente.
+
+### Parole
+il bergamotto = bergamot [m]
+la scorza = peel, rind [f; la scorza di limone]
+aspro = sour, sharp; harsh [agg]
+profumare = to scent; to smell good [v; il profumo]
+il cedro = citron; cedar [m]
+spalmare = to spread [v; spalmare il burro sul pane]
+il peperoncino = chilli (pepper) [m]
+
+### Esercizi
+? Ha vinto l'altra squadra e noi siamo rimasti ___. {a bocca asciutta | con l'acquolina in bocca | in punta di piedi} = The other team won and we were left empty-handed.
+? Non dirglielo così: ___ un po' la pillola. {addolcisci | spalma | profuma} = Don't tell him like that: sugar the pill a little.
+? Le ho chiesto l'ora e mi ha dato una risposta ___. {acida | gustosa | dolce} = I asked her the time and she gave me a snappy answer.
+? Tra i due ministri c'è stato uno scontro ___. {aspro | piccante | insipido} = There was a bitter clash between the two ministers.
+? Dal forno arriva un profumo… Ho già ___ in bocca! {l'acquolina | l'amaro | la scorza} = There's a smell coming from the oven… My mouth is already watering!
+> Una parola: Questo lavoro non è pane per i miei ___. → denti = This job is too much for me.
+> Una parola: Domenica niente impegni: solo il dolce far ___. → niente = No plans on Sunday: just sweet idleness.
+> Il verbo (presente, io): ___ (spalmare) un po' di miele sul pane. → Spalmo = I spread a little honey on the bread.
+! Ho dovuto mandare su un boccone amaro. → su > giù = I had to swallow a bitter pill.
+~ Ogni pomeriggio migliaia di persone mi bevono nel tè. = Every afternoon thousands of people drink me in their tea.
+@ Era così buono che ci siamo leccati i baffi. → Com'era il cibo? {Squisito | Scarso | Troppo salato} = It was so good that we licked our lips.
+& addolcire = La pillola | leccarsi = I baffi | mandare giù = Un boccone amaro | restare = A bocca asciutta
+
+### Costruisci
+Siamo rimasti a bocca asciutta. | Siamo rimaste a bocca asciutta. | Noi siamo rimasti a bocca asciutta. = We were left empty-handed.
+Ho già l'acquolina in bocca. | Mi è già venuta l'acquolina in bocca. | Mi viene già l'acquolina in bocca. = My mouth is already watering.
+Senza di me non esisterebbe l'acqua di Colonia. | Senza di me l'acqua di Colonia non esisterebbe. = Without me there would be no eau de Cologne.
+Ha cercato di addolcire la pillola, ma ho capito subito. | Ha provato ad addolcire la pillola, ma ho capito subito. | Ha cercato di addolcirmi la pillola, ma ho capito subito. = He tried to sugar the pill, but I understood straight away.
+Se ha una macchia, lo lasciano sull'albero. | Se ha una macchia lo lasciano sull'albero. = If it has a blemish, they leave it on the tree.
+È stata una vittoria dal sapore amaro. | È stata una vittoria dal gusto amaro. | È stata una vittoria amara. = It was a bitter victory.
+
+## 280 | Ripasso della settimana 40
+img: tropea
+
+### Romanzo | 40 | La corrente | Scilla
+«Al pesce spada si parla greco» disse Santo. «Se sente l'italiano, scappa.» = "You speak Greek to swordfish," said Santo. "If it hears Italian, it flees."
+«E Lei lo sa, il greco?» = "And do you know Greek?"
+«No. Infatti compro il tonno.» = "No. That's why I buy tuna."
+
+Aveva settantanove anni. Nel '61 ne aveva quattordici e stava in cima all'albero della barca, a scrutare l'acqua, mentre il nonno, a prua, sussurrava parole che nessuno capiva più. Tommaso le voleva registrare. Il nonno disse di no: quelle erano per il pesce. = He was seventy-nine. In '61 he was fourteen and stood at the top of the boat's mast, scanning the water, while his grandfather, at the prow, whispered words that nobody understood any longer. Tommaso wanted to record them. His grandfather said no: those were for the fish.
+«Così gli regalò questo.» = "So he gave him this instead."
+
+Eravamo in mezzo allo Stretto, Santo, Andrea e io, con il motore spento. La bobina diciassette cominciava con un rumore enorme, come una folla che corre. Poi, poco a poco, la folla rallentava, camminava, si fermava. = We were in the middle of the Strait, Santo, Andrea and I, with the engine off. Reel seventeen began with an enormous noise, like a crowd running. Then, little by little, the crowd slowed down, walked, stopped.
+«La corrente cambia idea» spiegò Santo. «Succede ogni sei ore. Per qualche minuto il mare non sa dove andare. Poi torna indietro.» = "The current is changing its mind," Santo explained. "It happens every six hours. For a few minutes the sea doesn't know where to go. Then it turns back."
+
+In quel silenzio, sul nastro, si sentiva la voce di Tommaso. = In that silence, on the tape, you could hear Tommaso's voice.
+«E con le donne, che lingua si parla?» = "And with women, what language do you speak?"
+«Una qualsiasi» rispondeva il vecchio. «Basta che non sia tardi.» = "Any one," the old man answered. "As long as it isn't too late."
+
+Fu allora che squillò il mio telefono. = It was then that my phone rang.
+«Ho sentito il tuo podcast» disse mio padre. Non disse ciao. «Tutti gli episodi. Quello del tè, due volte.» = "I've heard your podcast," said my father. He didn't say hello. "All the episodes. The one about the tea, twice."
+Non sapevo che cosa rispondere. Sotto di noi l'acqua era immobile. = I didn't know what to answer. Beneath us the water was motionless.
+«Ho comprato un biglietto per Catania» disse. «Solo andata. Mi hanno chiesto se parlavo italiano.» = "I've bought a ticket to Catania," he said. "One way. They asked me if I spoke Italian."
+«E tu?» = "And you?"
+«Ho detto: una volta.» = "I said: I used to."
+
+Riattaccò senza salutare, come sempre. La barca ebbe un piccolo brivido. = He hung up without saying goodbye, as always. The boat gave a little shiver.
+«Eccola» disse Santo. «Ha girato.» = "There she goes," said Santo. "She's turned."
+? Perché Santo dice che compra il tonno? {Non sa parlare al pesce spada | Il tonno è più buono | Ha venduto la barca}
+? Che cosa registrò Tommaso a Scilla? {La corrente che si ferma e cambia | Le parole greche | Una canzone di pescatori}
+? Che cosa fa capire David con «quello del tè, due volte»? {Che si è commosso per suo padre | Che non ha capito l'italiano | Che il podcast è lungo}
+? A che cosa assomiglia la corrente, in questo episodio? {A David, che torna indietro | Ad Andrea | Al pesce spada}
+
+### Costruisci
+Nel giro di pochi minuti la corrente ha girato. | Nel giro di pochi minuti la corrente girò. | La corrente ha girato nel giro di pochi minuti. = Within a few minutes the current turned.
+Mettiamo che mio padre non arrivi: che cosa facciamo? | Mettiamo che mio padre non arrivi: cosa facciamo? | Poniamo che mio padre non arrivi: che cosa facciamo? | Supponiamo che mio padre non arrivi: che cosa facciamo? = Let's say my father doesn't come: what do we do?
+Il ragazzo era seduto in cima all'albero. | Il ragazzo stava seduto in cima all'albero. = The boy was sitting at the top of the mast.
+A distanza di anni parla ancora italiano. | Parla ancora italiano, a distanza di anni. | A distanza di anni, parla ancora italiano. = Years later he still speaks Italian.
+Ha comprato un biglietto di sola andata. | Comprò un biglietto di sola andata. | Ha comprato un biglietto solo andata. = He bought a one-way ticket.
+Non c'è bisogno di addolcire la pillola: ho capito. | Non serve addolcire la pillola: ho capito. | Non c'è bisogno di addolcirmi la pillola: ho capito. | Non occorre addolcire la pillola: ho capito. = There's no need to sugar the pill: I've understood.
+
+### Tocca a te | La tua città ideale
+it: Immagina la tua città ideale e poi trovale un difetto. Da 140 a 200 parole.
+en: Imagine your ideal city, and then find a flaw in it. From 140 to 200 words.
+- Presenta la città con il condizionale (sarebbe, ci sarebbero, si potrebbe…).
+- Usa almeno una volta «in cui» o «dove» con il congiuntivo imperfetto.
+- Fai almeno un'ipotesi con «mettiamo che» o «poniamo che».
+- Alla fine qualcuno trova un difetto, o sei tu a trovarlo.
+modello: La mia città ideale avrebbe un solo semaforo, e sarebbe sempre verde. Le panchine sarebbero comode, perché le avrebbe disegnate qualcuno che si siede. Vorrei una città in cui nessuno chiedesse «Che lavoro fai?» prima di «Come stai?», e dove i vecchi avessero una chiave di tutti i cortili. Le scuole aprirebbero alle dieci. Ogni quartiere avrebbe un forno, una biblioteca e un matto ufficiale, eletto ogni cinque anni. E gli orologi? Pochi. Mettiamo che tu arrivi in ritardo: troveresti gli altri ancora lì, a parlare. L'ho raccontata a mia nonna, che ha ottantotto anni e ha fatto la sarta. Ha ascoltato fino in fondo, senza alzare gli occhi dall'ago. «Bella» ha detto. «E la spazzatura chi la porta via?» Non ci avevo pensato. In effetti nelle città ideali la spazzatura non c'è mai: si vede che le hanno immaginate quelli che non la buttano. Allora l'ho cambiata. Nella mia città ideale, il martedì, la spazzatura la porterebbe via il sindaco. La nonna ha tagliato il filo con i denti. «Adesso» ha detto «ci verrei.»

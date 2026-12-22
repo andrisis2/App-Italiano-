@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–39 (dal Piemonte alla Basilicata, giorni 1–273) | scritte, controllate, provate |
-| 40–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–40 (dal Piemonte alla Calabria, giorni 1–280) | scritte, controllate, provate |
+| 41–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 39)
+## Fili del romanzo da tenere in mano (dopo l'episodio 40)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -50,6 +50,9 @@ tabella.
 - **Ep. 39 (Matera)**: la bambina della foto è **Bruna** (72), che ha un albergo nella grotta dov'è nata. Bobina n. **16**: nove persone che dormono, il mulo, una
   goccia. Bruna risente respirare il fratello Michele, morto in Germania nel '74. Per la prima volta il messaggio della nonna non fa paura a Emma. «Da qui scese in
   Calabria: cercava un vecchio che parlava greco al pesce spada.»
+- **Ep. 40 (Scilla)**: **Santo** (79; nel '61 stava in cima all'albero della barca). Bobina n. **17**: lo Stretto che cambia corrente, e la voce di T.: «E con le donne,
+  che lingua si parla?» «Una qualsiasi. Basta che non sia tardi.» Telefona **David**: ha ascoltato tutto il podcast («Quello del tè, due volte»), ha un biglietto di
+  sola andata per Catania; al check-in gli hanno chiesto se parlava italiano: «Ho detto: una volta».
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
@@ -66,4 +69,5 @@ Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta P
 239–242 (teatro San Carlo, un vicolo, una maschera di Pulcinella), 244 lo stadio, 245 una tazzina di caffè,
 250 un rione di Napoli, 251 l'Irpinia, 256 Galatina/il Salento, 257 Otranto, 258 Bari (San Nicola),
 261 Cerignola/Di Vittorio, 263 il porto di Bari, 264 la grotta di Monte Sant'Angelo, 265 Taranto, 266 Bari,
-268 Aliano (calanchi), 269 il Vulture, 270 Venosa, 271 Craco, 272 Tricarico.
+268 Aliano (calanchi), 269 il Vulture, 270 Venosa, 271 Craco, 272 Tricarico,
+274 Sibari, 275 Riace, 276 Stilo, 277 lo Stretto / Reggio, 278 Locri, 280 Scilla.
