@@ -1,0 +1,584 @@
+# Settimana 18 | Firenze del Rinascimento | The gerund | Toscana
+
+## 120 | Brunelleschi e l'uovo | Sbagliando s'impara: il gerundio
+img: duomofi
+goal: Use the gerund for how, when, why and if: sbagliando s'impara, tornando a casa, essendo stanca.
+breve: **-are → -ando** · **-ere / -ire → -endo**: *sbagliando, vedendo, dormendo* (*facendo, dicendo, bevendo*).
+breve: One form, four jobs: **how** (*by*), **when** (*while*), **why** (*as*), **if**.
+breve: Same subject as the main verb. Pronouns hang on: ***vedendola**, **alzandomi***.
+vedi: gym:g11, ref:r011, luogo:duomofi, lettura:l06
+parla: Come si impara davvero una cosa? Raccontamelo con dei gerundi: sbagliando, copiando, insistendo…
+
+### Storia
+Sono l'*oste* più alto del mondo. = I'm the highest innkeeper in the world.
+Cucino a cinquanta metri da terra, dentro una cupola che ancora non c'è. = I cook fifty metres above the ground, inside a dome that isn't there yet.
+
+Il buco stava lì da una vita: il duomo era pronto, e nessuno sapeva coprirlo senza farselo cadere in testa. = The hole had been there for a lifetime: the cathedral was ready, and nobody knew how to cover it without having it fall on their heads.
+Al *concorso*, si racconta, ser Filippo tirò fuori un uovo. = At the competition, the story goes, Master Filippo pulled out an egg.
+«Chi lo fa stare in piedi costruirà la cupola.» = "Whoever can make it stand up will build the dome."
+I maestri ci provarono, *sudando*. = The masters tried, sweating.
+Lui, battendolo piano sul tavolo, lo ruppe un po' sotto, e l'uovo restò dritto. = He, tapping it gently on the table, broke it a little at the bottom, and the egg stayed upright.
+«Così eravamo capaci anche noi!» = "We could have done that too!"
+«Certo. E vedendo il mio disegno sapreste fare anche la cupola.» = "Of course. And if you saw my drawing you'd know how to build the dome as well."
+
+Lavorando così in alto, i muratori perdevano mezza giornata per scendere a mangiare. = Working so high up, the bricklayers were losing half a day going down to eat.
+Allora ser Filippo ha fatto salire me, con le *pentole*. = So Master Filippo had me come up, with my pots.
+*Annacquando|annacquare* un po' il vino, risparmio anche sui muratori. = By watering the wine down a bit, I save on bricklayers too.
+Loro mettono i mattoni *a spina di pesce*, io giro la *minestra*, e la sera, guardando giù, vedo Firenze piccola come un *presepe*. = They lay the bricks in a herringbone pattern, I stir the soup, and in the evening, looking down, I see Florence as small as a nativity scene.
+
+Sbagliando s'impara, dicono tutti. = You learn by making mistakes, everyone says.
+Quassù, sbagliando, si vola. = Up here, if you make a mistake, you fly.
+? Che cosa voleva dimostrare Filippo con l'uovo? {Che un'idea sembra facile dopo che l'hai vista | Che sapeva cucinare | Che la cupola era fragile}
+? Perché l'oste lavora in cima al duomo? {Per non far scendere i muratori a pranzo | Perché è un ex muratore | Perché il vino si conserva meglio}
+? Perché annacqua il vino? {Un muratore ubriaco può cadere | Il vino costa caro | A loro piace così}
+
+### Lingua
+#### One form, four jobs
+
+| Job | Example | English |
+|---|---|---|
+| how | ***Sbagliando** s'impara.* | by making mistakes |
+| when | ***Tornando** a casa, ho visto Ugo.* | on my way home |
+| why | ***Avendo** fame, mi sono fermata.* | as I was hungry |
+| if | ***Partendo** ora, arrivi alle sei.* | if you leave now |
+
+The form never changes. Irregular stems: ***facendo, dicendo, bevendo, traducendo, ponendo***.
+---
+#### Whose gerund is it?
+It belongs to the **subject** of the main verb:
+
+- *Ho visto Marta **uscendo** dal bar.* → **I** was leaving.
+- *Ho visto Marta **uscire** dal bar / **che usciva** dal bar.* → **she** was leaving.
+
+#### Pronouns hang on the end
+***Vedendola** arrivare, sorrise. **Alzandomi** presto, vedo l'alba.*
+
+> **✗ Never after a preposition**: ~~*prima di partendo*~~ → *prima di **partire***. *By reading* = ***leggendo***, without *per* or *da*.
+
+### Parole
+l'oste = innkeeper [m; l'osteria; fare i conti senza l'oste: not to reckon with someone]
+il concorso = competition, contest [m; un concorso pubblico, for a state job]
+sudare = to sweat [v; il sudore]
+la pentola = pot, pan [f; la pentola a pressione]
+annacquare = to water down [v]
+a spina di pesce = in a herringbone pattern [espr; la spina, fishbone; thorn; plug]
+la minestra = soup [f; o mangi questa minestra o salti dalla finestra: take it or leave it]
+il presepe = nativity scene, crib [m; si fa a Natale]
+
+### Esercizi
+? ___ s'impara. {Sbagliando | Sbagliare | Per sbagliando} = We learn from our mistakes.
+? ___ il giornale ho scoperto che chiude il cinema. {Leggendo | Leggere | Letto} = Reading the paper, I found out that the cinema is closing.
+? Prima di ___, chiudi le finestre. {uscire | uscendo | uscito} = Before going out, close the windows.
+? Ho visto un cane ___ dal bar: era bagnato e aveva fame. {che usciva | uscendo | uscente} = I saw a dog coming out of the bar: it was wet and hungry.
+? ___ presto, eviterai il traffico. {Partendo | Partire | Partito} = If you leave early you'll avoid the traffic.
+> Trasforma: Mentre cucinava, cantava. → ___, cantava. → Cucinando = While cooking, she sang.
+> Trasforma: Siccome ero stanca, sono andata a letto. → ___ stanca, sono andata a letto. → Essendo = As I was tired, I went to bed.
+> Con il pronome: Quando la vide, sorrise. → ___, sorrise. → Vedendola = On seeing her, he smiled.
+! Imparo le parole per leggendo i giornali. → per leggendo > leggendo = I learn words by reading the papers.
+~ Ho fatto i conti senza l'oste. = I hadn't reckoned with him.
+@ Bevendo meno caffè dormiresti meglio. → Che cosa mi consiglia? {Di bere meno caffè | Di dormire di più | Di bere di più} = If you drank less coffee you'd sleep better.
+& sbagliando = s'impara | sudando = ci si stanca | risparmiando = si mette da parte | annacquando = si rovina il vino
+
+### Costruisci
+Tornando a casa ho incontrato il mio vecchio professore. | Tornando a casa, ho incontrato il mio vecchio professore. = On my way home I met my old teacher.
+Si è tagliata pelando le patate. | Si è tagliato pelando le patate. = She cut herself peeling the potatoes.
+Partendo adesso arriveremmo in tempo. | Partendo ora arriveremmo in tempo. | Partendo adesso, arriveremmo in tempo. = If we left now we'd get there in time.
+Vedendomi sudare, mi ha aperto la finestra. | Vedendomi sudare, ha aperto la finestra. = Seeing me sweating, he opened the window.
+Non sapendo cosa dire, sono rimasta zitta. | Non sapendo cosa dire, sono rimasto zitto. | Non sapendo che cosa dire, sono rimasta zitta. | Non sapendo che cosa dire, sono rimasto zitto. = Not knowing what to say, I kept quiet.
+Ha vinto il concorso studiando di notte. = She won the competition by studying at night.
+
+## 121 | La congiura dei Pazzi | Sta per, va crescendo, stavo pensando: l'aspetto
+img: palazzovecchio
+goal: Zoom in on an action: about to start, in full swing, growing bit by bit.
+breve: **Stare per + infinitive** = to be about to: *La messa **sta per** cominciare*.
+breve: **Stare + gerund** = right now: ***sto** leggendo · **stavo** dormendo* (only present and imperfect; future = guess).
+breve: **Andare + gerund** = more and more: *La folla **va crescendo*** · ***andava dicendo** a tutti che…*
+vedi: gym:g11, ref:r011, luogo:palazzovecchio
+parla: Raccontami un momento di grande tensione della tua vita minuto per minuto, come in diretta.
+
+### Storia
+Domenica 26 aprile 1478. = Sunday 26 April 1478.
+Il Duomo si sta riempiendo, la messa sta per cominciare, e manca Giuliano de' Medici. = The cathedral is filling up, mass is about to begin, and Giuliano de' Medici is missing.
+Non sta bene, e pensa di restare a casa. = He's not well, and is thinking of staying at home.
+Due amici vanno a prenderlo, e per strada, scherzando, lo abbracciano. = Two friends go to fetch him, and on the way, joking, they give him a hug.
+In realtà stanno controllando che non porti la *corazza*. = In reality they're checking that he isn't wearing armour.
+
+A un certo punto della messa, il *segnale*. = At a certain point in the mass, the signal.
+Giuliano cade sotto diciannove *coltellate|la coltellata*; uno dei due colpisce con tanta rabbia che si ferisce da solo. = Giuliano falls, stabbed nineteen times; one of the two strikes with such fury that he wounds himself.
+A Lorenzo, suo fratello, toccano due preti: inesperti, lo prendono *di striscio*. = Lorenzo, his brother, gets two priests: inexperienced, they only graze him.
+Lui corre in *sagrestia*, e le porte si chiudono alle sue spalle. = He runs into the sacristy, and the doors close behind him.
+
+Intanto un vecchio Pazzi a cavallo va gridando per le strade: «Libertà!». = Meanwhile an old Pazzi on horseback is going about the streets shouting: "Liberty!"
+La folla, che va crescendo, gli risponde: «Palle! Palle!». = The crowd, which is growing and growing, answers him: "Balls! Balls!"
+Non è un insulto: sono quelle dello stemma dei Medici. = It isn't an insult: they're the ones on the Medici coat of arms.
+
+La sera i *congiurati|il congiurato* stanno già *penzolando* dalle finestre del palazzo. = By evening the conspirators are already dangling from the windows of the palace.
+Uno riesce a scappare fino a Costantinopoli; il sultano lo rimanda indietro. = One manages to escape as far as Constantinople; the sultan sends him back.
+Sotto la corda, un ragazzo sta disegnando, e prende nota dei colori: giacca turchina, calze nere. = Beneath the rope a young man is drawing, and making a note of the colours: blue jacket, black stockings.
+Si chiama Leonardo. = His name is Leonardo.
+? Perché i due amici abbracciano Giuliano? {Per sapere se è protetto | Per salutarlo | Per consolarlo}
+? Come si salva Lorenzo? {Si chiude in sagrestia | Sale a cavallo | Lo difende il popolo}
+? Da che parte sta la folla? {Dalla parte dei Medici | Dalla parte dei Pazzi | Da nessuna parte}
+
+### Lingua
+#### Before, during, bit by bit
+
+| Phase | Italian | Example |
+|---|---|---|
+| about to | ***stare per** + inf.* | *Il treno **sta per** partire.* |
+| in progress | ***stare** + gerund* | *Il treno **sta partendo**.* |
+| gradual, repeated | ***andare** + gerund* | *La situazione **va peggiorando**.* |
+
+In the past, always the **imperfect**: ***stavo per** uscire, **stavo uscendo*** (✗ *sono stato uscendo*).
+---
+#### Not like English
+
+- *I'm leaving tomorrow* = **Parto** domani. *Stare + gerund* is only for *right now*.
+- *I've been waiting for an hour* = ***Aspetto** da un'ora*.
+- *She was sitting / standing / lying* = *Era **seduta / in piedi / sdraiata*** (positions aren't actions).
+
+#### Andar dicendo
+With a pinch of irritation: ***Va dicendo** in giro che sono tirchia* = she goes around telling everyone I'm stingy.
+
+> **Stavo per** + infinitive is also *I nearly*: ***Stavo per** cadere!* = I nearly fell!
+
+### Parole
+la corazza = armour, breastplate; shell (of a tortoise) [f]
+il segnale = signal, sign [m; dare il segnale; un segnale stradale]
+la coltellata = stab [f; the -ata of a blow: una gomitata, un'occhiata]
+di striscio = a glancing blow [espr; colpire di striscio, to graze]
+la sagrestia = sacristy, vestry [f; anche sacrestia]
+il congiurato = conspirator [m; la congiura]
+penzolare = to dangle [v]
+
+### Esercizi
+? Sbrigati, il treno ___ partire! {sta per | sta | va per} = Hurry up, the train's about to leave!
+? Non posso rispondere, ___. {sto guidando | sono guidando | guidando} = I can't answer, I'm driving.
+? Ieri alle otto ___ cena. {stavo preparando | sono stata preparando | stetti preparando} = At eight yesterday I was making dinner.
+? Il numero dei visitatori ___ crescendo di anno in anno. {va | sta per | è} = The number of visitors is growing year by year.
+? Lunedì prossimo ___ per Vienna. {parto | sto partendo | sto per partendo} = I'm leaving for Vienna next Monday.
+? La nonna era ___ sul divano. {sdraiata | sdraiando | sdraiante} = Grandma was lying on the sofa.
+> Con «stare per»: Fra un secondo piove! → ___ piovere! → Sta per = It's about to rain!
+> Con «stare per», al passato: Per poco non cadevo! → ___ cadere! → Stavo per = I nearly fell!
+> Con «andare» + gerundio: Dice a tutti che ha vinto. → ___ che ha vinto. (al presente) → Va dicendo = He goes around saying he's won.
+! Sto aspettando qui da due ore, ma ieri sono stato aspettando tre! → sono stato aspettando > ho aspettato = I've been waiting here for two hours, but yesterday I waited three!
+@ Stavo giusto per chiamarti! → Che cosa voleva fare? {Telefonarmi | Venire da me | Riattaccare} = I was just about to call you!
+& la corazza = protegge | il segnale = avverte | la sagrestia = accanto alla chiesa | il congiurato = trama in segreto
+
+### Costruisci
+Che cosa stavi facendo quando è mancata la luce? | Cosa stavi facendo quando è mancata la luce? = What were you doing when the power went off?
+Stavo per dirti la stessa cosa. = I was about to tell you the same thing.
+La città va cambiando sotto i nostri occhi. = The city is gradually changing before our eyes.
+Fa' piano: il bambino si sta addormentando. | Fai piano: il bambino si sta addormentando. | Fa' piano, il bambino si sta addormentando. = Be quiet: the baby is falling asleep.
+Va dicendo a tutti che sono una spia. = He goes around telling everybody I'm a spy.
+Era in piedi vicino alla porta e aspettava un segnale. | Era in piedi accanto alla porta e aspettava un segnale. = She was standing near the door, waiting for a signal.
+
+## 122 | Botticelli e il falò delle vanità | Avendo visto, essendo arrivato: il gerundio passato
+img: palazzovecchio
+goal: Give the reason in one word: avendo perso le chiavi, essendo arrivata in ritardo.
+breve: **Avendo / essendo + participle** = having done: ***avendo perso** le chiavi, ho dormito fuori*.
+breve: With **essendo** the participle agrees: *essendo arrivat**a** tardi, Anna…* · *essendo**si** svegliata*.
+breve: Mostly written, mostly **why**. In speech: ***siccome** avevo perso le chiavi…*
+vedi: gym:g11, ref:r011
+parla: Se domani dovessi bruciare tre cose inutili che possiedi, quali sceglieresti? E quale nasconderesti sotto il letto?
+
+### Storia
+Essendo uno specchio, non so mentire. = Being a mirror, I don't know how to lie.
+
+Nel 1497 abitavo a Firenze, con una signora *vanitosa*. = In 1497 I lived in Florence, with a vain lady.
+Poi arrivò un frate magro, dagli occhi di fuoco, che *predicava|predicare* contro il lusso. = Then a thin friar arrived, with eyes of fire, who preached against luxury.
+Avendolo ascoltato per un'ora, la signora smise di sorridermi. = Having listened to him for an hour, the lady stopped smiling at me.
+
+A Carnevale bussarono dei ragazzini vestiti di bianco. = At Carnival some young boys dressed in white knocked at the door.
+Avendo già riempito il *carretto* di profumi, *parrucche* e carte da gioco, chiesero: «Specchi?». = Having already filled their cart with perfumes, wigs and playing cards, they asked: "Mirrors?"
+La signora *arrossì|arrossire*. = The lady blushed.
+«No» disse. = "No," she said.
+Essendo finito sotto il letto, non vidi il falò: me lo raccontarono i topi. = Having ended up under the bed, I didn't see the bonfire: the mice told me about it.
+Pare che un mercante veneziano, avendo visto quella montagna di meraviglie in piazza, abbia offerto ventimila scudi. = It seems that a Venetian merchant, having seen that mountain of marvels in the square, offered twenty thousand scudi.
+Gli fecero il ritratto, e bruciarono anche quello. = They painted his portrait, and burned that as well.
+Dicono pure che Botticelli, essendosi pentito delle sue Veneri, ne abbia portata qualcuna al fuoco. = They also say that Botticelli, having repented of his Venuses, took one or two of them to the fire.
+Non l'ho visto, e non lo *giuro|giurare*. = I didn't see it, and I won't swear to it.
+
+L'anno dopo la signora mi tirò fuori. = The year after, the lady pulled me out.
+Nella stessa piazza *ardeva|ardere* un altro fuoco, e sopra c'era il frate. = In the same square another fire was burning, and on top of it was the friar.
+Lei mi guardò a lungo. = She looked at me for a long time.
+Non sorrideva nessuno dei due. = Neither of us was smiling.
+? Chi racconta questa storia? {Uno specchio | Un topo | Un frate}
+? Perché la signora arrossisce? {Sta dicendo una bugia | Ha caldo vicino al fuoco | È innamorata}
+? Quale notizia non è sicura? {Che Botticelli bruciò i suoi quadri | Che il frate morì nel fuoco | Che i ragazzini raccoglievano oggetti}
+
+### Lingua
+#### Having done
+**avendo / essendo** + past participle: something finished **before** the main action, and usually its **cause**.
+
+| | |
+|---|---|
+| ***Avendo perso** il treno, presi un taxi.* | Having missed… / As I'd missed… |
+| ***Essendo uscita** tardi, Anna corse.* | Having left late… |
+| ***Non avendo mangiato**, svenne.* | Not having eaten… |
+
+Same auxiliary, same agreement as in the *passato prossimo*.
+---
+#### Where the pronouns go
+On the auxiliary: ***avendolo** visto, **essendosi** svegliata, **avendole** scritto*.
+
+#### Three ways, three registers
+
+| Spoken | Neutral | Written |
+|---|---|---|
+| ***Siccome** avevo perso le chiavi…* | ***Poiché** avevo perso…* | ***Avendo perso** le chiavi…* |
+
+#### Dopo aver or avendo?
+- ***Dopo aver** letto* = after, only time.
+- ***Avendo** letto* = since I'd read: time **and** reason.
+
+> *Essendo* on its own is often simply *as, since*: ***Essendo** domenica, i negozi erano chiusi.*
+
+### Parole
+vanitoso = vain [agg; la vanità]
+predicare = to preach [v; predicare bene e razzolare male: not to practise what you preach]
+il carretto = handcart, small cart [m; il carro]
+la parrucca = wig [f; il parrucchiere, hairdresser]
+arrossire = to blush [v; arrossisco; sono arrossito]
+giurare = to swear, to take an oath [v; te lo giuro!; il giuramento]
+ardere = to burn, to blaze [v; past participle arso; literary]
+
+### Esercizi
+? ___ il portafoglio, non potevo pagare. {Avendo perso | Essendo perso | Avere perso} = Having lost my wallet, I couldn't pay.
+? ___ in ritardo, Paola si sedette in fondo. {Essendo arrivata | Avendo arrivata | Essendo arrivato} = Having arrived late, Paola sat at the back.
+? ___ domenica, l'ufficio era chiuso. {Essendo | Avendo | Stando} = As it was Sunday, the office was closed.
+? Non ___ la domanda, risposi a caso. {avendo capito | essendo capito | avere capito} = Not having understood the question, I answered at random.
+? ___ presto, siamo riusciti a vedere l'alba. {Essendoci svegliati | Avendoci svegliati | Essendo svegliatici} = As we'd woken up early, we managed to see the dawn.
+> Trasforma: Siccome avevo dimenticato l'ombrello, mi bagnai. → ___ l'ombrello, mi bagnai. → Avendo dimenticato = Having forgotten my umbrella, I got wet.
+> Con il pronome: Poiché l'aveva già letto, prestò il libro a Gino. → ___ già letto, prestò il libro a Gino. → Avendolo = Having already read it, she lent the book to Gino.
+> Al parlato: Essendo stanca, è rimasta a casa. → ___ era stanca, è rimasta a casa. → Siccome / Dato che / Visto che / Poiché = As she was tired, she stayed at home.
+! Avendo nata a Lucca, parla toscano. → Avendo > Essendo = Having been born in Lucca, she speaks Tuscan.
+~ Predica bene e razzola male. = He doesn't practise what he preaches.
+@ Te lo giuro, non sono stato io! → Che cosa fa? {Insiste che è innocente | Confessa | Accusa qualcuno} = I swear to you, it wasn't me!
+& la parrucca = in testa | il carretto = per trasportare | arrossire = per la vergogna | giurare = sulla Bibbia
+
+### Costruisci
+Avendo dormito male, ero di pessimo umore. | Avendo dormito male ero di pessimo umore. = Having slept badly, I was in a terrible mood.
+Non essendoci più posto, siamo rimasti in piedi. | Non essendoci più posto, siamo rimaste in piedi. = As there was no room left, we stayed standing.
+Essendosi pentita, gli chiese scusa. | Essendosi pentita, gli ha chiesto scusa. = Having repented, she apologised to him.
+Avendola già vista, non sono andata alla mostra. | Avendola già vista, non sono andato alla mostra. = Having already seen it, I didn't go to the exhibition.
+Arrossisce ogni volta che dice una bugia. = He blushes every time he tells a lie.
+Ti giuro che non ho toccato niente. | Ti giuro che non ho toccato nulla. | Ti giuro di non aver toccato niente. = I swear I haven't touched anything.
+
+## 123 | Machiavelli, a tavola con gli antichi | Pur sapendolo: trappole del gerundio
+img: fiasco
+goal: Say «although» with one gerund: pur essendo ricco; and dodge the classic gerund mistakes.
+breve: **Pur + gerund** = although: ***pur sapendo** la verità, tacque* (= *sebbene sapesse*).
+breve: Two subjects? No gerund: ✗ *Arrivando lui, uscii* → ***Quando arrivò lui**, uscii*.
+breve: *I saw him leaving* = *L'ho visto **uscire*** · *uscendo* would be **me** leaving.
+vedi: gym:g11, ref:r011, luogo:chianti
+parla: Con quale personaggio del passato vorresti parlare per quattro ore? Come ti vestiresti e che cosa gli chiederesti?
+
+### Storia
+La sera il mio padrone si veste elegante per parlare con i morti. = In the evenings my master dresses up to talk to the dead.
+
+Una volta era un *pezzo grosso*: lo mandavano *ambasciatore* dal re di Francia. = He used to be a big shot: they'd send him as ambassador to the King of France.
+Poi sono tornati i Medici, e lui, pur non avendo fatto niente, è finito in prigione. = Then the Medici came back, and he, though he hadn't done anything, ended up in prison.
+Pur torturandolo, non gli hanno cavato un nome. = Even by torturing him, they didn't get a single name out of him.
+
+Adesso sta qui in campagna, a contare gli alberi. = Now he's stuck here in the country, counting trees.
+La mattina va nel bosco, dove i *taglialegna* litigano sempre. = In the morning he goes to the woods, where the woodcutters are always quarrelling.
+Il pomeriggio gioca a carte all'osteria con il macellaio e il mugnaio: pur giocando per un soldo, gridano così forte che li sentono in paese. = In the afternoon he plays cards at the inn with the butcher and the miller: though they're only playing for a penny, they shout so loudly that they can be heard in the village.
+
+Torna a casa coperto di fango. = He comes home covered in mud.
+Sulla *soglia* si toglie i panni sporchi, si mette quelli da ambasciatore, e si chiude nello studio. = On the threshold he takes off his dirty clothes, puts on his ambassador's ones, and shuts himself in his study.
+Passando nel corridoio lo sento fare domande agli antichi romani. = Walking down the corridor I hear him asking the ancient Romans questions.
+E pare che rispondano! = And it seems they answer!
+Per quattro ore non sente né la *noia* né la paura. = For four hours he feels neither boredom nor fear.
+
+Sta scrivendo un libretto sui principi: spera che i Medici, leggendolo, gli ridiano un posto. = He's writing a little book about princes: he's hoping that the Medici, when they read it, will give him his job back.
+Secondo me *si illude|illudersi*. = If you ask me, he's kidding himself.
+*Spolverando*, ci ho dato un'occhiata: parla di volpi e di leoni. = While dusting I had a look at it: it talks about foxes and lions.
+Sarà per bambini. = It must be for children.
+? Chi racconta? {Una persona di servizio in casa Machiavelli | Machiavelli | Un ambasciatore}
+? Che cosa sono, in realtà, le conversazioni con gli antichi? {Le sue letture serali | Sogni | Riunioni segrete}
+? Che cosa non ha capito chi racconta? {L'importanza di quel libretto | Che il padrone è povero | Chi sono i Medici}
+
+### Lingua
+#### Pur + gerund: although
+***Pur*** (from *pure*) turns a gerund into a concession:
+
+- ***Pur essendo** ricchissima, prende l'autobus.* = Although she's very rich…
+- ***Pur avendo studiato**, non ho saputo rispondere.* = Although I had studied…
+
+Same meaning as *sebbene / anche se*, but tighter, and only with **one subject**.
+---
+#### Three classic traps
+
+1. **Two subjects.** ✗ *~~Piovendo~~, siamo rimasti…* is fine only with weather and set phrases. In general: ***Quando** Marta arrivò, io…*, not *arrivando Marta*.
+2. **I saw him leaving.** *L'ho visto **uscire** / **che usciva**.*
+3. **After a noun.** *A letter explaining everything* = *una lettera **che spiega** tutto*, ✗ *spiegando*.
+
+#### Rather elegant
+***Volendo**,* = if one wants · ***tempo permettendo*** = weather permitting · ***strada facendo*** = along the way.
+
+> *Pur di* + infinitive is something else: *just to, anything to*: *Farebbe di tutto **pur di** vincere.*
+
+### Parole
+il pezzo grosso = big shot, bigwig [m; plural i pezzi grossi]
+l'ambasciatore = ambassador, envoy [m; l'ambasciatrice; ambasciator non porta pena: don't shoot the messenger]
+il taglialegna = woodcutter [m; invariable]
+la soglia = threshold, doorstep [f; varcare la soglia; la soglia di povertà]
+la noia = boredom; nuisance [f; annoiarsi; che noia!]
+illudersi = to kid oneself [v; illuso, deluded; un'illusione]
+spolverare = to dust [v; la polvere]
+
+### Esercizi
+? ___ stanchissima, è venuta alla festa. {Pur essendo | Per essere | Pur di essere} = Although she was exhausted, she came to the party.
+? Ho ricevuto una lettera ___ tutto. {che spiega | spiegando | spiegante} = I've received a letter explaining everything.
+? Ho sentito Carlo ___ sotto la doccia. {cantare | cantando | cantante} = I heard Carlo singing in the shower.
+? Tempo ___, domani andiamo al lago. {permettendo | permesso | permettere} = Weather permitting, tomorrow we're going to the lake.
+? Farebbe qualsiasi cosa ___ partire. {pur di | pur | per pur} = She'd do anything to be able to leave.
+> Con «pur»: Anche se conosceva la strada, si perse. → ___ la strada, si perse. → Pur conoscendo = Although he knew the way, he got lost.
+> Con «pur», al passato: Sebbene avesse vinto, piangeva. → ___ vinto, piangeva. → Pur avendo = Although he had won, he was crying.
+> Con un solo verbo: L'ho visto: attraversava la strada. → L'ho visto ___ la strada. → attraversare = I saw him crossing the road.
+! Pur essere povero, è molto generoso. → Pur essere > Pur essendo = Although he's poor, he's very generous.
+~ Strada facendo ci siamo raccontati tutta la vita. = Along the way we told each other our whole life stories.
+@ Ti stai illudendo. → Che cosa vuol dire? {Che spero una cosa impossibile | Che sono stanco | Che ho ragione} = You're kidding yourself.
+& pur sapendo = anche se so | volendo = se si vuole | strada facendo = durante il viaggio | tempo permettendo = se non piove
+
+### Costruisci
+Pur vivendo a Firenze, non è mai salito sulla cupola. | Pur vivendo a Firenze, non è mai salita sulla cupola. | Pur abitando a Firenze, non è mai salito sulla cupola. = Although he lives in Florence, he's never been up the dome.
+Pur avendo ragione, ha chiesto scusa. = Although she was right, she apologised.
+Li abbiamo sentiti gridare dall'altra parte della strada. | Li abbiamo sentiti gridare dall'altro lato della strada. = We heard them shouting from across the street.
+Farebbe di tutto pur di non annoiarsi. | Farebbe qualsiasi cosa pur di non annoiarsi. = He'd do anything not to get bored.
+È rimasta sulla soglia, senza osare entrare. = She stayed on the threshold, without daring to come in.
+Non illuderti: quel posto è già di un altro. | Non ti illudere: quel posto è già di un altro. = Don't kid yourself: that job already belongs to someone else.
+
+## 124 | Un gigante in un blocco sbagliato | -ing in italiano: otto traduzioni
+img: palazzovecchio
+goal: Stop reaching for the gerund: pick the right Italian for every English -ing.
+breve: ***Swimming** is fun* → *nuotare* · *without **saying*** → *senza dire* · *the man **waiting*** → *che aspetta*.
+breve: ***Sitting, standing, lying*** → *seduto, in piedi, sdraiato* · ***surprising*** → *sorprendente*.
+breve: ***I'm leaving** on Monday* → *parto* · ***by reading*** → *leggendo* · *the **beginning*** → *l'inizio*.
+vedi: gym:g11, ref:r011
+parla: Scrivi (a voce) il curriculum di un oggetto che ami: la tua bici, una sedia, una pentola.
+
+### Storia
+Curriculum vitae. = Curriculum vitae.
+Nome: David, detto il Gigante. = Name: David, known as the Giant.
+Altezza: cinque metri e diciassette, basamento compreso. = Height: five metres seventeen, base included.
+Luogo di nascita: una *cava* di Carrara. = Place of birth: a quarry in Carrara.
+
+Esperienze di lavoro. = Work experience.
+Dal 1464 al 1501: *disoccupato*. = From 1464 to 1501: unemployed.
+Uno scultore cominciò a lavorarmi e se ne andò senza finire. = A sculptor began working on me and left without finishing.
+Rimasi sdraiato in un cortile quasi quarant'anni, a prendere la pioggia. = I stayed lying in a courtyard for almost forty years, getting rained on.
+Troppo stretto, dicevano, troppo fragile. = Too narrow, they said, too fragile.
+Dal 1501 al 1504: *apprendista* presso Michelangelo, ventisei anni, un ragazzo che lavorava dietro uno *steccato* per non farsi vedere. = From 1501 to 1504: apprentice with Michelangelo, aged twenty-six, a young man who worked behind a fence so as not to be seen.
+Maggio 1504: *trasloco*. = May 1504: move.
+Quattro giorni in una *gabbia*, in piedi; una notte qualcuno mi prese a sassate. = Four days in a cage, standing; one night somebody threw stones at me.
+Dal 1504 al 1873: guardiano di Palazzo Vecchio. = From 1504 to 1873: guard at Palazzo Vecchio.
+Nel 1527, durante una rivolta, qualcosa che volava da una finestra mi ruppe un braccio. = In 1527, during a riot, something flying out of a window broke my arm.
+Raccolsero i pezzi due ragazzini: uno era Vasari. = Two young boys gathered up the pieces: one of them was Vasari.
+Dal 1873: impiegato in un museo. = Since 1873: employed in a museum.
+
+*Punti deboli|il punto debole*: le *caviglie|la caviglia*. = Weak points: my ankles.
+Punti forti: saper aspettare. = Strong points: knowing how to wait.
+
+Nota: tutti mi chiedono dove sia Golia. = Note: everyone asks me where Goliath is.
+Lo sto guardando. = I'm looking at him.
+? Che cosa significa «disoccupato» in questo curriculum? {Il blocco era stato abbandonato | David non aveva studiato | Il museo era chiuso}
+? Chi salvò i pezzi del braccio? {Due ragazzi, fra cui Vasari | Michelangelo | I guardiani del museo}
+? Perché Golia non si vede? {La statua mostra il momento prima della lotta | È caduto dalla base | È in un altro museo}
+
+### Lingua
+#### Eight ways to say -ing
+
+| English | Italian | How |
+|---|---|---|
+| *I'm **reading*** | *sto **leggendo*** | stare + gerund |
+| ***Swimming** is fun* | ***nuotare** diverte* | infinitive |
+| *without **speaking*** | *senza **parlare*** | prep. + infinitive |
+| *by **working*** | ***lavorando*** | gerund |
+| *a man **waiting*** | *un uomo **che aspetta*** | che + verb |
+| ***sitting**, **standing*** | ***seduto**, **in piedi*** | participle |
+| *a **surprising** end* | *un finale **sorprendente*** | adjective |
+| *the **meaning*** | *il **significato*** | noun |
+---
+#### Three verbs to watch
+
+- *I started / kept / stopped working* = *ho cominciato **a**, ho continuato **a**, ho smesso **di** lavorare*
+- *I spent the day cooking* = *ho passato la giornata **a cucinare***
+- *I'm looking forward to seeing you* = *non vedo l'ora **di vederti***
+
+> When in doubt ask: is it an **action in progress**, a **thing** (noun), or a **description**? Only the first, plus *by / while*, takes the gerund.
+
+### Parole
+la cava = quarry [f]
+disoccupato = unemployed [agg; la disoccupazione]
+l'apprendista = apprentice [mf; un'apprendista; l'apprendistato]
+lo steccato = fence (of boards) [m]
+il trasloco = (house) move, removal [m; traslocare; fare trasloco]
+la gabbia = cage [f; ingabbiare; un leone in gabbia]
+la caviglia = ankle [f; slogarsi una caviglia, to sprain an ankle]
+il punto debole = weak point, weak spot [m; anche il tallone d'Achille]
+
+### Esercizi
+? Odio ___ sotto la pioggia. {aspettare | aspettando | l'aspettando} = I hate waiting in the rain.
+? La ragazza ___ accanto a me si è addormentata. {seduta | sedendo | sedente} = The girl sitting next to me fell asleep.
+? Ho passato la domenica ___ mobili. {a montare | montando di | montare} = I spent Sunday assembling furniture.
+? Quell'uomo ___ alla fermata è mio zio. {che aspetta | aspettando | aspettare} = That man waiting at the stop is my uncle.
+? Ho smesso ___ cinque anni fa. {di fumare | fumando | a fumare} = I stopped smoking five years ago.
+? È stata una serata ___. {divertente | divertendo | divertita} = It was an amusing evening.
+> Completa: Non vedo l'ora ___ (vedere + ti)! → di vederti = I'm looking forward to seeing you!
+> Completa: Continuava a ___ (ridere) senza motivo. → ridere = She kept on laughing for no reason.
+! Il bambino dormendo in macchina è mio nipote. → dormendo > che dorme = The child sleeping in the car is my nephew.
+~ Mi sono slogata una caviglia scendendo le scale. = I sprained my ankle going down the stairs.
+@ Sto facendo trasloco. → Che cosa sta facendo? {Sta cambiando casa | Sta pulendo casa | Sta partendo in vacanza} = I'm moving house.
+& in gabbia = un leone | in una cava = il marmo | dietro lo steccato = il cantiere | senza lavoro = il disoccupato
+
+### Costruisci
+Ha passato tutta l'estate a leggere. | Ha passato l'intera estate a leggere. = She spent the whole summer reading.
+La donna seduta in prima fila è l'ambasciatrice. = The woman sitting in the front row is the ambassador.
+Imparare a sciare a sessant'anni è stato divertente. = Learning to ski at sixty was fun.
+Continuavano a parlare senza guardarci. = They kept on talking without looking at us.
+C'è qualcuno che ti aspetta sotto casa. | C'è qualcuno sotto casa che ti aspetta. = There's someone waiting for you outside your building.
+Il suo punto debole è il cioccolato. = Chocolate is her weak point.
+
+## 125 | Caterina de' Medici e la forchetta | Commovente, riguardante, sorridente: il participio presente
+img: pontevecchio
+goal: Recognise and use the -ante / -ente family: sorridente, il cantante, una lettera contenente…
+breve: Adjectives: *sorrid**ente**, divert**ente**, affascin**ante**, boll**ente*** · Nouns: *il cant**ante**, l'insegn**ante**, il pass**ante***.
+breve: As a verb, only in formal Italian: *documenti **riguardanti** la casa* = *che riguardano la casa*.
+breve: Careful: *a **singing** girl* = *una ragazza **che canta*** (✗ *cantante* = a professional singer).
+vedi: gym:g13, ref:r013, cultura:c07
+parla: Quale «bufala» sull'Italia o sul tuo paese ti fa più ridere? Smontala.
+
+### Storia
+La *bufala* della settimana: «La forchetta? L'ha portata in Francia Caterina de' Medici». = This week's fake news: "The fork? It was Catherine de' Medici who brought it to France."
+
+È una storia affascinante. = It's a fascinating story.
+Nel 1533 una ragazza di quattordici anni arriva a Marsiglia per sposare il figlio del re. = In 1533 a fourteen-year-old girl arrives in Marseille to marry the king's son.
+Con lei, a sentire certi libri, viaggiano cuochi, gelato, *carciofi*, *tacchi* alti e forchette. = With her, if we're to believe certain books, travel cooks, ice cream, artichokes, high heels and forks.
+I francesi mangiano con le mani; lei, sorridente, insegna. = The French eat with their hands; she, smiling, teaches them.
+*Commovente*. = Touching.
+Peccato che non esista un documento *riguardante* quei cuochi, e che un re di Francia avesse già le sue forchette, d'oro, nel 1380. = It's a pity that there isn't a document concerning those cooks, and that a king of France already had his own forks, gold ones, in 1380.
+
+Torniamo più indietro. = Let's go further back.
+Venezia, poco dopo l'anno Mille: una principessa *proveniente da* Bisanzio si porta il cibo alla bocca con due punte d'oro. = Venice, shortly after the year 1000: a princess from Byzantium lifts her food to her mouth with two gold prongs.
+Scandalo! = Scandal!
+Quando muore, un santo ci vede la *punizione* di Dio. = When she dies, a saint sees in it the punishment of God.
+Per secoli la forchetta puzza di diavolo. = For centuries the fork stinks of the devil.
+Poi arriva la pasta: bollente, scivolosa, impossibile con le dita. = Then along comes pasta: boiling hot, slippery, impossible with your fingers.
+E gli italiani, gente pratica, fanno pace con il diavolo. = And the Italians, practical people, make peace with the devil.
+
+E Caterina? = And Catherine?
+Governò un paese in guerra, mise al mondo dieci figli e ne seppellì otto. = She governed a country at war, brought ten children into the world and buried eight of them.
+Forse era più comodo ricordarla per il gelato. = Perhaps it was more convenient to remember her for the ice cream.
+? Perché la storia di Caterina e della forchetta è una bufala? {In Francia le forchette c'erano già | Caterina mangiava con le mani | Caterina non andò in Francia}
+? Che cosa convinse gli italiani a usare la forchetta? {La pasta | Un santo | Una principessa}
+? Che cosa critica la battuta finale? {Che di Caterina si ricordino solo le cose leggere | Che il gelato non sia italiano | Che avesse troppi figli}
+
+### Lingua
+#### -ante, -ente
+From the verb: *-are → **-ante***, *-ere / -ire → **-ente***.
+
+| Adjectives | Nouns (people) |
+|---|---|
+| *sorridente* smiling | *il / la cantante* singer |
+| *divertente* amusing | *l'insegnante* teacher |
+| *commovente* moving | *il / la passante* passer-by |
+| *bollente* boiling | *l'abitante* inhabitant |
+| *convincente* convincing | *il / la dirigente* manager |
+
+Plural in ***-i*** for everybody: *sorrident**i**, le cantant**i***.
+---
+#### As a verb: formal Italian
+In offices, notices and essays it replaces **che + verb**:
+
+- *una busta **contenente** documenti* = che contiene
+- *il treno **proveniente** da Lucca* = che proviene
+- *le norme **riguardanti** la sicurezza* = che riguardano
+- *persone **aventi** diritto* = che hanno diritto
+
+#### Hidden ones
+***Durante** (durare), **nonostante** (ostare), **mediante**, **il presente**, **l'assistente**, **la corrente***: old participles in disguise.
+
+> For ordinary *-ing* descriptions use **che**: *un bambino **che piange*** (or *in lacrime*), ✗ *un bambino piangente*.
+
+### Parole
+la bufala = hoax, fake story; (water) buffalo cow [f; la mozzarella di bufala]
+il tacco = heel (of a shoe) [m; i tacchi alti; il tallone is the foot's]
+il carciofo = artichoke [m]
+commovente = moving, touching [agg; commuoversi, to be moved]
+riguardante = concerning, regarding [agg; formal; riguardare]
+proveniente da = coming from [espr; il treno proveniente da Milano; la provenienza]
+la punizione = punishment; free kick [f; punire]
+
+### Esercizi
+? Che storia ___! Ho pianto tutto il tempo. {commovente | commovendo | commossa} = What a moving story! I cried the whole time.
+? Il treno ___ da Lucca è in arrivo al binario due. {proveniente | provenendo | provenuto} = The train from Lucca is arriving at platform two.
+? Una signora ___ ci ha indicato la strada. {sorridente | sorridendo | sorrisa} = A smiling lady showed us the way.
+? Attento, l'acqua è ___! {bollente | bollendo | bollito} = Careful, the water's boiling hot!
+? Un ___ ha chiamato l'ambulanza. {passante | passeggero | passando} = A passer-by called the ambulance.
+> Trasforma: Una lettera che contiene buone notizie. → Una lettera ___ buone notizie. → contenente = A letter containing good news.
+> Trasforma: I documenti che riguardano l'affitto. → I documenti ___ l'affitto. → riguardanti = The documents regarding the rent.
+> Chi canta di mestiere? → il ___ → cantante = Who sings for a living? The singer.
+! Ho visto una bambina piangente sotto la pioggia. → piangente > che piangeva / in lacrime = I saw a little girl crying in the rain.
+~ Quella notizia è una bufala bella e buona. = That piece of news is a downright hoax.
+@ La sua spiegazione non è affatto convincente. → Che cosa pensa? {Che non ci crede | Che è perfetta | Che è troppo lunga} = Her explanation isn't at all convincing.
+& il cantante = canta | l'insegnante = insegna | l'abitante = abita | il passante = passa per strada
+
+### Costruisci
+Il finale è commovente ma poco convincente. | Il finale è commovente, ma poco convincente. = The ending is moving but not very convincing.
+Gli abitanti del paese ci hanno accolti sorridenti. | Gli abitanti del paese ci hanno accolto sorridenti. | Gli abitanti del paese ci hanno accolte sorridenti. = The villagers welcomed us with smiles.
+Ho ricevuto un pacco contenente dieci carciofi. | Ho ricevuto un pacco che conteneva dieci carciofi. = I received a parcel containing ten artichokes.
+Con questi tacchi non arrivo nemmeno all'angolo. | Con questi tacchi non arrivo neanche all'angolo. = In these heels I won't even make it to the corner.
+Non credere a tutto quello che leggi: è una bufala. = Don't believe everything you read: it's a hoax.
+Il volo proveniente da Londra è in ritardo. = The flight from London is delayed.
+
+## 126 | Ripasso della settimana 18
+img: duomofi
+
+### Romanzo | 18 | Le note fischiate | Firenze
+«Cominciamo dalla uno» disse Andrea, infilandosi un paio di guanti bianchi. = "Let's start with number one," said Andrea, pulling on a pair of white gloves.
+Passammo tre giorni così: lui a girare i nastri, io ad ascoltare con gli occhi chiusi. = We spent three days like that: he turning the tapes, I listening with my eyes closed.
+A Torino un fiume, a Courmayeur la neve, a Genova le catene del porto, a Milano le campane che si rincorrono. = In Turin a river, in Courmayeur the snow, in Genoa the chains of the harbour, in Milan the bells chasing one another.
+E ogni volta, all'inizio, quella frase. = And each time, at the beginning, that phrase.
+
+La terza sera stavo per addormentarmi sulla sedia, quando Andrea alzò una mano. = On the third evening I was about to fall asleep on my chair when Andrea raised a hand.
+«Aspetti. Riascolti la fine.» = "Wait. Listen to the end again."
+Qualcuno fischiava: cinque note, poi niente. = Somebody was whistling: five notes, then nothing.
+Prese la bobina numero due: altre quattro note, diverse. = He took reel number two: four more notes, different ones.
+La tre, lo stesso. = Number three, the same.
+Ogni nastro finiva così, lasciando la melodia a metà. = Every tape ended like that, leaving the tune half-finished.
+«Sembrano pezzi di qualcosa» disse lui. = "They sound like pieces of something," he said.
+Mi pareva di conoscerli, come si conosce un profumo pur non ricordandone il nome. = I had the feeling I knew them, the way you know a perfume even though you can't remember its name.
+
+La bobina numero nove abitava a due passi da lì. = Reel number nine lived a stone's throw away.
+Il signor Oreste, ottantasei anni, muratore figlio di muratore, ci aprì in canottiera, recitando: «Nel mezzo del cammin di nostra vita…». = Mr Oreste, eighty-six, bricklayer and son of a bricklayer, opened the door in his vest, reciting: "Midway upon the journey of our life…"
+Andò avanti dieci minuti senza sbagliare un verso. = He went on for ten minutes without getting a single line wrong.
+«Il mio babbo lo diceva sull'impalcatura, mettendo i mattoni. E quel ragazzo coi baffi, sentendolo, si mise a piangere come un vitello.» = "My dad used to say it up on the scaffolding, laying bricks. And that lad with the moustache, hearing him, started crying like a calf."
+Tirò fuori la bobina dalla cassetta degli attrezzi. = He pulled the reel out of his toolbox.
+«Andando via disse una cosa strana: "Chi verrà a prenderla saprà come va a finire".» = "On his way out he said a strange thing: 'Whoever comes to fetch it will know how it ends.'"
+
+Andrea mi guardò. = Andrea looked at me.
+Io non lo sapevo. = I didn't know.
+Non ancora. = Not yet.
+? Che cosa scoprono Emma e Andrea? {Ogni nastro finisce con poche note fischiate | Le bobine sono vuote | Un nastro è falso}
+? Che cosa prova Emma ascoltando le note? {Le sembra di conoscerle | Si annoia | Ha paura}
+? Che cosa faceva il padre di Oreste lavorando? {Recitava Dante | Fischiava | Piangeva}
+? Che cosa disse Tommaso andando via? {Che chi avesse preso la bobina avrebbe conosciuto il finale | Che sarebbe tornato presto | Che la bobina andava distrutta}
+
+### Costruisci
+Ascoltando meglio, si sente qualcuno che fischia. | Ascoltando meglio si sente qualcuno che fischia. | Ascoltando meglio si sente qualcuno fischiare. = If you listen more carefully, you can hear someone whistling.
+Pur conoscendo la melodia, non ricordavo il titolo. | Pur conoscendo la melodia, non ne ricordavo il titolo. = Although I knew the tune, I couldn't remember the title.
+Stavamo per andarcene quando ci richiamò. | Stavamo per andarcene quando ci ha richiamati. | Stavamo per andarcene quando ci ha richiamato. = We were about to leave when he called us back.
+Avendo finito il lavoro, ci sedemmo a mangiare. | Avendo finito il lavoro ci siamo seduti a mangiare. | Avendo finito il lavoro, ci siamo seduti a mangiare. = Having finished our work, we sat down to eat.
+Il vecchio che recitava Dante era un muratore. = The old man reciting Dante was a bricklayer.
+Ho passato la notte a pensare a quelle note. = I spent the night thinking about those notes.
+
+### Tocca a te | Una giornata tutta al gerundio (o quasi)
+it: Racconta una tua giornata qualunque facendola correre: gerundi, azioni che stanno per cominciare, cose fatte «pur» non volendole fare. Poi rileggi: ogni gerundio ha il suo soggetto?
+en: Tell the story of an ordinary day of yours at a run: gerunds, actions about to begin, things done even though you didn't want to. Then reread it: does every gerund have the right subject?
+- At least four simple gerunds with four different jobs (how, when, why, if)
+- One past gerund (avendo dormito poco…) and one pur + gerund
+- One stare per + infinitive
+- Two English -ing ideas that are NOT gerunds in Italian
+modello: Avendo spento la sveglia dormendo, mi alzo alle otto e un quarto invece che alle sette. Correndo si arriva dappertutto, dice mia madre; correndo, io arrivo dappertutto spettinata. Faccio la doccia cantando e mi lavo i denti cercando le chiavi. Pur essendo in ritardo, mi fermo al bar: senza caffè non rispondo di me. In autobus una signora seduta davanti a me legge un giallo; io, allungando il collo, ne leggo una pagina intera, e sto per scoprire l'assassino quando lei scende. In ufficio passo la mattina a rispondere a messaggi di persone che chiedono se ho letto i loro messaggi. Tornando a casa compro i carciofi, non sapendo cucinarli. Li cucino lo stesso, telefonando a mia zia, che guida l'operazione da lontano come un ammiraglio. Mangiando troppo tardi si dorme male, lo so. Ma quel giallo, domani, me lo compro.
