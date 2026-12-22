@@ -2,15 +2,13 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–51 (moduli 1–12 e tre settimane del 13, giorni 1–357) | scritte, controllate, provate |
-| 52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–52 (13 moduli, giorni 1–365) | scritte, controllate, provate: **il corso è completo** |
 
-Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
-(modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
-non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
-tabella.
+Per cambiare qualcosa: si modifica `corso/sNN.txt` (come si scrive: `FORMATO.md`), si lancia
+`python3 tools/build_corso.py --solo NN` finché non ci sono avvisi, si prova nel browser, si fa commit di
+sorgenti e `corso.json`.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 51)
+## Fili del romanzo (finito con l'episodio 52)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -84,6 +82,12 @@ tabella.
 - **Ep. 51 (Torino, 23–25 dicembre)**: alla vecchia stazione della monorotaia (oggi casa per le famiglie dei bambini malati) T. andava ogni giorno alle quattro («Una volta sono arrivato tardi»); sulla panchina
   solo il suo thermos. La notte di Natale il telefono di Filomena **non squilla**. Andrea richiama gli ospedali chiedendo «avete qualcuno che fischia?»: **letto dodici**, trovato il 23 a una fermata
   dell'autobus, senza documenti; non dice una parola, fischia sempre le stesse note «poi si ferma e ci guarda, come se toccasse a noi». David si è già messo le scarpe (→ ep. 52).
+- **Ep. 52 (il finale)**: 31 dicembre 2026, ore quattro, la panchina di Italia '61. Tommaso, Emma, David, Andrea; Adele, rimasta in disparte, la fa sedere
+  T. Emma gli consegna la lettera: la mette in tasca **senza aprirla** (nessuno sa che cosa c'è scritto) e dà a Emma la ventesima cartolina, la A che
+  mancava. Il messaggio di Nora: «Giovedì non prendere impegni: ti porto a Torino… una canzone che non ho mai saputo finire… Magari la fine la trovi tu.»
+  T. riprende la melodia dal punto in cui lei si ferma (otto note) e dice una sola parola: «Nora». La bobina diciannove non è più vuota; la sera, ad
+  Agnone, il telefono squilla e il fischio arriva fino in fondo. Ultima riga rivolta a chi legge: sulla cartolina c'è scritto «te», «Allora è tua».
+- Il giorno 358 racconta il 1961 dalla parte di Nora (il taccuino della hostess); il giorno 365 è la voce della «pagina bianca».
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
@@ -102,4 +106,5 @@ Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta P
 261 Cerignola/Di Vittorio, 263 il porto di Bari, 264 la grotta di Monte Sant'Angelo, 265 Taranto, 266 Bari,
 268 Aliano (calanchi), 269 il Vulture, 270 Venosa, 271 Craco, 272 Tricarico,
 274 Sibari, 275 Riace, 276 Stilo, 277 lo Stretto / Reggio, 278 Locri, 280 Scilla,
-281 Siracusa, 285 la corte di Federico II (Palermo), 288 Aci Trezza, 289 Pirandello, 290 il Gattopardo, 291 Sciascia, 293 i pupi, 298 Favignana, 299 le zolfare, 301 il Cretto di Gibellina, 302 Bronte, 303 e 308 Palermo, 304 Cinisi, 305 Alcamo, 310 Cabras (i giganti), 311 Oristano, 312 Nuoro, 313 Gramsci, 314 Orgosolo, 316 Alghero, 317 Carloforte, 321 Buggerru.
+281 Siracusa, 285 la corte di Federico II (Palermo), 288 Aci Trezza, 289 Pirandello, 290 il Gattopardo, 291 Sciascia, 293 i pupi, 298 Favignana, 299 le zolfare, 301 il Cretto di Gibellina, 302 Bronte, 303 e 308 Palermo, 304 Cinisi, 305 Alcamo, 310 Cabras (i giganti), 311 Oristano, 312 Nuoro, 313 Gramsci, 314 Orgosolo, 316 Alghero, 317 Carloforte, 321 Buggerru,
+357 e 358 la monorotaia di Italia '61, 359 l'autogrill a ponte di Fiorenzuola, 360 Sanremo, 364 il Po o il parco di Italia '61 a Torino.

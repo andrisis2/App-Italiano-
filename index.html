@@ -8222,7 +8222,7 @@ function fineDiPasso(g, passo, stage, ok, tot, info){
   }
   const titolo = info.titolo || (pct === null ? 'Fatto!' : pct>=90 ? 'Eccellente!' : pct>=70 ? 'Ottimo lavoro!' : pct>=50 ? 'Bene, continua così!' : 'Non mollare!');
   let testo = info.testo || (pct !== null ? `${ok} right answers out of ${tot}.` : '');
-  if(completato) testo += `${testo ? '<br>' : ''}<b>Day ${g} complete!</b> See you tomorrow, or go on right away if you feel like it.`;
+  if(completato) testo += `${testo ? '<br>' : ''}<b>Day ${g} complete!</b> ${g === N_GIORNI ? 'That was the last one: the year is over, your Italian isn\'t. Complimenti davvero!' : 'See you tomorrow, or go on right away if you feel like it.'}`;
   stage.innerHTML = `<div class="done">${top}<h2>${titolo}</h2><p class="muted" style="margin:0">${testo}</p></div>`;
   haptic(true);
   if((pct!==null && pct>=80) || completato) confetti(stage.querySelector('.done'));
@@ -9264,7 +9264,7 @@ function runCorso(apri){
             const i = s.g[d.g] || {}, stt = i.f ? 'ok' : i.n ? 'noto' : d.g === g ? 'cur' : (i.p||[]).length ? 'via' : '';
             const r = $(`<button class="gd-row ${stt}" type="button"><span class="gr-dot">${i.f ? ic('check') : i.n ? '⭐' : d.g}</span><span class="gr-t"><b></b><small></small></span>${d.g === g ? '<span class="pill red">today</span>' : ''}</button>`);
             r.querySelector('b').textContent = d.tipo === 'lezione' ? d.titolo : d.tipo === 'esame' ? 'L\'esame finale' : d.ep ? `📮 ${d.ep.titolo}` : d.titolo;
-            r.querySelector('small').textContent = d.tipo === 'lezione' ? d.lingua || '' : d.tipo === 'test' ? 'Novel, quiz, your turn, module test' : d.tipo === 'esame' ? '' : 'Novel, quiz, your turn';
+            r.querySelector('small').textContent = d.tipo === 'lezione' ? d.lingua || '' : d.tipo === 'test' ? 'Novel, quiz, your turn, module test' : d.tipo === 'esame' ? 'Forty questions, the diploma and a blank page' : 'Novel, quiz, your turn';
             r.onclick = ()=>navigateTo(()=>runGiorno(d.g));
             body.appendChild(r);
           });
@@ -9437,7 +9437,14 @@ function makeCorsoHero(){
   } else {
     const d = giornoC(g), info = infoG(g) || {}, core = passiCore(d), fatti = passiFattiG(g), nf = core.filter(p=>fatti.has(p)).length;
     kick = `Day ${g} of ${N_GIORNI} · ${settInfo(settimanaDi(g)).titolo || 'Module ' + moduloDi(g)}`; img = d ? d.img : modInfo(moduloDi(g)).ill;
-    if((info.f || info.n) === todayStr()){
+    if(g === N_GIORNI && (info.f || info.n) && (info.f || info.n) !== todayStr()){
+      // the year is over: from here on the card keeps the language alive
+      const n = nDovutiCorso(), riga = n ? `${n > 20 ? 'More than 20 things' : plur(n, 'thing', 'things')} about to slip away: ten minutes are enough.` : 'Build a few sentences, or reread an episode of the novel.';
+      kick = `Un anno in Italia · ${nGiorniFatti()} of ${N_GIORNI} days`; title = 'Adesso tocca a te';
+      sub = `The year is over, your Italian isn't. ${riga}`;
+      cta = `${ic('play')} ${n ? 'Review' : 'Build it'}`; frac = 1; lab = ic('award');
+      apri = ()=>{ start('corso'); navigateTo(n ? ()=>runRipassoCorso(null) : ()=>runCostruisci()); };
+    } else if((info.f || info.n) === todayStr()){
       const nx = g < N_GIORNI ? giornoC(g+1) : null;
       title = 'Fatto per oggi!';
       sub = nx ? `Tomorrow: «${nx.ep ? nx.ep.titolo : nx.titolo}». You can also go on right away.` : g >= N_GIORNI ? 'You have finished the course. Complimenti!' : 'Tomorrow\'s day is still being written.';
@@ -9445,7 +9452,7 @@ function makeCorsoHero(){
       apri = ()=>{ start('corso'); if(nx) navigateTo(()=>runGiorno(g+1)); };
     } else {
       title = !d ? `Day ${g}` : d.ep ? d.ep.titolo : d.titolo;
-      sub = !d ? 'Still being written: it will arrive with an update.' : nf ? `${core.length-nf === 1 ? 'One step' : core.length-nf + ' steps'} to go out of ${core.length}.` : d.tipo === 'lezione' ? d.lingua || '' : 'An episode of the novel, the quiz and your turn to write.';
+      sub = !d ? 'Still being written: it will arrive with an update.' : nf ? `${core.length-nf === 1 ? 'One step' : core.length-nf + ' steps'} to go out of ${core.length}.` : d.tipo === 'lezione' ? d.lingua || '' : d.tipo === 'esame' ? 'The final exam, your diploma and a blank page: yours.' : 'An episode of the novel, the quiz and your turn to write.';
       cta = `${ic('play')} ${nf ? 'Continue' : 'Start'}`; frac = core.length ? nf/core.length : 0; lab = `<b>${nf}</b><small>of ${core.length}</small>`;
       apri = ()=>{ start('corso'); navigateTo(()=>runGiorno(g)); };
     }
