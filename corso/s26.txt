@@ -1,0 +1,576 @@
+# Settimana 26 | Roma imperiale | Offices, newspapers, numbers and power | Lazio
+
+## 176 | Augusto e la città di marmo | Il burocratese (e come tradurlo)
+img: foro
+goal: Leggere un avviso ufficiale, capire che cosa vuole davvero e dirlo in dieci parole.
+breve: Il burocratese allunga: *pagare* → ***effettuare il pagamento*** · *andare* → ***recarsi presso***.
+breve: Nasconde le persone: ***si rende noto che***, ***si procederà a***, ***il sottoscritto***.
+breve: Per tradurre: cerca **chi** fa **che cosa**, poi butta via il resto.
+vedi: gym:g08, gym:g13, ref:r013, luogo:foro
+parla: Leggi ad alta voce un avviso (del condominio, della banca, del treno) e traducilo a un bambino di otto anni.
+
+### Storia
+Sono un mattone, e abito dietro il marmo. = I'm a brick, and I live behind the marble.
+Quando Augusto prese il potere, Roma era tutta così: mattoni, fango, panni stesi. = When Augustus took power, all of Rome was like this: bricks, mud, washing on the line.
+Poi sul mio muro attaccarono un *avviso*: = Then they put up a notice on my wall:
+«*Si rende noto|rendere noto* che, ai fini del *decoro* urbano, si procederà alla posa di un *rivestimento* in marmo, *previa|previo* chiusura delle botteghe.» = "Notice is hereby given that, for purposes of urban decorum, marble cladding will be laid, subject to the closure of the shops."
+«Cioè?» chiese il mattone accanto. = "Meaning?" asked the brick next to me.
+«Cioè ci coprono, e il fornaio resta chiuso.» = "Meaning they're covering us up, and the baker's stays shut."
+
+In un anno solo restaurarono ottantadue templi. = In a single year they restored eighty-two temples.
+Arrivarono altri avvisi, pieni di parole come *effettuare* e *inoltrare*: lucide, fredde, sottili due dita. Marmo anche quelle. = More notices came, full of words like effect and submit: shiny, cold, two fingers thin. Marble too.
+Io traducevo per il mio vicino: fare, mandare. = I translated for my neighbour: do, send.
+«Ho trovato una città di mattoni» diceva Augusto «e ve la lascio di marmo.» = "I found a city of bricks," Augustus used to say, "and I leave it to you in marble."
+Davanti, sì. Dietro, a reggere i tetti, c'eravamo sempre noi. = At the front, yes. At the back, holding up the roofs, it was still us.
+
+Poi l'impero cadde, e il marmo se lo portarono via: per le chiese, per i palazzi, per farne *calce*. = Then the empire fell, and they carried off the marble: for churches, for palaces, to turn it into lime.
+Oggi fotografano me. = Today it's me they photograph.
+Previa prenotazione. = Subject to booking.
+? Che cosa annuncia l'avviso? {Che copriranno i mattoni di marmo | Che demoliranno il muro | Che apriranno nuove botteghe}
+? A che cosa somigliano le parole degli avvisi? {Al marmo: belle davanti e sottili | Al fango | Ai tetti}
+? Che fine fece il marmo? {Fu usato per altri edifici | Fu venduto ai turisti | È ancora al suo posto}
+
+### Lingua
+#### Come nasce il burocratese
+1. Il verbo diventa un nome: *pagare* → ***effettuare il pagamento***.
+2. La persona sparisce: *chiudiamo* → ***si procederà alla chiusura***.
+3. La parola semplice ha paura: *andare* → ***recarsi***, *biglietto* → ***titolo di viaggio***.
+
+Italo Calvino la chiamava **antilingua**: la lingua di chi ha paura di dire «ho fatto».
+---
+#### Piccolo vocabolario per sopravvivere
+
+| Burocratese | Italiano |
+|---|---|
+| *obliterare il titolo di viaggio* | timbrare il biglietto |
+| *apporre la propria firma* | firmare |
+| *in data odierna* | oggi |
+| *previa prenotazione* | bisogna prenotare |
+| *il sottoscritto* | io |
+| *inoltrare domanda presso l'ufficio* | mandare la richiesta all'ufficio |
+| *si fa divieto di* | non si può |
+| *a mezzo posta* | per posta |
+---
+#### Il metodo del mattone
+*«Si comunica alla gentile clientela che, causa lavori, l'esercizio osserverà un periodo di chiusura.»*
+
+- **Chi?** Il negozio. **Che cosa fa?** Chiude. **Perché?** Ci sono i lavori.
+- **Traduzione**: *Siamo chiusi per lavori.* Quattro parole invece di quattordici.
+
+> Capirlo è necessario, scriverlo no. Se ti scappa un *effettuare*, chiediti: potevo scrivere *fare*?
+
+### Parole
+l'avviso = notice, announcement [m; avvisare]
+rendere noto = to make known, to announce [espr; si rende noto che…]
+il decoro = decorum, propriety [m]
+il rivestimento = cladding, covering [m; rivestire]
+previo = subject to, upon (prior) [agg; previa autorizzazione]
+effettuare = to carry out, to make [v; burocratese per «fare»]
+inoltrare = to forward, to submit [v; inoltrare un'email]
+la calce = lime (building) [f; il calcestruzzo]
+
+### Esercizi
+? «Obliterare il titolo di viaggio» vuol dire: {timbrare il biglietto | cancellare il viaggio | cambiare il titolo} = to stamp your ticket
+? «In data odierna» vuol dire: {oggi | ieri | un giorno qualsiasi} = today
+? L'ingresso è gratuito, ___ prenotazione. {previa | salvo che | per una} = Admission is free, subject to booking.
+? «Il ___» nelle domande ufficiali vuol dire «io». {sottoscritto | sottovoce | sottinteso} = "The undersigned" on official forms means "I".
+? Si ___ noto che l'ufficio resterà chiuso. {rende | fa | dà} = Notice is given that the office will be closed.
+> Traduci in italiano: effettuare un pagamento → ___ → pagare = to pay
+> Traduci in italiano: apporre la propria firma → ___ → firmare = to sign
+> Traduci in italiano: È fatto divieto di fumare. → Non si può ___. → fumare = Smoking is not allowed.
+! Si rende noto che i negozi resterà chiusi. → resterà > resteranno = Notice is given that the shops will remain closed.
+~ Il pagamento va effettuato entro la fine del mese. = Payment must be made by the end of the month.
+@ Causa lavori, l'ascensore è temporaneamente fuori servizio. → Che cosa conviene fare? {Prendere le scale | Prendere l'ascensore | Cambiare lavoro} = Owing to works, the lift is temporarily out of order.
+& recarsi = andare | inoltrare = mandare | effettuare = fare | a mezzo posta = per posta
+
+### Costruisci
+Si rende noto che l'ufficio resterà chiuso il 2 giugno. = Notice is hereby given that the office will be closed on 2 June. (official)
+Domani siamo chiusi per lavori. | Siamo chiusi per lavori domani. = We're closed tomorrow for building work.
+L'ingresso è gratuito, previa prenotazione. = Admission is free, subject to booking. (official)
+Non capisco questo avviso: me lo traduci? | Non capisco questo avviso, me lo traduci? = I don't understand this notice: will you translate it for me?
+Dietro il marmo ci sono ancora i mattoni. = Behind the marble there are still the bricks.
+Ti inoltro la sua email. | Ti inoltro la sua mail. = I'm forwarding you his email.
+
+## 177 | Il Colosseo: pane e spettacoli | In seguito a, nei confronti di, in merito a
+img: colosseo
+goal: Collegare i fatti come un giornale o un rapporto: in seguito a, in base a, nei confronti di.
+breve: ***in seguito a*** = dopo e a causa di · ***in merito a*** = a proposito di · ***in base a*** = secondo.
+breve: ***nei confronti di*** = verso (una persona) · ***nel corso di*** = durante · ***per conto di*** = al posto di.
+breve: L'ultima parola si fonde con l'articolo: *in base **al** contratto, nei confronti **degli** ospiti*.
+vedi: gym:g06, gym:g10, ref:r007, luogo:colosseo
+parla: Fai il rapporto della tua settimana come un comandante di nave: vento, mare, avvenimenti, decisioni.
+
+### Storia
+Diario di bordo. Roma, anno 80, giorno uno. = Logbook. Rome, year 80, day one.
+In seguito a un ordine dell'imperatore Tito, noi marinai di Miseno siamo saliti *in cima al|in cima a* Colosseo. = Following an order from the emperor Titus, we sailors from Misenum have climbed to the top of the Colosseum.
+Duecentoquaranta pali, *funi|la fune* dappertutto, una vela grande come un porto. = Two hundred and forty masts, ropes everywhere, a sail as big as a harbour.
+Vento: assente. Mare: assente. = Wind: none. Sea: none.
+Compito: fare ombra a cinquantamila persone, spostando la vela in base al sole. = Task: to give shade to fifty thousand people, shifting the sail according to the sun.
+
+Mattina. = Morning.
+L'ingresso è gratis, e nei confronti dell'imperatore non ho sentito una sola *lamentela*. = Entry is free, and I haven't heard a single complaint about the emperor.
+In merito agli animali: il programma ne prevede cinquemila in un giorno. Non guardo. = As for the animals: the programme has five thousand of them in one day. I don't look.
+Un marinaio guarda in alto: è la regola. = A sailor looks up: that's the rule.
+
+Pomeriggio. = Afternoon.
+Due *gladiatori*, Prisco e Vero, combattono da ore, *alla pari*. = Two gladiators, Priscus and Verus, have been fighting for hours, evenly matched.
+La folla vuole salvarli. L'imperatore risponde che si combatte finché uno non alza il dito. = The crowd wants them spared. The emperor replies that they fight until one of them raises a finger.
+Lo hanno alzato insieme. = They raised them together.
+Tito ha mandato la *palma* della vittoria a tutti e due, e la libertà. Non era mai successo. = Titus sent the palm of victory to both of them, and their freedom. It had never happened before.
+
+Sera. = Evening.
+Devo segnalare un errore: in quel momento la vela si è spostata, e il sole è caduto proprio su di loro. = I have to report an error: at that moment the sail shifted, and the sun fell right on them.
+Ho scritto: a causa del vento. = I wrote: because of the wind.
+? Che cosa fanno i marinai al Colosseo? {Muovono una grande vela per fare ombra | Combattono contro le navi | Portano gli animali}
+? Come finisce il combattimento? {Vincono tutti e due | Muoiono tutti e due | Vince Prisco}
+? Perché il sole è caduto sui gladiatori? {Il marinaio ha spostato la vela apposta | C'era molto vento | La vela era rotta}
+
+### Lingua
+#### Preposizioni che si sono messe insieme
+L'italiano dei giornali e dei rapporti ama le preposizioni lunghe. Hanno un significato preciso.
+
+| | | |
+|---|---|---|
+| ***in seguito a*** | dopo e per colpa di | *In seguito **all'**incidente, la strada è chiusa.* |
+| ***in base a*** | secondo | *Si paga in base **al** reddito.* |
+| ***in merito a, riguardo a*** | a proposito di | *In merito **alla** Sua richiesta…* |
+| ***nei confronti di*** | verso | *È ingiusto nei confronti **dei** più deboli.* |
+| ***nel corso di*** | durante | *Nel corso **della** serata…* |
+---
+#### Altre cinque da mettere in valigia
+- ***per conto di***: *Chiamo **per conto della** signora Riva.*
+- ***a scapito di***: *La velocità va **a scapito della** qualità.*
+- ***a prescindere da***: *Ti aiuto, **a prescindere da** tutto.*
+- ***in vista di***: *Studia **in vista dell'**esame.*
+- ***al di là di, in cima a, in mezzo a, accanto a***: lo spazio.
+---
+#### Non esagerare
+Ogni preposizione lunga ne nasconde una corta: *in seguito a* = **dopo**, *nel corso di* = **durante**, *nei confronti di* = **con, verso**. In una lettera ufficiale va bene la lunga; a tavola, la corta.
+
+> *In seguito* da solo è un avverbio: *Ne parleremo in seguito* = più tardi.
+
+### Parole
+in cima a = at the top of [espr; la cima]
+la fune = rope [f; la funivia, cable car]
+la lamentela = complaint, moan [f; lamentarsi]
+il gladiatore = gladiator [m]
+alla pari = as equals, evenly matched [espr; una ragazza alla pari, au pair]
+la palma = palm [f; vincere la palma d'oro]
+
+### Esercizi
+? In ___ a un guasto, il treno è fermo. {seguito | base | merito} = Following a breakdown, the train is at a standstill.
+? È stato ingiusto nei ___ di sua sorella. {confronti | rapporti | riguardi a} = He was unfair to his sister.
+? Il prezzo cambia in ___ alla stagione. {base | seguito | favore} = The price varies according to the season.
+? Buongiorno, chiamo per ___ dell'avvocato Neri. {conto | causa | caso} = Good morning, I'm calling on behalf of Mr Neri, the solicitor.
+? Lavora troppo, a ___ della salute. {scapito | favore | seguito} = He works too much, at the expense of his health.
+> Più breve: Nel corso della riunione ha dormito. → ___ la riunione ha dormito. → Durante = He slept during the meeting.
+> Più formale: Le scrivo a proposito della Sua domanda. → Le scrivo in ___ alla Sua domanda. → merito / riferimento / relazione = I am writing with regard to your application.
+> Completa: Si alzò all'alba, in vista ___ viaggio. → del = He got up at dawn, with the journey ahead.
+! In seguito il temporale la partita è stata sospesa. → il temporale > al temporale = Following the storm the match was suspended.
+~ In base al contratto, si paga alla fine del mese. = Under the contract, payment is at the end of the month.
+@ Ti voglio bene a prescindere da quello che hai fatto. → Che cosa vuol dire? {Che gli vuole bene comunque | Che è arrabbiato | Che vuole una spiegazione} = I love you no matter what you've done.
+& in seguito a = dopo | nel corso di = durante | nei confronti di = verso | in base a = secondo
+
+### Costruisci
+In seguito a un guasto, l'ascensore è fermo. = Following a fault, the lift is out of service.
+Ti pagheranno in base alle ore di lavoro. | Ti pagano in base alle ore di lavoro. = They'll pay you according to the hours worked.
+Non ho niente da dire nei confronti dei tuoi amici. | Non ho niente da dire contro i tuoi amici. = I've nothing to say against your friends.
+Dalla cima del Colosseo si vede tutta la città. | In cima al Colosseo si vede tutta la città. = From the top of the Colosseum you can see the whole city.
+Hanno combattuto alla pari per ore. | Hanno combattuto per ore alla pari. = They fought for hours as equals.
+In merito alla Sua lamentela, Le rispondo domani. | In merito alla Sua lamentela, Le risponderò domani. = With regard to your complaint, I'll reply to you tomorrow. (formal)
+
+## 178 | Nerone ha davvero bruciato Roma? | Avrebbe incendiato: il condizionale di cronaca
+img: foro
+goal: Dare una notizia senza garantirla: avrebbe detto, sarebbe scappato, starebbe tornando.
+breve: ***Avrebbe rubato*** = dicono che ha rubato, ma io non lo garantisco.
+breve: Fatto passato → **condizionale passato**; fatto di adesso → **condizionale presente**: *si trover**ebbe** a Parigi*.
+breve: Indica la fonte: ***secondo…, stando a…, a detta di…*** · ***il presunto** ladro*.
+vedi: ref:r002, gym:g09, ref:r006
+parla: Racconta un pettegolezzo su un personaggio famoso con mille precauzioni: «avrebbe», «stando a», «pare che».
+
+### Storia
+ROMA, 19 luglio 64, ore 3. = ROME, 19 July 64, 3 a.m.
+Un incendio sarebbe *divampato|divampare* nella notte *nei pressi del|nei pressi di* Circo Massimo. = A fire is reported to have broken out during the night near the Circus Maximus.
+Secondo le prime *fonti|la fonte*, le fiamme avrebbero già raggiunto il Palatino. = According to initial sources, the flames have already reached the Palatine.
+
+Ore 9. L'imperatore Nerone si troverebbe ad Anzio, al mare. Starebbe tornando. = 9 a.m. The emperor Nero is believed to be in Anzio, at the seaside. He is said to be on his way back.
+
+Terzo giorno. *Soccorsi* difficili. = Day three. Rescue work difficult.
+Alcuni uomini avrebbero impedito di spegnere il fuoco. Avrebbero detto di obbedire a un ordine. Di chi, non si sa. = Some men are alleged to have stopped people putting out the fire. They reportedly said they were obeying an order. Whose, nobody knows.
+
+Quinto giorno. Il palazzo *smentisce|smentire*: l'imperatore non ha mai preso in mano la *cetra* davanti alla città in fiamme. = Day five. The palace denies it: the emperor never picked up his lyre in front of the burning city.
+Avrebbe invece aperto i suoi giardini a chi ha perso la casa. = Instead he is said to have opened his gardens to those who have lost their homes.
+
+Sesto giorno. Incendio spento. Tre quartieri su quattordici non esistono più. = Day six. Fire out. Three districts out of fourteen no longer exist.
+Trovati i colpevoli: sarebbero i seguaci di una nuova *setta*, i cristiani. Prove: nessuna. = Culprits found: they are said to be the followers of a new sect, the Christians. Evidence: none.
+
+Ultima ora. = Breaking news.
+Sul terreno bruciato sorgerebbe una nuova casa dell'imperatore, con un lago in mezzo. = A new house for the emperor, with a lake in the middle, is reportedly to rise on the burnt land.
+Il progetto sarebbe già pronto. = The plans are said to be ready.
+Da quando, la nostra fonte non ha voluto dirlo. = Since when, our source declined to say.
+? Dov'era Nerone quando scoppiò l'incendio? {Ad Anzio, a quanto pare | Sul Palatino | In Grecia}
+? Che cosa insinua l'ultima notizia? {Che il progetto era pronto prima dell'incendio | Che la casa è già finita | Che il lago è pericoloso}
+? Chi fu accusato? {I cristiani | I pompieri | Gli schiavi}
+
+### Lingua
+#### «Dicono, ma io non c'ero»
+Nei giornali il condizionale vuol dire: *la notizia c'è, la garanzia no*.
+
+| | |
+|---|---|
+| *Il ladro **è scappato** in moto.* | lo so |
+| *Il ladro **sarebbe scappato** in moto.* | lo dicono |
+| *Il ladro **si trova** in Francia.* | lo so |
+| *Il ladro **si troverebbe** in Francia.* | lo dicono |
+| *I due **stanno** trattando.* → ***starebbero** trattando* | lo dicono |
+---
+#### Chi lo dice?
+- ***Secondo** la polizia… · **Stando ai** vicini… · **A detta del** portiere…*
+- ***Pare che*** + congiuntivo: *Pare che **abbiano** trovato le chiavi.*
+- ***Il presunto*** + nome: *il **presunto** ladro* = forse è un ladro, lo dirà il giudice.
+- ***Risulterebbe che…***: un condizionale sopra l'altro, massima prudenza.
+---
+#### Tre condizionali da non confondere
+
+| | |
+|---|---|
+| *Sarei partito, **se avessi potuto**.* | ipotesi |
+| *Ha detto che **sarebbe partito**.* | futuro nel passato |
+| *Il ministro **sarebbe partito** ieri.* | cronaca |
+
+> In inglese ci pensano *allegedly, reportedly, is said to*. In italiano basta cambiare il verbo.
+
+### Parole
+divampare = to flare up, to blaze [v; l'incendio, la polemica]
+nei pressi di = in the vicinity of [espr]
+la fonte = source; spring [f; la fonte di una notizia]
+i soccorsi = rescue services, rescue work [mp; il pronto soccorso, A&E]
+smentire = to deny, to refute [v; la smentita]
+la cetra = lyre, cithara [f; not a violin!]
+la setta = sect [f]
+
+### Esercizi
+? Secondo i giornali, l'attore ___ già ripartito. {sarebbe | sia | fosse} = According to the papers, the actor has already left again.
+? I due ___ rubato la macchina di un vigile. {avrebbero | sarebbero | abbiano} = The two allegedly stole a traffic warden's car.
+? Il quadro si ___ in Svizzera. {troverebbe | trovasse | trovi} = The painting is believed to be in Switzerland.
+? Hanno interrogato il ___ colpevole. {presunto | presuntuoso | previsto} = They questioned the alleged culprit.
+? ___ ai vicini, la casa era vuota da mesi. {Stando | Secondo | Dicendo} = According to the neighbours, the house had been empty for months.
+> Metti in dubbio: Il ladro è entrato dal tetto. → Il ladro ___ dal tetto. → sarebbe entrato = The thief is said to have got in through the roof.
+> Metti in dubbio: Hanno trovato un tesoro. → ___ un tesoro. → Avrebbero trovato = They have reportedly found a treasure.
+> Metti in dubbio: La casa vale due milioni. → La casa ___ due milioni. → varrebbe = The house is said to be worth two million.
+! Secondo la polizia, il ladro avrebbe scappato in moto. → avrebbe > sarebbe = According to the police, the thief escaped on a motorbike.
+~ Il ministro smentisce: non ha mai detto quella frase. = The minister denies it: he never said that sentence.
+@ L'uomo avrebbe confessato, ma il suo avvocato smentisce. → È sicuro che abbia confessato? {No | Sì, senza dubbio | Sì, l'ha detto l'avvocato} = The man has allegedly confessed, but his lawyer denies it.
+& è scappato = lo so | sarebbe scappato = lo dicono | smentisce = dice che non è vero | nessun commento = non vuole parlare
+
+### Costruisci
+Un incendio sarebbe scoppiato nella notte vicino alla stazione. | Un incendio sarebbe divampato nella notte vicino alla stazione. | Un incendio sarebbe divampato nella notte nei pressi della stazione. = A fire reportedly broke out during the night near the station.
+Il presunto ladro si troverebbe all'estero. = The alleged thief is believed to be abroad.
+Secondo una fonte sicura, avrebbero già firmato. | Secondo una fonte sicura avrebbero già firmato. = According to a reliable source, they've already signed.
+Il palazzo smentisce la notizia. = The palace denies the report.
+Nerone non avrebbe mai suonato la cetra davanti all'incendio. = Nero supposedly never played the lyre in front of the fire.
+Pare che abbiano trovato i colpevoli. | A quanto pare hanno trovato i colpevoli. = It seems they've found the culprits.
+
+## 179 | Il cielo del Pantheon | I titoli dei giornali
+img: pantheon
+goal: Leggere la prima pagina di un giornale italiano e ricostruire le frasi che mancano.
+breve: Spariscono articoli ed **essere**: *Rubato quadro del Seicento* = È stato rubato **un** quadro.
+breve: I due punti = «dice»: *Il custode: «Lasciatelo aperto»*. La virgola = «a proposito di».
+breve: Parole da titolo: ***è polemica, è giallo, è caos, stop a, maxi-, scatta, allarme***.
+vedi: gym:g08, luogo:pantheon
+parla: Racconta la tua giornata di ieri con cinque titoli di giornale. Poi spiegali.
+
+### Storia
+Era il mio primo giorno al giornale, e il *pezzo* era pronto: «Ieri, durante un temporale, nel Pantheon è entrata la pioggia dal grande buco della cupola». = It was my first day at the paper, and my piece was ready: "Yesterday, during a storm, rain came into the Pantheon through the great hole in the dome."
+«Titolo» disse il capo. «Trenta *caratteri|il carattere*.» = "Headline," said the boss. "Thirty characters."
+Scrissi: PIOVE NEL PANTHEON. = I wrote: RAIN IN THE PANTHEON.
+«E la notizia?» = "And where's the news?"
+PANTHEON, PIOGGIA DAL TETTO: È *POLEMICA|la polemica*. = PANTHEON, RAIN THROUGH ROOF: ROW ERUPTS.
+«Chi protesta?» = "Who's complaining?"
+«Nessuno.» = "Nobody."
+«Allora chiama il custode.» = "Then ring the caretaker."
+
+Il custode aveva una voce tranquilla. = The caretaker had a calm voice.
+Mi spiegò che il buco è largo quasi nove metri e che non ha mai avuto un *vetro*; che il pavimento è un po' curvo, e l'acqua se ne va da sola, per ventidue *fori|il foro*. = He explained that the hole is nearly nine metres wide and has never had glass in it; that the floor is slightly curved, and the water runs off by itself, through twenty-two holes.
+«E da quanto tempo ci piove dentro?» = "And how long has it been raining in there?"
+«Dai tempi di Adriano. Ma non entra solo la pioggia, signorina: entra il sole, entra la luna, e a *Pentecoste* petali di rosa.» = "Since Hadrian's day. But it's not only the rain that comes in, miss: the sun comes in, the moon comes in, and at Pentecost rose petals."
+
+PANTHEON, IL CUSTODE: «LASCIATELO APERTO». = PANTHEON, CARETAKER: "LEAVE IT OPEN".
+Il capo contò i caratteri. Poi guardò dalla finestra: aveva smesso di piovere. = The boss counted the characters. Then he looked out of the window: it had stopped raining.
+«Taglia tutto» disse. «Titolo: IL CIELO. *Punto e basta*.» = "Cut the lot," he said. "Headline: THE SKY. Full stop."
+? Perché al capo non piace il primo titolo? {Non contiene una notizia | È troppo lungo | È sbagliato}
+? Che cosa succede all'acqua nel Pantheon? {Esce dai fori del pavimento | Resta per giorni | Non entra mai}
+? Perché il capo cambia idea? {Il custode l'ha convinto con le sue parole | Ha finito lo spazio | Ha paura delle proteste}
+
+### Lingua
+#### Che cosa manca in un titolo
+Il titolo è una frase a dieta. Il lettore deve rimettere quello che è stato tolto.
+
+| Titolo | Frase intera |
+|---|---|
+| *Rubato quadro del Seicento* | **È stato** rubato **un** quadro del Seicento. |
+| *Crollo in via Roma, due feriti* | **C'è stato un** crollo in via Roma: **ci sono** due feriti. |
+| *Treni, domani sciopero* | Domani **ci sarà uno** sciopero **dei** treni. |
+| *Muore a 101 anni il sarto dei papi* | **È morto** a 101 anni… (presente = ieri) |
+---
+#### La punteggiatura parla
+- **Due punti + virgolette** = «ha detto»: *Il sindaco: «Non mi dimetto»*
+- **Virgola** = «a proposito di»: *Pantheon, piove sui turisti*
+- **Punto interrogativo** = non siamo sicuri: *Leonardo era vegetariano?*
+---
+#### Parole che vivono solo nei titoli
+- ***è giallo*** = è un mistero (i romanzi polizieschi avevano la copertina gialla)
+- ***è polemica · è caos · è allarme · è addio*** (per sempre)
+- ***stop a*** = si ferma · ***scatta*** = comincia · ***maxi-*** = enorme · ***stangata*** = brutta sorpresa per il portafoglio
+- ***si fa strada l'ipotesi*** · ***nel mirino*** = sotto accusa
+
+> Un titolo che finisce con il punto interrogativo, di solito, ha già una risposta: no.
+
+### Parole
+il pezzo = piece; newspaper article [m; un pezzo di pane; un bel pezzo]
+il carattere = character (letter); temperament [m]
+la polemica = controversy, row [f; fare polemica; polemico]
+il vetro = glass; window pane [m]
+il foro = hole; forum [m; un buco piccolo e preciso]
+la Pentecoste = Pentecost, Whit Sunday [f]
+punto e basta = full stop, end of story [espr]
+
+### Esercizi
+? *Rubata Ferrari del 1962* vuol dire: {È stata rubata una Ferrari | Una Ferrari ha rubato | Ruberanno una Ferrari} = Ferrari stolen
+? *Il sindaco: «Resto»*. Chi parla? {Il sindaco | Il giornalista | I cittadini} = The mayor: "I'm staying."
+? *Benzina, stangata in arrivo* vuol dire: {costerà di più | costerà di meno | è finita} = Petrol, nasty shock on the way
+? *Scomparso il gatto del ministro: è ___*. {giallo | rosa | verde} = Minister's cat missing: it's a mystery
+? *Stop ___ auto in centro* = da oggi non si entra in macchina. {alle | delle | per le} = Cars banned from the centre
+> Rimetti quello che manca: *Trovato tesoro in cantina* → ___ trovato un tesoro in cantina. → È stato / Hanno = A treasure has been found in a cellar.
+> Rimetti quello che manca: *Domani sciopero dei treni* → Domani ci ___ uno sciopero dei treni. → sarà / sarebbe = There will be a train strike tomorrow.
+> Fai il titolo: Un ponte è stato chiuso a Roma. → ___ ponte a Roma → Chiuso = Bridge closed in Rome
+! *Arrestato i ladri del Pantheon* → Arrestato > Arrestati = Pantheon thieves arrested
+~ Il custode non vuole polemiche, punto e basta. = The caretaker doesn't want any rows, end of story.
+@ Muore a novantanove anni la voce della radio. → Quando è morta? {Probabilmente ieri | Morirà domani | Fra novantanove anni} = Voice of radio dies at ninety-nine.
+& è giallo = è un mistero | è caos = c'è confusione | è addio = si lasciano | nel mirino = sotto accusa
+
+### Costruisci
+È stato rubato un quadro del Seicento. | Hanno rubato un quadro del Seicento. = A seventeenth-century painting has been stolen.
+Rubato quadro del Seicento, è giallo. = SEVENTEENTH-CENTURY PAINTING STOLEN: MYSTERY (headline)
+Il pezzo è pronto, manca solo il titolo. = The article's ready, only the headline is missing.
+Quando piove, l'acqua entra dal buco della cupola. = When it rains, the water comes in through the hole in the dome.
+Non ho voglia di fare polemica. | Non mi va di fare polemica. = I don't feel like arguing.
+Resto qui, punto e basta. | Io resto qui, punto e basta. = I'm staying here, end of story.
+
+## 180 | Un milione di abitanti | Crescere, calare, crollare: raccontare i numeri
+img: trevi
+goal: Raccontare una statistica senza addormentare nessuno: raddoppia, crolla, tocca quota mille.
+breve: Su: ***crescere, aumentare, raddoppiare, toccare quota***. Giù: ***calare, dimezzarsi, crollare***.
+breve: ***crescere del** 10% · passare **da** venti **a** trenta · un calo **del** 5%*.
+breve: La percentuale vuole l'articolo: ***il** 20%, **l'**8%*. · ***Uno su dieci***.
+vedi: gym:g06, luogo:trevi
+parla: Racconta la tua città con cinque numeri: che cosa cresce, che cosa cala, che cosa è crollato?
+
+### Storia
+*Registro* del *forno*, di padre in figlio. = The bakery ledger, from father to son.
+
+Anno 150. A Roma siamo più di un milione, e tutti mangiano pane. Le vendite crescono ogni anno. = Year 150. There are more than a million of us in Rome, and everybody eats bread. Sales grow every year.
+Anno 410. Sono passati i Goti: tre giorni. Vendite in *calo*. = Year 410. The Goths came through: three days. Sales falling.
+Anno 537. Hanno tagliato gli acquedotti, e i mulini si sono fermati: vendite *in caduta libera*. = Year 537. They've cut the aqueducts, and the mills have stopped: sales in free fall.
+Il generale Belisario ha messo i mulini sulle barche, in mezzo al Tevere. Piccola *ripresa*. = General Belisarius has put the mills on boats, in the middle of the Tiber. Small recovery.
+Anno 546. Dicono che siamo rimasti in cinquecento. Ho fatto cinquecento pagnotte. Ne sono avanzate. = Year 546. They say there are five hundred of us left. I made five hundred loaves. There were some left over.
+
+Anno 1450. Ventimila persone. Nel Foro pascolano le mucche: comprano il pane vecchio, sono le clienti più fedeli. = Year 1450. Twenty thousand people. Cows graze in the Forum: they buy the stale bread, they're my most loyal customers.
+Anno 1870. Arrivano i piemontesi e chiedono i grissini. In trent'anni la popolazione *raddoppia|raddoppiare*. = Year 1870. The Piedmontese arrive and ask for breadsticks. In thirty years the population doubles.
+Anno 1936. Di nuovo un milione. Ci abbiamo messo quindici secoli. = Year 1936. A million again. It took us fifteen centuries.
+
+Oggi. Due milioni e settecentomila abitanti. = Today. Two million seven hundred thousand inhabitants.
+Le vendite *si sono dimezzate|dimezzarsi*. = Sales have halved.
+Uno su tre è a dieta, e gli altri due chiedono il pane senza glutine. = One in three is on a diet, and the other two ask for gluten-free bread.
+? Che cosa racconta il registro? {La popolazione di Roma, contata in pane | Le ricette di famiglia | I prezzi della farina}
+? Quando i romani tornarono a essere un milione? {Negli anni Trenta del Novecento | Nel 1450 | Nel 1870}
+? Perché oggi le vendite calano? {I clienti mangiano meno pane | I romani sono pochi | Mancano i mulini}
+
+### Lingua
+#### I verbi dei numeri
+
+| Su | Giù | Fermo |
+|---|---|---|
+| *crescere, aumentare, salire* | *calare, diminuire, scendere* | *restare stabile* |
+| *raddoppiare, triplicare* | *dimezzarsi* | *assestarsi su* |
+| *impennarsi, schizzare* | *crollare, precipitare* | *oscillare tra… e…* |
+| *toccare quota, superare* | *toccare il fondo* | |
+
+I nomi: *la crescita, l'aumento, il calo, il crollo, la ripresa*.
+---
+#### Le preposizioni dei numeri
+- *Crescere **del** 10%* · *un aumento **del** 10%*: la differenza.
+- *Passare **da** venti **a** trenta*: il viaggio. · *salire **a** trenta*: l'arrivo.
+- *Uno **su** dieci* · *un terzo **dei** giovani* · ***in media**, due volte la settimana*
+- ***Il** 20%, **l'**8%, **l'**11%*: in italiano la percentuale ha sempre l'articolo.
+---
+#### Verbo singolare o plurale?
+*Il 30% degli italiani **legge**…* (giornale) · *…**leggono*** (voce). Vanno bene tutti e due.
+
+- *La metà dei negozi **è chiusa** / **sono chiusi**.*
+- *Un milione **di** abitanti*, ma *mille abitanti*. · *una decina, un centinaio, migliaia **di***
+
+> Un numero solo non dice niente. *Quasi*, *appena*, *ben*, *solo* gli danno una faccia: ***ben** tremila persone* (tante!) · ***appena** tremila persone* (poche!).
+
+### Parole
+il registro = ledger, register; tone (of language) [m]
+il forno = oven; bakery [m; pasta al forno]
+il calo = fall, drop [m; calare]
+in caduta libera = in free fall [espr]
+la ripresa = recovery; second half (sport) [f; riprendersi]
+raddoppiare = to double [v; il doppio]
+dimezzarsi = to halve [v; la metà]
+
+### Esercizi
+? I turisti sono aumentati ___ 12 per cento. {del | il | al} = Tourist numbers have risen by 12 per cent.
+? Siamo passati ___ cento a duecento soci. {da | di | con} = We've gone from a hundred to two hundred members.
+? ___ 8 per cento degli studenti è straniero. {L' | Il | Un} = Eight per cent of the students are foreign.
+? Un romano ___ tre ha un gatto. {su | di | in} = One Roman in three has a cat.
+? C'erano ___ dodici persone: che tristezza! {appena | ben | quasi tutte} = There were barely twelve people: how sad!
+> Un verbo solo: Prima erano cento, ora sono duecento. → I soci sono ___. → raddoppiati = The members have doubled.
+> Un verbo solo: Prima erano cento, ora sono cinquanta. → I soci si sono ___. → dimezzati = The members have halved.
+> Il nome di «calare»: I prezzi sono calati. → C'è stato un ___ dei prezzi. → calo = There has been a fall in prices.
+! In dieci anni la popolazione è crollata a metà e poi è raddoppiato. → raddoppiato > raddoppiata = In ten years the population collapsed by half and then doubled.
+~ Le vendite sono in caduta libera da tre mesi. = Sales have been in free fall for three months.
+@ Ben tremila persone hanno firmato la lettera. → Per chi parla sono tante? {Sì, tantissime | No, pochissime | Non lo sa} = As many as three thousand people signed the letter.
+& raddoppiare = per due | dimezzarsi = diviso due | triplicare = per tre | restare stabile = né su né giù
+
+### Costruisci
+La popolazione è cresciuta del dieci per cento. | La popolazione è aumentata del dieci per cento. = The population has grown by ten per cent.
+In trent'anni gli abitanti sono raddoppiati. = In thirty years the number of inhabitants has doubled.
+Un italiano su cinque vive da solo. = One Italian in five lives alone.
+Le vendite sono crollate, poi c'è stata una piccola ripresa. = Sales collapsed, then there was a small recovery.
+Siamo passati da un milione a ventimila abitanti. = We went from a million to twenty thousand inhabitants.
+Appena il venti per cento è andato a votare. | Solo il venti per cento è andato a votare. = Barely twenty per cent went to vote.
+
+## 181 | La caduta | Governo, legge, voto: le parole della politica
+img: ravenna
+goal: Seguire un telegiornale: maggioranza, decreto, crisi di governo, fiducia, elezioni.
+breve: Una ***legge*** la vota il **parlamento**; un ***decreto*** lo fa il **governo**, in fretta.
+breve: ***la maggioranza*** governa · ***l'opposizione*** protesta · ***cade il governo*** → ***si va al voto***.
+breve: ***votare** un partito, **votare per** un candidato, **votare a favore di / contro** una proposta*.
+vedi: gym:g08, luogo:ravenna
+parla: Spiega a un italiano come funziona la politica nel tuo paese. Poi digli una cosa che cambieresti.
+
+### Storia
+Mi mandarono in pensione a quindici anni, più o meno. = They pensioned me off at fifteen, more or less.
+Ero imperatore da dieci mesi. *Mi aveva eletto|eleggere* mio padre, all'unanimità: votava solo lui. = I'd been emperor for ten months. My father had elected me, unanimously: he was the only one voting.
+Mi chiamavo Romolo Augusto; la gente diceva Augustolo, cioè «il piccolo». = My name was Romulus Augustus; people said Augustulus, "the little one".
+
+L'*opposizione*, cioè il generale Odoacre, chiese terre per i suoi soldati. = The opposition, that is, General Odoacer, asked for land for his soldiers.
+Il governo, cioè mio padre, rispose di no. = The government, that is, my father, said no.
+Fu *crisi di governo|la crisi di governo*, nel senso che mio padre morì. = There was a government crisis, in the sense that my father died.
+Il 4 settembre 476 Odoacre entrò a Ravenna e mi guardò a lungo. = On 4 September 476 Odoacer entered Ravenna and gave me a long look.
+Ero giovane, ero bello: *gli feci pena|fare pena a*. = I was young, I was handsome: he took pity on me.
+Mi diede una villa sul mare, vicino a Napoli, e seimila monete d'oro all'anno. = He gave me a villa by the sea, near Naples, and six thousand gold coins a year.
+
+Il senato approvò a *maggioranza|la maggioranza* e scrisse a Costantinopoli che di imperatore ne bastava uno. = The senate approved by a majority and wrote to Constantinople that one emperor was enough.
+Nessun *decreto* *abolì|abolire* l'impero. Nessuno pianse. Il pane costava uguale. = No decree abolished the empire. Nobody wept. Bread cost the same.
+
+Io pescavo, leggevo, ingrassavo. = I fished, read, put on weight.
+Molti secoli dopo gli storici decisero che quel giorno era finito tutto: l'Antichità, Roma, il mondo. = Many centuries later the historians decided that on that day everything had ended: Antiquity, Rome, the world.
+Potevano almeno avvertirmi. = They could at least have told me.
+? Chi parla? {L'ultimo imperatore d'Occidente | Il generale Odoacre | Un senatore}
+? Perché Odoacre non lo uccise? {Gli fece pena | Era suo figlio | Lo ordinò il senato}
+? Che cosa ne pensò la gente, quel giorno? {Quasi nessuno se ne accorse | Tutti piansero | Scoppiò una rivolta}
+
+### Lingua
+#### Chi fa che cosa
+
+| | |
+|---|---|
+| ***il parlamento*** (Camera e Senato) | discute e **approva** le leggi |
+| ***il governo*** (presidente del Consiglio e ministri) | governa e fa i **decreti** |
+| ***il presidente della Repubblica*** | firma, nomina, **scioglie le Camere** |
+| ***la maggioranza · l'opposizione*** | sostiene il governo · lo critica |
+| ***la magistratura*** | giudica |
+---
+#### Come cade un governo, in quattro titoli
+1. ***Tensioni nella maggioranza*** = gli alleati litigano.
+2. ***Manca il numero legale*** = in aula sono andati tutti a pranzo.
+3. ***Il governo pone la fiducia*** = o votate sì, o ce ne andiamo.
+4. ***Crisi di governo: si torna alle urne*** = si vota di nuovo. L'*urna* è la scatola dei voti.
+---
+#### Verbi e preposizioni
+- ***Votare** un partito · **votare per** qualcuno · **votare a favore / contro** una legge*
+- ***Astenersi*** = non votare né sì né no. · ***Scheda bianca, scheda nulla***
+- ***Essere di** destra, **di** sinistra, **di** centro* · ***salire al potere***, ***cadere***
+- ***Dare le dimissioni*** (lo decido io) · ***essere sfiduciato*** (lo decidono gli altri)
+
+> *Politica* è una parola sola per *politics* e *policy*: *la politica italiana* · *una politica per la casa*. E *un politico* è una persona, non un aggettivo.
+
+### Parole
+eleggere = to elect [v; eletto; le elezioni]
+l'opposizione = opposition [f; essere all'opposizione]
+la crisi di governo = government crisis [f]
+fare pena a = to arouse pity in; to be pitiful [espr; mi fa pena; che pena!]
+la maggioranza = majority [f; la minoranza]
+il decreto = decree [m; il decreto-legge]
+abolire = to abolish [v; abolito]
+
+### Esercizi
+? Il parlamento ha ___ la legge con dieci voti di scarto. {approvato | provato | eletto} = Parliament passed the law by ten votes.
+? Se cade il governo, si torna alle ___. {urne | anfore | scuole} = If the government falls, there will be elections again.
+? Mio zio è ___ sinistra, mia zia non te lo dico. {di | a | in} = My uncle is left-wing, my aunt I won't tell you.
+? Ho votato ___ proposta: era ingiusta. {contro la | contro alla | per contro} = I voted against the proposal: it was unfair.
+? Il ministro ha ___ le dimissioni ieri sera. {dato | fatto | preso} = The minister resigned last night.
+> Il contrario: l'opposizione → la ___ → maggioranza = the majority
+> Una parola sola: Non ha votato né sì né no: si è ___. → astenuto = He voted neither yes nor no: he abstained.
+> Con «eleggere», al passivo: L'hanno eletta sindaca. → È ___ sindaca. → stata eletta = She was elected mayor.
+! La maggioranza sono d'accordo. → sono > è = The majority agrees.
+~ Il governo ha approvato un decreto in tutta fretta. = The government passed a decree in great haste.
+@ Tensioni nella maggioranza, il governo rischia. → Che cosa può succedere? {Può cadere il governo | Può cadere il muro | Può vincere il campionato} = Tensions in the majority, government at risk.
+& il parlamento = approva le leggi | il governo = fa i decreti | l'opposizione = critica | l'elettore = vota
+
+### Costruisci
+Il parlamento ha approvato la nuova legge. | Il parlamento ha approvato la legge nuova. = Parliament has passed the new law.
+Hanno votato contro la proposta. = They voted against the proposal.
+Se cade il governo, si va a votare. | Se cade il governo, si torna a votare. | Se cade il governo, si torna alle urne. = If the government falls, there'll be elections.
+È stata eletta a maggioranza. = She was elected by a majority.
+Nessuno ha mai abolito l'impero. = Nobody ever abolished the empire.
+Il ministro ha dato le dimissioni, e nessuno se n'è accorto. = The minister resigned, and nobody noticed.
+
+## 182 | Ripasso della settimana 26
+img: castelsantangelo
+
+### Romanzo | 26 | Il sottoscritto | Roma
+«L'altro è un signore di Milano» disse Proietti. «Vestito grigio. Sorrideva molto.» = "The other one is a gentleman from Milan," said Proietti. "Grey suit. He smiled a lot."
+«E Lei che cosa gli ha detto?» = "And what did you tell him?"
+«La verità: che la scheda non si trovava.» = "The truth: that the file couldn't be found."
+«E adesso si trova?» = "And now it can be found?"
+«Lui non aveva scritto "gentile".» = "He hadn't written 'dear'."
+Aprì un cassetto e tirò fuori una cartella verde. = He opened a drawer and took out a green folder.
+
+«Sabelli Tommaso, nato ad Agnone, provincia di Campobasso, il 3 maggio 1934. Assunto a febbraio del 1961, tecnico del suono. Incarico: registrare le voci d'Italia.» = "Sabelli, Tommaso, born in Agnone, province of Campobasso, on 3 May 1934. Hired in February 1961, sound engineer. Assignment: to record the voices of Italy."
+Il secondo foglio era scritto a mano. = The second sheet was handwritten.
+«Il sottoscritto Sabelli Tommaso rassegna le proprie dimissioni, con effetto immediato, per gravi motivi di famiglia. 19 ottobre 1961.» = "The undersigned Sabelli Tommaso hereby tenders his resignation, with immediate effect, for serious family reasons. 19 October 1961."
+Lo lessi tre volte. Un uomo che faceva parlare le fontane, e per andarsene aveva usato le parole di un modulo. = I read it three times. A man who could make fountains speak, and to leave he had used the words of a form.
+«Cioè?» chiesi. = "Meaning?" I asked.
+«Cioè è morto qualcuno» disse piano Andrea. «In burocratese si piange così.» = "Meaning somebody died," said Andrea softly. "That's how you weep in officialese."
+
+C'era un terzo foglio, battuto a macchina. Proietti esitò. = There was a third sheet, typed. Proietti hesitated.
+«Risulterebbero mancanti diciannove nastri. Il Sabelli li avrebbe portati via con sé.» = "Nineteen tapes would appear to be missing. Sabelli allegedly took them away with him."
+«Un ladro?» dissi. Mi tremava la voce. = "A thief?" I said. My voice was trembling.
+Proietti si tolse gli occhiali e indicò il foglio. = Proietti took off his glasses and pointed to the sheet.
+«Risulterebbero. Avrebbe. Signorina, in trentasei anni qui dentro ho imparato una cosa: quando un ufficio è sicuro, non usa il condizionale.» = "Would appear. Allegedly. Miss, in thirty-six years in here I've learnt one thing: when an office is sure, it doesn't use the conditional."
+? Perché Proietti non ha aiutato il signore di Milano? {Non era stato cortese | Non aveva i documenti | Era arrivato di mercoledì}
+? Perché Tommaso si dimise? {Per un lutto in famiglia, probabilmente | Per un altro lavoro | Per malattia}
+? Che cosa dice il terzo foglio? {Che forse prese lui i nastri | Che i nastri sono bruciati | Che fu licenziato}
+? Che cosa pensa Proietti di quell'accusa? {Che l'ufficio non ne era sicuro | Che è tutto vero | Che è uno scherzo}
+
+### Costruisci
+Il sottoscritto rassegna le proprie dimissioni. | Il sottoscritto rassegna le sue dimissioni. = The undersigned hereby tenders his resignation. (official)
+Avrebbe portato via diciannove nastri. = He allegedly took away nineteen tapes.
+In seguito alla morte del padre, tornò al paese. | In seguito alla morte del padre, è tornato al paese. = Following his father's death, he went back to his village.
+Secondo la scheda, si sarebbe dimesso a ottobre. | Secondo la scheda si sarebbe dimesso a ottobre. = According to the file, he resigned in October. (unconfirmed)
+Quando un ufficio è sicuro, non usa il condizionale. = When an office is sure, it doesn't use the conditional.
+In parole povere, è morto qualcuno. | In parole povere: è morto qualcuno. = In plain words, somebody died.
+
+### Tocca a te | Un articolo di cronaca prudente
+it: È successo qualcosa di piccolo e misterioso nel tuo quartiere. Scrivi la notizia per il giornale locale: titolo, fatti, fonti. Non sei sicuro di niente, e si deve capire dal verbo.
+en: Something small and mysterious has happened in your neighbourhood. Write it up for the local paper: headline, facts, sources. You're not sure of anything, and your verbs should show it.
+- Un titolo senza articoli e senza «essere»
+- Almeno quattro condizionali di cronaca
+- Due fonti: secondo, stando a, a detta di
+- Un numero che cresce o che cala
+modello: Scomparso il gatto del museo, è giallo. Sarebbe sparito nella notte di martedì Augusto, il gatto rosso che da nove anni vive nei giardini del museo. Secondo una prima ricostruzione, l'animale sarebbe uscito da una finestra lasciata aperta per il caldo. Un testimone, che preferisce restare anonimo, l'avrebbe visto all'alba nei pressi di una pescheria. Il proprietario del negozio smentisce: «Qui non è entrato nessuno». Mancherebbero, tuttavia, due orate. Stando ai vicini, non sarebbe la prima volta. Il direttore invita alla calma, ma ammette che da mercoledì i visitatori sono calati del dieci per cento. Ultima ora: Augusto sarebbe tornato. Starebbe dormendo. Nessun commento.
