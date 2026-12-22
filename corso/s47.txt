@@ -1,0 +1,563 @@
+# Settimana 47 | Gli italiani nel mondo | Words of the voyage, Italian in America, nostalgia and regret, defending a cause, translating what is left unsaid, facts and opinions | L'Italia nel mondo
+
+## 323 | «Merica! Merica!» | Salpare, sbarcare, imbattersi: le parole del viaggio
+img: lanterna
+goal: Raccontare un viaggio lungo: da dove si parte, dove si arriva, chi si incontra per caso.
+breve: ***salpare da** Genova · **sbarcare a** New York · **fare ritorno al** paese*
+breve: ***imbattersi in** qualcuno: incontrarlo per caso*
+breve: *siamo ancora **in alto mare** · l'affare è **andato in porto***
+vedi: ref:r007, luogo:lanterna
+ok: Merica Mulberry Street Zurigo
+parla: Racconta il viaggio più lungo che hai fatto. Da dove sei partito, che cosa avevi in valigia, in chi ti sei imbattuto?
+
+### Storia
+Frasi utili per chi emigra, 1901. L'ho trovato su una *bancarella|la bancarella*: un libretto con le frasi in italiano e in inglese. Il primo proprietario aveva una matita. = Useful Phrases for Emigrants, 1901. I found it on a market stall: a little book with the phrases in Italian and in English. Its first owner had a pencil.
+
+Pagina 3: «A che ora *salpa|salpare* la nave?». *Sottolineata|sottolineare* una volta. = Page 3: "What time does the ship sail?" Underlined once.
+
+Pagina 5: «Quanti giorni dura la *traversata*?». Accanto, una riga per ogni giorno. Sono sedici. = Page 5: "How many days does the crossing take?" Next to it, a line for every day. There are sixteen.
+
+Pagina 8: «Ho il *mal di mare|il mal di mare*». Sottolineata tre volte, con forza. = Page 8: "I am seasick." Underlined three times, hard.
+
+Pagina 15: «Dov'è il medico?». Vicino, un nome: Rosa. La pagina è macchiata d'acqua. = Page 15: "Where is the doctor?" Beside it, a name: Rosa. The page is stained with water.
+
+Pagina 22: «Siamo in due». La parola «due» è cancellata. Sopra c'è scritto: tre. = Page 22: "There are two of us." The word "two" is crossed out. Above it he has written: three.
+
+Pagina 30, in un angolo: «Oggi, in Mulberry Street, mi sono *imbattuto|imbattersi* in Pietro, quello del mulino. In tutta la Merica!». = Page 30, in a corner: "Today, in Mulberry Street, I ran into Pietro, the one from the mill. In the whole of 'Merica!"
+
+Pagina 41: «Quanto costa il *biglietto di ritorno|il biglietto di ritorno*?». Questa non è sottolineata. A quei tempi le pagine dei libri nuovi si aprivano con il coltello, e la 41 è ancora chiusa. = Page 41: "How much is the ticket home?" This one isn't underlined. In those days the pages of new books had to be opened with a knife, and page 41 is still closed.
+
+(Il libretto è inventato. Le partenze no: dal 1876 al 1915 furono circa quattordici milioni.) = (The little book is invented. The departures aren't: from 1876 to 1915 there were about fourteen million.)
+? Che cosa è successo durante la traversata? {È nato un bambino | Rosa è morta | La nave è affondata}
+? Che cosa racconta la nota a pagina 30? {Un incontro per caso | Un litigio | Una visita dal medico}
+? Che cosa ci dice la pagina 41? {Che non ha mai pensato di tornare | Che il biglietto costava troppo | Che non sapeva leggere}
+
+### Lingua
+#### Le preposizioni del viaggio
+| verbo | | esempio |
+|---|---|---|
+| salpare, partire | **da** | *La nave salpò **da** Genova.* |
+| partire | **per** | *Partirono **per** l'Argentina.* |
+| sbarcare | **a** (città), **in** (paese) | *Sbarcarono **a** New York, **in** America.* |
+| fare scalo | **a** | *L'aereo fa scalo **a** Zurigo.* |
+| fare ritorno | **a** | *Non fece mai ritorno **al** paese.* |
+| attraversare | niente | *Attraversarono l'oceano.* |
+
+> *Salpare* è del mare, *decollare* dell'aria. *Partire* va bene per tutti.
+---
+#### Incontrare per caso
+- ***imbattersi in**: Mi sono imbattuto **in** un vecchio amico.* Una sorpresa, bella o brutta.
+- ***incappare in**: Siamo incappati **in** uno sciopero.* Quasi sempre un guaio.
+- ***incrociare**: Li ho incrociati sulle scale.* Un attimo, e via.
+- E quello che si dice: ***Guarda chi si vede!** · **Com'è piccolo il mondo!***
+---
+#### Il mare resta nella lingua
+- *Il trasloco? Siamo ancora **in alto mare**.* Manca quasi tutto.
+- *L'affare è **andato in porto**.* È finito, e bene.
+- *Il negozio va **a gonfie vele**.* Benissimo.
+- *Promette **mari e monti**.* Troppo, per crederci.
+- *Siamo tutti **sulla stessa barca**.* Abbiamo gli stessi problemi.
+
+### Parole
+la bancarella = market stall [f; al mercatino]
+salpare = to set sail, to weigh anchor [v; salpare da un porto]
+sottolineare = to underline; to stress [v; anche con la voce]
+la traversata = crossing (by sea) [f; attraversare]
+il mal di mare = seasickness [m; in macchina, il mal d'auto]
+imbattersi = to run into, to come across [v; imbattersi in qualcuno]
+il biglietto di ritorno = ticket back, ticket home [m; quello doppio è di andata e ritorno]
+
+### Esercizi
+? La nave salpò ___ Genova all'alba. {da | a | in} = The ship set sail from Genoa at dawn.
+? Il trasloco? Siamo ancora in ___ mare. {alto | mezzo | pieno} = The move? We're still nowhere near finished.
+? Anche tu qui a New York? Com'è ___ il mondo! {piccolo | giovane | vuoto} = You here in New York too? What a small world!
+? «Il negozio va a gonfie vele.» Come vanno gli affari? {Benissimo | Malissimo | Così così} = "The shop is doing splendidly." How's business?
+? Molti di loro non fecero mai ritorno ___ paese. {al | sul | col} = Many of them never returned to their village.
+> Al mercato mi sono ___ (imbattersi) in un vecchio compagno di scuola. → imbattuto / imbattuta = At the market I ran into an old schoolfriend.
+> Dopo mesi di discussioni, l'affare è andato in ___. → porto = After months of discussions, the deal went through.
+> La traversata ___ (durare) sedici giorni. → durò / è durata / durava = The crossing took sixteen days.
+! Sono sbarcati in New York di mattina presto. → in > a = They landed in New York early in the morning.
+~ Ha sottolineato tre volte la stessa frase. = He underlined the same sentence three times.
+@ Guarda chi si vede! Anche tu da queste parti? → Che cosa è successo? {Un incontro per caso | Un appuntamento | Un litigio} = Look who's here! So you're in these parts too?
+& salpare = partire per mare | sbarcare = scendere dalla nave | fare scalo = fermarsi a metà viaggio | fare ritorno = tornare a casa | incappare = finire in un guaio
+
+### Costruisci
+Mi sono imbattuto in un vecchio amico. | Mi sono imbattuta in un vecchio amico. | Mi sono imbattuta in una vecchia amica. | Mi sono imbattuto in una vecchia amica. = I ran into an old friend.
+La traversata durò sedici giorni. | La traversata è durata sedici giorni. = The crossing took sixteen days.
+Non fecero mai ritorno al paese. | Non tornarono mai al paese. | Non sono mai tornati al paese. = They never went back to their village.
+Siamo ancora in alto mare. = We're still nowhere near finished. // «In alto mare»: la terra non si vede ancora.
+Com'è piccolo il mondo! | Il mondo è piccolo! | Quanto è piccolo il mondo! = What a small world!
+Quanto costa il biglietto di ritorno? | Quanto costa il ritorno? = How much is the ticket home? // Quello doppio, invece, è «di andata e ritorno».
+
+## 324 | Broccolino | L'italiano d'America
+img: pizza
+goal: Riconoscere le parole che hanno attraversato l'oceano e hanno cambiato mestiere.
+breve: *la **giobba** (job), il **carro** (car), la **fattoria** (factory): inglese vestito da italiano*
+breve: *In Italia un **latte** è latte, e i **peperoni** sono verdura.*
+breve: ***trovare l'America**: fare fortuna · lo **zio d'America**: il parente ricco*
+vedi: cultura:c07, luogo:pizza
+ok: Broccolino Brooklyn giobba bosso sanguiccio fattoria carro job boss car factory sandwich Croce Italy
+parla: Quale parola italiana, nel tuo paese, ha cambiato significato? Spiegala a un italiano senza farlo arrabbiare.
+
+### Storia
+Estate 1912, un paese vicino ad Avellino. La madre di Vito non sa leggere. La lettera dall'America la legge ad alta voce don Carmine, il prete, e tutto il vicolo ascolta dalla porta. = Summer 1912, a village near Avellino. Vito's mother can't read. The letter from America is read aloud by Don Carmine, the priest, and the whole alley listens from the door.
+
+«Cara mamma, ho trovato una bella giobba.» = "Dear Mamma, I've found a nice giobba."
+«Una che?» = "A what?"
+«Una moglie, credo» dice don Carmine. = "A wife, I think," says Don Carmine.
+La madre si siede. = The mother sits down.
+
+«Lavoro in una *fattoria*.» = "I work in a fattoria."
+«Con le *mucche|la mucca*!» = "With cows!"
+«Il bosso è contento di me.» = "The bosso is pleased with me."
+Don Carmine toglie gli occhiali. «Il bosso è una *pianta*.» = Don Carmine takes off his glasses. "Bosso is a plant."
+«Sarà una pianta gentile» dice la madre. «Vada avanti.» = "It must be a kind plant," says the mother. "Go on."
+
+«La sera prendo il *carro* e torno a Broccolino.» = "In the evening I take the carro and go back to Broccolino."
+Dalla porta qualcuno chiede se il ragazzo si sente *spaesato*. = From the door someone asks whether the boy feels lost over there.
+«Spaesato?» La madre conta sulle dita. «Si è sposato, ha le mucche, il carro e i broccoli. È andato fino in America per fare il contadino.» = "Lost?" The mother counts on her fingers. "He's got married, he has cows, a cart and broccoli. He's gone all the way to America to be a farmer."
+
+«C'è ancora una riga» dice don Carmine. «Di giorno parlo americano. Di notte, mamma, *sogno|sognare* ancora nella nostra lingua.» = "There's one more line," says Don Carmine. "By day I speak American. At night, Mamma, I still dream in our language."
+«Questa» dice lei «l'ho capita.» = "That one," she says, "I understood."
+? Che cosa ha trovato davvero Vito? {Un lavoro | Una moglie | Una pianta}
+? Dove lavora davvero? {In una fabbrica | In un allevamento di mucche | In un orto}
+? Perché la madre capisce solo l'ultima riga? {È l'unica senza parole americane | Don Carmine la legge due volte | È scritta più grande}
+
+### Lingua
+#### Inglese vestito da italiano
+| in America | veniva da | in Italia è |
+|---|---|---|
+| *la **giobba*** | job | niente |
+| *il **bosso*** | boss | una pianta da giardino |
+| *il **carro*** | car | quello tirato dai buoi |
+| *la **fattoria*** | factory | quella con le mucche |
+| *il **sanguiccio*** | sandwich | niente: si dice *panino* |
+| *Broccolino* | Brooklyn | un broccolo piccolo |
+- Nel 1904 Giovanni Pascoli riempì di queste parole un poemetto sugli emigranti, «Italy». Il critico Benedetto Croce lo trovò orribile.
+---
+#### Italiano vestito da inglese
+- *Un **latte**, per favore*: in Italia ti portano un bicchiere di latte. Chiedi *un **latte macchiato***.
+- *Una pizza con i **peperoni***: arriva con la verdura. Per il salame piccante si chiede *la **diavola***.
+- ***Un** panino, **due** panini. **Un** biscotto, **due** biscotti.* Il plurale ce l'hanno già.
+- *Mangiare **all'aperto**.* Chi sta *al fresco*, nella lingua di tutti i giorni, sta in prigione.
+---
+#### L'America nei modi di dire
+- *Ha **trovato l'America**.* Ha fatto fortuna.
+- *Ha **lo zio d'America**.* I soldi arrivano da un parente che nessuno ha mai visto.
+- *Hai **scoperto l'America**!* Si dice a chi annuncia una cosa che sapevano già tutti.
+
+> In italiano, l'America non è un posto. È quello che speravi di trovare.
+
+### Parole
+la fattoria = farm [f; gli animali della fattoria]
+la mucca = cow [f; il latte di mucca]
+la pianta = plant; map (of a town) [f; la pianta della città]
+il carro = cart, wagon [m; il carro armato = tank]
+spaesato = lost, out of place [agg; lontano dal proprio paese]
+sognare = to dream [v; il sogno]
+
+### Esercizi
+? Vito lavora in una «fattoria» di New York. Che cosa intende? {Una fabbrica | Un posto con le mucche | Un ristorante} = Vito works in a "fattoria" in New York. What does he mean?
+? A Roma ordini «un latte». Che cosa ti portano? {Un bicchiere di latte | Un caffè con tanto latte | Un caffè nero} = In Rome you order "un latte". What do they bring you?
+? Vuoi la pizza con il salame piccante. Che cosa chiedi? {La diavola | Quella con i peperoni | La marinara} = You want pizza with spicy salami. What do you ask for?
+? Vorrei due ___ con la mozzarella. {panini | paninis | panino} = I'd like two rolls with mozzarella.
+? È partito povero ed è tornato ricco: ha trovato ___. {l'America | l'oceano | il porto} = He left poor and came back rich: he struck gold.
+> Siediti: ti leggo la lettera ad alta ___. → voce = Sit down: I'll read you the letter aloud.
+> Appena arrivata a Londra mi sentivo ___: non capivo nemmeno i cartelli. → spaesata / persa / disorientata = When I first got to London I felt lost: I couldn't even understand the signs.
+> In vacanza mangiamo sempre all'___, in giardino. → aperto = On holiday we always eat outdoors, in the garden.
+! Ho mangiato un panini al prosciutto. → panini > panino = I had a ham roll.
+~ Di notte sogno ancora nella mia lingua. = At night I still dream in my own language.
+@ Hai scoperto l'America! → Che cosa vuol dire? {Lo sapevamo già tutti | Che idea geniale | Buon viaggio} = Well, that's hardly news!
+& giobba = lavoro | bosso = capo | carro = macchina | fattoria = fabbrica | sanguiccio = panino
+
+### Costruisci
+Di notte sogno ancora in italiano. | La notte sogno ancora in italiano. | Sogno ancora in italiano, di notte. = At night I still dream in Italian.
+Il prete legge la lettera ad alta voce. | Il prete legge ad alta voce la lettera. = The priest reads the letter aloud.
+Appena arrivata mi sentivo spaesata. | Appena arrivato mi sentivo spaesato. | Quando sono arrivata mi sentivo spaesata. | Quando sono arrivato mi sentivo spaesato. = When I first arrived I felt lost.
+Ha fatto fortuna in America. | In America ha fatto fortuna. = He made his fortune in America.
+D'estate mangiamo all'aperto. | In estate mangiamo all'aperto. | D'estate si mangia all'aperto. = In summer we eat outdoors.
+Questa l'ho capita. | Questa l'ho capita! | Questa, l'ho capita. = This one I understood. (it's a line)
+
+## 325 | Buenos Aires ha l'accento genovese | Nostalgia, rimpianto, rimorso
+img: portofino
+goal: Dire che cosa ti manca, che cosa non hai fatto e che cosa rifaresti.
+breve: *ho **nostalgia di** casa · **rimpiango** quegli anni · **rimpiango di non aver** imparato*
+breve: ***Avrei dovuto** andarci **a suo tempo**.*
+breve: ***Col senno di poi** siamo tutti bravi.*
+vedi: gym:g03, ref:r002
+ok: Boca
+parla: Hai nostalgia di un posto dove non sei mai stato? O di un tempo che non hai vissuto? Descrivilo come se ci abitassi.
+
+### Storia
+Mio nonno ha nostalgia di Genova. Non c'è mai stato. = My grandfather is homesick for Genoa. He's never been there.
+
+È nato a Buenos Aires, alla Boca. Lì nel 1882 gli abitanti alzarono la *bandiera* di Genova e si proclamarono repubblica. Lì le case sono dipinte con la vernice *avanzata|avanzare* dalle barche, e i *tifosi|il tifoso* della squadra si chiamano ancora «i genovesi». = He was born in Buenos Aires, in La Boca. There, in 1882, the residents raised the flag of Genoa and declared themselves a republic. There the houses are painted with the paint left over from the boats, and the fans of the football club are still called "the Genoese".
+
+Quando sono partita mi ha dato una *lista*: «Controlla che ci sia tutto». = When I left he gave me a list: "Check that it's all there."
+
+Uno: la focaccia. C'è. = One: focaccia. It's there.
+Due: le case di tutti i colori. Ci sono. Metà delle finestre, però, sono finte: dipinte sul muro. = Two: houses of every colour. They're there. Half the windows, though, are fake: painted on the wall.
+Tre: tutti parlano genovese. Ho chiesto a undici persone. Mi ha risposto una signora di novant'anni. = Three: everyone speaks Genoese. I asked eleven people. A ninety-year-old lady answered me.
+Quattro: dal porto si vede il balcone della bisnonna. Dal porto si vede una strada a quattro corsie. = Four: from the harbour you can see my great-grandmother's balcony. From the harbour you can see a four-lane road.
+
+La sera l'ho chiamato. = That evening I called him.
+«E allora?» = "Well then?"
+«È tutto come dicevi, nonno.» = "It's all just as you said, Grandad."
+Un silenzio lungo undicimila chilometri. = A silence eleven thousand kilometres long.
+«Avrei dovuto andarci *a suo tempo*» ha detto. «È il mio unico *rimpianto|il rimpianto*.» Poi ha abbassato la voce. «Anche il balcone?» = "I should have gone when I had the chance," he said. "It's my only regret." Then he lowered his voice. "The balcony too?"
+«Anche il balcone.» = "The balcony too."
+
+(Il nonno è inventato. La repubblica della Boca no.) = (The grandfather is invented. The republic of La Boca isn't.)
+? Che cosa c'è di strano nella nostalgia del nonno? {È per un posto che non ha mai visto | È per una squadra | È per la cucina argentina}
+? Quale punto della lista non torna affatto? {Il balcone | La focaccia | Le case colorate}
+? Perché la nipote mente? {Per lasciargli la sua Genova | Perché non ha guardato | Perché è arrabbiata}
+
+### Lingua
+#### Tre parole per quello che non c'è
+| | che cos'è | esempio |
+|---|---|---|
+| **la nostalgia** | un posto, una persona, un tempo che ti mancano | *Ho **nostalgia di** casa.* |
+| **il rimpianto** | quello che **non** hai fatto | *Il mio unico rimpianto è non esserci andato.* |
+| **il rimorso** | quello che hai fatto, e non dovevi | *Le ho mentito, e ho **rimorso**.* |
+
+> Il rimorso chiede: *perché l'ho fatto?* Il rimpianto chiede: *perché non l'ho fatto?*
+---
+#### Rimpiangere
+- con un nome: ***Rimpiango** quelle estati.*
+- con *di* e l'infinito passato: ***Rimpiango di non aver imparato** il genovese.*
+- ***Avrei dovuto** dirglielo. · **Avrei potuto** restare.*
+- ***Se solo** gliel'avessi chiesto! · **Chissà come sarebbe andata** se fosse partito.*
+- ***A suo tempo**: quando era il momento. **Ormai**: adesso è tardi.*
+---
+#### Frasi da chi ha una certa età
+- ***Ai miei tempi** ci si divertiva con niente.*
+- ***Una volta sì che** si mangiava bene!*
+- ***Non ci sono più le mezze stagioni.*** Il luogo comune numero uno: serve a riempire i silenzi in ascensore.
+- ***Col senno di poi** siamo tutti bravi.* Dopo, è facile capire.
+
+> La nostalgia è un'ottima cuoca e una pessima testimone.
+
+### Parole
+la bandiera = flag [f; alzare la bandiera]
+avanzare = to be left over; to move forward [v; gli avanzi = leftovers]
+il tifoso = fan, supporter [m; tifare per una squadra]
+la lista = list [f; la lista della spesa]
+a suo tempo = at the time, when the moment was right [espr]
+il rimpianto = regret [m; rimpiangere]
+
+### Esercizi
+? Dopo due mesi all'estero ho nostalgia ___ casa. {di | per | a} = After two months abroad I'm homesick.
+? «Perché gliel'ho detto? Potevo stare zitto!» Che cosa provi? {Rimorso | Rimpianto | Nostalgia} = "Why did I tell her? I could have kept quiet!" What are you feeling?
+? «Perché non gliel'ho chiesto, quando era viva?» Che cosa provi? {Rimpianto | Invidia | Sollievo} = "Why didn't I ask her when she was alive?" What are you feeling?
+? Avrei dovuto comprare quella casa ___. Adesso costa il doppio. {a suo tempo | nel frattempo | in un attimo} = I should have bought that house at the time. Now it costs twice as much.
+? Una volta sì ___ si mangiava bene! {che | quando | come} = In the old days we really did eat well!
+> Rimpiango di non ___ (studiare) una lingua in più. → aver studiato / avere studiato = I regret not studying one more language.
+> Non l'ho fatto, ma ___ (dovere, io) telefonarle subito. → avrei dovuto = I didn't, but I should have phoned her straight away.
+> Col ___ di poi siamo tutti bravi. → senno = It's easy to be wise after the event.
+! Chissà come sarebbe andata se sarebbe partito con loro. → sarebbe partito > fosse partito = Who knows how things would have gone if he'd left with them.
+~ Ha nostalgia di una città che non ha mai visto. = He's homesick for a city he's never seen.
+@ Ai miei tempi si andava a scuola a piedi, anche con la neve. → Chi parla? {Una persona anziana | Un bambino | Una maestra giovane} = In my day we walked to school, even in the snow.
+& nostalgia = Come si stava bene, laggiù! | rimpianto = Perché non ci sono andato? | rimorso = Perché le ho mentito? | sollievo = Per fortuna è finita!
+
+### Costruisci
+Ha nostalgia di una città che non ha mai visto. | Ha nostalgia di una città che lui non ha mai visto. = He's homesick for a city he's never seen.
+Avrei dovuto andarci a suo tempo. | Ci sarei dovuto andare a suo tempo. | Ci sarei dovuta andare a suo tempo. | Sarei dovuto andarci a suo tempo. | Sarei dovuta andarci a suo tempo. | Avrei dovuto andarci allora. = I should have gone there at the time.
+Rimpiango di non aver imparato il genovese. | Rimpiango di non avere imparato il genovese. = I regret not learning Genoese.
+È il mio unico rimpianto. | Questo è il mio unico rimpianto. = It's my only regret.
+Chissà come sarebbe andata se fosse partito. | Chissà come sarebbe andata, se fosse partito. | Chissà come sarebbero andate le cose se fosse partito. = Who knows how things would have gone if he had left.
+Una volta sì che si mangiava bene! | Una volta sì che si mangiava bene. = In the old days we really did eat well! (use «sì che»)
+
+## 326 | Sacco e Vanzetti | Difendere una causa
+img: langhe
+goal: Stare dalla parte di qualcuno: spiegare una prova, rispondere a un sospetto, chiedere un dubbio.
+breve: ***prendere le difese di** qualcuno · **battersi per** una causa*
+breve: *È innocente **fino a prova contraria**.*
+breve: ***Mettetevi nei suoi panni.** · **Concedetegli il beneficio del dubbio.***
+vedi: gym:g01, ref:r001
+ok: Massachusetts Plymouth
+parla: Difendi per due minuti qualcuno che tutti accusano: un collega, un personaggio storico, il tuo gatto.
+
+### Storia
+Signori *giurati|il giurato*, vi scrivo con più di cent'anni di ritardo per spiegarvi un'anguilla. = Gentlemen of the jury, I am writing to you more than a hundred years late to explain an eel.
+
+Bartolomeo Vanzetti vendeva pesce a Plymouth. All'ora della *rapina*, la mattina del 24 dicembre 1919, consegnava anguille: lo dissero in tribunale sedici italiani, che le avevano comprate. A voi sembrò strano che si ricordassero tutti dello stesso giorno. = Bartolomeo Vanzetti sold fish in Plymouth. At the time of the robbery, on the morning of 24 December 1919, he was delivering eels: sixteen Italians said so in court, and they had bought them. You found it strange that they all remembered the same day.
+
+Signori, era la *vigilia* di Natale! Chiedete a un italiano che cosa ha mangiato un martedì *qualunque*: non lo sa. Chiedetegli dell'anguilla della vigilia: vi dirà anche quanto l'ha pagata. Forse nessuno ve lo spiegò bene. = Gentlemen, it was Christmas Eve! Ask an Italian what he ate on any old Tuesday: he has no idea. Ask him about the Christmas Eve eel: he'll even tell you what he paid for it. Perhaps nobody explained that to you properly.
+
+Fu condannato. Poi, insieme a Nicola Sacco, che faceva scarpe, fu processato per due omicidi. Erano stranieri, erano anarchici, parlavano male l'inglese: a molti bastò. In mezzo mondo la gente scese in piazza a *prendere le loro difese|prendere le difese*. Li uccisero lo stesso, il 23 agosto 1927. = He was convicted. Then, together with Nicola Sacco, who made shoes, he was tried for two murders. They were foreigners, they were anarchists, they spoke bad English: for many people that was enough. In half the world people took to the streets to defend them. They were put to death all the same, on 23 August 1927.
+
+Cinquant'anni dopo, il governatore del Massachusetts dichiarò che quel processo era stato ingiusto. Non disse che erano *innocenti|innocente*: nessuno può più dimostrarlo. = Fifty years later, the governor of Massachusetts declared that the trial had been unfair. He did not say they were innocent: nobody can prove that any more.
+Io però, *fino a prova contraria*, credo all'anguilla. = I, however, until proven wrong, believe the eel.
+? Che cosa faceva Vanzetti la mattina della rapina, secondo i testimoni? {Vendeva anguille | Faceva scarpe | Era in viaggio}
+? Perché quei sedici ricordavano la data? {Era la vigilia di Natale | L'avevano scritta | Era un martedì}
+? Che cosa dichiarò il governatore, nel 1977? {Che il processo era stato ingiusto | Che erano colpevoli | Che i testimoni avevano mentito}
+
+### Lingua
+#### Dalla parte di qualcuno
+- ***prendere le difese di** qualcuno: Prende sempre **le mie** difese.*
+- ***battersi per** un diritto · **battersi contro** un'ingiustizia*
+- ***essere a favore di** · **essere contrario a***
+- *Tu **da che parte stai**?*
+---
+#### Le frasi di chi difende
+- ***Mettetevi nei suoi panni.***
+- ***Concedetegli il beneficio del dubbio.***
+- *È innocente **fino a prova contraria**.*
+- *Questa accusa **non sta in piedi**.*
+- ***Il fatto che** parli male l'inglese **non significa che** menta.* Due congiuntivi: chi difende non dà niente per scontato.
+---
+#### Rispondere a un sospetto
+| il sospetto | la risposta |
+|---|---|
+| *È strano che se lo ricordi.* | ***Non c'è niente di strano**: era Natale.* |
+| *Qualcosa avrà fatto.* | ***Che cosa, di preciso?*** |
+| *Lo dicono tutti.* | ***Chi, tutti?*** |
+
+> «L'imputato non è considerato colpevole sino alla condanna definitiva.» È l'articolo 27 della Costituzione italiana. La colpa si dimostra; l'innocenza no.
+
+### Parole
+il giurato = juror [m; la giuria]
+la rapina = robbery, hold-up [f; rapinare una banca]
+la vigilia = eve, the day before [f; la vigilia di Natale]
+qualunque = any (at all), whatever [agg; un giorno qualunque]
+prendere le difese = to stand up for, to defend [espr; prendere le difese di qualcuno]
+innocente = innocent [agg; il contrario è colpevole]
+fino a prova contraria = until proven otherwise [espr]
+
+### Esercizi
+? Mia sorella prende sempre le mie ___. {difese | prove | scuse} = My sister always stands up for me.
+? Fino a prova ___, è innocente. {contraria | sbagliata | finita} = Until proven otherwise, he's innocent.
+? Si è battuta tutta la vita ___ il diritto di voto. {per | di | a} = She fought all her life for the right to vote.
+? «Qualcosa avrà fatto.» Che cosa risponde chi lo difende? {«Che cosa, di preciso?» | «Avete ragione.» | «Lo dicono tutti.»} = "He must have done something." What does the person defending him answer?
+? Il fatto che sia straniero non significa che ___ colpevole. {sia | è | sarebbe} = The fact that he's a foreigner doesn't mean he's guilty.
+> Mettetevi nei suoi ___: che cosa avreste fatto? → panni = Put yourselves in his shoes: what would you have done?
+> Non ne siamo sicuri: concediamole il beneficio del ___. → dubbio = We aren't sure: let's give her the benefit of the doubt.
+> La sua versione non sta in ___: a quell'ora il bar era chiuso. → piedi = His version doesn't stand up: at that hour the bar was closed.
+! Si batte di una causa giusta. → di > per = He's fighting for a just cause.
+~ Ricordavano tutti quel giorno perché era la vigilia di Natale. = They all remembered that day because it was Christmas Eve.
+@ Dicano quello che vogliono: io sto dalla sua parte. → Che cosa fa chi parla? {Lo difende | Lo accusa | Non prende posizione} = They can say what they like: I'm on his side.
+& chi accusa = È stato lui! | chi difende = Fino a prova contraria è innocente. | chi giudica = Esaminiamo le prove. | chi ha visto = Erano le otto, lo ricordo bene.
+
+### Costruisci
+Prende sempre le mie difese. | Mi difende sempre. = She always stands up for me.
+È innocente fino a prova contraria. | Fino a prova contraria è innocente. | Fino a prova contraria, è innocente. = He's innocent until proven otherwise.
+Mettetevi nei suoi panni. | Mettetevi nei suoi panni! = Put yourselves in his shoes. (to several people)
+Il fatto che sia straniero non significa che sia colpevole. | Il fatto che sia straniero non vuol dire che sia colpevole. | Che sia straniero non significa che sia colpevole. = The fact that he's a foreigner doesn't mean he's guilty.
+Questa accusa non sta in piedi. | Quest'accusa non sta in piedi. = This accusation doesn't stand up.
+Vi scrivo con cent'anni di ritardo. | Vi scrivo con cento anni di ritardo. = I'm writing to you a hundred years late. (to several people)
+
+## 327 | Gelati, mattoni e una nave affondata | Tradurre ciò che non si dice
+img: gelato
+goal: Tradurre l'intenzione, non le parole: dall'inglese all'italiano, e ritorno.
+breve: ***Tutto bene?** è un saluto. Se ti chiedono **Che hai?**, invece, vogliono saperlo.*
+breve: ***Purtroppo no.** · **Con tutto il rispetto…** · **Volevo chiederLe se…***
+breve: ***Buon lavoro! Permesso? Mi raccomando!** L'inglese qui resta senza parole.*
+vedi: cultura:c04, dialogo:d15
+ok: Bardi Cardiff Lovely Peter just a few questions you must come for tea one day in Arandora Star How are Not bad I'm afraid not With all due respect was wondering if Sorry I love it please chiederLe
+parla: Racconta un malinteso nato da una frase gentile presa alla lettera. Chi aveva ragione?
+
+### Storia
+Mia madre traduceva *per mestiere*. Diceva che le parole sono la parte facile. In fondo al suo quaderno ci sono tre frasi inglesi sentite in famiglia, con la traduzione. = My mother was a translator by trade. She used to say that words are the easy part. At the back of her notebook there are three English sentences heard in the family, each with a translation.
+
+«Lovely, Peter!» Cardiff, 1938. Lo diceva una signora allo zio Pietro, di Bardi, davanti a un *cono* al limone. Traduzione: buonissimo. = "Lovely, Peter!" Cardiff, 1938. A lady used to say it to Uncle Pietro, from Bardi, over a lemon ice-cream cone. Translation: delicious.
+
+«Just a few questions.» 10 giugno 1940, di notte. L'Italia era entrata in guerra, e sulla porta c'era un *poliziotto*. Traduzione: prenda il cappotto. Pietro finì sull'Arandora Star, una nave di prigionieri diretta in Canada. Il 2 luglio la colpì un *siluro* tedesco. Morirono più di quattrocento italiani, quarantotto dei quali di Bardi. = "Just a few questions." 10 June 1940, at night. Italy had entered the war, and there was a policeman at the door. Translation: bring your coat. Pietro ended up on the Arandora Star, a ship carrying prisoners to Canada. On 2 July a German torpedo hit it. More than four hundred Italians died, forty-eight of them from Bardi.
+
+La signora del limone, da allora, cambiava marciapiede. Mia madre ha tradotto anche questo: vergogna. = From then on, the lemon lady crossed to the other side of the street. My mother translated that as well: shame.
+
+«You must come for tea one day.» Bedford, 1953. Mia nonna era appena arrivata: il nonno faceva mattoni in una *fornace*. Ci andò il giorno dopo, alle cinque, con quattro figli e una *teglia* di lasagne. Traduzione: era un modo di dire. = "You must come for tea one day." Bedford, 1953. My grandmother had only just arrived: my grandfather made bricks at a brickworks. She went the very next day, at five, with four children and a tray of lasagne. Translation: it was a figure of speech.
+
+La vicina guardò la teglia, poi i bambini. «Come in» disse. Questa, mia madre l'ha sottolineata: voleva dire proprio «entrate». = The neighbour looked at the tray, then at the children. "Come in," she said. My mother underlined this one: it really did mean "come in".
+
+(La famiglia è inventata. La nave no.) = (The family is invented. The ship isn't.)
+? Perché «prenda il cappotto» è la traduzione giusta? {Non sarebbero state solo poche domande | Faceva freddo | Il poliziotto era gentile}
+? Che cosa non aveva capito la nonna, a Bedford? {Che l'invito era solo una cortesia | Che ore erano | Come si fanno le lasagne}
+? Perché l'ultima frase è sottolineata? {È l'unica che diceva la verità | È scritta male | È la più lunga}
+
+### Lingua
+#### Dall'inglese: traduci l'intenzione
+| dicono | intendono | in italiano |
+|---|---|---|
+| How are you? | ciao | ***Ciao, tutto bene?*** |
+| Not bad! | molto buono | ***Mica male!*** |
+| I'm afraid not | no | ***Purtroppo no.*** |
+| With all due respect | hai torto | ***Con tutto il rispetto…*** |
+| I was wondering if… | vorrei | ***Volevo chiederLe se…*** |
+| You must come for tea | sei simpatico | ***Vediamoci, uno di questi giorni!*** |
+---
+#### Dall'italiano: l'inglese resta muto
+- ***Buon lavoro!*** a chi comincia · ***Buon rientro!*** a chi torna a casa · ***Buona continuazione!*** a chi resta
+- ***Permesso?*** si dice entrando in casa d'altri, anche se la porta è aperta.
+- ***Mi raccomando!*** Ti affido una cosa, e ci tengo.
+- ***In bocca al lupo!*** — ***Crepi!***
+---
+#### Quanti «per favore» servono?
+- In inglese please va quasi dappertutto. In italiano, al bar, bastano il tono e il verbo: ***Mi fa** un caffè? · **Vorrei** un caffè.*
+- Sorry ha tre traduzioni: ***Permesso!*** (voglio passare) · ***Come, scusi?*** (non ho sentito) · ***Mi dispiace.*** (è successo qualcosa di brutto)
+- I love it! diventa ***Mi piace moltissimo!*** Con *amare*, in italiano, si va piano.
+
+> Se un italiano dice *devi venire a cena!*, la cena forse c'è davvero. Per scoprirlo basta una parola: *quando?*
+
+### Parole
+per mestiere = by trade, for a living [espr; il mestiere]
+il cono = cone, ice-cream cone [m; cono o coppetta?]
+il poliziotto = policeman, police officer [m; la poliziotta]
+il siluro = torpedo [m; anche un pesce di fiume]
+la fornace = kiln, brickworks [f; una stanza caldissima è una fornace]
+la teglia = baking tin, roasting tray [f; la pizza in teglia]
+
+### Esercizi
+? How are you? al supermercato, detto da un vicino. Come lo traduci? {Ciao, tutto bene? | Di che cosa soffre? | Come è fatto Lei?} = "How are you?" at the supermarket, from a neighbour. How do you translate it?
+? Vuoi scendere da un autobus pieno. Che cosa dici? {Permesso! | Mi dispiace! | Come, scusi?} = You want to get off a crowded bus. What do you say?
+? Non hai sentito il prezzo. Che cosa dici? {Come, scusi? | Permesso? | Condoglianze.} = You didn't catch the price. What do you say?
+? Un collega comincia il turno e tu esci. Che cosa gli dici? {Buon lavoro! | Buon appetito! | Crepi!} = A colleague is starting a shift and you're leaving. What do you say?
+? «Mica male, questa torta!» Com'è la torta? {Molto buona | Pessima | Bruciata} = "This cake's not bad at all!" How is the cake?
+> Con tutto il ___, direttore, non sono d'accordo. → rispetto = With all due respect, sir, I don't agree.
+> ___ raccomando: chiudi la porta a chiave! → mi = Please make sure you lock the door!
+> Volevo chiederLe ___ domani posso uscire prima. → se = I was wondering if I could leave early tomorrow.
+! Scusi, sono perso: dov'è la stazione? → sono perso > mi sono perso = Excuse me, I'm lost: where's the station?
+~ Si presentò alle cinque con una teglia di lasagne. = She turned up at five with a tray of lasagne.
+@ Devi assolutamente venire a cena da noi, uno di questi giorni! → Che cosa conviene rispondere? {«Volentieri! Quando?» | «Perché?» | «Quanto costa?»} = You absolutely must come to dinner with us, one of these days!
+& Permesso? = Entri in casa d'altri | Buon rientro! = Un ospite torna a casa | In bocca al lupo! = Un amico ha un esame | Mi raccomando! = Affidi le chiavi a tuo figlio
+
+### Costruisci
+Con tutto il rispetto, non sono d'accordo. = With all due respect, I don't agree.
+Purtroppo no. | Mi dispiace, no. | Purtroppo, no. = I'm afraid not.
+Volevo chiederLe se posso uscire prima. | Volevo chiederLe se potrei uscire prima. | Volevo chiederLe se potevo uscire prima. = I was wondering if I could leave early. (formal)
+Scusi, mi sono perso. | Scusi, mi sono persa. | Mi scusi, mi sono perso. | Mi scusi, mi sono persa. = Excuse me, I'm lost. (formal)
+Mica male, questa torta! | Mica male questa torta! | Questa torta non è mica male! | Non è mica male, questa torta! | Non è affatto male, questa torta! = This cake's not bad at all!
+Era solo un modo di dire. | Era soltanto un modo di dire. | Era un modo di dire e basta. = It was only a figure of speech.
+
+## 328 | Chi parte oggi | Dati e opinioni
+img: moka
+goal: Dire che cosa mostrano i dati, e tenerlo separato da quello che ne pensi.
+breve: ***I dati mostrano che** partono in molti. **A mio parere**, fanno bene.*
+breve: ***uno su tre** · **il doppio rispetto al** 2006 · **in aumento, in calo***
+breve: ***Questo non significa che** + congiuntivo · **Un conto è** partire, **un altro è** scappare.*
+vedi: lettura:l13, gym:g10
+ok: Istat centocinquantaseimila
+parla: Scegli un dato sul tuo paese. Prima dillo senza commenti, poi di' che cosa ne pensi, poi di' che cosa il dato non spiega.
+
+### Storia
+Ho due fonti: le *statistiche|la statistica* e mia madre. = I have two sources: the statistics and my mother.
+
+I dati dicono che nel 2024 gli italiani *all'estero* erano più di sei milioni, il doppio rispetto al 2006. Mia madre dice che è uno solo, e che non telefona mai. = The figures say that in 2024 there were more than six million Italians abroad, twice as many as in 2006. My mother says there's only one, and that he never phones.
+
+I dati dicono che quell'anno sono partiti in centocinquantaseimila: nell'ultimo *decennio* non era mai successo. Mia madre dice che l'aereo delle sei era mezzo vuoto, e che quindi non c'era fretta. = The figures say that a hundred and fifty-six thousand left that year: it hadn't happened in the past decade. My mother says that the six o'clock plane was half empty, and that there was therefore no hurry.
+
+I dati dicono che partono molti *laureati|il laureato*. Mia madre dice che l'aveva sempre detto, lei: tutti quei libri! = The figures say that many of those leaving are graduates. My mother says she'd always said so: all those books!
+
+I dati dicono che tra le loro *mete|la meta* preferite c'è la Germania. Mia madre dice che a Berlino non c'è mai il sole. Le ho mandato una foto con il sole. Dice che è un'altra città. = The figures say that Germany is one of their favourite destinations. My mother says there's never any sun in Berlin. I sent her a photo with the sun. She says it's another city.
+
+I dati dicono che in poco più di un secolo, su tre che sono partiti, uno è tornato. Mia madre non dice niente. = The figures say that in little more than a century, out of every three who left, one came back. My mother says nothing.
+
+A Pasqua, in cucina, ho trovato due *orologi|l'orologio*, uno accanto all'altro. Sotto il primo c'era scritto «Qui». Sotto il secondo, «Berlino». = At Easter, in the kitchen, I found two clocks side by side. Under the first it said "Here". Under the second, "Berlin".
+«Mamma, a Berlino è la stessa ora.» = "Mum, it's the same time in Berlin."
+«Lo so» ha detto. «Ma quella è la tua.» = "I know," she said. "But that one's yours."
+? Che cosa pensa la madre del numero degli italiani all'estero? {Che gliene interessa uno solo | Che è sbagliato | Che è troppo basso}
+? Quando la madre non dice niente? {Quando si parla di chi torna | Quando si parla di Berlino | Quando si parla di libri}
+? Perché ha messo il secondo orologio? {Per sentirlo vicino | Perché il primo era rotto | Perché a Berlino è un'altra ora}
+
+### Lingua
+#### Dire i numeri
+- ***uno su tre** · **la metà** · **due terzi** · **un quarto** degli emigrati*
+- ***il doppio rispetto al** 2006 · **tre volte tanto** · **in media***
+- *Le partenze sono **in aumento**, i rientri **in calo**.*
+- Il punto e la virgola si scambiano: *156**.**000* sono centocinquantaseimila, *4**,**5* è quattro virgola cinque.
+---
+#### Il dato e quello che ne pensi
+| dato | opinione |
+|---|---|
+| ***I dati mostrano che** partono in molti.* | ***A mio parere** fanno bene.* |
+| ***Secondo l'Istat**…* | ***Secondo mia madre**…* |
+| ***Risulta che** sono raddoppiati.* | ***Ho l'impressione che** torneranno.* |
+| *Le partenze **sono aumentate**.* | ***È un peccato che** partano.* |
+---
+#### Attenti al salto
+- ***Questo non significa che** l'Italia **sia** vuota.* Tra il numero e la conclusione c'è un salto: guarda prima di saltare.
+- ***Il dato dice quanti, non perché.***
+- ***Un conto è** partire, **un altro è** scappare.* Sembrano la stessa cosa e non lo sono.
+- ***Resta da capire** se torneranno.*
+
+> *Mio cugino è partito e si è pentito.* Non è una statistica: è un cugino.
+
+### Parole
+la statistica = statistics, figure [f; le statistiche]
+all'estero = abroad [espr; andare all'estero]
+il decennio = decade [m; dieci anni; il secolo ne ha cento]
+il laureato = graduate [m; la laureata; laurearsi]
+la meta = destination; goal [f; attenti all'accento: la metà è il 50 per cento]
+l'orologio = clock, watch [m; l'orologiaio]
+
+### Esercizi
+? Ne sono partiti tre ed è tornato uno: è tornato ___. {uno su tre | tre su uno | la metà} = Three of them left and one came back: one in three came back.
+? Nel 2006 erano tre milioni, oggi sono sei: sono ___. {il doppio | la metà | un terzo} = In 2006 there were three million, today there are six: that's twice as many.
+? Quale di queste frasi è un dato? {Nel 2024 sono partiti in centocinquantaseimila | Fanno bene a partire | Purtroppo partono i migliori} = Which of these sentences is a fact?
+? Questo non significa che l'Italia ___ vuota. {sia | è | sarà} = This doesn't mean that Italy is empty.
+? Un conto è partire, ___ è scappare. {un altro | l'altra | nessuno} = It's one thing to leave, another to run away.
+> Il quattro virgola cinque per ___ degli abitanti vive all'estero. → cento = Four point five per cent of the inhabitants live abroad.
+> Le partenze sono ___ aumento, i rientri in calo. → in = Departures are rising, returns are falling.
+> È un peccato che ___ (partire) così tanti ragazzi. → partano / siano partiti = It's a pity that so many young people are leaving.
+! Sono il doppio rispetto del 2006. → del > al = There are twice as many as in 2006.
+~ Il dato dice quanti partono, non perché. = The figure says how many leave, not why.
+@ Due su tre non sono tornati, ma il perché resta da capire. → Che cosa non sappiamo? {Il motivo | Il numero | Il paese} = Two out of three didn't come back, but why remains to be understood.
+& uno su due = La metà | uno su quattro = Un quarto | due su tre = Due terzi | uno su dieci = Il dieci per cento | dieci su dieci = Tutti
+
+### Costruisci
+Uno su tre è tornato. | È tornato uno su tre. | Ne è tornato uno su tre. = One in three came back.
+Gli italiani all'estero sono il doppio rispetto al 2006. | Rispetto al 2006 gli italiani all'estero sono il doppio. | Rispetto al 2006, gli italiani all'estero sono raddoppiati. = There are twice as many Italians abroad as in 2006.
+I dati non dicono perché partono. | I dati non dicono perché partano. | Le statistiche non dicono perché partono. = The figures don't say why they leave.
+Questo non significa che l'Italia sia vuota. | Ciò non significa che l'Italia sia vuota. | Questo non vuol dire che l'Italia sia vuota. = This doesn't mean that Italy is empty.
+Un conto è partire, un altro è scappare. | Una cosa è partire, un'altra è scappare. = It's one thing to leave, another to run away.
+È un peccato che partano così tanti giovani. | È un peccato che così tanti giovani partano. | Peccato che partano così tanti giovani. | È un peccato che partano così tanti ragazzi. = It's a pity that so many young people are leaving.
+
+## 329 | Ripasso della settimana 47
+img: lanterna
+ok: Lina Busso Bedford
+
+### Romanzo | 47 | Il biglietto | Bedford
+A Bedford pioveva come piove sulle cartoline che nessuno compra. Mio padre aprì la porta di casa della nonna e restò fuori un momento. = In Bedford it was raining the way it rains on the postcards nobody buys. My father opened the door of Grandma's house and stayed outside for a moment.
+In un anno non aveva spostato niente: gli occhiali, la radio, il cappotto buono dietro la porta. = In a year he hadn't moved a thing: the glasses, the radio, the good coat behind the door.
+
+Bussò la vicina. La signora Lina, ottantasei anni, di Busso, in Molise: il marito aveva fatto mattoni per tutta la vita. «Ho visto la luce accesa» disse. «Per un attimo…» Non finì la frase. = The neighbour knocked. Signora Lina, eighty-six, from Busso, in Molise: her husband had made bricks all his life. "I saw the light on," she said. "For a moment…" She didn't finish the sentence.
+
+Misi le cartoline sul tavolo. Lei le guardò appena. = I put the postcards on the table. She barely glanced at them.
+«Le conosco. L'anno scorso, a ottobre, facevamo le parole crociate, come ogni giovedì. C'era un gioco con le prime lettere. Nora si è fermata, ha posato la matita ed è salita in camera. È scesa dopo tre ore.» = "I know them. Last year, in October, we were doing the crossword, as we did every Thursday. There was a puzzle with the first letters. Nora stopped, put down her pencil and went up to her room. She came down three hours later."
+«E che cosa ha detto?» = "And what did she say?"
+«"Sessantaquattro anni ci ho messo, Lina." E poi mi ha chiesto se mio nipote sapeva comprare un biglietto al computer.» = "'It's taken me sixty-four years, Lina.' And then she asked me if my grandson knew how to buy a ticket on the computer."
+
+Mio padre infilò una mano nella tasca del cappotto buono. C'erano un pettine, due caramelle e un foglio piegato in quattro. Londra–Torino, 27 novembre. La nonna era morta il 22. = My father slipped a hand into the pocket of the good coat. There were a comb, two sweets and a sheet of paper folded in four. London–Turin, 27 November. Grandma had died on 22 November.
+
+Allora l'aveva capito. Non sapeva se lui fosse vivo, non sapeva se la aspettasse ancora, e aveva comprato il biglietto lo stesso. = So she had understood. She didn't know whether he was alive, she didn't know whether he was still waiting for her, and she had bought the ticket all the same.
+
+«Mi aveva fatto giurare di non dire niente» disse Lina. «Era una sorpresa.» = "She'd made me swear not to say anything," said Lina. "It was a surprise."
+«Per lui?» = "For him?"
+«No. Per te.» = "No. For you."
+
+Mio padre mi passò il foglio. Sotto il nome di mia nonna ce n'era un altro. Passeggeri: due. = My father handed me the sheet of paper. Under my grandmother's name there was another one. Passengers: two.
+La seconda ero io. = The second was me.
+
+A gennaio ero partita per Torino da sola, con due mesi di ritardo. E avevo ancora, nel telefono, un messaggio di un minuto e venti che non avevo mai ascoltato. = In January I had set off for Turin alone, two months late. And I still had, on my phone, a message of one minute twenty that I had never listened to.
+«E adesso?» chiese mio padre. = "And now?" asked my father.
+«Adesso ci andiamo» dissi. «Siamo in due.» = "Now we're going," I said. "There are two of us."
+? Come aveva fatto Nora a capire il messaggio? {Con un gioco sulle prime lettere | Gliel'aveva detto Adele | Con una telefonata da Torino}
+? Quanto tempo era passato dalle cartoline? {Sessantaquattro anni | Due mesi | Diciannove anni}
+? Perché il biglietto non fu usato? {Nora morì pochi giorni prima | L'aereo non partì | Lui non rispose}
+? Chi era il secondo passeggero? {Emma | David | La signora Lina}
+
+### Costruisci
+Era una sorpresa per te. | È stata una sorpresa per te. = It was a surprise for you.
+Ci ho messo sessantaquattro anni. | Sessantaquattro anni ci ho messo. = It took me sixty-four years.
+Mi aveva fatto giurare di non dire niente. | Mi aveva fatto giurare di non dire nulla. = She had made me swear not to say anything.
+Comprò il biglietto senza sapere se lui fosse vivo. | Ha comprato il biglietto senza sapere se lui fosse vivo. | Comprò il biglietto senza sapere se lui era vivo. | Ha comprato il biglietto senza sapere se lui era vivo. = She bought the ticket without knowing whether he was alive.
+In un anno non aveva spostato niente. | In un anno non aveva spostato nulla. | Non aveva spostato niente in un anno. = In a year he hadn't moved a thing.
+Bussò la vicina. | Ha bussato la vicina. | La vicina bussò. | La vicina ha bussato. = The neighbour knocked. (storytelling)
+
+### Tocca a te | Lettera di un emigrante
+it: Scegli un anno e un posto: New York 1901, Bedford 1953, Berlino oggi, o un altro. Scrivi la lettera di chi è partito a chi è rimasto. Da 130 a 200 parole.
+en: Choose a year and a place: New York 1901, Bedford 1953, Berlin today, or another one. Write the letter that someone who has left sends to someone who has stayed. From 130 to 200 words.
+- Un verbo di mare, o un incontro per caso.
+- Una cosa che ti manca e una che non rimpiangi.
+- Un numero preciso: giorni, soldi, chilometri.
+- Qualcosa che non dici, ma che si capisce lo stesso.
+modello: Bedford, 3 novembre 1953. Cara Teresa, sono sbarcato a Dover con il mal di mare e una valigia, e da quattro settimane faccio mattoni. Me ne passano davanti migliaia al giorno: di notte li sogno, e si lamentano anche loro. Qui piove piano, come se non volesse disturbare. La gente è gentile: mi chiedono tutti come sto, ma se rispondo se ne vanno. Domenica, alla stazione, mi sono imbattuto in Carmine, il figlio del sarto. Com'è piccolo il mondo! Abbiamo parlato di fichi per due ore. Mi mancano i fichi, il sole e il rumore che fai quando apri le persiane. La vigna di tuo padre, invece, non la rimpiango per niente: diglielo, ma con calma. Qui bevono il tè, e ci mettono il latte. Io lo bevo, perché la signora che mi affitta la stanza mi guarda finché non ho finito. Ho messo da parte undici sterline. Non ti dico di venire, perché fa freddo, la stanza è piccola e il pane è bianco e molle. Ti dico soltanto che il letto l'ho comprato grande. Tuo Michele.

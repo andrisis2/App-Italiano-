@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–46 (dal Piemonte alla Sardegna, giorni 1–322) | scritte, controllate, provate |
-| 47–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–47 (dal Piemonte alla Sardegna, più gli italiani nel mondo, giorni 1–329) | scritte, controllate, provate |
+| 48–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 46)
+## Fili del romanzo da tenere in mano (dopo l'episodio 47)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -67,7 +67,10 @@ tabella.
   «il finale lo sapeva, lo teneva da parte». Dove andò nel '99 Gavino «l'avrà scritto da qualche parte» (→ l'agenda, ep. 48). La bobina 19 è **vuota**: «Resta solo una voce da registrare, e la conosci»,
   26 minuti di silenzio e in fondo tre note (→ ep. 48 e 52).
 - **Ep. 46 (Fonni, sotto la neve)**: la nipotina di Gavino, **Mariedda** (5 anni, conosce solo le maiuscole), legge le iniziali delle cartoline in ordine: **TI ASPETTO A TORINO NOR**. Manca la A, cioè
-  la ventesima cartolina (quella vista da Nina nel '68). Domanda aperta per l'ep. 47: **Nora se n'era accorta?**
+  la ventesima cartolina (quella vista da Nina nel '68).
+- **Ep. 47 (Bedford)**: con David nella casa di Nora, chiusa da un anno. La vicina **Lina** (86, di Busso, Molise) racconta: nell'ottobre 2025, facendo un acrostico nelle parole crociate, Nora capì le
+  iniziali («Sessantaquattro anni ci ho messo, Lina») e fece comprare dal nipote di Lina un biglietto **Londra–Torino, 27 novembre 2025**. Morì il **22**. Nella tasca del cappotto buono il foglio dice
+  **Passeggeri: due** — la seconda era **Emma**: era una sorpresa per lei. «Adesso ci andiamo. Siamo in due» (Emma e David). Il messaggio di 1'20'' (registrato il 21) è legato a quel viaggio: tenerlo per l'ep. 52.
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
