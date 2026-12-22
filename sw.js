@@ -1,10 +1,10 @@
-const CACHE = 'italiano-b2-v15';
+const CACHE = 'italiano-b2-v16';
 // path relativi: l'app è pubblicata su un sottopercorso di GitHub Pages (/App-Italiano-/),
 // path assoluti come '/index.html' puntano alla root del dominio e falliscono la precache.
 // (le immagini di avvio iOS in splash-ios/ non servono offline: iOS le legge solo all'installazione;
 // le illustrazioni grandi img/luoghi/<id>.webp entrano in cache la prima volta che si vedono)
 const ASSETS = [
-  './', './index.html', './knowledge.json', './manifest.json',
+  './', './index.html', './knowledge.json', './corso.json', './manifest.json',
   './icon.png', './apple-touch-icon.png', './splash.jpg', './splash-desktop.jpg', './andrea.jpg',
   './img/sfondo.webp', './img/cielo/alba.webp', './img/cielo/giorno.webp', './img/cielo/tramonto.webp', './img/cielo/notte.webp',
   './img/luoghi/alpesiusi-s.webp', './img/luoghi/amalfi-s.webp', './img/luoghi/amatriciana-s.webp', './img/luoghi/arancino-s.webp',

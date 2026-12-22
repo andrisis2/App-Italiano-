@@ -1,0 +1,587 @@
+# Settimana 24 | Marche: mare, mani, leggende | Verbs that behave oddly | Marche
+
+## 162 | Ancona, il gomito d'Italia | Ho corso, sono corso: due ausiliari
+img: conero
+goal: Choose between «ho» and «sono» with verbs that take both: correre, salire, cambiare, finire.
+breve: A destination or a change → **essere**: *Sono **corsa** a casa. Tutto **è cambiato**.*
+breve: An activity or an object → **avere**: *Ho **corso** un'ora. Ho **cambiato** idea.*
+breve: *Il film **è finito*** · ***Ho finito** il libro*. Ask: is there a direct object? Then **avere**.
+vedi: gym:g07, ref:r014
+parla: Racconta una giornata in cui sei corso da una parte all'altra. Usa salire, scendere, finire e cambiare.
+
+### Storia
+Di solito, in Italia, sorgo da un mare e tramonto in un altro. = Normally, in Italy, I rise from one sea and set in another.
+Ad Ancona no: a giugno esco dall'acqua la mattina e torno in acqua la sera, nello stesso mare. = Not in Ancona: in June I come out of the water in the morning and go back into it in the evening, in the same sea.
+Merito di un *promontorio* piegato come un braccio. = It's thanks to a headland bent like an arm.
+I Greci di Siracusa, scappati da un *tiranno*, lo videro dalle navi e dissero «ankón»: *gomito*. = The Greeks of Syracuse, who had fled from a tyrant, saw it from their ships and said "ankón": elbow.
+Da allora il nome non è cambiato. = Since then the name hasn't changed.
+
+Nel 1173 i soldati del Barbarossa assediavano la città da mesi. = In 1173 Barbarossa's soldiers had been besieging the city for months.
+Davanti alle loro macchine c'era una botte piena di pece: bastava accenderla, ma nessuno aveva il coraggio di uscire. = In front of their machines stood a barrel full of pitch: you only had to light it, but nobody was brave enough to go out.
+È uscita una *vedova*, Stamira. = A widow came out, Stamira.
+È corsa fino alla botte, l'ha spaccata con un'ascia, *le ha dato fuoco|dare fuoco a* ed è rimasta lì, sotto le frecce, a guardare la *fiamma* che saliva. = She ran to the barrel, split it with an axe, set fire to it and stayed there, under the arrows, watching the flame rise.
+Non è più tornata. = She never came back.
+Quella sera sono sceso in mare più tardi del solito. = That evening I went down into the sea later than usual.
+
+Nel Settecento costruirono nel porto un'isola a cinque angoli, per la *quarantena* di chi arrivava dall'Oriente. = In the eighteenth century they built an island with five corners in the harbour, for the quarantine of those arriving from the East.
+Li ricordo: hanno salito e sceso le stesse scale per quaranta giorni. = I remember them: they went up and down the same stairs for forty days.
+Una bambina mi salutava sempre dalla finestra. = One little girl always used to wave to me from the window.
+Per lei, ogni sera, ho cambiato colore. = For her, every evening, I changed colour.
+? Chi racconta? {Il sole | Un marinaio | Un soldato}
+? Perché i Greci chiamarono così la città? {Il promontorio sembra un gomito piegato | Era il nome del loro re | C'erano molte frecce}
+? Che cosa fece Stamira? {Diede fuoco alla botte sotto le frecce | Aprì le porte ai nemici | Scappò dall'assedio}
+
+### Lingua
+#### One verb, two auxiliaries
+Some verbs of movement and change take **both**. The question is always the same: *is there an object, or just an activity?* Then **avere**. *Is there a destination, or a change?* Then **essere**.
+
+| essere | avere |
+|---|---|
+| *Sono **corso** a casa.* | *Ho **corso** per un'ora.* |
+| *Siamo **saliti** in terrazza.* | *Abbiamo **salito** le scale.* |
+| *Il film è **finito**.* | *Ho **finito** i soldi.* |
+| *Tutto è **cambiato**.* | *Ho **cambiato** lavoro.* |
+| *L'estate è **passata**.* | *Ho **passato** l'estate al mare.* |
+| *I prezzi sono **aumentati**.* | *Hanno **aumentato** i prezzi.* |
+---
+#### Either will do
+
+- Weather: *È piovuto* / *Ha piovuto tutta la notte.*
+- ***Vivere***: *È vissuto* / *Ha vissuto cent'anni.*
+- ***Dovere, potere, volere*** borrow the auxiliary of the next verb: *Sono dovut**a** partire* (or *Ho dovuto partire*). With a reflexive: ***mi sono** dovuto alzare*, but ***ho** dovuto alzar**mi***.
+---
+#### When the auxiliary changes the meaning
+
+| | |
+|---|---|
+| *La riunione **è saltata**.* | It's been called off. |
+| *Ho **saltato** la cena.* | I skipped dinner. |
+| *Mi **sei mancato**.* | I missed you. |
+| *Ho **mancato** il treno per un minuto.* | I missed the train by a minute. |
+| *Mi **è servito** un martello.* | I needed a hammer. |
+| *Ha **servito** a tavola.* | He served at table. |
+
+> Agreement comes free with *essere*: *sono cors**a**, siamo salit**i***. With *avere*, never: *Anna ha cors**o***.
+
+### Parole
+il promontorio = headland, promontory [m]
+il tiranno = tyrant [m]
+il gomito = elbow [m; pl. i gomiti]
+la vedova = widow [f; il vedovo]
+dare fuoco a = to set fire to [espr; le ha dato fuoco]
+la fiamma = flame [f; una vecchia fiamma, an old flame]
+la quarantena = quarantine [f; from «quaranta»: a Venetian word]
+
+### Esercizi
+? ___ corso tutta la mattina e adesso ho fame. {Ho | Sono | Mi sono} = I've been running all morning and now I'm hungry.
+? Marta ___ corsa a casa appena l'ha saputo. {è | ha | si è} = Marta ran home as soon as she heard.
+? I prezzi ___ aumentati di nuovo. {sono | hanno | stanno} = Prices have gone up again.
+? Nonno ___ salito tutte le scale da solo. {ha | è | si è} = Grandad climbed all the stairs by himself.
+? Quanti anni ___ passati! {sono | hanno | stanno} = How many years have gone by!
+> Con «cambiare»: In dieci anni il quartiere ___ molto. → è cambiato = In ten years the neighbourhood has changed a lot.
+> Con «cambiare»: In dieci anni Anna ___ lavoro tre volte. → ha cambiato = In ten years Anna has changed jobs three times.
+> Riscrivi: Ho dovuto alzarmi alle cinque. → Mi ___ alzare alle cinque. → sono dovuto / sono dovuta = I had to get up at five.
+! Lo spettacolo ha finito alle undici. → ha finito > è finito = The show ended at eleven.
+~ È scesa in cantina a prendere il vino. = She went down to the cellar to get the wine.
+@ La riunione di domani è saltata. → Che cosa vuol dire? {Che non si farà | Che sarà più lunga | Che è già finita bene} = Tomorrow's meeting has been called off.
+& ho sceso = le scale | sono sceso = in cantina | ho cambiato = idea | sono cambiato = molto, in questi anni
+
+### Costruisci
+Sono corsa alla stazione, ma il treno era già partito. | Sono corso alla stazione, ma il treno era già partito. = I ran to the station, but the train had already left.
+Abbiamo corso per un'ora lungo il mare. | Abbiamo corso un'ora lungo il mare. = We ran along the sea for an hour.
+Ho cambiato idea, ma la situazione non è cambiata. = I've changed my mind, but the situation hasn't changed.
+Qualcuno ha dato fuoco alla barca durante la notte. | Qualcuno ha dato fuoco alla barca di notte. = Somebody set fire to the boat during the night.
+Mi fa male il gomito da quando sono caduto. | Mi fa male il gomito da quando sono caduta. = My elbow has been hurting since I fell.
+Hanno passato quaranta giorni in quarantena. = They spent forty days in quarantine.
+
+## 163 | La casa che volò | Contare su, tenere a, trattarsi di
+img: conero
+goal: Get the little words right: conto su di te, ci tengo, si tratta di, me ne occupo io.
+breve: ***contare su · fidarsi di · tenerci a · rinunciare a · occuparsi di · dipendere da***.
+breve: **a / in / su → ci**: *Ci conto!* · **di → ne**: *Me **ne** occupo io.*
+breve: ***Si tratta di*** never has a subject: *Il film **parla di**…*, not *si tratta di*.
+vedi: gym:g06, gym:g05, ref:r009
+parla: Su chi puoi contare davvero? A che cosa tieni di più? A che cosa non rinunceresti mai?
+
+### Storia
+Signori, è il comandante che vi parla. = Ladies and gentlemen, this is your captain speaking.
+Fra poco *atterreremo|atterrare* ad Ancona. = We'll shortly be landing in Ancona.
+So che molti di voi *ci tengono|tenerci a* a sapere come fa a volare una macchina di sessanta tonnellate. = I know that many of you are keen to know how a machine weighing sixty tonnes manages to fly.
+Me lo chiedo anch'io, da ventisei anni. = I've been wondering too, for twenty-six years.
+
+Guardate a destra: quella cupola è Loreto. = Look to your right: that dome is Loreto.
+Sotto la cupola c'è una casa. *Si tratta di|trattarsi di* tre pareti di pietra: niente *motore*, niente ali. = Under the dome there's a house. It's a matter of three stone walls: no engine, no wings.
+Eppure, secondo la tradizione, nel 1291 gli angeli la sollevarono da Nazaret e partirono. = And yet, according to tradition, in 1291 the angels lifted it from Nazareth and took off.
+*Fecero scalo|fare scalo* in Croazia; poi qui vicino, ad Ancona; poi in un bosco, dove i ladri derubavano i *pellegrini*; poi nel campo di due fratelli che litigavano per le offerte. = They made a stopover in Croatia; then near here, in Ancona; then in a wood, where thieves robbed the pilgrims; then in the field of two brothers who quarrelled over the offerings.
+Il 10 dicembre 1294 la posarono in mezzo a una strada: la strada, almeno, era di tutti. = On 10 December 1294 they set it down in the middle of a road: a road, at least, belonged to everybody.
+
+Per alcuni storici le pietre arrivarono per nave, a cura di una famiglia nobile. = According to some historians the stones came by ship, courtesy of a noble family.
+Il cognome? Angeli. = Their surname? Angeli.
+Io non mi occupo di miracoli, ma dal 1920 la Madonna di Loreto protegge chi vola, e a queste cose, quassù, ci teniamo. = I don't deal with miracles, but since 1920 Our Lady of Loreto has protected those who fly, and up here these things matter to us.
+
+Potete *contare su* due motori, su una collega bravissima e su di me. = You can count on two engines, on an excellent co-pilot and on me.
+*Allacciate|allacciare* le cinture, e se sentite un colpo non preoccupatevi. = Fasten your seat belts, and if you feel a bump don't worry.
+Anche gli angeli hanno dovuto provare cinque volte, prima di trovare la pista giusta. = Even the angels had to try five times before finding the right runway.
+? Chi parla? {Il comandante di un aereo | Una guida di Loreto | Un angelo}
+? Perché la casa cambiò posto tante volte? {Ladri e fratelli avidi rovinavano tutto | Era troppo pesante | Mancavano le strade}
+? Che cosa suggeriscono alcuni storici? {Che la trasportò una famiglia di nome Angeli | Che la costruirono i pellegrini | Che non è mai esistita Loreto}
+
+### Lingua
+#### Verbs that come with a preposition
+Learn them as one word. The preposition is part of the verb.
+
+| | |
+|---|---|
+| ***contare su*** | *Conto **su** di te.* |
+| ***fidarsi di · accorgersi di · occuparsi di*** | *Non mi fido **di** lui.* |
+| ***rendersi conto di · innamorarsi di · scusarsi di*** | *Mi scuso **del** ritardo.* |
+| ***rinunciare a · abituarsi a · riuscire a*** | *Non rinuncio **al** caffè.* |
+| ***dipendere da · distinguersi da*** | *Dipende **dal** tempo.* |
+---
+#### Then the preposition turns into «ci» or «ne»
+
+- **a, su, in → ci**: *Posso contare sul tuo aiuto? — **Ci** puoi contare.* · *Non **ci** rinuncio.*
+- **di → ne**: *Chi si occupa della cena? — Me **ne** occupo io.* · *Non se **n**'è accorto nessuno.*
+- For people, keep the pronoun: *Conto **su di te*** · *Mi fido **di lei***.
+---
+#### «Tenerci» and «trattarsi»
+
+- ***Ci tengo*** = it matters to me. *Ci tengo **a** questa casa. Ci tengo **che** tu **venga**.* (subjunctive)
+- ***Si tratta di*** = it's a matter of. **No subject, ever**, and always singular: *Si tratta di due errori.*
+- So not *il libro si tratta di* ✗, but *il libro **parla di** / **tratta di** una famiglia* ✓.
+
+> *Su di me, su di te, su di lui*: with a personal pronoun *su* asks for a little *di*. So do *senza* (*senza di te*) and *dopo* (*dopo di voi*).
+
+### Parole
+atterrare = to land [v; il contrario: decollare]
+tenerci a = to care about, to be keen on [espr; ci tengo molto]
+trattarsi di = to be a matter of [espr; di che si tratta?]
+il motore = engine, motor [m; il motore di ricerca, search engine]
+fare scalo = to stop over [espr; un volo senza scali]
+il pellegrino = pilgrim [m; f. la pellegrina]
+contare su = to count on, to rely on [espr]
+allacciare = to fasten, to do up [v; le cinture, le scarpe]
+
+### Esercizi
+? Se hai problemi, conta pure ___ di noi. {su | in | a} = If you have any problems, feel free to count on us.
+? Non è un furto: si ___ di un errore. {tratta | trattano | tratto} = It isn't a theft: it's a mistake.
+? Il prezzo dipende ___ stagione. {dalla | della | alla} = The price depends on the season.
+? Ci tengo molto ___ questa foto. {a | di | su} = This photo means a lot to me.
+? Non si è accorto ___ niente. {di | a | da} = He didn't notice anything.
+> Con «ne» o «ci»: Mi occupo io dei biglietti. → Me ___ occupo io. → ne = I'll take care of it.
+> Con «ne» o «ci»: Conto sul tuo silenzio. → ___ conto! → Ci = I'm counting on it!
+> Con «rinunciare»: Senza zucchero non bevo il caffè, e non lo bevo più. → Ho ___ caffè. → rinunciato al = I've given up coffee.
+! Il romanzo si tratta di un viaggio. → si tratta > tratta / parla = The novel is about a journey.
+~ Ci tengo che tu venga con noi. = It matters to me that you come with us.
+@ Facciamo scalo a Roma e atterriamo a Palermo alle nove. → È un volo diretto? {No, si ferma a Roma | Sì, senza fermate | No, si ferma a Palermo} = We stop over in Rome and land in Palermo at nine.
+& contare = su | fidarsi = di | rinunciare = a | dipendere = da
+
+### Costruisci
+Puoi contare su di me. = You can count on me.
+Si tratta solo di aspettare qualche minuto. = It's just a matter of waiting a few minutes.
+Non mi ero accorto che stavamo atterrando. | Non mi ero accorta che stavamo atterrando. = I hadn't noticed that we were landing.
+Se ne occupano gli angeli. = The angels are taking care of it.
+A questa medaglia ci tengo molto. | Ci tengo molto a questa medaglia. | Tengo molto a questa medaglia. = This medal means a lot to me.
+Abbiamo fatto scalo due volte prima di arrivare a casa. = We stopped over twice before getting home.
+
+## 164 | La fisarmonica di Castelfidardo | Mi manca, mi serve, mi tocca: verbi come piacere
+img: conero
+goal: Say what you miss, need, feel like and have to do: mi manca, mi serve, mi va, mi tocca.
+breve: The thing is the subject: ***Mi mancano** due viti.* · ***Gli serve** silenzio.*
+breve: ***Tocca a te*** = it's your turn · ***mi tocca** pagare* = I'm stuck with paying.
+breve: In the past: **essere**: *Mi **è mancata** la musica. Gli **sono serviti** due giorni.*
+vedi: gym:g04, ref:r003
+parla: Che cosa ti manca del posto in cui sei nato? Che cosa ti serve per essere felice? A chi tocca, a casa tua, fare i lavori noiosi?
+
+### Storia
+Arrivai a Castelfidardo sulle spalle di un austriaco. = I arrived in Castelfidardo on the shoulders of an Austrian.
+Era il 1863: lui andava a Loreto a piedi, e a cena gli mancava solo un piatto caldo. = It was 1863: he was walking to Loreto, and for supper all he lacked was a hot meal.
+I Soprani, che erano *mezzadri|il mezzadro*, gli diedero la minestra e un letto. = The Sopranis, who were sharecroppers, gave him soup and a bed.
+La mattina dopo lui ripartì. Io no. = Next morning he set off again. I didn't.
+
+Su questo punto esistono tre versioni. = On this point there are three versions.
+La prima: all'austriaco non piaceva restare in debito, e *per sdebitarsi|sdebitarsi* mi regalò al figlio, Paolo. = The first: the Austrian didn't like being in debt, and to repay them he gave me to their son, Paolo.
+La seconda: Paolo mi comprò. = The second: Paolo bought me.
+La terza: all'austriaco servirono parecchi chilometri per accorgersi che gli mancava qualcosa. = The third: it took the Austrian a good many kilometres to notice that he was missing something.
+
+Di sicuro quella notte Paolo mi portò in cantina e mi *smontò|smontare*: le *viti*, i *tasti|il tasto*, il *mantice*. = What is certain is that Paolo took me down to the cellar that night and took me apart: the screws, the keys, the bellows.
+«Che cosa ti serve?» gli chiedevano i fratelli. = "What do you need?" his brothers would ask him.
+«Mi serve silenzio.» = "I need silence."
+Rimontarmi non gli riuscì, gli avanzava sempre un pezzo; allora ne costruì un'altra, poi cento, e le vendeva ai pellegrini. = He couldn't manage to put me back together, there was always one piece left over; so he built another one, then a hundred, and sold them to the pilgrims.
+Nel 1900, a Parigi, lo ricevette il presidente della Repubblica. = In 1900, in Paris, the President of the Republic received him.
+
+Qual è la versione vera? = Which is the true version?
+Ve la direi volentieri, ma mi manca ancora una vite, e senza quella non mi esce un suono. = I'd gladly tell you, but I'm still missing a screw, and without it I can't make a sound.
+? Chi racconta? {La fisarmonica del pellegrino | Paolo Soprani | Il pellegrino}
+? Che cosa suggerisce la terza versione? {Che Paolo la rubò | Che Paolo la pagò troppo | Che l'austriaco la buttò via}
+? Che cosa fece Paolo quella notte? {La smontò per capire com'era fatta | La suonò fino all'alba | La nascose in un campo}
+
+### Lingua
+#### Upside-down verbs
+You know *mi piace*. There's a whole family like it: the thing is the subject, the person is ***a***.
+
+| | |
+|---|---|
+| ***mancare*** | ***Mi mancano** gli amici.* I miss my friends. |
+| ***servire*** | ***Ti serve** una mano?* Do you need a hand? |
+| ***andare*** | ***Non mi va** di uscire.* I don't feel like going out. |
+| ***toccare*** | ***Tocca a te**.* It's your turn. |
+| ***restare · avanzare*** | ***Ci restano** due giorni. **Ci avanza** un posto.* |
+| ***dispiacere · interessare · convenire*** | ***Le dispiace** aspettare?* |
+---
+#### In the past: always «essere»
+
+- *Mi **sei mancato**.* (you, a man, to me) · *Le **sono mancate** le montagne.*
+- *Gli **è servita** una settimana.* · *Ci **è toccato** pagare.*
+
+#### *Tocca* has two faces
+
+- ***Tocca a me***: my turn. *A chi tocca?* is what you say at the baker's.
+- ***Mi tocca** + infinitive*: I've no choice. *Mi tocca rifare tutto.*
+
+> *I miss you*: don't translate, turn it over. **You** are missing **to me**: ***mi manchi***. Say *ti manco* and you've told them they miss you.
+
+### Parole
+il mezzadro = sharecropper [m; half the crop went to the landowner]
+sdebitarsi = to repay a kindness [v; il debito]
+smontare = to take apart, to dismantle [v; montare, rimontare]
+la vite = screw; vine [f; same word, two plants]
+il tasto = key (piano, keyboard); button [m; un tasto dolente, a sore point]
+il mantice = bellows [m]
+
+### Esercizi
+? A Paolo ___ due viti. {servono | serve | serviamo} = Paolo needs two screws.
+? ___ mancano i miei fratelli. {Mi | Io | Me} = I miss my brothers.
+? Oggi a chi ___ lavare i piatti? {tocca | va | manca} = Whose turn is it to wash up today?
+? Stasera non mi ___ di parlare con nessuno. {va | sta | viene} = I don't feel like talking to anybody tonight.
+? Ci ___ toccato rifare tutto. {è | ha | abbiamo} = We had to do it all again.
+> Con «mancare»: Sento la tua mancanza. → Mi ___. → manchi = I miss you.
+> Con «servire»: Abbiamo bisogno di tre volontari. → Ci ___ tre volontari. → servono = We need three volunteers.
+> Con «mancare», al passato: Ho sentito la mancanza di Anna. → Anna mi ___ molto. → è mancata = I missed Anna a lot.
+! Manco molto la mia famiglia. → Manco > Mi manca = I miss my family a lot.
+~ Domani tocca a noi portare da bere. = Tomorrow it's our turn to bring the drinks.
+@ Mi avanzano due biglietti per il concerto. → Che cosa vuole dire? {Ne ha due di troppo | Gliene mancano due | Li ha persi} = I've got two spare tickets for the concert.
+& mi manca = vorrei che fosse qui | mi serve = ne ho bisogno | tocca a me = è il mio turno | mi avanza = ne ho in più
+
+### Costruisci
+Mi mancano due viti e un po' di pazienza. = I'm missing two screws and a bit of patience.
+Adesso tocca a te raccontare. | Ora tocca a te raccontare. = Now it's your turn to tell the story.
+Che cosa ti serve per smontarla? | Cosa ti serve per smontarla? | Che cosa ti serve per smontarlo? | Cosa ti serve per smontarlo? = What do you need to take it apart?
+Per sdebitarmi, ti invito a cena. = To repay you, I'm inviting you to dinner.
+Gli sei mancata molto. | Gli sei mancato molto. | Gli sei mancata tanto. | Gli sei mancato tanto. = He missed you a lot.
+Non ci resta che ricominciare. | Non ci resta altro che ricominciare. = All we can do is start again.
+
+## 165 | Ascoli, travertino e olive | Conviene, occorre, risulta: i verbi impersonali
+img: piazza
+goal: Give advice without saying «devi»: conviene, occorre, basta, risulta, vale la pena.
+breve: ***conviene, bisogna, basta*** + infinitive · + ***che*** + subjunctive: *Conviene che tu **parta***.
+breve: With nouns they agree: ***bastano** due uova, **occorrono** tre firme*. Never *bisogna un…*.
+breve: ***risulta che*** = the records show · ***vale la pena*** = it's worth it.
+vedi: gym:g01, ref:r001
+parla: Spiega a un amico come si prepara il tuo piatto preferito usando occorre, basta, conviene e bisogna. Mai «devi»!
+
+### Storia
+*Verbale* della riunione segreta dei cuochi di Ascoli, inizio Ottocento. = Minutes of the secret meeting of the cooks of Ascoli, early nineteenth century.
+Fuori piove, e il travertino della piazza brilla come il pavimento di un salotto. = It is raining outside, and the travertine of the square shines like a drawing-room floor.
+Presenti: undici cuochi e un garzone. Assente il cuoco del vescovo: ha la tosse, conveniva lasciarlo a casa. = Present: eleven cooks and a kitchen boy. Absent, the bishop's cook: he has a cough, and it was wiser to leave him at home.
+
+Primo punto: la carne. = Item one: the meat.
+Risulta che nelle *dispense|la dispensa* dei signori ce ne sia troppa: manzo, maiale, pollo, regali obbligatori dei contadini. = It appears that there is too much of it in the gentry's larders: beef, pork, chicken, compulsory gifts from the peasants.
+Buttarla è peccato, mangiarla ci è proibito (e infatti lo facciamo). = Throwing it away is a sin, eating it is forbidden to us (and that is indeed what we do).
+
+Secondo punto: occorre un'idea. = Item two: an idea is required.
+Si propone di *tritare* tutto, con uova, formaggio e noce moscata, e di nasconderlo. = It is proposed to mince the lot, with eggs, cheese and nutmeg, and to hide it.
+«Dove?» = "Where?"
+Lungo silenzio: si sente solo il garzone che mangia le olive. = Long silence: all that can be heard is the kitchen boy eating the olives.
+Tutti lo guardano. = Everyone looks at him.
+
+Terzo punto: l'oliva di qui è grande e tenera; basta un taglio a spirale per togliere il *nocciolo*. = Item three: our local olive is big and tender; one spiral cut is enough to take out the stone.
+Poi si riempie, *si impana|impanare*, *si frigge|friggere*. = Then it is stuffed, breaded, fried.
+Si decide *all'unanimità* che non occorre informare i padroni. = It is decided unanimously that there is no need to inform the masters.
+
+La riunione finisce alle tre, perché sono finite le olive. = The meeting ends at three, because the olives have run out.
+Il verbale è *unto*: ce ne scusiamo. = The minutes are greasy: we apologise.
+? Qual è il problema dei cuochi? {C'è troppa carne da consumare | Non c'è abbastanza carne | I padroni sono malati}
+? Chi suggerisce la soluzione senza volerlo? {Il garzone che mangia le olive | Il cuoco del vescovo | Un contadino}
+? Perché il verbale è unto? {Hanno fritto e mangiato mentre scrivevano | Piove nella cantina | È caduto nella minestra del vescovo}
+
+### Lingua
+#### Verbs with nobody in them
+
+| | + infinitive | + che + subjunctive | + noun |
+|---|---|---|---|
+| ***bisogna*** must | *Bisogna **partire**.* | *Bisogna che tu **parta**.* | ✗ never |
+| ***occorre*** formal | *Occorre **firmare**.* | *Occorre che lei **firmi**.* | *Occorron**o** due firme.* |
+| ***conviene*** it's wiser | *Conviene **aspettare**.* | *Conviene che **aspettiate**.* | ✗ |
+| ***basta*** it's enough | *Basta **chiedere**.* | *Basta che tu **chieda**.* | *Bastan**o** due uova.* |
+| ***ci vuole*** it takes | ✗ | *Ci vuole che **piova**.* | *Ci voglion**o** tre ore.* |
+---
+#### With a person inside
+
+- ***Ti** conviene prendere il treno.* = You'd be better off taking the train.
+- ***Mi** basta un minuto.* · ***Gli** occorre un documento.*
+
+#### What the papers say
+
+- ***Risulta che*** + indicative (it's on file) or subjunctive (we're told): *Risulta che **ha** / **abbia** pagato.*
+- ***Vale la pena** (di)*: *Vale la pena di provare.* · *Non **ne** vale la pena.*
+- ***Capita, succede*** + ***di / che***: *Capita **di** sbagliare. Succede **che** uno si perda.*
+
+> *Bisogna* scolds everybody, *occorre* wears a tie, *conviene* is on your side.
+
+### Parole
+il verbale = minutes (of a meeting); police report [m; mettere a verbale]
+la dispensa = larder, pantry [f]
+tritare = to mince, to chop finely [v; la carne tritata]
+il nocciolo = stone, pit [m; il nòcciolo della questione, the heart of the matter]
+impanare = to coat in breadcrumbs [v; il pangrattato]
+friggere = to fry [v; fritto; il fritto misto]
+all'unanimità = unanimously [espr]
+unto = greasy [agg; also noun: una macchia di unto]
+
+### Esercizi
+? ___ tre uova e un po' di farina. {Occorrono | Occorre | Bisogna} = Three eggs and a little flour are needed.
+? ___ prenotare: d'estate è sempre pieno. {Conviene | Occorrono | Bastano} = It's best to book: in summer it's always full.
+? Bisogna che qualcuno ___ i padroni. {avverta | avverte | avvertirà} = Somebody has to warn the masters.
+? ___ un taglio solo per togliere il nocciolo. {Basta | Bastano | Bisogna} = A single cut is enough to take out the stone.
+? È un film noioso: non ne ___ la pena. {vale | conviene | serve} = It's a boring film: it isn't worth it.
+> Più formale: Ci vuole una firma. → ___ una firma. → Occorre / È necessaria = A signature is required.
+> Al congiuntivo: Conviene partire subito. → Conviene che noi ___ subito. → partiamo = We'd better leave at once.
+> Con «bastare», al passato: Sono servite solo due parole. → Mi sono ___ due parole. → bastate = Two words were enough for me.
+! Bisogna una padella più grande. → Bisogna > Serve / Occorre / Ci vuole = You need a bigger frying pan.
+~ Ti conviene friggere poche olive alla volta. = You'd better fry a few olives at a time.
+@ Per riempire cento olive ci vuole una mattina intera. → Com'è questo lavoro? {Lento | Veloce | Pericoloso} = It takes a whole morning to stuff a hundred olives.
+& tritare = la carne | togliere = il nocciolo | impanare = la cotoletta | firmare = il verbale
+
+### Costruisci
+Bastano tre ingredienti, ma ci vuole pazienza. | Bastano tre ingredienti, ma serve pazienza. | Bastano tre ingredienti, ma occorre pazienza. = Three ingredients are enough, but you need patience.
+Bisogna che qualcuno scriva il verbale. | Occorre che qualcuno scriva il verbale. = Somebody has to write the minutes.
+Non ti conviene discutere con un cuoco. = You'd better not argue with a cook.
+Risulta che la dispensa era vuota. | Risulta che la dispensa fosse vuota. = According to the records, the larder was empty.
+Hanno deciso all'unanimità di friggere tutto. = They decided unanimously to fry everything.
+Vale la pena di provare. | Vale la pena provare. = It's worth trying.
+
+## 166 | La Sibilla dell'Appennino | Si vede che, si fa per dire: le frasi fatte col «si»
+img: castelluccio
+goal: Use the ready-made «si» phrases that make you sound at home: si vede che, si sa, non si sa mai.
+breve: ***Si vede che*** = evidently · ***si sa*** = as we all know · ***si capisce*** = naturally.
+breve: ***Si fa per dire*** = so to speak · ***non si sa mai*** = just in case.
+breve: ***Non se ne parla*** = out of the question · ***ci si arrangia*** = one gets by.
+vedi: gym:g08, ref:r005
+parla: Inventa il regolamento di un albergo impossibile: almeno cinque regole, almeno tre frasi col «si».
+
+### Storia
+Gentile cavaliere, benvenuto alla *Grotta* della Sibilla, duemila metri sul mare, vista sull'aldilà. = Dear knight, welcome to the Sibyl's Cave, two thousand metres above sea level, view of the afterlife.
+Per un *soggiorno* sereno, La preghiamo di leggere il *regolamento*. = For a peaceful stay, please read the house rules.
+
+1. All'ingresso si lascia la firma sulla roccia. Lo fanno tutti: si vede che ci tengono. = 1. Guests leave their signature on the rock at the entrance. Everyone does: evidently it matters to them.
+2. Qui è tutto gratis, *si fa per dire*: si paga con l'anima. = 2. Everything here is free, so to speak: you pay with your soul.
+3. Si può ripartire solo l'ottavo, il trentesimo o il trecentotrentesimo giorno. Chi si ferma un anno resta per sempre, si capisce. = 3. You may leave only on the eighth, the thirtieth or the three hundred and thirtieth day. Anyone who stays a year stays for ever, naturally.
+4. Il venerdì a mezzanotte la direzione e il personale si trasformano in *serpenti*. Il servizio riprende dopo ventiquattro ore. Ci scusiamo per il *disagio*. = 4. On Fridays at midnight the management and staff turn into snakes. Service resumes after twenty-four hours. We apologise for the inconvenience.
+5. Di sera le nostre fate scendono nei paesi: insegnano alle ragazze a *filare* e ballano con i pastori. Hanno i piedi di capra. Si prega di non farlo notare. = 5. In the evenings our fairies go down to the villages: they teach the girls to spin and dance with the shepherds. They have goat's feet. Kindly do not point this out.
+6. Le fate rientrano prima dell'alba. Una volta hanno fatto tardi, e dalla fretta hanno lasciato una strada sul fianco del monte Vettore. Si vede ancora. = 6. The fairies return before dawn. Once they were late, and in their hurry they left a road on the side of Monte Vettore. It can still be seen.
+
+Avviso: l'ingresso è chiuso. = Notice: the entrance is closed.
+Nel Novecento qualcuno, per allargarlo, ha usato l'esplosivo, e si è chiuso del tutto. = In the twentieth century somebody used explosives to widen it, and it closed completely.
+Il regolamento resta valido: *non si sa mai*. = The rules remain in force: you never know.
+? Che cosa succede il venerdì a mezzanotte? {Tutti diventano serpenti | Si balla in paese | Si paga il conto}
+? Che cosa è meglio non dire alle fate? {Che hanno i piedi di capra | Che ballano male | Che è tardi}
+? Perché oggi non si può entrare? {Un'esplosione ha chiuso l'ingresso | Le fate se ne sono andate | Manca il personale}
+
+### Lingua
+#### Frozen «si»
+These phrases don't move: learn them whole.
+
+| | |
+|---|---|
+| ***si vede che*** | evidently: *Non risponde: **si vede che** dorme.* |
+| ***si sa*** | as we all know: ***Si sa**, i gatti sono così.* |
+| ***si capisce*** | of course, naturally |
+| ***si fa per dire*** | so to speak, not literally |
+| ***non si sa mai*** | you never know, just in case |
+| ***si dice che*** + subj. | they say: ***Si dice che** sia ricco.* |
+| ***si dà il caso che*** + subj. | it so happens that |
+---
+#### With a little company
+
+- ***Non se ne parla (nemmeno)!*** = Out of the question!
+- ***Come si suol dire*** = as the saying goes
+- ***Ci si arrangia.*** = One gets by. (*si* + *si* becomes ***ci si***)
+- ***Si figuri! / Figurati!*** = Don't mention it. Or, with raised eyebrows: *as if!*
+- ***Si salvi chi può!*** = Every man for himself!
+
+#### The «si» of notices
+*Si prega di non toccare. · Si accettano carte. · Si affitta. · Vietato fumare.* Nobody is asking; everybody obeys.
+
+> *Ci scusiamo per il disagio*: heard about four thousand times a day in Italian stations. Now you'll notice every single one.
+
+### Parole
+la grotta = cave [f]
+il soggiorno = stay; living room [m; il permesso di soggiorno, residence permit]
+il regolamento = rules, regulations [m]
+si fa per dire = so to speak [espr]
+il serpente = snake [m]
+il disagio = inconvenience; unease [m; sentirsi a disagio, to feel uncomfortable]
+filare = to spin (thread); to run smoothly [v; fila tutto liscio, it's all going smoothly]
+non si sa mai = you never know [espr]
+
+### Esercizi
+? Non è venuto nessuno: si ___ che avevano da fare. {vede | fa | dà} = Nobody came: evidently they were busy.
+? Prendo l'ombrello: non si ___ mai. {sa | vede | dice} = I'll take the umbrella: you never know.
+? È una villa, si fa per ___: ha una stanza sola. {dire | fare | ridere} = It's a villa, so to speak: it has one room.
+? Un'altra settimana di ferie? Non ___ ne parla! {se | si | ci} = Another week off? Out of the question!
+? Si dà il caso che io ___ il proprietario. {sia | sono | sarò} = It so happens that I'm the owner.
+> Completa: A caval donato, come si suol ___, non si guarda in bocca. → dire = Never look a gift horse in the mouth, as they say.
+> Con «vedere»: Evidentemente non gli è piaciuto. → Si ___ che non gli è piaciuto. → vede = Evidently he didn't like it.
+> Risposta formale: «Grazie, molto gentile.» «Si ___!» → figuri / immagini = "Thank you, very kind." "Don't mention it!"
+! Si dice che la regina si trasforma in un serpente. → trasforma > trasformi = They say that the queen turns into a snake.
+~ Con uno stipendio solo ci si arrangia. = On a single salary one gets by.
+@ Il treno viaggia con novanta minuti di ritardo. Ci scusiamo per il disagio. → Dove siamo? {In stazione | In una grotta | A un matrimonio} = The train is running ninety minutes late. We apologise for the inconvenience.
+& si capisce = certo | non si sa mai = per prudenza | si fa per dire = non proprio | si salvi chi può = scappate tutti
+
+### Costruisci
+Si vede che non hai mai incontrato un serpente. = You've obviously never come across a snake.
+Porto una torcia, non si sa mai. | Prendo una torcia, non si sa mai. = I'm bringing a torch, you never know.
+È stato un soggiorno tranquillo, si fa per dire. = It was a quiet stay, so to speak.
+Secondo il regolamento, si può uscire solo l'ottavo giorno. | Secondo il regolamento, si può uscire soltanto l'ottavo giorno. = According to the rules, you can leave only on the eighth day.
+Si dice che le fate abbiano i piedi di capra. = They say that the fairies have goat's feet.
+Di tornare in quella grotta non se ne parla. | Non se ne parla di tornare in quella grotta. = Going back into that cave is out of the question.
+
+## 167 | Enrico Mattei, l'uomo del petrolio | Non è male: ironia e understatement
+img: tartufo
+goal: Say less to mean more: non è male, diciamo che, non è esattamente, guarda caso.
+breve: ***Non è male*** = it's good · ***non è il massimo*** = it's rather bad · ***poteva andare peggio***.
+breve: Soften: ***diciamo che…, non proprio, un tantino, per così dire***.
+breve: Irony: ***Complimenti!*** (well done, you idiot) · ***guarda caso*** · ***ci mancava solo questa***.
+vedi: gym:g13, cultura:c03
+parla: Racconta una vacanza disastrosa senza mai lamentarti: solo «non è stato il massimo», «diciamo che», «poteva andare peggio».
+
+### Storia
+Ho sei zampe e sputo fuoco: come cane, non sono male. = I have six legs and I breathe fire: as dogs go, I'm not bad.
+Mi scelsero nel 1952, con un concorso, per vendere *benzina*. = I was chosen in 1952, through a competition, to sell petrol.
+Il mio padrone, Mattei, non era esattamente un tipo tranquillo. = My master, Mattei, wasn't exactly a calm sort.
+Nel 1945 gli avevano chiesto di *liquidare* l'azienda italiana del *petrolio*. Diciamo che non ubbidì subito. = In 1945 they had asked him to wind up the Italian oil company. Let's say he didn't obey straight away.
+Trovò il gas sotto la pianura, e per portarlo a Cremona non aspettò il permesso: arrivò di notte con trecento operai, e la mattina la città era tagliata in due. = He found gas under the plain, and to get it to Cremona he didn't wait for permission: he came by night with three hundred workmen, and by morning the city was cut in two.
+Il sindaco non ne fu entusiasta. = The mayor was not overjoyed.
+
+Raccontava spesso di un gattino magro che voleva mangiare dalla *ciotola* dei cani: un cane lo colpì e gli spezzò la schiena. = He often told the story of a thin kitten that wanted to eat from the dogs' bowl: a dog struck it and broke its back.
+Il gattino, diceva, siamo noi. I cani erano le grandi compagnie straniere. = We are the kitten, he used to say. The dogs were the big foreign companies.
+A me, come cane, non faceva impazzire. = Speaking as a dog, I wasn't mad about it.
+Poi offrì ai paesi del petrolio tre quarti dei guadagni, invece della metà. I cani grossi smisero di ridere e cominciarono a *mettergli i bastoni fra le ruote|mettere i bastoni fra le ruote a*. = Then he offered the oil countries three quarters of the profits, instead of half. The big dogs stopped laughing and began to put spokes in his wheels.
+
+Il 27 ottobre 1962 il suo aereo cadde vicino a Milano. Incidente, dissero. = On 27 October 1962 his plane came down near Milan. An accident, they said.
+Un contadino raccontò alla televisione che cosa aveva visto in cielo; nel servizio, guarda caso, mancava il suono. = A farmer told television what he had seen in the sky; in the report, funnily enough, the sound was missing.
+Più di trent'anni dopo, sul suo anello trovarono i segni di un'*esplosione*. = More than thirty years later, on his ring they found the marks of an explosion.
+Come incidente, non è male. = As accidents go, not bad.
+? Chi racconta? {Il cane del marchio | Un cane da caccia | Un operaio}
+? Che cosa intende il cane con «non ne fu entusiasta»? {Che il sindaco era furioso | Che il sindaco era contento | Che il sindaco dormiva}
+? Che cosa pensa dell'incidente? {Che non fu un incidente | Che fu colpa del pilota | Che fu colpa del tempo}
+
+### Lingua
+#### Say less, mean more
+Italians have a reputation for exaggerating. They're just as good at the opposite: deny the contrary, and let the other person do the sum.
+
+| They say | They mean |
+|---|---|
+| ***Non è male.*** | It's really good. |
+| ***Non mi dispiace.*** | I quite like it. |
+| ***Non è uno stupido.*** | He's very sharp. |
+| ***Non è il massimo.*** | It's pretty awful. |
+| ***Non è esattamente un genio.*** | Work it out for yourself. |
+| ***Poteva andare peggio.*** | It went badly. |
+---
+#### The softeners
+
+- ***Diciamo che** non era contento.* = He was furious.
+- ***Per così dire*** · ***non proprio*** · ***un tantino*** · ***a dir poco*** (to say the least: this one goes *up*)
+
+#### Straight irony: same words, other tune
+
+- ***Complimenti!*** · ***Bravo!*** · ***Bella figura!*** · ***Grazie tante!***
+- ***Ci mancava solo questa!*** = That's all we needed!
+- ***Guarda caso*** = funnily enough, what a coincidence (it isn't one)
+- ***E ti pareva!*** = Wouldn't you know it!
+
+> *A dir poco* and *diciamo che* pull in opposite directions: *È stato **a dir poco** un disastro* (worse than a disaster) · ***Diciamo che** non è stato un trionfo* (a disaster, politely).
+
+### Parole
+la benzina = petrol [f; il benzinaio; fare benzina]
+liquidare = to wind up, to sell off; to dismiss [v; la liquidazione]
+il petrolio = oil, petroleum [m; not benzina!]
+la ciotola = bowl [f]
+mettere i bastoni fra le ruote a = to put a spoke in sb's wheel [espr; mi mette i bastoni fra le ruote]
+l'esplosione = explosion [f; esplodere, esploso]
+
+### Esercizi
+? «Ti è piaciuto?» «Sì, non è ___.» {male | bene | peggio} = "Did you like it?" "Yes, it's not bad."
+? Come cuoco non è ___ un genio. {esattamente | gentilmente | raramente} = As a cook he's not exactly a genius.
+? Ho perso il treno e piove. Ci ___ solo questa! {mancava | tornava | restava} = I've missed the train and it's raining. That's all I needed!
+? L'albergo non è il ___: niente acqua calda. {massimo | meglio | bene} = The hotel isn't great: no hot water.
+? Quella sera, ___ caso, le telecamere erano spente. {guarda | vedi | ascolta} = That evening, funnily enough, the cameras were off.
+> Con «diciamo»: Era furioso. → ___ che non era contento. → Diciamo = Let's say he wasn't happy.
+> Con «dispiacere»: Questo vino mi piace abbastanza. → Questo vino non mi ___. → dispiace = I don't mind this wine.
+> Completa: Trecento euro per una cena? È caro, a dir ___! → poco = Three hundred euros for a dinner? That's expensive, to say the least!
+! Non è bene, questa zuppa: ne prendo ancora. → bene > male = This soup isn't bad: I'll have some more.
+~ Diciamo che poteva andare peggio. = Let's say it could have gone worse.
+@ Hai perso le chiavi un'altra volta? Complimenti! → Che cosa pensa davvero? {È seccato | È contento | È sorpreso e felice} = You've lost your keys again? Congratulations!
+& non è male = mi piace | non è il massimo = è piuttosto brutto | non è uno stupido = è furbo | non è gratis = costa
+
+### Costruisci
+Non è male, per una principiante. | Non è male, per un principiante. = Not bad, for a beginner.
+Diciamo che il sindaco non era entusiasta. = Let's say the mayor wasn't thrilled.
+Non è esattamente il tipo che chiede il permesso. | Non è proprio il tipo che chiede il permesso. = He's not exactly the type to ask permission.
+Le prove, guarda caso, sono sparite. | Guarda caso, le prove sono sparite. | Le prove, guarda caso, sono scomparse. = The evidence, funnily enough, has disappeared.
+Gli hanno messo i bastoni fra le ruote per anni. | Gli hanno messo i bastoni tra le ruote per anni. | Per anni gli hanno messo i bastoni fra le ruote. = They put spokes in his wheels for years.
+Ci mancava solo lo sciopero! = A strike was all we needed!
+
+## 168 | Ripasso della settimana 24
+img: conero
+
+### Romanzo | 24 | A metà strada | Conero
+Stesi la carta d'Italia sui sassi della spiaggia e misi una pietra su ogni regione finita. = I spread the map of Italy on the pebbles of the beach and put a stone on every region we'd done.
+Undici pietre. Ne restavano otto da coprire, quasi tutte più in basso. = Eleven stones. There were eight left to cover, almost all of them lower down.
+«Non è male» disse Andrea. = "Not bad," said Andrea.
+«Lunedì devo essere a Bristol.» = "On Monday I have to be in Bristol."
+Lui smise di mangiare il panino. = He stopped eating his sandwich.
+
+Facemmo i conti, come due soci. = We did the accounts, like two business partners.
+Che cosa sapevamo? Che si amavano; che lei piangeva, con una lettera in mano; che lui le aveva chiesto di aspettarlo a Torino. = What did we know? That they loved each other; that she was crying, with a letter in her hand; that he had asked her to wait for him in Turin.
+Che lei era partita. = That she had left.
+«E che cosa ci manca?» = "And what are we missing?"
+«Il perché» dissi. = "The why," I said.
+
+Alle sei chiamò Fiona. = At six Fiona rang.
+Mi ero preparata un discorso in inglese, ma sul più bello le parole mi vennero in italiano: mi toccò cercarle una per una, come monete in fondo a una borsa. = I had prepared a speech in English, but at the crucial moment the words came to me in Italian: I had to hunt for them one by one, like coins at the bottom of a bag.
+Dissi che non tornavo. Dissi che mi dimettevo. = I said I wasn't coming back. I said I was resigning.
+Aspettai il sospiro. Non arrivò. = I waited for the sigh. It didn't come.
+«Finalmente» disse Fiona. «Una che monta le voci degli altri la trovo domani. A me serve un'autrice. Il podcast te lo compro io, puntata per puntata. Su di me puoi contare. Ma ci tengo al finale, Emma. Ce l'hai, un finale?» = "At last," said Fiona. "Someone to edit other people's voices I can find tomorrow. What I need is an author. I'll buy the podcast from you, episode by episode. You can count on me. But the ending matters to me, Emma. Have you got one, an ending?"
+Guardai le otto regioni senza pietra. = I looked at the eight regions without a stone.
+«No.» = "No."
+«Si vede che è una storia vera.» E riattaccò. = "You can tell it's a true story." And she hung up.
+
+«Disoccupata» dissi. = "Unemployed," I said.
+«Autrice» corresse Andrea. = "Author," Andrea corrected me.
+Corsi verso l'acqua vestita, gridando, e per una volta non mi chiesi in che lingua. = I ran to the water fully dressed, shouting, and for once I didn't wonder in which language.
+Quella notte sognai la nonna. Mi parlava piano, e io capivo tutto. = That night I dreamt of Grandma. She was speaking softly to me, and I understood everything.
+Solo la mattina mi accorsi che il sogno era in italiano. = Only in the morning did I realise that the dream had been in Italian.
+? Che cosa manca a Emma e Andrea? {Sapere perché Nora partì | Una carta d'Italia | I soldi per il viaggio}
+? Che cosa decide Emma? {Di lasciare il lavoro | Di tornare lunedì | Di vendere le bobine}
+? Come reagisce Fiona? {Le compra il podcast | Si arrabbia | Sospira a lungo}
+? Che cosa scopre la mattina dopo? {Di aver sognato in italiano | Di aver perso la carta | Che Andrea è partito}
+
+### Costruisci
+Sono corsa fino al mare e poi ho corso lungo la spiaggia. | Sono corso fino al mare e poi ho corso lungo la spiaggia. = I ran down to the sea and then I ran along the beach.
+Mi mancano otto regioni e il finale. = I'm missing eight regions and the ending.
+Ci tengo a finire quello che ho cominciato. | Ci tengo a finire quello che ho iniziato. = It matters to me to finish what I've started.
+Non ti conviene tornare indietro proprio adesso. | Non ti conviene tornare indietro proprio ora. = You'd better not turn back right now.
+Si vede che è una storia vera. = You can tell it's a true story.
+Come inizio, non è male. | Non è male, come inizio. = As a start, it's not bad.
+
+### Tocca a te | Lettera a te stesso, a metà strada
+it: Sei quasi a metà dell'anno. Scrivi una lettera a te stesso: alla persona che ha cominciato a gennaio, o a quella che arriverà a Torino a dicembre. Che cosa è cambiato? Che cosa ti manca? Su che cosa puoi contare?
+en: You're almost halfway through the year. Write a letter to yourself: to the person who started on day one, or to the one who'll reach Turin at the end. What has changed? What are you missing? What can you count on?
+- «È cambiato» and «ho cambiato»: both, in the right place
+- Three upside-down verbs: mi manca, mi serve, mi tocca…
+- One piece of advice with «conviene» or «vale la pena»
+- One understatement: non è male, diciamo che…
+modello: Cara me di gennaio, ti scrivo da metà strada, o quasi. Ti ricordi com'eri quando sei partita? Avevi paura di due cose: del congiuntivo e del telefono. Il congiuntivo adesso è un amico, si fa per dire: sbagliamo ancora, ma insieme. Il telefono no. Sono cambiata? Un po'. Ho cambiato bar, libri, modo di salutare; la settimana scorsa ho riso a una battuta prima di tradurla, e diciamo che non ero esattamente calma. Mi mancano ancora molte cose: i proverbi, le parolacce dette bene, il coraggio di interrompere. Mi servono più film e meno dizionario, e mi tocca ripassare le preposizioni, lo so. Ma conviene continuare: mi sono accorta che non studio più per finire. Studio perché la sera, quando chiudo il libro, sento un silenzio che prima non c'era. Conto su di te, sei testarda. Ci vediamo a Torino, e cerca di non arrivare in ritardo. Tua, la metà che ha già camminato.

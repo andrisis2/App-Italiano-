@@ -1,0 +1,561 @@
+# Settimana 14 | Parma, Modena, Reggio | Building words | Emilia-Romagna
+
+## 92 | Una banca piena di formaggio | Stagionare → la stagionatura: dal verbo al nome
+img: parmigiano
+goal: Turn verbs into nouns with -zione, -mento, -tura and -ata, and double your vocabulary for free.
+breve: **-zione** and **-tura** are feminine, **-mento** is masculine: *la valutazione, la stagionatura, il pagamento*.
+breve: **-ata** = one single go: *una telefonata, una nuotata, una spaghettata*.
+breve: Often the noun is a participle: *la scelta, la perdita, la corsa, la nascita*.
+vedi: ref:r008, luogo:parmigiano
+parla: Raccontami il tuo primo giorno di lavoro: che cosa ti aspettavi e che cosa hai trovato?
+
+### Storia
+Il mio primo giorno in banca mi misi la cravatta. = On my first day at the bank I put on a tie.
+Avevo studiato economia, sognavo il *caveau*. = I had studied economics; I dreamed of the vault.
+Il direttore mi porse un *camice* bianco. = The manager handed me a white coat.
+«Per la polvere?» chiesi. = "For the dust?" I asked.
+«Per l'odore.» = "For the smell."
+
+Aprì una porta alta tre metri. = He opened a door three metres high.
+Dentro, su *scaffali* che sembravano una cattedrale, dormivano centinaia di migliaia di *forme* di parmigiano, quaranta chili l'una. = Inside, on shelves that looked like a cathedral, slept hundreds of thousands of wheels of Parmesan, forty kilos each.
+«La *stagionatura* dura almeno un anno, spesso due o tre» spiegò. «Ma il casaro deve pagare il latte adesso: cinquecentocinquanta litri per ogni forma. Allora viene da noi. Lui ci lascia il formaggio in *garanzia*, noi gli diamo un finanziamento. Lo facciamo dal 1953.» = "The ageing takes at least a year, often two or three," he explained. "But the cheesemaker has to pay for the milk now: five hundred and fifty litres for every wheel. So he comes to us. He leaves us the cheese as security, we give him a loan. We've been doing it since 1953."
+
+Arrivò un signore con un *martelletto*. = A gentleman arrived with a little hammer.
+Appoggiò l'orecchio a una forma, diede tre colpi, ascoltò, scosse la testa. = He put his ear to a wheel, gave it three taps, listened, shook his head.
+«Questa ha un buco» disse. = "This one's got a hole in it," he said.
+Era la valutazione del cliente. = That was the credit check.
+
+«E in caso di fallimento?» domandai. = "And in case of bankruptcy?" I asked.
+Il direttore spezzò una *scaglia* e me la mise in mano. = The manager broke off a flake and put it in my hand.
+«In caso di fallimento» sospirò «compriamo il vino.» = "In case of bankruptcy," he sighed, "we buy the wine."
+? Perché il casaro ha bisogno della banca? {Paga subito il latte e vende il formaggio molto dopo | Non sa conservare il formaggio | Vuole cambiare mestiere}
+? Che cosa fa il signore con il martelletto? {Controlla il formaggio con l'orecchio | Ripara gli scaffali | Apre la cassaforte}
+? Che cosa vuol dire l'ultima battuta? {Che almeno si mangerebbe bene | Che la banca vende vino | Che il fallimento è impossibile}
+
+### Lingua
+#### A factory of nouns
+| Suffix | Gender | From… | …to |
+|---|---|---|---|
+| **-zione** | f | *valutare, lavorare, spedire* | *la valutazione, la lavorazione, la spedizione* |
+| **-mento** | m | *pagare, cambiare, fallire* | *il pagamento, il cambiamento, il fallimento* |
+| **-tura** | f | *stagionare, leggere, cuocere* | *la stagionatura, la lettura, la cottura* |
+| **-ata** | f | *telefonare, nuotare, mangiare* | *la telefonata, la nuotata, la mangiata* |
+
+- **-ata** is a single action, often with gusto: *facciamo una **spaghettata**? Ci siamo fatti una bella **risata**.*
+- **-ata** is also a blow: *una **gomitata**, una **testata**.*
+---
+#### The hidden ones
+Many nouns are old participles or simply the bare verb:
+
+*scegliere → la **scelta** · perdere → la **perdita** · correre → la **corsa** · offrire → l'**offerta** · arrivare → l'**arrivo** · volare → il **volo***
+
+#### Beware of the look-alikes
+
+| Italian | means | not |
+|---|---|---|
+| *l'argomento* | topic, subject | an argument (*una discussione, un litigio*) |
+| *l'avvertimento* | warning | an advert (*una pubblicità*) |
+| *il fallimento* | failure, bankruptcy | — |
+| *la sistemazione* | accommodation, arrangement | a system |
+
+### Parole
+il caveau = vault, strongroom [m; French word, invariable]
+il camice = (doctor's) white coat [m; the shirt is la camicia]
+lo scaffale = shelf, shelving [m]
+la forma = wheel (of cheese); shape, form [f; essere in forma, to be fit]
+la stagionatura = ageing, seasoning [f; stagionato, mature]
+la garanzia = guarantee, security [f; in garanzia, under guarantee; as collateral]
+il martelletto = small hammer; gavel [m; il martello, hammer]
+la scaglia = flake; scale (of a fish) [f; scaglie di parmigiano]
+
+### Esercizi
+? La ___ di questo libro è durata tutta l'estate. {lettura | leggimento | legazione} = Reading this book took all summer.
+? Abbiamo fatto una bella ___ sul lungomare. {camminata | camminazione | camminatura} = We had a nice walk along the seafront.
+? Il ___ va fatto entro il trenta del mese. {pagamento | pagazione | pagatura} = Payment must be made by the thirtieth.
+? L'___ della conferenza è la crisi del clima. {argomento | avvertimento | argomentazione} = The topic of the talk is the climate crisis.
+> Il nome di «scegliere»: Hai fatto una buona ___. → scelta = You've made a good choice.
+> Il nome di «perdere»: Il tenore ha annunciato la ___ della voce. → perdita = The tenor announced the loss of his voice.
+> Il nome di «cambiare»: Ci vuole un grande ___. → cambiamento = A great change is needed.
+! Ho visto un avvertimento della sua pizzeria sul giornale. → un avvertimento > una pubblicità / un annuncio / la pubblicità = I saw an advert for his pizzeria in the paper.
+~ La cottura della pasta è una cosa seria. = Cooking pasta is a serious matter.
+@ Ti va una spaghettata? → Che cosa propone? {Una cena alla buona a base di spaghetti | Una gita | Un corso di cucina} = Fancy a spaghetti supper?
+& spedire = la spedizione | nascere = la nascita | correre = la corsa | cuocere = la cottura
+
+### Costruisci
+La spedizione è gratuita, ma il pagamento è anticipato. | La spedizione è gratis, ma il pagamento è anticipato. = Shipping is free, but payment is in advance.
+Dopo una lunga discussione hanno cambiato argomento. = After a long argument they changed the subject.
+Facciamoci una nuotata prima di cena. | Facciamo una nuotata prima di cena. = Let's have a swim before dinner.
+Il forno è ancora in garanzia? | Il forno è sempre in garanzia? = Is the oven still under guarantee?
+È stata una scelta difficile, ma giusta. | È stata una scelta difficile ma giusta. = It was a difficult choice, but the right one.
+Il fallimento della banca fece perdere tutto a mio nonno. | Per il fallimento della banca mio nonno perse tutto. = The bank's failure made my grandfather lose everything.
+
+## 93 | Verdi, il contadino delle Roncole | Bello → la bellezza: dall'aggettivo al nome
+img: prosciutto
+goal: Build the noun of a quality: -ezza, -ità, -anza/-enza, -ia, -ìa.
+breve: **-ezza**: *bello → bellezza, triste → tristezza* · **-ità**: *felice → felicità, curioso → curiosità* (invariable).
+breve: **-anza / -enza**: *lontano → lontananza, paziente → pazienza* · **-ia**: *geloso → gelosia*.
+breve: All feminine, and in general statements they take the article: ***La** pazienza è una virtù*.
+vedi: ref:r008, luogo:prosciutto
+parla: Ti è mai capitato di ricevere un no che poi si è rivelato una fortuna? Racconta.
+
+### Storia
+Milano, giugno 1832. = Milan, June 1832.
+Il Conservatorio *respinge* il candidato Verdi Giuseppe, anni diciotto. = The Conservatory turns down the candidate Verdi, Giuseppe, aged eighteen.
+*Provenienza*: un villaggio del Ducato di Parma, quindi straniero. = Origin: a village in the Duchy of Parma, therefore a foreigner.
+Età: eccessiva. = Age: excessive.
+Posizione della mano: sbagliata, e ormai difficile da correggere. = Position of the hand: wrong, and by now difficult to correct.
+
+I maestri non avevano tutti i torti, ma la *lentezza* con cui si accorsero dello sbaglio è diventata leggenda. = The teachers weren't entirely wrong, but the slowness with which they realised their mistake has become a legend.
+Mezzo secolo dopo ebbero la *sfacciataggine* di chiedere al vecchio Verdi il permesso di portare il suo nome. = Half a century later they had the cheek to ask old Verdi for permission to bear his name.
+Pare che abbia risposto: «Non mi hanno voluto da giovane, non mi avranno da vecchio». = Apparently he answered: "They didn't want me when I was young, they won't have me now I'm old."
+Oggi il Conservatorio si chiama Giuseppe Verdi. = Today the Conservatory is called the Giuseppe Verdi.
+
+La *ricchezza* non gli aveva tolto la *testardaggine*: comprava campi, discuteva di concime e *si definiva* un paesano delle Roncole. = Wealth hadn't taken away his stubbornness: he bought fields, argued about manure and described himself as a countryman from Le Roncole.
+Con i soldi delle opere fece costruire a Milano una *casa di riposo* per musicisti poveri: diceva che, fra le sue opere, era quella che gli piaceva di più. = With the money from his operas he had a retirement home for poor musicians built in Milan: he used to say that, of all his works, it was the one he liked best.
+Volle che fosse aperta solo dopo la sua morte: *odiava* i ringraziamenti. = He insisted that it should be opened only after his death: he hated being thanked.
+
+Per il funerale chiese il silenzio. = For his funeral he asked for silence.
+Ma un mese dopo, quando lo portarono nella sua casa, un coro attaccò «Va, pensiero», e Milano gli andò dietro, piano, a memoria. = But a month later, when they took him to his house, a choir struck up "Va, pensiero", and Milan joined in, softly, by heart.
+? Perché il Conservatorio non accettò Verdi? {Per l'età, la provenienza e la mano | Perché cantava male | Perché era povero}
+? Quale fra le sue opere preferiva? {Una casa per vecchi musicisti | Va, pensiero | Il Conservatorio}
+? Perché fu aperta dopo la sua morte? {Non voleva essere ringraziato | Mancavano i soldi | I musicisti non volevano}
+
+### Lingua
+#### The noun of a quality
+
+| Suffix | Examples |
+|---|---|
+| **-ezza** | *bello → la bellezza · triste → la tristezza · lento → la lentezza · ricco → la ricchezza* |
+| **-ità** | *felice → la felicità · curioso → la curiosità · veloce → la velocità · onesto → l'onestà* |
+| **-anza, -enza** | *lontano → la lontananza · paziente → la pazienza · prudente → la prudenza* |
+| **-ia** (stressed) | *geloso → la gelos**ì**a · allegro → l'allegr**ì**a · pazzo → la pazz**ì**a* |
+| **-aggine** | *sfacciato → la sfacciataggine · testardo → la testardaggine · stupido → la stupidaggine* |
+
+- All **feminine**. Those in *-tà* never change: *le città, le curiosità*.
+- **-aggine** is almost always a fault, said with a smile.
+---
+#### La pazienza è una virtù
+English drops the article with general ideas: *Patience is a virtue.* Italian keeps it: ***La** pazienza è **una** virtù. **La** bellezza passa, **la** simpatia resta.*
+
+But without the article after certain verbs and prepositions: *Ci vuole **pazienza**. Trema **di gelosia**. L'ha detto **con dolcezza**.*
+
+> **Con + noun** replaces a clumsy adverb: *con lentezza, con prudenza, con sfacciataggine* = *lentamente, prudentemente…*
+
+### Parole
+respingere = to reject, to turn down; to push back [v; past participle respinto]
+la provenienza = origin, where something comes from [f; provenire da]
+la lentezza = slowness [f]
+la sfacciataggine = cheek, nerve [f; sfacciato, cheeky]
+la ricchezza = wealth [f; il contrario: la povertà]
+la testardaggine = stubbornness [f; testardo come un mulo]
+definirsi = to describe oneself as, to call oneself [v; -isco; si definisce un poeta]
+la casa di riposo = retirement home, care home [f]
+odiare = to hate [v; l'odio]
+
+### Esercizi
+? La ___ non fa la felicità. {ricchezza | riccanza | ricchità} = Money can't buy happiness.
+? Ha avuto la ___ di chiedermi altri soldi! {sfacciataggine | delicatezza | prudenza} = He had the cheek to ask me for more money!
+? ___ è cieca, dicono. {La gelosia | Gelosia | Una gelosia} = Jealousy is blind, they say.
+? Guida con ___: c'è la nebbia. {prudenza | prudentezza | prudentità} = Drive carefully: it's foggy.
+> Il nome di «veloce»: La ___ della luce non cambia. → velocità = The speed of light doesn't change.
+> Il nome di «triste»: Che ___, questa canzone! → tristezza = How sad this song is!
+> Il nome di «lontano»: La ___ non ha cambiato niente fra noi. → lontananza = Distance hasn't changed anything between us.
+! Pazienza è la virtù dei forti. → Pazienza > La pazienza = Patience is the virtue of the strong.
+~ Ci vuole una bella faccia tosta per dire una cosa simile. = It takes a lot of cheek to say a thing like that.
+@ È di una testardaggine unica. → Com'è? {Non cambia mai idea | È molto simpatico | È distratto} = He's uniquely stubborn.
+& bello = la bellezza | felice = la felicità | geloso = la gelosia | paziente = la pazienza
+
+### Costruisci
+La curiosità è il miglior maestro. | La curiosità è la miglior maestra. = Curiosity is the best teacher.
+Mi ha risposto con una gentilezza che non mi aspettavo. = She answered me with a kindness I wasn't expecting.
+Ci vuole pazienza, ma soprattutto ci vuole allegria. | Ci vuole pazienza, ma ci vuole soprattutto allegria. = You need patience, but above all you need cheerfulness.
+La domanda è stata respinta per una stupidaggine. | La sua domanda è stata respinta per una stupidaggine. = The application was turned down over something silly.
+Si definisce un poeta, ma non ha mai scritto un verso. | Si definisce poeta, ma non ha mai scritto un verso. = He calls himself a poet, but he has never written a line.
+Quello che odio di più è la bugia detta con dolcezza. = What I hate most is a lie told sweetly.
+
+## 94 | Il cavallino di Enzo Ferrari | Gattino, gattone, gattaccio: gli alterati
+img: piazza
+goal: Colour a noun with one syllable: -ino, -etto, -one, -accio — and spot the false ones.
+breve: **-ino, -etto, -ello** small, dear · **-one** big, warm · **-accio** nasty.
+breve: *-one* makes feminine nouns masculine: *la donna → **il** donnone, la palla → **il** pallone*.
+breve: False friends: *il matt**one*** isn't a big madman, *la foc**accia*** isn't a nasty fire.
+vedi: ref:r008
+parla: Descrivi un personaggio della tua famiglia usando almeno quattro alterati: un nasone, una vocina, un caratteraccio…
+
+### Storia
+Il Vecchio aveva un *vocione*, un *nasone* e un caratteraccio. = The Old Man had a booming voice, a big nose and a nasty temper.
+Io ero un ragazzino con le mani nere d'olio, e quando entrava in officina mi nascondevo dietro le gomme. = I was a little lad with hands black with oil, and when he came into the workshop I used to hide behind the tyres.
+
+Di sé raccontava tre cose. = There were three things he used to tell about himself.
+La prima: di essere nato durante una nevicata tremenda. = The first: that he had been born during a terrible snowfall.
+Era una *bugietta*: quel giorno, dicono i registri, non cadde un fiocco. = It was a fib: that day, the records say, not a flake fell.
+La seconda: che nell'inverno del 1918, tornato dalla guerra, chiese un posticino alla Fiat e gli dissero di no. = The second: that in the winter of 1918, back from the war, he asked Fiat for a little job and they told him no.
+Si sedette su una *panchina* del Valentino, nella neve, e pianse. = He sat down on a bench in the Valentino park, in the snow, and cried.
+Quasi trent'anni dopo una sua macchina vinse proprio lì, al Valentino, e lui pianse di nuovo: di gioia. = Almost thirty years later one of his cars won right there, at the Valentino, and he cried again: for joy.
+
+La terza era il cavallino. = The third was the little horse.
+Lo portava dipinto sull'aereo Francesco Baracca, il pilota *abbattuto* nel 1918. = It was painted on the plane of Francesco Baracca, the pilot shot down in 1918.
+Fu sua madre, la contessa, a dirgli: «Ferrari, lo metta sulle sue macchine: Le porterà fortuna». = It was his mother, the countess, who told him: "Ferrari, put it on your cars: it will bring you luck."
+Lui ci aggiunse il giallo di Modena, e lo tenne *per tutta la vita*. = He added the yellow of Modena, and kept it all his life.
+
+Un giorno mi scoprì. = One day he found me out.
+«Tu, topolino!» tuonò. = "You, little mouse!" he thundered.
+Poi si tolse gli occhialoni scuri. = Then he took off his big dark glasses.
+«Hai mangiato?» = "Have you eaten?"
+? Com'era il carattere di Ferrari? {Difficile, ma con un cuore nascosto | Dolce e timido | Allegro e chiacchierone}
+? Da dove viene il cavallino? {Dall'aereo di un pilota di guerra | Dallo stemma della Fiat | Da un giocattolo}
+? Perché si parla di «bugietta»? {La nevicata non risulta dai registri | Non lavorò mai alla Fiat | Il cavallo era un asino}
+
+### Lingua
+#### One syllable says it all
+
+| Suffix | Effect | Examples |
+|---|---|---|
+| **-ino, -etto, -ello, -uccio** | small, affectionate | *gattino, casetta, paesello, calduccio* |
+| **-one** | big, generous | *librone, nasone, ragazzone, bacione* |
+| **-accio, -astro** | bad, ugly | *tempaccio, parolaccia, giornataccia* |
+
+- They also work on adjectives and adverbs: *bell**ino**, pigr**one**, ben**ino**, mal**uccio***.
+- Politeness: *un attim**ino**, un caff**ettino**, un favor**ino*** — small so that you can't refuse.
+- **-one** changes the gender: *la febbre → **il** febbrone · la voce → **il** vocione*.
+---
+#### Alterati with a life of their own
+
+| Word | Not just… | but |
+|---|---|---|
+| *il telefonino* | a small telephone | a mobile phone |
+| *lo spazzolino* | a small brush | a toothbrush |
+| *l'ombrellone* | a big umbrella | a beach umbrella |
+| *il cavalletto* | a small horse | an easel, a tripod |
+
+#### The false ones
+*Il **mattone*** (brick) is not a big *matto*; *il **bottone*** isn't a big *botte*; *la **focaccia***, *il **tacchino***, *il **lampone***, *il **burrone*** (ravine!) have nothing to do with *foca, tacco, lampo, burro*.
+
+> There's no rule for choosing: you say *gattino* but *casetta*, *uccellino* but *finestrella*. Listen and collect.
+
+### Parole
+il vocione = booming voice [m; la voce; il contrario: la vocina]
+il nasone = big nose [m; in Rome, a street drinking fountain]
+la bugietta = fib, little lie [f; la bugia; dire bugie; bugiardo, liar]
+la panchina = (park) bench [f; in sport: the manager's or substitutes' bench]
+abbattere = to shoot down; to knock down, to fell [v; abbattersi, to get discouraged]
+per tutta la vita = all one's life [avv; per tutta la notte, all night long]
+
+### Esercizi
+? Che ___! Piove da tre giorni. {tempaccio | tempino | tempetto} = What foul weather! It's been raining for three days.
+? Con quel ___ la sentivano fino in piazza. {vocione | vocina | voceaccia} = With that booming voice she could be heard as far as the square.
+? Sotto l'___ si stava benissimo. {ombrellone | ombrellino | ombretto} = It was lovely under the beach umbrella.
+? A letto, con la coperta, stavo al ___. {calduccio | caldaccio | caldone} = In bed, under the blanket, I was nice and warm.
+? Quale di queste parole NON è un alterato? {mattone | gattone | librone} = Which of these words is NOT an altered noun? // Il mattone is a brick.
+> Una brutta parola: Non dire ___ davanti ai bambini! → parolacce = Don't swear in front of the children!
+> Una febbre molto alta: È a letto con un ___. → febbrone = He's in bed with a raging temperature.
+! Ho comprato una lampona al mercato. → una lampona > un lampone = I bought a raspberry at the market.
+~ Ti mando un bacione da Modena. = Sending you a big kiss from Modena.
+@ Mi fai un favorino? → Perché dice «favorino»? {Per chiedere con gentilezza | Perché è arrabbiato | Perché è un favore enorme} = Would you do me a tiny favour?
+& il telefonino = per chiamare | lo spazzolino = per i denti | il cavalletto = per dipingere | l'ombrellone = per la spiaggia
+
+### Costruisci
+È stata una giornataccia: ho perso il treno e il portafoglio. = It's been an awful day: I lost my train and my wallet.
+Ha un caratteraccio, ma un cuore d'oro. | Ha un caratteraccio ma un cuore d'oro. = She has a nasty temper but a heart of gold.
+Beviamoci un caffettino al sole. | Beviamo un caffettino al sole. = Let's have a nice little coffee in the sun.
+Quel ragazzone è mio fratello minore. = That big lad is my younger brother.
+Era solo una bugietta, non ti arrabbiare! | Era solo una bugietta, non arrabbiarti! = It was only a fib, don't get angry!
+Il vecchietto sulla panchina mi ha fatto l'occhiolino. = The old fellow on the bench winked at me.
+
+## 95 | L'aceto che si eredita | Riempire, sconsigliare, impaziente: i prefissi
+img: balsamico
+goal: Flip or strengthen a word from the front: s-, dis-, in-, ri-, stra-.
+breve: Opposite: **s-, dis-** (*fortuna → sfortuna, ordine → disordine*) · **in-** (*utile → inutile*).
+breve: *In-* adapts: **im**possibile, **il**legale, **ir**regolare.
+breve: Again: **ri-** (*fare → rifare*) · Very: **stra-** (*pieno → strapieno*).
+vedi: ref:r008, luogo:balsamico
+parla: Che cosa vorresti lasciare in eredità a chi verrà dopo di te? Un oggetto, una ricetta, un'abitudine…
+
+### Storia
+Modena, 9 ottobre. = Modena, 9 October.
+Benvenuta al mondo, piccola *impaziente*: sei arrivata con due settimane di anticipo. = Welcome to the world, impatient little one: you've arrived two weeks early.
+Io sono la nonna. = I'm your grandmother.
+Mentre dormi, ti spiego la tua *dote*. = While you're asleep, I'll explain your dowry to you.
+
+In soffitta, dove d'estate si muore di caldo e d'inverno di freddo, da stamattina ci sono sei botticelle in fila, dalla più grande alla più piccola. = In the attic, where you die of heat in summer and of cold in winter, since this morning there have been six little barrels in a row, from the biggest to the smallest.
+Portano il tuo nome. = They bear your name.
+Dentro c'è *mosto* d'uva cotto, *nient'altro*. = Inside there's cooked grape must, nothing else.
+Ogni anno ne toglieremo un poco dalla più piccola e la *riempiremo|riempire* con quello della vicina, la vicina con quello della terza, e così via. = Each year we'll take a little out of the smallest and refill it with some from its neighbour, the neighbour with some from the third, and so on.
+Mai svuotarle del tutto: una botte vuota muore. = Never empty them completely: an empty barrel dies.
+
+Ti sconsiglio la fretta. = I advise you against hurrying.
+Fra dodici anni lo potrai assaggiare, fra venticinque sarà «extravecchio», nero e lucido, dolce e aspro insieme. = In twelve years you'll be able to taste it; in twenty-five it will be "extravecchio", black and shiny, sweet and sour at the same time.
+Quello del supermercato è un'altra cosa: non lo *disprezzo*, ma non lo inviterei a cena. = The supermarket stuff is something else: I don't despise it, but I wouldn't invite it to dinner.
+
+Quando sarai grande, e disubbidiente come tua madre, sali lassù e mettine una *goccia* su un cucchiaino. = When you're grown up, and disobedient like your mother, go up there and put a drop on a teaspoon.
+Non *sprecarne|sprecare* neanche una: dentro c'è questa mattina. = Don't waste a single one: this morning is inside it.
+? A chi parla la nonna? {A una nipotina appena nata | A una cuoca | A sua figlia}
+? Perché le botti non vanno mai svuotate? {Una botte vuota si rovina | Porta sfortuna | Costano troppo}
+? Quanto bisogna aspettare per l'«extravecchio»? {Almeno venticinque anni | Dodici mesi | Due settimane}
+
+### Lingua
+#### The opposite
+
+| Prefix | Examples |
+|---|---|
+| **s-** | *fortuna → **s**fortuna · consigliare → **s**consigliare · contento → **s**contento · conosciuto → **s**conosciuto* |
+| **dis-** | *ordine → **dis**ordine · ubbidiente → **dis**ubbidiente · abitato → **dis**abitato* |
+| **in-** | *utile → **in**utile · felice → **in**felice* |
+
+**In-** changes shape before some letters: ***im**paziente, **im**possibile, **im**bevibile · **il**legale · **ir**regolare, **ir**responsabile*.
+---
+#### Again and again: ri-
+*Fare → **ri**fare, leggere → **ri**leggere, entrare → **ri**entrare*. But not every *ri-* means *again*: *riuscire* = to manage; *ritirare* = to withdraw, to collect; *riempire* = to fill.
+
+#### More! stra-, ultra-, super-
+***Stra**pieno, **stra**ricco, **stra**cotto; **stra**fare* = to overdo it. *Hai **stra**ragione!* = you're so right!
+
+> The **s-** isn't always negative: sometimes it makes a verb more energetic: *battere → **s**battere, gridare → **s**gridare* (to tell off).
+
+### Parole
+impaziente = impatient [agg; l'impazienza]
+la dote = dowry; gift, talent [f; ha molte doti, he has many gifts]
+il mosto = grape must [m]
+nient'altro = nothing else [pron; nessun altro, no one else]
+riempire = to fill (up) [v; riempio, riempi, riempie… riempiono]
+disprezzare = to despise [v; il disprezzo; il contrario: apprezzare]
+la goccia = drop [f; la goccia che fa traboccare il vaso, the last straw]
+sprecare = to waste [v; lo spreco; tempo sprecato]
+
+### Esercizi
+? Non bere quell'acqua, è ___. {imbevibile | inbevibile | sbevibile} = Don't drink that water, it's undrinkable.
+? Il teatro era ___: non c'era un posto libero. {strapieno | ripieno | dispieno} = The theatre was packed: there wasn't a free seat.
+? Te lo ___: è un film noiosissimo. {sconsiglio | disconsiglio | riconsiglio} = I wouldn't recommend it: it's an extremely boring film.
+? È ___ parcheggiare sul marciapiede. {illegale | inlegale | slegale} = It's illegal to park on the pavement.
+> Il contrario: Che stanza ordinata! → Che stanza ___! → disordinata = What an untidy room!
+> Il contrario: Un'isola abitata. → Un'isola ___. → disabitata = An uninhabited island.
+> Di nuovo: Questa pagina va letta un'altra volta. → Questa pagina va ___. → riletta = This page must be reread.
+! È un ragazzo inresponsabile. → inresponsabile > irresponsabile = He's an irresponsible boy.
+~ Non sprecare l'acqua mentre ti lavi i denti. = Don't waste water while you're brushing your teeth.
+@ È la goccia che fa traboccare il vaso! → Come si sente? {Non ne può più | Ha sete | È commossa} = That's the last straw!
+& consigliare = sconsigliare | coprire = scoprire | apprezzare = disprezzare | caricare = scaricare
+
+### Costruisci
+Mi hai riempito il bicchiere fino all'orlo. | Hai riempito il mio bicchiere fino all'orlo. = You've filled my glass to the brim.
+È inutile che tu insista: non ci vengo. | Inutile che tu insista: non ci vengo. = It's no use your insisting: I'm not coming.
+Che spreco! Butti via metà del pane. | Che spreco! Stai buttando via metà del pane. = What a waste! You're throwing half the bread away.
+Vorrei un caffè, nient'altro, grazie. = I'd like a coffee, nothing else, thank you.
+Ha una dote rara: sa ascoltare. = She has a rare gift: she knows how to listen.
+Rileggi la lettera prima di spedirla. | Rileggi la lettera prima di mandarla. = Read the letter again before you send it.
+
+## 96 | Il Tricolore nasce a Reggio | Indimenticabile, coraggioso: gli aggettivi
+img: piazza
+goal: Make adjectives out of nouns and verbs: -bile, -oso, -evole, -ale, -esco.
+breve: **-bile** = that can be done: *mangiare → mangiabile, credere → incredibile*.
+breve: **-oso** = full of: *coraggio → coraggioso* · **-evole**: *amico → amichevole*.
+breve: **-ale**: *nazione → nazionale* · **-esco**: *gigante → gigantesco, Dante → dantesco*.
+vedi: ref:r008
+parla: Che cosa provi davanti alla bandiera del tuo paese? Orgoglio, imbarazzo, niente? Perché?
+
+### Storia
+Reggio Emilia, 7 gennaio 1797: un freddo *insopportabile*. = Reggio Emilia, 7 January 1797: the cold was unbearable.
+Nel salone del municipio cento deputati, *infreddoliti|infreddolito* e rumorosi, discutevano da giorni su tutto: le tasse, le leggi, lo stemma. = In the hall of the town hall a hundred deputies, frozen and noisy, had been arguing for days about everything: taxes, laws, the coat of arms.
+Napoleone aveva cacciato i duchi, e loro dovevano inventare in fretta una repubblica. = Napoleon had driven out the dukes, and they had to invent a republic in a hurry.
+
+Io ero il ragazzo che portava la legna. = I was the boy who brought in the firewood.
+A un certo punto si alzò Giuseppe Compagnoni, un ex prete dalla *parlantina* inesauribile. = At a certain point Giuseppe Compagnoni got up, a former priest with an inexhaustible gift of the gab.
+Propose di «rendere universale» la bandiera di tre colori: verde, bianco e rosso. = He proposed to "make universal" the flag of three colours: green, white and red.
+Qualcuno applaudì, soprattutto per scaldarsi le mani. = Someone clapped, mainly to warm his hands.
+La proposta fu *approvata|approvare*. = The proposal was approved.
+Lo scrivano prese nota, e poi passarono a un altro argomento. = The clerk made a note, and then they moved on to another subject.
+
+A scuola ci insegnano che il verde sono i prati, il bianco le nevi e il rosso il sangue. = At school they teach us that the green is the meadows, the white the snows and the red the blood.
+È una spiegazione *gradevole*, ma è venuta dopo. = It's a pleasant explanation, but it came later.
+La verità è meno poetica: era la bandiera francese, con il verde al posto del blu, come sulle divise dei soldati lombardi. = The truth is less poetic: it was the French flag, with green instead of blue, as on the uniforms of the Lombard soldiers.
+
+Eppure ho settant'anni, e quando la vedo *sventolare* mi viene ancora un *brivido*. = And yet I'm seventy, and when I see it waving I still get a shiver.
+Sarà il freddo di quel giorno. = It must be the cold of that day.
+? Che cosa facevano i deputati a Reggio? {Fondavano una repubblica | Festeggiavano Napoleone | Processavano un duca}
+? Come reagirono alla proposta della bandiera? {La approvarono senza grande emozione | La rifiutarono | Piansero tutti}
+? Da dove viene il tricolore, secondo il narratore? {Dalla bandiera francese | Dai prati e dalle nevi | Dallo stemma dei duchi}
+
+### Lingua
+#### Five machines for adjectives
+
+| Suffix | Meaning | Examples |
+|---|---|---|
+| **-bile** | that can be… | *lavabile, credibile, leggibile, **in**dimenticabile* |
+| **-oso** | full of | *coraggioso, rumoroso, noioso, nuvoloso* |
+| **-evole** | that has the quality | *amichevole, gradevole, piacevole, colpevole* |
+| **-ale, -are** | relating to | *nazionale, settimanale, popolare* |
+| **-esco** | in the style of | *gigantesco, dantesco, pittoresco, fiabesco* |
+
+- *-are* verbs give **-abile**, *-ere/-ire* verbs **-ibile**: *bere → bevibile, capire → comprensibile* (irregular: a learned word).
+- The opposite with *in-*: ***im**perdonabile, **ir**raggiungibile, **in**sopportabile*.
+---
+#### In one word
+A *-bile* adjective saves you a whole clause:
+
+- *una giornata **che non si può dimenticare*** → *una giornata **indimenticabile***
+- *un prezzo **che si può discutere*** → *un prezzo **discutibile*** (also: *questionable taste* = *gusto discutibile*)
+
+> False friends: *sopportabile* = bearable (*supportable* no!), *terribile* can be admiring in speech, *formidabile* = terrific (not frightening).
+
+### Parole
+insopportabile = unbearable [agg; sopportare, to bear, to stand]
+infreddolito = chilled, frozen (of a person) [agg]
+la parlantina = the gift of the gab [f; ha una bella parlantina]
+approvare = to approve [v; l'approvazione; un progetto approvato]
+gradevole = pleasant, agreeable [agg; il contrario: sgradevole]
+sventolare = to wave, to flutter; to fan [v; sventolare una bandiera]
+il brivido = shiver, thrill [m; mi vengono i brividi, it gives me goosebumps]
+
+### Esercizi
+? Una serata che non si può dimenticare è ___. {indimenticabile | dimenticosa | smemorata} = An evening you can't forget is unforgettable.
+? La sua grafia è ___: sembra quella di un medico. {illeggibile | leggevole | illegale} = Her handwriting is illegible: it looks like a doctor's.
+? Ci ha accolti con un sorriso ___. {amichevole | amicoso | amichibile} = He welcomed us with a friendly smile.
+? Che panino ___! Non ci sta in bocca. {gigantesco | gigantevole | giganteggiante} = What a gigantic sandwich! It won't fit in your mouth.
+> Dal nome «coraggio»: È stata una scelta ___. → coraggiosa = It was a brave choice.
+> Con «-bile»: Questo maglione si può lavare in lavatrice. → Questo maglione è ___ in lavatrice. → lavabile = This jumper is machine-washable.
+> Con «in-» e «-bile»: Un errore che non si può perdonare. → Un errore ___. → imperdonabile = An unforgivable mistake.
+! Il vicino è una persona sgradevola. → sgradevola > sgradevole = The neighbour is an unpleasant person.
+~ È un caldo insopportabile: apri la finestra! = It's unbearably hot: open the window!
+@ Mi sono venuti i brividi. → Che cosa può essere successo? {Ha sentito una canzone bellissima | Ha mangiato troppo | Ha vinto una gara di nuoto} = It gave me goosebumps.
+& la noia = noioso | l'amico = amichevole | la settimana = settimanale | il gigante = gigantesco
+
+### Costruisci
+È stato un viaggio indimenticabile. = It was an unforgettable journey.
+Mio suocero ha una parlantina inesauribile. = My father-in-law has an inexhaustible gift of the gab.
+Il progetto è stato approvato, ma con qualche modifica. | Hanno approvato il progetto, ma con qualche modifica. = The project was approved, but with a few changes.
+Non sopporto più questo rumore. | Questo rumore non lo sopporto più. = I can't stand this noise any more.
+Dalla finestra sventolava una bandiera della pace. | Alla finestra sventolava una bandiera della pace. = A peace flag was waving from the window.
+La casa è piccola ma accogliente. | La casa è piccola, ma accogliente. = The house is small but welcoming.
+
+## 97 | Maria Luigia, la moglie di Napoleone | Portafortuna, capolavori: i composti
+img: prosciutto
+goal: Understand and pluralise compound words: grattacieli, capolavori, but gli apribottiglie.
+breve: Verb + **singular** noun → normal plural: *il grattacielo → i grattaciel**i***.
+breve: Verb + **plural** noun → never changes: *l'apribottiglie → gli apribottiglie*.
+breve: Noun + adjective → often both: *la cassaforte → le cass**e**fort**i***. **Capo-**: *i **capi**stazione, i capolavor**i***.
+vedi: ref:r008, ref:r005
+parla: Se dovessi raccontare la tua vita con cinque oggetti, quali sceglieresti e perché?
+
+### Storia
+Inventario immaginario di una duchessa, in sei oggetti. = An imaginary inventory of a duchess, in six objects.
+
+Un *soldatino* di legno. = A wooden toy soldier.
+Si racconta che da bambina, a Vienna, chiamasse «Napoleone» il più brutto di tutti. = They say that as a child in Vienna she called the ugliest of them all "Napoleon".
+Una corona. = A crown.
+A diciotto anni gliela diedero in moglie, per comprare la pace. = At eighteen she was given to him as a wife, to buy peace.
+Un *portaritratti* girato verso il muro. = A portrait frame, turned to the wall.
+Nel 1814 lui partì per l'Elba; lei prese la strada opposta, e non lo rivide più. = In 1814 he left for Elba; she took the opposite road, and never saw him again.
+
+Una *benda* nera. = A black eyepatch.
+La portava il conte Neipperg, il generale con un occhio solo che doveva *sorvegliarla|sorvegliare*, e che la sorvegliò così bene da darle due figli. = It was worn by Count Neipperg, the one-eyed general who was supposed to keep watch over her, and who kept watch so well that he gave her two children.
+Un mattone. = A brick.
+Nel 1816 arrivò a Parma, e in trent'anni fece costruire ponti, scuole, ospedali e un teatro dove ancora oggi si fischia chi sbaglia una nota; Verdi le dedicò un'opera. = In 1816 she arrived in Parma, and in thirty years she had bridges, schools, hospitals and a theatre built, where to this day anyone who gets a note wrong is whistled at; Verdi dedicated an opera to her.
+
+Una *violetta*. = A violet.
+Le *coltivava* in vaso, le dipingeva, se le faceva mettere dappertutto. = She grew them in pots, painted them, had them put everywhere.
+Il mondo la ricorda come la moglie infedele di un grand'uomo. = The world remembers her as the unfaithful wife of a great man.
+A Parma lui è *tutt'al più* il primo marito di Maria Luigia. = In Parma he is, at most, Maria Luigia's first husband.
+? Perché Maria Luigia sposò Napoleone? {Per ragioni di Stato | Per amore | Per diventare duchessa}
+? Che rapporto ebbe con il generale Neipperg? {Doveva sorvegliarla e diventò il suo compagno | Era suo fratello | La tradì con Napoleone}
+? Come la ricordano a Parma? {Con affetto, come una buona duchessa | Come una traditrice | Non la ricordano}
+
+### Lingua
+#### Two words in one
+
+| Type | Singular | Plural |
+|---|---|---|
+| verb + sing. noun | *il grattacielo, il passatempo, l'asciugamano* | *i grattaciel**i**, i passatemp**i**, gli asciugaman**i*** |
+| verb + plural noun | *l'apribottiglie, il portaritratti, il cavatappi* | **no change**: *gli apribottiglie, i portaritratti* |
+| noun + noun | *l'arcobaleno, il pescecane* | *gli arcobalen**i**, i pescecan**i*** |
+| noun + adjective | *la cassaforte, la terracotta* | *le cass**e**fort**i**, le terr**e**cott**e*** |
+| adjective + noun | *il francobollo, il bassorilievo* | *i francoboll**i**, i bassoriliev**i*** |
+
+- Verb + **feminine singular** noun usually doesn't change: *il portacenere → **i portacenere** · il portafortuna → **i portafortuna***.
+---
+#### Capo-, the troublemaker
+- *Capo* = the best: the **end** changes: *il capolavoro → i capolavor**i***
+- *Capo* = the boss of…: ***capo*** changes: *il capostazione → i cap**i**stazione* (and feminine: *la capostazione, **le** capostazione*)
+
+#### Build your own
+**Porta-**, **salva-**, **apri-**, **asciuga-**, **para-**, **guarda-**: *il portachiavi, il salvagente, il parafulmine, il guardaroba*. The gender is almost always **masculine**, even if the noun inside is feminine: ***il** portachiavi*.
+
+> *Il guastafeste* = the one who ruins the party. *Il ficcanaso* = the one who sticks his nose in. *Il tiramisù* = pick-me-up!
+
+### Parole
+il soldatino = toy soldier [m; il soldato]
+il portaritratti = photo frame, portrait frame [m; invariable]
+la benda = bandage; blindfold, eyepatch [f; bendato, blindfolded]
+sorvegliare = to watch over, to guard [v; la sorveglianza]
+la violetta = (sweet) violet [f; Violetta is also the heroine of La traviata]
+coltivare = to grow, to cultivate [v; coltivare un'amicizia]
+tutt'al più = at most, at worst [avv; tutt'al più prendiamo un taxi]
+
+### Esercizi
+? In quel quartiere hanno costruito tre ___. {grattacieli | grattacielo | grattiacieli} = They've built three skyscrapers in that district.
+? Dove sono gli ___? Devo aprire il vino. {apribottiglie | apribottiglia | apribottigli} = Where are the bottle openers? I have to open the wine.
+? I ___ di Caravaggio sono a Roma. {capolavori | capilavoro | capolavoro} = Caravaggio's masterpieces are in Rome.
+? Dopo il temporale sono apparsi due ___. {arcobaleni | archibaleno | arcobaleno} = After the storm two rainbows appeared.
+> Al plurale: il passatempo → i ___. → passatempi = the pastimes
+> Al plurale: la cassaforte → le ___. → casseforti = the safes
+> Una parola sola: una cosa per asciugarsi le mani → un ___. → asciugamano = a towel
+! Mi presti la portachiavi? → la portachiavi > il portachiavi = Will you lend me the key ring?
+~ Il mio passatempo preferito è non fare niente. = My favourite pastime is doing nothing.
+@ Sei il solito guastafeste! → Che cosa ha fatto? {Ha rovinato il divertimento | Ha organizzato una festa | È arrivato in anticipo} = You're always such a spoilsport!
+& il salvagente = per non affogare | il cavatappi = per aprire il vino | il parafulmine = per i temporali | il portachiavi = per le chiavi
+
+### Costruisci
+Ho dimenticato gli asciugamani in albergo. | Ho lasciato gli asciugamani in albergo. = I left the towels at the hotel.
+Non fare il guastafeste, balla con noi! | Non fare la guastafeste, balla con noi! = Don't be a spoilsport, dance with us!
+Questo anello è il mio portafortuna. = This ring is my lucky charm.
+I francobolli costano più della cartolina! = The stamps cost more than the postcard!
+Se perdiamo l'autobus, tutt'al più andiamo a piedi. | Se perdiamo l'autobus, tutt'al più ci andiamo a piedi. = If we miss the bus, at worst we'll walk.
+Mio nonno coltiva pomodori sul balcone. = My grandfather grows tomatoes on the balcony.
+
+## 98 | Ripasso della settimana 14
+img: parmigiano
+
+### Romanzo | 14 | Una telefonata da Bristol | Parma
+Mio padre odia il telefono. = My father hates the telephone.
+In trentatré anni mi avrà chiamata dieci volte, sempre per dirmi che era arrivato un pacco. = In thirty-three years he must have called me ten times, always to tell me a parcel had arrived.
+Perciò, quando vidi il suo nome sullo schermo, uscii dal bar senza cappotto. = So when I saw his name on the screen I walked out of the bar without my coat.
+
+A Parma c'era una nebbia sottile, e le violette nei vasi sembravano dipinte. = There was a thin mist in Parma, and the violets in their pots looked painted.
+«Chi è Tommaso?» disse. = "Who is Tommaso?" he said.
+Gli raccontai tutto: la scatola, le cartoline, le bobine. = I told him everything: the tin, the postcards, the reels.
+Parlavo in fretta, con l'entusiasmo di una bambina che ha trovato un nido. = I spoke fast, with the enthusiasm of a little girl who has found a nest.
+Lui ascoltava, e il suo silenzio diventava sempre più pesante. = He listened, and his silence grew heavier and heavier.
+
+«Tuo nonno» disse infine «le ha portato il tè a letto tutte le mattine, per quarantasei anni. Aveva due mani gigantesche e non ha mai rotto una tazzina. Dove lo metti, nella tua bella storia?» = "Your grandfather," he said at last, "brought her tea in bed every morning for forty-six years. He had two gigantic hands and he never broke a cup. Where are you putting him in your lovely story?"
+Non seppi rispondere. = I didn't know what to answer.
+«E mio padre, allora?» = "And what about my father?"
+Me lo disse in italiano. = He said it to me in Italian.
+Non lo parlava da quando andava alle elementari: giurava di averlo dimenticato. = He hadn't spoken it since primary school: he swore he had forgotten it.
+Aveva una vocina da bambino, con la erre della nonna, e capii quanto fosse ferito. = He had a little boy's voice, with Grandma's r, and I understood how hurt he was.
+
+Riattaccò. = He hung up.
+Rimasi seduta su una panchina, infreddolita, con otto bobine nella borsa che pesavano come mattoni. = I sat there on a bench, chilled, with eight reels in my bag that weighed like bricks.
+Avevo il diritto di cercare? = Did I have the right to search?
+La sua era una perdita, la mia una curiosità. = His was a loss, mine a curiosity.
+Ma la nonna aveva tenuto la scatola, non l'aveva buttata via. = But Grandma had kept the tin, she hadn't thrown it away.
+E a qualcuno, prima o poi, quella scatola era destinata. = And sooner or later that tin was meant for somebody.
+«Nonno George ci sarà» gli scrissi. «Te lo prometto: ci sarà anche il tè.» = "Grandad George will be in it," I wrote to him. "I promise you: the tea will be in it too."
+? Perché Emma esce dal bar di corsa? {Una telefonata del padre è una cosa rara | Ha dimenticato la borsa | C'è un incendio}
+? Perché David è ferito? {Teme che il padre venga dimenticato | È geloso delle bobine | Voleva partire anche lui}
+? Che cosa colpisce Emma nella telefonata? {Il padre parla in italiano | Il padre ride | Il padre conosce Tommaso}
+? Che cosa decide alla fine? {Di raccontare anche il nonno George | Di tornare a Bristol | Di buttare via le bobine}
+
+### Costruisci
+La sua sfacciataggine è indimenticabile. | La sua sfacciataggine è stata indimenticabile. = His cheek is unforgettable.
+Ha una vocina dolce e un caratteraccio. | Ha una vocina dolce ma un caratteraccio. = She has a sweet little voice and a nasty temper.
+Ti sconsiglio di rileggere quella lettera. | Ti sconsiglio di rileggere quella lettera stasera. = I advise you not to reread that letter.
+La lontananza è come il vento, dice la canzone. | La lontananza è come il vento, dice una canzone. = Distance is like the wind, says the song.
+Dopo la telefonata mi sono fatta una lunga camminata. | Dopo la telefonata mi sono fatto una lunga camminata. | Dopo la telefonata ho fatto una lunga camminata. = After the phone call I went for a long walk.
+Certe perdite non si riempiono con i ricordi. = Some losses can't be filled with memories.
+
+### Tocca a te | Un ritratto ironico
+it: Scrivi il ritratto ironico di una persona (vera o inventata) o di te stesso: un parente, un vicino, un capo. Prendila in giro con affetto, usando gli alterati e le parole che hai costruito questa settimana.
+en: Write an ironic portrait of a person (real or invented) or of yourself: a relative, a neighbour, a boss. Make fun of them affectionately, using altered nouns and the words you built this week.
+- At least five altered nouns (-ino, -one, -accio…)
+- At least two compound words
+- Two nouns made from adjectives (-ezza, -ità, -aggine) and two adjectives in -bile, -oso or -evole
+- An affectionate last sentence
+modello: Mio zio Ugo è un omone di cento chili con una vocina da topolino. Vive in una casetta strapiena di apribottiglie, benché sia astemio: li colleziona, dice, «per la bellezza del gesto». Ha un nasone rispettabile, due occhietti curiosi e una testardaggine che farebbe piangere un mulo. Guida un macchinone del 1982 con la lentezza di una processione, e chi gli suona riceve una parolaccia in dialetto, gentilissima e incomprensibile. Ha un caratteraccio solo la mattina; il resto della giornata è semplicemente insopportabile. Una volta mi ha regalato un portafortuna: un bottone. «Non serve a niente» mi ha detto, «quindi non può deluderti.» Lo tengo in tasca da vent'anni, e ogni volta che lo tocco sento il suo risolino, inconfondibile, che attraversa la nebbia come un clacson. Non l'ho mai visto pulito, puntuale o d'accordo con qualcuno. Se domani sparisse, la domenica diventerebbe un giorno qualunque.

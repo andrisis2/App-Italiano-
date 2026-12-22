@@ -1,0 +1,544 @@
+# Settimana 5 | Milano, la storia | Telling history: the passato remoto | Lombardia
+
+## 29 | Ambrogio, vescovo per acclamazione | Passato remoto 1: parlai, credetti, finii
+img: duomomi
+goal: Recognise and build the regular passato remoto, the tense of books, history and fairy tales.
+breve: *-ai, -asti, **-ò**, -ammo, -aste, **-arono*** · *-ii, -isti, **-ì**, -immo, -iste, **-irono*** · *-ei (-etti), **-é (-ette)**, **-erono (-ettero)***.
+breve: *Essere*: *fui, fosti, **fu**, fummo, foste, **furono***. *Avere*: *ebbi, avesti, **ebbe**, avemmo, aveste, **ebbero***.
+breve: Finished **and far away** → passato remoto; finished but still **close to us** → passato prossimo.
+vedi: gym:g12, ref:r010, luogo:duomomi
+parla: Ti è mai successo di ricevere un incarico che non volevi? Come è andata a finire?
+
+### Storia
+Nell'autunno del 374 il *vescovo* di Milano era appena morto, e la *folla* riempì la basilica: i cristiani erano divisi in due partiti, e ciascuno voleva il suo candidato. = In the autumn of 374 the bishop of Milan had just died, and the crowd filled the basilica: the Christians were divided into two parties, and each wanted its own candidate.
+Il governatore, un avvocato di nome Ambrogio, entrò per calmare gli animi e parlò a lungo. = The governor, a lawyer called Ambrose, went in to calm everyone down and spoke at length.
+Secondo la leggenda, nel silenzio si alzò la voce di un bambino: «Ambrogio vescovo!» = According to legend, in the silence a child's voice rang out: "Ambrose for bishop!"
+Tutti ripeterono quelle parole, e fu eletto *a furor di popolo*. = Everyone repeated those words, and he was elected by popular acclaim.
+
+C'era un problema: non era nemmeno *battezzato*. = There was one problem: he hadn't even been baptised.
+Rifiutò, e una notte fuggì a cavallo; ma nel buio sbagliò strada, e all'alba si ritrovò davanti alle porte di Milano. = He refused, and one night he fled on horseback; but in the dark he took the wrong road, and at dawn he found himself back at the gates of Milan.
+Accettò *suo malgrado*, ricevette il battesimo e in una settimana diventò vescovo: era il 7 dicembre, il giorno in cui ancora oggi la città fa festa. = He accepted in spite of himself, received baptism and within a week became bishop: it was 7 December, the day on which the city still celebrates today.
+Non ebbe paura di nessuno. = He feared nobody.
+Quando l'imperatore Teodosio ordinò una *strage* a Tessalonica, Ambrogio gli proibì di entrare in chiesa, e l'uomo più potente del mondo alla fine *si inginocchiò*. = When the emperor Theodosius ordered a massacre at Thessalonica, Ambrose forbade him to enter church, and in the end the most powerful man in the world got down on his knees.
+? Perché Ambrogio entrò nella basilica? {Per calmare la folla | Per farsi battezzare | Per diventare vescovo}
+? Che cosa successe quando cercò di fuggire? {Si perse e tornò al punto di partenza | Lo arrestarono | Arrivò fino a Roma}
+? Chi si inginocchiò davanti ad Ambrogio? {L'imperatore Teodosio | Il vecchio vescovo | Il governatore}
+
+### Lingua
+#### The tense of «once upon a time»
+You have met it in books. It is perfectly alive: in novels, in history, in fairy tales and, in the South and in Tuscany, in everyday conversation too.
+
+| | parlare | credere | finire |
+|---|---|---|---|
+| io | *parl**ai*** | *cred**ei** / -**etti*** | *fin**ii*** |
+| tu | *parl**asti*** | *cred**esti*** | *fin**isti*** |
+| lui, lei | *parl**ò*** | *cred**é** / -**ette*** | *fin**ì*** |
+| noi | *parl**ammo*** | *cred**emmo*** | *fin**immo*** |
+| voi | *parl**aste*** | *cred**este*** | *fin**iste*** |
+| loro | *parl**arono*** | *cred**erono** / -**ettero*** | *fin**irono*** |
+
+> In practice you will meet **he, she** and **they** nine times out of ten. Learn *-ò, -é, -ì* and *-arono, -erono, -irono* first.
+---
+#### Essere and avere
+
+- ***fui, fosti, fu, fummo, foste, furono***
+- ***ebbi, avesti, ebbe, avemmo, aveste, ebbero***
+
+#### Far away or close to us?
+It isn't only a matter of years: it is a matter of **distance**.
+
+- *Mio nonno **nacque** nel 1920.* — a story, closed and far away
+- *Mia figlia **è nata** nel 1998.* — it still matters to me
+- *Garibaldi **partì** da Quarto.* / ***Sono partito** stamattina.*
+
+The **imperfetto** doesn't change: it goes on painting the background for both. *Pioveva quando arrivò.*
+
+### Parole
+il vescovo = bishop [m]
+la folla = crowd [f; affollato, crowded]
+a furor di popolo = by popular acclaim [espr]
+battezzare = to baptise, to christen [v]
+suo malgrado = in spite of oneself, against one's will [espr; mio malgrado, loro malgrado]
+la strage = massacre, slaughter [f]
+inginocchiarsi = to kneel (down) [v]
+
+### Esercizi
+? Nel 1889 gli operai ___ i lavori della Mole. {finirono | finivano | hanno finito} = In 1889 the workmen finished work on the Mole. // One finished event in history → passato remoto.
+? Il re non ___ paura e uscì da solo. {ebbe | aveva avuto | ebbi} = The king wasn't afraid and went out alone.
+? Era notte, ___ e non c'era nessuno per strada. {pioveva | piovette | fu piovuto} = It was night, it was raining and there was nobody in the street. // Background → imperfetto, as always.
+? La folla ___ il nome del governatore. {gridò | gridai | gridarono} = The crowd shouted the governor's name. // La folla: singular.
+> Metti al passato remoto: Il bambino ascolta e ripete. → Il bambino ascoltò e ripeté / Il bambino ascoltò e ripetette = The child listened and repeated.
+> Metti al passato remoto: Partono all'alba. → Partirono all'alba = They left at dawn.
+> Metti al passato remoto: È una giornata lunga. → Fu una giornata lunga = It was a long day.
+! I soldati entrarono in città e la gente scappò: furono paura di tutti. → furono > ebbero = The soldiers entered the city and people ran away: they were afraid of everyone. // Avere paura → ebbero paura.
+~ Accettò l'incarico suo malgrado. = He accepted the job in spite of himself.
+@ Lo elessero a furor di popolo. → Chi lo voleva? {Tutta la gente | Solo il re | Nessuno} = They elected him by popular acclaim.
+& parlò = he spoke | partì = he left | ebbe = he had | furono = they were
+
+### Costruisci
+Entrò, salutò tutti e si sedette in silenzio. | Entrò, salutò tutti e si sedette senza dire niente. = He came in, greeted everyone and sat down in silence.
+Fu una notte lunga, e nessuno dormì. = It was a long night, and nobody slept.
+I miei bisnonni emigrarono in America nel 1905. | I miei bisnonni emigrarono in America nel millenovecentocinque. = My great-grandparents emigrated to America in 1905.
+La folla aspettò per ore sotto la pioggia. | La folla aspettò ore sotto la pioggia. = The crowd waited for hours in the rain.
+Diventò famoso suo malgrado. | Diventò famosa suo malgrado. | Divenne famoso suo malgrado. = He became famous in spite of himself.
+Ebbe tre figli e visse fino a novant'anni. = She had three children and lived to be ninety.
+
+## 30 | Il biscione e il castello | Passato remoto 2: presi, disse, vollero
+img: duomomi
+goal: Master the irregular passato remoto with one trick: change io, lui and loro, leave the rest alone.
+breve: The 1–3–3 pattern: *pres**i**, prendesti, pres**e**, prendemmo, prendeste, pres**ero***.
+breve: Most common: *disse, fece, prese, mise, vide, venne, volle, seppe, diede, stette, scrisse, rispose, chiese*.
+breve: *Tu, noi* and *voi* are always regular (watch *dire → dicesti*, *fare → facesti*).
+vedi: gym:g12, ref:r010
+parla: Quale personaggio cattivo, della storia o di un romanzo, ti affascina di più? Perché?
+
+### Storia
+Guarda il marchio di un'Alfa Romeo: a destra un serpente con la corona tiene in bocca un uomo. = Look at the badge of an Alfa Romeo: on the right a serpent wearing a crown is holding a man in its mouth.
+È lo *stemma* dei Visconti, che nel 1277 presero il potere a Milano e lo tennero per centosettant'anni. = It is the coat of arms of the Visconti, who seized power in Milan in 1277 and held it for a hundred and seventy years.
+Il più temuto fu Bernabò. = The most feared of them was Bernabò.
+Si racconta che due inviati del papa gli portarono una *scomunica*. = The story goes that two envoys from the pope brought him an excommunication.
+Lui la lesse, sorrise e li accompagnò su un ponte: «Volete mangiare o bere?» = He read it, smiled and led them onto a bridge: "Would you like to eat or drink?"
+I due videro il fiume, là sotto, capirono e risposero: «Mangiare.» = The two men saw the river down below, understood and answered: "Eat."
+E *mandarono giù* tutta la pergamena, compreso il sigillo di piombo. = And they swallowed the whole parchment, lead seal included.
+Nel 1385 il nipote lo attirò in una *trappola* e lo rinchiuse in un castello, dove, si disse, qualcuno lo *avvelenò*. = In 1385 his nephew lured him into a trap and locked him up in a castle where, it was said, someone poisoned him.
+
+Quando la famiglia si estinse, arrivò un *capitano di ventura*, Francesco Sforza. = When the family died out, along came a mercenary captain, Francesco Sforza.
+Suo padre era nato contadino: un giorno, secondo la leggenda, vide passare dei soldati e lanciò la *zappa* contro una quercia. = His father had been born a peasant: one day, according to legend, he saw some soldiers go by and threw his hoe at an oak tree.
+«Se cade, resto; se rimane su, parto.» = "If it falls, I stay; if it sticks, I go."
+La zappa rimase su. = The hoe stuck.
+Nel 1450 il figlio entrò a Milano da duca e volle subito il suo castello: ci promise i giardini, e ci mise i cannoni. = In 1450 the son entered Milan as duke and wanted his castle straight away: he promised gardens, and he put in cannons.
+? Dove si vede ancora oggi lo stemma dei Visconti? {Sul marchio dell'Alfa Romeo | Sulle monete da un euro | Sulla bandiera italiana}
+? Perché i due inviati scelsero di mangiare? {Perché bere voleva dire finire nel fiume | Perché avevano molta fame | Perché il vino era avvelenato}
+? Che cosa decise la sorte della famiglia Sforza, secondo la leggenda? {Una zappa rimasta su un albero | Una lettera del papa | Una partita a carte}
+
+### Lingua
+#### The 1–3–3 rule
+Most irregular verbs belong to *-ere*, and they misbehave in only three places: **io, lui/lei, loro**. The endings are *-i, -e, -ero*, with no accent.
+
+| | prendere | dire | volere |
+|---|---|---|---|
+| **io** | ***presi*** | ***dissi*** | ***volli*** |
+| tu | *prendesti* | *dicesti* | *volesti* |
+| **lui, lei** | ***prese*** | ***disse*** | ***volle*** |
+| noi | *prendemmo* | *dicemmo* | *volemmo* |
+| voi | *prendeste* | *diceste* | *voleste* |
+| **loro** | ***presero*** | ***dissero*** | ***vollero*** |
+
+So you only need to learn **one form**: *presi* gives you *prese* and *presero*.
+---
+#### Three families
+- **-s-**: *chiusi, decisi, misi, risposi, chiesi, rimasi, scrissi, lessi, vissi, corsi*
+- **double consonant**: *caddi, tenni, venni, volli, seppi, ebbi, bevvi, conobbi, ruppi*
+- **on their own**: *feci (fece, fecero), vidi, diedi, stetti, nacqui, piacque*
+
+> *Venne* (he came) and *veniva* (he was coming), *vide* and *vedeva*: in a story the first moves, the second describes.
+
+#### A shortcut
+The past participle often gives you a clue: *preso → presi*, *chiuso → chiusi*, *deciso → decisi*, *messo → misi* (almost!).
+
+### Parole
+lo stemma = coat of arms, crest [m; plural gli stemmi]
+la scomunica = excommunication [f]
+mandare giù = to swallow; to put up with [v; non la mando giù, I can't stomach it]
+la trappola = trap [f; cadere in trappola]
+avvelenare = to poison [v; il veleno]
+il capitano di ventura = mercenary captain, condottiere [m]
+la zappa = hoe [f; darsi la zappa sui piedi, to shoot oneself in the foot]
+
+### Esercizi
+? Quando ___ il messaggio, il re impallidì. {lesse | leggé | lessero} = When he read the message, the king turned pale.
+? Noi ___ la strada più corta. {prendemmo | presimo | presemmo} = We took the shortest road. // Noi is always regular.
+? Le sorelle ___ di sì senza pensarci. {dissero | dicerono | disserono} = The sisters said yes without thinking twice.
+? Tu ___ una promessa, e non la mantenesti. {facesti | fecesti | facisti} = You made a promise and didn't keep it. // Fare → facesti, facemmo, faceste.
+> Metti al passato remoto: Viene, vede e vince. → Venne, vide e vinse = He came, he saw and he conquered. // Caesar, of course: veni, vidi, vici.
+> Metti al passato remoto: Chiedono aiuto e nessuno risponde. → Chiesero aiuto e nessuno rispose = They asked for help and nobody answered.
+> Metti al passato remoto: Io scrivo una lettera. → Scrissi una lettera / Io scrissi una lettera = I wrote a letter.
+! Il duca volse un castello più grande. → volse > volle = The duke wanted a bigger castle. // Volse is from volgere (to turn); volere → volle.
+~ Con quella legge si diede la zappa sui piedi. = With that law he shot himself in the foot.
+@ Rimasero in silenzio finché non venne buio. → Che cosa fecero? {Non parlarono | Se ne andarono | Accesero la luce} = They stayed silent until it got dark.
+& nacque = nascere | visse = vivere | seppe = sapere | bevve = bere
+
+### Costruisci
+Vide la porta aperta e capì tutto. = He saw the open door and understood everything.
+Mi chiese il nome, lo scrisse su un foglio e se ne andò. = He asked me my name, wrote it on a sheet of paper and left.
+Nessuno seppe mai chi lo avvelenò. | Nessuno seppe mai chi l'aveva avvelenato. = Nobody ever found out who had poisoned him.
+Caddero in trappola come topi. | Caddero nella trappola come topi. = They fell into the trap like mice.
+Vissero insieme per cinquant'anni e non litigarono mai. | Vissero insieme cinquant'anni e non litigarono mai. = They lived together for fifty years and never argued.
+Fece un errore e non volle ammetterlo. | Commise un errore e non volle ammetterlo. = He made a mistake and refused to admit it.
+
+## 31 | Leonardo cerca lavoro | Dipingeva, dipinse
+img: cenacolo
+goal: Combine imperfetto and passato remoto to tell a story with depth, exactly as novels do.
+breve: **Passato remoto** = what happened next. **Imperfetto** = how things were: *Cercava lavoro e scrisse una lettera*.
+breve: Repeated for years → imperfetto (*lavorava di notte*); counted or closed → remoto (*lavorò dieci anni*).
+breve: One step back → **trapassato prossimo**, as before: *Aveva finito e se ne andò*.
+vedi: gym:g12, ref:r010, luogo:cenacolo
+parla: Se dovessi scrivere una lettera di presentazione sincera, che cosa ci metteresti?
+
+### Storia
+Nel 1482 un pittore fiorentino di trent'anni cercava lavoro a Milano. = In 1482 a thirty-year-old painter from Florence was looking for work in Milan.
+Si chiamava Leonardo, e scrisse al duca Ludovico una lettera in dieci punti: sapeva costruire ponti leggeri, *svuotare* fossati, *fondere* cannoni. = His name was Leonardo, and he wrote Duke Ludovico a letter in ten points: he could build light bridges, drain moats, cast cannons.
+Solo alla fine, quasi *per caso*, aggiunse che sapeva anche dipingere. = Only at the end, almost by chance, did he add that he could also paint.
+Il duca lo prese; per anni gli fece organizzare feste, e poi gli affidò la parete di un convento. = The duke took him on; for years he had him organise parties, and then he entrusted him with the wall of a convent.
+
+Un ragazzo che lo vide al lavoro raccontò che a volte Leonardo arrivava all'alba e non posava il *pennello* fino a sera; altre volte restava per ore *a braccia conserte*, guardava e se ne andava. = A boy who saw him at work told how sometimes Leonardo would arrive at dawn and not put down his brush until evening; at other times he would stand for hours with his arms folded, look, and leave.
+Il priore *perse la pazienza* e si lamentò con il duca. = The prior lost patience and complained to the duke.
+Leonardo rispose che gli mancava ancora la faccia di Giuda, ma che, se non la trovava, poteva sempre usare quella del priore. = Leonardo replied that he was still missing a face for Judas, but that if he couldn't find one, he could always use the prior's.
+
+Il Cenacolo cominciò a *rovinarsi* quasi subito, perché lui odiava la fretta dell'affresco e aveva inventato una tecnica tutta sua. = The Last Supper began to deteriorate almost at once, because he hated the haste of fresco and had invented a technique all of his own.
+Nell'agosto del 1943 le bombe distrussero la sala: rimase in piedi, dietro i sacchi di sabbia, solo quella parete. = In August 1943 bombs destroyed the hall: only that wall, behind its sandbags, was left standing.
+? Che cosa c'era di strano nella lettera al duca? {Parlava di pittura solo alla fine | Era scritta in latino | Non era firmata}
+? Come lavorava Leonardo al Cenacolo? {In modo irregolare: a volte tutto il giorno, a volte per niente | Ogni giorno alla stessa ora | Solo di notte}
+? Perché l'opera si rovinò presto? {Per la tecnica che aveva scelto | Per colpa del priore | Perché rimase incompiuta}
+
+### Lingua
+#### The same film, the same photo
+Everything you know about *passato prossimo* and *imperfetto* works here too: only the photo changes clothes.
+
+| Close to us | Far away |
+|---|---|
+| *Pioveva e **sono uscito**.* | *Pioveva e **uscì**.* |
+| *Dormivo quando **hai chiamato**.* | *Dormiva quando **chiamarono**.* |
+
+So, in a novel:
+
+- background, habits, feelings, age → **imperfetto**: *cercava, aveva, odiava*
+- events, one after the other → **passato remoto**: *scrisse, aggiunse, rispose*
+- what came **before** → **trapassato prossimo**: *aveva inventato*
+---
+#### When both are possible
+Choosing one or the other changes the camera angle:
+
+- *Leonardo **lavorava** a Milano.* — we are inside the scene; something is about to happen
+- *Leonardo **lavorò** a Milano diciassette anni.* — we look at it from outside, from beginning to end
+- *Non **voleva** partire.* — his state of mind
+- *Non **volle** partire.* — he refused, and he stayed
+
+> Newspapers sometimes use the imperfetto for a single dramatic event: *Un anno fa **moriva** Umberto Eco.* It is a special effect, not a mistake.
+
+#### Trapassato remoto, for recognition only
+After *dopo che, appena, quando* you may meet ***ebbe finito, fu partito***: *Appena **ebbe finito**, se ne andò.* It is purely literary: in speech use *appena finì*.
+
+### Parole
+svuotare = to empty, to drain [v]
+fondere = to melt; to cast (metal) [v; past participle fuso]
+per caso = by chance [espr; hai per caso una penna?]
+il pennello = brush, paintbrush [m; stare a pennello, to fit perfectly]
+a braccia conserte = with one's arms folded [espr]
+perdere la pazienza = to lose one's patience [espr]
+rovinarsi = to get damaged, to deteriorate [v]
+
+### Esercizi
+? Da giovane Leonardo ___ gli uccelli in gabbia per liberarli. {comprava | comprò | aveva comprato} = As a young man Leonardo used to buy caged birds to set them free. // A habit → imperfetto. (Vasari tells this story.)
+? Mentre tutti ___, il duca si alzò in piedi. {mangiavano | mangiarono | ebbero mangiato} = While everyone was eating, the duke rose to his feet.
+? ___ a Milano diciassette anni, poi arrivarono i francesi. {Rimase | Rimaneva | Era rimasto} = He stayed in Milan for seventeen years, then the French arrived. // A duration from beginning to end → remoto.
+? Trovò la porta chiusa: qualcuno ___ la chiave. {aveva preso | prese | prendeva} = He found the door locked: someone had taken the key.
+> ___ (essere) tardi e la piazza era vuota. → Era = It was late and the square was empty.
+> Bussò tre volte, ma nessuno ___ (rispondere). → rispose = He knocked three times, but nobody answered.
+> Metti al passato, come in un romanzo: Piove. Marta apre la finestra e vede un'ombra. → Pioveva. Marta aprì la finestra e vide un'ombra = It was raining. Marta opened the window and saw a shadow.
+! Quando lo conobbi, ebbe trent'anni e faceva il sarto. → ebbe > aveva = When I met him, he was thirty and worked as a tailor. // Age → imperfetto.
+~ Lo guardava a braccia conserte e non diceva niente. = She watched him with her arms folded and said nothing.
+@ Lo incontrò per caso davanti alla stazione. → Avevano un appuntamento? {No, fu una coincidenza | Sì, alle otto | Sì, ma lui non venne} = She met him by chance in front of the station.
+& perdere = la pazienza | fondere = il bronzo | svuotare = un cassetto | stare = a pennello
+
+### Costruisci
+Era tardi, faceva freddo e nessuno parlava; poi qualcuno rise. = It was late, it was cold and nobody was talking; then somebody laughed.
+Lavorava lentamente, e il duca perse la pazienza. | Lavorava piano, e il duca perse la pazienza. = He worked slowly, and the duke lost his patience.
+Per caso trovò una lettera che nessuno aveva mai aperto. | Trovò per caso una lettera che nessuno aveva mai aperto. = By chance he found a letter that nobody had ever opened.
+Non volle dirmi dove aveva messo il pennello. | Non mi volle dire dove aveva messo il pennello. = He refused to tell me where he had put the paintbrush.
+Svuotarono la casa in una notte e non tornarono più. = They emptied the house in one night and never came back.
+Questa giacca ti sta a pennello! = This jacket fits you perfectly!
+
+## 32 | Il Duomo che non finisce mai | Mentre, finché, appena
+img: duomomi
+goal: Link events in time with precision: while, until, as soon as, ever since, as long as.
+breve: **Finché** + verb = as long as; **finché non** + verb = until: *Resto **finché non** torni*.
+breve: **Appena, non appena** = as soon as · **da quando** = (ever) since · **ogni volta che** = every time.
+breve: Same subject → shorter: *prima di uscire, dopo aver mangiato*.
+vedi: gym:g10, ref:r008, luogo:duomomi
+parla: C'è qualcosa, nella tua vita o nella tua città, che non finisce mai? Raccontalo con un po' d'ironia.
+
+### Storia
+Quando a Milano una cosa non finisce mai, si dice che è *la fabbrica del Duomo*. = When something never ends, in Milan they call it "the building of the Duomo".
+Cominciarono nel 1386, e finché ci furono soldi lavorarono in fretta. = They started in 1386, and as long as there was money they worked fast.
+Il marmo veniva da una cava sopra il lago Maggiore: scendeva lungo il fiume e poi entrava in città sui canali, fin quasi al cantiere. = The marble came from a quarry above Lake Maggiore: it travelled down the river and then into the city along the canals, almost as far as the building site.
+Ogni blocco portava tre lettere, A.U.F., «ad usum fabricae», e perciò non pagava tasse; da lì, secondo molti, viene l'espressione «*a ufo*», cioè senza pagare. = Every block bore three letters, A.U.F., "ad usum fabricae", and so it paid no taxes; from that, according to many, comes the expression "a ufo", meaning without paying.
+
+Mentre i secoli passavano, cambiavano i duchi, gli stili e gli architetti; appena uno finiva una guglia, un altro ne cominciava una più alta. = As the centuries passed, the dukes, the styles and the architects changed; as soon as one finished a spire, another started a taller one.
+Nel 1774 misero in cima una statua di *rame* *dorato*, la Madonnina, e per quasi due secoli nessuno *osò|osare* costruire più in alto di lei. = In 1774 they put a gilded copper statue on top, the Madonnina, and for almost two centuries nobody dared to build higher than her.
+Quando i *grattacieli* la *superarono*, i milanesi trovarono la soluzione: da allora ne mettono una copia sul tetto del più alto. = When the skyscrapers overtook her, the Milanese found a solution: since then they have been putting a copy of her on the roof of the tallest one.
+L'ultima porta arrivò nel 1965. = The last door arrived in 1965.
+E adesso? = And now?
+Adesso si restaura: non appena finiscono da una parte, devono ricominciare dall'altra. = Now it's being restored: as soon as they finish on one side, they have to start again on the other.
+? Perché il marmo per il Duomo non pagava tasse? {Perché era destinato alla fabbrica | Perché veniva da un altro stato | Perché era di cattiva qualità}
+? Che cosa mettono i milanesi sul grattacielo più alto? {Una copia della Madonnina | Una bandiera | Una campana}
+? Perché i lavori non finiscono mai? {Perché c'è sempre qualcosa da restaurare | Perché mancano gli architetti | Perché vogliono farlo più alto}
+
+### Lingua
+#### Finché: two words in one
+
+| Italian | English |
+|---|---|
+| ***Finché** ci furono soldi, lavorarono.* | **As long as** there was money… |
+| *Lavorarono **finché non** finirono i soldi.* | …**until** the money ran out |
+
+The **non** in *finché non* isn't a real negative: it just marks the end of the wait. *Aspetto **finché non** torni* — I'll wait until you get back.
+
+> *Fino a* goes with a noun or a time: *fino a domani, fino alla fine, fino a tardi*. *Finché* goes with a verb.
+---
+#### The other clocks
+
+- **mentre** + imperfetto: *Mentre dormivo, hanno suonato.* (For contrast, see week 13: *Io lavoro, **mentre** tu dormi.*)
+- **appena / non appena**: *Appena arrivò, capì.* About the future, it wants a future: *Appena **arriverò**, ti chiamerò.*
+- **da quando**: *Da quando vivo qui, dormo meglio.* — since (time), not because
+- **ogni volta che**: *Ogni volta che lo vedo, mi abbraccia.*
+- **man mano che**: you know this one from the Matterhorn.
+
+#### Same person? Make it shorter
+| Two subjects | One subject |
+|---|---|
+| *prima che lui parta* | ***prima di** partire* |
+| *dopo che lui è partito* | ***dopo essere** partito* |
+| *mentre lui camminava* | ***camminando*** |
+
+### Parole
+la fabbrica del Duomo = a job that never ends [espr; also lungo come la fabbrica del Duomo]
+a ufo = for free, at someone else's expense [espr; mangiare a ufo, to freeload]
+il rame = copper [m]
+dorato = golden, gilded [agg]
+osare = to dare [v; come osi?, how dare you?]
+superare = to overtake, to get over, to exceed [v; superare un esame, to pass an exam]
+il grattacielo = skyscraper [m]
+
+### Esercizi
+? Non mi muovo da qui ___ mi rispondi. {finché non | fino a | mentre} = I'm not moving from here until you answer me.
+? ___ abito in centro, non prendo più la macchina. {Da quando | Finché | Dopo} = Since I moved to the centre, I've stopped driving. // Since (time) → da quando.
+? Ti chiamo ___ arrivo. {appena | finché | mentre} = I'll call you as soon as I arrive.
+? Restiamo in spiaggia ___ tramonto. {fino al | finché | finché non} = We'll stay on the beach until sunset. // A noun → fino a.
+> ___ c'è vita, c'è speranza. (proverbio) → Finché = While there's life, there's hope.
+> Unisci con «prima di»: Ha chiuso le finestre, poi è uscita. → Ha chiuso le finestre prima di uscire / Prima di uscire ha chiuso le finestre = She closed the windows before going out.
+> Unisci con «dopo»: Hanno cenato e poi sono andati a teatro. → Dopo aver cenato sono andati a teatro / Sono andati a teatro dopo aver cenato / Dopo avere cenato sono andati a teatro = After having dinner they went to the theatre.
+! Aspettami fino torno. → fino > finché non / finché = Wait for me until I get back.
+~ Appena finivano una guglia ne cominciavano un'altra. = As soon as they finished one spire they started another.
+@ Finché l'ho aiutato, è andato tutto bene. → E dopo? {Le cose sono peggiorate | Tutto è migliorato | Lo aiuta ancora} = As long as I helped him, everything went well.
+& finché = as long as | finché non = until | da quando = ever since | non appena = as soon as
+
+### Costruisci
+Non uscite finché non smette di piovere. = Don't go out until it stops raining.
+Finché vivrò in questa casa, qui non si fuma. = As long as I live in this house, there'll be no smoking here.
+Da quando è in pensione, legge un libro alla settimana. | Da quando è in pensione legge un libro alla settimana. = Ever since she retired, she has read a book a week.
+Ogni volta che passo davanti al Duomo, alzo gli occhi. = Every time I walk past the Duomo, I look up.
+I lavori in casa nostra sono la fabbrica del Duomo. | I lavori a casa nostra sono la fabbrica del Duomo. = The building work at our house is never-ending.
+Nessuno osò dire al re che aveva torto. = Nobody dared tell the king that he was wrong.
+
+## 33 | Cinque giornate di barricate | Il Quattrocento, gli anni Sessanta
+img: galleria
+goal: Talk about dates, decades and centuries the Italian way: il Seicento, gli anni Ottanta, nel '48.
+breve: *Il Cinquecento* = the 1500s = the **sixteenth** century (*il XVI secolo*). The number is the one you see in the date.
+breve: *Gli anni Sessanta* = the Sixties · *nel '68* · *verso la fine dell'Ottocento* · *a metà degli anni Trenta*.
+breve: *Nel marzo **del** 1848*, *il 18 marzo* (no «on»), *il primo aprile* (only the first is ordinal).
+vedi: ref:r010, luogo:galleria
+parla: Quale decennio del Novecento ti sarebbe piaciuto vivere? Perché?
+
+### Storia
+All'inizio del 1848 i milanesi smisero di fumare. = At the beginning of 1848 the people of Milan stopped smoking.
+Il tabacco riempiva le casse di Vienna, e un *boicottaggio* sembrò il modo più educato di protestare contro gli austriaci, padroni della città dal Settecento. = Tobacco filled Vienna's coffers, and a boycott seemed the most polite way to protest against the Austrians, who had been masters of the city since the eighteenth century.
+*Per tutta risposta* i soldati uscirono in strada con due sigari in bocca, e soffiarono il fumo in faccia ai passanti. = By way of reply the soldiers went out into the streets with two cigars in their mouths, and blew smoke in the faces of passers-by.
+Ci furono delle *risse*, poi dei morti. = There were brawls, then deaths.
+
+Il 18 marzo la città esplose. = On 18 March the city exploded.
+In poche ore spuntarono più di mille *barricate*, fatte di carrozze, letti, banchi di chiesa, perfino pianoforti. = In a few hours more than a thousand barricades sprang up, made of carriages, beds, church pews, even pianos.
+Gli *orfani* dei Martinitt correvano da un quartiere all'altro con i messaggi; altri messaggi volavano sopra le mura in piccole mongolfiere di carta. = The orphans of the Martinitt ran from one district to another with messages; other messages flew over the walls in little paper hot-air balloons.
+Il 22 marzo il vecchio generale Radetzky, che era nato a metà del secolo prima, ordinò la *ritirata*. = On 22 March old General Radetzky, who had been born in the middle of the previous century, ordered the retreat.
+
+La libertà durò quattro mesi: in agosto gli austriaci tornarono, e ci restarono fino al 1859. = Freedom lasted four months: in August the Austrians came back, and there they stayed until 1859.
+Ma da allora, quando scoppia una gran confusione, gli italiani dicono: «È successo *un quarantotto*!» = But ever since, when all hell breaks loose, Italians say: "It was a proper forty-eight!"
+? Perché i milanesi smisero di fumare? {Per non dare soldi all'Austria | Per motivi di salute | Perché il tabacco era finito}
+? Come viaggiavano alcuni messaggi? {In piccole mongolfiere | Dentro i sigari | Sotto le campane}
+? Che cosa vuol dire oggi «è successo un quarantotto»? {È scoppiata una gran confusione | È arrivata la libertà | È cominciata una guerra}
+
+### Lingua
+#### Centuries: read the number
+Forget subtraction. From 1200 onwards Italian names the century after the figure you see:
+
+| Years | Everyday | Formal | English |
+|---|---|---|---|
+| 1300–1399 | *il Trecento* | *il XIV secolo* | the 14th century |
+| 1400–1499 | *il Quattrocento* | *il XV secolo* | the 15th century |
+| 1800–1899 | *l'Ottocento* | *il XIX secolo* | the 19th century |
+| 1900–1999 | *il Novecento* | *il XX secolo* | the 20th century |
+
+Capital letter, masculine singular. *Un palazzo **del Cinquecento**, la musica **dell'Ottocento**.* Before 1200, and for our own century, use *secolo*: *nell'undicesimo secolo, nel ventunesimo secolo*.
+---
+#### Decades and years
+- ***gli anni** Sessanta*, *negli anni Ottanta*, *all'inizio degli anni Novanta*
+- *nel **1961**, nel **'61*** · *nel marzo **del** 1848* · *la primavera **del** '45*
+- *prima **di** Cristo* is **avanti Cristo** (a.C.); AD is **dopo Cristo** (d.C.)
+
+> **No preposition before a date**: ***Il** 18 marzo la città esplose.* Never *su 18 marzo*. And only the first of the month is ordinal: *il **primo** maggio*, *il **due** maggio*.
+
+#### Vague dates
+*Verso il 1500 · intorno alla metà del Seicento · a cavallo tra Ottocento e Novecento · per tutto il Settecento · da secoli · una trentina d'anni fa*
+
+### Parole
+il boicottaggio = boycott [m]
+per tutta risposta = by way of reply [espr; often ironic]
+la rissa = brawl [f]
+la barricata = barricade [f]
+l'orfano = orphan [m]
+la ritirata = retreat [f; ritirarsi, to withdraw]
+un quarantotto = chaos, mayhem [m; è successo un quarantotto]
+
+### Esercizi
+? Leonardo morì nel 1519, cioè nel ___. {Cinquecento | Quindicesimo | Quattrocento} = Leonardo died in 1519, that is, in the sixteenth century.
+? I Beatles sono il simbolo ___ Sessanta. {degli anni | dei | delle} = The Beatles are the symbol of the Sixties.
+? Sono nata ___ 3 giugno. {il | nel | al} = I was born on 3 June.
+? La Prima guerra mondiale scoppiò nell'estate ___ 1914. {del | nel | in} = The First World War broke out in the summer of 1914.
+> Scrivi il nome del secolo, con l'articolo: 1650 → il Seicento / il diciassettesimo secolo / il XVII secolo = the seventeenth century
+> Scrivi il numero in lettere: il ___ maggio (1°) è la festa dei lavoratori. → primo = The first of May is Labour Day.
+> Roma fu fondata, secondo la tradizione, nel 753 ___ Cristo. → avanti = Rome was founded, according to tradition, in 753 BC.
+! Dante nacque nel tredicesimo secolo, cioè nel Trecento. → Trecento > Duecento = Dante was born in the thirteenth century, that is, in the 1200s. // 1265 → il Duecento.
+~ Negli anni Settanta qui c'erano solo campi. = In the Seventies there were only fields here.
+@ È una casa dei primi del Novecento. → Quando fu costruita, più o meno? {Verso il 1905 | Verso il 1990 | Verso il 1850} = It's a house from the early twentieth century.
+& il Trecento = Dante e Giotto | il Quattrocento = i Medici e Botticelli | il Seicento = Galileo e Bernini | l'Ottocento = Verdi e Garibaldi
+
+### Costruisci
+Il palazzo è del Seicento, ma la facciata è dell'Ottocento. = The palace dates from the seventeenth century, but the façade is nineteenth-century.
+Negli anni Ottanta mio padre aveva una Vespa rossa. = In the Eighties my father had a red Vespa.
+Si sono sposati il primo giugno del 1968. | Si sposarono il primo giugno del 1968. | Si sono sposati il primo giugno 1968. = They got married on 1 June 1968.
+Quando ha saputo la notizia, è successo un quarantotto. = When he heard the news, all hell broke loose.
+Per tutta risposta mi ha chiuso la porta in faccia. | Per tutta risposta, mi ha chiuso la porta in faccia. = By way of reply he shut the door in my face.
+Verso la metà del Trecento la peste uccise un terzo degli europei. | Verso la metà del Trecento la peste uccise un terzo della popolazione europea. = Around the middle of the fourteenth century the plague killed a third of Europeans.
+
+## 34 | La Scala, Verdi e un coro | Il presente storico
+img: galleria
+goal: Tell the past in the present, as Italian newspapers, historians and friends in a bar all do.
+breve: Present for past events makes the story live: *Nel 1842 il Nabucco **va** in scena e Milano **impazzisce***.
+breve: Keep the frame: what came **before** → passato prossimo (*ha perso tutto*); what came **later** → future (*morirà nel 1901*).
+breve: In conversation it brings the scene closer: *Ieri entro in un bar e chi **vedo**?*
+vedi: ref:r010, cultura:c09, luogo:galleria
+parla: C'è una musica legata a un momento importante della tua vita? Racconta quel momento al presente.
+
+### Storia
+È l'inverno del 1841. = It is the winter of 1841.
+Giuseppe Verdi ha ventisette anni e in meno di due ha perso i due figli e la moglie. = Giuseppe Verdi is twenty-seven, and in less than two years he has lost his two children and his wife.
+La sua ultima opera, una commedia, l'hanno *fischiata*: non vuole più scrivere una nota. = His latest opera, a comedy, was booed: he doesn't want to write another note.
+Una sera incontra l'impresario della Scala, che gli infila in tasca un *libretto*. = One evening he runs into the manager of La Scala, who slips a libretto into his pocket.
+A casa Verdi lo butta sul tavolo; il fascicolo si apre da solo e lui legge: «Va, pensiero, sull'ali dorate». = At home Verdi throws it on the table; the booklet falls open by itself and he reads: "Fly, thought, on golden wings".
+Quella notte non dorme. = That night he doesn't sleep.
+Il 9 marzo 1842 il Nabucco *va in scena* e Milano *impazzisce*. = On 9 March 1842 Nabucco opens and Milan goes wild.
+Anni dopo, sui muri, qualcuno scriverà «Viva VERDI»: per la polizia è un *omaggio* al maestro, per i patrioti vuol dire Vittorio Emanuele Re D'Italia. = Years later, someone will write "Viva VERDI" on the walls: for the police it is a tribute to the maestro, for the patriots it means Vittorio Emanuele Re D'Italia.
+
+Facciamo un salto di un secolo. = Let's jump forward a century.
+Nell'agosto del 1943 le bombe *sfondano* il tetto del teatro. = In August 1943 bombs smash through the roof of the theatre.
+I milanesi lo ricostruiscono prima di tante case, e l'11 maggio 1946 Arturo Toscanini, che ha passato anni in esilio, alza la *bacchetta*. = The Milanese rebuild it before many of their homes, and on 11 May 1946 Arturo Toscanini, who has spent years in exile, raises his baton.
+Chi è rimasto fuori ascolta dagli *altoparlanti*, in piazza, tra le macerie. = Those left outside listen through the loudspeakers, in the square, among the rubble.
+In molti piangono. = Many of them are crying.
+? Perché Verdi non voleva più scrivere? {Dopo i lutti in famiglia e un fiasco a teatro | Perché era diventato sordo | Perché guadagnava troppo poco}
+? Che cosa voleva dire «Viva VERDI» per i patrioti? {Un saluto nascosto al futuro re d'Italia | Un complimento per l'opera | Una protesta contro la Scala}
+? Che cosa fecero i milanesi dopo le bombe? {Ricostruirono presto il teatro | Costruirono un cinema | Chiamarono un architetto austriaco}
+
+### Lingua
+#### The past, live
+Italian uses the present for past events far more than English does: in history books, in documentaries, in headlines, in biographies.
+
+*Nel 1492 Colombo **sbarca** in America. Nel 1861 **nasce** il Regno d'Italia.*
+
+It isn't lazy: it puts the reader inside the scene. The only rule is to be **consistent**. Once you are in the present, everything moves with you:
+
+| Relation | Tense | Example |
+|---|---|---|
+| now, in the story | presente | *Verdi **legge*** |
+| before | passato prossimo | *ha **perso** la moglie* |
+| later | futuro | *qualcuno **scriverà*** |
+
+> *Verdi **morirà** nel 1901* means «he was to die in 1901». This future of the historians has no doubt in it at all.
+---
+#### In a bar
+Friends do the same thing, and often mix it with the past to raise the tension:
+
+*Ieri ero in fila alla posta. A un certo punto **entra** uno con un cane enorme, si **siede** per terra e **comincia** a cantare!*
+
+The background stays in the **imperfetto** (*ero in fila*); the surprise jumps into the **present**.
+
+#### Small words that carry the story
+*a un certo punto* (at some point) · *di colpo* (all of a sudden) · *nel frattempo* (meanwhile) · *subito dopo* · *alla fine* · *da quel giorno*
+
+### Parole
+fischiare = to whistle; to boo [v; il fischio]
+il libretto = libretto; booklet [m; il libretto di istruzioni, instruction manual]
+andare in scena = to be staged, to open [espr]
+impazzire = to go mad, to go wild [v; -isc-: impazzisco; impazzire per, to be mad about]
+l'omaggio = tribute; free gift [m; in omaggio, complimentary]
+sfondare = to smash through; to make it big [v]
+la bacchetta = baton, wand; chopstick [f; comandare a bacchetta, to boss around]
+l'altoparlante = loudspeaker [m]
+
+### Esercizi
+? Siamo nel 1610: Galileo ___ il telescopio verso Giove. {punta | puntava | ha puntato} = It is 1610: Galileo points his telescope at Jupiter.
+? Verdi compone il Nabucco nel 1841; dieci anni dopo ___ il Rigoletto. {scriverà | scrisse | ha scritto} = Verdi composes Nabucco in 1841; ten years later he will write Rigoletto. // Historical present: what comes later → future.
+? Ero sul tram, e a un certo punto chi ___? Il mio ex! {sale | salirà | fosse salito} = I was on the tram, and at one point who gets on? My ex!
+? Il ragazzo ___ per il jazz da quando aveva dieci anni. {impazzisce | impazza | impazziva da} = The boy has been mad about jazz since he was ten.
+> Trasforma nel presente storico: Nel 1946 gli italiani scelsero la repubblica. → Nel 1946 gli italiani scelgono la repubblica = In 1946 the Italians choose the republic.
+> Trasforma nel presente storico: Entrò, vide il conto e uscì. → Entra, vede il conto e esce / Entra, vede il conto ed esce = He walks in, sees the bill and walks out.
+> Completa la frase del vigile, al presente: Allora, Lei ___ (passare) con il rosso e io la fermo. → passa = So, you go through a red light and I pull you over.
+! Nel 1861 nasce il regno d'Italia; Cavour muore tre mesi dopo, e Roma diventava capitale nel 1871. → diventava > diventa / diventerà = In 1861 the Kingdom of Italy is born; Cavour dies three months later, and Rome becomes the capital in 1871. // Don't leave the historical present halfway.
+~ A un certo punto entra un cane e si siede in prima fila. = At some point a dog walks in and sits down in the front row.
+@ Lo spettacolo va in scena domani sera. → Che cosa succede domani? {C'è la prima | Si cambia teatro | Finiscono le prove} = The show opens tomorrow night.
+& di colpo = all of a sudden | nel frattempo = meanwhile | a un certo punto = at some point | da quel giorno = from that day on
+
+### Costruisci
+È il 1946, la guerra è finita e la gente ha di nuovo voglia di cantare. = It is 1946, the war is over and people feel like singing again.
+Ieri sono in fila alla cassa e chi vedo? Il mio professore di latino! | Ieri sono in coda alla cassa e chi vedo? Il mio professore di latino! | Ieri ero in fila alla cassa e chi vedo? Il mio professore di latino! = Yesterday I'm queuing at the till and who do I see? My old Latin teacher!
+Il pubblico fischia, lui si inchina e se ne va. = The audience boos, he bows and walks off.
+Mia nipote impazzisce per il gelato al pistacchio. | Mia nipote va matta per il gelato al pistacchio. = My niece is mad about pistachio ice cream.
+Comanda tutti a bacchetta, perfino il direttore. = She bosses everyone around, even the manager.
+Il giornale di oggi ha una guida in omaggio. | Con il giornale di oggi c'è una guida in omaggio. | Oggi con il giornale c'è una guida in omaggio. = There's a free guide with today's paper.
+
+## 35 | Ripasso della settimana 5
+img: galleria
+
+### Romanzo | 5 | Le campane hanno fretta | Milano
+La quarta cartolina diceva: «Senti come corre questa città: perfino le campane hanno fretta.» = The fourth postcard said: "Hear how this city runs: even the bells are in a hurry."
+Arrivai a Milano un martedì, e in corso Sempione, nella sede della RAI, aspettai due ore su una sedia di plastica. = I arrived in Milan on a Tuesday, and in Corso Sempione, at the RAI headquarters, I waited two hours on a plastic chair.
+Mi ricevette un archivista con la cravatta storta. = I was seen by an archivist with a crooked tie.
+Cercò, scrisse qualcosa, scosse la testa. = He searched, wrote something down, shook his head.
+«Le voci d'Italia, 1961. Il titolo c'è, i nastri no. All'epoca costavano cari: dopo qualche anno li cancellavano e li usavano di nuovo.» = "The Voices of Italy, 1961. The title's here, the tapes aren't. They were expensive in those days: after a few years they used to wipe them and use them again."
+«Tutti?» = "All of them?"
+«Tutti. C'è anche la firma di chi diede l'ordine.» = "All of them. There's even the signature of the person who gave the order."
+Il nome, però, non me lo volle dire. = But he wouldn't tell me the name.
+
+Uscii con un gran vuoto dentro. = I came out feeling empty inside.
+Poi guardai meglio la cartolina: era la Scala, e in alto, minuscola, qualcuno aveva cerchiato a penna una finestra. = Then I took a closer look at the postcard: it was La Scala, and at the top, tiny, someone had circled a window in pen.
+Dietro quella finestra, mi spiegò un custode, una volta c'era la sartoria, e della sartoria del '61 era rimasta una persona sola: Ines, novantun anni. = Behind that window, a caretaker explained, there had once been the costume workshop, and of the workshop of '61 only one person was left: Ines, aged ninety-one.
+
+Ines mi aprì con tre spilli fra le labbra. = Ines opened the door with three pins between her lips.
+«Il ragazzo del registratore! Venne durante la Traviata, ma non registrò la Traviata: registrò noi, le macchine da cucire e le forbici. Diceva che era la musica che il pubblico non sente mai.» = "The boy with the recorder! He came during La Traviata, but he didn't record La Traviata: he recorded us, the sewing machines and the scissors. He said it was the music the audience never hears."
+Aprì un baule pieno di costumi, infilò il braccio in una manica di velluto e tirò fuori la bobina numero 4. = She opened a trunk full of costumes, slipped her arm into a velvet sleeve and pulled out reel number 4.
+Le raccontai del podcast, e lei mi interruppe subito. = I told her about the podcast, and she interrupted me at once.
+«Tu dici sempre "sono andata, ho visto, ho fatto". Va bene per la spesa. Le storie, signorina, si raccontano con il passato remoto.» = "You keep saying 'sono andata, ho visto, ho fatto'. That's fine for the shopping. Stories, young lady, are told in the passato remoto."
+
+Quella sera, in albergo, provai davanti al microfono: «Arrivai a Milano un martedì.» = That evening, at the hotel, I tried it out at the microphone: "Arrivai a Milano un martedì."
+Sembrava la voce di un'altra: più lontana, e più vera. = It sounded like someone else's voice: further away, and truer.
+Fuori le campane suonarono le otto, e avevano davvero fretta. = Outside the bells struck eight, and they really were in a hurry.
+? Perché i nastri originali non ci sono più? {Li cancellarono per riusarli | Bruciarono durante la guerra | Li comprò un collezionista}
+? Che cosa indicava il segno sulla cartolina? {La finestra della sartoria | L'ufficio di Tommaso | L'albergo di Emma}
+? Che cosa registrò Tommaso alla Scala? {Il lavoro delle sarte | La voce di un tenore | Gli applausi del pubblico}
+? Che consiglio dà Ines a Emma? {Di raccontare con il passato remoto | Di imparare a cucire | Di tornare a casa}
+
+### Costruisci
+Aspettai due ore, poi un uomo con la cravatta storta mi chiamò. = I waited two hours, then a man with a crooked tie called me.
+Nessuno mi disse chi aveva dato l'ordine. = Nobody told me who had given the order.
+Mentre lei cucina, lui racconta la storia per la centesima volta. = While she cooks, he tells the story for the hundredth time.
+Negli anni Sessanta i nastri costavano cari. | Negli anni Sessanta i nastri erano cari. = In the Sixties tapes were expensive.
+Non se ne andò finché non vide la bobina. | Non andò via finché non vide la bobina. = She didn't leave until she saw the reel.
+Aprì il baule, mise dentro la mano e tirò fuori una scatola. | Aprì il baule, ci mise dentro la mano e tirò fuori una scatola. = She opened the trunk, put her hand in and took out a box.
+
+### Tocca a te | C'era una volta, davvero
+it: Racconta un episodio storico che ti ha sempre colpito (un viaggio, una scoperta, un furto, una rivolta), come se lo leggessi ad alta voce in un documentario. Usa il passato remoto.
+en: Tell a historical episode that has always struck you (a journey, a discovery, a theft, a revolt), as if you were reading it aloud in a documentary. Use the passato remoto.
+- At least seven verbs in the passato remoto, three of them irregular
+- The imperfetto for the background, one trapassato for what had happened before
+- A century or a decade said the Italian way (nel Settecento, negli anni Venti)
+- Two time links: finché non, appena, da quando, prima di…
+modello: Nell'agosto del 1911 un imbianchino italiano rubò il quadro più famoso del mondo. Si chiamava Vincenzo Peruggia e aveva lavorato al Louvre, perciò conosceva bene le sale. Una mattina di chiusura staccò la Gioconda dal muro, la nascose sotto il camice e uscì. La polizia se ne accorse solo il giorno dopo, e interrogò perfino Picasso! Per più di due anni il quadro rimase in una valigia, in una stanzetta di Parigi. Poi Peruggia lo portò a Firenze e cercò di venderlo a un antiquario, che appena lo vide avvertì la polizia. Al processo disse che voleva restituirlo all'Italia. Molti gli credettero, e fece solo qualche mese di prigione.

@@ -1,0 +1,587 @@
+# Settimana 46 | Sardegna: voci e vento | Borrowed words, nicknames, English in Italian, advice about health, describing voices, initials and acronyms | Sardegna
+
+## 316 | Alghero parla catalano | Le parole in prestito
+img: goloritze
+goal: Riconoscere le parole venute da fuori, e metterle al plurale senza sbagliare.
+breve: *la **bistecca** (dall'inglese) · il **garage** (dal francese) · lo **yogurt** (dal turco)*
+breve: Al plurale non si muovono: ***il film, i film · lo sport, gli sport***
+breve: L'articolo segue il suono: ***lo** chef, **l'**hotel, **il** jazz*
+vedi: ref:r007, cultura:c01
+ok: yogurt chef chiosco tsunami strudel würstel jeans hobby jazz whisky paparazzi computers menù beef steak
+parla: Quali parole della tua lingua hai ritrovato in italiano? E quali parole italiane usi già a casa tua?
+
+### Storia
+Vengo da Barcellona. Ad Alghero sono scesa dall'aereo con tre frasi di italiano *imparate a memoria|imparare a memoria*. = I come from Barcelona. I got off the plane in Alghero with three sentences of Italian learned by heart.
+
+Al mercato ne ho provata una: «Quanto costa questa *spigola*?». La signora del *banco* ha guardato la mia borsa, poi me, e mi ha risposto in catalano. = At the market I tried one out: "How much is this sea bass?" The lady at the stall looked at my bag, then at me, and answered in Catalan.
+
+Non nel mio, però. Nel catalano di mia bisnonna: parole che in città non sentivo più da quando è morta, e che lì stavano tra il *ghiaccio* e i polpi, freschissime. = Not in mine, though. In my great-grandmother's Catalan: words I hadn't heard in the city since she died, and there they were among the ice and the octopuses, as fresh as could be.
+
+«Dove l'ha imparato?» ho chiesto. = "Where did you learn it?" I asked.
+«A casa. Siamo qui dal 1372.» L'ha detto come si dice «da martedì». = "At home. We've been here since 1372." She said it the way you'd say "since Tuesday".
+
+Quell'anno il re d'Aragona cacciò gli abitanti ribelli e riempì la città di *coloni|il colono* catalani. Portarono i mobili, i santi e la lingua. Poi a Barcellona la lingua cambiò, come cambiano tutte, e nessuno li *avvisò|avvisare*. = That year the king of Aragon drove out the rebellious inhabitants and filled the town with Catalan settlers. They brought their furniture, their saints and their language. Then, back in Barcelona, the language changed, as they all do, and nobody let them know.
+
+Ho comprato anche un polpo, che non volevo, per sentirla parlare ancora. = I bought an octopus as well, which I didn't want, just to hear her go on talking.
+
+La sera ho telefonato a mia nonna e le ho detto una di quelle parole. Silenzio. «La diceva mia madre. Dove l'hai trovata?» = That evening I phoned my grandmother and said one of those words to her. Silence. "My mother used to say that. Where did you find it?"
+«Al mercato» ho detto. «Tra il pesce.» = "At the market," I said. "Among the fish."
+? Che cosa sorprende la ragazza al mercato? {Sente le parole della sua bisnonna | Il pesce costa troppo | La signora parla un inglese perfetto}
+? Perché il catalano di Alghero è diverso da quello di Barcellona? {È rimasto lontano per secoli | Lo hanno inventato i pescatori | È mescolato con l'inglese}
+? Perché compra un polpo che non vuole? {Per ascoltare ancora la signora | Per la cena della nonna | Perché non ha capito il prezzo}
+
+### Lingua
+#### Da dove vengono
+| viene da | parole di casa nostra |
+|---|---|
+| inglese | *la bistecca (beef steak), il tram, il film* |
+| francese | *il ristorante, il garage, il menù* |
+| spagnolo | *il complimento, l'appartamento, la siesta* |
+| tedesco | *il valzer, lo strudel* |
+| turco | *lo yogurt, il chiosco* |
+| giapponese | *lo tsunami* |
+- Alcune si sono vestite all'italiana: chi pensa al manzo inglese, davanti a una **bistecca**? Altre hanno tenuto il cappotto straniero: *lo **sport***.
+- E le nostre in viaggio: *ciao, piano, opera, broccoli, paparazzi*.
+---
+#### Al plurale non si muovono
+- *il film → i **film** · lo sport → gli **sport** · il computer → i **computer***: niente *-s*.
+- Se invece la parola si è vestita all'italiana, segue le regole: *la bistecca → le **bistecche***.
+- *I **jeans*** sono sempre plurali, come *i pantaloni*.
+---
+#### L'articolo segue il suono, il genere segue la parola vicina
+| | |
+|---|---|
+| **lo**, **gli** | yogurt, chef, sport, tsunami |
+| **l'**, **gli** | hotel, hobby |
+| **il**, **i** | jazz, whisky, computer |
+- Nel dubbio, maschile: *il weekend, lo sport*. Femminile, se in italiano è femminile la parola più vicina: *la **mail*** (la posta), *la **star*** (la stella).
+
+> Prendere in prestito una parola è l'unico prestito che non si restituisce mai. E nessuno si è mai lamentato.
+
+### Parole
+imparare a memoria = to learn by heart [espr; sapere a memoria]
+la spigola = sea bass [f; al Nord, il branzino]
+il banco = stall, counter; (school) desk [m; il banco del pesce]
+il ghiaccio = ice [m; senza ghiaccio, per favore]
+il colono = settler, colonist [m; la colonia]
+avvisare = to let (someone) know, to warn [v; l'avviso]
+
+### Esercizi
+? Tre ___ in due giorni: siete matti! {film | films | filmi} = Three films in two days: you're mad!
+? In cucina comanda ___ chef. {lo | il | un'} = In the kitchen it's the chef who gives the orders.
+? «Bistecca» viene ___. {dall'inglese | dal tedesco | dal greco} = "Bistecca" comes from English.
+? «Siamo qui dal 1372.» Dove sono adesso? {Ancora qui | A Barcellona | Non si sa} = "We've been here since 1372." Where are they now?
+? Mi mandi ___ mail con l'indirizzo? {una | un | uno} = Will you send me an email with the address?
+> Il plurale: lo sport, gli ___. → sport = sport, sports
+> Da piccolo ho ___ (imparare) quella poesia a memoria. → imparato = As a child I learned that poem by heart.
+> Il treno era in ritardo e nessuno ci ha ___ (avvisare). → avvisati / avvisato / avvisate = The train was late and nobody let us know.
+! In ufficio abbiamo dieci computers e una stampante. → computers > computer = In the office we have ten computers and one printer.
+~ Le lingue cambiano tutte, e nessuno le avvisa. = Languages all change, and nobody lets them know.
+@ Ho comprato un polpo che non volevo, per sentirla parlare ancora. → Che cosa le interessava? {La voce della signora | Il polpo | Lo sconto} = I bought an octopus I didn't want, just to hear her go on talking.
+& bistecca = inglese | yogurt = turco | garage = francese | valzer = tedesco | siesta = spagnolo
+
+### Costruisci
+Ho imparato tre frasi a memoria. | Ho imparato a memoria tre frasi. = I've learned three sentences by heart.
+Siamo qui dal 1372. | Stiamo qui dal 1372. = We've been here since 1372.
+Nessuno li avvisò. | Nessuno li ha avvisati. = Nobody let them know.
+Mi rispose nella lingua di mia bisnonna. | Mi ha risposto nella lingua di mia bisnonna. | Mi ha risposto nella lingua della mia bisnonna. = She answered me in my great-grandmother's language.
+Ho visto due film in un giorno. | In un giorno ho visto due film. | Ho visto due film in un solo giorno. = I saw two films in one day.
+L'ho comprato solo per sentirla parlare. | L'ho comprato soltanto per sentirla parlare. = I only bought it to hear her talk.
+
+## 317 | Genovesi d'Africa | Soprannomi e vezzeggiativi
+img: costasmeralda
+goal: Presentare una persona con il suo nome vero, con quello finto e con quello affettuoso.
+breve: *Giuseppe Rombi, **detto** Mezzanotte · Caterina, **detta** Rina*
+breve: ***All'anagrafe** è Eleonora, **ma per tutti è** Nora.*
+breve: *Beppe **il** Tonno · Maria **la** Rossa*
+vedi: dialogo:d08, cultura:c04
+ok: Tabarca Rombi Beppino Ciccio Peppe Vanni Turi prof fratellone
+parla: Che soprannomi hai avuto? Chi te li ha dati, e perché? Ce n'è uno che non sopportavi?
+
+### Storia
+Prima ora, terza B, Carloforte. Sono la *supplente|la supplente*, vengo da Torino, e *faccio l'appello|fare l'appello* con voce sicura. = First period, class 3B, Carloforte. I'm the supply teacher, I'm from Turin, and I call the register in a confident voice.
+«Rombi Giuseppe.» = "Rombi, Giuseppe."
+Si alzano in tre. = Three of them stand up.
+«Quale, prof?» chiede una ragazza. «Il Tonno, Beppino o Mezzanotte?» = "Which one, miss?" asks a girl. "Tuna, Beppino or Midnight?"
+
+Il Tonno ha il nonno in *tonnara|la tonnara*. Beppino è alto uno e novanta. Mezzanotte arriva sempre tardi. = Tuna's grandfather works at the tuna fishery. Beppino is six foot three. Midnight is always late.
+«E con lo stesso *cognome*, siete tutti parenti?» = "And with the same surname, are you all related?"
+«Siamo arrivati tutti con la stessa barca» dice Mezzanotte. = "We all came on the same boat," says Midnight.
+
+È vero. Nel 1542 i loro antenati lasciano Genova per un'isoletta davanti alla Tunisia, Tabarca, a pescare il *corallo*. Ci restano due secoli. Nel 1738 chiedono casa al re di Sardegna, che gli dà un'isola vuota. Il loro genovese lo parlano ancora. = It's true. In 1542 their ancestors leave Genoa for a little island off Tunisia, Tabarka, to fish for coral. They stay there two centuries. In 1738 they ask the king of Sardinia for a home, and he gives them an empty island. They still speak their Genoese.
+«E nel 1798 i *pirati|il pirata* ci hanno riportati in Tunisia. Cinque anni» aggiunge Beppino, come se ci fosse stato. = "And in 1798 the pirates took us back to Tunisia. For five years," adds Beppino, as if he'd been there.
+
+All'ultima campanella so ventidue soprannomi. = By the last bell I know twenty-two nicknames.
+«E io, ce l'ho?» chiedo dalla porta. = "What about me, have I got one?" I ask from the door.
+Si guardano. «L'Appello, prof. Da stamattina.» = They look at each other. "The Register, miss. Since this morning."
+
+(La classe è inventata. La storia dell'isola no.) = (The class is invented. The island's history isn't.)
+? Perché servono i soprannomi, in quella classe? {Tre ragazzi si chiamano nello stesso modo | La supplente non sa leggere i nomi | I ragazzi si vergognano del cognome}
+? Da dove arrivavano gli antenati, nel 1738? {Da un'isola davanti alla Tunisia | Da Torino | Da un porto spagnolo}
+? Che cosa ha guadagnato la supplente? {Un soprannome | Una barca | Un giorno di vacanza}
+
+### Lingua
+#### Presentare un soprannome
+- *Giuseppe Rombi, **detto** Mezzanotte* · *Caterina, **detta** Rina*: *detto* si accorda.
+- *Beppe **il** Tonno · Maria **la** Rossa*: quando descrive, vuole l'articolo.
+- ***All'anagrafe** è Eleonora, **ma per tutti è** Nora.*
+- *Lo hanno **soprannominato** il Professore.*
+
+> Spesso il soprannome dice il contrario: il Beppino della classe è alto uno e novanta.
+---
+#### I nomi si accorciano
+| all'anagrafe | in cucina |
+|---|---|
+| Giuseppe | Beppe, Peppe, Pino |
+| Francesco | Franco, Ciccio, Checco |
+| Giovanni | Gianni, Nino, Vanni |
+| Salvatore | Totò, Turi, Salvo |
+| Lorenzo, Vincenzo | Enzo, Renzo |
+| Domenico | Mimmo |
+| Eleonora | Nora |
+---
+#### I vezzeggiativi: chiamare chi ami
+- *tesoro, amore, stella, gioia, cucciolo, topolino, patata*
+- *mammina, fratellone, nonnina · un **bacetto**, un **attimino***
+- Al mercato ti chiamano *bella*, *caro*, *capo*: è un'abitudine, non una dichiarazione.
+- *Caro mio, hai sbagliato tutto.* Qui *caro mio* non è affettuoso per niente.
+
+> Il soprannome lo danno gli altri. Se te lo scegli da solo, non funziona.
+
+### Parole
+la supplente = supply teacher, substitute [f; il supplente]
+fare l'appello = to call the register, to take attendance [espr; rispondere all'appello]
+il cognome = surname [m; nome e cognome]
+la tonnara = tuna fishery, tuna nets [f; il tonno]
+il corallo = coral [m; un braccialetto di corallo]
+il pirata = pirate [m; plurale i pirati]
+
+### Esercizi
+? Beppino è alto uno e novanta: il soprannome è ___. {ironico | ufficiale | straniero} = Beppino is six foot three: the nickname is ironic.
+? ___ è Francesco, ma per tutti è Ciccio. {All'anagrafe | Al mercato | Al più tardi} = Officially he's Francesco, but to everyone he's Ciccio.
+? «Caro mio, hai sbagliato tutto.» Come suona? {Ironico | Innamorato | Formale} = "My dear fellow, you've got it all wrong." How does it sound?
+? La prof di matematica è malata: c'è una ___. {supplente | superstite | campanella} = The maths teacher is ill: there's a supply teacher.
+? Uno che tutti chiamano Pino, all'anagrafe può essere ___. {Giuseppe | Matteo | Andrea} = Someone everybody calls Pino may officially be Giuseppe.
+> Caterina, ___ Rina, vende il pesce al porto. → detta / soprannominata = Caterina, known as Rina, sells fish at the harbour.
+> Beppe ___ Tonno va in barca da quando aveva sei anni. → il = Beppe the Tuna has been going out in boats since he was six.
+> Il prof fa l'___ e per ogni nome rispondono in due. → appello = The teacher calls the register, and two pupils answer to every name.
+! Mia zia Eleonora, detto Nora, arriva domani. → detto > detta = My aunt Eleonora, known as Nora, arrives tomorrow.
+~ Siamo arrivati tutti con la stessa barca. = We all came on the same boat.
+@ All'anagrafe è Salvatore, ma se lo chiami così non si gira nemmeno. → Perché non si gira? {Tutti usano il soprannome | È sordo | È offeso} = Officially he's Salvatore, but if you call him that he doesn't even turn round.
+& Giuseppe = Beppe | Francesco = Ciccio | Salvatore = Totò | Domenico = Mimmo | Giovanni = Gianni
+
+### Costruisci
+All'anagrafe è Eleonora, ma per tutti è Nora. | All'anagrafe è Eleonora ma per tutti è Nora. = Officially she's Eleonora, but to everyone she's Nora.
+Hanno lo stesso cognome, ma non sono parenti. | Hanno lo stesso cognome ma non sono parenti. = They have the same surname, but they aren't related.
+Chiesero un'isola al re. | Hanno chiesto un'isola al re. = They asked the king for an island.
+Mi chiamano Mezzanotte perché arrivo sempre tardi. | Mi chiamano Mezzanotte perché arrivo sempre in ritardo. | Mi chiamano Mezzanotte perché sono sempre in ritardo. = They call me Midnight because I'm always late.
+Furono schiavi a Tunisi per cinque anni. | Sono stati schiavi a Tunisi per cinque anni. | Per cinque anni furono schiavi a Tunisi. = They were slaves in Tunis for five years.
+Da piccola come ti chiamavano? | Da piccolo come ti chiamavano? | Come ti chiamavano da piccola? | Come ti chiamavano da piccolo? = What did they call you when you were little?
+
+## 318 | Il principe e la costa | Parole inglesi: sì, no, forse
+img: costasmeralda
+goal: Sapere quando la parola inglese serve, quando ce n'è una italiana, e quando non è inglese per niente.
+breve: ***Sì**: sport, film, bar, computer*
+breve: ***Forse**: il meeting = la riunione · la deadline = la scadenza*
+breve: ***No**: lo **smoking** si mette, il **golf** tiene caldo, il **box** è un garage*
+vedi: luogo:costasmeralda, dialogo:d15
+ok: Bastiano Mena glamping self check-in food experience trend business plan rebranding meeting deadline feedback location competitor fake news box smoking slip beauty pile ticket mister uìkend compiùter dinner jacket jumper and the fleece toilet bag football coach prescription charge
+parla: Racconta il tuo lavoro, o la tua giornata, senza nemmeno una parola inglese. Dove è stato difficile?
+
+### Storia
+Mio nipote Bastiano ha studiato a Milano e vuole salvare la casa dei nonni. = My grandson Bastiano studied in Milan and wants to save his grandparents' house.
+«Nonna, facciamo un glamping.» = "Gran, let's do glamping."
+«Un *campeggio*» traduco io. = "A campsite," I translate.
+«Con il self check-in.» = "With self check-in."
+«Cioè non c'è nessuno ad aprire.» = "Meaning there's nobody there to open the door."
+«E una food experience nella tua cucina.» = "And a food experience in your kitchen."
+«Pane e formaggio.» = "Bread and cheese."
+«È il trend, nonna.» = "It's the trend, Gran."
+«È la cena.» = "It's supper."
+
+Ha posato il computer tra il pane e le *olive|l'oliva*. C'era scritto business plan, e sotto una freccia che andava *in su*. Quella l'ho capita. = He put the computer down between the bread and the olives. It said business plan, and underneath there was an arrow pointing upwards. That I understood.
+
+Allora gli ho raccontato di quando questa costa si chiamava Monti di Mola. Era roba da capre: sassi, vento, e il sale che *rovinava|rovinare* l'orto. Si racconta che i padri la lasciassero alle figlie, e la terra buona ai maschi. Nel 1962 arrivò un *principe* di venticinque anni, comprò i sassi e cambiò il nome: Costa *Smeralda|lo smeraldo*. = So I told him about when this coast was called Monti di Mola. It was only fit for goats: stones, wind, and the salt that ruined the vegetable garden. The story goes that fathers left it to their daughters, and the good land to the boys. In 1962 a twenty-five-year-old prince turned up, bought the stones and changed the name: Costa Smeralda, the Emerald Coast.
+
+«Quello sì che era un rebranding» gli ho detto. «E l'ha fatto in italiano.» = "Now that was a rebranding," I told him. "And he did it in Italian."
+
+Bastiano ha riaperto il computer e ha cancellato tutto. Adesso c'è scritto: Tende da nonna Mena. = Bastiano opened the computer again and deleted everything. Now it says: Tents at Granny Mena's.
+Siamo pieni fino a settembre. = We're full until September.
+
+(Nonna e nipote sono inventati. Il principe no.) = (Grandmother and grandson are invented. The prince isn't.)
+? Che cosa fa la nonna con le parole del nipote? {Le traduce in cose concrete | Le scrive sul muro | Le impara a memoria}
+? Che cosa valeva quella costa, prima del 1962? {Quasi niente, dicono | Una fortuna | Quanto la terra buona}
+? Qual è la lezione della nonna? {Un nome giusto può cambiare un posto | Bisogna vendere la casa | I principi non pagano}
+
+### Lingua
+#### Sì: ormai sono di casa
+- *lo sport, il film, il bar, il computer, i jeans, lo stress*: non c'è un altro modo, e nessuno ci fa caso.
+- Si dicono **all'italiana**: *compiùter*, *uìkend*. Con l'accento di Londra, al bar, rischi di non farti capire.
+---
+#### Forse: la parola italiana c'è
+| in ufficio | in italiano |
+|---|---|
+| il meeting, la call | **la riunione** |
+| la deadline | **la scadenza** |
+| il feedback | **il parere** |
+| la location | **il posto** |
+| il competitor | **il concorrente** |
+| la fake news | **la bufala** |
+- Fatti una domanda: *la uso perché mi serve, o perché fa bella figura?*
+---
+#### No: non sono inglesi
+Le hanno inventate, o cambiate, gli italiani. A Londra non ti capirebbero.
+| in Italia | a Londra |
+|---|---|
+| *lo **smoking*** | dinner jacket |
+| *il **box*** | garage |
+| *il **golf*** | jumper (and the sport) |
+| *il **pile*** | fleece |
+| *il **beauty*** | toilet bag |
+| *il **mister*** | football coach |
+| *il **ticket*** | prescription charge |
+
+> *Ho lasciato lo smoking nel box.* Tradotto parola per parola, è un divieto di fumare. In italiano è una giacca elegante, in garage.
+
+### Parole
+il campeggio = campsite; camping [m; andare in campeggio]
+l'oliva = olive [f; l'olio, l'olivo]
+in su = upwards [espr; il contrario è in giù]
+rovinare = to ruin, to spoil [v; rovinare la sorpresa]
+il principe = prince [m; la principessa]
+lo smeraldo = emerald [m; verde smeraldo]
+
+### Esercizi
+? «Ho lasciato il golf nel box.» Dov'è il maglione? {In garage | In una scatola | Al campo da golf} = "I've left my jumper in the garage." Where's the jumper?
+? In Italia uno smoking si ___. {mette | fuma | vieta} = In Italy you put on a "smoking".
+? La ___ è venerdì: dopo non accettano più niente. {scadenza | cadenza | carenza} = The deadline is Friday: after that they won't accept anything.
+? Quale di queste parole non ha una sorella italiana? {sport | meeting | deadline} = Which of these words has no Italian sister?
+? «Quella ___ che era un'idea!» {sì | no | già} = Now that was an idea!
+> In italiano: il feedback, il ___. → parere / commento / giudizio / riscontro = feedback
+> In italiano: il competitor, il ___. → concorrente / rivale = competitor
+> In italiano: il weekend, il fine ___. → settimana = weekend
+! Al matrimonio mi sono messo il smoking. → il > lo = I wore a dinner jacket to the wedding.
+~ Si racconta che i padri la lasciassero alle figlie. = The story goes that fathers used to leave it to their daughters.
+@ Il mister vuole che portiamo un pile. → Chi ha parlato? {L'allenatore | Un signore inglese | Il medico} = The coach wants us to bring a fleece.
+& il box = il garage | il golf = il maglione | il mister = l'allenatore | la location = il posto | la call = la riunione
+
+### Costruisci
+Quella sì che era un'idea! | Quella sì che era un'idea. = Now that was an idea!
+Si racconta che la costa andasse alle figlie. | Si dice che la costa andasse alle figlie. | Si racconta che la costa toccasse alle figlie. = The story goes that the coast went to the daughters.
+C'era una freccia che andava in su. | C'era una freccia che puntava in su. | C'era una freccia che andava verso l'alto. = There was an arrow pointing upwards.
+La scadenza è venerdì, non lunedì. | La scadenza è venerdì e non lunedì. = The deadline is Friday, not Monday.
+Ho lasciato il golf in macchina. | Il golf l'ho lasciato in macchina. | Ho lasciato il maglione in macchina. = I've left my jumper in the car.
+Comprò i sassi e cambiò il nome alla costa. | Ha comprato i sassi e ha cambiato il nome alla costa. | Comprò i sassi e cambiò il nome della costa. = He bought the stones and changed the name of the coast.
+
+## 319 | Il segreto dei centenari | Star bene: consigli sulla salute
+img: carasau
+goal: Dire come stai, e consigliare senza comandare (o comandare, se serve).
+breve: ***Non sarebbe il caso di** riposare? → **Ti farebbe bene** riposare. → **Riguardati!***
+breve: ***Al posto tuo** / **Fossi in te**, ci andrei.*
+breve: *sto da dio · non c'è male · sono giù di tono · **mi sento uno straccio***
+vedi: dialogo:d11, dialogo:d06
+ok: Ogliastra
+parla: Che cosa ti dicevano i tuoi nonni per farti star bene? Di quei consigli, quali segui ancora?
+
+### Storia
+Questionario sulla *longevità|la longevità*. Zia Assunta, centodue anni, un paese dell'Ogliastra. = Questionnaire on longevity. Zia Assunta, a hundred and two, a village in Ogliastra.
+
+Attività fisica? «Mai.» L'orto è in cima a una *salita*, la fontana in fondo. Ci va due volte al giorno, da novant'anni. = Physical activity? "Never." Her vegetable garden is at the top of a climb, the fountain at the bottom. She's been going there twice a day for ninety years.
+
+Dieta? «Nessuna.» *Minestrone|il minestrone*, pane, formaggio. La carne, la domenica. = Diet? "None." Minestrone, bread, cheese. Meat on Sundays.
+
+Alcol? «No.» Un dito di vino rosso a pranzo. «Quello non è alcol, è vino.» = Alcohol? "No." A drop of red wine at lunch. "That's not alcohol, it's wine."
+
+Vita sociale? «Non viene mai nessuno.» Mentre lo dice entrano, senza bussare, due vicine, un *pronipote* e il prete. = Social life? "Nobody ever comes." As she says it, two neighbours, a great-grandson and the priest walk in without knocking.
+
+Stress? Non conosce la parola, gliela spiego. «Ah. Voi di città.» = Stress? She doesn't know the word, so I explain it. "Oh. You city people."
+
+Una ventina di anni fa alcuni studiosi segnarono in blu, sulla carta, i paesi con più centenari: da quella penna viene il nome «zone blu». Qualcuno *dubita|dubitare* dei registri. Zia Assunta no: «Il prete che mi ha battezzata scriveva benissimo». = Some twenty years ago a group of scholars marked the villages with the most centenarians in blue on the map: that pen gave us the name "blue zones". Some people have doubts about the registers. Not Zia Assunta: "The priest who baptised me had beautiful handwriting."
+
+Il Suo segreto? Ci pensa. «Voglio vedere come va a finire.» = Your secret? She thinks about it. "I want to see how it all turns out."
+Poi mi guarda bene. «Lei però è pallido. *Si riguardi|riguardarsi*.» = Then she takes a good look at me. "You, though, are pale. Look after yourself."
+
+(Zia Assunta è inventata. La penna blu no.) = (Zia Assunta is invented. The blue pen isn't.)
+? Quante delle sue risposte sono vere? {Quasi nessuna: i fatti dicono il contrario | Tutte | Solo quella sulla carne}
+? Che cosa pensa della parola «stress»? {Che è un problema di città | Che è un piatto | Che è una malattia antica}
+? Che cosa succede alla fine? {È lei che si preoccupa per la salute di chi fa le domande | Lui le dà un consiglio | Il prete se ne va}
+
+### Lingua
+#### Dal più gentile al più deciso
+- ***Non sarebbe il caso di** sentire un medico?*
+- ***Al posto tuo** ci dormirei su. · **Fossi in te**, ci andrei.*
+- ***Ti farebbe bene** camminare. · **Ti conviene** bere molta acqua.*
+- ***Riguardati.** · **Non strapazzarti.***
+- ***Smettila di** saltare la cena!*
+---
+#### Come va?
+| | |
+|---|---|
+| benissimo | *Sto **da dio**. · Sono **in gran forma**.* |
+| così così | ***Non c'è male**. · **Si tira avanti**.* |
+| male | *Sono un po' **giù di tono**. · Ho qualche **acciacco**.* |
+| malissimo | *Sono **a pezzi**. · Mi sento **uno straccio**.* |
+---
+#### La medicina delle nonne
+- *Una mela al giorno toglie il medico di torno.*
+- *Il riso fa buon sangue.* (Il riso è quello di chi ride, non il risotto.)
+- *Quando c'è la salute, c'è tutto.*
+
+> Il nemico numero uno ha un nome: ***il colpo d'aria***. La scienza ha qualche dubbio. Le mamme no: *mettiti la sciarpa*.
+
+### Parole
+la longevità = longevity [f; longevo]
+la salita = climb, slope [f; il contrario è la discesa]
+il minestrone = minestrone, vegetable soup [m; la minestra]
+il pronipote = great-grandson, great-nephew [m; la pronipote]
+dubitare = to doubt [v; dubitare di qualcosa; ne dubito]
+riguardarsi = to look after oneself, to take it easy [v; si riguardi!]
+
+### Esercizi
+? ___ posto tuo ci dormirei su. {Al | Dal | Sul} = In your place I'd sleep on it.
+? Fossi ___ te, andrei dal medico. {in | di | a} = If I were you, I'd go to the doctor.
+? «Mi sento uno straccio.» Come sta? {Malissimo | Benissimo | Così così} = "I feel like a wet rag." How is he?
+? Quale consiglio è il più gentile? {Non sarebbe il caso di riposare un po'? | Riposati! | Smettila di correre!} = Which piece of advice is the gentlest?
+? «Come va?» «Si tira avanti.» Che cosa vuol dire? {Né bene né male | Benissimo | Sto per partire} = "How are things?" "I'm getting by."
+> Ti ___ (convenire) dormire di più. → conviene / converrebbe = You'd better sleep more.
+> Smettila ___ saltare la cena! → di = Stop skipping supper!
+> Una mela al giorno toglie il ___ di torno. → medico = An apple a day keeps the doctor away.
+! Se fossi in te, andrò dal medico. → andrò > andrei = If I were you, I'd go to the doctor.
+~ Ti farebbe bene camminare un po' ogni giorno. = It would do you good to walk a little every day.
+@ Lei è pallido, signore: si riguardi. → Che cosa gli consiglia? {Di avere cura di sé | Di guardarsi allo specchio | Di uscire subito} = You look pale, sir: look after yourself.
+& in gran forma = benissimo | non c'è male = abbastanza bene | giù di tono = un po' stanco | uno straccio = malissimo
+
+### Costruisci
+Al posto tuo ci dormirei su. | Al tuo posto ci dormirei su. | Se fossi in te ci dormirei su. | Fossi in te ci dormirei su. = If I were you I'd sleep on it.
+Non sarebbe il caso di sentire un medico? | Non sarebbe il caso di chiamare un medico? | Non sarebbe il caso di andare dal medico? = Wouldn't it be a good idea to see a doctor?
+Ti farebbe bene dormire di più. | Dormire di più ti farebbe bene. = It would do you good to sleep more.
+Smettila di saltare la cena! | Smettila di saltare la cena. = Stop skipping supper! (to a friend)
+Riguardati, sei pallida. | Riguardati, sei pallido. | Riguardati: sei pallida. | Riguardati: sei pallido. = Look after yourself, you're pale. (to a friend)
+Voglio vedere come va a finire. = I want to see how it turns out.
+
+## 320 | Quattro voci in cerchio | Profonda, roca, spezzata: la voce
+img: barumini
+goal: Descrivere una voce, e quello che uno ci fa.
+breve: *una voce **profonda**, **limpida**, **squillante**, **roca**, **spezzata***
+breve: ***schiarirsi** la voce · **perdere** la voce · parlare **a mezza voce***
+breve: ***non avere voce in capitolo** · **fare la voce grossa***
+vedi: cultura:c13, gym:g04
+parla: Descrivi la voce di una persona a cui vuoi bene, in modo che un estraneo la riconosca al telefono.
+
+### Storia
+Sono un *fonico*, vengo da Milano, e avevo portato quattro microfoni. = I'm a sound engineer, I come from Milan, and I'd brought four microphones.
+«Uno a testa» ho spiegato. «Così dopo vi *separo|separare*.» = "One each," I explained. "Then I can separate you afterwards."
+I quattro si sono guardati: due pastori, un meccanico, un maestro. = The four of them looked at each other: two shepherds, a mechanic, a schoolteacher.
+«E perché ci vuole separare?» ha chiesto il meccanico, con una voce così *profonda|profondo* che ha tremato il bicchiere. = "And why do you want to separate us?" asked the mechanic, in a voice so deep that the glass shook.
+
+In fila, davanti ai miei microfoni, erano un disastro. Allora si sono messi in cerchio, spalla contro spalla, una mano sull'orecchio. = In a row, in front of my microphones, they were a disaster. So they formed a circle, shoulder to shoulder, one hand over an ear.
+
+Il maestro ha attaccato da solo, in sardo, con una voce *limpida|limpido*. Poi sono entrati gli altri. Si racconta che uno faccia il bue, uno la pecora, uno l'agnello; in mezzo, l'uomo. Era un suono *roco*, largo: non usciva dalle bocche, usciva dal pavimento. = The teacher struck up alone, in Sardinian, in a clear voice. Then the others came in. They say that one is the ox, one the sheep and one the lamb; in the middle, man. It was a hoarse, broad sound: it didn't come from their mouths, it came from the floor.
+
+Ho spento tre microfoni. Il quarto l'ho lasciato al centro, dove non c'era nessuno. = I switched off three microphones. The fourth I left in the centre, where there was nobody.
+
+Alla fine il maestro *si è schiarito la voce|schiarirsi la voce*. «Allora, ci ha separati?» = At the end the teacher cleared his throat. "Well then, have you separated us?"
+«No» ho detto *a mezza voce*. «Non ci sono riuscito.» = "No," I said in a low voice. "I couldn't do it."
+? Perché il fonico aveva quattro microfoni? {Voleva registrare le voci una per una | Uno era rotto | Li vendeva}
+? Quando cantano bene i quattro? {Quando sono in cerchio | Quando sono in fila | Quando cantano uno alla volta}
+? Che cosa ammette il fonico alla fine? {Quelle voci non si possono dividere | Il registratore non funzionava | Non gli piace il sardo}
+
+### Lingua
+#### Com'è una voce
+| | |
+|---|---|
+| **profonda** | bassa, scura: fa tremare i bicchieri |
+| **limpida** | chiara come l'acqua |
+| **squillante** | alta e allegra: si sente da lontano |
+| **stridula** | alta e sgradevole: il gesso sulla lavagna |
+| **roca** (o *rauca*) | come dopo una notte allo stadio |
+| **spezzata** | chi parla sta per piangere |
+---
+#### Che cosa ci fai
+- ***alzare** la voce · **abbassare** la voce · **schiarirsi** la voce*
+- *Ho **perso** la voce. Sono rimasta **senza voce**.*
+- *Smettila di **sbraitare**: ti sento benissimo!* Urla così chi litiga male.
+- *I bambini **strillano**; chi mangia le parole **farfuglia**.*
+- *Volevo rispondere, ma avevo **un nodo alla gola**.*
+---
+#### La voce nei modi di dire
+- *Te lo dico **a voce**: per iscritto è troppo lungo.*
+- *Decidete voi: io **non ho voce in capitolo**.*
+- ***Fa la voce grossa**, ma è buono come il pane.*
+- *Lo chiedevano **a gran voce**.* Tutti, e forte.
+
+> A chi urla si dice *abbassa la voce*. A chi litiga, anche per iscritto, si dice *abbassa i toni*.
+
+### Parole
+il fonico = sound engineer [m; il suono]
+separare = to separate [v; la separazione]
+profondo = deep [agg; un sonno profondo]
+limpido = clear, limpid [agg; un cielo limpido]
+roco = hoarse, husky [agg; anche rauco]
+schiarirsi la voce = to clear one's throat [espr]
+a mezza voce = in a low voice, under one's breath [espr]
+
+### Esercizi
+? Ha urlato allo stadio tutta la sera: oggi ha la voce ___. {roca | limpida | squillante} = He shouted at the stadium all evening: today his voice is hoarse.
+? «Allora addio» disse con la voce ___, e si voltò per non farsi vedere. {spezzata | squillante | stridula} = "Goodbye, then," she said in a breaking voice, and turned away so as not to be seen.
+? Smettila di ___: ti sento benissimo! {sbraitare | sussurrare | tacere} = Stop bawling: I can hear you perfectly well!
+? Decidete voi: io non ho voce ___. {in capitolo | in cerchio | in fila} = You decide: I have no say in the matter.
+? Il gesso sulla lavagna fa un rumore ___. {stridulo | limpido | profondo} = Chalk on a blackboard makes a shrill noise.
+> Prima di parlare si è ___ (schiarirsi) la voce. → schiarito / schiarita = He cleared his throat before speaking.
+> È troppo lungo da scrivere: te lo dico ___ voce. → a = It's too long to write: I'll tell you in person.
+> Fa la voce ___, ma è buono come il pane. → grossa = He talks tough, but he's as good as gold.
+! Non ti sento: hai un filo da voce. → da > di = I can't hear you: you've barely got a thread of a voice.
+~ Si misero in cerchio, spalla contro spalla. = They formed a circle, shoulder to shoulder.
+@ Volevo rispondere, ma avevo un nodo alla gola. → Perché non ha risposto? {Stava per piangere | Aveva la bocca piena | Non sapeva la risposta} = I wanted to answer, but I had a lump in my throat.
+& profonda = Fa tremare i bicchieri | squillante = Si sente da lontano | roca = Dopo una notte allo stadio | spezzata = Prima delle lacrime
+
+### Costruisci
+Si schiarì la voce e cominciò a cantare. | Si è schiarito la voce e ha cominciato a cantare. | Si schiarì la voce e iniziò a cantare. = He cleared his throat and began to sing.
+Abbassa la voce, i bambini dormono. | Abbassa la voce: i bambini dormono. | Parla piano, i bambini dormono. = Lower your voice, the children are asleep. (to a friend)
+Aveva una voce così profonda che tremavano i bicchieri. | Aveva una voce così profonda che i bicchieri tremavano. | Aveva una voce così profonda da far tremare i bicchieri. = He had a voice so deep that the glasses shook.
+Te lo dico a voce. | Te lo dirò a voce. = I'll tell you in person.
+Io non ho voce in capitolo. | Non ho voce in capitolo. = I have no say in the matter.
+Non sono riuscito a separarli. | Non sono riuscita a separarli. = I couldn't separate them.
+
+## 321 | Buggerru, il primo sciopero | Sigle e iniziali
+img: goloritze
+goal: Leggere le sigle senza inciampare, e accorgersi quando le iniziali parlano.
+breve: ***l'**INPS · **la** RAI · **gli** SMS*: l'articolo segue il suono
+breve: ***CAP** indirizzo · **IVA** scontrino · **ASL** salute · **INPS** pensione*
+breve: *Leggi le prime lettere, dall'alto in basso: a volte **l'importante è l'inizio**.*
+vedi: dialogo:d08, dialogo:d02
+ok: Buggerru CAP IVA ASL INPS CCNL SPID DOP CGIL SMS PIN S.p.A. RAI tvb cmq nn xké FIAT V.E.R.D.I pi esse emme elle gi ci
+parla: Se ti togliessero un'ora al giorno, quale difenderesti? Raccontala come se fosse una persona.
+
+### Storia
+Sono un'ora. Stavo in mezzo alla giornata, e i minatori di Buggerru mi usavano per mangiare, fumare e chiudere gli occhi *all'ombra*. = I'm an hour. I used to sit in the middle of the day, and the miners of Buggerru used me to eat, to smoke and to close their eyes in the shade.
+
+Il paese lo chiamavano «piccola Parigi»: la miniera era francese, e c'erano un teatro, un cinema, un *circolo*. Per i *dirigenti|il dirigente*. Per tutti gli altri c'ero io. = They called the village "little Paris": the mine was French, and there was a theatre, a cinema, a club. For the managers. For everybody else there was me.
+
+Il 2 settembre 1904 la direzione mi cancellò con un foglio: da domani, un'ora di *riposo* in meno. Si fermarono in duemila. = On 2 September 1904 the management crossed me out with a sheet of paper: from tomorrow, one hour's rest less. Two thousand of them stopped work.
+
+Domenica 4, mentre in una stanza si discuteva di me, in piazza arrivarono i soldati. Volò qualche sasso. I soldati spararono. Tre uomini non ebbero più ore. = On Sunday 4 September, while I was being discussed in a room, the soldiers arrived in the square. A few stones flew. The soldiers fired. Three men had no more hours.
+
+Dodici giorni dopo si fermò l'Italia intera, dal 16 al 21 settembre. Non era mai successo: fu il primo sciopero generale. = Twelve days later the whole of Italy stopped, from 16 to 21 September. It had never happened before: it was the first general strike.
+
+Oggi ho tanti nomi: pausa, *intervallo*, *buono pasto*. Se stai leggendo queste righe con un panino in mano, piacere: sono io. = Today I have many names: break, interval, meal voucher. If you're reading these lines with a sandwich in your hand, pleased to meet you: it's me.
+? Chi racconta? {L'ora di riposo dei minatori | Un minatore | Il direttore}
+? Per chi erano il teatro e il cinema? {Per chi comandava | Per i minatori | Per i soldati}
+? Che cosa successe in Italia, dodici giorni dopo gli spari? {Il primo sciopero generale | Una festa | La chiusura delle miniere}
+
+### Lingua
+#### Come si leggono
+- Una lettera alla volta: *la **S.p.A.*** (esse-pi-a), *la **CGIL*** (ci-gi-elle), *un **SMS*** (esse-emme-esse).
+- Come una parola: *la **RAI**, la **FIAT**, l'**INPS**, l'**ASL**, il **PIN***.
+- L'articolo segue il suono, non la lettera: ***un** SMS, **gli** SMS*, perché si dice «esse». Al plurale niente *-s*: *le **ASL***.
+---
+#### Quelle che ti servono
+| | |
+|---|---|
+| **CAP** | il numero della città, negli indirizzi |
+| **IVA** | la tassa dentro ogni scontrino |
+| **ASL** | gli uffici della salute |
+| **INPS** | le pensioni |
+| **CCNL** | il contratto nazionale: ferie, orari, pause |
+| **SPID** | la chiave per entrare nei siti dello Stato |
+| **DOP** | denominazione di origine protetta: formaggi, oli, prosciutti |
+---
+#### Quando parlano le iniziali
+- Sui muri del Risorgimento: *Viva **V.E.R.D.I.***, cioè Vittorio Emanuele Re d'Italia.
+- Nei messaggi: ***tvb*** (ti voglio bene), ***cmq*** (comunque), ***nn*** (non), ***xké*** (perché).
+- **L'acrostico** nasconde una parola nelle prime lettere. Leggi questo dall'alto in basso:
+
+| |
+|---|
+| *Vengo da lontano,* |
+| *entro senza bussare.* |
+| *Nessuno mi ha mai visto,* |
+| *tutti tengono il cappello.* |
+| *Ora dimmi chi sono.* |
+
+> Chi legge in fretta trova un indovinello. Chi guarda l'inizio trova la risposta.
+
+### Parole
+all'ombra = in the shade [espr; il contrario è al sole]
+il circolo = club, association [m; il circolo del tennis]
+il dirigente = manager, executive [m; la dirigente]
+il riposo = rest [m; il giorno di riposo]
+l'intervallo = break, interval [m; a scuola, a teatro, nelle partite]
+il buono pasto = meal voucher, luncheon voucher [m; plurale i buoni pasto]
+
+### Esercizi
+? ___ SMS del 2004 li conservo ancora. {Gli | I | Le} = I've still got the text messages from 2004.
+? Nell'indirizzo manca ___. {il CAP | l'IVA | l'ASL} = The postcode is missing from the address.
+? Per la pensione bisogna chiedere ___. {all'INPS | alla RAI | alla FIAT} = For your pension you have to ask the INPS.
+? «tvb», in fondo a un messaggio, vuol dire: {ti voglio bene | tutto va bene | torno verso le otto} = "tvb", at the end of a message, means:
+? Leggi le prime lettere: *Capitano, isola, àncora, onda*. Che parola trovi? {ciao | mare | nave} = Read the first letters: captain, island, anchor, wave. What word do you find?
+> Il prezzo è di cento euro più ___. → IVA / l'IVA = The price is a hundred euros plus VAT.
+> A metà partita c'è un ___ di quindici minuti. → intervallo = At half-time there's a fifteen-minute break.
+> Mangiamo all'___, che qui si scotta. → ombra = Let's eat in the shade, it's burning hot here.
+! I SMS costavano dodici centesimi l'uno. → I > Gli = Text messages used to cost twelve cents each.
+~ Si fermarono in duemila per un'ora di riposo. = Two thousand of them stopped work for the sake of an hour's rest.
+@ In mensa non ci vado: ho i buoni pasto, e oggi c'è il sole. → Dove pranza oggi? {Fuori | In mensa | Non pranza} = I don't go to the canteen: I've got meal vouchers, and it's sunny today.
+& CAP = L'indirizzo | IVA = Lo scontrino | INPS = La pensione | ASL = La salute | RAI = La televisione
+
+### Costruisci
+Si fermarono in duemila. | Si sono fermati in duemila. = Two thousand of them stopped work.
+Non era mai successo prima. | Non era mai successo. = It had never happened before.
+Mangiamo all'ombra. | Mangiamo all'ombra! = Let's eat in the shade.
+Gli tolsero un'ora di riposo. | Gli hanno tolto un'ora di riposo. | Tolsero loro un'ora di riposo. = They took an hour's rest away from them.
+Nell'indirizzo manca il CAP. | Manca il CAP nell'indirizzo. = The postcode is missing from the address.
+Leggi le prime lettere, dall'alto in basso. | Leggi le prime lettere dall'alto in basso. = Read the first letters, from top to bottom. (to a friend)
+
+## 322 | Ripasso della settimana 46
+img: barumini
+ok: Nor Fonni
+
+### Romanzo | 46 | L'importante è l'inizio | Barbagia
+A Fonni nevicava, e la strada era chiusa. «Restate da noi» disse Gavino, come se leggesse le previsioni. = In Fonni it was snowing, and the road was closed. "You're staying with us," said Gavino, as if he were reading the forecast.
+
+Sua nipote Mariedda, cinque anni, si annoiava. «Che giochi hai?» mi chiese. = His granddaughter Mariedda, five years old, was bored. "What games have you got?" she asked me.
+Avevo una scatola di latta. = I had a tin box.
+
+Stese le cartoline davanti al fuoco, dalla parte scritta, in ordine di numero, da uno a diciannove. = She laid the postcards out in front of the fire, written side up, in number order, from one to nineteen.
+«Me le leggi?» chiesi. = "Will you read them to me?" I asked.
+«Io so solo le lettere grandi.» = "I only know the big letters."
+E cominciò con il dito, una cartolina alla volta, come si contano le pecore. = And she began with her finger, one postcard at a time, the way you count sheep.
+«T. I. A. S. P. E. T. T. O.» = "T. I. A. S. P. E. T. T. O."
+
+Andrea smise di mescolare il caffè. = Andrea stopped stirring his coffee.
+«A. T. O. R. I. N. O.» = "A. T. O. R. I. N. O."
+Mio padre si alzò. «Ancora» disse piano. «Dall'inizio.» = My father got up. "Again," he said softly. "From the beginning."
+
+L'importante è l'inizio. Me l'aveva detto una signora di Brunico, mesi prima, e io avevo annuito come si annuisce a un proverbio. = What matters is the beginning. A lady from Brunico had told me that, months before, and I had nodded the way you nod at a proverb.
+
+Ti aspetto a Torino. E poi tre lettere: N, O, R. = I'll be waiting for you in Turin. And then three letters: N, O, R.
+«Nor» lesse Mariedda. «Non è una parola.» = "Nor," read Mariedda. "That's not a word."
+«È un nome» disse mio padre. «Ne manca un pezzo.» = "It's a name," said my father. "There's a piece missing."
+
+Mancava una A. Mancava, cioè, una cartolina: quella che Nina gli aveva visto in tasca nel '68, già scritta, senza francobollo. = An A was missing. That is, a postcard was missing: the one Nina had seen in his pocket in '68, already written, with no stamp.
+
+Pensai alla nonna, con diciannove cartoline in una scatola per più di sessant'anni. In ordine, con l'elastico. = I thought of Grandma, with nineteen postcards in a box for more than sixty years. In order, with an elastic band round them.
+«Se n'era accorta?» chiese Andrea. = "Had she noticed?" asked Andrea.
+Non lo sapevo. Ma se una risposta c'era, era a Bedford. = I didn't know. But if there was an answer, it was in Bedford.
+
+Mariedda stava già ricominciando. «Adesso facciamo con le ultime?» = Mariedda was already starting again. "Shall we do the last ones now?"
+? Perché Mariedda legge soltanto le iniziali? {Conosce solo le maiuscole | Non le interessano le frasi | Glielo ha chiesto Andrea}
+? Che cosa dicono le iniziali delle cartoline? {Ti aspetto a Torino, Nor… | Torna a Napoli | Non mi aspettare}
+? Che cosa manca per finire il messaggio? {La ventesima cartolina | Una bobina | L'indirizzo}
+? Che cosa si chiede Emma alla fine? {Se la nonna aveva capito il messaggio | Se la strada è aperta | Se Mariedda sa scrivere}
+
+### Costruisci
+Io so solo le lettere grandi. | So solo le lettere grandi. | Io conosco solo le lettere grandi. = I only know the big letters.
+Ne manca un pezzo. | Manca un pezzo. = There's a piece missing.
+Quello che conta è l'inizio. | L'importante è l'inizio. = What matters is the beginning.
+Al posto suo avrei fatto lo stesso. | Al suo posto avrei fatto lo stesso. = In her place I would have done the same.
+Mi chiesi se se ne fosse mai accorta. | Mi chiesi se lei se ne fosse mai accorta. | Mi chiedevo se se ne fosse mai accorta. = I wondered whether she had ever noticed.
+Restate da noi, la strada è chiusa. | Restate da noi: la strada è chiusa. = Stay with us, the road is closed. (to several people)
+
+### Tocca a te | Il mio segreto per stare bene
+it: Un minuto di radio. Racconta il tuo segreto per stare bene e da' due consigli a chi ti ascolta. Scrivi il testo, poi leggilo ad alta voce. Da 120 a 180 parole.
+en: A minute of radio. Tell your secret for feeling well, and give your listeners two pieces of advice. Write the text, then read it aloud. From 120 to 180 words.
+- Una scena precisa: dove, quando, che cosa fai.
+- Due consigli di forza diversa: uno gentile e uno deciso.
+- La voce di qualcuno, descritta con un aggettivo giusto.
+- Nessuna parola inglese che abbia una sorella italiana.
+modello: Buonasera, sono Teresa, all'anagrafe Maria Teresa. Il mio segreto è una salita. Comincia dietro casa mia, ha duecentotredici gradini e una panchina a metà. La faccio ogni mattina, prima del caffè, e a ogni gradino dico il nome di una persona a cui voglio bene. All'inizio arrivavo alla panchina e i nomi erano finiti. Adesso non mi bastano i gradini. Me l'ha insegnato mia zia, che aveva una voce roca da fumatrice e non aveva mai fumato. Non vi dico di fare la mia salita. Però, se vi sentite uno straccio, non sarebbe il caso di uscire dieci minuti? Basta il giro del palazzo. E smettetela di guardare il telefono mentre mangiate: il minestrone si offende. Fossi in voi comincerei domani. Anzi no: domani piove, e i buoni propositi si bagnano subito. Cominciate stasera. Buonanotte, e riguardatevi.

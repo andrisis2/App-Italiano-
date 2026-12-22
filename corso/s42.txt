@@ -1,0 +1,533 @@
+# Settimana 42 | La Sicilia degli scrittori | Free indirect speech, interior monologue, taking a sentence apart, plain style, understanding Sicilian, old words still alive | Sicilia
+
+## 288 | I Malavoglia e la barca Provvidenza | Il discorso indiretto libero
+img: taormina
+goal: Far entrare la voce di un personaggio senza scrivere «disse che».
+breve: Diretto: *Pensò: «**Domani** torna.»* · Indiretto: *Pensò che **il giorno dopo** sarebbe tornato.*
+breve: Indiretto libero: *Aspettava sugli scogli. **Domani sarebbe tornato, no?***
+breve: Restano punti esclamativi, *mica*, *domani*, *qui*. Spariscono *disse* e *pensò*.
+vedi: ref:r006, gym:g09
+ok: 'Ntoni Malavoglia Trezza Provvidenza Riposto
+parla: Racconta una piccola disgrazia (un treno perso, un vaso rotto) con la voce della gente del condominio.
+
+### Storia
+Ad Aci Trezza li chiamavano i Malavoglia, forse per scherzo: non c'era nessuno che lavorasse più di loro. Avevano una casa con un *nespolo|il nespolo* e una barca, la Provvidenza. = In Aci Trezza they were called the Malavoglia, the Unwilling, perhaps as a joke: nobody worked harder than they did. They had a house with a medlar tree and a boat, the Provvidenza.
+
+Il vecchio padron 'Ntoni ci pensò due notti. E perché no? Un *carico* di lupini, comprato *a credito*: si portava a Riposto, si vendeva, e l'inverno era pagato. Che cosa poteva succedere? Il mare era liscio come l'olio! = Old master 'Ntoni thought about it for two nights. And why not? A load of lupin beans, bought on credit: you took it to Riposto, you sold it, and winter was paid for. What could go wrong? The sea was as smooth as oil!
+
+Suo figlio partì di sabato, verso sera. Nella notte il vento cambiò. = His son set off on a Saturday, towards evening. During the night the wind changed.
+In paese lo sapevano tutti, loro, che sarebbe finita male. Ma si parte, con un cielo così? E poi quei lupini, a dirla tutta, erano mezzi *marci|marcio*. = Everyone in the village had known, of course, that it would end badly. Who sets out with a sky like that? And then those lupins, to be perfectly honest, were half rotten.
+
+La moglie aspettava sugli scogli, con i bambini attaccati alla *gonna*. Doveva tornare. Domani, *al più tardi*. Il mare non poteva mica tenerselo! = His wife was waiting on the rocks, the children clinging to her skirt. He had to come back. Tomorrow, at the latest. The sea couldn't just keep him!
+Le vicine non le dissero niente. *Si spostarono|spostarsi*, per farla passare. = Her neighbours said nothing to her. They moved aside, to let her pass.
+
+(Da «I Malavoglia» di Giovanni Verga, 1881, raccontato a modo nostro. Chi ha detto «Il mare non poteva mica tenerselo»? Nessuno. Eppure l'abbiamo sentita tutti.) = (From The Malavoglia by Giovanni Verga, 1881, retold in our own way. Who said "The sea couldn't just keep him"? Nobody. And yet we all heard her.)
+? Di chi è la voce che dice «E perché no?»? {Del vecchio 'Ntoni | Della moglie | Di Verga}
+? Come cambia la voce del paese? {Prima tace, poi giura che lo sapeva | Prima aiuta, poi piange | Resta sempre muta}
+? Perché le vicine si spostano? {Hanno capito che non tornerà | La strada è stretta | Hanno fretta}
+
+### Lingua
+#### Tre modi di far parlare qualcuno
+| | |
+|---|---|
+| diretto | *Pensò: «**Domani** torna! **Il mare non può mica tenerselo!**»* |
+| indiretto | *Pensò che **il giorno dopo** sarebbe tornato.* |
+| **indiretto libero** | *Doveva tornare. **Domani**, al più tardi. Il mare **non poteva mica** tenerselo!* |
+---
+#### La ricetta
+1. Togli *disse che*, *pensò che*.
+2. Usa la terza persona e i tempi del racconto: *torno* → ***sarebbe tornato***, *posso* → ***poteva***.
+3. Lascia tutto il resto com'era: domande, esclamazioni, ***mica***, ***macché***, ***a dirla tutta***, e anche ***domani*** e ***qui***.
+---
+#### A che cosa serve
+- **Avvicina**: entriamo nella testa di qualcuno senza bussare.
+- **Prende in giro**: *Lo sapevano tutti, loro!* Il narratore ripete, e noi sorridiamo.
+- **Confonde**, apposta: chi parla? Il personaggio, il paese, o l'autore?
+
+> Prova a leggere la frase ad alta voce. Se ti viene la voce di un altro, è indiretto libero.
+
+### Parole
+il nespolo = medlar tree, loquat tree [m; la nespola, the fruit]
+il carico = load, cargo [m; caricare]
+a credito = on credit [espr; comprare a credito]
+marcio = rotten [agg; plurale marci; marcire]
+la gonna = skirt [f]
+al più tardi = at the latest [espr]
+spostarsi = to move aside, to shift [v; spostare un mobile]
+
+### Esercizi
+? Quale frase è in discorso indiretto libero? {Guardò l'orologio. E adesso chi glielo diceva? | Disse che era tardi. | Chiese: «Che ore sono?»} = Which sentence is in free indirect speech?
+? «Marta sorrise. Ma certo che gli credeva!» Di chi è l'esclamazione? {Di Marta | Di una vicina | Di chi legge} = "Marta smiled. Of course she believed him!" Whose exclamation is it?
+? Quale parola NON resta, quando si passa all'indiretto libero? {disse | domani | mica} = Which word does NOT stay when you switch to free indirect speech?
+? «Lo sapevano tutti, loro!» Che cosa fa il narratore? {Prende in giro il paese | Ammira il paese | Chiede un parere} = "They'd known it all along, of course!" What is the narrator doing?
+? L'ha comprato a ___: lo pagherà a rate. {credito | carico | caso} = He bought it on credit: he'll pay in instalments.
+> Il verbo: «Partirò domani» → Era deciso: ___ (partire) domani. → sarebbe partito / partiva = "I'll leave tomorrow" → It was settled: he would leave tomorrow.
+> Il verbo: «Non posso crederci!» → Non ___ (potere) crederci! → poteva = "I can't believe it!" → She couldn't believe it!
+> Una parola: Ti aspetto alle otto, al ___ tardi alle otto e un quarto. → più = I'll expect you at eight, at the latest a quarter past.
+! Le mele erano rimaste nella cassa per mesi: erano tutte marcie. → marcie > marce = The apples had stayed in the crate for months: they were all rotten.
+~ Il mare non poteva mica tenerselo! = The sea couldn't just keep him!
+@ A dirla tutta, la cena non era un granché. → Che cosa fa chi parla? {Confessa un giudizio | Ringrazia il cuoco | Racconta la ricetta} = To be perfectly honest, dinner was nothing special.
+& Disse: «Vengo.» = Discorso diretto | Disse che sarebbe venuto. = Discorso indiretto | Ma certo che sarebbe venuto! = Indiretto libero | Gli ordinò di venire. = Un ordine riferito
+
+### Costruisci
+Ci pensò due notti. E perché no? | Ci pensò per due notti. E perché no? | Ci ha pensato due notti. E perché no? = He thought about it for two nights. And why not?
+Doveva tornare. Domani, al più tardi. | Lui doveva tornare. Domani, al più tardi. = He had to come back. Tomorrow, at the latest.
+Lo sapevano tutti che sarebbe finita male. | Tutti lo sapevano che sarebbe finita male. | Tutti sapevano che sarebbe finita male. = Everybody knew it would end badly.
+Guardò il telefono. E adesso chi glielo diceva? | Guardò il telefono. E ora chi glielo diceva? = He looked at the phone. And who was going to tell her now?
+A dirla tutta, non mi è mai piaciuto. | A dirla tutta non mi è mai piaciuto. | A dirla tutta, non mi è piaciuto mai. = To be perfectly honest, I never liked it.
+Si spostarono per farla passare. | Si sono spostati per farla passare. | Si sono spostate per farla passare. = They moved aside to let her pass.
+
+## 289 | Uno, nessuno, centomila | Il monologo interiore
+img: scaladeiturchi
+goal: Scrivere come si pensa: a salti, a pezzi, contraddicendosi.
+breve: Prima persona, presente, nessun *penso che*.
+breve: Frasi senza verbo: *Trentadue quadratini. Uno sono io.*
+breve: Ci si corregge: *A destra. **No**, a sinistra. **O no?***
+vedi: gym:g13, ref:r008
+ok: Moscarda
+parla: Un minuto di pensieri ad alta voce mentre aspetti che l'acqua bolla. Non fermarti mai, qualunque cosa ti venga in mente.
+
+### Storia
+Trentadue quadratini, e uno sono io. Quale? Ah, quello. = Thirty-two little squares, and one of them is me. Which one? Ah, that one.
+
+Ma il naso l'ho sempre avuto così? Pende. A destra. No, a sinistra: sullo *schermo* è tutto *al contrario*. O no? Quarantun anni, e nessuno che mi abbia mai detto niente. Neanche mia madre. Soprattutto mia madre. = Has my nose always been like that? It leans. To the right. No, to the left: on the screen everything's back to front. Isn't it? Forty-one years, and nobody's ever said a word. Not even my mother. Especially not my mother.
+
+Il direttore parla di *obiettivi|l'obiettivo*. *Annuisci|annuire*. Ecco, bravo. = The boss is talking about targets. Nod. There, well done.
+Lucia ha dei libri dietro. Li avrà letti? Per lei io sono quello con il naso storto. Per il direttore, uno che annuisce. Per mia moglie… lasciamo stare. Trentadue persone, trentadue Carli. E quello vero? Quello vero dev'essere andato a farsi un caffè. = Lucia's got books behind her. Has she read them? To her I'm the one with the crooked nose. To the boss, a man who nods. To my wife… let's not go there. Thirty-two people, thirty-two Carlos. And the real one? The real one must have gone to make himself a coffee.
+
+Pirandello, al liceo. Un certo Moscarda, la moglie gli dice che il naso gli pende, e lui *va in pezzi|andare in pezzi*. Avevo preso cinque. «Non ha capito il personaggio.» L'ho capito adesso, professoressa. Ventitré anni dopo e a *microfono|il microfono* spento. = Pirandello, at school. A certain Moscarda, his wife tells him his nose leans, and he goes to pieces. I'd got five out of ten. "He hasn't understood the character." I've understood him now, Miss. Twenty-three years later and with my microphone off.
+
+«Carlo? Tu che ne pensi?» = "Carlo? What do you think?"
+Spento. Era spento, vero? = Off. It was off, wasn't it?
+? Che cosa scatena i pensieri di Carlo? {Si vede sullo schermo | Il direttore lo sgrida | Legge un libro}
+? «Trentadue persone, trentadue Carli.» Che cosa vuol dire? {Ognuno vede un Carlo diverso | Si chiamano tutti Carlo | Ci sono trentadue colleghi nuovi}
+? Che paura ha Carlo alla fine? {Di aver pensato ad alta voce | Di perdere il treno | Di avere il naso storto}
+
+### Lingua
+#### Dal pensiero in ordine al pensiero vero
+| in ordine | come succede davvero |
+|---|---|
+| *Penso che il mio naso penda a destra.* | *Pende. A destra. No, a sinistra.* |
+| *Mi chiedo se Lucia abbia letto quei libri.* | *Li avrà letti?* |
+| *Devo ricordarmi di annuire.* | *Annuisci. Ecco, bravo.* |
+---
+#### Gli attrezzi
+- **Presente e prima persona**, o il *tu* che diamo a noi stessi: ***Diglielo. Adesso.***
+- **Frasi senza verbo**: *Quarantun anni, e nessuno che…*
+- **Correzioni**: ***no, anzi, cioè, o no?***
+- **Salti**: un'idea ne chiama un'altra: libri → scuola → Pirandello.
+- **Futuro del dubbio**: ***Li avrà** letti?*
+---
+#### Non è l'indiretto libero
+| | persona | tempo |
+|---|---|---|
+| monologo interiore | *io* (o *tu* a sé stessi) | presente |
+| indiretto libero | *lui, lei* | passato |
+- *Pende. O no?* · *Guardò lo schermo. Pendeva, o no?*
+
+> In un monologo interiore non si spiega niente a nessuno. Chi legge ascolta alla porta.
+
+### Parole
+lo schermo = screen [m; schermarsi, to shield oneself]
+al contrario = back to front, the other way round [espr; al contrario di me, unlike me]
+l'obiettivo = target, goal; lens [m]
+annuire = to nod [v; annuisco]
+andare in pezzi = to go to pieces, to fall apart [espr]
+il microfono = microphone [m]
+
+### Esercizi
+? Quale frase viene da un monologo interiore? {Le chiavi. Dove le ho messe? Tasca. No. | Marco cercò le chiavi in tasca. | Marco disse che aveva perso le chiavi.} = Which sentence comes from an interior monologue?
+? Che cosa si evita, di solito, in un monologo interiore? {«Penso che…» | Le domande | Le frasi brevi} = What does one usually avoid in an interior monologue?
+? «Alzati. Dai. Ancora cinque minuti.» A chi parla? {A sé stesso | A un collega | Alla sveglia} = "Get up. Come on. Five more minutes." Who is the person talking to?
+? Hai messo il maglione ___: si vedono le cuciture. {al contrario | a credito | in ritardo} = You've put your jumper on inside out: you can see the seams.
+? Non diceva una parola, ma ___ con la testa. {annuiva | annoiava | ammetteva} = She didn't say a word, but she was nodding.
+> Il verbo (futuro del dubbio): Che ore ___ (essere)? Le due? → saranno = What time can it be? Two o'clock?
+> Il verbo (futuro anteriore): Dov'è Lucia? ___ (uscire) a prendere un caffè. → Sarà uscita = Where's Lucia? She must have gone out for a coffee.
+> Una parola: Dopo il divorzio è andato in ___. → pezzi = After the divorce he went to pieces.
+! Al contrario da te, io la mattina non parlo. → da > di = Unlike you, I don't talk in the morning.
+~ Quarantun anni, e nessuno che mi abbia mai detto niente. = Forty-one years, and nobody's ever said a word to me.
+@ Lasciamo stare, va'. → Che cosa vuole fare chi parla? {Cambiare discorso | Partire | Ordinare da bere} = Let's drop it, shall we.
+& annuire = Dire di sì con la testa | andare in pezzi = Crollare | al contrario = Alla rovescia | l'obiettivo = Quello che si vuole raggiungere
+
+### Costruisci
+Li avrà letti tutti, quei libri? | Quei libri li avrà letti tutti? | Avrà letto tutti quei libri? = Can he really have read all those books?
+Annuisci. Ecco, bravo. | Annuisci. Ecco, brava. = Nod. There, well done.
+È tutto al contrario. O no? | È tutto alla rovescia. O no? = Everything's back to front. Isn't it?
+Quello vero dev'essere andato a farsi un caffè. | Quello vero deve essere andato a farsi un caffè. | Quello vero sarà andato a farsi un caffè. = The real one must have gone to make himself a coffee.
+Al contrario di mio fratello, io non annuisco mai. | Al contrario di mio fratello io non annuisco mai. | A differenza di mio fratello, io non annuisco mai. = Unlike my brother, I never nod.
+Le chiavi. Dove le ho messe? In tasca. No. | Le chiavi. Dove le avrò messe? In tasca. No. | Le chiavi. Dove ho messo le chiavi? In tasca. No. = The keys. Where did I put them? In my pocket. No.
+
+## 290 | Il Gattopardo | Smontare una frase famosa
+img: monreale
+goal: Capire perché una frase resta in testa, e costruirne una uguale.
+breve: *Se vogliamo **che tutto rimanga** com'è, bisogna **che tutto cambi**.*
+breve: *volere che*, *bisogna che* + congiuntivo
+breve: I trucchi: brevità, simmetria, un'opposizione, il presente
+vedi: ref:r001, gym:g01
+ok: Tancredi
+parla: Qual è la frase che citi più spesso? Chi l'ha detta davvero? Smontala: perché funziona?
+
+### Storia
+Sono una frase di dieci parole. Eccomi: «Se vogliamo che tutto rimanga com'è, bisogna che tutto cambi». = I'm a sentence of ten words. Here I am: "If we want everything to stay as it is, everything has to change."
+
+Mi dice un ragazzo, Tancredi, nel maggio del 1860. Garibaldi è sbarcato in Sicilia, e lui, che è nobile, va a combattere proprio con Garibaldi. Lo zio, il principe, è *sconvolto*. Io dovrei *calmarlo|calmare*. = I'm spoken by a young man, Tancredi, in May 1860. Garibaldi has landed in Sicily, and he, a nobleman, is off to fight for Garibaldi, of all people. His uncle, the prince, is shaken. I'm supposed to calm him down.
+
+Il libro in cui abito l'hanno *rifiutato|rifiutare* due grandi editori, con lettere gentili. L'autore, Giuseppe Tomasi di Lampedusa, è morto nel luglio del 1957 senza vederlo stampato. L'anno dopo è uscito, e in pochi mesi l'aveva letto mezza Italia. = The book I live in was turned down by two big publishers, with kind letters. The author, Giuseppe Tomasi di Lampedusa, died in July 1957 without seeing it in print. It came out the year after, and within a few months half of Italy had read it.
+
+Da allora lavoro senza sosta. Mi *citano|citare* i ministri, gli *allenatori|l'allenatore*, gli amministratori di condominio. Mi *attribuiscono|attribuire* al principe, che poveretto non c'entra. E mi usano per dire: tanto, in questo Paese, non cambia mai niente. = Since then I've worked without a break. I'm quoted by ministers, football managers, building managers. They attribute me to the prince, who, poor man, has nothing to do with it. And they use me to say: anyway, in this country, nothing ever changes.
+
+Vorrei che qualcuno arrivasse all'ultima pagina. Sono passati cinquant'anni. Non è rimasto quasi niente com'era: né il palazzo, né la famiglia, nemmeno il cane. = I wish someone would get to the last page. Fifty years have gone by. Almost nothing has stayed as it was: not the palace, not the family, not even the dog.
+Ero la promessa di un ragazzo di vent'anni. Mi hanno preso per una legge. = I was a promise made by a boy of twenty. They took me for a law.
+? Perché Tancredi pronuncia la frase? {Per tranquillizzare lo zio | Per offendere Garibaldi | Per vendere il palazzo}
+? Quale errore fanno quelli che la citano? {La mettono in bocca al principe | La traducono male | La scrivono in siciliano}
+? Che cosa dimostra l'ultima pagina? {Che alla fine quasi tutto è cambiato | Che Tancredi aveva ragione | Che il cane è vivo}
+
+### Lingua
+#### Lo scheletro
+| se | bisogna |
+|---|---|
+| *vogliamo **che tutto rimanga** com'è* | ***che tutto cambi*** |
+- *volere che* e *bisogna che* chiedono il congiuntivo: *rimanga*, *cambi*.
+- *com'è* resta all'indicativo: descrive un fatto.
+---
+#### Perché resta in testa
+1. **È breve**: dieci parole.
+2. **È simmetrica**: *che tutto… che tutto…*
+3. **Mette due contrari faccia a faccia**: *rimanere / cambiare*. È un'***antitesi***.
+4. **Sembra impossibile**, poi ci pensi. È un ***paradosso***.
+5. **È al presente**: vale oggi come nel 1860.
+---
+#### Costruirne una
+- Stesso scheletro: ***Se vuoi che** ti ascoltino, **bisogna che** tu parli piano.*
+- Rovesciare i termini: *Mangiare per vivere, non vivere per mangiare.* È un ***chiasmo***.
+- Dal libro è nato anche un aggettivo: *una riforma **gattopardesca*** cambia tutto per non cambiare niente.
+
+> Prima di citare una frase, conviene chiedersi chi la dice, a chi, e come va a finire. Vale per i libri e per i cognati.
+
+### Parole
+sconvolto = shaken, deeply upset [agg; sconvolgere]
+calmare = to calm (down) [v; calmarsi]
+rifiutare = to turn down, to refuse [v; il rifiuto]
+citare = to quote; to sue [v; la citazione]
+l'allenatore = coach, manager [m; l'allenatrice; allenare]
+attribuire = to attribute, to ascribe [v; attribuisco; a qualcuno]
+
+### Esercizi
+? Se vuoi che ti ___, bisogna che tu parli piano. {ascoltino | ascoltano | ascolteranno} = If you want people to listen to you, you have to speak softly.
+? Bisogna che qualcuno glielo ___. {dica | dice | dirà} = Somebody has to tell him.
+? «Mangiare per vivere, non vivere per mangiare.» Che figura è? {Un chiasmo | Una sinestesia | Una rima} = "Eat to live, don't live to eat." What figure of speech is it?
+? Una riforma gattopardesca ___. {finge di cambiare tutto | cambia davvero tutto | protegge gli animali} = A "gattopardesca" reform pretends to change everything.
+? Il quadro è ___ a Raffaello, ma non è firmato. {attribuito | citato | rifiutato} = The painting is attributed to Raphael, but it isn't signed.
+> Il verbo: Vogliamo che tutto ___ (rimanere) com'è. → rimanga = We want everything to stay as it is.
+> Il verbo: Vorrei che qualcuno ___ (arrivare) all'ultima pagina. → arrivasse = I wish someone would get to the last page.
+> Una parola: Che cosa c'entra il principe? Non ___ niente. → c'entra = What has the prince got to do with it? Nothing.
+! Se vogliamo che la squadra vince, bisogna che cambi l'allenatore. → vince > vinca = If we want the team to win, the manager has to change.
+~ Mi hanno preso per una legge. = They took me for a law.
+@ Ha rifiutato con garbo. → Che cosa ha fatto? {Ha detto di no gentilmente | Ha accettato | Ha buttato i rifiuti} = She declined politely.
+& breve = Dieci parole | simmetrica = Che tutto… che tutto… | antitesi = Rimanere / cambiare | paradosso = Sembra impossibile
+
+### Costruisci
+Se vuoi che ti ascoltino, bisogna che tu parli piano. | Se vuoi che ti ascoltino bisogna che tu parli piano. | Bisogna che tu parli piano, se vuoi che ti ascoltino. = If you want them to listen to you, you have to speak softly. (use «bisogna che»)
+Vorrei che qualcuno arrivasse all'ultima pagina. | Vorrei che qualcuno arrivasse fino all'ultima pagina. = I wish someone would get to the last page.
+Non è rimasto quasi niente com'era. | Quasi niente è rimasto com'era. | Non è rimasto quasi nulla com'era. = Almost nothing has stayed as it was.
+Mi hanno preso per mio fratello. | Mi hanno presa per mia sorella. | Mi hanno scambiato per mio fratello. = They took me for my brother.
+Citano la frase senza sapere chi l'ha detta. | Citano la frase senza sapere chi l'abbia detta. | Citano quella frase senza sapere chi l'ha detta. = They quote the sentence without knowing who said it.
+Il libro fu rifiutato da due grandi editori. | Il libro è stato rifiutato da due grandi editori. | Il libro venne rifiutato da due grandi editori. = The book was turned down by two big publishers.
+
+## 291 | Sciascia, la verità in poche righe | Scrivere asciutto
+img: norma
+goal: Togliere da un testo tutto quello che non serve.
+breve: Via gli aggettivi ovvi, via *molto*, via *il fatto che*
+breve: *fare una telefonata* → ***telefonare*** · *era triste* → ***piegò il tovagliolo in quattro***
+breve: La prova: togli una parola. Se non manca, non serviva.
+vedi: gym:g10, ref:r010
+parla: Racconta l'ultimo film che hai visto in cinque frasi, senza nessun aggettivo.
+
+### Storia
+Una piazza, un paese della Sicilia, sei e mezza del mattino. L'autobus per Palermo sta per partire. Un uomo corre per prenderlo. Due spari. L'uomo cade. = A square, a village in Sicily, half past six in the morning. The bus for Palermo is about to leave. A man runs to catch it. Two shots. The man falls.
+
+L'autobus era pieno. Arrivano i carabinieri ed è vuoto. Sono scesi tutti, uno alla volta, guardando *altrove*. = The bus was full. The carabinieri arrive and it's empty. Everyone has got off, one at a time, looking the other way.
+Restano l'*autista* e il *bigliettaio*. Chi c'era sopra? Non ricordano. Chi è il morto? Mai visto. = The driver and the conductor are left. Who was on board? They don't remember. Who's the dead man? Never seen him.
+
+Un *venditore|il venditore* di frittelle era lì, a due passi. Sparito. Lo trovano davanti alla scuola, che vende. = A fritter seller had been there, a stone's throw away. Vanished. They find him outside the school, selling.
+«Chi ha *sparato|sparare*?» gli chiede il maresciallo. = "Who fired?" the marshal asks him.
+«Perché» dice l'uomo «hanno sparato?» = "Why," says the man, "did somebody fire?"
+
+Comincia così, più o meno, «Il giorno della *civetta*». Lo scrisse un maestro elementare di Racalmuto, Leonardo Sciascia, e uscì nel 1961, quando c'era ancora chi giurava che la mafia non esisteva. = That's how The Day of the Owl begins, more or less. It was written by a primary-school teacher from Racalmuto, Leonardo Sciascia, and it came out in 1961, when there were still people who swore that the mafia didn't exist.
+
+Rileggete la scena. Nessun aggettivo piange, nessuno alza la voce. La paura non è mai *nominata|nominare*. Eppure è l'unica che non è scesa dall'autobus. = Read the scene again. No adjective weeps, nobody raises their voice. Fear is never mentioned. And yet it's the only one that didn't get off the bus.
+? Perché i passeggeri scendono «guardando altrove»? {Non vogliono essere testimoni | Cercano un taxi | Ammirano la piazza}
+? Che cosa rivela la domanda del venditore? {Sa tutto e finge di non sapere | È sordo | È appena arrivato}
+? Come ci fa sentire la paura, il testo? {Con i gesti, senza dirne il nome | Con molti aggettivi | Con un monologo}
+
+### Lingua
+#### Che cosa si taglia
+| prima | dopo |
+|---|---|
+| *la neve bianca e fredda* | *la neve* |
+| *fare una telefonata* | *telefonare* |
+| *a causa del fatto che pioveva* | *siccome pioveva* |
+| *Si può dire che, in un certo senso, avesse ragione.* | *Aveva ragione.* |
+| *camminava molto lentamente* | *trascinava i piedi* |
+---
+#### Mostrare, non dire
+- *Era triste.* → *Piegò il tovagliolo in quattro, poi in otto.*
+- *Aveva paura.* → *Scese guardando altrove.*
+- *Erano poveri.* → *Dividevano un uovo.*
+---
+#### Che cosa resta
+- **Nomi precisi** (*una frittella*, non *qualcosa da mangiare*) e **verbi forti** (*scese*, *sparì*).
+- **Un punto** al posto di tre virgole.
+- **Uno spazio vuoto**: a chi legge piace riempirlo.
+
+> Rileggi a voce alta e togli. Se una frase sta in piedi anche senza una parola, quella parola era un passeggero.
+
+### Parole
+altrove = elsewhere, somewhere else [avv]
+l'autista = driver [mf]
+il bigliettaio = ticket collector, conductor [m]
+il venditore = seller, vendor [m; la venditrice; il venditore ambulante]
+sparare = to shoot, to fire [v; lo sparo; spararle grosse, to tell tall stories]
+la civetta = little owl; flirt (derogatory) [f]
+nominare = to mention, to name; to appoint [v]
+
+### Esercizi
+? Quale versione è più asciutta? {Uscì. | Uscì fuori all'esterno. | Effettuò la sua uscita.} = Which version is plainer?
+? «Era molto nervoso.» Come si mostra? {Accese una sigaretta con quella di prima. | Era nervosissimo. | Il suo nervosismo era grande.} = "He was very nervous." How do you show it?
+? In «il ghiaccio freddo» che cosa non serve? {freddo | ghiaccio | il} = In "cold ice", what isn't needed?
+? Mi ascoltava, ma guardava ___. {altrove | al contrario | altrimenti} = He was listening to me, but looking elsewhere.
+? «Le spara grosse.» Che cosa fa? {Racconta cose esagerate | È un cacciatore | Grida} = "He tells tall stories." What does he do?
+> Un verbo solo: *fare una passeggiata* → ___ → passeggiare = to take a walk
+> Un verbo solo: *dare una risposta* → ___ → rispondere = to give an answer
+> Il participio: Il suo nome non è mai stato ___ (nominare). → nominato = His name was never mentioned.
+! Mentre gli parlavo, lui guardava ad altrove. → ad altrove > altrove = While I was talking to him, he was looking elsewhere.
+~ Sono scesi tutti, uno alla volta, guardando altrove. = They all got off, one at a time, looking the other way.
+@ Erano così poveri che dividevano un uovo. → Che cosa ci fa capire l'uovo? {La povertà | La ricetta | L'allegria} = They were so poor that they shared an egg.
+& era triste = Piegò il tovagliolo in otto | aveva fretta = Bevve il caffè in piedi | era innamorato = Rilesse il messaggio sei volte | aveva freddo = Teneva la tazza con due mani
+
+### Costruisci
+Un uomo corre per prendere l'autobus. | Un uomo sta correndo per prendere l'autobus. | Un uomo corre a prendere l'autobus. = A man is running to catch the bus.
+Chi c'era? Non ricordano. | Chi c'era? Non se lo ricordano. | Chi c'era? Non si ricordano. = Who was there? They don't remember.
+Sono scesi tutti, uno alla volta. | Sono scesi tutti, uno per uno. | Sono scesi tutti uno alla volta. = They all got off, one at a time.
+Lesse la lettera, la piegò e se la mise in tasca. | Ha letto la lettera, l'ha piegata e se l'è messa in tasca. | Lesse la lettera, la piegò e la mise in tasca. = She read the letter, folded it and put it in her pocket.
+Nessuno aveva nominato la paura. | Nessuno ha nominato la paura. = Nobody had mentioned fear.
+Rileggi e togli quello che non serve. | Rileggi, e togli quello che non serve. | Rileggi e togli tutto quello che non serve. | Rileggi e togli ciò che non serve. = Read it again and take out what isn't needed. (to a friend)
+
+## 292 | Montalbano sono | Capire il siciliano di Montalbano
+img: granita
+goal: Capire l'italiano di Sicilia, nei gialli di Camilleri e al bar.
+breve: Il verbo in fondo: *Montalbano **sono**. Stanca **sei**?*
+breve: Passato remoto anche per stamattina: ***Mangiasti?*** = Hai mangiato?
+breve: *spiare* = chiedere · *babbiare* = scherzare · *tanticchia* = un pochino
+vedi: luogo:granita, luogo:arancino, dialogo:d12
+ok: babbiare camurria granitas Cettina scantò taliare tanticchia picciliddro trasire nesciri travagliare macari Vigàta mangiasti
+parla: Racconta un malinteso (vero o inventato) nato da una parola che credevi di conoscere.
+
+### Storia
+Primo giorno in Sicilia. Scendo a colazione con il mio italiano da libro. = First day in Sicily. I go down to breakfast with my textbook Italian.
+«Inglese è?» mi fa la *padrona di casa|la padrona di casa*. = "English, are you?" says my landlady.
+«Sì. Sono inglese.» = "Yes. I'm English."
+«E bene dormì?» = "And well, did you sleep?"
+Dormì? Passato remoto? Ma se mi sono svegliato dieci minuti fa! = Did I sleep, in the historic past? But I woke up ten minutes ago!
+«Una cosa ci volevo spiare.» = "There was something I wanted to spy."
+Mi voleva spiare. E me lo diceva così, con il caffè in mano. = She wanted to spy on me. And she was telling me just like that, coffee in hand.
+«Prego» rispondo, gelido. = "Go ahead," I reply, icily.
+«La *granita*. Limone o mandorla?» = "The granita. Lemon or almond?"
+
+Suo marito alza gli occhi dal giornale. = Her husband looks up from the newspaper.
+«Cettina, non *babbiare*. Il signore si scantò.» = "Cettina, stop teasing. The gentleman's got a fright."
+
+Me l'hanno spiegato loro, con calma, in dieci giorni e dieci granite. Spiare è chiedere. Babbiare è *scherzare*. Scantarsi è prendersi paura. E una *camurria* è qualcosa, o qualcuno, che dà *fastidio|il fastidio*: io, per esempio, quando facevo troppe domande. = They were the ones who explained it to me, patiently, in ten days and ten granitas. "Spiare" is to ask. "Babbiare" is to joke. "Scantarsi" is to get a fright. And a "camurria" is something, or someone, that's a nuisance: me, for example, when I asked too many questions.
+
+Ieri, a Londra, il mio capo ha messo la testa dentro la porta. = Yesterday, in London, my boss put his head round the door.
+«Pronto per la *riunione*?» = "Ready for the meeting?"
+«Pronto sono» ho risposto. = "Ready I am," I replied.
+? Perché l'ospite si spaventa? {In italiano «spiare» vuol dire un'altra cosa | La granita è troppo fredda | Il marito è un poliziotto}
+? Che cosa lo sorprende in «bene dormì»? {Il passato remoto per la notte appena finita | Il tono scortese | La parola «bene»}
+? Che cosa si è portato a Londra? {L'ordine siciliano delle parole | Una granita | Un giornale}
+
+### Lingua
+#### La notizia prima, il verbo dopo
+- ***Montalbano** sono.* · ***Stanca** sei?* · ***Fame** ho!*
+- Quello che conta apre la frase, il verbo la chiude. In italiano standard: *Sono Montalbano.*
+- *Una cosa **ci** volevo dire*: in Sicilia *ci* vale anche *gli*, *le*, *Le*.
+---
+#### Stamattina, al passato remoto
+| in Sicilia | altrove |
+|---|---|
+| *Mangiasti?* | *Hai mangiato?* |
+| *Ora ora arrivò.* | *È appena arrivato.* |
+| *Che dicesti?* | *Che cosa hai detto?* |
+---
+#### Piccolo dizionario di Vigàta
+Per il commissario Montalbano, Andrea Camilleri ha impastato italiano e siciliano. Milioni di italiani del Nord l'hanno capito senza vocabolario.
+| | |
+|---|---|
+| *taliare* | guardare |
+| *tanticchia* | un pochino |
+| *picciliddro* | bambino |
+| *trasire*, *nesciri* | entrare, uscire |
+| *travagliare* | lavorare |
+| *macari* | anche |
+
+> A Palermo è femmina, l'*arancina*. A Catania è maschio, l'*arancino*. È una guerra seria: nel dubbio, ordinate col dito.
+
+### Parole
+la padrona di casa = landlady; lady of the house [f; il padrone di casa]
+la granita = granita, crushed-ice dessert [f; si mangia con la brioche]
+babbiare = to joke, to tease (Sicily) [v; dialetto]
+scherzare = to joke [v; lo scherzo]
+la camurria = nuisance, pain in the neck (Sicily) [f; dialetto; che camurria!]
+il fastidio = bother, annoyance [m; dare fastidio a qualcuno]
+la riunione = meeting [f]
+
+### Esercizi
+? «Stanco sei?» In italiano standard: {Sei stanco? | Sei stato? | Stai qui?} = "Tired, are you?" In standard Italian:
+? «Ora ora arrivò.» Quando è arrivato? {Un momento fa | Un secolo fa | Domani} = "He arrived just now." When did he arrive?
+? «Una cosa ti volevo spiare.» Che cosa farà chi parla? {Una domanda | Una fotografia | Un pedinamento} = "There was something I wanted to ask you." What will the speaker do?
+? Il commissario dice: «Non babbiare!» Che cosa vuole? {Che l'altro sia serio | Che l'altro mangi | Che l'altro esca} = The inspector says "Don't joke!" What does he want?
+? «Aspetta tanticchia.» Quanto si aspetta? {Un pochino | Tutto il giorno | Tantissimo} = "Wait a little." How long do you wait?
+> In italiano standard: Mangiasti? → ___ mangiato? → Hai = Have you eaten?
+> Una parola: Le dà ___ se apro la finestra? → fastidio = Does it bother you if I open the window? (formal)
+> Una parola: Stavo solo ___: non te la prendere! → scherzando = I was only joking: don't take it to heart!
+! Mi scusi, ci volevo chiedere una cosa. (In italiano standard) → ci > Le = Excuse me, I wanted to ask you something. (formal)
+~ Pronto per la riunione? Pronto sono! = Ready for the meeting? Ready I am!
+@ Che camurria, questo traffico! → Che cosa prova chi parla? {Fastidio | Gioia | Paura} = What a nuisance, this traffic!
+& taliare = Guardare | trasire = Entrare | travagliare = Lavorare | babbiare = Scherzare
+
+### Costruisci
+Scusi, Le dà fastidio se fumo? | Mi scusi, Le dà fastidio se fumo? | Le dà fastidio se fumo, scusi? = Excuse me, does it bother you if I smoke? (formal)
+Stavo scherzando: non te la prendere. | Stavo scherzando, non te la prendere. | Scherzavo: non te la prendere. | Stavo scherzando: non prendertela. = I was joking: don't take it to heart. (to a friend)
+Mi sono svegliato dieci minuti fa. | Mi sono svegliata dieci minuti fa. = I woke up ten minutes ago.
+La riunione è stata rimandata a domani. | Hanno rimandato la riunione a domani. | La riunione è rimandata a domani. | La riunione è stata spostata a domani. = The meeting has been put off till tomorrow.
+Me l'ha spiegato la padrona di casa. | La padrona di casa me l'ha spiegato. = It was my landlady who explained it to me.
+Non è un errore: in Sicilia si dice così. | Non è un errore, in Sicilia si dice così. | Non è uno sbaglio: in Sicilia si dice così. = It isn't a mistake: that's how they say it in Sicily.
+
+## 293 | I pupi e il paladino | Parole antiche ancora vive
+img: cassata
+goal: Usare senza paura parole che hanno mille anni e stanno benissimo.
+breve: ***difendere a spada tratta** · **spezzare una lancia in favore di***
+breve: ***a zonzo** · **a vanvera** · **a bizzeffe** · **a menadito** · **di soppiatto***
+breve: Vivono in una frase sola: fuori di lì, nessuno le usa più
+vedi: ref:r007, cultura:c13
+ok: Gano Maganza
+parla: Difendi a spada tratta una cosa che tutti criticano: il lunedì, i piccioni, la pizza con l'ananas.
+
+### Storia
+Sono Gano di Maganza, di professione traditore. Novanta centimetri, otto chili, legno e metallo. = I'm Gano of Maganza, traitor by profession. Ninety centimetres, eight kilos, wood and metal.
+
+Ogni sera, in un teatrino di Palermo, *tradisco|tradire* il mio re. Per colpa mia Orlando, il *paladino* più forte di tutti, finisce in trappola e muore. Come carriera non è allegra. = Every evening, in a little theatre in Palermo, I betray my king. Because of me Orlando, the mightiest paladin of all, falls into a trap and dies. As careers go, it isn't a cheerful one.
+
+Una volta il pubblico era una cosa seria. Tornavano ogni sera, per mesi, come voi con le serie. Quando entravo io, gridavano *a squarciagola*. Si racconta che un signore, in terza fila, si tolse una scarpa e me la tirò. Poi guardò il resto dello spettacolo con un piede solo. = In the old days audiences were serious. They came back every evening, for months, the way you do with your series. When I came on, they'd shout at the top of their lungs. The story goes that a gentleman in the third row took off a shoe and threw it at me. Then he watched the rest of the show with one shoe on.
+
+Non mi lamento. Orlando ha la spada, lo *scudo* e l'amore della gente. Io ho un lavoro. Ma provate a togliermi! Niente inganno, niente *duello|il duello*, niente lacrime. Senza di me Orlando morirebbe di *vecchiaia|la vecchiaia*, nel suo letto, e voi alle nove sareste già a casa. = I'm not complaining. Orlando has the sword, the shield and the people's love. I have a job. But just try taking me away! No deceit, no duel, no tears. Without me Orlando would die of old age, in his bed, and you'd be home by nine.
+
+Dopo lo spettacolo il puparo spegne la luce e ci appende tutti alla stessa trave: Orlando, i saraceni e io. È l'unica ora in cui nessuno mi odia. Al buio siamo tutti di legno. = After the show the puppeteer turns out the light and hangs us all from the same beam: Orlando, the Saracens and me. It's the only hour when nobody hates me. In the dark we're all made of wood.
+? Come si comportava il pubblico di una volta? {Partecipava con passione | Dormiva | Applaudiva il traditore}
+? Con quale argomento Gano si difende? {Senza di lui non ci sarebbe storia | Il re è cattivo | Orlando ha cominciato}
+? Che cosa vuol dire «al buio siamo tutti di legno»? {Buono o cattivo è solo una parte | I pupi si rompono | Il teatro è freddo}
+
+### Lingua
+#### Parole di cavalieri
+| | |
+|---|---|
+| **difendere a spada tratta** | con tutte le forze |
+| **spezzare una lancia in favore di** | dire qualcosa in difesa di |
+| **partire lancia in resta** | attaccare con troppo entusiasmo |
+| **raccogliere il guanto** | accettare la sfida |
+| **a briglia sciolta** | senza freni |
+| ***un paladino** dei consumatori* | chi li difende sempre |
+---
+#### Parole che vivono in una frase sola
+- ***andare a zonzo***: camminare senza meta
+- ***parlare a vanvera***: senza pensare
+- ***a bizzeffe***, ***a iosa***: in grande quantità
+- ***conoscere a menadito***: alla perfezione
+- ***di soppiatto***: senza farsi vedere
+- ***mettere a repentaglio***: in pericolo
+---
+#### Antiche per scherzo
+Qualche parola si tira fuori dall'armadio per far sorridere:
+- ***Orbene**, che si mangia?* · ***Suvvia**, non fare così!*
+- ***Messere**, il conto!* (solo tra amici)
+
+> *Paladino* viene da *palazzo*: era il cavaliere che viveva accanto al re. I paladini di oggi, di solito, stanno in affitto.
+
+### Parole
+tradire = to betray; to cheat on [v; tradisco; il tradimento]
+il paladino = paladin; champion (of a cause) [m]
+a squarciagola = at the top of one's lungs [espr; cantare a squarciagola]
+lo scudo = shield [m]
+il duello = duel [m]
+la vecchiaia = old age [f; morire di vecchiaia]
+
+### Esercizi
+? Non parlare ___: informati, prima. {a vanvera | a menadito | a bizzeffe} = Don't talk without thinking: get your facts first.
+? Abbiamo passato la mattina ___ per il centro. {a zonzo | a repentaglio | a iosa} = We spent the morning wandering round the centre.
+? Conosce la città ___: è un tassista. {a menadito | a vanvera | di soppiatto} = He knows the city like the back of his hand: he's a taxi driver.
+? È uscito ___, per non svegliare i genitori. {di soppiatto | a squarciagola | a spada tratta} = He slipped out, so as not to wake his parents.
+? Al mercato c'erano fragole ___. {a bizzeffe | a menadito | a vanvera} = There were strawberries galore at the market.
+> Una parola: Nessuno la difende. Vorrei spezzare una ___ in suo favore. → lancia = Nobody defends her. I'd like to say something on her behalf.
+> Una parola: Cantavano a ___, con i finestrini aperti. → squarciagola = They were singing at the top of their lungs, with the car windows open.
+> Una parola: Guidando così, ha messo a ___ la vita di tutti. → repentaglio = By driving like that, he put everyone's life at risk.
+! Mia sorella mi difende a spada stretta. → stretta > tratta = My sister defends me tooth and nail.
+~ Senza di me Orlando morirebbe di vecchiaia. = Without me Orlando would die of old age.
+@ Il sindaco ha raccolto il guanto. → Che cosa ha fatto il sindaco? {Ha accettato la sfida | Ha pulito la strada | Ha perso un guanto} = The mayor has picked up the gauntlet.
+& a zonzo = Senza meta | a vanvera = Senza pensare | di soppiatto = Senza farsi vedere | a menadito = Alla perfezione
+
+### Costruisci
+Smettila di parlare a vanvera! | Smetti di parlare a vanvera! | Finiscila di parlare a vanvera! = Stop talking nonsense! (to a friend)
+Vorrei spezzare una lancia in favore dei piccioni. | Vorrei spezzare una lancia a favore dei piccioni. = I'd like to say a word in defence of pigeons.
+Siamo andati a zonzo per tutta la mattina. | Siamo andate a zonzo per tutta la mattina. | Siamo andati a zonzo tutta la mattina. = We wandered around all morning.
+Cantava a squarciagola sotto la doccia. | Sotto la doccia cantava a squarciagola. = He was singing at the top of his lungs in the shower.
+Mi ha sempre difeso a spada tratta. | Mi ha sempre difesa a spada tratta. = She has always defended me tooth and nail.
+È uscita di soppiatto, senza salutare. | Uscì di soppiatto, senza salutare. | È uscita di soppiatto senza salutare. = She slipped out without saying goodbye.
+
+## 294 | Ripasso della settimana 42
+img: monreale
+ok: Lillo Osaka
+
+### Romanzo | 42 | Orlando muore ogni sera | Palermo
+«Muore alle nove» disse il puparo. «Se avete fretta, lo faccio morire alle otto e mezza.» = "He dies at nine," said the puppeteer. "If you're in a hurry, I can have him die at half past eight."
+
+Si chiamava don Lillo, aveva ottantatré anni e due mani da pugile. In sala eravamo in sei: noi tre, una coppia di Osaka e un gatto. = His name was Don Lillo, he was eighty-three and he had a boxer's hands. There were six of us in the audience: the three of us, a couple from Osaka and a cat.
+
+Orlando combatté per un'ora. Perse lo scudo, l'elmo, il cavallo, un braccio. Poi suonò il corno e morì, con un rumore di pentole. La signora di Osaka piangeva. Mio padre no, ma si era tolto gli occhiali. = Orlando fought for an hour. He lost his shield, his helmet, his horse, an arm. Then he blew his horn and died, with a noise of saucepans. The lady from Osaka was crying. My father wasn't, but he'd taken off his glasses.
+
+La bobina diciotto era nascosta dentro Gano, il traditore. = Reel eighteen was hidden inside Gano, the traitor.
+«A quello» spiegò don Lillo «nessuno chiede mai niente.» = "Nobody ever asks him anything," Don Lillo explained.
+
+Andrea la fece partire lì, sul palcoscenico. Spade, grida, la voce del padre di don Lillo che moriva per finta. Alla fine un applauso, quattro note fischiate, e Tommaso, vicinissimo al microfono: «Adesso tocca a te». = Andrea played it right there, on the stage. Swords, shouts, the voice of Don Lillo's father pretending to die. At the end applause, four whistled notes, and Tommaso, very close to the microphone: "Now it's your turn."
+
+Mio padre si alzò in piedi. = My father got to his feet.
+«Questa è della mamma» disse. «Me la diceva quando imparavo a nuotare. È sua.» = "That's Mum's," he said. "She used to say it to me when I was learning to swim. It's hers."
+Nessuno parlò. Mica gliel'aveva rubata, no? L'aveva solo presa in prestito. Da lui. E non l'aveva mai detto a nessuno. = Nobody spoke. She hadn't stolen it, had she? She'd only borrowed it. From him. And she'd never told anyone.
+
+Don Lillo staccò Orlando dal gancio e glielo mise in braccio. = Don Lillo took Orlando down from his hook and put him in my father's arms.
+«Il mestiere era di mio padre» disse. «Ma stasera Orlando è morto in mano a me. Le parole sono uguali: sono di chi le dice per ultimo.» = "The trade was my father's," he said. "But tonight Orlando died in my hands. Words are the same: they belong to whoever says them last."
+Gli mostrò i ferri. «Lo faccia alzare.» = He showed him the rods. "Make him stand up."
+«Non sono capace.» = "I don't know how."
+«Nemmeno lui, ogni sera alle nove e cinque.» = "Neither does he, every evening at five past nine."
+
+Orlando si alzò. Storto, traballante, con un braccio solo. La coppia di Osaka applaudì. = Orlando stood up. Crooked, wobbling, with only one arm. The couple from Osaka applauded.
+? Perché la bobina era dentro Gano? {Nessuno lo avrebbe mai controllato | Era il pupo più grande | Lo aveva deciso Orlando}
+? Che cosa sconvolge David? {Una frase di sua madre era di Tommaso | Orlando muore davvero | Il teatro è vuoto}
+? Di chi sono i pensieri «Mica gliel'aveva rubata, no?»? {Di David | Di don Lillo | Della signora di Osaka}
+? Che cosa insegna don Lillo a David? {Una frase ricevuta diventa di chi la usa | I pupi pesano molto | Il teatro non rende}
+
+### Costruisci
+Mica gliel'aveva rubata, no? | Non gliel'aveva mica rubata, no? = She hadn't stolen it from him, had she?
+Bisogna che qualcuno lo faccia alzare. | Qualcuno deve farlo alzare. | Bisogna che qualcuno lo aiuti ad alzarsi. = Someone has to make him stand up.
+Piangeva di soppiatto, dietro gli occhiali. | Piangeva di soppiatto dietro gli occhiali. | Dietro gli occhiali piangeva di soppiatto. = He was crying on the sly, behind his glasses.
+Una frase è di chi la dice per ultimo. | Una frase appartiene a chi la dice per ultimo. = A sentence belongs to whoever says it last.
+Mi dà fastidio che tu non me l'abbia mai detto. | Mi dà fastidio che tu non me l'abbia detto mai. = It bothers me that you never told me. (to a friend)
+Si tolse gli occhiali e guardò altrove. | Si è tolto gli occhiali e ha guardato altrove. | Si tolse gli occhiali, e guardò altrove. = He took off his glasses and looked elsewhere.
+
+### Tocca a te | Un monologo interiore
+it: Una persona fa una cosa banale: aspetta, sale in ascensore, lava i piatti. Scrivi quello che le passa per la testa. Da 120 a 190 parole.
+en: Someone is doing something ordinary: waiting, taking the lift, washing up. Write what goes through their mind. From 120 to 190 words.
+- Prima persona e presente, senza mai scrivere «penso che».
+- Almeno tre frasi senza verbo.
+- Almeno una correzione (no, anzi, cioè) e un futuro del dubbio.
+- Un pensiero importante che arriva di nascosto, in mezzo agli altri.
+modello: Sesto piano. Buongiorno, l'ha detto lui o l'ho detto io? Io. Allora adesso tocca a lui. Dirà che fa freddo. «Fa freddo, eh?» Ecco. Rispondi. «Eh, sì.» Bravo, che conversatore. Quinto. Ha un sacchetto. Pesce? Pesce, di lunedì. Chi è che compra il pesce di lunedì? Uno che vive solo, ecco chi. Come me. Ma io il lunedì mangio le uova. Quarto. Quanto ci mette, questo ascensore? Una volta si è fermato per un'ora, con dentro la maestra del terzo e un idraulico, e adesso sono sposati. Dicono. Io con questo qui, un'ora, di che parlerei? Del pianoforte. Lo sento, la sera. Sempre la stessa canzone, e sbaglia sempre nello stesso punto. Suona male. Cioè, no: suona piano. E io dietro il muro, ogni volta, trattengo il fiato perché ci riesca. Lo saprà? Terzo. Diglielo. Sono due anni. Secondo. Adesso. Che figura ci faccio? Primo. «Buona serata.» «Anche a Lei.» Ecco fatto. Perfetto. Domani glielo dico. Però che profumo, quel pesce.

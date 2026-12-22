@@ -1,0 +1,602 @@
+# Settimana 52 | Ritorno a Torino | Prepositions, implicit forms, idioms, registers, summing up, keeping your Italian | L'Italia intera
+
+## 358 | Italia '61 | Ripasso magistrale: preposizioni e reggenze
+img: mole
+reg: Piemonte
+goal: Ripasso magistrale: le preposizioni che un verbo si porta dietro, e quelle che gli cambiano il senso.
+breve: *fidarsi **di** · riuscire **a** · dipendere **da** · insistere **per** · credere **in***
+breve: *Penso **a** te* (ti ho in mente) · *Penso **di** partire* (ne ho l'intenzione)
+breve: *Ho finito **di** mangiare* · *Ho finito **per** mangiare tutto* (non volevo, ma è andata così)
+vedi: ref:r007, gym:g06
+parla: Hai mai lavorato a contatto con il pubblico? Racconta la domanda più strana che ti hanno fatto.
+
+### Storia
+Taccuino di Nora F., *hostess* a Italia '61, Torino. Domande di oggi. = Notebook of Nora F., hostess at Italia '61, Turin. Today's questions.
+
+«Signorina, a che cosa serve una *monorotaia*?» A guardare gli alberi dall'alto, ho risposto. Il *direttore* mi ha pregata di inventare qualcosa di meglio. = "Miss, what's a monorail for?" For looking at the trees from above, I answered. The manager asked me to come up with something better.
+
+«Mi posso fidare di un treno con una rotaia sola?» Gli ho consigliato di sedersi e di non pensarci. = "Can I trust a train with only one rail?" I advised him to sit down and not think about it.
+
+«Mio marito è entrato nel cinema rotondo due ore fa e *si rifiuta|rifiutarsi* di uscire.» Siamo andate a cercarlo. Girava su se stesso, in mezzo al film, a bocca aperta. = "My husband went into the round cinema two hours ago and refuses to come out." We went to look for him. He was turning round and round, in the middle of the film, with his mouth open.
+
+Una *visitatrice|il visitatore* di ottant'anni, mai uscita dal suo paese: «Da dove si comincia a guardare?» L'ho accompagnata io, da un *padiglione* all'altro. Ho finito per saltare il pranzo. = An eighty-year-old visitor who had never left her village: "Where do you start looking?" I went round with her myself, from one pavilion to the next. I ended up missing lunch.
+
+«Le regioni, qui, sono diciannove. Io sono del Molise: dove mi metto?» Con l'Abruzzo, per ora. = "There are nineteen regions here. I'm from Molise: where do I go?" With Abruzzo, for now.
+Era un tecnico della radio, con le cuffie al collo. Mi ha chiesto se mi dà fastidio essere registrata. Dipende da che cosa ci vuole fare, ho detto. Non ha risposto, ma ha insistito per accompagnarmi al *tram*. = He was a sound engineer from the radio, with headphones round his neck. He asked whether I minded being recorded. It depends what you want to do with it, I said. He didn't answer, but he insisted on walking me to the tram.
+
+(Nora vive solo nel nostro romanzo. Il resto c'era davvero: e fino al 1963 le regioni erano diciannove.) = (Nora lives only in our novel. The rest was really there: and until 1963 there were nineteen regions.)
+? Che cosa succede al marito nel cinema rotondo? {Non vuole più uscire | Ha paura del buio | Perde il biglietto}
+? Perché il tecnico non trova la sua regione? {Il Molise, allora, stava con l'Abruzzo | L'avevano dimenticata | Era in un altro parco}
+? Che cosa fa pensare che il tecnico tornerà? {Ha voluto accompagnarla al tram | Ha dimenticato le cuffie | Gliel'ha promesso}
+
+### Lingua
+#### Ogni verbo ha la sua preposizione
+| | |
+|---|---|
+| **di** | *fidarsi, accorgersi, rifiutarsi, accontentarsi* |
+| **a** | *riuscire, rinunciare, assistere, abituarsi* |
+| **da** | *dipendere, difendersi, tenersi lontano* |
+| **per** | *insistere, battersi, ringraziare* |
+| **in** | *credere, sperare, consistere* |
+---
+#### Cambia la preposizione, cambia il senso
+- *Penso **a** Nora.* (ce l'ho in mente) · *Penso **di** partire.* (ne ho l'intenzione)
+- *Ho finito **di** mangiare.* · *Ho finito **per** mangiare tutto.* (non volevo, ma è andata così)
+- *Parlo **di** Nora* (è l'argomento) · ***a** Nora* (lei ascolta) · ***con** Nora* (siamo in due) · ***per** Nora* (al posto suo)
+- *Tengo la borsa.* (in mano) · ***Tengo alla** borsa.* (per me è importante)
+---
+#### Una persona e un'azione
+- *chiedere, consigliare, dire, permettere, promettere* **a** qualcuno **di**: *Ho chiesto **a** Nora **di** aspettare.*
+- *aiutare, convincere, costringere, invitare* qualcuno **a**: *Ho aiutato Nora **a** scendere.*
+- *pregare, accusare* qualcuno **di**: *Ho pregato Nora **di** restare.*
+
+> Non imparare i verbi da soli. *Fidarsi di* è un nome con il suo cognome: senza il cognome non lo trovi.
+
+### Parole
+la hostess = hostess, guide; flight attendant [f; la hostess della fiera]
+la monorotaia = monorail [f; un treno con una rotaia sola]
+il direttore = manager, director [m; la direttrice dell'albergo]
+rifiutarsi = to refuse (to do something) [v; rifiutarsi di rispondere]
+il visitatore = visitor [m; i visitatori della mostra]
+il padiglione = pavilion, exhibition hall [m; il padiglione tre]
+il tram = tram [m; prendere il tram]
+
+### Esercizi
+? Mi sono accorto troppo tardi ___ aver lasciato le chiavi in casa. {di | a | per} = I realised too late that I'd left my keys at home.
+? Hanno insistito ___ pagare loro. {per | di | a} = They insisted on paying.
+? Non volevo, ma ho finito ___ dire di sì. {per | di | da} = I didn't want to, but I ended up saying yes.
+? «Verrai alla festa?» «Dipende ___ chi c'è.» {da | di | su} = "Will you come to the party?" "It depends who's there."
+? Ieri sera abbiamo assistito ___ un concerto nel parco. {a | di | in} = Yesterday evening we attended a concert in the park.
+> Ho chiesto a Paola ___ aspettarmi davanti al cinema. → di = I asked Paola to wait for me outside the cinema.
+> Tengo molto ___ mia indipendenza. → alla = My independence matters a lot to me.
+> In che cosa ___ (consistere) il suo lavoro, di preciso? → consiste = What does your job consist of, exactly?
+! Ho provato di chiamarti tutto il pomeriggio. → provato di > provato a / cercato di = I tried to call you all afternoon. // *provare **a***, ma *cercare **di***
+~ Si è rifiutato di dirmi da dove veniva. = He refused to tell me where he came from.
+@ Domenica penso di andare al mare. A te, naturalmente, penso sempre. → Che cosa farà domenica, se tutto va bene? {Andrà al mare | Resterà a pensare | Lavorerà} = On Sunday I'm thinking of going to the seaside. You, of course, I think of all the time.
+& fidarsi = di un amico | rinunciare = al dolce | dipendere = dal tempo | insistere = per pagare
+
+### Costruisci
+Dipende da che cosa ci vuole fare. | Dipende da cosa ci vuole fare. | Dipende da quello che ci vuole fare. = It depends what you want to do with it. (formal)
+Ho finito per dire di sì. = I ended up saying yes.
+Le ho consigliato di sedersi. = I advised her to sit down.
+Ha insistito per accompagnarmi al tram. | Insistette per accompagnarmi al tram. | Ha insistito per accompagnarmi fino al tram. = He insisted on walking me to the tram.
+Mi posso fidare di lui? | Posso fidarmi di lui? = Can I trust him?
+Si è rifiutato di uscire. | Si rifiutò di uscire. | Ha rifiutato di uscire. = He refused to come out.
+
+## 359 | Unire un paese lungo | Ripasso magistrale: le forme implicite
+img: orvieto
+goal: Ripasso magistrale: dire una frase intera con due parole, e sapere sempre chi fa che cosa.
+breve: ***Avendo perso** il treno* = siccome aveva perso il treno · ***Pur avendo** sonno* = anche se aveva sonno
+breve: ***Finito il turno**, tornò a casa* = quando il turno finì
+breve: *Uscendo, ho visto Marco* (uscivo io) · ~~Uscendo, il telefono è squillato~~
+vedi: gym:g11, ref:r011
+parla: Racconta un viaggio lungo in macchina o in treno: chi c'era, dove vi siete fermati, che cosa avete mangiato.
+
+### Storia
+Il mio bar è un ponte: sopra ci sono i panini, sotto l'*autostrada* del Sole. Lavoro di notte a Fiorenzuola d'Arda, nel primo *autogrill* a ponte d'Europa. Dal 1959 ci passa sotto tutta l'Italia. = My bar is a bridge: sandwiches on top, the Autostrada del Sole underneath. I work nights at Fiorenzuola d'Arda, in the first bridge service station in Europe. Since 1959 all of Italy has been passing underneath.
+
+Stanotte, finito il turno delle dieci, sono arrivati loro. = Tonight, once the ten o'clock shift was over, along they came.
+Un *camionista* partito da Bari a mezzogiorno: ha bevuto il caffè in piedi, senza togliersi la giacca. = A lorry driver who had left Bari at noon: he drank his coffee standing up, without taking off his jacket.
+Un violoncellista che, avendo perso l'ultimo treno, viaggiava con lo strumento sul *sedile* accanto, la *cintura* allacciata. = A cellist who, having missed the last train, was travelling with his instrument on the seat beside him, its seat belt fastened.
+Due sposi che, pur avendo litigato fin dal *casello* di Modena, hanno diviso un panino in parti uguali. = Two newly-weds who, despite having quarrelled all the way from the Modena toll gate, split a sandwich into equal parts.
+Una signora che, prima di risalire in macchina, ha telefonato a Parma: «Mamma, butta la pasta». = A lady who, before getting back into her car, phoned Parma: "Mum, put the pasta on".
+
+Quando costruirono l'autostrada, temevano che i soldi finissero prima di Napoli. Allora cominciarono anche da Napoli: così, avendo già due pezzi, bisognava per forza unirli. = When they built the motorway, they were afraid the money would run out before Naples. So they started from Naples too: that way, having two pieces already, they simply had to join them up.
+
+All'alba, spente le luci, esco sul ponte. Per unire l'Italia, nel 1861, ci volle un esercito. Per tenerla insieme, mi pare, basta un bagno aperto tutta la notte. = At dawn, once the lights are off, I go out onto the bridge. To unite Italy, in 1861, it took an army. To hold it together, it seems to me, all you need is a toilet that's open all night.
+
+(Il barista è inventato. Il ponte, e il trucco di Napoli, no.) = (The barman is invented. The bridge, and the Naples trick, aren't.)
+? Che cosa c'è di speciale in questo bar? {È costruito sopra l'autostrada | È aperto solo di giorno | È il più grande d'Italia}
+? Perché cominciarono i lavori anche da Napoli? {Per essere costretti a finirli | Perché lì costava meno | Per fare prima}
+? Che cosa vuol dire «butta la pasta»? {Sto arrivando | Non aspettarmi | Non ho fame}
+
+### Lingua
+#### Una frase intera in due parole
+| | |
+|---|---|
+| *avendo perso il treno* | siccome aveva perso il treno |
+| *pur avendo litigato* | anche se avevano litigato |
+| *finito il turno* | quando il turno è finito |
+| *prima di risalire* | e dopo è risalita |
+| *senza togliersi la giacca* | e non se l'è tolta |
+---
+#### Chi fa che cosa
+- Il soggetto è uno solo: ***Uscendo**, ho visto Marco.* Uscivo io.
+- ~~Uscendo, il telefono è squillato.~~ Il telefono non esce: ***Mentre uscivo**, è squillato il telefono.*
+- Il participio può avere un soggetto suo, che gli sta subito dietro: ***Spente le luci**, sono uscito. · **Arrivato il treno**, siamo saliti.*
+- I pronomi vanno in coda: *avendo**lo** visto, saluta**tala**, per dir**glielo**.*
+---
+#### Scritto o parlato?
+- A voce: *siccome, mentre, quando, anche se*.
+- Per iscritto: *avendo, pur, finito, spente*.
+- Queste si dicono anche al bar: ***Appena arrivati**, abbiamo mangiato. · **Una volta capito**, è facile.*
+
+> Dal 2009 un treno va da Milano a Roma in tre ore. Bevuto un caffè a Milano, sei a Roma in tempo per il secondo.
+
+### Parole
+l'autostrada = motorway [f; prendere l'autostrada]
+l'autogrill = motorway service station [m; fermarsi all'autogrill]
+il camionista = lorry driver [m; anche: la camionista]
+il sedile = seat (in a vehicle) [m; il sedile di dietro]
+la cintura = belt; seat belt [f; allacciare la cintura]
+il casello = toll gate [m; la fila al casello]
+
+### Esercizi
+? ___ perso l'ultimo treno, abbiamo dormito in stazione. {Avendo | Essendo | Dopo} = Having missed the last train, we slept at the station.
+? ___ avendo dormito poco, guidava benissimo. {Pur | Siccome | Senza} = Despite having slept little, she was driving very well.
+? È salito in macchina senza ___ la giacca. {togliersi | togliendosi | toltosi} = He got into the car without taking off his jacket.
+? ___ le luci, il bar diventa un ponte vuoto. {Spente | Spegnendo | Spento} = Once the lights are off, the bar becomes an empty bridge.
+? «Uscendo dal casello, ho visto Marco.» Chi usciva dal casello? {Chi parla | Marco | Non si può sapere} = "Coming out of the toll gate, I saw Marco." Who was coming out of the toll gate?
+> Una volta ___ (leggere) la lettera, la bruciò. → letta = Once she had read the letter, she burnt it.
+> Con il pronome in coda: ___ (avere, lo) visto arrivare, nascosero la torta. → avendolo = Having seen him arrive, they hid the cake.
+> A voce non dici «avendo fame, mi sono fermato», ma «___ avevo fame, mi sono fermato». → siccome / dato che / visto che / poiché = In speech you don't say "being hungry, I stopped", but "since I was hungry, I stopped".
+! Uscendo di casa, il telefono squillò. → Uscendo > Mentre uscivo / Mentre uscivamo = As I was leaving the house, the phone rang.
+~ Prima di ripartire, controlla di avere preso tutto. = Before setting off again, check that you've got everything.
+@ Butta la pasta: ho appena passato il casello. → Che cosa sta per succedere? {Chi parla arriva a casa | Chi parla parte | Chi parla si ferma a mangiare} = Put the pasta on: I've just passed the toll gate.
+& avendo sonno = siccome aveva sonno | pur avendo sonno = anche se aveva sonno | finito il film = dopo il film | senza salutare = e non ha salutato
+
+### Costruisci
+Finito il turno, è tornata a casa. | Una volta finito il turno, è tornata a casa. | Finito il turno, tornò a casa. = Once the shift was over, she went home.
+Pur avendo litigato, hanno diviso il panino. | Pur avendo litigato, si sono divisi il panino. | Pur avendo litigato, divisero il panino. = Despite having quarrelled, they shared the sandwich.
+Avendo perso il treno, siamo venuti in macchina. | Avendo perso il treno, siamo venute in macchina. = Having missed the train, we came by car.
+Ha bevuto il caffè senza togliersi la giacca. | Bevve il caffè senza togliersi la giacca. = He drank his coffee without taking off his jacket.
+Butta la pasta: ho appena passato il casello. | Ho appena passato il casello: butta la pasta. = Put the pasta on: I've just passed the toll gate. (to your brother)
+Spente le luci, è uscita sul ponte. | Spente le luci, uscì sul ponte. = Once the lights were off, she went out onto the bridge.
+
+## 360 | Settant'anni di Sanremo | Ripasso magistrale: i modi di dire
+img: portofino
+reg: Liguria
+goal: Ripasso magistrale: usare i modi di dire al momento giusto, senza smontarli e senza tradurli.
+breve: Il verbo cambia, il resto no: *Ho fatto **un buco nell'acqua**. · Faremo **un buco nell'acqua**.*
+breve: Non si traducono: ***piove a catinelle** · **un gioco da ragazzi** · **due piccioni con una fava***
+breve: Uno per volta: un modo di dire è come il sale.
+vedi: ref:r008, cultura:c09
+ok: it's raining cats and dogs break leg piece of cake to beat about the bush can
+parla: Prova a dare un voto a tre canzoni che conosci, con una riga di commento per ciascuna.
+
+### Storia
+Zia Rosanna guarda Sanremo dal 1958, l'anno di «Volare». Non telefona e non vota: compila le *pagelle|la pagella*. Ecco quelle di stanotte. = Aunt Rosanna has been watching Sanremo since 1958, the year of "Volare". She doesn't phone in and she doesn't vote: she writes the report cards. Here are tonight's.
+
+Il *presentatore*: sei. Promette la classifica e *mena il can per l'aia|menare il can per l'aia* fino all'una. = The presenter: six. He promises the results and beats about the bush until one in the morning.
+
+La signora in nero: nove. *Non ha peli sulla lingua|non avere peli sulla lingua*, e si sente: canta come se qualcuno le dovesse dei soldi. = The lady in black: nine. She doesn't mince her words, and you can hear it: she sings as if somebody owed her money.
+
+Il ragazzo con gli occhiali da sole: cinque. *Ha fatto il passo più lungo della gamba|fare il passo più lungo della gamba*: quella nota era di un altro. = The boy in the sunglasses: five. He bit off more than he could chew: that note belonged to somebody else.
+
+I due fratelli: otto. *Hanno preso due piccioni con una fava|prendere due piccioni con una fava*: io piangevo, mio marito batteva il piede. = The two brothers: eight. They killed two birds with one stone: I was crying, my husband was tapping his foot.
+
+Il grande ritorno: quattro. *Ha fatto un buco nell'acqua|fare un buco nell'acqua*. La canzone è la stessa del 1987, solo che nel 1987 era nuova. = The big comeback: four. A complete flop. The song's the same as in 1987, only in 1987 it was new.
+
+Il vestito della presentatrice: senza voto. *A occhio e croce* è costato come la mia cucina, e copre meno. = The female presenter's dress: no mark. At a rough guess it cost as much as my kitchen, and it covers less.
+
+L'*orchestra*: dieci, come sempre. = The orchestra: ten, as always.
+
+All'una e mezza dormono tutti. Zia Rosanna no: non vede l'ora che sia domani, per litigare al bar. = At half past one everyone's asleep. Not Aunt Rosanna: she can't wait for tomorrow, so she can argue about it at the bar.
+
+(La zia e i cantanti sono inventati. Il primo Festival, nel 1951, aveva venti canzoni e tre soli interpreti.) = (The aunt and the singers are invented. The first Festival, in 1951, had twenty songs and only three acts.)
+? Perché il presentatore prende solo sei? {Perde tempo invece di dare i risultati | Canta male | Si veste male}
+? Che cosa pensa la zia del grande ritorno? {Che non ha funzionato | Che è il migliore | Che è una canzone nuova}
+? Perché non vede l'ora che sia domani? {Per discuterne al bar | Per vedere il vestito | Per dormire}
+
+### Lingua
+#### Si coniugano, ma non si smontano
+- Cambia il verbo, cambiano le persone: *Ho fatto un buco nell'acqua. · Faremo un buco nell'acqua.*
+- Il resto è di marmo: ~~due buchi nell'acqua~~, ~~un foro nell'acqua~~.
+- *A occhio e croce* non ha articoli, e non li vuole.
+---
+#### Quelli di quest'anno
+| | |
+|---|---|
+| i soldi | *al verde · un occhio della testa · le mani bucate* |
+| le parole | *acqua in bocca · per filo e per segno · menare il can per l'aia* |
+| le persone | *un pezzo di pane · la pecora nera · muto come un pesce* |
+| i guai | *troppa carne al fuoco · il conto salato · un buco nell'acqua* |
+---
+#### Non tradurre
+| | |
+|---|---|
+| it's raining cats and dogs | *piove **a catinelle*** |
+| break a leg! | *in bocca al **lupo**!* |
+| a piece of cake | *un **gioco da ragazzi*** |
+| to beat about the bush | *menare **il can per l'aia*** |
+
+> Gli inglesi, con una pietra, uccidono due uccelli. Gli italiani, con una fava, prendono due piccioni. Stesso risultato: cambia la cena.
+
+### Parole
+la pagella = school report; report card [f; una pagella piena di otto]
+il presentatore = presenter, host [m; la presentatrice del Festival]
+l'orchestra = orchestra [f; il direttore d'orchestra]
+menare il can per l'aia = to beat about the bush [espr; parlare molto per non dire niente]
+non avere peli sulla lingua = not to mince one's words [espr; dire tutto in faccia]
+fare il passo più lungo della gamba = to bite off more than you can chew [espr; volere più di quello che si può]
+prendere due piccioni con una fava = to kill two birds with one stone [espr; due risultati, un gesto solo]
+fare un buco nell'acqua = to get nowhere, to draw a blank [espr; tentare per niente]
+a occhio e croce = at a rough guess, roughly [espr; senza misurare]
+
+### Esercizi
+? Smettila di ___ e dimmi quanto costa. {menare il can per l'aia | prendere due piccioni con una fava | fare un buco nell'acqua} = Stop beating about the bush and tell me how much it costs.
+? È simpatica, ma ti dice tutto in faccia: non ha ___ sulla lingua. {peli | capelli | denti} = She's nice, but she'll say anything to your face: she doesn't mince her words.
+? A ___ e croce saranno venti chilometri. {occhio | testa | mano} = At a rough guess it must be twenty kilometres.
+? Ha comprato una casa che non può pagare: ha fatto il passo più lungo ___. {della gamba | del piede | della strada} = He's bought a house he can't pay for: he's bitten off more than he can chew.
+? Passo dalla nonna e intanto ritiro il pacco: due ___ con una fava. {piccioni | polli | colombe} = I'll drop in on Grandma and pick up the parcel at the same time: two birds with one stone.
+> Abbiamo suonato a tutte le porte, ma non ha aperto nessuno: un ___ nell'acqua. → buco = We rang at every door, but nobody answered: a complete waste of time.
+> Smontare la bici è un gioco da ___; rimontarla, meno. → ragazzi = Taking the bike apart is child's play; putting it back together, less so.
+> Prendi l'ombrello: piove a ___. → catinelle / dirotto = Take your umbrella: it's pouring down.
+! Ha fatto un foro nell'acqua: nessuno gli ha risposto. → foro > buco = He drew a blank: nobody answered him. // i modi di dire non accettano sinonimi
+~ A occhio e croce ci vorranno due ore. = At a rough guess it'll take two hours.
+@ Dice sempre quello che pensa, anche quando sarebbe meglio di no. → Come si può descrivere? {Non ha peli sulla lingua | Ha le mani bucate | Ha la testa fra le nuvole} = She always says what she thinks, even when it would be better not to.
+& piove a catinelle = piove moltissimo | in bocca al lupo = buona fortuna | un gioco da ragazzi = una cosa facile | un buco nell'acqua = un tentativo inutile
+
+### Costruisci
+Smettila di menare il can per l'aia. = Stop beating about the bush. (to a friend)
+Abbiamo fatto un buco nell'acqua. = We drew a blank.
+A occhio e croce avrà cinquant'anni. | A occhio e croce, avrà cinquant'anni. | A occhio e croce avrà una cinquantina d'anni. = At a rough guess, he must be fifty.
+Non vedo l'ora che sia domani. | Non vedo l'ora che arrivi domani. = I can't wait for tomorrow.
+Mia zia non ha peli sulla lingua. = My aunt doesn't mince her words.
+Così prendiamo due piccioni con una fava. | In questo modo prendiamo due piccioni con una fava. = That way we kill two birds with one stone.
+
+## 361 | Il saper fare | Ripasso magistrale: i registri
+img: lago
+reg: Lombardia
+goal: Ripasso magistrale: salire e scendere di registro, e tradurre il burocratese in italiano.
+breve: *Oh, **balla**.* → *Le segnalo un **problema di stabilità**.*
+breve: Salendo, i verbi diventano nomi e le persone spariscono: ***la consegna** subirà un ritardo*.
+breve: *recarsi* → *andare* · *qualora* → *se* · *in data odierna* → *oggi*
+vedi: gym:g13, ref:r013
+ok: Weber chiederLe informarLa
+parla: Racconta un piccolo guaio di lavoro due volte: prima a un collega, poi al direttore.
+
+### Storia
+Brianza, ore nove. Un tavolo da settemila euro, appena finito. L'apprendista ci appoggia il caffè. «Oh, *balla|ballare*.» = Brianza, nine o'clock. A seven-thousand-euro table, just finished. The apprentice puts his coffee down on it. "Hey, it wobbles."
+
+Il capo telefona in ufficio. «Senti, Marta, il tavolo di Monaco balla. Una gamba è più corta. Io non lo farei partire.» = The foreman phones the office. "Listen, Marta, the Munich table wobbles. One leg's shorter. I wouldn't let it go."
+
+Marta scrive al direttore. «Buongiorno, dottore. Le segnalo che il tavolo destinato a Monaco presenta un piccolo problema di *stabilità*. Consiglierei di rimandare la *consegna*.» = Marta writes to the director. "Good morning, sir. I'd like to point out that the table intended for Munich has a slight stability problem. I would advise postponing delivery."
+
+Il direttore detta una lettera. «Gentile signora Weber, siamo spiacenti di informarLa che, a causa di ulteriori controlli, la consegna subirà un lieve ritardo.» = The director dictates a letter. "Dear Mrs Weber, we regret to inform you that, owing to further checks, delivery will be slightly delayed."
+
+L'avvocato aggiunge una riga. «Quanto sopra non costituisce in alcun modo ammissione di *difetto*.» = The lawyer adds a line. "The above in no way constitutes an admission of any defect."
+
+La signora Weber, trent'anni di vacanze a Rimini, legge due volte e chiama il marito. «Balla» dice. = Mrs Weber, a veteran of thirty summers in Rimini, reads it twice and calls her husband. "It wobbles," she says.
+
+Intanto, in Brianza, è arrivato il vecchio *falegname*, quello che in teoria è in pensione. Gira intorno al tavolo, ci passa sopra la mano, si china. Non guarda la gamba: guarda per terra. = Meanwhile, in Brianza, the old carpenter has turned up, the one who's supposed to be retired. He walks round the table, runs his hand over it, bends down. He doesn't look at the leg: he looks at the ground.
+«Il tavolo è dritto» dice. «È storto il *pavimento*. Dal 1962.» = "The table's straight," he says. "It's the floor that's crooked. Has been since 1962."
+? Che cosa vuole dire, in realtà, la lettera del direttore? {Che il tavolo balla | Che il tavolo è già partito | Che i controlli sono finiti}
+? Che cosa capisce la signora Weber? {La verità, in una parola | Che la ditta è fallita | Che deve pagare di più}
+? Qual era il vero problema? {Il pavimento | Una gamba troppo corta | Il caffè}
+
+### Lingua
+#### Lo stesso fatto, cinque gradini
+| | |
+|---|---|
+| fra colleghi | *Oh, balla.* |
+| al telefono | *Senti, il tavolo balla.* |
+| al direttore | *Le segnalo un problema di stabilità.* |
+| al cliente | *Siamo spiacenti di informarLa che…* |
+| l'avvocato | *Quanto sopra non costituisce…* |
+---
+#### Che cosa succede salendo
+- I verbi diventano nomi: *balla* → *un problema di stabilità*.
+- Le persone spariscono: *io non lo farei partire* → *la consegna subirà un ritardo*.
+- Le parole si allungano: *dire* → *informare*, *fare* → *provvedere a*, *avere* → *essere in possesso di*.
+---
+#### Saper scendere
+Capire il burocratese è difficile. È ancora più difficile tradurlo per qualcuno a cui vuoi bene:
+- *subire un ritardo* → *arrivare tardi*
+- *recarsi presso* → *andare a*
+- *qualora* → *se*
+- *in data odierna* → *oggi*
+
+> Il registro giusto è quello che l'altro si aspetta. Il registro perfetto è quello che l'altro capisce.
+
+### Parole
+ballare = to dance; to wobble [v; questo tavolo balla]
+la stabilità = stability [f; un problema di stabilità]
+la consegna = delivery; assignment [f; pagamento alla consegna]
+il difetto = defect; flaw [m; un difetto di fabbrica]
+il falegname = carpenter, joiner [m; una bottega di falegname]
+il pavimento = floor [m; lavare il pavimento]
+
+### Esercizi
+? Lavori con lui da dieci anni e il tavolo si muove. Che cosa gli dici? {Oh, balla. | Le segnalo una criticità. | Siamo spiacenti di informarLa.} = You've worked with him for ten years and the table moves. What do you say to him?
+? In una lettera a una cliente: «Siamo ___ di informarLa che il prodotto è esaurito.» {spiacenti | tristissimi | giù} = In a letter to a customer: "We regret to inform you that the product is sold out."
+? «La consegna subirà un lieve ritardo.» Che cosa vuol dire? {Arriverà un po' più tardi | Arriverà in anticipo | Non arriverà mai} = "Delivery will be slightly delayed." What does it mean?
+? Scrivi a una professoressa che non conosci. Come cominci? {Gentile professoressa, | Ehi, prof! | Cara mia,} = You're writing to a professor you don't know. How do you begin?
+? «Si prega di recarsi presso lo sportello tre.» A un amico diresti: «___ allo sportello tre.» {Vai | Vada | Si rechi} = "Please proceed to counter three." To a friend you'd say: "Go to counter three."
+> Dal verbo al nome: «il tavolo non è stabile» diventa «un problema di ___». → stabilità = "The table isn't stable" becomes "a stability problem".
+> Traduci in italiano vero: al posto di «qualora piovesse» di' «___ piove». → se = Put it into real Italian: instead of "in the event of rain" say "if it rains".
+> A un cliente: Le ___ (segnalare) che lunedì il negozio resterà chiuso. → segnalo = Please note that the shop will be closed on Monday.
+! Ciao professoressa, Le scrivo per chiederLe un consiglio. → Ciao > Gentile / Buongiorno = Dear Professor, I'm writing to ask you for some advice. // *ciao* e *Le* non stanno nella stessa riga
+~ Non è il tavolo che balla: è il pavimento. = It isn't the table that wobbles: it's the floor.
+@ Guarda, te lo dico chiaro: così non va. → Con chi sta parlando, probabilmente? {Con una persona che conosce bene | Con un cliente importante | Con un giudice} = Look, I'll tell you straight: this won't do.
+& recarsi = andare | qualora = se | in data odierna = oggi | essere in possesso di = avere
+
+### Costruisci
+Il tavolo balla: una gamba è più corta. | Il tavolo balla, ha una gamba più corta. = The table wobbles: one leg is shorter.
+Le segnalo un piccolo problema. | Le segnalo che c'è un piccolo problema. = I'd like to point out a small problem. (formal)
+Siamo spiacenti di informarLa che la consegna subirà un ritardo. | Siamo spiacenti di informarLa che ci sarà un ritardo nella consegna. = We regret to inform you that delivery will be delayed. (formal)
+Io non lo farei partire. | Non lo farei partire. = I wouldn't let it go. (the table)
+Non è storto il tavolo: è storto il pavimento. | Non è il tavolo che è storto: è il pavimento. | Non è il tavolo a essere storto: è il pavimento. = It isn't the table that's crooked: it's the floor.
+In teoria è in pensione. | In teoria sarebbe in pensione. = In theory he's retired.
+
+## 362 | Venti regioni, un paese | Fare sintesi
+img: valdorcia
+goal: Dire tanto con poco: trovare il filo che tiene insieme le cose, e tagliare il resto.
+breve: ***Più che** un paese, è una famiglia. · **Quello che** le tiene insieme è la cucina.*
+breve: ***Se dovessi dirlo in una frase**… · **Ciascuna a modo suo**… · **Nel bene e nel male**…*
+breve: Il riassunto accorcia. La sintesi sceglie.
+vedi: lettura:l15, ref:r008
+parla: Racconta il tuo paese in tre frasi. Poi in una. Poi in tre parole.
+
+### Storia
+«Tutte qui, per favore. Una *foto di gruppo*, una sola, e vi lascio andare. = "Over here, all of you, please. One group photo, just one, and I'll let you go.
+
+Valle d'Aosta, davanti: sei la più piccola e la più alta, non so come fai. Piemonte, la schiena è già dritta, grazie. Lombardia, l'obiettivo è qui, non sull'orologio. Liguria, c'è posto anche per te… no? Come vuoi. = Valle d'Aosta, at the front: you're the smallest and the tallest, I don't know how you do it. Piedmont, your back is already straight, thank you. Lombardy, the lens is over here, not on your watch. Liguria, there's room for you too… no? As you like.
+
+Trentino-Alto Adige: siete una o due? Ne parliamo dopo. Veneto, non guardare l'acqua. Friuli, *sorridi|sorridere*. Ah, stavi già sorridendo. Emilia-Romagna, posa il piatto. = Trentino-Alto Adige: are you one or two? We'll talk about it later. Veneto, don't look at the water. Friuli, smile. Oh, you were already smiling. Emilia-Romagna, put the plate down.
+
+Toscana, lo so che è il tuo *lato* migliore. Umbria, non ti vedo: alza la mano. Marche, al plurale, tutte. Lazio, sposta le rovine. Abruzzo, l'orso fuori. Molise?… C'era un attimo fa. = Tuscany, I know that's your best side. Umbria, I can't see you: put your hand up. Marche, in the plural, all of you. Lazio, move those ruins. Abruzzo, the bear stays outside. Molise?… It was here a moment ago.
+
+Campania, una voce alla volta. Puglia, il tacco non entra nella foto. Basilicata, Calabria, più vicine: siete sempre voi a fare più strada. Sicilia, lascia rispondere anche le altre. Sardegna, un po' più in qua… No. Va bene dove stai. = Campania, one voice at a time. Puglia, your heel won't fit in the photo. Basilicata, Calabria, closer: it's always you two who have furthest to come. Sicily, let the others answer too. Sardinia, a bit further this way… No. You're fine where you are.
+
+*Ferme|fermo* così. Uno, due…» = Hold it like that. One, two…"
+
+Al due si erano già mosse. = By two they had already moved.
+
+La foto è venuta *mossa|mosso*: venti facce, e nemmeno una ferma. Il *fotografo* l'ha appesa sopra la porta. Dice che è la più *somigliante* che abbia mai fatto. = The photo came out blurred: twenty faces, and not a single one still. The photographer has hung it over the door. He says it's the best likeness he's ever taken.
+? Che cosa cerca di fare il fotografo? {Mettere tutte insieme, ferme, per un momento | Scegliere la regione più bella | Fotografare i monumenti}
+? Che cosa succede al «due»? {Si sono già mosse | Sorridono tutte | Il Molise arriva}
+? Perché la foto mossa è «la più somigliante»? {Perché l'Italia non sta mai ferma | Perché le regioni sono brutte | Perché il fotografo è bravo}
+
+### Lingua
+#### Un riassunto non è una sintesi
+| | |
+|---|---|
+| il riassunto accorcia | *Un fotografo chiama venti regioni, dà consigli, conta e scatta.* |
+| la sintesi sceglie | *Un paese che non sta mai fermo.* |
+
+Per riassumere togli i dettagli. Per fare sintesi ne tieni uno, quello giusto.
+---
+#### Le frasi che stringono
+- ***Più che** un paese, è una famiglia che litiga a tavola.*
+- ***Quello che** le tiene insieme è la cucina. · **A tenerle insieme** è la cucina.*
+- ***Su** venti, ne è rimasta ferma una sola.*
+- ***Se dovessi dirlo in una frase**, direi…*
+---
+#### Le parole larghe
+| | |
+|---|---|
+| ***da** Aosta **a** Lampedusa* | dappertutto |
+| ***ciascuna a modo suo*** | tutte, ma diverse |
+| ***nel bene e nel male*** | con i pregi e con i difetti |
+| ***al di là di** tutto* | se lasciamo da parte il resto |
+
+> Se ti sembra di aver tagliato troppo, ci sei quasi.
+
+### Parole
+la foto di gruppo = group photo [f; mettersi in posa per la foto di gruppo]
+sorridere = to smile [v; mi ha sorriso]
+il lato = side [m; il lato migliore]
+fermo = still, motionless [agg; stai fermo!]
+mosso = blurred (photo); rough (sea) [agg; il mare è mosso]
+il fotografo = photographer [m; una fotografa famosa]
+somigliante = lifelike; similar [agg; un ritratto somigliante]
+
+### Esercizi
+? ___ un paese, è una famiglia che litiga a tavola. {Più che | Meno di | Tanto} = It isn't so much a country as a family quarrelling at the table.
+? Ciascuna, a modo ___, è convinta di cucinare meglio delle altre. {suo | loro | proprio} = Each one, in her own way, is convinced she cooks better than the others.
+? Se dovessi dirlo ___ una frase, direi: non sta mai fermo. {in | con | a} = If I had to say it in one sentence, I'd say: it never stands still.
+? Che cosa fa una sintesi? {Sceglie una cosa sola | Racconta tutto in ordine | Aggiunge gli esempi} = What does a synthesis do?
+? Il mare è ___: oggi la barca non esce. {mosso | fermo | sorridente} = The sea's rough: the boat isn't going out today.
+> Da nord a sud: ___ Aosta a Lampedusa si litiga sul caffè. → da = From Aosta to Lampedusa people quarrel about coffee.
+> La foto è venuta ___: ti sei mosso proprio alla fine. → mossa / sfocata = The photo came out blurred: you moved right at the end.
+> Quello che le ___ (tenere) insieme è la cucina. → tiene = What holds them together is the food.
+! Più che di una città, è un teatro. → che di > che = It isn't so much a city as a theatre.
+~ Nel bene e nel male ci somigliamo tutti. = For better or worse, we're all alike.
+@ Di venti che erano, è rimasta ferma soltanto l'Umbria. → Quante si sono mosse? {Diciannove | Una | Venti} = Out of the twenty there were, only Umbria stayed still.
+& nel bene e nel male = con pregi e difetti | a modo suo = come piace a lei | da Aosta a Lampedusa = dappertutto | in una parola = in breve
+
+### Costruisci
+Più che un paese, è una famiglia. | È più una famiglia che un paese. = It isn't so much a country as a family.
+Se dovessi dirlo in una frase, direi che non sta mai fermo. | Se dovessi dirlo in una frase, direi: non sta mai fermo. = If I had to say it in one sentence, I'd say it never stands still. (a country)
+Quello che le tiene insieme è la cucina. | Ciò che le tiene insieme è la cucina. | A tenerle insieme è la cucina. | È la cucina che le tiene insieme. | È la cucina a tenerle insieme. = What holds them together is the food. (the regions; use «cucina»)
+La foto è venuta mossa. | La foto è venuta sfocata. = The photo came out blurred.
+È la foto più somigliante che abbia mai fatto. = It's the best likeness I've ever taken. (a photo)
+Ciascuna a modo suo, si somigliano tutte. | Ognuna a modo suo, si somigliano tutte. | Si somigliano tutte, ciascuna a modo suo. | Si somigliano tutte, ognuna a modo suo. = They're all alike, each in her own way.
+
+## 363 | La lingua che hai adesso | E dopo? Come non perdere l'italiano
+img: limone
+goal: Farsi un piano per dopo: poco, spesso, e con piacere.
+breve: ***tutti i santi giorni** · **un giorno sì e uno no** · **ogni tanto** · **di rado***
+breve: ***sforzarsi di** · **costringersi a** · **prendere l'abitudine di***
+breve: ***perdere la mano** · **rinfrescare** i verbi · **riprendere in mano** un libro*
+vedi: lettura:l14
+parla: Che cosa farai con il tuo italiano da dopodomani in poi? Di' un giorno, un'ora e un luogo.
+
+### Storia
+*Cartellino|il cartellino* legato al vaso. = Tag tied to the pot.
+
+Nome: italiano. Età: un anno di cure, più tutti quelli di prima. = Name: Italian. Age: a year of care, plus all the ones before.
+
+Acqua: poca, ma spesso. Dieci minuti tutti i santi giorni valgono più di tre ore la domenica. Chi lo *annaffia|annaffiare* una volta ogni morte di papa trova la terra secca, e dà la colpa alla pianta. = Water: little, but often. Ten minutes every single day are worth more than three hours on Sunday. Those who water it once in a blue moon find the soil dry, and blame the plant.
+
+Luce: mettilo dove lo vedi. Il telefono in italiano, la radio mentre cucini, un libro che hai già letto nella tua lingua. = Light: put it where you can see it. Your phone in Italian, the radio while you cook, a book you've already read in your own language.
+
+Voce: alle altre piante, dicono, fa bene che si parli. A questa serve davvero. Se in casa non c'è nessuno, meglio: sotto la doccia non ti corregge nessuno. = Voice: talking to other plants, they say, does them good. This one really needs it. If there's nobody at home, so much the better: in the shower nobody corrects you.
+
+Forbici: ogni tanto va *potato|potare*. Togli «bello», «cosa» e «fare» per un giorno, e guarda che cosa spunta al loro posto. = Scissors: every now and then it needs pruning. Take away "bello", "cosa" and "fare" for a day, and see what sprouts in their place.
+
+Foglie gialle: dopo due settimane senz'acqua cadono i congiuntivi. Non è morto, è in *letargo*: bastano tre giorni e ricrescono. = Yellow leaves: after two weeks without water the subjunctives fall off. It isn't dead, it's hibernating: three days are enough, and they grow back.
+
+*Fiori|il fiore*: arrivano quando non guardi. Una battuta che ti esce da sola. Un sogno. = Flowers: they come when you're not looking. A joke that slips out by itself. A dream.
+
+Garanzia: nessuna. Ma le *radici|la radice*, ormai, sono tue. = Guarantee: none. But the roots, by now, are yours.
+? Quanta acqua vuole questa pianta? {Poca, ma tutti i giorni | Tanta, la domenica | Nessuna, d'inverno}
+? Che cosa succede dopo due settimane senz'acqua? {Si perde qualcosa, ma torna presto | La pianta muore | Spuntano i fiori}
+? Che cosa sono i «fiori»? {I momenti in cui l'italiano viene da solo | I complimenti degli amici | I voti dell'esame}
+
+### Lingua
+#### Con che frequenza
+| | |
+|---|---|
+| ***tutti i santi giorni*** | ogni giorno, senza eccezioni |
+| ***un giorno sì e uno no*** | a giorni alterni |
+| ***ogni tanto*** | qualche volta |
+| ***di rado*** | quasi mai |
+| ***una volta ogni morte di papa*** | mai, o quasi |
+---
+#### Tenersi in esercizio
+- ***Prendere l'abitudine di** leggere una pagina · **sforzarsi di** pensare in italiano · **costringersi a** cercare un'altra parola*
+- ***Rinfrescare** i verbi · **rispolverare** il passato remoto · **riprendere in mano** un libro*
+- ***Perdere la mano**: non saper più fare bene una cosa. · Ho perso la mano, ma mi torna.*
+---
+#### Il piano dei dieci minuti
+| | |
+|---|---|
+| lunedì | ascolta una storia senza leggerla |
+| martedì | leggi una pagina ad alta voce |
+| mercoledì | scrivi tre righe, a mano |
+| giovedì | costruisci sei frasi |
+| venerdì | racconta la settimana ad Andrea |
+| sabato | rileggi un episodio del romanzo |
+| domenica | telefona a qualcuno |
+
+Il ripasso continua anche dopo oggi: ti riporta le parole un attimo prima che tu le perda.
+
+> La misura è questa: per quanto tempo riesci a parlare, prima di accorgerti che lo stai facendo in italiano.
+
+### Parole
+il cartellino = tag, label [m; il cartellino del prezzo]
+annaffiare = to water [v; annaffiare le piante]
+potare = to prune [v; potare le rose]
+il letargo = hibernation [m; andare in letargo]
+il fiore = flower [m; un vaso di fiori]
+la radice = root [f; mettere radici]
+
+### Esercizi
+? Mi telefona ___ i santi giorni, alle sette in punto. {tutti | ogni | tanti} = She phones me every single day, at seven on the dot.
+? In palestra ci va un giorno sì e uno ___. {no | mai | altro} = He goes to the gym every other day.
+? Non suono da anni: ho perso ___. {la mano | il piede | la testa} = I haven't played for years: I'm out of practice.
+? Prima di partire vorrei ___ i verbi irregolari. {rinfrescare | annaffiare | raffreddare} = Before I leave I'd like to brush up my irregular verbs.
+? L'orso, d'inverno, va in ___. {letargo | pensione | vacanza} = In winter the bear goes into hibernation.
+> Mi sforzo ___ pensare direttamente in italiano. → di = I make an effort to think directly in Italian.
+> Ogni tanto devo costringermi ___ cercare un'altra parola. → a = Every now and then I have to force myself to look for another word.
+> Ha preso l'___ di leggere ad alta voce. → abitudine = She's got into the habit of reading aloud.
+! Meglio pochi ma spesso: dieci minuti al giorno. → pochi > poco = Little and often is better: ten minutes a day.
+~ Dieci minuti al giorno valgono più di tre ore la domenica. = Ten minutes a day are worth more than three hours on Sunday.
+@ Ho rispolverato il francese: in due giorni mi è tornato quasi tutto. → Come va, adesso, il suo francese? {Molto meglio | Non lo parla più | Peggio di prima} = I've dusted off my French: in two days almost all of it came back.
+& tutti i santi giorni = sempre | un giorno sì e uno no = a giorni alterni | ogni tanto = qualche volta | di rado = quasi mai
+
+### Costruisci
+Meglio poco ma spesso. | È meglio poco ma spesso. | Meglio poco, ma spesso. = Little and often is better.
+Ho perso la mano. = I'm out of practice. (use «mano»)
+Sforzati di pensare in italiano. | Cerca di pensare in italiano. = Make an effort to think in Italian. (to a friend)
+Ho preso l'abitudine di leggere ad alta voce. = I've got into the habit of reading aloud.
+Dovrei rinfrescare i verbi irregolari. | Dovrei rispolverare i verbi irregolari. | Dovrei ripassare i verbi irregolari. = I ought to brush up my irregular verbs.
+Mi sono accorto di sognare in italiano. | Mi sono accorta di sognare in italiano. | Mi sono accorto che sognavo in italiano. | Mi sono accorta che sognavo in italiano. | Mi sono accorto che stavo sognando in italiano. | Mi sono accorta che stavo sognando in italiano. = I realised I was dreaming in Italian.
+
+## 364 | Ripasso della settimana 52
+img: mole
+reg: Piemonte
+
+### Romanzo | 52 | Adesso tocca a te | Torino
+I medici ci diedero due ore. Le parole, dissero, forse sarebbero tornate. La musica non se n'era mai andata. = The doctors gave us two hours. The words, they said, might come back. The music had never gone away.
+
+Alle quattro del 31 dicembre eravamo sulla panchina: Tommaso in mezzo, io da una parte, mio padre dall'altra. Andrea aveva montato la bobina diciannove, quella vuota. Adele era rimasta in piedi, lontana. Fu Tommaso a farle segno di venire a sedersi. = At four o'clock on 31 December we were on the bench: Tommaso in the middle, me on one side, my father on the other. Andrea had set up reel nineteen, the empty one. Adele had stayed standing, some way off. It was Tommaso who beckoned her to come and sit down.
+
+Gli consegnai la lettera. Guardò a lungo la parola rossa, poi se la mise in tasca senza aprirla. Dalla stessa tasca tirò fuori una cartolina senza francobollo. «Adesso tocca a te parlare.» Era la A che mancava. = I handed him the letter. He looked at the red word for a long time, then put it in his pocket without opening it. From the same pocket he took out a postcard with no stamp. "Now it's your turn to speak." It was the missing A.
+
+Allora presi il telefono. Un minuto e venti: li portavo addosso da tredici mesi. Premetti. = So I took out my phone. One minute twenty: I had been carrying it with me for thirteen months. I pressed play.
+
+«Emma, sono la nonna. Giovedì non prendere impegni: ti porto a Torino. C'è una panchina che devi vedere, e una canzone che non ho mai saputo finire. Senti.» Fischiò. Si fermò dove si era sempre fermata. «Ecco. Magari la fine la trovi tu. Mettiti le scarpe comode.» = "Emma, it's Grandma. Don't make any plans for Thursday: I'm taking you to Turin. There's a bench you have to see, and a song I've never known how to finish. Listen." She whistled. She stopped where she had always stopped. "There. Maybe you'll be the one to find the ending. Wear comfortable shoes."
+
+Tommaso non ricominciò da capo. Riprese dal punto esatto in cui lei si era fermata, e andò avanti: otto note, semplici, come chi sale le scale di casa. Poi aprì la bocca, e cercò a lungo. = Tommaso didn't start again from the beginning. He picked up from the exact point where she had stopped, and went on: eight notes, simple ones, like someone climbing the stairs at home. Then he opened his mouth, and searched for a long time.
+«Nora» disse. = "Nora," he said.
+
+Andrea spense il registratore. La bobina diciannove non era più vuota. = Andrea switched off the recorder. Reel nineteen wasn't empty any more.
+
+Quella sera, ad Agnone, squillò un telefono. Filomena mi ha detto che lui fischiava, come sempre. Ma stavolta è arrivato fino in fondo. = That evening, in Agnone, a telephone rang. Filomena told me he was whistling, as always. But this time he got all the way to the end.
+
+Adesso è mezzanotte, e Torino è piena di fuochi. Sul tavolo ci sono due bicchieri e la ventesima cartolina. L'ho riletta. Non c'è scritto il mio nome, e nemmeno quello della nonna. C'è scritto «te». = Now it's midnight, and Turin is full of fireworks. On the table there are two glasses and the twentieth postcard. I've read it again. It hasn't got my name on it, or Grandma's. It says "you".
+Allora è tua. Mi hai ascoltata per un anno. Adesso tocca a te. = So it's yours. You've listened to me for a year. Now it's your turn.
+? Perché Nora aveva lasciato quel messaggio? {Per invitare Emma a Torino | Per dirle addio | Per chiederle un favore}
+? Che cosa aggiunge la ventesima cartolina? {L'ultima lettera del nome di Nora | L'indirizzo di Tommaso | La fine della canzone}
+? Che cosa fa Tommaso quando lei si ferma? {Finisce la melodia | La ricomincia dall'inizio | Apre la lettera}
+? A chi parla Emma nell'ultima riga? {A chi ha seguito la storia fin qui | Ad Andrea | A sua nonna}
+
+### Costruisci
+Giovedì non prendere impegni: ti porto a Torino. | Non prendere impegni per giovedì: ti porto a Torino. = Don't make any plans for Thursday: I'm taking you to Turin. (to a friend)
+Se la mise in tasca senza aprirla. | Se l'è messa in tasca senza aprirla. | La mise in tasca senza aprirla. | L'ha messa in tasca senza aprirla. = He put it in his pocket without opening it. (the letter)
+Riprese dal punto esatto in cui lei si era fermata. | Ha ripreso dal punto esatto in cui lei si era fermata. | Ricominciò dal punto esatto in cui lei si era fermata. | Ha ricominciato dal punto esatto in cui lei si era fermata. = He picked up from the exact point where she had stopped.
+Dissero che forse le parole sarebbero tornate. | Hanno detto che forse le parole sarebbero tornate. | Dissero che le parole forse sarebbero tornate. | Hanno detto che le parole forse sarebbero tornate. | Dissero che le parole sarebbero forse tornate. = They said that maybe the words would come back.
+Stavolta è arrivato fino in fondo. | Questa volta è arrivato fino in fondo. | Stavolta arrivò fino in fondo. | Questa volta arrivò fino in fondo. = This time he got all the way to the end.
+Mettiti le scarpe comode. | Mettiti scarpe comode. | Mettiti delle scarpe comode. = Wear comfortable shoes. (to a friend)
+
+### Tocca a te | Lettera a Emma, un anno dopo
+it: È passato un anno. Scrivi a Emma: che cosa è cambiato nel tuo italiano, quale voce di questo viaggio ti è rimasta in mente, che cosa farai adesso. Da 160 a 220 parole.
+en: A year has gone by. Write to Emma: what has changed in your Italian, which voice from this journey has stayed with you, what you'll do now. From 160 to 220 words.
+- Le dai del tu, e cominci da dove sei e da che cosa si sente.
+- C'è un prima e un dopo, con almeno tre tempi del passato.
+- C'è un'ipotesi impossibile: se un anno fa mi avessero detto…
+- Finisce con una promessa precisa: un giorno, una persona, un gesto.
+modello: Cara Emma, ti scrivo dalla cucina. Si sentono la pioggia, il frigorifero e il vicino che impara la tromba. Un anno fa non ci avrei fatto caso; adesso, per colpa tua, ascolto tutto. Quando ho cominciato, il mio italiano era come un vestito della domenica: corretto, un po' rigido, e avevo sempre paura di macchiarlo. Dicevo «sono d'accordo» anche quando non lo ero, perché per dire di no mi mancavano i congiuntivi. Poi è successa una cosa piccola. A maggio, al telefono, una signora di Lecce mi ha chiesto di che parte d'Italia fossi. Non le ho risposto subito: volevo che durasse. Se un anno fa mi avessero detto che avrei riso a una battuta di Totò senza guardare i sottotitoli, non ci avrei creduto. Se mi avessero detto che avrei pianto per otto note fischiate, ancora meno. Della tua storia mi è rimasta la voce di Candida, a Ventotene: le parole pesano poco e non pagano dogana. Ne ho messe via parecchie. Adesso ti faccio una promessa, per iscritto, così non posso tirarmi indietro: ogni domenica telefonerò a mio zio, che da ragazzo viveva a Bari e che con me ha sempre parlato inglese. Comincerò io. Poi toccherà a lui. Un abbraccio, Sam
+
+## 365 | Adesso tocca a te | Esame finale e diploma
+img: mole
+reg: Piemonte
+
+### Storia
+Sono l'ultima pagina, quella bianca. In ogni libro ce n'è una. = I'm the last page, the blank one. There's one in every book.
+
+Le altre trecentosessantaquattro hanno avuto di tutto: papi, terremoti, ricette, un uomo che fischiava. Io niente. Per un anno le ho sentite girare, una al giorno, e mi sono chiesta a che cosa servissi. = The other three hundred and sixty-four have had everything: popes, earthquakes, recipes, a man who whistled. I've had nothing. For a year I've heard them turning, one a day, and I've wondered what I was for.
+
+Però ascoltavo. All'inizio leggevi piano, e ogni tanto tornavi indietro. Poi hai riso a una battuta prima di arrivare in fondo alla riga. Una sera hai detto «magari» nel modo giusto, e non se n'è accorto nessuno. Io sì. = But I was listening. At first you read slowly, and every now and then you went back. Then you laughed at a joke before you got to the end of the line. One evening you said "magari" in just the right way, and nobody noticed. I did.
+
+Adesso sei qui, e ti aspetti un finale. Mi dispiace: non so come va a finire. Non c'è scritto niente. = Now you're here, and you're expecting an ending. I'm sorry: I don't know how it ends. There's nothing written here.
+Però guarda quanto posto. = But look how much room there is.
+
+Comincia da dove vuoi. Se sbagli, pazienza: le pagine bianche non hanno la matita rossa. = Start wherever you like. If you make a mistake, never mind: blank pages have no red pencil.
+Adesso tocca a te. = Now it's your turn.
+? Che cosa ha fatto questa pagina per un anno? {Ha ascoltato chi leggeva | Ha corretto gli errori | Ha copiato le altre pagine}
+? Perché non sa come va a finire? {Il finale lo scriverà chi legge | Le hanno strappato una riga | Nessuno le ha letto il libro}
+
+### Costruisci
+Non è che non mi piaccia: è che non me l'aspettavo. | Non è che non mi piaccia, è che non me lo aspettavo. = It isn't that I don't like it: it's that I wasn't expecting it.
+Se me l'avessi detto prima, ti avrei aspettato. | Se me l'avessi detto prima, ti avrei aspettata. | Se me lo avessi detto prima, ti avrei aspettato. | Se me lo avessi detto prima, ti avrei aspettata. = If you'd told me earlier, I would have waited for you. (to a friend)
+Me ne sono andato senza che nessuno se ne accorgesse. | Me ne sono andata senza che nessuno se ne accorgesse. | Sono andato via senza che nessuno se ne accorgesse. | Sono andata via senza che nessuno se ne accorgesse. = I left without anyone noticing.
+Gliene parlerò appena la vedo. | Gliene parlerò appena la vedrò. | Gliene parlo appena la vedo. | Gliene parlerò non appena la vedrò. = I'll talk to her about it as soon as I see her.
+Che io sappia, non è ancora arrivato nessuno. | Che io sappia, nessuno è ancora arrivato. = As far as I know, nobody has arrived yet.
+Pur essendo stanco, ho letto fino all'ultima pagina. | Pur essendo stanca, ho letto fino all'ultima pagina. | Pur essendo stanco, ho letto fino all'ultima riga. = Despite being tired, I read to the last page.
+Credevo che fosse difficile, e infatti lo è. | Pensavo che fosse difficile, e infatti lo è. = I thought it was difficult, and indeed it is.
+Un anno fa non ci sarei riuscito. | Un anno fa non ci sarei riuscita. | Un anno fa non ce l'avrei fatta. = A year ago I wouldn't have managed it.
+Non so come va a finire, ma so da dove comincio. | Non so come andrà a finire, ma so da dove comincio. | Non so come va a finire, ma so da dove cominciare. | Non so come andrà a finire, ma so da dove cominciare. = I don't know how it ends, but I know where I'm starting from.
+Adesso tocca a me. | Ora tocca a me. = Now it's my turn.
+
+### Tocca a te | La pagina bianca
+it: Stavolta non c'è un compito: c'è una pagina, ed è tua. Una lettera, un elenco, una ricetta, l'inizio di un romanzo. Lunga quanto vuoi.
+en: This time there's no assignment: there's a page, and it's yours. A letter, a list, a recipe, the beginning of a novel. As long as you like.
+- È in italiano.
+- L'avresti potuta scrivere soltanto tu.
+- C'è almeno una parola che un anno fa non conoscevi.
+- L'hai letta ad alta voce, anche se in casa non c'era nessuno.
+modello: Elenco delle cose che so dire meglio in italiano che nella mia lingua. «Magari», quando non voglio dire né sì né no. «Mi manchi», perché in italiano sei tu che manchi a me, e io non devo fare niente. «Che ti devo dire», quando non c'è niente da dire. «Boh.» I nomi di tutte le paste corte. «Ci tengo.» «Figurati», che vuol dire prego, ma anche ma dai, ma anche lascia perdere. «Buttati», al telefono, a mia sorella, che la parola non la conosceva e si è buttata lo stesso. «Butta la pasta», che è il modo più bello di dire sto arrivando. E «adesso tocca a me», che fino a ieri mi faceva paura.

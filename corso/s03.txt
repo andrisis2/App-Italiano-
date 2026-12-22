@@ -1,0 +1,531 @@
+# Settimana 3 | Valle d'Aosta: la più piccola | Comparing and describing | Valle d'Aosta
+
+## 15 | La regione più piccola | Più di o più che?
+img: montebianco
+goal: Compare people, places and things without hesitating between «di» and «che».
+breve: Two different things, one quality → **di**: *Aosta è più piccola **di** Torino*.
+breve: One thing, two qualities, verbs or places → **che**: *più furbo **che** intelligente*, *più in montagna **che** al mare*.
+breve: Before a verb → **di quanto** + subjunctive (or **di quello che** + indicative): *È più difficile **di quanto** pensassi*.
+vedi: luogo:montebianco, cultura:c17
+parla: Ti senti più cittadino del tuo paese, della tua regione o della tua città?
+
+### Storia
+La Valle d'Aosta è la regione più piccola d'Italia: ha meno abitanti di un quartiere di Roma, ma più giganti di qualunque altra. = The Aosta Valley is the smallest region in Italy: it has fewer inhabitants than a district of Rome, but more giants than any other.
+Il Monte Bianco, il Cervino, il Monte Rosa e il Gran Paradiso, i quattro *colossi* delle Alpi, *si affacciano* tutti sulle sue valli. = Mont Blanc, the Matterhorn, Monte Rosa and Gran Paradiso, the four colossi of the Alps, all look out over its valleys.
+Qui i cartelli sono in due lingue, perché l'italiano e il francese hanno lo stesso valore *per legge*: così dice lo statuto speciale del 1948. = Here the signs are in two languages, because Italian and French have equal status by law: so says the special statute of 1948.
+Nella vita di ogni giorno, però, si parla più in italiano che in francese, e in molte famiglie la lingua del cuore non è né l'una né l'altra: è il patois, un dialetto franco-provenzale. = In everyday life, however, people speak more in Italian than in French, and in many families the language of the heart is neither: it is patois, a Franco-Provençal dialect.
+
+Durante il fascismo il regime ha cercato di *cancellare* questa *mescolanza*: ha cambiato perfino i nomi dei paesi, e Courmayeur è diventata «Cormaiore». = Under Fascism the regime tried to erase this mixture: it even changed the names of the villages, and Courmayeur became "Cormaiore".
+Non ha funzionato: i valdostani erano più *ostinati* del governo. = It didn't work: the people of the valley were more stubborn than the government.
+«Che cosa ci sentiamo?» ride la signora del bar. «Più valdostani che italiani, e più italiani che francesi.» = "What do we feel we are?" laughs the lady at the bar. "More Valdostan than Italian, and more Italian than French."
+Poi mi serve una fetta di torta più grande del piatto e aggiunge: «A dire la verità, siamo soprattutto *montanari*.» = Then she serves me a slice of cake bigger than the plate and adds: "To tell the truth, we're mountain people above all."
+? Quale lingua si parla in casa in molte famiglie? {Il patois | Il francese | Il tedesco}
+? Che cosa ha fatto il fascismo con i nomi dei paesi? {Li ha italianizzati | Li ha tradotti in francese | Li ha lasciati come erano}
+? Come si definisce soprattutto la signora del bar? {Montanara | Francese | Cittadina del mondo}
+
+### Lingua
+#### Di or che?
+**Di** compares two people, places or things. After it you find a noun, a name, a pronoun or a number:
+
+- *La Valle d'Aosta è più piccola **del** Molise.*
+- *Mia sorella è più ostinata **di me**.* (not *di io*)
+- *Ho speso più **di cento** euro.*
+
+**Che** compares two aspects of the **same** thing. After it you find an adjective, a verb, an adverb or a preposition:
+
+- *È più ostinato **che** cattivo.*
+- *È più facile criticare **che** fare.*
+- *Si vive meglio in montagna **che** in città.*
+
+> Two quantities? **Che** again: *In valle ci sono più mucche **che** automobili.* Same verb, two nouns.
+---
+#### More than you think
+When a verb follows, Italian needs a bridge:
+
+| Bridge | Example |
+|---|---|
+| **di quanto** + subjunctive | *È più tardi **di quanto** pensassi.* |
+| **di quello che** + indicative | *È più tardi **di quello che** credevo.* |
+| **di come** + indicative | *È diverso **di come** lo ricordavo.* |
+
+#### As… as
+- *È alto **come** suo padre.* · *Guadagna **quanto** me.*
+- *È **tanto** bella **quanto** cara.* · *Non è **così** semplice **come** sembra.*
+
+*Migliore/meglio* and *peggiore/peggio* have «more» built in, so never *più migliore*. We'll meet them again tomorrow.
+
+### Parole
+il colosso = giant, colossus [m; un colosso dell'informatica, a tech giant]
+affacciarsi su = to look out over, to overlook [v; affacciarsi alla finestra, to lean out of the window]
+per legge = by law [espr]
+cancellare = to erase, to cancel [v; la gomma da cancellare, eraser]
+la mescolanza = mixture, blend [f]
+ostinato = stubborn, obstinate [agg]
+il montanaro = mountain dweller [m]
+
+### Esercizi
+? È più facile parlare ___ ascoltare. {che | di | a} = It's easier to talk than to listen. // Two verbs → che.
+? Mio fratello è più prudente ___ me. {di | che | da} = My brother is more careful than me.
+? In casa mia ci sono più libri ___ piatti. {che | di | dei} = In my house there are more books than plates. // Two quantities of things → che.
+? Il viaggio è stato più lungo ___ pensassi. {di quanto | che | di che} = The journey was longer than I thought. // Before a verb → di quanto.
+> Aosta è più fredda ___ Roma. (una parola) → di = Aosta is colder than Rome.
+> D'inverno sto meglio in casa ___ fuori. → che = In winter I'm happier indoors than outdoors. // Two places, same person → che.
+> Completa con «di quello che»: Il conto è più salato ___ credevo. → di quello che = The bill is steeper than I thought.
+! Questo albergo è più migliore dell'altro. → più migliore > migliore = This hotel is better than the other one. // «Migliore» already means «più buono».
+~ È più ostinato di quello che sembra. = He is more stubborn than he looks.
+@ Lavora più per passione che per soldi. → Perché lavora? {Soprattutto perché le piace | Soprattutto perché guadagna bene | Perché è obbligata} = She works more for love than for money.
+
+### Costruisci
+La mia città è più rumorosa della tua, ma meno cara. = My city is noisier than yours, but less expensive.
+È più difficile cancellare un ricordo che una parola. = It's harder to erase a memory than a word.
+Il balcone si affaccia sul lago. | Il balcone dà sul lago. = The balcony looks out over the lake.
+Parla francese meglio di quanto pensassi. | Parla il francese meglio di quanto pensassi. | Parla francese meglio di quello che pensavo. = She speaks French better than I thought.
+Ho più amici in montagna che in città. = I have more friends in the mountains than in the city.
+Non è così ostinato come sembra. | Non è ostinato come sembra. = He's not as stubborn as he looks.
+
+## 16 | Monte Bianco, 8 agosto 1786 | Il migliore, ottimo, benissimo
+img: montebianco
+goal: Go beyond «molto»: use migliore and meglio, ottimo and pessimo, and the superlatives people really say.
+breve: *Buono → **migliore**, il migliore, **ottimo*** · *bene → **meglio**, benissimo* · *cattivo → **peggiore**, pessimo* · *male → **peggio***.
+breve: *Migliore* goes with a noun (*il miglior vino*), *meglio* with a verb (*dormo meglio*).
+breve: «In» the world, «of» all → **di**: *la montagna più alta **d'**Europa*, *uno **dei** migliori*.
+vedi: luogo:montebianco, cultura:c07
+parla: Qual è il posto più bello in cui sei mai stato, e quello peggiore?
+
+### Storia
+Per secoli il Monte Bianco non l'ha voluto nessuno: i *pastori* lo chiamavano «il monte *maledetto*» e lo guardavano solo da lontano. = For centuries nobody wanted Mont Blanc: the shepherds called it "the cursed mountain" and only looked at it from a distance.
+Nel 1760 Horace-Bénédict de Saussure, uno dei migliori scienziati di Ginevra, ha promesso una *ricompensa* a chi trovava la strada per la cima. = In 1760 Horace-Bénédict de Saussure, one of Geneva's finest scientists, promised a reward to whoever found the way to the summit.
+Ci sono voluti ventisei anni. = It took twenty-six years.
+L'8 agosto 1786, verso le sei e mezza di sera, un medico e un cercatore di cristalli di Chamonix, Paccard e Balmat, sono arrivati lassù stanchissimi, mezzi ciechi e con le mani *congelate*. = On 8 August 1786, at about half past six in the evening, a doctor and a crystal hunter from Chamonix, Paccard and Balmat, got up there exhausted, half blind and with frostbitten hands.
+Era nato l'alpinismo, ed era nata anche la prima lite: Balmat raccontava di aver fatto tutto lui, e ci è voluto più di un secolo per rendere giustizia al dottore. = Mountaineering was born, and so was its first quarrel: Balmat used to say that he had done it all himself, and it took more than a century to do the doctor justice.
+
+Sul *versante* italiano, a Courmayeur, nel 1850 è nata la società di guide più antica d'Italia. = On the Italian side, in Courmayeur, the oldest association of guides in Italy was founded in 1850.
+Dal 1965 un *traforo* di oltre undici chilometri passa sotto il gigante, e oggi una *funivia* ti porta a tremilaquattrocento metri senza nemmeno farti sudare. = Since 1965 a tunnel more than eleven kilometres long has run beneath the giant, and today a cable car takes you up to three thousand four hundred metres without even making you sweat.
+Il panorama è il migliore delle Alpi; il cuore, a quella quota, batte più forte, e si respira peggio. = The view is the best in the Alps; your heart, at that altitude, beats harder, and it's more difficult to breathe.
+? Che cosa ha promesso de Saussure? {Un premio a chi trovava la via per la cima | Una funivia per i turisti | Un libro sui cristalli}
+? Perché Paccard ha dovuto aspettare per avere giustizia? {Perché Balmat si prendeva tutto il merito | Perché era svizzero | Perché aveva perso la strada}
+? Che cosa è nato a Courmayeur nel 1850? {La società di guide più antica d'Italia | Il primo albergo delle Alpi | Un ospedale per alpinisti}
+
+### Lingua
+#### Better and best
+English has one «better»; Italian has two, because it separates the noun from the verb.
+
+| With a noun | With a verb |
+|---|---|
+| *buono* → **migliore**, *il migliore* | *bene* → **meglio** |
+| *cattivo* → **peggiore**, *il peggiore* | *male* → **peggio** |
+
+- *È una **soluzione migliore**.* / *Oggi **sto meglio**.*
+- *È stato il **peggior viaggio** della mia vita.* / *Peggio di così non può **andare**.*
+
+> After **essere** with no real subject, use *meglio*: *È **meglio** partire presto.*
+
+And remember: the best **in** the world is *il migliore **del** mondo*.
+---
+#### Very, very
+**-issimo** works for adjectives and adverbs: *stanchissimi, prestissimo, benissimo*. Alongside *buonissimo* and *cattivissimo* you have two stronger, more elegant words: **ottimo** and **pessimo**.
+
+*Un'ottima idea. Un pessimo carattere.*
+
+#### What people really say
+Spoken Italian loves ready-made superlatives:
+
+- *stanco **morto***, *pieno **zeppo***, *bagnato **fradicio***, *innamorato **cotto***
+- repeating the word: *un caffè **forte forte***, *vicino **vicino***
+- ***di gran lunga** il migliore* — by far the best
+- *il più **possibile***, *il prima **possibile***, *al più **presto*** — as much / as soon as possible
+
+### Parole
+il pastore = shepherd [m; also a Protestant minister]
+maledetto = cursed, damned [agg]
+la ricompensa = reward [f]
+congelato = frozen, frostbitten [agg; il congelatore, freezer]
+il versante = side (of a mountain), slope [m; also figurative: sul versante economico]
+il traforo = tunnel (through a mountain) [m]
+la funivia = cable car [f]
+
+### Esercizi
+? Hai la febbre? Allora è ___ restare a letto. {meglio | migliore | il migliore} = Have you got a temperature? Then you'd better stay in bed.
+? È il ___ film che ho visto quest'anno. {miglior | meglio | più meglio} = It's the best film I've seen this year. // With a noun → migliore, often shortened before it.
+? Che ___ idea! Brava! {ottima | benissimo | meglio} = What an excellent idea! Well done!
+? Le ho provate tutte, ma questa è ___ la più comoda. {di gran lunga | il più lungo | per grande} = I've tried them all, but this one is by far the most comfortable.
+> Ieri stavo male, oggi sto ancora ___. (male) → peggio = Yesterday I was ill, today I'm even worse.
+> È la montagna più alta ___ Alpi. (preposizione + articolo) → delle = It's the highest mountain in the Alps. // «In» after a superlative → di.
+> Di' il contrario con una parola: Il servizio era ottimo. Il servizio era ___. → pessimo = The service was dreadful.
+! Con gli occhiali nuovi vedo migliore. → migliore > meglio = I can see better with my new glasses. // With a verb → meglio.
+~ Ti rispondo il prima possibile. = I'll reply as soon as possible.
+& stanco = morto | bagnato = fradicio | pieno = zeppo | innamorato = cotto
+
+### Costruisci
+Sono tornati bagnati fradici ma felicissimi. | Sono tornati a casa bagnati fradici ma felicissimi. = They came back soaking wet but extremely happy.
+È di gran lunga il miglior ristorante della zona. | È di gran lunga il ristorante migliore della zona. = It's by far the best restaurant in the area.
+Prima è, meglio è. = The sooner the better.
+Con la funivia si arriva in cima in pochissimi minuti. | Con la funivia si arriva in vetta in pochissimi minuti. = With the cable car you get to the top in just a few minutes.
+Ha avuto una pessima idea, ma ha trovato un'ottima scusa. = He had a terrible idea, but he found an excellent excuse.
+È stata la peggiore notte della mia vita. | È stata la notte peggiore della mia vita. | È stata la peggior notte della mia vita. = It was the worst night of my life.
+
+## 17 | Il Cervino e la corda spezzata | Sempre più, quanto più… tanto più
+img: cervino
+goal: Describe things that change by degrees: more and more, the more… the more, as they climbed.
+breve: **Sempre più / sempre meno** = more and more / less and less: *Faceva sempre più freddo*.
+breve: **(Quanto) più… (tanto) più**: *Più ci penso, meno capisco*. No article, unlike «the more, the more».
+breve: **Man mano che** (or *via via che*) = as, little by little: *Man mano che salivano, il cielo si apriva*.
+vedi: luogo:cervino
+parla: Racconta una sfida: qualcosa che ti è riuscito dopo molti tentativi, o che non ti è mai riuscito.
+
+### Storia
+Per quattro anni un incisore inglese di vent'anni, Edward Whymper, e una guida di Valtournenche, Jean-Antoine Carrel, hanno cercato la strada per il Cervino. = For four years an English engraver in his twenties, Edward Whymper, and a guide from Valtournenche, Jean-Antoine Carrel, looked for a way up the Matterhorn.
+A volte salivano insieme, a volte l'uno contro l'altro; ma più *fallivano*, più ci tornavano. = Sometimes they climbed together, sometimes against each other; but the more they failed, the more they went back.
+Nel luglio del 1865 Whymper ha scoperto che l'amico stava per partire senza di lui, con una spedizione tutta italiana. = In July 1865 Whymper discovered that his friend was about to set off without him, with an all-Italian expedition.
+Furioso, è corso in Svizzera e in due giorni ha messo insieme una *cordata* di sette persone. = Furious, he rushed to Switzerland and in two days put together a rope of seven climbers.
+
+Da Zermatt la *parete* sembrava impossibile; invece, man mano che salivano, diventava sempre più facile, come una scala. = From Zermatt the rock face looked impossible; instead, as they climbed, it became easier and easier, like a staircase.
+Il 14 luglio, dalla cima, Whymper ha visto gli italiani molto più in basso, e ha fatto *rotolare* delle pietre finché Carrel non ha alzato gli occhi. = On 14 July, from the summit, Whymper saw the Italians far below, and he rolled stones down until Carrel looked up.
+Aveva vinto; ma durante la discesa uno dei sette è *scivolato* e ne ha *trascinati* con sé altri tre. = He had won; but during the descent one of the seven slipped and dragged three others down with him.
+La corda *si è spezzata*. = The rope snapped.
+Tre giorni dopo Carrel è arrivato in cima dal versante italiano: nessuno, giù in paese, aveva più voglia di fare festa. = Three days later Carrel reached the top from the Italian side: down in the village nobody felt like celebrating any more.
+? Perché Whymper è corso in Svizzera? {Perché Carrel voleva partire senza di lui | Perché aveva paura della parete | Perché cercava un medico}
+? Com'era la parete vista da vicino? {Più facile di quanto sembrava | Più difficile del previsto | Completamente coperta di ghiaccio}
+? Che cosa è successo durante la discesa? {Quattro uomini sono caduti | Carrel si è perso | Whymper si è rotto una gamba}
+
+### Lingua
+#### More and more
+**Sempre** + comparative does the work of the English double:
+
+- *Diventa **sempre più** difficile.* — It's getting more and more difficult.
+- *Ci vediamo **sempre meno**.* — We see each other less and less.
+- *Va **sempre peggio**.* — It's getting worse and worse.
+
+*Più e più* exists, but only for repetition: *più e più volte*, over and over again.
+---
+#### The more, the merrier
+English says «**the** more… **the** more». Italian drops the article:
+
+| Everyday | More elegant |
+|---|---|
+| ***Più** studio, **meno** capisco.* | ***Quanto più** studio, **tanto meno** capisco.* |
+| ***Più** siamo, **meglio** è.* | ***Quanto prima**, **tanto meglio**.* |
+
+> *Il più studio* is an English sentence in disguise. Start straight with **più** or **meno**.
+---
+#### As they climbed
+When one thing grows along with another:
+
+- ***Man mano che** salivano, l'aria diventava più fredda.*
+- ***Via via che** passavano le ore…* (a little more literary)
+- *Ho imparato **a mano a mano**.* / *Ho imparato **piano piano**.* — without a verb: little by little
+
+These like the **imperfetto** in a story: they describe the film, not the photo.
+
+### Parole
+fallire = to fail; to go bankrupt [v; -isc-: fallisco]
+la cordata = roped party; (business) consortium [f]
+la parete = wall (inside); rock face [f]
+rotolare = to roll [v]
+scivolare = to slip, to slide [v; past with essere]
+trascinare = to drag [v; una canzone trascinante, a catchy song]
+spezzarsi = to snap, to break [v; mi si spezza il cuore, it breaks my heart]
+
+### Esercizi
+? Con gli anni mio padre diventa ___ paziente. {sempre più | più e più | il più} = As the years go by my father is getting more and more patient.
+? ___ la conosco, più mi piace. {Più | Il più | Tanto} = The more I get to know her, the more I like her.
+? ___ ci avvicinavamo, il rumore diventava più forte. {Man mano che | Sempre che | Quanto} = As we got closer, the noise grew louder.
+? In quella ditta ci sono sempre ___ posti. {meno | peggio | minori} = In that firm there are fewer and fewer jobs.
+> Completa: Più mangi, ___ hai fame. (il contrario di «meno») → più = The more you eat, the hungrier you get. // A proverb says it too: l'appetito vien mangiando.
+> Di' la stessa cosa con «sempre»: Il tempo diventa ogni giorno più brutto. → Il tempo diventa sempre più brutto / Il tempo è sempre più brutto = The weather is getting worse and worse.
+> Quanto prima finiamo, ___ meglio. (una parola) → tanto = The sooner we finish, the better.
+! Il più leggo, il meno ricordo. → Il più leggo, il meno > Più leggo, meno = The more I read, the less I remember. // No articles in Italian.
+~ Man mano che saliva, aveva sempre meno paura. = As he climbed, he was less and less afraid.
+@ Più passa il tempo, meno ci credo. → Che cosa succede con il tempo? {Ci credo di meno | Ci credo di più | Non cambia niente} = The more time passes, the less I believe it.
+& scivolare = sul ghiaccio | rotolare = giù per la collina | trascinare = una valigia pesante | spezzare = una corda
+
+### Costruisci
+Più siamo, meglio è. = The more the merrier.
+La valigia era sempre più pesante. | La valigia diventava sempre più pesante. = The suitcase was getting heavier and heavier.
+Man mano che si avvicinava, lo riconoscevo sempre meglio. = As he came closer, I recognised him more and more clearly.
+Sono scivolata sul ghiaccio e mi sono spezzata un'unghia. | Sono scivolato sul ghiaccio e mi sono spezzato un'unghia. = I slipped on the ice and broke a nail.
+Meno dormo, più divento nervoso. | Meno dormo, più divento nervosa. | Meno dormo e più divento nervoso. = The less I sleep, the more irritable I get.
+Hanno fallito tre volte, ma non si sono mai arresi. = They failed three times, but they never gave up.
+
+## 18 | Il forte che fermò Napoleone | Gli articoli: quando sì, quando no
+img: montebianco
+goal: Put the article where Italian wants it (life, family, body, places) and leave it out where it doesn't.
+breve: General ideas **with** the article: *La pazienza è una virtù. Odio il rumore.*
+breve: One relative, no article: *mia sorella*; but *le mie sorelle, la mia sorellina, il loro zio*.
+breve: **Without**: *di notte, in montagna, senza paura, avere ragione, da bambino*. Regions and countries: *la Toscana*, but *in Toscana*.
+vedi: gym:g06, ref:r007
+parla: Racconta una piccola vittoria contro qualcuno, o qualcosa, di molto più grande di te.
+
+### Storia
+Nel maggio del 1800 Napoleone aveva appena attraversato le Alpi con quarantamila uomini, e gli austriaci, in pianura, non *sospettavano* niente. = In May 1800 Napoleon had just crossed the Alps with forty thousand men, and the Austrians, down on the plain, suspected nothing.
+Sembrava fatta, quando la valle si è stretta, e sopra una roccia è apparso il forte di Bard. = It looked like a done deal, when the valley narrowed, and on top of a rock appeared the fort of Bard.
+Dentro c'erano quattrocento soldati con la testa dura. = Inside there were four hundred hard-headed soldiers.
+I francesi hanno attaccato, e non sono passati. = The French attacked, and did not get through.
+
+I fanti hanno trovato un *sentiero* da capre tra le rocce, ma i cannoni avevano bisogno della strada, e la strada passava proprio sotto le mura. = The infantry found a goat track among the rocks, but the cannons needed the road, and the road ran right beneath the walls.
+Allora, di notte, hanno coperto le pietre di *paglia* e di letame, hanno avvolto le ruote nella stoffa e sono sfilati via *di nascosto*, in silenzio. = So, at night, they covered the stones with straw and manure, wrapped the wheels in cloth and slipped away unseen, in silence.
+Il forte ha resistito due settimane; quando finalmente *si è arreso|arrendersi*, Napoleone, furioso, l'ha fatto *radere al suolo*. = The fort held out for two weeks; when it finally surrendered, a furious Napoleon had it razed to the ground.
+I Savoia l'hanno ricostruito trent'anni dopo, enorme, e da allora non l'ha più attaccato nessuno. = The Savoys rebuilt it thirty years later, enormous, and nobody has attacked it since.
+Oggi ospita musei e *mostre*, e nel 2015 è finito perfino in un film degli Avengers. = Today it hosts museums and exhibitions, and in 2015 it even ended up in an Avengers film.
+? Perché i cannoni non potevano prendere il sentiero? {Perché avevano bisogno della strada | Perché era sorvegliato | Perché nevicava}
+? Come sono passati alla fine? {Di notte, senza fare rumore | Con una battaglia di due mesi | Pagando il comandante}
+? Che cosa ha fatto Napoleone dopo la resa? {Ha fatto distruggere il forte | Ha premiato i soldati | Ci è andato ad abitare}
+
+### Lingua
+#### Where Italian wants an article and English doesn't
+
+- **General statements**: ***Il** caffè mi fa male. **La** vita è breve. Mi interessa **la** politica.*
+- **Possessives**: ***il** mio lavoro, **la** tua macchina*
+- **Body and clothes**, instead of «my»: *Mi fa male **la** testa. Si è tolta **le** scarpe.*
+- **Countries, regions, big islands**: ***l'**Italia, **la** Sicilia, **il** Piemonte*
+- **Titles**, when you talk *about* someone: ***la** dottoressa Conti* (but to her face: *Buongiorno, dottoressa*)
+- **Days, for habits**: ***il** lunedì* = every Monday; *lunedì* = this Monday
+
+> One close relative, singular → no article: *mia madre, tuo zio*. The article comes back in the plural (*i miei zii*), with a diminutive or adjective (*la mia sorellina, il mio caro nonno*) and always with *loro*.
+---
+#### Where the article disappears
+
+| Pattern | Examples |
+|---|---|
+| in + region, country, room, shop | *in Umbria, in cucina, in banca* |
+| di + time or season | *di notte, d'estate, di domenica* |
+| avere + a feeling | *avere sonno, paura, ragione, fretta* |
+| senza | *senza zucchero, senza soldi* |
+| da + age | *da bambino, da grande* |
+| *parlare* + language | *parlo italiano* (but *studio **l'**italiano* is fine too) |
+
+But as soon as you **describe** the place, the article is back: *in cucina* → *nell**a** cucina di mia nonna*; *in Italia* → *nell'**Italia** del Settecento*.
+
+### Parole
+sospettare = to suspect [v; sospettare di qualcuno]
+il sentiero = path, trail [m]
+la paglia = straw [f; un cappello di paglia]
+di nascosto = secretly, on the sly [avv]
+arrendersi = to surrender, to give up [v; past: si è arreso; mai arrendersi!]
+radere al suolo = to raze to the ground [espr]
+la mostra = exhibition [f; mettersi in mostra, to show off]
+
+### Esercizi
+? Mi fanno male ___. {i piedi | miei piedi | piedi} = My feet hurt.
+? ___ sorella abita in Francia da vent'anni. {Mia | La mia | Le mie} = My sister has lived in France for twenty years. // One close relative → no article.
+? ___ è una bella virtù, ma io non ce l'ho. {La pazienza | Pazienza | Una pazienza} = Patience is a fine virtue, but I haven't got it. // General idea → article.
+? L'estate scorsa siamo andati ___ e ci siamo riposati. {in Umbria | nell'Umbria | all'Umbria} = Last summer we went to Umbria and had a rest.
+> ___ domenica mangiamo sempre da mia madre. (tutte le domeniche) → La = On Sundays we always eat at my mother's. // Every Sunday → la domenica. (Also: di domenica.)
+> Metti al plurale: mio cugino → i miei cugini = my cousins // Plural → the article comes back.
+> ___ nonni abitano in campagna. (loro) → I loro = Their grandparents live in the country.
+! Italiani amano il calcio. → Italiani > Gli italiani = Italians love football. // A whole group → article.
+~ I cannoni sono passati di notte e di nascosto. = The cannons got through at night and unseen.
+@ Mi si è rotto il cappello di paglia. → Che cosa si è rotto? {Il cappello | La borsa | L'ombrello} = My straw hat has broken.
+& di nascosto = secretly | di corsa = in a hurry | di solito = usually | di persona = in person
+
+### Costruisci
+Il silenzio mi fa paura. = Silence scares me.
+Da bambino mangiavo i dolci di nascosto. | Da bambina mangiavo i dolci di nascosto. | Da piccolo mangiavo i dolci di nascosto. | Da piccola mangiavo i dolci di nascosto. = As a child I used to eat sweets in secret.
+La vita in montagna è dura, ma non mi arrendo. = Life in the mountains is hard, but I'm not giving up.
+Si è tolto le scarpe ed è entrato in cucina. | Si è tolto le scarpe ed è entrato in casa. = He took off his shoes and went into the kitchen.
+Mia madre e i miei fratelli vivono in Sicilia. | Mia madre e i miei fratelli abitano in Sicilia. = My mother and my brothers live in Sicily.
+Nessuno sospettava di lei. | Di lei non sospettava nessuno. = Nobody suspected her.
+
+## 19 | Lo stambecco del re | Un grande uomo, un uomo grande
+img: paradiso
+goal: Put adjectives before or after the noun on purpose, and get bel, bell', bei and begli right.
+breve: After the noun → literal, objective: *un uomo grande* (big), *una macchina nuova* (brand new).
+breve: Before the noun → figurative or personal: *un **grand'**uomo* (great), *una **nuova** macchina* (another one).
+breve: Before a noun *bello* works like *il*: *un **bel** posto, un **bell'**animale, **bei** fiori, **begli** occhi*.
+vedi: luogo:granparadiso
+parla: È giusto che un ricco cacciatore passi alla storia come salvatore di una specie?
+
+### Storia
+All'inizio dell'Ottocento in tutte le Alpi restava un solo piccolo gruppo di *stambecchi*, un centinaio in tutto, sulle montagne del Gran Paradiso. = At the beginning of the nineteenth century only one small group of ibex was left in the whole of the Alps, about a hundred in all, on the mountains of Gran Paradiso.
+Quel bell'animale aveva una grande sfortuna: la gente credeva che le sue lunghe *corna|il corno*, ridotte in polvere, *guarissero* quasi ogni malattia. = That beautiful animal had one great misfortune: people believed that its long horns, ground to powder, cured almost every disease.
+C'era perfino chi portava al collo un minuscolo osso a forma di croce, trovato vicino al cuore dello stambecco, contro la morte violenta. = There were even people who wore round their necks a tiny cross-shaped bone, found near the ibex's heart, against violent death.
+
+L'ha salvato, strano ma vero, un grande cacciatore: Vittorio Emanuele II, un uomo grosso, dai baffi enormi, che sulle montagne si sentiva più a suo agio che a corte. = Strange but true, it was saved by a great hunter: Victor Emmanuel II, a big man with an enormous moustache, who felt more at ease in the mountains than at court.
+Nel 1856 ha trasformato quelle valli in una *riserva* reale, e i *bracconieri* più *furbi* li ha assunti come guardie. = In 1856 he turned those valleys into a royal reserve, and he hired the craftiest poachers as guards.
+Suo nipote ha regalato la riserva allo Stato, e nel dicembre del 1922 è nato il primo parco nazionale d'Italia. = His grandson gave the reserve to the State, and in December 1922 the first national park in Italy was born.
+Oggi sulle Alpi vivono più di cinquantamila stambecchi, e *discendono* tutti, dal primo all'ultimo, da quel piccolo gruppo. = Today more than fifty thousand ibex live in the Alps, and they are all descended, every last one of them, from that little group.
+? Perché la gente cacciava gli stambecchi? {Perché credeva che le corna curassero le malattie | Perché distruggevano i campi | Perché il re pagava bene}
+? Chi ha fatto la guardia alla riserva? {Anche ex bracconieri | Solo soldati francesi | I turisti}
+? Da dove vengono gli stambecchi di oggi? {Dal gruppo salvato sul Gran Paradiso | Da uno zoo svizzero | Dai Pirenei}
+
+### Lingua
+#### The place changes the meaning
+After the noun, the adjective gives **information**. Before it, it gives a **judgement** or a figurative meaning.
+
+| Before | After |
+|---|---|
+| *un **grande** uomo* — a great man | *un uomo **grande*** — a big man |
+| *un **vecchio** amico* — an old friend | *un amico **vecchio*** — an elderly friend |
+| *un **povero** ragazzo* — a poor thing | *un ragazzo **povero*** — with no money |
+| *una **nuova** casa* — another house | *una casa **nuova*** — just built |
+| *un **semplice** cameriere* — just a waiter | *una domanda **semplice*** — an easy one |
+| ***diverse** persone* — several people | *persone **diverse*** — different people |
+| ***certe** notizie* — certain news items | *notizie **certe*** — reliable news |
+| *l'**unica** occasione* — the only chance | *un'occasione **unica*** — a unique chance |
+
+> Colours, shapes, nationalities and anything longer or with *molto* go **after**: *una giacca verde, un tavolo rotondo, un vino molto buono*.
+---
+#### Four adjectives that change shape
+In front of a noun, **bello** and **quello** behave like the article:
+
+- *un **bel** posto, un **bello** specchio, un **bell'**uomo, **bei** ricordi, **begli** alberi*
+- *quel, quello, quell', quei, quegli* — same pattern
+
+**Buono** behaves like *un*: *un **buon** libro, un **buono** stipendio, una **buon'**idea* (or *buona idea*).
+**Grande** can shorten to **gran**: *un **gran** caldo, una **gran** fatica*.
+**Santo**: *San Pietro, Sant'Orso, Santo Stefano, Santa Lucia*.
+
+After the noun they are all regular again: *occhi belli, un vino buono*.
+
+### Parole
+lo stambecco = ibex [m]
+il corno = horn [m; plural le corna; facciamo le corna!, touch wood!]
+guarire = to heal, to recover, to cure [v; -isc-: guarisco]
+la riserva = reserve; (sport) substitute [f; essere in riserva, to be low on petrol]
+il bracconiere = poacher [m]
+furbo = crafty, cunning, smart [agg; fare il furbo, to try to be clever]
+discendere da = to be descended from [v]
+
+### Esercizi
+? Siamo amici da quarant'anni: è un ___. {vecchio amico | amico vecchio | amico antico} = We've been friends for forty years: he's an old friend.
+? Che ___ occhi hai! {begli | bei | belli} = What beautiful eyes you have! // Like «gli occhi».
+? Non sono il direttore, sono un ___. {semplice impiegato | impiegato semplice | impiegato povero} = I'm not the manager, I'm just a clerk.
+? Mia zia ha un ___ stipendio. {buono | buon | bello} = My aunt has a good salary. // «Buono» works like «uno»: uno stipendio, un buono stipendio.
+> Al mercato c'erano ___ persone. (diverso = parecchie) → diverse = There were several people at the market.
+> Che ___ alberi! (bello) → begli = What beautiful trees!
+> È un'occasione che non torna: è un'occasione ___. (unico) → unica = It's a chance that won't come again: it's a unique opportunity.
+! È un bel uomo, ma non è molto simpatico. → bel uomo > bell'uomo = He's a handsome man, but not very likeable. // Like «l'uomo».
+~ Era un grande scrittore ma un uomo piccolo. = He was a great writer but a small man.
+@ Povera donna, ha perso il portafoglio! → Che cosa pensa chi parla? {Che le fa pena | Che non ha soldi | Che è anziana} = Poor woman, she's lost her purse! // Before the noun: compassion, not money.
+
+### Costruisci
+Einstein è stato un grande uomo, ma non era un uomo grande. | Einstein è stato un grand'uomo, ma non era un uomo grande. = Einstein was a great man, but he wasn't a big man.
+Ho incontrato una vecchia amica che non vedevo da anni. = I bumped into an old friend I hadn't seen for years.
+Che bei fiori! Chi te li ha regalati? = What lovely flowers! Who gave them to you?
+Non fare il furbo: c'ero prima io. | Non fare il furbo, c'ero prima io! = Don't try to be clever: I was here first.
+Ci ha messo due mesi a guarire. | Ci ha messo due mesi per guarire. = It took him two months to recover.
+È stata una gran fatica, ma ne è valsa la pena. | È stata una grande fatica, ma ne è valsa la pena. = It was a real slog, but it was worth it.
+
+## 20 | Aosta, la Roma delle Alpi | Il dito, le dita: nomi capricciosi
+img: montebianco
+goal: Master the plurals that don't play by the rules: le dita, le mura, i problemi, le foto, gli alberghi.
+breve: Masculine singular, feminine plural: *il dito → le dita, l'uovo → le uova, il paio → le paia*.
+breve: No change: *la città, la foto, la crisi, il cinema, lo sport, il re* → *le città, le foto, le crisi…*
+breve: Greek **-ma** nouns are masculine: *il problema → i problemi, il clima, il sistema*.
+vedi: cultura:c14, cultura:c18
+parla: C'è una festa o una fiera del tuo paese che non vorresti mai perdere? Descrivila.
+
+### Storia
+Nel 25 avanti Cristo i Romani hanno *sconfitto|sconfiggere* i Salassi, il popolo che abitava la valle. = In 25 BC the Romans defeated the Salassi, the people who lived in the valley.
+Secondo lo storico Strabone, ne hanno venduti trentaseimila come *schiavi* al mercato di Ivrea; poi, al posto dell'accampamento, hanno costruito una città con una pianta perfetta e un nome lunghissimo, Augusta Praetoria Salassorum. = According to the historian Strabo, they sold thirty-six thousand of them as slaves at the market in Ivrea; then, where their camp had been, they built a city with a perfect plan and a very long name, Augusta Praetoria Salassorum.
+Le mura sono ancora quasi tutte *in piedi*, insieme all'arco, alla porta e alla facciata del teatro. = The walls are still almost all standing, together with the arch, the gate and the façade of the theatre.
+
+Ogni anno, il 30 e il 31 gennaio, tra quelle mura arrivano centinaia di *artigiani*: è la *fiera* di Sant'Orso, che forse ha più di mille anni. = Every year, on 30 and 31 January, hundreds of craftspeople arrive within those walls: it is the Fair of Sant'Orso, which is perhaps more than a thousand years old.
+Dicono che sia cominciata con un santo che regalava *zoccoli* di legno ai poveri. = They say it began with a saint who gave wooden clogs to the poor.
+La gente si ferma a guardare le mani di chi *scolpisce*: dita grosse, segnate dal freddo, che da un pezzo di legno tirano fuori galli, santi e mucche. = People stop to watch the hands of the carvers: thick fingers, marked by the cold, drawing cockerels, saints and cows out of a piece of wood.
+La notte non dorme nessuno, e gira la coppa dell'amicizia: caffè bollente e grappa, un *sorso* a testa, tutti dalla stessa coppa. = At night nobody sleeps, and the friendship cup goes round: scalding coffee and grappa, a sip each, everyone from the same cup.
+Non bisogna mai posarla sul tavolo prima della fine: porta male. = You must never put it down on the table before it's finished: it brings bad luck.
+? Che cosa è successo ai Salassi? {Molti sono stati venduti come schiavi | Hanno vinto la guerra | Sono emigrati in Francia}
+? Come sarebbe nata la fiera? {Con un santo che regalava zoccoli | Con un mercato di schiavi | Con una gara di sci}
+? Che cosa non si deve fare con la coppa dell'amicizia? {Posarla prima di averla finita | Berla insieme agli altri | Riempirla di caffè caldo}
+
+### Lingua
+#### Nouns that change sex
+A small family, inherited from Latin, is **masculine in the singular and feminine in the plural**:
+
+| Singular | Plural |
+|---|---|
+| *il dito, il braccio, il labbro* | *le dita, le braccia, le labbra* |
+| *il ginocchio, l'osso* | *le ginocchia, le ossa* |
+| *l'uovo, il paio, il lenzuolo* | *le uova, le paia, le lenzuola* |
+| *un centinaio, un migliaio* | *centinaia, migliaia* |
+
+> Some have two plurals. ***I muri*** of a house, ***le mura*** of a city. ***Le braccia*** of a person, ***i bracci*** of a river or a lamp.
+---
+#### Nouns that don't move
+Accented (*la città, le città*), one syllable (*il re, i re*), ending in a consonant (*lo sport, gli sport*), in **-i** (*la crisi, le crisi; l'ipotesi*), and all the shortened ones: *la foto(grafia), la moto, l'auto, il cinema, la bici, la radio*.
+
+#### Nouns in disguise
+- **-ma** from Greek is masculine: ***il** problema, **i** problemi; il tema, il clima, il panorama, il programma*
+- **-ista**, **-ta**: *il/la giornalista → i giornalist**i**, le giornalist**e**; il poeta → i poeti*
+- *la mano → **le mani***; *l'uomo → **gli uomini***
+
+#### A little spelling
+- **-co, -go**: *tedes**chi**, alber**ghi*** but *ami**ci**, medi**ci**, gre**ci**, psicolo**gi***
+- **-cia, -gia**: vowel before → *cami**cie**, vali**gie***; consonant before → *aran**ce**, spiag**ge***
+
+### Parole
+sconfiggere = to defeat [v; past participle sconfitto; la sconfitta, defeat]
+lo schiavo = slave [m]
+in piedi = standing; still upright [espr]
+l'artigiano = craftsman, artisan [m]
+la fiera = fair, trade fair [f]
+lo zoccolo = clog; hoof [m]
+scolpire = to carve, to sculpt [v; -isc-: scolpisco]
+il sorso = sip, mouthful [m; tutto d'un sorso, in one gulp]
+
+### Esercizi
+? Attento, mi hai pestato ___ del piede! {le dita | i diti | le dite} = Careful, you trod on my toes!
+? Lucca è famosa per le sue ___. {mura | muri | mure} = Lucca is famous for its walls. // Of a city → le mura.
+? Ho comprato due ___ di scarpe. {paia | pai | paie} = I bought two pairs of shoes.
+? È un ___ che non so risolvere. {problema difficile | problema difficila | difficile problemo} = It's a difficult problem that I can't solve. // -ma: masculine.
+> Metti al plurale: l'uovo fresco → le uova fresche = fresh eggs
+> Metti al plurale: la crisi economica → le crisi economiche = economic crises
+> Metti al plurale: l'albergo tedesco → gli alberghi tedeschi = German hotels
+! Ho visto le foto e i video: sono bellissime le fote! → fote > foto = I've seen the photos and the videos: the photos are beautiful!
+~ Ha aperto le braccia senza dire niente. = He opened his arms without saying anything.
+@ Ha bevuto la medicina tutta d'un sorso. → Come l'ha bevuta? {In una volta sola | Un po' alla volta | Non l'ha bevuta} = She drank the medicine in one gulp.
+& un paio = di occhiali | un centinaio = di persone | una decina = di giorni | una dozzina = di uova
+
+### Costruisci
+Mi fanno male le ginocchia. = My knees hurt.
+C'erano migliaia di persone in piedi sotto la pioggia. = There were thousands of people standing in the rain.
+Ho rotto due uova e ho sporcato le lenzuola. = I broke two eggs and dirtied the sheets.
+I miei colleghi hanno gli stessi problemi. | I miei colleghi hanno gli stessi problemi che ho io. = My colleagues have the same problems.
+Dammi un sorso d'acqua, per favore. | Mi dai un sorso d'acqua, per favore? = Give me a sip of water, please.
+Le mura della città hanno duemila anni. = The city walls are two thousand years old.
+
+## 21 | Ripasso della settimana 3
+img: montebianco
+
+### Romanzo | 3 | Il silenzio delle guide | Courmayeur
+La seconda cartolina veniva da Courmayeur: una montagna bianca, enorme, e dietro una frase sola: «Il silenzio, quassù, ha un suono: imparalo.» = The second postcard came from Courmayeur: a white, enormous mountain, and on the back a single sentence: "Silence, up here, has a sound: learn it."
+Ho preso l'autobus delle sette, e più salivamo, più la strada diventava stretta e i passeggeri silenziosi. = I took the seven o'clock bus, and the higher we climbed, the narrower the road became and the quieter the passengers.
+Avevo solo una cartolina e una domanda, ed era la domanda più difficile del mondo: chi si ricorda di un uomo passato di qui più di sessant'anni fa? = All I had was a postcard and a question, and it was the hardest question in the world: who remembers a man who came through here more than sixty years ago?
+
+Al museo delle guide una ragazza con le trecce spolverava vecchi scarponi. = At the guides' museum a girl with plaits was dusting old climbing boots.
+Le ho raccontato tutto, e lei non mi ha interrotta: qui la gente ascolta meglio di quanto parli. = I told her everything, and she didn't interrupt me: people here listen better than they talk.
+«Un registratore pesante come una valigia?» ha detto alla fine. «Allora è lui, l'uomo che ha dormito in rifugio per registrare la neve.» = "A tape recorder as heavy as a suitcase?" she said at last. "Then it's him, the man who slept in a mountain hut to record the snow."
+Si chiamava Martine Perron, e la guida che l'aveva portato lassù era suo nonno, Renato. = Her name was Martine Perron, and the guide who had taken him up there was her grandfather, Renato.
+«Il nonno diceva che era il peggior alpinista e il miglior ascoltatore che avesse mai conosciuto.» = "My grandfather used to say that he was the worst climber and the best listener he had ever known."
+
+Da un cassetto, sotto le mappe, ha tirato fuori una bobina: numero 2. = From a drawer, under the maps, she took out a reel: number 2.
+Era avvolta in un foglio con una scrittura sottile: «Caro Renato, a Torino i nastri si possono perdere. Perciò ne lascio una copia a una persona in ogni regione: siete in diciannove. Conservala tu, che sei più prudente di me.» = It was wrapped in a sheet of paper in a fine hand: "Dear Renato, in Turin tapes can get lost. So I'm leaving a copy with one person in each region: there are nineteen of you. You keep it: you're more careful than I am."
+Diciannove testimoni. = Nineteen witnesses.
+Diciannove cartoline. = Nineteen postcards.
+«Vieni» ha detto Martine, e siamo uscite sulla terrazza. = "Come," said Martine, and we went out onto the terrace.
+Non passava nessuno; non c'era vento. = There was nobody about; there was no wind.
+All'inizio non sentivo niente, poi, man mano che mi abituavo, ho sentito l'acqua sotto il ghiaccio, un corvo lontano, il mio cuore. = At first I couldn't hear a thing; then, as I got used to it, I heard the water under the ice, a distant crow, my own heart.
+Per la prima volta nella mia vita ho spento il telefono senza guardarlo. = For the first time in my life I switched off my phone without looking at it.
+Il messaggio della nonna, lì dentro, poteva aspettare. = My grandmother's message, in there, could wait.
+? Perché Tommaso ha dormito in rifugio? {Per registrare la neve | Perché si era perso | Per scalare il Monte Bianco}
+? Come descriveva Tommaso il nonno di Martine? {Un pessimo alpinista ma un ottimo ascoltatore | Un uomo silenzioso e triste | La migliore guida della valle}
+? Perché Tommaso lasciava una copia dei nastri? {Aveva paura che andassero persi | Voleva venderli | Glielo aveva chiesto Nora}
+? Quante persone hanno ricevuto una copia? {Diciannove | Due | Venti}
+
+### Costruisci
+Più salivamo, più faceva freddo. = The higher we climbed, the colder it got.
+È stato più facile di quanto pensassi. | È stato più facile di quello che pensavo. = It was easier than I thought.
+Era il peggior alpinista e il miglior ascoltatore della valle. = He was the worst climber and the best listener in the valley.
+Lassù si sentiva solo un vecchio corvo. | Lassù si sentiva solo un corvo vecchio. = Up there all you could hear was an old crow.
+Le mani mi facevano male e avevo le dita congelate. = My hands hurt and my fingers were frozen.
+Mia nonna parlava sempre meno di Torino. = My grandmother talked about Turin less and less.
+
+### Tocca a te | Due luoghi a confronto
+it: Un'amica deve scegliere dove trasferirsi e ti chiede consiglio. Confronta due luoghi che conosci bene (due città, due paesi, il mare e la montagna…): che cosa hanno di diverso, dove si vive meglio e perché.
+en: A friend has to decide where to move and asks for your advice. Compare two places you know well (two cities, two countries, the sea and the mountains…): what is different about them, where life is better and why.
+- At least five comparisons, with both «di» and «che»
+- One «di quanto…» or «di quello che…» and one «sempre più / sempre meno»
+- Migliore and meglio (or peggiore and peggio), used correctly
+- An adjective that means something different before and after the noun
+modello: Cara Giulia, se devi scegliere fra Aosta e Milano, ti dico subito che dipende da te. Milano è molto più grande e più ricca di Aosta, e per il lavoro è di gran lunga la città migliore d'Italia. Però è anche sempre più cara: io spendevo più di affitto che di tutto il resto. Ad Aosta guadagno meno, ma dormo meglio, respiro meglio e in dieci minuti sono in mezzo ai boschi. All'inizio mi annoiavo più di quanto immaginassi; poi ho ritrovato un vecchio amico e adesso esco più qui che a Milano. L'inverno è lungo, è vero, e il cinema è uno solo. Ma se cerchi più tranquillità che avventura, non hai scelta: vieni a trovarmi prima di decidere!

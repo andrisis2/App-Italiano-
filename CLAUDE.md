@@ -19,12 +19,19 @@ illustrazioni **realistiche ad acquarello leggero** di monumenti, paesaggi e pia
 «Immagini»). L'utente **non** vuole né la striscia tricolore né l'orlo ad archi («grechina»)
 sotto la testata o sulla scheda del ripasso: non rimetterli.
 
+Dal 22/12/2026 il percorso principale dell'app è **«Un anno in Italia», il corso in 365 giorni**
+(sorgenti in `corso/`, vedi sotto): i contenuti nuovi vanno lì. A che punto è la scrittura delle
+settimane: **`corso/STATO.md`**.
+
 ## File
 
 | File | Ruolo |
 |------|-------|
-| `index.html` | **L'intera app**: CSS, sprite SVG (icone + illustrazioni) e tutto il JS. Carica i dati da `knowledge.json`. |
-| `knowledge.json` | Unica sorgente dei contenuti (vedi sotto). |
+| `index.html` | **L'intera app**: CSS, sprite SVG (icone + illustrazioni) e tutto il JS. Carica i dati da `knowledge.json` e `corso.json`. |
+| `knowledge.json` | Contenuti di riferimento: dizionario, verbi, grammatica, palestra, atlante, letture, dialoghi (vedi sotto). |
+| `corso/` | **I sorgenti del corso in 365 giorni**: `PROGRAMMA.md` (piano dei giorni e del romanzo), `FORMATO.md` (come si scrive un giorno), `STATO.md`, `moduli.txt`, `s01.txt` … `s52.txt` (una settimana per file), `regioni.txt`, `parole_ok.txt`. |
+| `corso.json` | **Generato** da `tools/build_corso.py`: non modificarlo a mano. |
+| `tools/build_corso.py` | Costruisce `corso.json` dai sorgenti e controlla tutto (vedi «Il corso»). |
 | `sw.js` | Service Worker **network-first**. Se cambia l'elenco `ASSETS`, incrementare `CACHE` (`italiano-b2-vN`). |
 | `manifest.json` | Manifest PWA (tema crema `#f6f2ec`). |
 | `icon.png` / `apple-touch-icon.png` / `icon.svg` | Icona: lo stivale color crema su fondo terracotta. |
@@ -39,7 +46,7 @@ Il JS è diviso in sezioni, nell'ordine in cui compaiono nel file:
 | Sezione | Contenuto principale |
 |---------|----------------------|
 | core | `$`, `esc`, `ic()` (icone), `speak`/`pickVoice` (TTS), SRS (`italiano_srs_v1`), impostazioni, XP (`xpTotale`), attività giornaliera, errori |
-| lingua | articoli (`articolo`, `articoloInd`), genere/plurale (`genereDi`, `pluraleDi`), motore di coniugazione (`conjForm`, `coniugaRegolare` per i verbi regolari -are/-ire), indice di tutte le forme (`indiceForme`), `analizzaParola` (forme, clitici, superlativi -issimo, avverbi -mente, numeri in lettere, nomi propri), `tokenizza`, `PAROLE_FUNZIONE` |
+| lingua | articoli (`articolo`, `articoloInd`), genere/plurale (`genereDi`, `pluraleDi`), motore di coniugazione (`conjForm`, `coniugaRegolare` per i verbi regolari -are/-ire), indice di tutte le forme (`indiceForme`), `analizzaParola(tok, ctx)` (forme, clitici, forme tronche, superlativi -issimo, avverbi -mente, numeri in lettere e romani, ordinali, sigle, nomi propri), `paroleVicine(testo)` + `pesoAnalisi` (gli omografi si scelgono dalle parole vicine: vedi «Analisi delle parole»), `tokenizza`, `PAROLE_FUNZIONE` |
 | ui | `renderHome()` (tab Practice/Theory, scheda «Install the app»), `installaApp()` / `guidaInstallazione()` (installazione: prompt nativo su Android/desktop, guida passo-passo Condividi → «Aggiungi a Home» su iPhone, dove non esiste un prompt), `start(mode)` (router), `header`, `navigateTo` (back), `illIMG(id, piccola)` (le illustrazioni), `aggiornaCielo()` (panorama in testa secondo l'ora e il tema) |
 | spiega | `spiega(it, en)`: il bottom-sheet «Explain» con l'analisi parola per parola e i perché del modo verbale |
 | vocab | `runVocabolario()` (dizionario + ricerca online), `runVerbi()`, `runVerboDetail()` |
@@ -50,19 +57,50 @@ Il JS è diviso in sezioni, nell'ordine in cui compaiono nel file:
 | atlante | `runAtlante(cat)` (monumenti, paesaggi, cibo, con ricerca per nome/città/regione), `runLuogo`, `runAtlasQuiz` |
 | palestra | `runPalestra`, `runGymTopic`, `runGymQuiz`, `runArticoli`, giochi (`runGiochi`, memory, `runLampo`) |
 | percorso | «Grand Tour d'Italia»: 12 tappe da Torino a Palermo (`runPercorso`, `runTappa`, `avviaPasso`, `passoCompletato`) |
+| corso | «Un anno in Italia»: stato e scelta degli esercizi, attività, sessioni, pagina del giorno (`runGiorno`), panoramica (`runCorso`), passi (`runStoria`, `runLezioneCorso`, `runParoleNuove`, `runEserciziCorso`, `runCostruisciGiorno`, `runRipassoCorso`, `runParlane`, `runRiepilogo`, `runTestCorso`, `runToccaATe`), `runCostruisci` (frasi da costruire, anche fuori dal giorno), `runRomanzo`, `runRegioni`/`runRegione` (mappa e passaporto), `runScritti` |
 | progressi | `runProgressi` (statistiche, traguardi), `runImpostazioni` (tema, voce, backup, aggiornamento), `runCrediti` (crediti delle immagini) |
 | andrea | tutor AI «Andrea» (Gemini, chiave in `sofia_gemini_key`): `runAndrea`, `AndreaSession` |
 | boot | carica `knowledge.json`, `montaVoci`, registra il SW |
 
 Modalità di `start(mode)`: `daily, esercizi, flash, write, conj, frasi, palestra, ascolto, giochi,
 stats, andrea, vocab, verbi, dialoghi, frasario, cultura, atlante, ref, idiomi, pop, anatomia,
-percorso, settings, proverbi, memory, lampo, articoli, phrase, compose, letture`.
+percorso, settings, proverbi, memory, lampo, articoli, phrase, compose, letture`, e quelle del corso:
+`corso, traduci, romanzo, regioni, scritti`.
 
 ### Chiavi localStorage (da non rinominare: contengono i progressi dell'utente)
 `italiano_srs_v1`, `italiano_user_items`, `italiano_esercizi_v1`, `italiano_settings_v1`,
 `italiano_extra_v1`, `italiano_activity_v1`, `italiano_errori_v1`, `italiano_memory_best_v1`, `italiano_install_nascosto` (scheda «Install» chiusa: torna dopo 30 giorni),
+`italiano_corso_v1` (giorno corrente, passi fatti, risultati dei test), `italiano_corso_sess_v1` (sessioni lasciate a metà), `italiano_scritti_v1` (i testi di «Tocca a te»), `italiano_traduci_v1` (impostazioni di Costruisci),
 `sofia_*` (tutor: il nome storico è rimasto), `flashDir`, `scritturaModo`. Il backup
 esporta tutto ciò che inizia con `italiano_` / `sofia_` tranne la chiave API.
+
+## Il corso: «Un anno in Italia», 365 giorni
+
+Per chi ha **già un B2** e vuole arrivare al C1 e oltre: un viaggio da Torino a Torino attraverso le
+venti regioni, 13 moduli × 4 settimane. Sei giorni di lezione (storia vera → lingua → parole →
+esercizi → **Costruisci**, frasi dall'inglese all'italiano → ripasso → Parlane) e il settimo di
+ripasso (un episodio del romanzo «Diciannove cartoline», riepilogo, quiz, «Tocca a te»); ogni 28
+giorni il test del modulo, il giorno 365 l'esame e il diploma. Nessun giorno è bloccato.
+
+**Come si modifica**
+1. Si cambia il sorgente della settimana (`corso/sNN.txt`) seguendo `corso/FORMATO.md`.
+2. `python3 tools/build_corso.py --solo NN` (controlli: sezioni mancanti, parole introdotte due
+   volte, parole del giorno assenti dalla storia, opzioni ripetute, rimandi e immagini inesistenti,
+   accenti, ortografia con hunspell: `apt install hunspell hunspell-it hunspell-en-gb`).
+3. Zero avvisi, poi commit **sia** dei sorgenti **sia** di `corso.json`.
+
+- Una parola si introduce **una sola volta** in tutto l'anno; gli id degli esercizi nascono dal testo
+  italiano (cambiare una frase ne azzera il ripasso).
+- **I fatti devono essere veri**: date, nomi e numeri si controllano; le leggende si dicono leggende.
+- Le spiegazioni sono in inglese fino alla settimana 24, in italiano dalla 25.
+- Un giorno che manca non rompe niente: l'app dice che è ancora da scrivere.
+- `integraCorso()` unisce le parole del corso a `DB.voci` e calcola indici e regioni.
+- Le **venti schede delle regioni** (storia, date, gente, tavola, parole) stanno in `corso/regioni.txt`
+  e finiscono in `corso.json` → `regioni`; `python3 tools/build_corso.py --solo regioni` le controlla.
+  In app: `runRegioni`, `runRegione(id)`, `runQuizRegioni` (di che regione è?), `runQuizRegione(id)`.
+- Un giorno può avere la foto di un altro luogo (l'elenco è in `corso/STATO.md`): per questo ogni
+  immagine in testa al giorno porta la targhetta con il nome di quello che si vede (`targaLuogo`),
+  e un tocco apre la sua scheda nell'Atlante.
 
 ## Struttura di `knowledge.json`
 
@@ -70,7 +108,8 @@ esporta tutto ciò che inizia con `italiano_` / `sofia_` tranne la chiave API.
 {
   "meta":        { project, level, version, updated },
   "dizionario":  [{ id, it, en, pos, tag[], g ('m'|'f'|'mf'), pl?, gpl?, livello? ('C1') }],  // parole da studiare (flashcard)
-  "lessico":     [{ id 'x…', it, en, pos, g?, pl? }],   // parole di base e specialistiche: solo per l'analisi, NON nelle flashcard
+  "lessico":     [{ id 'x…', it, en, pos, g?, pl?, np? }],   // parole di base e specialistiche: solo per l'analisi, NON nelle flashcard
+                 // np: true = nome che esiste solo al plurale (gli occhiali, le nozze): `pl` ripete la stessa parola
   "verbi":       [{ inf, en, gruppo, coniugazioni{ 'indic.pres': [6 forme], … }, pp, aux, ger?, rifl? }],
   "frasi":       [{ id, it, en, tag, difficolta (1|2|3) }],
   "riferimento": [ sezioni di grammatica ],
@@ -87,7 +126,20 @@ esporta tutto ciò che inizia con `italiano_` / `sofia_` tranne la chiave API.
 - In app `DB.voci` è costruito da `montaVoci()`: `dizionario` + le parole salvate dall'utente.
 - I verbi regolari del dizionario e del lessico che non sono in `verbi` vengono coniugati
   automaticamente (`verbiAuto()`); i verbi in -ere e gli irregolari vanno messi in `verbi`.
+- Il file si modifica aggiungendo o cambiando le singole righe: non riscriverlo tutto con uno script
+  (cambierebbero la formattazione e il diff di tutto il file).
 - `luoghi[].ill` e `percorso[].ill` sono id di immagini in `img/luoghi/` (`<ill>.webp` e `<ill>-s.webp`).
+
+### Analisi delle parole (tocca-e-traduci ed «Explain»)
+Ogni parola di ogni testo si tocca e si traduce. Se una parola delle storie resta senza traduzione,
+va aggiunta in `lessico` (o in `verbi`), non risolta con un caso speciale nel codice.
+- `paroleVicine(testo)` dà a ogni parola quella prima e quella dopo (`prev` è `undefined` all'inizio
+  di frase; `next` è `''` alla fine). `analizzaParola(tok, {prev, next, glossario})` raccoglie tutte
+  le analisi possibili e `pesoAnalisi` le ordina, punteggio basso per primo: accordo con l'articolo
+  (`ACCORDO`), nome dopo le preposizioni, infinito dopo «per / a / di», participio dopo l'ausiliare…
+- Il fumetto mostra il senso scelto e sotto «elsewhere also: …» con gli altri possibili.
+- Una regola nuova sposta migliaia di parole: prima di tenerla, confrontare l'analisi di tutte le
+  storie prima e dopo, e leggere le differenze.
 
 ## Immagini
 Le illustrazioni sono **foto libere di Wikimedia Commons con un tocco d'acquarello appena

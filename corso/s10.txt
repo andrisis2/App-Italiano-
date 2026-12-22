@@ -1,0 +1,553 @@
+# Settimana 10 | Venezia, splendore e tramonto | The world of «if» | Veneto
+
+## 64 | La maschera della libertà | Se piove, resto: ipotesi reali
+img: gondola
+goal: Make real conditions that sound natural: rules, plans, warnings, threats.
+breve: **Se + indicative**: *Se piove, resto. Se verrai, ti divertirai. Se lo vedi, salutalo.*
+breve: Never the conditional after *se*: ✗ *se vorrei*.
+breve: *Se per caso, se proprio, se no* (= or else) · *anche se* · *a volte «se» = whenever*.
+vedi: gym:g03, ref:r002, luogo:gondola, cultura:c13
+parla: Se potessi girare per la tua città con una maschera per un giorno intero, che cosa faresti?
+
+### Storia
+Istruzioni per il Carnevale, Venezia, anno 1750. = Instructions for Carnival, Venice, 1750.
+Se vuoi essere libero, mettiti la «bauta»: maschera bianca, mantello nero, cappello a tre punte. = If you want to be free, put on the "bauta": white mask, black cloak, three-cornered hat.
+Il *mento* sporge in fuori, così puoi mangiare, bere e parlare, e la voce cambia: se incontri tua moglie, non ti riconosce. = The chin juts out, so you can eat, drink and talk, and your voice changes: if you meet your wife, she won't recognise you.
+Se qualcuno ti saluta, rispondi solo: «Buongiorno, signora maschera». = If someone greets you, just reply: "Good day, Madam Mask."
+Sotto quel bianco può esserci un duca o il suo cuoco, un ladro o una *suora*. = Under that white there may be a duke or his cook, a thief or a nun.
+Se lo chiedi, sei un *maleducato*. = If you ask, you're ill-mannered.
+
+Le donne, se preferiscono, portano la «moretta», ovale, di *velluto* nero. = Women, if they prefer, wear the "moretta", oval, made of black velvet.
+Attenzione: non ha lacci, si tiene con un *bottone* fra i denti. = Careful: it has no laces, you hold it in place with a button between your teeth.
+Se una dama vuole parlarti, deve togliersela; se non se la toglie, hai già la risposta. = If a lady wants to speak to you, she has to take it off; if she doesn't take it off, you already have your answer.
+
+La festa dura mesi, e *a Carnevale ogni scherzo vale*. = The party lasts for months, and at Carnival anything goes.
+Un avvertimento, però: se *ti travesti|travestirsi* tutti i giorni, prima o poi non saprai più chi sei quando ti spogli. = One warning, though: if you dress up every day, sooner or later you won't know who you are when you undress.
+Nel 1797 arriverà Napoleone, e vieterà tutto. = In 1797 Napoleon will arrive and ban everything.
+Ci vorranno quasi due secoli prima che qualcuno, nel 1979, riapra i bauli. = It'll be almost two centuries before someone, in 1979, opens the trunks again.
+? A che cosa serve la forma della bauta? {A mangiare e parlare senza toglierla | A sembrare più vecchi | A proteggersi dal freddo}
+? Che cosa vuol dire se una dama tiene la moretta? {Non vuole parlarti | Ha freddo | Ti ha riconosciuto}
+? Quando è tornato il Carnevale? {Nel 1979 | Nel 1797 | Nel 1750}
+
+### Lingua
+#### Real conditions
+If the condition is possible, or true, or a rule, everything stays in the **indicative**:
+
+| Se… | …then |
+|---|---|
+| *Se **piove**,* | ***resto** a casa.* (present) |
+| *Se **pioverà**,* | ***resterò** a casa.* (future) |
+| *Se **piove**,* | ***prendi** l'ombrello!* (imperative) |
+| *Se **hai finito**,* | ***puoi** andare.* (past → present) |
+
+Two futures are fine in Italian (*Se **verrai**, ti **divertirai***), while English says *If you **come***.
+---
+#### The golden rule
+**Never a conditional right after *se***: ✗ *se verrei, se avrei, se potrei*. Every Italian teacher has suffered for this. Children learn it with a rhyme: ***il «se» non vuole il condizionale***.
+
+> One exception that isn't one: the indirect question. *Non so se **verrebbe*** — I don't know **whether** she would come. That *se* means *whether*, not *if*.
+
+#### Small words, big differences
+- ***Se per caso** lo vedi…* — if you happen to see him
+- ***Se proprio** insisti…* — if you really insist
+- *Sbrigati, **se no** perdiamo il treno.* — hurry up, or else
+- ***Se mai**, ne parliamo domani.* — if anything, if need be
+
+### Parole
+il mento = chin [m]
+la suora = nun [f]
+maleducato = rude, ill-mannered [agg]
+il velluto = velvet [m]
+il bottone = button (on clothes) [m; the button of a machine is il pulsante, il tasto]
+a Carnevale ogni scherzo vale = at Carnival anything goes (literally: every joke is allowed) [espr]
+travestirsi = to dress up (as), to disguise oneself [v; travestirsi da pirata]
+
+### Esercizi
+? Se ___ tempo, passo a salutarti. {ho | avrei | avendo} = If I have time, I'll drop by to say hello.
+? Se non ___ subito, perdiamo l'aereo. {usciamo | usciremmo | uscissimo} = If we don't leave right away, we'll miss the plane.
+? Se ___ Giulia, dille di chiamarmi. {vedi | vedresti | vedendo} = If you see Giulia, tell her to call me.
+? Non so se Paolo ___ di venire. {avrebbe voglia | avendo voglia | avere voglia} = I don't know whether Paolo would feel like coming. // Whether → the conditional is possible.
+> Se ___ (volere, tu), possiamo andarci insieme. → vuoi = If you like, we can go together.
+> Se ___ (finire, voi) i compiti, potete uscire. → avete finito = If you've finished your homework, you can go out.
+> Completa: Copriti bene, se ___ ti ammali. (altrimenti) → no = Wrap up well, or else you'll get ill.
+! Se avrei più soldi, viaggerei sempre. → avrei > avessi = If I had more money, I'd travel all the time.
+~ Se per caso passi dal mercato, prendi del pane. = If you happen to go by the market, get some bread.
+@ A Carnevale ogni scherzo vale. → Quando lo dici? {Quando fai uno scherzo a qualcuno | Quando qualcuno si offende per sempre | Quando finisce la festa} = At Carnival anything goes.
+& il mento = sotto la bocca | la fronte = sopra gli occhi | la nuca = dietro la testa | la guancia = fra il naso e l'orecchio
+
+### Costruisci
+Se domani c'è il sole, andiamo al mare. | Se domani c'è il sole andiamo al mare. = If it's sunny tomorrow, we'll go to the seaside.
+Se non ti sbrighi, ti lascio qui. = If you don't hurry up, I'll leave you here.
+Se proprio insisti, prendo un altro bicchiere. = If you really insist, I'll have another glass.
+Se hai già mangiato, bevi almeno un caffè con noi. | Se hai già mangiato, prendi almeno un caffè con noi. = If you've already eaten, at least have a coffee with us.
+Non so se avrebbe il coraggio di dirglielo. = I don't know whether she would have the courage to tell him.
+I bambini si sono travestiti da pirati. = The children dressed up as pirates.
+
+## 65 | Il primo ghetto | Se avessi, farei: ipotesi possibili
+img: rialto
+goal: Imagine a different present: se potessi, andrei; se fossi in te, non lo farei.
+breve: **Se + imperfect subjunctive → present conditional**: *Se **potessi**, **partirei***.
+breve: It talks about **now** or the future, not the past.
+breve: You can swap the halves: ***Partirei**, se **potessi***.
+vedi: gym:g03, ref:r002, dialogo:d09
+parla: Se una sera ti dicessero che da domani non puoi più uscire dal tuo quartiere, che cosa ti mancherebbe di più?
+
+### Storia
+Se uno sconosciuto arrivasse a mezzanotte alla nostra porta, troverebbe il *cancello* chiuso e due *guardiani*, che paghiamo noi. = If a stranger came to our gate at midnight, he would find it locked and two watchmen, whom we have to pay.
+Paghiamo chi ci *rinchiude*: a Venezia hanno il senso degli affari. = We pay the people who lock us in: in Venice they have a head for business.
+
+Mi chiamo Leone, sono medico, e questo è l'anno 1516. = My name is Leone, I'm a doctor, and this is the year 1516.
+Gli ebrei abitavano dove potevano; adesso ci hanno messi tutti su un'isoletta, dove una volta c'era la *fonderia*. = Jews used to live wherever they could; now they've put us all on a little island, where the foundry used to be.
+In veneziano fonderia si dice «geto», ma i nostri tedeschi non sanno pronunciarlo, e dicono «ghetto». = In Venetian a foundry is a "geto", but our German brethren can't pronounce it, and they say "ghetto".
+Chissà se qualcuno ricorderà questa parola. = Who knows whether anyone will remember this word.
+
+Lo spazio è poco, e continuiamo a costruire *verso l'alto*: sette piani, con i soffitti così bassi che, se fossi più alto, dovrei camminare *piegato*. = There's little space, and we keep building upwards: seven storeys, with ceilings so low that if I were taller I would have to walk bent double.
+Di giorno i signori vengono da noi a chiedere prestiti e pareri. = By day the gentry come to us to ask for loans and advice.
+Di notte solo io posso uscire, con il mio *berretto* giallo, perché le malattie non guardano l'orologio. = At night only I may go out, with my yellow cap, because illnesses don't look at the clock.
+Mio figlio mi chiede: «Papà, se fossimo cristiani, saremmo più felici?» = My son asks me: "Papa, if we were Christians, would we be happier?"
+«Dormiremmo con la porta aperta» gli rispondo «ma chi ci racconterebbe le storie della nonna?» = "We'd sleep with the door open," I answer him, "but who would tell us Grandma's stories?"
+
+Il cancello lo bruciarono i francesi, nel 1797. = It was the French who burned the gate, in 1797.
+La parola è rimasta. = The word has remained.
+? Che cosa c'era prima sull'isoletta? {Una fonderia | Un ospedale | Un convento}
+? Perché le case sono così alte? {Perché lo spazio era poco | Per vedere il mare | Per difendersi dall'acqua}
+? Perché Leone può uscire di notte? {È un medico | È un guardiano | Ha pagato}
+
+### Lingua
+#### The world as it might be
+The condition isn't true now, but you imagine it:
+
+| Se + congiuntivo imperfetto | condizionale presente |
+|---|---|
+| *Se **avessi** tempo,* | ***verrei** con te.* |
+| *Se **fossimo** più giovani,* | ***cambieremmo** lavoro.* |
+| *Se ti **offrissero** un posto a Venezia,* | *lo **prenderesti**?* |
+
+English does the same: *If I **had** time, I **would** come*. It uses a past form for something unreal, and so does Italian.
+---
+#### Real or possible?
+The choice shows how likely you think it is:
+
+- *Se **vinco**, ti **porto** a cena.* — it might happen (I bought a ticket)
+- *Se **vincessi**, ti **porterei** a cena.* — I'm dreaming
+
+#### Three everyday patterns
+- ***Se fossi in te**, gli parlerei.* — If I were you…
+- ***Se non ti dispiacesse**, aprirei la finestra.* — very polite
+- ***Se solo volessi**…* — if you only wanted to…
+
+> Subjunctive after *se*, conditional in the other half. Never two conditionals, never two subjunctives.
+
+### Parole
+il cancello = gate [m; also il cancelletto, the hash sign #]
+il guardiano = watchman, guard, keeper [m]
+rinchiudere = to lock up, to shut in [v; past participle rinchiuso]
+la fonderia = foundry [f; fondere, to melt, to cast]
+verso l'alto = upwards [avv; verso il basso, downwards]
+piegato = bent, folded [agg; piegare]
+il berretto = cap [m]
+
+### Esercizi
+? Se ___ in te, non ci andrei. {fossi | sarei | ero} = If I were you, I wouldn't go.
+? Se abitassi al mare, ___ tutti i giorni. {nuoterei | nuotassi | nuoto} = If I lived by the sea, I would swim every day.
+? Che cosa ___ se vincessi un milione? {faresti | facessi | fai} = What would you do if you won a million?
+? Se gli affitti ___ meno cari, resteremmo in centro. {fossero | sarebbero | sono} = If rents were lower, we would stay in the centre.
+> Se ___ (sapere, io) la risposta, te la direi. → sapessi = If I knew the answer, I'd tell you.
+> Se dormissi di più, ___ (essere, tu) meno nervoso. → saresti = If you slept more, you'd be less on edge.
+> Trasforma in un sogno: Se ho tempo, vengo. → Se avessi tempo, verrei = If I had time, I would come.
+! Se potrei scegliere, vivrei a Venezia. → potrei > potessi = If I could choose, I would live in Venice.
+~ Se parlassi meno e ascoltassi di più, capiresti. = If you talked less and listened more, you'd understand.
+@ Se fossi in te, cambierei medico. → Che cosa sta facendo chi parla? {Dà un consiglio | Racconta un sogno | Chiede un favore} = If I were you, I'd change doctor.
+& se avessi fame = mangerei | se avessi sonno = dormirei | se avessi freddo = mi coprirei | se avessi fretta = correrei
+
+### Costruisci
+Se avessi più coraggio, glielo direi. = If I had more courage, I'd tell him.
+Che cosa faresti se fossi al mio posto? | Cosa faresti se fossi al mio posto? | Che faresti se fossi al mio posto? = What would you do if you were in my place?
+Se vivessimo più vicini, ci vedremmo spesso. | Se abitassimo più vicini, ci vedremmo spesso. = If we lived closer, we'd see each other often.
+Verrei volentieri, se non dovessi lavorare. = I'd gladly come, if I didn't have to work.
+Se non esistessero i confini, dove andresti? = If borders didn't exist, where would you go?
+Il soffitto è così basso che devo camminare piegato. | Il soffitto è così basso che devo camminare piegata. = The ceiling is so low that I have to walk bent double.
+
+## 66 | Casanova evade dai Piombi | Se avessi saputo, sarei venuto
+img: palazzoducale
+goal: Rewrite the past: if I had known, I would have come.
+breve: **Se + pluperfect subjunctive → past conditional**: *Se l'**avessi saputo**, **sarei venuto***.
+breve: Each verb keeps its own auxiliary: *se **fossi** partita, **avrei** visto…*
+breve: It's the form of regrets, reproaches and relief: *Se non fosse stato per te…*
+vedi: gym:g03, ref:r002, luogo:palazzoducale
+parla: Se non avessi preso una certa decisione, oggi dove saresti? Raccontala.
+
+### Storia
+Se Giacomo Casanova avesse saputo quanti anni gli avevano dato, forse avrebbe aspettato. = If Giacomo Casanova had known how many years he had been given, perhaps he would have waited.
+Ma nel luglio del 1755 lo arrestarono all'alba e lo chiusero ai Piombi senza dirgli niente. = But in July 1755 they arrested him at dawn and locked him up in the "Leads" without telling him anything.
+I Piombi sono le *celle* sotto il *tetto* di Palazzo Ducale: forno d'estate, ghiaccio d'inverno, e pulci tutto l'anno. = The Leads are the cells under the roof of the Doge's Palace: an oven in summer, ice in winter, and fleas all year round.
+
+In soffitta trovò una *sbarra* di ferro, l'affilò per settimane su un pezzo di marmo e si mise a scavare il pavimento. = In the attic he found an iron bar, sharpened it for weeks on a piece of marble and set about digging through the floor.
+Il buco era quasi pronto quando il guardiano entrò, tutto contento: «Buone notizie! La spostiamo in una cella più bella, con la finestra». = The hole was almost ready when the guard came in, delighted: "Good news! We're moving you to a nicer cell, with a window."
+Se non fossero stati così gentili, sarebbe *evaso|evadere* due mesi prima. = If they hadn't been so kind, he would have escaped two months earlier.
+
+Ricominciò. = He started again.
+A un *frate* della cella accanto mandò la sbarra *infilata* in una Bibbia, con sopra un piatto di maccheroni pieno di burro: se il guardiano avesse inclinato il piatto, avrebbe visto il ferro. = To a friar in the next cell he sent the bar slipped into a Bible, with a dish of macaroni full of butter on top: if the guard had tilted the plate, he would have seen the iron.
+La notte del 31 ottobre 1756 i due uscirono sul tetto, rientrarono da una finestra e scesero al portone in abiti eleganti; un custode, credendoli due visitatori rimasti chiusi dentro, aprì. = On the night of 31 October 1756 the two of them came out onto the roof, got back in through a window and went down to the main door in elegant clothes; a caretaker, taking them for two visitors who had got locked in, opened up.
+*La fece franca|farla franca*, e raccontò la storia per tutta la vita, in tutti i salotti d'Europa. = He got away with it, and told the story all his life, in every drawing room in Europe.
+Sarebbe bastato che piovesse, quella notte, e non l'avremmo mai sentita. = If it had only rained that night, we would never have heard it.
+? Perché il primo tentativo fallì? {Lo cambiarono di cella | Il guardiano vide il buco | La sbarra si ruppe}
+? Come arrivò la sbarra al frate? {Nascosta sotto un piatto di pasta | Dentro un pane | La portò Casanova di notte}
+? Perché il custode aprì il portone? {Pensò che fossero visitatori | Era un amico | Lo pagarono}
+
+### Lingua
+#### Changing the past
+Something didn't happen, or did, and you imagine the opposite:
+
+| Se + congiuntivo trapassato | condizionale passato |
+|---|---|
+| *Se l'**avessi saputo**,* | ***sarei venuto**.* |
+| *Se **fosse stata** più attenta,* | *non **sarebbe caduta**.* |
+| *Se non **avessi perso** il treno,* | *non ti **avrei conosciuta**.* |
+
+It is long, but it's only two blocks. Say them as blocks: **se avessi + participle · avrei / sarei + participle**.
+---
+#### Mind the auxiliary
+Each half chooses its own: *Se **avessi** studiato, **sarei** diventata medico. Se **fossi** arrivato prima, ti **avrei** visto.*
+
+And the participle agrees after **essere**: *Se le ragazze **fossero** venute, si **sarebbero** divertite.*
+
+#### What we use it for
+- **regret**: *Se avessi dato retta a mia madre…*
+- **reproach**: *Se tu mi avessi aiutato, avremmo finito.*
+- **relief**: *Se non fosse stato per te, sarei ancora là.*
+
+> You can leave the second half to the listener: *Se me l'avessi detto prima…* With the right face, it is the most Italian sentence there is.
+
+### Parole
+la cella = cell [f]
+il tetto = roof [m]
+la sbarra = bar [f; dietro le sbarre, behind bars]
+evadere = to escape (from prison); to evade (tax) [v; past participle evaso; l'evasione fiscale]
+il frate = friar [m; before a name: fra Marino]
+infilare = to slip in, to insert, to thread [v; infilarsi un maglione]
+farla franca = to get away with it [espr; l'ha fatta franca]
+
+### Esercizi
+? Se l'avessi saputo prima, ti ___. {avrei aiutato | aiuterei | avessi aiutato} = If I had known earlier, I would have helped you.
+? Se ___ in tempo, avremmo visto l'inizio. {fossimo arrivati | saremmo arrivati | avessimo arrivato} = If we had arrived in time, we would have seen the beginning.
+? Se non avesse piovuto, ___ a piedi. {saremmo andati | andassimo | avremmo andato} = If it hadn't rained, we would have gone on foot.
+? Se non ___ per lui, sarei ancora in prigione. {fosse stato | sarebbe stato | è stato} = If it hadn't been for him, I'd still be in prison.
+> Se tu mi ___ (chiamare), sarei venuta a prenderti. → avessi chiamato / avessi chiamata = If you had called me, I'd have come to pick you up.
+> Se avessero avuto i soldi, ___ (comprare) la casa. → avrebbero comprato / l'avrebbero comprata = If they had had the money, they would have bought the house.
+> Riscrivi: Non ho studiato e non ho superato l'esame. → Se avessi studiato, ___ l'esame. (superare) → avrei superato = If I had studied, I would have passed the exam.
+! Se avrei saputo che venivi, avrei cucinato. → avrei saputo > avessi saputo = If I had known you were coming, I would have cooked.
+~ Se non avesse perso la testa, l'avrebbe fatta franca. = If he hadn't lost his head, he would have got away with it.
+@ È dietro le sbarre da due anni. → Dov'è? {In prigione | Allo zoo | In banca} = He's been behind bars for two years.
+& la cella = il prigioniero | il tetto = la casa | il convento = il frate | la serratura = la chiave
+
+### Costruisci
+Se me l'avessi detto prima, sarei rimasto a casa. | Se me l'avessi detto prima, sarei rimasta a casa. = If you'd told me earlier, I would have stayed at home.
+Se non avessi sbagliato treno, non ci saremmo mai conosciuti. = If I hadn't got on the wrong train, we would never have met.
+Se fossi stato più gentile, lei non se ne sarebbe andata. | Se tu fossi stato più gentile, lei non se ne sarebbe andata. = If you had been kinder, she wouldn't have left.
+Che cosa avresti fatto al posto mio? | Cosa avresti fatto al posto mio? | Che cosa avresti fatto al mio posto? = What would you have done in my place?
+Per poco non la faceva franca. = He almost got away with it.
+Se non fosse stato per te, mi sarei arreso. | Se non fosse stato per te, mi sarei arresa. = If it hadn't been for you, I would have given up.
+
+## 67 | Goldoni toglie le maschere | Se lo sapevo, non venivo
+img: gondola
+goal: Mix past and present in one hypothesis, and recognise the shortcut everyone uses in speech.
+breve: **Past cause → present effect**: *Se **avessi studiato** medicina, oggi **sarei** ricco*.
+breve: **Present trait → past effect**: *Se **fossi** più furbo, non ci **sarei cascato***.
+breve: Spoken shortcut: **imperfetto + imperfetto**: *Se lo **sapevo**, non **venivo***.
+vedi: gym:g03, gym:g13, ref:r002, cultura:c13
+parla: Se i tuoi genitori non si fossero conosciuti in quel modo, oggi…? Racconta come si sono incontrati.
+
+### Storia
+«Se lo sapevo, non venivo» disse Pantalone, e buttò il *copione* per terra. = "If I'd known, I wouldn't have come," said Pantalone, and threw the script on the floor.
+«Trent'anni che recito, e nessuno mi ha mai dato le *battute* da imparare a memoria!» = "Thirty years I've been acting, and nobody has ever given me lines to learn by heart!"
+Era la primavera del 1750, e l'avvocato Carlo Goldoni aveva perso la testa. = It was the spring of 1750, and the lawyer Carlo Goldoni had lost his mind.
+
+Fino ad allora gli attori avevano due fogli con la trama, *si mettevano* la maschera e improvvisavano: sempre le stesse *mosse*, sempre gli stessi calci nel sedere. = Until then the actors had two sheets of paper with the plot, put on their masks and improvised: always the same moves, always the same kicks in the backside.
+Lui voleva facce vere, donne vere, gente che parlasse come sotto casa. = He wanted real faces, real women, people who talked like the ones in the street.
+E siccome la stagione prima era stata un *fiasco*, fece una pazzia: promise al pubblico sedici commedie nuove in un anno. = And since the season before had been a flop, he did something crazy: he promised the audience sixteen new plays in one year.
+Le scrisse tutte. = He wrote them all.
+«Se non fossi così testardo, adesso sarei un avvocato tranquillo» diceva. = "If I weren't so stubborn, I'd be a quiet lawyer by now," he used to say.
+
+Non tutti risero. = Not everyone laughed.
+Il conte Gozzi, che amava le maschere e le fiabe, lo attaccò per anni, e nel 1762 Goldoni, stanco, partì per Parigi. = Count Gozzi, who loved masks and fairy tales, attacked him for years, and in 1762 Goldoni, tired, left for Paris.
+Insegnò l'italiano alle principesse, ed ebbe una *pensione* dal re. = He taught Italian to the princesses, and got a pension from the king.
+Poi venne la Rivoluzione, e la pensione sparì. = Then came the Revolution, and the pension disappeared.
+Morì povero il 6 febbraio 1793; il giorno dopo il parlamento, senza sapere niente, gli ridiede la pensione. = He died poor on 6 February 1793; the next day parliament, knowing nothing of this, gave him back his pension.
+Se l'avesse scritta lui, una scena così, i *critici* avrebbero detto che esagerava. = If he had written a scene like that himself, the critics would have said he was overdoing it.
+? Perché Pantalone è arrabbiato? {Deve imparare un testo a memoria | Non lo pagano | Ha perso la maschera}
+? Che cosa promise Goldoni al pubblico? {Sedici commedie in un anno | Biglietti gratis | Nuove maschere}
+? Perché l'ultima scena della sua vita è amara? {La pensione tornò un giorno troppo tardi | Morì sul palcoscenico | Gozzi scrisse la sua biografia}
+
+### Lingua
+#### Mixing the times
+The two halves don't have to live in the same time. Choose each one separately:
+
+| Condition | Result | |
+|---|---|---|
+| **then** | **now** | *Se **avessi accettato** quel lavoro, oggi **vivrei** a Parigi.* |
+| **always** | **then** | *Se **fossi** meno testardo, l'**avrei ascoltata**.* |
+
+- something that happened, or didn't → *se avessi / fossi* + participle
+- something that is always so (my character, the world) → *se fossi, se avessi, se sapessi*
+---
+#### The shortcut
+In conversation, all over Italy, two long compound verbs become two *imperfetti*:
+
+*Se l'avessi saputo, non sarei venuto.* → ***Se lo sapevo, non venivo.***
+
+- *Se **arrivavi** prima, lo **trovavi**.*
+- ***Potevi** dirmelo!* (= avresti potuto dirmelo)
+
+Is it a mistake? In speech, no: Italians have done it since Dante. In an exam, in a letter, at work: yes, use the long form.
+
+> Mixed shortcuts exist too: *Se lo **sapevo**, te lo **avrei detto**.* Recognise them, enjoy them, and write the full version.
+
+### Parole
+il copione = script [m]
+la battuta = line (in a play); joke [f; fare una battuta, to crack a joke]
+la mossa = move [f; fare la prima mossa]
+il fiasco = flask; flop [m; fare fiasco, to be a flop]
+mettersi = to put on (clothes) [v; mettersi a + infinitive, to start]
+la pensione = pension; retirement; guest house [f; andare in pensione]
+il critico = critic [m; la critica, criticism]
+
+### Esercizi
+? Se avessi preso l'aereo, adesso ___ già a casa. {sarei | fossi | ero stato} = If I had taken the plane, I'd be home by now.
+? Se tu ___ meno pigro, avresti già finito. {fossi | saresti | eri stato} = If you were less lazy, you would have finished by now.
+? Se ieri non ___ tanto, oggi starei meglio. {avessi bevuto | bevessi | avrei bevuto} = If I hadn't drunk so much yesterday, I'd feel better today.
+? «Se lo sapevo, non venivo» è una frase ___. {del parlato | sbagliata sempre | letteraria} = «Se lo sapevo, non venivo» is a sentence of the spoken language.
+> Scrivilo in modo formale: Se lo sapevo, te lo dicevo. → Se l'avessi saputo, te l'avrei detto / Se lo avessi saputo, te lo avrei detto = If I had known, I would have told you.
+> Se ___ (nascere, io) in Italia, parlerei senza accento. → fossi nato / fossi nata = If I'd been born in Italy, I'd speak without an accent.
+> Se non fosse così timida, gli ___ (parlare) ieri. → avrebbe parlato = If she weren't so shy, she would have spoken to him yesterday.
+! Se avessi salvato i soldi, oggi avessi una casa. → oggi avessi > oggi avrei = If I had saved the money, I'd have a house today.
+~ Se arrivavi prima, trovavi ancora posto. = If you'd come earlier, you'd have found a seat.
+@ Lo spettacolo ha fatto fiasco. → Com'è andato? {Malissimo | Benissimo | Così così} = The show was a flop.
+& il copione = l'attore | lo spartito = il musicista | la ricetta = il cuoco | la mappa = l'esploratore
+
+### Costruisci
+Se avessi ascoltato mio padre, oggi farei l'avvocato. | Se avessi dato retta a mio padre, oggi farei l'avvocato. = If I had listened to my father, I'd be a lawyer today.
+Se non fossi così testarda, avrei già cambiato idea. | Se non fossi così testardo, avrei già cambiato idea. = If I weren't so stubborn, I would have changed my mind by now.
+Se me lo dicevi, venivo anch'io. | Se me l'avessi detto, sarei venuto anch'io. | Se me l'avessi detto, sarei venuta anch'io. = If you'd told me, I would have come too. // Both the spoken and the careful version are fine here.
+Era solo una battuta, non te la prendere! | Era solo una battuta, non prendertela! = It was only a joke, don't take it badly!
+Se fosse nato un secolo dopo, sarebbe diventato ricco. = If he had been born a century later, he would have become rich.
+Il film ha fatto fiasco, ma secondo me è bellissimo. = The film was a flop, but in my opinion it's wonderful.
+
+## 68 | L'ultimo doge | Purché, a patto che, qualora
+img: sanmarco
+goal: State conditions like a contract or a treaty: a condizione che, qualora, nel caso in cui, sempre che.
+breve: **Provided that**: *purché, a patto che, a condizione che* + subjunctive.
+breve: **In case, should it happen that**: *nel caso (in cui), qualora* (formal), *casomai* (spoken) + subjunctive.
+breve: **Sempre che / ammesso che** = assuming that: *Verrà, **sempre che** si ricordi*.
+vedi: gym:g03, gym:g10, gym:g13, ref:r008
+parla: A quali condizioni accetteresti di cambiare paese per sempre?
+
+### Storia
+Venezia, 12 maggio 1797. = Venice, 12 May 1797.
+Il generale Bonaparte ha ventisette anni e poca pazienza. = General Bonaparte is twenty-seven and has little patience.
+La città non sarà distrutta, dice, a condizione che la Repubblica si spenga da sola. = The city will not be destroyed, he says, on condition that the Republic puts itself out.
+Qualora i nobili resistessero, userebbe i cannoni. = Should the nobles resist, he would use his cannons.
+
+Nella sala del Maggior Consiglio, sotto il quadro più grande del mondo, si riuniscono in cinquecentotrentasette. = In the hall of the Great Council, under the biggest painting in the world, five hundred and thirty-seven of them gather.
+La legge dice che bisogna essere almeno seicento perché il voto valga. = The law says that there must be at least six hundred for the vote to be valid.
+Nessuno lo fa notare. = Nobody points it out.
+Il doge Ludovico Manin, pallido, propone di accettare. = Doge Ludovico Manin, pale, proposes accepting.
+In quel momento, da fuori, si sente una *raffica* di *spari*. = At that moment, from outside, a volley of shots is heard.
+È solo il saluto dei soldati dalmati che partono, ma la paura non chiede spiegazioni: votano in fretta, e scappano dalle scale di servizio, senza le *toghe*, nel caso qualcuno li riconoscesse. = It's only the Dalmatian soldiers' farewell salute, but fear doesn't ask for explanations: they vote in haste, and flee down the back stairs, without their robes, in case anyone should recognise them.
+Mille e cento anni di storia finiscono in un'ora. = Eleven hundred years of history end in an hour.
+
+Tornato nelle sue stanze, il doge si toglie la *cuffia* bianca che portava sotto il corno e la dà al cameriere: «Prendila, non la userò più». = Back in his rooms, the doge takes off the white cap he wore under the ducal horn and gives it to his valet: "Take it, I won't be using it any more."
+A Perasto, sull'altra riva dell'Adriatico, un capitano *seppellisce* la bandiera di San Marco sotto l'*altare*, e piange davanti a tutti. = At Perast, on the other shore of the Adriatic, a captain buries the flag of Saint Mark under the altar, and weeps in front of everyone.
+Cinque mesi dopo Napoleone *cede* Venezia all'Austria, come si cede un cavallo. = Five months later Napoleon hands Venice over to Austria, the way you hand over a horse.
+? Perché il voto non era valido? {I presenti erano troppo pochi | Il doge non c'era | Mancavano le schede}
+? Che cosa erano gli spari? {Un saluto | Un attacco | Una festa}
+? Che cosa significa il gesto della cuffia? {Il doge sa che tutto è finito | Il doge ha caldo | Il doge paga il cameriere}
+
+### Lingua
+#### Conditions without «se»
+All of these take the **subjunctive**, and each has its own voice:
+
+| Meaning | Connective | Register |
+|---|---|---|
+| provided that | ***purché, a patto che*** | everyday |
+| on condition that | ***a condizione che*** | contracts |
+| in case | ***nel caso (in cui)*** | neutral |
+| should…, in the event that | ***qualora*** | formal, written |
+| assuming that | ***ammesso che, sempre che*** | sceptical |
+| unless | ***a meno che non, salvo che*** | everyday / formal |
+
+*Ti presto la bici, **purché** tu me la **riporti**. **Qualora** il volo **fosse** cancellato, il biglietto verrà rimborsato.*
+---
+#### In case: an extra umbrella
+English *in case* looks ahead. Italian uses ***nel caso*** + imperfect subjunctive when it's only a precaution:
+
+- *Prendo l'ombrello, **nel caso piovesse**.*
+- *Ti lascio le chiavi, **casomai arrivassi** prima tu.*
+
+***Casomai*** (or *caso mai*) can also stand on its own at the end: *Ci sentiamo domani, casomai.* — if need be.
+
+#### Should you need anything
+The formula of every hotel and every office: ***Qualora avesse bisogno** di qualcosa, non esiti a chiamarci. In caso di necessità…*
+
+> *In caso **di** + noun* is the easy way out: *in caso di pioggia, in caso di ritardo, in caso di incendio.*
+
+### Parole
+la raffica = volley, burst; gust (of wind) [f; una raffica di domande]
+lo sparo = shot [m; sparare, to shoot]
+la toga = toga, (lawyer's or judge's) robe [f]
+la cuffia = cap, bonnet; headphones [f; le cuffie; la cuffia da bagno, shower or swimming cap]
+seppellire = to bury [v; past participle sepolto or seppellito]
+l'altare = altar [m]
+cedere = to give in, to give way; to hand over [v; cedere il posto, to give up one's seat]
+
+### Esercizi
+? Ti dico un segreto, ___ tu non lo racconti. {a patto che | qualora | anche se} = I'll tell you a secret, provided you don't repeat it.
+? ___ il cliente non fosse soddisfatto, sarà rimborsato. {Qualora | Purché | Sebbene} = Should the customer not be satisfied, he will be refunded.
+? Porto una giacca, nel caso ___ freddo. {facesse | fa | farebbe} = I'll bring a jacket, in case it's cold.
+? Verrà alla festa, ___ si ricordi. {sempre che | affinché | benché} = He'll come to the party, assuming he remembers.
+> In caso ___ incendio non usare l'ascensore. → di / d' = In case of fire do not use the lift.
+> Accetto, a condizione che voi mi ___ (pagare) in anticipo. → paghiate = I accept, on condition that you pay me in advance.
+> Ti lascio il mio numero, casomai ___ (avere, tu) bisogno. → avessi = I'll leave you my number, in case you need it.
+! Ti aspetto, purché non fai tardi. → fai > faccia = I'll wait for you, provided you're not late.
+~ Qualora cambiasse idea, ci telefoni. = Should you change your mind, give us a call.
+@ Mi ha fatto una raffica di domande. → Quante? {Tante, una dietro l'altra | Una sola | Nessuna} = She fired a volley of questions at me.
+& la toga = il giudice | la cuffia = il nuotatore | l'elmo = il soldato | il casco = il motociclista
+
+### Costruisci
+Ti presto la macchina, a patto che tu guidi piano. | Ti presto la macchina, purché tu guidi piano. = I'll lend you the car, provided you drive slowly.
+Prendi l'ombrello, nel caso piovesse. | Prendi l'ombrello, nel caso dovesse piovere. | Prendi l'ombrello, casomai piovesse. = Take your umbrella, in case it rains.
+Qualora avesse bisogno di aiuto, chiami questo numero. | Qualora avesse bisogno d'aiuto, chiami questo numero. = Should you need help, call this number.
+Finiremo in tempo, sempre che nessuno si ammali. | Finiremo in tempo, ammesso che nessuno si ammali. = We'll finish in time, assuming nobody falls ill.
+In caso di ritardo, avvisatemi. = In case of a delay, let me know.
+Alla fine ha ceduto e ci ha detto tutto. = In the end he gave in and told us everything.
+
+## 69 | Acqua granda | Fossi in te, a saperlo: i «se» nascosti
+img: sanmarco
+goal: Build a condition without saying se: with a gerund, an infinitive, or a bare subjunctive.
+breve: **Gerund**: *Potendo, partirei subito* (= se potessi).
+breve: ***A* + infinitive**: ***A saperlo**, sarei venuto. **A guardarlo**, sembra facile.*
+breve: **Bare subjunctive**: ***Fossi** in te… L'**avessi saputo**!* · *Senza di te…, con un po' di fortuna…*
+vedi: gym:g11, gym:g03, ref:r011, luogo:sanmarco
+parla: Fossi il sindaco di Venezia, che cosa faresti per salvarla? E della tua città?
+
+### Storia
+Fossi in te, stasera metterei gli *stivali*. = If I were you, I'd wear wellingtons tonight.
+Così mi disse la padrona dell'albergo, il 12 novembre 2019, e io, che ero lì in viaggio di nozze, risi. = That's what the owner of the hotel told me, on 12 November 2019, and I, who was there on my honeymoon, laughed.
+Ad averle dato retta, avrei ancora un paio di scarpe. = Had I listened to her, I'd still have a pair of shoes.
+
+Alle dieci suonarono le *sirene*, e l'acqua uscì dai tombini, *in silenzio*, come un gatto. = At ten the sirens went off, and the water came out of the drains, silently, like a cat.
+Alle undici era a un metro e ottantasette, il secondo livello più alto mai misurato. = At eleven it was at one metre eighty-seven, the second highest level ever measured.
+Il vento buttava i vaporetti sulla riva. = The wind was throwing the water buses up onto the bank.
+La padrona portava le sedie sui tavoli, senza un lamento. = The owner was putting the chairs up on the tables, without a word of complaint.
+«Nel '66 fu peggio» disse. «A guardarla bene, l'acqua è sempre la stessa: siamo noi che ce ne dimentichiamo.» = "In '66 it was worse," she said. "If you take a good look at it, the water's always the same: it's we who forget."
+
+La mattina dopo la città si era già messa a *spalare*. = By the next morning the city was already shovelling.
+Una libraia asciugava i libri con il *phon*; un vecchio vendeva vino in mezzo alla strada. = A bookseller was drying books with a hairdryer; an old man was selling wine in the middle of the street.
+
+Dal 2020 ci sono le *paratoie* del MOSE: quando la marea sale troppo, settantotto porte gialle si alzano dal fondo del mare e chiudono la laguna. = Since 2020 there have been the MOSE floodgates: when the tide rises too high, seventy-eight yellow gates come up from the seabed and close the lagoon.
+Funzionano. = They work.
+Continuando a salire il mare, però, bisognerà alzarle sempre più spesso, e una laguna chiusa è un lago. = But as the sea keeps on rising, they'll have to be raised more and more often, and a closed lagoon is a lake.
+Ho ancora il numero dell'albergo: con un po' di fortuna, l'anno prossimo ci torniamo. = I still have the hotel's number: with a bit of luck, we'll go back next year.
+Stavolta con gli stivali. = This time with our wellingtons.
+? Che cosa consigliò la padrona dell'albergo? {Di mettere gli stivali | Di partire subito | Di restare in camera}
+? Come reagì la città il giorno dopo? {Si mise a pulire | Se ne andò | Protestò in piazza}
+? Qual è il problema del MOSE, a lungo andare? {Dovrà chiudere la laguna troppo spesso | Non si alza mai | È troppo piccolo}
+
+### Lingua
+#### If, without if
+Italian has at least five ways to hide a *se*:
+
+| Hidden «se» | Full version |
+|---|---|
+| ***Potendo**, resterei.* | *Se potessi…* |
+| ***A saperlo**, non sarei venuta.* | *Se l'avessi saputo…* |
+| ***Fossi** in te, partirei.* | *Se fossi in te…* |
+| ***Con** un po' di fortuna, vinciamo.* | *Se abbiamo un po' di fortuna…* |
+| ***Senza di** te, mi sarei persa.* | *Se tu non ci fossi stato…* |
+---
+#### A + infinitive
+It works well with *saperlo, vederlo, guardarlo, sentirlo, dire il vero*:
+
+- ***A sentire lui**, è un genio.* — To hear him talk, he's a genius.
+- ***A dire la verità**, non mi piace.* — To tell the truth…
+- ***A pensarci bene**, hai ragione.* — Come to think of it…
+
+#### The participle too
+***Preso** a piccole dosi, è simpatico.* — Taken in small doses, he's nice.
+
+> The mood of the **other** half doesn't change: *Potendo, **verrei*** (now) · *Potendo, **sarei venuta*** (then).
+
+### Parole
+lo stivale = boot; wellington [m; gli stivali; lo Stivale, Italy]
+la sirena = siren; mermaid [f]
+in silenzio = in silence, silently [avv]
+spalare = to shovel [v; la pala, shovel]
+il phon = hairdryer [m; also spelled fon; or l'asciugacapelli]
+la paratoia = floodgate [f]
+
+### Esercizi
+? ___ in te, gli chiederei scusa. {Fossi | Sarei | Essendo} = If I were you, I'd apologise to him.
+? ___ saperlo, avrei portato il costume. {A | Di | Con} = If I'd known, I'd have brought my swimming costume.
+? ___, mi piacerebbe cambiare turno. {Potendo | Potrei | Poteva} = If possible, I'd like to change shifts.
+? ___ il tuo aiuto non ce l'avrei mai fatta. {Senza | A | Purché} = Without your help I would never have made it.
+> Riscrivi con «a» + infinito: Se ci penso bene, non è una cattiva idea. → A ___, non è una cattiva idea. → pensarci bene = Come to think of it, it's not a bad idea.
+> Riscrivi con il gerundio: Se potessi, dormirei fino a mezzogiorno. → ___, dormirei fino a mezzogiorno. → Potendo = If I could, I'd sleep until midday.
+> A ___ (sentire) lui, è colpa di tutti gli altri. → sentire = To hear him talk, it's everyone else's fault.
+! Sarei in te, non lo farei. → Sarei > Fossi = If I were you, I wouldn't do it.
+~ Con un po' di fortuna troviamo ancora due posti. = With a bit of luck we'll still find two seats.
+@ A dire la verità, non l'ho nemmeno letto. → Che cosa confessa? {Che non ha letto il libro | Che ha detto una bugia sul prezzo | Che non sa leggere} = To tell the truth, I haven't even read it.
+& potendo = se potessi | a saperlo = se l'avessi saputo | fossi in te = se fossi al tuo posto | senza di te = se tu non ci fossi stato
+
+### Costruisci
+Fossi in te, aspetterei fino a domani. | Se fossi in te, aspetterei fino a domani. = If I were you, I'd wait until tomorrow.
+A saperlo, sarei rimasta a casa. | A saperlo, sarei rimasto a casa. = Had I known, I'd have stayed at home.
+A pensarci bene, è meglio così. = Come to think of it, it's better this way.
+Senza di voi non ce l'avrei fatta. = Without you I wouldn't have made it.
+Con un po' di pazienza si impara tutto. = With a bit of patience you can learn anything.
+A sentire lei, è sempre colpa mia. = To hear her talk, it's always my fault.
+
+## 70 | Ripasso della settimana 10
+img: gondola
+
+### Romanzo | 10 | La maschera | Venezia
+Se quella sera non avessi perso il vaporetto, questa storia finirebbe qui. = If I hadn't missed the water bus that evening, this story would end here.
+Era l'ultimo sabato di Carnevale, e Bepi mi aveva messo in testa un cappello a tre punte e sulla faccia una bauta che sapeva di colla. = It was the last Saturday of Carnival, and Bepi had put a three-cornered hat on my head and on my face a bauta that smelled of glue.
+«La Marisa parla solo con le maschere» mi aveva spiegato. «Se vai a faccia nuda, ti offre un biscotto e ti manda via.» = "Marisa only talks to masks," he had explained. "If you go bare-faced, she'll offer you a biscuit and send you away."
+
+La trovai in un cortile pieno di gatti, seduta su un trono di plastica, vestita da dogaressa. = I found her in a courtyard full of cats, sitting on a plastic throne, dressed as a dogaressa.
+«Buonasera, signora maschera» dissi. = "Good evening, Madam Mask," I said.
+«Ah, l'inglese. Bepi crede che la bobina sia annegata, vero? Sono sessant'anni che gli dico: chiedi! E lui niente, si vergogna.» = "Ah, the English girl. Bepi believes the reel was drowned, doesn't he? For sixty years I've been telling him: ask! And he won't, he's ashamed."
+Aspettò che un gatto le salisse in braccio. = She waited for a cat to climb onto her lap.
+«La notte del '66 scesi dalla finestra con una scala. Se avessi pensato, avrei preso l'argento. Invece presi la prima cosa che galleggiava: un cassetto.» = "On that night in '66 I climbed down from the window with a ladder. If I had stopped to think, I would have taken the silver. Instead I took the first thing that was floating by: a drawer."
+
+Da sotto il trono tirò fuori una scatola di biscotti. = From under the throne she pulled out a biscuit tin.
+Dentro, avvolta in una calza, c'era la bobina numero sei: gonfia, marrone, incollata come un vecchio libro bagnato. = Inside, wrapped in a stocking, was reel number six: swollen, brown, stuck together like an old wet book.
+«Se provi a girarla, si rompe» disse. «L'ho mostrata a un tecnico, anni fa: mi disse che in Italia, per una cosa così, c'era una persona sola. Un certo Andrea, a Firenze.» = "If you try to turn it, it'll break," she said. "I showed it to a technician, years ago: he told me that in Italy, for something like this, there was only one person. A certain Andrea, in Florence."
+«Andrea e poi?» = "Andrea who?"
+«E poi basta. Se è così bravo, lo troverai.» = "That's all. If he's as good as they say, you'll find him."
+
+Tornando, bussai allo squero. = On my way back, I knocked at the squero.
+Bepi guardò la scatola, poi me, e per un attimo ebbe trent'anni. = Bepi looked at the tin, then at me, and for a moment he was thirty years old.
+«Se me l'avesse detto…» = "If she had told me…"
+«Se tu avessi chiesto» gridò una voce dal ponte. = "If you had asked," shouted a voice from the bridge.
+? Perché Emma mette la maschera? {Perché Marisa parla solo con le maschere | Per non farsi vedere da Valli | Per andare a un ballo}
+? Come si salvò la bobina? {Marisa prese un cassetto che galleggiava | Bepi la portò sul tetto | Un gatto la trovò}
+? Perché non si può ascoltare subito? {È rovinata dall'acqua | È vuota | Manca il registratore giusto}
+? Che cosa c'è di triste e di comico nella storia di Bepi e Marisa? {Per sessant'anni lui non ha osato chiedere | Lei ha venduto l'argento | Lui odia i gatti}
+
+### Costruisci
+Se avessi chiesto, te l'avrei detto. = If you had asked, I would have told you.
+Se non avessi perso il vaporetto, non l'avrei mai incontrata. = If I hadn't missed the water bus, I would never have met her.
+Se provi ad aprirla, si rompe. | Se cerchi di aprirla, si rompe. = If you try to open it, it'll break.
+Se Bepi fosse meno timido, l'avrebbe saputo anni fa. = If Bepi were less shy, he would have known years ago.
+A saperlo, non mi sarei vergognato per sessant'anni. | A saperlo, non mi sarei vergognata per sessant'anni. = Had I known, I wouldn't have been ashamed for sixty years.
+Se è così bravo, lo troveremo. = If he's that good, we'll find him.
+
+### Tocca a te | Se fossi nato in un altro secolo
+it: Se tu fossi nato (o nata) in un altro secolo, in Italia, chi saresti stato? Scegli l'epoca, la città, il mestiere. Che cosa avresti fatto, che cosa ti sarebbe mancato di oggi, che cosa saresti contento di non aver mai visto?
+en: If you had been born in another century, in Italy, who would you have been? Choose the period, the city, the job. What would you have done, what would you have missed about today, what would you be glad never to have seen?
+- At least four «se + congiuntivo trapassato → condizionale passato»
+- One mixed hypothesis (se fossi nato…, oggi…)
+- One hidden «se» (fossi in…, a pensarci bene, potendo…)
+- Real details: a street, a smell, a price, a danger
+modello: Se fossi nata nel Settecento, a Venezia, avrei fatto la mascheraia. Avrei avuto una bottega piccola vicino a Rialto, con l'odore della colla e della carta bagnata. Se fossi stata furba, avrei venduto le stesse maschere ai mariti e alle mogli, senza dire niente a nessuno. Non avrei saputo leggere, probabilmente, ma avrei conosciuto i segreti di tutta la città. Mi sarebbero mancati il dentista e l'acqua calda. A pensarci bene, se fossi nata allora non sarei arrivata a quarant'anni, e oggi non starei qui a scrivere sciocchezze. Però una cosa gliela invidio, a quella donna: se avesse voluto essere un'altra per una sera, le sarebbe bastato un pezzo di cartone.

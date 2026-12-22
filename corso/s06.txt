@@ -1,0 +1,558 @@
+# Settimana 6 | Milano, la città che lavora | Si, and verbs with attitude | Lombardia
+
+## 36 | L'ora dell'aperitivo | Si mangia bene: il si impersonale
+img: galleria
+goal: Talk about what people do in general with «si», and get the tricky agreements right.
+breve: **Si + third person** = people, you, one: *A Milano **si corre***.
+breve: With *essere* the adjective is **plural**: *Quando **si è stanchi**, si va a letto.*
+breve: Reflexive verbs → **ci si**: ***Ci si** siede, **ci si** diverte*. In the past always *essere*: *si è mangiato bene*.
+vedi: gym:g08, ref:r005, luogo:galleria, cultura:c02
+parla: Come si passa la serata, di solito, dalle tue parti? Che cosa si fa e che cosa non si fa mai?
+
+### Storia
+A Milano si lavora fino alle sei, si beve alle sette e si cena chissà quando. = In Milan people work until six, drink at seven and have dinner goodness knows when.
+In mezzo c'è un'ora sacra, l'aperitivo, che serve a *stuzzicare* l'appetito e a *spettegolare*. = In between there is a sacred hour, the aperitivo, whose purpose is to whet your appetite and to gossip.
+Ci si siede fuori, anche a gennaio, si ordina qualcosa di rosso e di amaro, e si guarda passare la gente. = You sit outside, even in January, order something red and bitter, and watch people go by.
+
+Il posto giusto per cominciare è la Galleria, che i milanesi chiamano «il salotto» della città. = The right place to start is the Galleria, which the Milanese call the city's "drawing room".
+La progettò Giuseppe Mengoni, ma non la vide inaugurata del tutto: alla fine del 1877 cadde da un'*impalcatura*, proprio lì sotto la cupola. = It was designed by Giuseppe Mengoni, but he never saw it fully opened: at the end of 1877 he fell from the scaffolding, right there beneath the dome.
+Nel suo caffè, su un angolo della Galleria, Gaspare Campari serviva un liquore *amaro* di sua invenzione; il figlio Davide, che era nato lì di sopra, ne fece una fortuna. = In his café, on a corner of the Galleria, Gaspare Campari used to serve a bitter liqueur of his own invention; his son Davide, who was born upstairs, made a fortune out of it.
+
+Quando si è turisti si gira sul *tallone*, tre volte, sopra il toro di mosaico: *porta fortuna*, dicono, e il povero toro, *a forza di* girarci sopra, ha un buco al posto giusto. = When you're a tourist you spin on your heel, three times, on top of the mosaic bull: it brings good luck, they say, and the poor bull, after so much spinning, has a hole in just the right place.
+Poi si paga, si saluta e ci si dà appuntamento al giorno dopo. = Then you pay, say goodbye and arrange to meet the next day.
+? A che cosa serve l'aperitivo, secondo il testo? {A far venire fame e a chiacchierare | A sostituire la cena | A concludere affari}
+? Che cosa successe a Mengoni? {Morì cadendo durante i lavori | Diventò ricco con un liquore | Vinse un premio}
+? Che cosa fanno i turisti sul toro? {Girano sul tallone | Lanciano una moneta | Ci appoggiano la mano}
+
+### Lingua
+#### The invisible subject
+English has *people, you, they, one, we*. Italian has a tiny word that does it all: **si** + third person singular.
+
+- *Qui **si mangia** bene.* — The food's good here.
+- *Come **si dice** in italiano?* — How do you say it in Italian?
+- *Non **si fa** così!* — That's not how you behave!
+- *Che **si fa** stasera?* — What are we doing tonight?
+
+If there is a plural object, the verb becomes plural (*si vedono le montagne*): that is tomorrow's story.
+---
+#### The strange plural
+With *essere, diventare, sentirsi* the verb is singular but the adjective is **plural**, because «people» are many:
+
+*Quando **si è giovani**, non **si è** mai **soli**.*
+
+#### Si + si = ci si
+You can't say *si si siede*. The first **si** turns into **ci**:
+
+| Verb | Impersonal |
+|---|---|
+| *sedersi* | ***ci si** siede* |
+| *divertirsi* | ***ci si** diverte* |
+| *darsi appuntamento* | ***ci si** dà appuntamento* |
+
+#### In the past
+Always **essere**. The participle is **-o** with verbs that normally take *avere*, **-i** with the others:
+
+- *Ieri **si è mangiato** troppo.* (mangiare → avere)
+- *Ieri **si è andati** a letto tardi.* (andare → essere)
+
+> In Tuscany *si* has simply replaced *noi*: *Noi **si va** al cinema.* It is charming, and strictly local.
+
+### Parole
+stuzzicare = to whet (the appetite); to tease, to poke [v; lo stuzzicadenti, toothpick; gli stuzzichini, nibbles]
+spettegolare = to gossip [v; il pettegolezzo, a piece of gossip]
+l'impalcatura = scaffolding [f]
+amaro = bitter [agg; un amaro, a digestif]
+il tallone = heel [m]
+portare fortuna = to bring good luck [espr; porta sfortuna, porta male]
+a forza di = by dint of, through doing something over and over [espr; a forza di insistere]
+
+### Esercizi
+? Quando si è ___, si ha sempre fretta. {giovani | giovane | giovano} = When you're young, you're always in a hurry. // Impersonal si + essere → plural adjective.
+? In quel locale ___ diverte sempre. {ci si | si si | si ci} = You always have fun in that place.
+? Ieri sera si è ___ di politica fino a tardi. {parlato | parlati | parlata} = Last night we talked about politics until late. // Parlare takes avere → -o.
+? A Natale di solito si ___ in famiglia. {sta | stanno | stiamo} = At Christmas people usually spend time with their family.
+> Trasforma con «si»: In Italia la gente cena tardi. → In Italia si cena tardi = In Italy people have dinner late.
+> Trasforma con «si»: La domenica ci alziamo tardi. → La domenica ci si alza tardi = On Sundays we get up late.
+> Si è ___ (arrivare) in ritardo e si è perso il treno. → arrivati = We arrived late and missed the train. // Arrivare takes essere → -i.
+! Quando si è stanco, si sbaglia facilmente. → stanco > stanchi = When you're tired, you easily make mistakes.
+~ A forza di spettegolare si è fatto tardi. = What with all the gossiping, it got late.
+@ Non si parla con la bocca piena! → Che cosa vuol dire? {È maleducazione | È impossibile | È vietato dalla legge} = Don't talk with your mouth full!
+& amaro = come il caffè senza zucchero | dolce = come il miele | salato = come l'acqua del mare | aspro = come il limone
+
+### Costruisci
+In questo ufficio si lavora troppo e ci si diverte poco. = In this office we work too much and have too little fun.
+Quando si è innamorati, non si mangia e non si dorme. = When you're in love, you don't eat and you don't sleep.
+Come si dice «gossip» in italiano? — Si dice «pettegolezzo». = How do you say "gossip" in Italian? — You say "pettegolezzo".
+A forza di insistere, l'ha convinta. = By insisting over and over, he convinced her.
+Ci si vede domani alla solita ora? | Ci vediamo domani alla solita ora? = Shall we meet tomorrow at the usual time?
+Ieri si è mangiato benissimo e si è speso poco. = Yesterday we ate very well and spent very little.
+
+## 37 | La moda prima della moda | Si vendono, si affittano
+img: galleria
+goal: Use «si» with an object, the most natural passive in Italian, and never forget the plural.
+breve: **Si + verb + noun**: the verb agrees with the noun: *si vend**e** pane, si vend**ono** libri*.
+breve: Signs lose the space: *Affittasi, Vendesi, Cercasi* (plural *Affittansi camere*).
+breve: In the past the participle agrees too: *Si **sono** spesi molti soldi. Si **è** persa un'occasione.*
+vedi: gym:g08, ref:r005
+parla: I vestiti dicono davvero qualcosa di noi? Che cosa dicono i tuoi?
+
+### Storia
+In inglese chi fa cappelli si chiama «milliner», e pochi sanno perché. = In English someone who makes hats is called a "milliner", and few people know why.
+Nel Cinquecento il «milener» era semplicemente un milanese: nelle sue botteghe di Londra si vendevano guanti, nastri, *spille* e cappelli arrivati da Milano. = In the sixteenth century the "milener" was simply a man from Milan: in his London shops they sold gloves, ribbons, brooches and hats from Milan.
+Insomma, qui *la moda* si esportava già quando la parola non esisteva. = In short, fashion was being exported from here before the word even existed.
+
+Nel 1913, in Galleria, Mario Prada aprì un negozio in cui si potevano comprare *bauli* per i viaggi in nave. = In 1913, in the Galleria, Mario Prada opened a shop where you could buy trunks for sea voyages.
+Nel 1957 un ex studente di medicina, Giorgio Armani, trovò lavoro ai grandi magazzini: preparava le *vetrine*. = In 1957 a former medical student, Giorgio Armani, found work in a department store: he dressed the windows.
+Lì imparò che i vestiti si guardano, ma soprattutto si toccano. = There he learned that clothes are looked at, but above all they are touched.
+Nel 1975, dopo aver venduto il suo Maggiolino, fondò un'azienda con l'amico Sergio Galeotti. = In 1975, after selling his Beetle, he founded a company with his friend Sergio Galeotti.
+Tolse le imbottiture dalle giacche, che diventarono morbide come camicie, e si dice che da allora il *potere* si vesta di grigio. = He took the padding out of jackets, which became as soft as shirts, and they say that ever since then power has dressed in grey.
+
+Oggi, durante la settimana della moda, si affittano balconi, si *improvvisano* sfilate nei garage e non si trova una stanza *nemmeno a pagarla oro*. = Today, during Fashion Week, balconies are rented out, shows are improvised in garages, and you can't find a room for love or money.
+I milanesi si lamentano, naturalmente. = The Milanese complain, naturally.
+Poi si guardano allo specchio, si sistemano il *colletto* ed escono. = Then they look at themselves in the mirror, straighten their collars and go out.
+? Da dove viene la parola inglese «milliner»? {Dal nome di Milano | Da un tipo di cappello | Dal cognome di un sarto}
+? Che lavoro faceva Armani all'inizio? {Preparava vetrine | Curava i malati | Vendeva bauli}
+? Che cosa è difficile trovare durante la settimana della moda? {Una camera | Un vestito | Un caffè}
+
+### Lingua
+#### The passive nobody notices
+*Books are sold here.* English needs a passive; Italian says ***Qui si vendono libri***. The object comes after the verb and secretly becomes the subject, so the verb **agrees** with it:
+
+| Singular | Plural |
+|---|---|
+| *Si vend**e** **vino**.* | *Si vend**ono** **vini**.* |
+| *Si parl**a** **inglese**.* | *Si parl**ano** **quattro lingue**.* |
+| *Si pu**ò** visitare **il museo**.* | *Si poss**ono** visitare **i musei**.* |
+
+> *Si vende libri* is the mistake you will hear even from some Italians. Look for the noun: if it is plural, so is the verb.
+---
+#### With pronouns
+When the noun becomes a pronoun, **lo, la, li, le** go **before** *si* and the verb is singular: *I libri usati? **Li si vende** al mercato.* It is correct but rather stiff: in speech people just say *Si vendono al mercato*. Only **ne** goes after: *Di posti così **se ne trovano** pochi.*
+
+#### In the past
+*Essere*, with full agreement:
+
+- *Si **è** cost**ruita** una nuova linea della metropolitana.*
+- *Si **sono** spes**i** milioni.*
+
+#### Signs and recipes
+- ***Affittasi** appartamento* · ***Vendesi** moto* · ***Cercasi** cameriere* · *Non **si accettano** assegni*
+- *Si **prendono** due uova, si **aggiunge** lo zucchero…* — this is how Italian recipes speak.
+
+### Parole
+la spilla = brooch, pin [f; spilla da balia, safety pin]
+la moda = fashion [f; di moda, fashionable; fuori moda]
+il baule = trunk; (car) boot in some regions [m]
+la vetrina = shop window [f]
+il potere = power [m]
+improvvisare = to improvise [v]
+nemmeno a pagarlo oro = for love or money, not for anything [espr; literally: not even paying its weight in gold]
+il colletto = collar [m]
+
+### Esercizi
+? In questa libreria ___ anche libri usati. {si vendono | si vende | si venduti} = Second-hand books are sold in this bookshop too.
+? Dal terrazzo ___ tutta la città. {si vede | si vedono | si è visto} = From the terrace you can see the whole city.
+? Non ___ le scarpe sul letto: porta male! {si mettono | si mette | ci si mette} = You don't put shoes on the bed: it brings bad luck!
+? Negli ultimi anni ___ molte case nuove. {si sono costruite | si è costruito | si hanno costruito} = In recent years many new houses have been built.
+> Un cartello: ___ appartamenti. (vendere, con «si») → Si vendono / Vendonsi = Apartments for sale.
+> Trasforma con «si»: In Svizzera parlano quattro lingue. → In Svizzera si parlano quattro lingue = Four languages are spoken in Switzerland.
+> Trasforma con «si»: Qui puoi vedere le stelle. → Qui si possono vedere le stelle = Here you can see the stars.
+! In quel negozio si ripara biciclette e motorini. → ripara > riparano = That shop repairs bicycles and scooters.
+~ Prima si sbattono le uova e poi si aggiunge la farina. = First you beat the eggs and then you add the flour.
+@ Cercasi cameriere con esperienza. → Che cos'è? {Un annuncio di lavoro | Una ricetta | Una multa} = Waiter wanted, with experience.
+& affittasi = to let | vendesi = for sale | cercasi = wanted | vietato fumare = no smoking
+
+### Costruisci
+Da qui si vedono le Alpi quando il cielo è pulito. | Da qui si vedono le Alpi quando il cielo è limpido. = From here you can see the Alps when the sky is clear.
+In questo quartiere non si trovano case a meno di mille euro al mese. = In this area you can't find a place for less than a thousand euros a month.
+Come si accendono queste luci? = How do you turn on these lights?
+Si sono dette molte sciocchezze su di lui. = A lot of nonsense has been said about him.
+Si prendono tre mele, si sbucciano e si tagliano a fette. = You take three apples, peel them and slice them.
+Un baule così non lo vendo nemmeno a pagarlo oro. | Un baule così non lo venderei nemmeno a pagarlo oro. = I wouldn't sell a trunk like this for all the money in the world.
+
+## 38 | Una lampada ad arco | Farcela, cavarsela, prendersela
+img: duomomi
+goal: Use farcela, cavarsela, prendersela and sentirsela, the verbs Italians reach for every day.
+breve: **Farcela** = to manage: *Ce la faccio! Ce l'ho fatta!* The **la** never changes.
+breve: **Cavarsela** = to get by: *Me la cavo con l'inglese* · **prendersela** = to take offence: *Non te la prendere*.
+breve: Compound tenses: *farcela* → **avere** (*ce l'ho fatta*); those with *-sela* → **essere** (*me la sono cavata*).
+vedi: gym:g05, ref:r009
+parla: Racconta una volta in cui pensavi di non farcela, e invece ce l'hai fatta.
+
+### Storia
+Il problema era semplice: come si illumina un tavolo al centro della stanza senza fare buchi nel soffitto? = The problem was simple: how do you light a table in the middle of the room without drilling holes in the ceiling?
+Nel 1962 i fratelli Achille e Pier Giacomo Castiglioni guardarono un *lampione*, e ce la fecero. = In 1962 the brothers Achille and Pier Giacomo Castiglioni looked at a street lamp, and they cracked it.
+Un arco d'acciaio lungo due metri parte da un angolo e porta la luce sopra i piatti; in fondo, a fare da peso, un blocco di marmo di sessantacinque chili. = A two-metre steel arc starts from a corner and carries the light over the plates; at the bottom, acting as a counterweight, is a block of marble weighing sixty-five kilos.
+E chi la sposta, una cosa così? = And who's going to move a thing like that?
+Nel marmo c'è un buco: ci si infila un *manico di scopa*, e in due ce la si fa. = There's a hole in the marble: you slip a broom handle through it, and two people can manage it.
+
+Achille diceva ai suoi studenti: «Se non siete *curiosi*, *lasciate perdere*.» = Achille used to tell his students: "If you're not curious, forget it."
+Nello studio teneva centinaia di oggetti senza autore: un paio di occhiali, uno *sgabello* per mungere le mucche, un martello. = In his studio he kept hundreds of objects with no known designer: a pair of glasses, a milking stool, a hammer.
+«Anche chi li ha disegnati» spiegava «se l'è cavata benissimo.» = "Whoever designed these," he would explain, "did a splendid job too."
+Quando un oggetto suo spariva dalle vetrine dei negozi eleganti e finiva in tutte le case, non se la prendeva: era il *complimento* più bello. = When an object of his disappeared from the windows of smart shops and ended up in every home, he didn't mind: it was the finest compliment of all.
+L'*interruttore* che disegnò con il fratello, quello con il clic che *dà soddisfazione*, l'avrete usato mille volte senza saperlo. = The switch he designed with his brother, the one with the satisfying click, you'll have used a thousand times without knowing it.
+? Che problema risolveva la lampada? {Illuminare un tavolo senza bucare il soffitto | Consumare poca elettricità | Illuminare la strada}
+? A che cosa serve il buco nel marmo? {A spostare la lampada | A far passare la luce | A rendere il marmo più bello}
+? Quali oggetti amava Castiglioni? {Oggetti comuni di autore sconosciuto | Solo oggetti di lusso | Solo oggetti antichi}
+
+### Lingua
+#### The mysterious «la»
+Some very common verbs carry a **la** that refers to nothing in particular (once it was *la cosa, la vita, la situazione*). It never changes: always **la**.
+
+| Verb | Meaning | Io |
+|---|---|---|
+| **farcela** | to manage, to make it | *ce la faccio* |
+| **cavarsela** | to get by, to get away with it | *me la cavo* |
+| **prendersela** (con) | to take offence, to get upset (with) | *me la prendo* |
+| **sentirsela** (di) | to feel up to | *me la sento* |
+| **godersela** | to have a good time | *me la godo* |
+| **spassarsela** | to live it up | *me la spasso* |
+
+*Non **me la sento di** guidare.* — I don't feel up to driving. *Non **te la prendere**!* — Don't take it badly!
+---
+#### In the past
+- ***Farcela*** takes **avere**: *Ce l'**ho** fatt**a**! Ce l'**abbiamo** fatt**a**.*
+- All the ones in **-sela** take **essere**, and the participle agrees with **la**: *Me la **sono** cavat**a**. Se l'**è** pres**a** con me. Non se la **sono** sentit**a**.*
+
+> A man too says *me la sono cavat**a***: the participle looks at **la**, not at him.
+
+#### With other verbs
+*Non riesco a **farcela** da solo. Devi **cavartela** senza di me. Non **prendertela**.* With an imperative or an infinitive everything sticks to the end, in one word.
+
+### Parole
+il lampione = street lamp [m]
+il manico di scopa = broom handle, broomstick [m]
+curioso = curious; odd [agg; che curioso!, how odd!]
+lasciare perdere = to forget it, to drop it [espr; lascia perdere!, never mind!]
+lo sgabello = stool [m]
+il complimento = compliment [m; complimenti!, congratulations!]
+l'interruttore = switch [m]
+dare soddisfazione = to be satisfying [espr]
+
+### Esercizi
+? È stata dura, ma alla fine ___! {ce l'abbiamo fatta | ci siamo fatti | ce lo abbiamo fatto} = It was hard, but in the end we made it!
+? Non ___ con me: non è colpa mia. {prendertela | prenderti | prendersela} = Don't take it out on me: it's not my fault.
+? Parli tedesco? — Insomma, ___. {me la cavo | ce la cavo | mi cavo} = Do you speak German? — Well, I get by.
+? Ha la febbre: non ___ di uscire. {se la sente | si sente | ce la sente} = She's got a temperature: she doesn't feel up to going out. // Sentirsela di + infinitive.
+> Al passato prossimo: Me la cavo benissimo. → Me la sono cavata benissimo = I managed very well.
+> Al passato prossimo: Marco se la prende per niente. → Marco se l'è presa per niente = Marco took offence at nothing.
+> Rispondi: Ce la fai a portare le valigie? → Sì, ce la faccio / Ce la faccio / No, non ce la faccio / Non ce la faccio = Can you manage the suitcases? Yes, I can.
+! Paolo se l'è cavato con una multa. → cavato > cavata = Paolo got away with a fine. // The participle agrees with «la».
+~ Lascia perdere: da solo non ce la fai. = Forget it: you can't manage on your own.
+@ Se l'è presa perché non l'ho invitata. → Come si sente? {È offesa | È contenta | È stanca} = She took offence because I didn't invite her.
+& farcela = to make it | cavarsela = to get by | prendersela = to take offence | godersela = to have a great time
+
+### Costruisci
+Non ce la faccio più: ho bisogno di una vacanza. | Non ce la faccio più, ho bisogno di una vacanza. = I can't take it any more: I need a holiday.
+In cucina me la cavo, ma i dolci non mi riescono. = I get by in the kitchen, but desserts aren't my thing.
+Non te la prendere, stavo scherzando! | Non prendertela, stavo scherzando! = Don't take it badly, I was only joking!
+Ce l'hanno fatta per un pelo. = They made it by the skin of their teeth.
+Non me la sono sentita di dirglielo. = I didn't feel up to telling her.
+Lascia perdere, faccio da solo. | Lascia perdere, faccio da sola. | Lascia perdere, ci penso io. = Never mind, I'll do it myself.
+
+## 39 | L'acqua sotto le strade | Andarsene, fregarsene, smetterla
+img: duomomi
+goal: Leave, not care and tell someone to stop, with the right pronouns in every tense.
+breve: **Andarsene** = to leave (a place, for good): *Me ne vado. Se n'è andata. Vattene! Andiamocene.*
+breve: **Fregarsene** (informal) = not to care: *Me ne frego.* Politer: *non me ne importa, non m'interessa*.
+breve: **Smetterla, piantarla, finirla** = to stop it: *Smettila! Piantatela! Finiamola qui.*
+vedi: gym:g05, ref:r009
+parla: Se si potesse riportare alla luce qualcosa di scomparso nella tua città, che cosa sceglieresti?
+
+### Storia
+Milano era una città d'acqua, e se n'è dimenticata. = Milan was a city of water, and it has forgotten.
+Per secoli i Navigli l'avevano circondata come un anello; Leonardo ne aveva studiato le *chiuse*, e le barche arrivavano fino al centro, cariche di marmo, carbone e formaggi. = For centuries the canals had encircled it like a ring; Leonardo had studied their locks, and boats would come right into the centre, laden with marble, coal and cheeses.
+Poi arrivarono le automobili, e a qualcuno quell'acqua verde cominciò a sembrare vecchia, *puzzolente*, di troppo. = Then came the motor car, and to some people that green water began to seem old, smelly, in the way.
+Nel marzo del 1929 cominciarono a coprirla; chi abitava lungo il canale protestò, ma il Comune *se ne infischiò|infischiarsene*, e in un anno l'acqua se ne andò sotto l'*asfalto*. = In March 1929 they began to cover it; those who lived along the canal protested, but the Council couldn't have cared less, and within a year the water had vanished beneath the asphalt.
+
+Restarono scoperti solo i canali *fuori mano*, a Porta Ticinese, dove le lavandaie battevano i panni sulla pietra. = Only the canals off the beaten track were left open, at Porta Ticinese, where washerwomen beat their laundry on the stone.
+Lì, in una casa piena di mozziconi e di *rossetti*, visse Alda Merini, la poetessa. = There, in a house full of cigarette ends and lipsticks, lived Alda Merini, the poet.
+Aveva passato anni in *manicomio*, e se ne andò in giro per tutta la vita con la testa alta, fregandosene dei benpensanti. = She had spent years in an asylum, and all her life she went about with her head held high, not giving a damn about respectable opinion.
+Scriveva sui muri di casa i numeri di telefono, e regalava versi a chi le offriva una sigaretta. = She wrote phone numbers on the walls of her house, and gave away verses to anyone who offered her a cigarette.
+
+Ogni tanto qualcuno propone di riaprire i Navigli, e qualcun altro sbuffa: «Smettetela di sognare!» = Every so often someone suggests reopening the canals, and someone else snorts: "Stop dreaming!"
+Ma l'acqua è ancora lì sotto, e non ha nessuna intenzione di andarsene. = But the water is still down there, and it has no intention of leaving.
+? Perché coprirono i canali? {Per fare spazio alle automobili | Perché erano ghiacciati | Perché Leonardo li aveva sbagliati}
+? Dove viveva Alda Merini? {Vicino ai canali rimasti aperti | In Galleria | Fuori Milano}
+? Che cosa propone qualcuno ogni tanto? {Di riaprire i Navigli | Di coprire gli ultimi canali | Di costruire un porto}
+
+### Lingua
+#### Verbs with «ne»
+**Andarsene** is not just *andare*: it says you are leaving the place where you are, often for good.
+
+| | presente | passato prossimo |
+|---|---|---|
+| io | ***me ne** vado* | *me ne sono andato/a* |
+| tu | ***te ne** vai* | *te ne sei andato/a* |
+| lui, lei | ***se ne** va* | *se **n'è** andato/a* |
+| noi | ***ce ne** andiamo* | *ce ne siamo andati/e* |
+
+Imperative: ***Vattene!** · **Andatevene!** · **Andiamocene!** · Se ne vada!*
+
+The same pattern: ***accorgersene, dimenticarsene, starsene** (to stay, quietly), **pentirsene, intendersene***.
+---
+#### Not caring, politely and otherwise
+
+| Register | Expression |
+|---|---|
+| neutral | *Non **me ne importa** niente. Non m'interessa.* |
+| informal | *Chi **se ne frega**! **Me ne infischio**.* |
+| polite | *Per me è indifferente.* |
+
+*Fregarsene* is not exactly vulgar, but keep it for friends.
+
+#### Telling people to stop
+**Smetterla, piantarla, finirla** carry the same mysterious **la** as yesterday's verbs: ***Smettila** di ridere! **Piantatela!** Vuoi **finirla**?* Here the past takes **avere**: *Finalmente **l'hanno smessa***.
+
+> *Smettere* on its own is followed by **di**: *Ho smesso **di** fumare.*
+
+### Parole
+la chiusa = (canal) lock [f]
+puzzolente = smelly, stinking [agg; la puzza, stink; puzzare]
+infischiarsene = not to give a hoot [v; me ne infischio]
+l'asfalto = asphalt, tarmac [m]
+fuori mano = out of the way, off the beaten track [espr]
+il rossetto = lipstick [m]
+il manicomio = asylum, madhouse [m; asylums were abolished in Italy by law in 1978]
+
+### Esercizi
+? È tardi: ___. {ce ne andiamo | ci ne andiamo | se ne andiamo} = It's late: we're leaving.
+? È uscita dalla stanza e ___ senza salutare. {se n'è andata | s'è ne andata | se n'ha andata} = She walked out of the room and left without saying goodbye.
+? Basta! ___ di urlare! {Smettetela | Smettete la | Vi smettete} = That's enough! Stop shouting!
+? Il compleanno di mamma! Me ___ completamente dimenticato. {ne sono | lo sono | ci sono} = Mum's birthday! I completely forgot about it.
+> Con il «Lei»: Vattene! → Se ne vada = Go away!
+> Al passato prossimo: I miei amici se ne vanno presto. → I miei amici se ne sono andati presto = My friends left early.
+> Più educato di «chi se ne frega»: Non me ne ___ niente. (importare) → importa = I don't care at all.
+! Ho freddo: andiamocine a casa! → andiamocine > andiamocene = I'm cold: let's go home!
+~ Se ne stava in un angolo e non parlava con nessuno. = She kept to herself in a corner and didn't speak to anyone.
+@ È un ristorante un po' fuori mano. → Com'è? {Difficile da raggiungere | Molto caro | In centro} = It's a restaurant a bit off the beaten track.
+& me ne vado = I'm leaving | me ne pento = I regret it | me ne intendo = I know about these things | me ne infischio = I couldn't care less
+
+### Costruisci
+Se n'è andata senza dire una parola. | Se ne è andata senza dire una parola. = She left without saying a word.
+Smettila di guardare il telefono e ascoltami! = Stop looking at your phone and listen to me!
+Andiamocene prima che arrivi lui. | Andiamo via prima che arrivi lui. = Let's leave before he arrives.
+Di quello che pensa la gente me ne infischio. | Me ne infischio di quello che pensa la gente. | Me ne frego di quello che pensa la gente. = I don't give a hoot what people think.
+Ho comprato una casa fuori mano e non me ne sono mai pentito. | Ho comprato una casa fuori mano e non me ne sono mai pentita. = I bought a house off the beaten track and I've never regretted it.
+Ha smesso di fumare e non se n'è accorto nessuno. | Ha smesso di fumare e nessuno se n'è accorto. = He gave up smoking and nobody noticed.
+
+## 40 | Il pane di Toni | Mangiarsi una fetta, mi si è rotto
+img: panettone
+goal: Add the little pronoun that makes Italian sound Italian: mi bevo un caffè, mi si è rotto il telefono.
+breve: *Mangiarsi, bersi, leggersi, guardarsi* = to do it with pleasure, all of it: *Mi sono mangiato mezzo panettone*.
+breve: Accidents: **si** + verb, and **mi, ti, gli, le** for the victim: *Mi **si è rotto** il bicchiere*.
+breve: So nobody is to blame: *Le è caduto il vaso* (not *lei ha fatto cadere*).
+vedi: gym:g04, ref:r003, luogo:panettone
+parla: Racconta un disastro in cucina: che cosa ti si è bruciato, rotto, rovesciato?
+
+### Storia
+Vigilia di Natale, fine del Quattrocento, cucine del castello. = Christmas Eve, the end of the fifteenth century, the castle kitchens.
+Gli invitati di Ludovico il Moro si sono già mangiati i capponi, e aspettano il dolce. = Ludovico il Moro's guests have already wolfed down the capons and are waiting for dessert.
+Ma il cuoco è pallido: il dolce gli si è bruciato, e gli è rimasto solo un mucchio di *cenere*. = But the cook is pale: his cake has burnt, and all he has left is a heap of ashes.
+
+A quel punto si fa avanti lo *sguattero*, un ragazzino di nome Toni, che per sé aveva preparato una *pagnotta* con gli *avanzi*: farina, burro, uova, uvetta e scorza d'agrumi. = At that point the scullery boy steps forward, a lad named Toni, who had made himself a loaf from the leftovers: flour, butter, eggs, raisins and citrus peel.
+«Si potrebbe servire questa» dice. = "We could serve this," he says.
+Il cuoco, che non ha niente da perdere, la manda in tavola e si nasconde dietro una tenda. = The cook, who has nothing to lose, sends it to the table and hides behind a curtain.
+Gli ospiti se la finiscono in un attimo, e il duca vuole sapere come si chiama. = The guests polish it off in no time, and the duke wants to know what it's called.
+«L'è 'l pan del Toni.» = "It's Toni's bread," in the dialect of Milan.
+
+È solo una leggenda, naturalmente, ma i milanesi se la raccontano volentieri. = It's only a legend, of course, but the Milanese love telling it to one another.
+Il panettone alto che conosciamo è molto più giovane: nel 1919 Angelo Motta *lievitò|lievitare* la pasta tre volte e la fasciò con la carta, così crebbe verso il cielo. = The tall panettone we know is much younger: in 1919 Angelo Motta left the dough to rise three times and wrapped it in paper, so it grew towards the sky.
+A Natale tutti ne tengono da parte una fetta, e se la mangiano, dura come un sasso, il 3 febbraio, giorno di san Biagio: *protegge* la gola. = At Christmas everyone sets aside a slice, and they eat it, as hard as a rock, on 3 February, Saint Blaise's day: it protects the throat.
+E fa tornare la voglia di aspettare un altro Natale. = And it makes you want to wait for another Christmas.
+? Che cosa era successo al cuoco? {Gli si era bruciato il dolce | Gli era caduto il cappone | Si era ammalato}
+? Con che cosa aveva preparato il suo pane Toni? {Con quello che era avanzato | Con ingredienti rubati al duca | Con farina di castagne}
+? Perché si conserva una fetta fino al 3 febbraio? {Secondo la tradizione protegge la gola | Per darla agli animali | Perché allora è più morbida}
+
+### Lingua
+#### Doing it with gusto
+*Mangio una mela* is information. ***Mi mangio** una mela* is pleasure: I'm having it, all of it, for myself.
+
+The pronoun says «for my own satisfaction», and it goes with eating, drinking, reading, watching, buying, resting:
+
+- ***Mi bevo** un caffè e arrivo.*
+- *Stasera **ci guardiamo** un film.*
+- ***Si è comprata** una moto!*
+- *E poi **me la sono finita** tutta.*
+
+With the pronoun, the past takes **essere**: *Ho mangiato una pizza* → *Mi **sono** mangiat**o** una pizza* (or *mangiat**a***, agreeing with the pizza: both are used).
+---
+#### Things that happen to you
+English says «**I broke** my glass», «**My phone** died on me». Italian tells it as an accident: the thing does it, and you suffer it.
+
+| Literally | Italian |
+|---|---|
+| the glass broke itself to me | *Mi **si è rotto** il bicchiere.* |
+| the cake burnt itself to him | *Gli **si è bruciato** il dolce.* |
+| the vase fell to her | *Le **è caduto** il vaso.* |
+| the train ran away to us | *Ci **è scappato** il treno!* |
+
+Order: person first, then **si**: ***mi si, ti si, gli si, le si, ci si, vi si***.
+
+> A wonderful alibi: *Mamma, **si è rotto** il vaso!* Nobody was there.
+
+#### «To me, dear»
+Grandmothers go one step further: *Come **mi** sei dimagrito! Non **mi** prendere freddo!* The *mi* adds nothing but affection.
+
+### Parole
+la cenere = ash [f]
+lo sguattero = scullery boy, kitchen hand [m]
+la pagnotta = loaf [f]
+gli avanzi = leftovers [mp; avanzare, to be left over]
+lievitare = to rise (of dough) [v; i prezzi lievitano, prices are soaring; il lievito, yeast]
+proteggere = to protect [v; past participle protetto]
+
+### Esercizi
+? Oh no, ___ il telefono! {mi si è rotto | mi ha rotto | si mi è rotto} = Oh no, my phone's broken!
+? Marta è nei guai: ___ le chiavi in mare. {le sono cadute | è caduta | ha caduto} = Marta is in trouble: her keys fell into the sea.
+? Che fame! ___ un piatto di pasta enorme. {Mi mangerei | Mangeremi | Mi mangiassi} = I'm so hungry! I could eat a huge plate of pasta.
+? Il latte sul fuoco ___ mentre parlavo al telefono. {mi si è rovesciato | mi ha rovesciato | si è rovesciatomi} = The milk on the stove boiled over while I was on the phone.
+> Dillo come un incidente (a me, rompersi): ___ gli occhiali. → Mi si sono rotti = I broke my glasses.
+> Dillo come un incidente (a lui, bruciarsi): ___ l'arrosto. → Gli si è bruciato = He burnt the roast.
+> Aggiungi il pronome: Stasera leggo un bel libro. → Stasera mi leggo un bel libro = Tonight I'm going to read myself a good book.
+! Ho rotto un braccio sciando. → Ho rotto > Mi sono rotto / Mi sono rotta = I broke my arm skiing. // Rompersi un braccio.
+~ Si è bevuto tutta la bottiglia da solo. = He drank the whole bottle by himself.
+@ Mi si è spenta la candela. → Di chi è la colpa? {Di nessuno: è successo | Di chi parla | Di chi ascolta} = My candle went out.
+& il dolce = si è bruciato | il bicchiere = si è rotto | il vino = si è rovesciato | la batteria = si è scaricata
+
+### Costruisci
+Mi si è scaricato il telefono e non ho potuto avvisarti. = My phone died and I couldn't let you know.
+Ci siamo mangiati un panettone intero in due. = The two of us ate a whole panettone.
+A mia nonna è caduto un vaso, ma non si è rotto. | È caduto un vaso a mia nonna, ma non si è rotto. = My grandmother dropped a vase, but it didn't break.
+Adesso mi siedo e mi bevo un caffè in pace. | Ora mi siedo e mi bevo un caffè in pace. = Now I'm going to sit down and have a coffee in peace.
+Con gli avanzi di ieri si può fare una minestra. | Con gli avanzi di ieri si può fare una zuppa. = You can make a soup with yesterday's leftovers.
+Gli si è bruciata la cena e abbiamo ordinato una pizza. = He burnt the dinner and we ordered a pizza.
+
+## 41 | Grattacieli, start-up e affitti | Fare carriera, dare le dimissioni
+img: galleria
+goal: Talk about work like an adult: contracts, promotions, resigning, being hired and fired.
+breve: **Assumere** ↔ **licenziare** · *dare le dimissioni* (to resign) · *andare in pensione*.
+breve: *Un contratto **a tempo indeterminato** / determinato* · *lavorare **in nero*** (off the books) · *aprire la **partita IVA***.
+breve: *Fare carriera, fare la gavetta, fare gli straordinari*: Italian work is all **fare**.
+vedi: dialogo:d02, dialogo:d15, lettura:l02
+parla: Vivi per lavorare o lavori per vivere? Racconta il lavoro migliore e quello peggiore che hai fatto.
+
+### Storia
+Mi chiamo Davide, ho ventinove anni e sono arrivato dalla Calabria con una laurea e due valigie. = My name is Davide, I'm twenty-nine and I came up from Calabria with a degree and two suitcases.
+Il primo anno *ho fatto la gavetta|fare la gavetta*: caffè, fotocopie e un rimborso spese con cui non pagavo nemmeno il tram. = My first year I started at the very bottom: coffees, photocopies and an expenses allowance that didn't even cover the tram.
+Il secondo anno mi hanno chiesto di aprire la *partita IVA*, che è un modo elegante per dire: lavori come un dipendente, ma se ti ammali sono fatti tuoi. = The second year they asked me to go self-employed, which is an elegant way of saying: you work like an employee, but if you get ill that's your problem.
+Finalmente, l'estate scorsa, mi hanno *assunto|assumere* *a tempo indeterminato*. = At last, last summer, they took me on with a permanent contract.
+Mia madre ha pianto al telefono, come se mi fossi sposato. = My mother cried on the phone, as if I'd got married.
+
+Dalla finestra dell'ufficio vedo il Bosco Verticale, due torri con più alberi di un parco: è bellissimo, e un appartamento lì dentro non me lo potrei permettere nemmeno in tre vite. = From the office window I can see the Bosco Verticale, two towers with more trees than a park: it's beautiful, and I couldn't afford a flat in there in three lifetimes.
+La mia stanza, in fondo alla metropolitana, si mangia metà della *busta paga*. = My room, at the end of the underground line, eats up half my pay.
+Qui si dicono «call», «deadline» e «meeting» anche quando si parla con il gatto; si fanno gli *straordinari* e si dice che è *passione*. = Here people say "call", "deadline" and "meeting" even when they're talking to the cat; they do overtime and say it's passion.
+Il mio collega Luca ha *dato le dimissioni|dare le dimissioni* ed è tornato in Puglia a fare l'olio. = My colleague Luca has resigned and gone back to Puglia to make olive oil.
+Lo prendiamo in giro tutti. = We all make fun of him.
+Poi, la sera, sul tram, guardiamo le sue foto, e nessuno ride più. = Then, in the evening, on the tram, we look at his photos, and nobody's laughing any more.
+? Perché la madre di Davide ha pianto? {Perché ha un contratto fisso | Perché si è sposato | Perché è tornato a casa}
+? Quanto gli costa la stanza? {Circa metà dello stipendio | Un terzo dello stipendio | Tutto lo stipendio}
+? Che cosa provano i colleghi per Luca, in fondo? {Un po' d'invidia | Rabbia | Indifferenza}
+
+### Lingua
+#### The words of work
+
+| Getting in | Getting out |
+|---|---|
+| *fare domanda, mandare il curriculum* | *dare le dimissioni, dimettersi* |
+| *fare un colloquio* | *essere licenziato* |
+| *essere **assunto*** | *andare in pensione* |
+
+- ***Un contratto** a tempo determinato / indeterminato, part-time, uno stage*
+- ***Lo stipendio** lordo* (gross) *e **netto*** (net); *la tredicesima*, an extra month's pay at Christmas
+- *le ferie* (paid holiday) · *il permesso* (time off) · *la malattia* (sick leave) · *lo sciopero* (strike)
+
+> **La ditta, l'azienda, la società, l'impresa**: all «company». *Fabbrica* is only a factory, and *firma* is a signature!
+---
+#### Fare, dare, prendere
+
+- ***fare** carriera, la gavetta, gli straordinari, sciopero, un colloquio*
+- ***dare** le dimissioni, il preavviso, una mano*
+- ***prendere** un giorno di ferie, l'aspettativa, un impegno*
+
+#### What do you do?
+*Che lavoro **fai**? — **Faccio l'**infermiera.* (article!) or ***Sono** infermiera.* (no article). *Lavoro **in** banca, **in** proprio* (for myself), ***per** una rivista, **come** grafica, **da** casa.*
+
+#### Slang with a smile
+In Milan nobody works: everybody *«fattura»*, literally «invoices».
+
+### Parole
+fare la gavetta = to work one's way up from the bottom [espr; la gavetta, a soldier's mess tin]
+la partita IVA = VAT number; self-employed status [f; lavorare a partita IVA]
+assumere = to hire; to take on [v; past participle assunto]
+a tempo indeterminato = permanent (contract) [espr]
+la busta paga = payslip, pay packet [f]
+gli straordinari = overtime [mp]
+la passione = passion [f]
+dare le dimissioni = to resign, to hand in one's notice [espr; or dimettersi]
+
+### Esercizi
+? Dopo sei mesi di prova l'hanno ___. {assunta | presa in giro | licenziato} = After a six-month trial they took her on.
+? Era stufo del capo e ha ___ le dimissioni. {dato | fatto | preso} = He was fed up with his boss and handed in his notice.
+? Mia sorella ___ l'avvocato a Bari. {fa | è | lavora} = My sister is a lawyer in Bari. // With the article → fare.
+? Ha un contratto ___: può chiedere un mutuo. {a tempo indeterminato | a tempo perso | in nero} = She has a permanent contract: she can apply for a mortgage.
+> Il contrario di «assumere»: → licenziare = to fire, to make redundant
+> Tutti ___ (fare) gli straordinari, ma nessuno li paga. → fanno = Everyone does overtime, but nobody pays for it.
+> Domani non lavoro: ho preso un giorno di ___. (vacanza pagata) → ferie = I'm not working tomorrow: I've taken a day off.
+! Mio padre lavora per una firma tedesca. → firma > ditta / azienda / società = My father works for a German company. // La firma = signature.
+~ Prima di fare carriera ha fatto tanta gavetta. = Before moving up in his career he started at the very bottom.
+@ Lavora in proprio da due anni. → Chi è il suo capo? {Nessuno, lavora per sé | Suo padre | Una multinazionale} = She's been working for herself for two years.
+& fare = carriera | dare = le dimissioni | mandare = il curriculum | sostenere = un colloquio
+
+### Costruisci
+Mi hanno assunto a tempo indeterminato! | Mi hanno assunta a tempo indeterminato! = I've been given a permanent contract!
+Se non mi pagano gli straordinari, do le dimissioni. | Se non mi pagano gli straordinari, mi dimetto. = If they don't pay me overtime, I'm resigning.
+Che lavoro fai? — Faccio la traduttrice, lavoro in proprio. | Che lavoro fai? — Faccio il traduttore, lavoro in proprio. = What do you do? — I'm a translator, I work for myself.
+L'affitto si mangia metà del mio stipendio. | L'affitto si mangia metà dello stipendio. = The rent eats up half my salary.
+Ha fatto dieci anni di gavetta prima di diventare chef. = He worked his way up for ten years before becoming a chef.
+Una casa in centro non ce la possiamo permettere. | Non ci possiamo permettere una casa in centro. = We can't afford a place in the centre.
+
+## 42 | Ripasso della settimana 6
+img: galleria
+
+### Romanzo | 6 | Un'offerta | Milano
+Il messaggio arrivò il giorno dopo la prima puntata del podcast: «Ho ascoltato. Notevole. Si pranza insieme? R. Valli». = The message came the day after the podcast's first episode: "I listened. Remarkable. Shall we have lunch? R. Valli".
+Riccardo Valli aveva un ufficio al ventesimo piano, un completo grigio e un sorriso che si accendeva e si spegneva come una lampada. = Riccardo Valli had an office on the twentieth floor, a grey suit and a smile that switched on and off like a lamp.
+Produceva serie televisive. = He produced television series.
+«Me la cavo» disse, indicando una parete piena di premi. = "I get by," he said, pointing at a wall full of awards.
+
+Si mangiò poco e si parlò molto, soprattutto lui. = We ate little and talked a lot, or rather he did.
+«La storia è bella, ma così com'è non si vende. Un tecnico, una hostess, delle cartoline… Il pubblico si addormenta! E se questo Tommaso fosse una spia? E se la nonna sapesse?» = "It's a nice story, but it won't sell as it is. A sound engineer, a hostess, some postcards… The audience will fall asleep! What if this Tommaso were a spy? What if your grandmother knew?"
+«Non era una spia» dissi. «Registrava la neve.» = "He wasn't a spy," I said. "He recorded snow."
+«Appunto. Le storie vere, signorina Hartley, sono sempre un po' noiose. Basta migliorarle.» = "Exactly. True stories, Miss Hartley, are always a bit dull. You just have to improve them."
+Mi mise davanti un foglio, e sul foglio una cifra. = He put a sheet of paper in front of me, and on the paper a figure.
+Con quella cifra a Bristol ci si compra una casa. = With that kind of money you can buy a house in Bristol.
+«Lei mi dà le bobine e i diritti, e se ne torna a casa tranquilla.» = "You give me the reels and the rights, and you go home with your mind at rest."
+
+Fu allora che vidi la fotografia sulla scrivania: un uomo con gli stessi occhi di Valli, davanti alla RAI di Torino. = It was then that I saw the photograph on the desk: a man with the same eyes as Valli, in front of the RAI building in Turin.
+«Suo padre?» = "Your father?"
+La lampada si spense. = The lamp went out.
+«Dirigente» disse, e girò la cornice contro il muro. = "An executive," he said, and turned the frame to the wall.
+
+Non so se mi si leggeva in faccia la rabbia, o la paura. = I don't know whether it was anger or fear that showed on my face.
+Pensai a mia nonna, che non se la prendeva mai con nessuno, tranne con chi non ascolta. = I thought of my grandmother, who never got cross with anyone, except with people who don't listen.
+«Grazie per il pranzo» dissi. «Non se ne fa niente.» = "Thank you for lunch," I said. "It's not going to happen."
+Lui non si scompose. = He didn't turn a hair.
+«Ci pensi. Prima o poi tutti hanno bisogno di qualcuno che gli finisca la storia.» = "Think about it. Sooner or later everybody needs someone to finish their story for them."
+Me ne andai a piedi, venti piani di scale, perché non avevo voglia di aspettare l'ascensore con lui che mi guardava. = I left on foot, twenty floors of stairs, because I didn't feel like waiting for the lift with him watching me.
+? Che cosa vorrebbe fare Valli della storia? {Cambiarla per venderla meglio | Lasciarla com'è | Pubblicarla gratis}
+? Che cosa offre a Emma? {Molti soldi per le bobine e i diritti | Un lavoro a Milano | Una casa a Bristol}
+? Che cosa succede quando Emma nota la fotografia? {Valli smette di sorridere | Valli si commuove | Valli le racconta tutto}
+? Come finisce l'incontro? {Emma rifiuta e se ne va | Emma firma | Emma chiede più soldi}
+
+### Costruisci
+Così com'è, la storia non si vende. = As it is, the story won't sell.
+Me ne sono andata senza finire il pranzo. | Me ne sono andato senza finire il pranzo. | Me ne andai senza finire il pranzo. = I left without finishing my lunch.
+Non se l'è presa: ha sorriso e ha cambiato discorso. | Non se la prese: sorrise e cambiò discorso. = He didn't take offence: he smiled and changed the subject.
+Per telefono non si dicono certe cose. | Certe cose non si dicono per telefono. | Certe cose non si dicono al telefono. = There are things you don't say over the phone.
+Mi si è spento il registratore proprio sul più bello. = My recorder switched itself off just at the best bit.
+Ci si vede poco, ma ci si vuole bene. = We don't see much of each other, but we're fond of each other.
+
+### Tocca a te | Come si vive nella mia città
+it: Un italiano sta per trasferirsi nella tua città. Spiegagli come si vive lì: a che ora si mangia, come ci si muove, che cosa si fa la domenica, che cosa non si deve fare mai.
+en: An Italian is about to move to your city. Explain what life is like there: what time people eat, how they get around, what they do on Sundays, what you should never do.
+- At least six sentences with «si» (si mangia, si vedono, si può…), two of them plural
+- One «ci si» (ci si sveglia, ci si saluta…)
+- Two verbs with attitude: cavarsela, prendersela, farcela, andarsene…
+- One rule for newcomers and one honest complaint
+modello: Caro Matteo, benvenuto a Bristol! Qui si cena presto: alle sette i ristoranti sono già pieni, e alle dieci si va a dormire. Ci si muove in bicicletta, ma attento alle salite: all'inizio non ce la farai, poi ci si abitua. La domenica si passeggia al porto e si mangiano enormi colazioni a mezzogiorno. Si parla sempre del tempo, anche con gli sconosciuti: è un modo per dire «ti ho visto». Se qualcuno ti dice «interesting», non prendertela, ma sappi che non gli è piaciuto. Non si salta mai la fila, per nessun motivo! Le case si affittano in un giorno e costano troppo. Però si vedono tramonti incredibili, e nessuno se ne vuole andare più.

@@ -1,0 +1,562 @@
+# Settimana 31 | Abruzzo: terra, mare, roccia | Reporting and explaining: summaries, causes, space, sources, definitions, taste | Abruzzo
+
+## 211 | Fontamara | Riassumere
+img: gransasso
+goal: Riassumere un libro in cento parole, in quaranta, in dieci. In una.
+breve: Quattro mosse: **cancella** i dettagli, **allarga** (*pane, latte, uova → la spesa*), **unisci**, **riscrivi**.
+breve: Presente, terza persona, niente *secondo me*. *Il libro **tratta di**…*, mai ~~si tratta di~~.
+breve: Per chiudere: ***in breve*** · ***in sintesi*** · ***per farla breve***
+vedi: gym:g11, gym:g09, luogo:gransasso
+parla: Riassumi in un minuto un film che hai visto. Poi in dieci secondi. Poi in una parola.
+
+### Storia
+Compito: *riassumere* «Fontamara», il romanzo che Ignazio Silone scrisse in esilio, in Svizzera. In cento parole, in quaranta, in dieci, in una. = Assignment: summarise "Fontamara", the novel Ignazio Silone wrote in exile, in Switzerland. In a hundred words, in forty, in ten, in one.
+
+Fontamara è un villaggio poverissimo d'Abruzzo. Una sera gli tolgono la luce; poi gli tolgono l'acqua. Il *ruscello* che bagna i campi lo vuole un uomo ricco, arrivato da poco. I contadini, i *cafoni|il cafone*, protestano. = Fontamara is a desperately poor village in Abruzzo. One evening they cut off its light; then they cut off its water. The stream that waters the fields is wanted by a rich man, a newcomer. The peasants, the cafoni, protest.
+Un avvocato, che si dice loro amico, propone un accordo: tre quarti dell'acqua a lui e tre quarti a voi. E non per cinquant'anni: soltanto per dieci *lustri|il lustro*. I cafoni ringraziano. = A lawyer, who calls himself their friend, proposes a deal: three quarters of the water to him and three quarters to you. And not for fifty years: only for ten lustra. The cafoni thank him.
+Quando scoprono l'*imbroglio*, uno di loro *alza la testa|alzare la testa* e muore in prigione. Gli altri stampano un giornale con una domanda sola: «Che fare?». Una notte arrivano i fascisti. Poi, a Fontamara, soltanto silenzio. = When they discover the swindle, one of them stands up for himself and dies in prison. The others print a newspaper with a single question: "What is to be done?" One night the fascists come. Then, in Fontamara, only silence.
+
+Un ricco porta via l'acqua a un villaggio di contadini. Un avvocato li inganna con parole difficili e conti impossibili; loro ringraziano. Quando capiscono, uno muore in prigione. Gli altri scrivono la verità su un giornale, e la *pagano cara|pagare caro*. = A rich man takes the water from a peasant village. A lawyer deceives them with difficult words and impossible sums; they thank him. When they understand, one dies in prison. The others write the truth in a newspaper, and pay dearly for it.
+
+Rubano l'acqua a chi non sa contare. Imparerà. Troppo tardi. = They steal the water from people who can't count. They'll learn. Too late.
+
+Acqua. = Water.
+
+(Sotto, in rosso: «Perfetto. Adesso, però, leggi il libro.») = (Underneath, in red: "Perfect. Now, though, read the book.")
+? Che cosa non torna nell'accordo dell'avvocato? {Tre quarti più tre quarti fa più di uno | L'acqua finirebbe in un anno | Il ruscello non esiste}
+? Quanto durano dieci lustri? {Cinquant'anni | Dieci anni | Cento giorni}
+? Che cosa vuole dire la nota in rosso? {Un riassunto non basta | Il riassunto è sbagliato | Il libro è troppo lungo}
+
+### Lingua
+#### Quattro mosse
+1. **Cancella**: esempi, aggettivi, nomi che non tornano più.
+2. **Allarga**: *pane, latte, uova → **la spesa***. *Si alza, si lava, si veste → **si prepara***.
+3. **Unisci**: *Quando ebbero scoperto l'imbroglio, protestarono → **Scoperto** l'imbroglio, protestarono.*
+4. **Riscrivi** con parole tue: se copi, non hai capito.
+---
+#### Le regole della casa
+- Il tempo è il **presente**: *Una sera gli **tolgono** la luce.*
+- La persona è la **terza**. Niente *io*, niente *secondo me*.
+- Le battute diventano racconto: *«Dividiamo!» → L'avvocato **propone di** dividere.*
+
+| | |
+|---|---|
+| *il libro **tratta di**, **parla di*** | l'argomento |
+| *l'autore **racconta**, **descrive*** | i fatti |
+| *l'autore **sostiene che**, **si chiede se*** | le idee |
+| *il libro **si conclude con**, **si apre con*** | la forma |
+
+~~Il libro si tratta di un villaggio~~ → *Il libro **tratta di** un villaggio.*
+---
+#### Per arrivare in fondo
+*in breve · in sintesi · in due parole · **per farla breve** · **morale della favola***
+
+> Dieci *lustri* sono cinquant'anni. Chi conosce le parole, a Fontamara, si tiene l'acqua. Silone l'aveva capito bene.
+
+### Parole
+riassumere = to summarise [v; ho riassunto; il riassunto]
+il ruscello = stream, brook [m]
+il cafone = (once) poor peasant; (today) boor, lout [m; la cafona]
+il lustro = period of five years; shine [m]
+l'imbroglio = swindle, con [m; l'imbroglione]
+alzare la testa = to stand up for oneself [espr]
+pagare caro = to pay dearly for [espr; l'ha pagata cara]
+
+### Esercizi
+? Come riassumi «pane, latte, uova e formaggio»? {La spesa | La fame | Il forno} = How do you sum up "bread, milk, eggs and cheese"?
+? Il romanzo tratta ___ un villaggio senz'acqua. {di | a | con} = The novel is about a village without water.
+? In un riassunto, di solito, si usa il ___. {presente | futuro | condizionale} = In a summary you normally use the present.
+? In un riassunto, dove va la frase «secondo me è noioso»? {Da nessuna parte | All'inizio | Alla fine} = In a summary, where does the sentence "in my opinion it's boring" go?
+? L'autore si chiede ___ sia giusto obbedire. {se | che | quando} = The author wonders whether it is right to obey.
+> Unisci: Quando ebbero scoperto l'imbroglio, protestarono. → ___ l'imbroglio, protestarono. → Scoperto / Avendo scoperto = Having discovered the swindle, they protested.
+> Unisci: Siccome non sapevano contare, firmarono. → Non ___ contare, firmarono. → sapendo = Not knowing how to count, they signed.
+> Racconta la battuta: «Dividiamo l'acqua!» → L'avvocato propone di ___ l'acqua. → dividere / dividersi / dividerci = The lawyer suggests dividing the water.
+! Il film si tratta di un furto. → si tratta > tratta = The film is about a theft.
+~ Per farla breve, li hanno imbrogliati tutti. = To cut a long story short, they were all swindled.
+@ È un libro di mille pagine, ma si riassume in una riga. → Che cosa vuol dire? {La storia è semplice | Il libro è corto | Manca una riga} = It's a thousand-page book, but you can sum it up in one line.
+& pane, latte, uova = la spesa | si lava, si veste = si prepara | pioggia, vento, neve = il maltempo | treni, autobus, tram = i mezzi pubblici
+
+### Costruisci
+Il romanzo racconta la storia di un villaggio senz'acqua. | Il romanzo racconta la storia di un villaggio senza acqua. | Il romanzo racconta la storia di un paese senz'acqua. = The novel tells the story of a village without water.
+Per farla breve, abbiamo perso il treno. | Per farla breve, perdemmo il treno. | In breve, abbiamo perso il treno. = To cut a long story short, we missed the train.
+L'autore si chiede chi abbia ragione. | L'autore si domanda chi abbia ragione. = The author wonders who is right.
+Scoperto l'imbroglio, tornarono dall'avvocato. | Dopo aver scoperto l'imbroglio, tornarono dall'avvocato. | Avendo scoperto l'imbroglio, tornarono dall'avvocato. = Having discovered the swindle, they went back to the lawyer.
+Ha alzato la testa e l'ha pagata cara. | Alzò la testa e la pagò cara. = He stood up for himself and paid dearly for it.
+Riassumilo in dieci parole. | Riassumila in dieci parole. | Lo riassuma in dieci parole. | La riassuma in dieci parole. = Summarise it in ten words.
+
+## 212 | Il lago che non c'è più | Provocare, comportare, derivare: cause ed effetti
+img: gransasso
+goal: Dire che cosa causa che cosa, senza ripetere sempre «perché».
+breve: Causa → effetto: ***provocare*** (guai), ***comportare***, ***dare origine a***, ***suscitare*** (emozioni).
+breve: Effetto → causa: ***derivare da***, ***dipendere da***, ***essere dovuto a***.
+breve: *I ritardi sono dovut**i** **alla** neve.* Il participio si accorda.
+vedi: gym:g10, ref:r008, dialogo:d11
+parla: Una piccola causa, un grande effetto: racconta una cosa minima che ti ha cambiato la vita.
+
+### Storia
+SVUOTALAGO. *Bugiardino|il bugiardino*. Leggere bene prima dell'uso. = LAKE-AWAY. Patient leaflet. Read carefully before use.
+
+Che cos'è. Un rimedio contro i laghi che salgono, scendono e allagano i campi. È stato usato in Abruzzo, sul Fucino, allora il terzo lago d'Italia. = What it is. A remedy for lakes that rise, fall and flood the fields. It has been used in Abruzzo, on the Fucino, at the time the third-largest lake in Italy.
+
+Dosi. L'imperatore Claudio prescrisse trentamila uomini per undici anni e una galleria sotto la montagna. Il lago *si restrinse|restringersi*. Poi nessuno pulì più la galleria, e ne *derivò|derivare* il ritorno dell'acqua. = Dosage. The emperor Claudius prescribed thirty thousand men for eleven years and a tunnel under the mountain. The lake shrank. Then nobody cleaned the tunnel any more, and the result was the return of the water.
+Nell'Ottocento il principe Torlonia raddoppiò la dose. «O io prosciugo il Fucino» si racconta che dicesse, «o il Fucino prosciuga me.» Vinse lui. = In the nineteenth century Prince Torlonia doubled the dose. "Either I drain the Fucino," the story goes, "or the Fucino drains me." He won.
+
+Effetti *indesiderati|indesiderato*. La scomparsa di un lago può *provocare* inverni più freddi: gli ulivi non li sopportano. Può *comportare* la fine di un mestiere: i pescatori si sono ritrovati contadini. Casi rari: una barca in soffitta, che nessuno ha il coraggio di buttare. = Side effects. The disappearance of a lake may cause colder winters: olive trees can't bear them. It may entail the end of a trade: the fishermen found themselves farmers. Rare cases: a boat in the attic, which nobody has the heart to throw away.
+
+Avvertenze. Prima di aprire la galleria, Claudio volle una battaglia navale tra condannati a morte. «Quelli che stanno per morire ti salutano!» gridarono. «O forse no» scherzò lui. Lo *presero in parola|prendere in parola*, e nessuno voleva più combattere. = Warnings. Before opening the tunnel, Claudius wanted a naval battle between men condemned to death. "Those who are about to die salute you!" they shouted. "Or maybe not," he joked. They took him at his word, and nobody wanted to fight any more.
+
+Scadenza: nessuna. Il lago non torna. Se però, in una mattina di nebbia, dai paesi lassù si vede qualcosa di bianco e piatto tra i monti, non è un errore. È una *ricaduta*. = Expiry date: none. The lake isn't coming back. If, however, on a foggy morning, from the villages up there you see something white and flat among the mountains, it isn't a mistake. It's a relapse.
+? Perché, dopo Claudio, il lago tornò? {Nessuno si occupava più della galleria | Piovve per undici anni | I pescatori la chiusero}
+? Che cosa è sparito insieme al lago? {Un clima più dolce | La nebbia | Le montagne}
+? Perché i condannati non volevano più combattere? {Avevano preso sul serio una battuta | Il lago era vuoto | Non sapevano nuotare}
+
+### Lingua
+#### Dalla causa all'effetto
+
+| | |
+|---|---|
+| ***provocare, causare*** | di solito guai: *La nebbia **ha provocato** un incidente.* |
+| ***comportare*** | la conseguenza è compresa nel prezzo: *Un cane **comporta** passeggiate sotto la pioggia.* |
+| ***dare origine a*** | nasce qualcosa: *Una sorgente **diede origine alla** città.* |
+| ***suscitare*** | emozioni e reazioni: ***suscitare** curiosità, proteste, risate* |
+| ***far sì che*** + congiuntivo | *Il freddo **fece sì che** gli ulivi **sparissero**.* |
+---
+#### Dall'effetto alla causa
+
+| | |
+|---|---|
+| ***derivare da*** | *La paura dell'acqua gli **deriva da** un vecchio incidente.* |
+| ***dipendere da*** | *Il prezzo **dipende dalla** stagione.* |
+| ***essere dovuto a*** | *Il ritardo **è dovuto alla** neve.* |
+| ***nascere da*** | *Il litigio **è nato da** un malinteso.* |
+
+*Dovuto* si accorda: *i guast**i** sono dovut**i** al freddo*, *la chiusur**a** è dovut**a** al freddo*.
+---
+#### Con la parolina *ne*
+*Nessuno pulì la galleria, e **ne derivò** il ritorno dell'acqua* = da questo derivò.
+*Che cosa **ne consegue**?* = Quali sono le conseguenze?
+
+> «Può avere effetti indesiderati. Leggere attentamente il foglio illustrativo.» In Italia lo dice, velocissima, una voce alla fine di ogni pubblicità di medicine. E *dipende*, da solo, è la risposta italiana a quasi tutto.
+
+### Parole
+il bugiardino = patient information leaflet (literally: little liar) [m]
+restringersi = to shrink, to get narrower [v; si è ristretto; un caffè ristretto]
+derivare = to derive, to result [v; da]
+indesiderato = unwanted [agg; effetti indesiderati = side effects]
+provocare = to cause (trouble); to provoke [v]
+comportare = to entail, to involve [v; ≠ comportarsi]
+prendere in parola = to take (someone) at their word [espr]
+la ricaduta = relapse; knock-on effect [f]
+
+### Esercizi
+? La nebbia ha ___ un incidente. {provocato | derivato | dipeso} = The fog caused an accident.
+? Il nuovo lavoro ___ molti viaggi. {comporta | deriva | suscita} = The new job involves a lot of travelling.
+? Il prezzo ___ dalla stagione. {dipende | comporta | provoca} = The price depends on the season.
+? Il ritardo è ___ alla neve. {dovuto | causato | derivato} = The delay is due to snow.
+? La mostra ha ___ molta curiosità. {suscitato | comportato | dovuto} = The exhibition has aroused a lot of curiosity.
+> L'accordo: I guasti sono ___ (dovere) al freddo. → dovuti = The breakdowns are due to the cold.
+> Una preposizione: Il suo successo deriva ___ un errore. → da = His success comes from a mistake.
+> Il verbo giusto: Avere un cane ___ (comportare) molta pazienza. → comporta = Having a dog involves a lot of patience.
+! La chiusura è dovuta per il maltempo. → per il > al = The closure is due to bad weather.
+~ Dal nulla è nato un grande litigio. = A big quarrel sprang out of nothing.
+@ Può avere effetti indesiderati anche gravi. → Di che cosa si parla? {Di una medicina | Di un treno | Di un dolce} = It may have side effects, even serious ones.
+& la pioggia = le strade allagate | il gelo = gli ulivi morti | una battuta = le risate | un malinteso = un litigio
+
+### Costruisci
+Da che cosa dipende? | Da cosa dipende? | Da che dipende? = What does it depend on?
+Il ritardo è dovuto alla nebbia. = The delay is due to fog.
+Può provocare effetti indesiderati. | Può causare effetti indesiderati. | Può avere effetti indesiderati. = It may cause side effects.
+Scherzavo, ma mi hanno preso in parola. | Stavo scherzando, ma mi hanno preso in parola. | Scherzavo, ma mi hanno presa in parola. | Stavo scherzando, ma mi hanno presa in parola. = I was joking, but they took me at my word.
+Un lavoro così comporta dei rischi. | Un lavoro così comporta rischi. | Un lavoro del genere comporta dei rischi. | Un lavoro del genere comporta rischi. | Un lavoro come questo comporta dei rischi. = A job like that involves risks.
+La sua domanda ha suscitato molta curiosità. | La sua domanda suscitò molta curiosità. = His question aroused a lot of curiosity.
+
+## 213 | Macchine da pesca sul mare | Lungo, accanto, di fronte: lo spazio
+img: polignano
+goal: Dire con precisione dove stanno le cose, e portarci qualcuno.
+breve: ***Lungo, oltre, dietro, sotto, sopra, contro*** + nome, senza altro: *lungo **il** fiume*.
+breve: ***Accanto, davanti, di fronte, vicino, in mezzo, in cima*** + **a**: *davanti **al** cinema*.
+breve: Con un pronome serve **di**: *dietro **di** me, sopra **di** te, contro **di** noi*.
+vedi: gym:g06, ref:r007, luogo:polignano
+parla: Spiega a un amico come si arriva a un posto segreto che conosci. Senza dire i nomi delle strade.
+
+### Storia
+«Calcolo del percorso. Destinazione: *trabocco|il trabocco*. Non lo conosco. Faremo del nostro meglio. = "Calculating route. Destination: trabocco. I don't know it. We'll do our best.
+*Costeggia|costeggiare* il mare per due chilometri. Lungo la riva passava il treno; adesso ci passano le biciclette. = Follow the coast for two kilometres. The train used to run along the shore; now it's bicycles.
+Siamo *a metà strada* fra la neve e gli ombrelloni. = We're halfway between the snow and the beach umbrellas.
+Al *bivio*, gira a sinistra. = At the fork, turn left.
+Hai girato a destra. = You turned right.
+Di fronte a te c'è un albero di fichi. Ricalcolo. = Opposite you there's a fig tree. Recalculating.
+
+Parcheggia. Da qui si scende a piedi, e io, con le scale, non sono bravo. = Park. From here you go down on foot, and I'm not very good with stairs.
+A picco sul mare, sotto di te, c'è una cosa di legno, con le gambe lunghe e sottili. No, non è un insetto. È una macchina *da pesca|la pesca*, inventata da gente che voleva il pesce ma non voleva la barca. = Down a sheer drop, right below you above the sea, there's a wooden thing with long, thin legs. No, it isn't an insect. It's a fishing machine, invented by people who wanted the fish but didn't want the boat.
+Attraversa la passerella: è larga quanto un piede e mezzo. Sopra di te, due pali. In mezzo ai pali, una rete. Accanto all'*argano*, un vecchio ti fa segno di stare zitto. Abbasso il volume. = Cross the footbridge: it's as wide as a foot and a half. Above you, two poles. Between the poles, a net. Next to the winch, an old man signals you to be quiet. Lowering the volume.
+Il poeta D'Annunzio, che aveva una casa qui vicino, scrisse che la macchina pareva vivere di una vita propria. Da collega, confermo. = The poet D'Annunzio, who had a house near here, wrote that the machine seemed to live a life of its own. As a colleague, I confirm.
+
+Sei arrivato. *Oltre* questo punto non ho più strade: solo blu, fino alla Croazia. = You have arrived. Beyond this point I have no more roads: only blue, all the way to Croatia.
+Vuoi tornare indietro? = Do you want to turn back?
+Vuoi tornare indietro? = Do you want to turn back?
+D'accordo. Mi spengo.» = All right. Switching myself off."
+? Chi parla? {Il navigatore dell'automobile | Un pescatore | Una guida del parco}
+? Perché furono inventate queste macchine? {Per pescare senza andare in mare | Per caricare le navi | Per guardare il panorama}
+? Perché la voce, alla fine, si spegne? {Il guidatore non vuole più andare via | La batteria è finita | Il guidatore è caduto in acqua}
+
+### Lingua
+#### Tre famiglie
+
+| + nome | + ***a*** | + ***di*** |
+|---|---|---|
+| ***lungo** la riva* | ***accanto al** bar* | ***al di là del** ponte* |
+| ***oltre** il ponte* | ***davanti alla** scuola* | ***nei pressi della** stazione* |
+| ***dietro** la casa* | ***di fronte al** cinema* | ***ai piedi della** montagna* |
+| ***sopra** il tetto* | ***vicino al** porto* | ***all'altezza del** semaforo* |
+| ***contro** il muro* | ***in cima alla** torre* | ***a nord di** Roma* |
+
+~~Lungo del fiume~~ · ~~davanti la scuola~~ · ~~vicino la stazione~~: si sentono spesso, ma non si scrivono.
+---
+#### Con un pronome entra *di*
+*dietro la porta* → ***dietro di** me* · *sopra il letto* → ***sopra di** te* · *contro il muro* → ***contro di** noi*
+
+E, senza dire altro: *Abita **qui sopra**. Guarda **lì sotto**. Vieni **qua dietro**.*
+---
+#### Davanti o di fronte?
+- ***Davanti al** cinema*: sul marciapiede, a due metri dalla porta.
+- ***Di fronte al** cinema*: dall'altra parte della strada.
+
+#### Quanto è lontano?
+*a due passi **da** qui* · *a un'ora di macchina **dal** mare* · ***a metà strada fra** casa e ufficio* · *in capo al mondo*
+
+> Un italiano che dà indicazioni non dice i metri. Dice: «Sempre dritto, poi chieda».
+
+### Parole
+il trabocco = fishing platform on stilts [m; costa dei Trabocchi]
+costeggiare = to follow the coast, to skirt [v]
+il bivio = fork in the road [m; essere a un bivio]
+la pesca = fishing [f; pésca; la pèsca è il frutto]
+l'argano = winch [m]
+oltre = beyond; over, more than [prep]
+a metà strada = halfway [espr; fra casa e ufficio]
+
+### Esercizi
+? Camminavamo ___ il fiume. {lungo | accanto | di fronte} = We were walking along the river.
+? La farmacia è ___ al cinema, dall'altra parte della strada. {di fronte | dietro | oltre} = The chemist's is opposite the cinema, on the other side of the street.
+? C'era qualcuno dietro ___ me. {di | a | da} = There was somebody behind me.
+? Abito a metà strada ___ la stazione e il porto. {fra | di | da} = I live halfway between the station and the harbour.
+? Il mare è ___ un'ora di macchina. {a | in | da} = The sea is an hour's drive away.
+> Una parola: Abito vicino ___ stazione. → alla = I live near the station.
+> Una parola: In cima ___ torre c'è una campana. → alla = At the top of the tower there's a bell.
+> Una parola: Che cos'hai contro ___ noi? → di = What have you got against us?
+! Ci vediamo davanti il teatro. → davanti il > davanti al = See you outside the theatre.
+~ Al bivio abbiamo girato a sinistra. = At the fork we turned left.
+@ Il bar è dall'altra parte della strada, accanto all'edicola. → Che cosa bisogna fare per arrivarci? {Attraversare | Comprare il giornale | Tornare indietro} = The café is on the other side of the street, next to the news-stand.
+& in cima = al campanile | in fondo = al pozzo | a picco = sul mare | a metà strada = fra casa e ufficio
+
+### Costruisci
+Abbiamo camminato lungo la riva fino al tramonto. | Camminammo lungo la riva fino al tramonto. = We walked along the shore until sunset.
+Il bar è di fronte alla stazione. | Il bar si trova di fronte alla stazione. = The café is opposite the station.
+Dietro di noi non c'era nessuno. | Non c'era nessuno dietro di noi. = There was nobody behind us.
+Al bivio giri a destra e poi sempre dritto. | Al bivio gira a destra e poi sempre dritto. | Al bivio, giri a destra e poi sempre dritto. = At the fork, turn right and then go straight on.
+Siamo a metà strada fra i monti e il mare. | Siamo a metà strada tra i monti e il mare. | Siamo a metà strada fra le montagne e il mare. | Siamo a metà strada tra le montagne e il mare. = We're halfway between the mountains and the sea.
+Oltre quel ponte non sono mai andato. | Oltre quel ponte non sono mai andata. | Non sono mai andato oltre quel ponte. | Non sono mai andata oltre quel ponte. | Oltre quel ponte non ci sono mai andato. = I've never been beyond that bridge.
+
+## 214 | Marcinelle | Secondo, stando a, a detta di: citare le fonti
+img: gransasso
+goal: Riferire quello che dicono gli altri, e far capire quanto ci credi.
+breve: Neutro: ***secondo*** *il giornale*, ***come si legge in*** · Prudente: ***stando a***, ***a quanto pare***
+breve: Ci credo poco: ***a sentire lui***, ***a suo dire***
+breve: ~~Secondo me penso che~~: *secondo me* **oppure** *penso che*. Uno basta.
+vedi: ref:r006, gym:g09, lettura:l13
+ok: claim
+parla: Che cosa sai dei tuoi nonni, e chi te l'ha detto? Cita le tue fonti.
+
+### Storia
+Di mio nonno mi restano cinque fogli. Li metto in fila sul tavolo, in ordine di data. = Of my grandfather I have five sheets of paper left. I line them up on the table, in order of date.
+
+*Stando al* primo, un manifesto del 1946, chi scendeva nelle miniere belghe avrebbe trovato «condizioni particolarmente vantaggiose». = Going by the first, a poster from 1946, anyone who went down the Belgian mines would find "particularly favourable conditions".
+Secondo l'accordo tra i due governi, per ogni *minatore|il minatore* l'Italia poteva comprare duecento chili di *carbone|il carbone* al giorno. È il secondo foglio. Mio nonno aveva vent'anni. = According to the agreement between the two governments, for every miner Italy could buy two hundred kilos of coal a day. That's the second sheet. My grandfather was twenty.
+Il terzo è una lettera a casa. A sentire lui, andava tutto bene: il *salario* era buono, la stanza era asciutta. C'è una riga cancellata. Contro luce si legge lo stesso: «Il sole lo vediamo la domenica». = The third is a letter home. To hear him tell it, everything was fine: the pay was good, the room was dry. One line is crossed out. Held up to the light, you can read it all the same: "We see the sun on Sundays."
+
+Il quarto è il rapporto dell'*inchiesta*. L'8 agosto 1956, a Marcinelle, poco dopo le otto, un carrello *si incastrò|incastrarsi* nell'ascensore, a quasi mille metri *sottoterra*. Scoppiò un incendio. I morti furono duecentosessantadue; centotrentasei erano italiani. Sessanta, come si legge nell'elenco, venivano dall'Abruzzo. = The fourth is the report of the inquiry. On 8 August 1956, at Marcinelle, shortly after eight, a wagon got jammed in the lift, almost a thousand metres underground. A fire broke out. The dead were two hundred and sixty-two; a hundred and thirty-six were Italian. Sixty, as we read in the list, came from Abruzzo.
+L'ultimo è un *ritaglio* di giornale. Le donne aspettarono due settimane davanti ai cancelli. Poi un soccorritore risalì e disse, in italiano, due parole: «Tutti cadaveri». = The last is a newspaper cutting. The women waited two weeks outside the gates. Then a rescuer came back up and said, in Italian, two words: "All dead."
+
+Nessuno di questi fogli dice che il nonno cantava. *A detta* della nonna cantava facendosi la barba, sempre la stessa canzone, sempre sbagliata. = None of these papers says that Grandad used to sing. According to Grandma he sang while he shaved, always the same song, always getting it wrong.
+Di tutte le fonti, è quella di cui mi fido di più. = Of all my sources, that's the one I trust most.
+? Che cosa prometteva il manifesto? {Buone condizioni di lavoro | Un viaggio di vacanza | Il ritorno dopo un mese}
+? Perché, probabilmente, il nonno ha cancellato una riga? {Per non far preoccupare i suoi | Perché c'era un errore | Per risparmiare spazio}
+? Che cosa sappiamo del nonno soltanto dalla nonna? {Che cantava | Che lavorava in miniera | Che era italiano}
+
+### Lingua
+#### Quanto ci credo?
+
+| | |
+|---|---|
+| **riferisco e basta** | ***secondo** il giornale* · ***per** gli esperti* · ***come si legge nel** rapporto* |
+| **mi tengo a distanza** | ***stando al** manifesto* · ***a quanto pare*** · ***a detta di** tutti* |
+| **ci credo poco** | ***a sentire lui*** · ***a suo dire*** · ***pretende che** + congiuntivo* |
+
+La distanza si può mettere anche nel verbo: *Secondo i giornali il direttore **si sarebbe dimesso***.
+---
+#### Verbi per riferire
+- **neutri**: *dichiarare, affermare, spiegare, riferire*
+- **difende un'idea**: *sostenere* (è il *to claim* degli inglesi)
+- **a fatica**: *ammettere* · **con precisione**: *precisare* · **con forza**: *sottolineare*
+- **non è vero!**: *smentire* · **è vero!**: *confermare*
+---
+#### Due errori da non fare
+~~Secondo me penso che abbia ragione~~ → ***Secondo me** ha ragione* oppure ***Penso che** abbia ragione*.
+~~Secondo di lui~~ → ***secondo** lui*, senza *di*.
+
+> L'8 agosto, in Italia, è la giornata dedicata al lavoro degli italiani nel mondo. Per non dimenticare chi partì, e chi non risalì.
+
+### Parole
+stando a = going by, according to [espr; stando ai fatti]
+il minatore = miner [m]
+il carbone = coal, charcoal [m; carbonara]
+il salario = wage, pay [m]
+l'inchiesta = inquiry, investigation [f]
+incastrarsi = to get stuck, to jam [v; la chiave si è incastrata]
+sottoterra = underground [avv]
+il ritaglio = cutting, clipping [m; i ritagli di tempo]
+a detta di = according to (what someone says) [espr]
+
+### Esercizi
+? ___ testimoni, l'uomo portava una valigia rossa. {Stando ai | A detta | Secondo dei} = According to the witnesses, the man was carrying a red suitcase.
+? A ___ di tutti, è la persona giusta. {detta | dire | quanto} = Everyone says she's the right person.
+? «A sentire lui, è un campione.» Che cosa ne pensa chi parla? {Ci crede poco | Ne è sicuro | Ha vinto lui} = "To hear him tell it, he's a champion." What does the speaker think?
+? Il ministro ha ___ la notizia: «È falsa». {smentito | confermato | ammesso} = The minister denied the report: "It's false."
+? Secondo i giornali, il direttore ___ ieri sera. {si sarebbe dimesso | si dimetta | si dimettesse} = According to the papers, the director resigned last night.
+> Una parola: A ___ dei medici, il peggio è passato. → detta = According to the doctors, the worst is over.
+> Una parola: ___ a quanto si legge, nessuno ha pagato. → Stando = Going by what one reads, nobody has paid.
+> Il verbo: A quanto ___ (parere), domani nevica. → pare = Apparently it's going to snow tomorrow.
+! Secondo me penso che abbia torto. → Secondo me penso > Penso = I think he's wrong.
+~ Stando al contratto, il viaggio era gratuito. = According to the contract, the journey was free.
+@ A suo dire, non ne sapeva niente. → Chi parla gli crede? {Non molto | Certamente | È lui che parla} = According to him, he knew nothing about it.
+& ammettere = dire una verità scomoda | smentire = dire che non è vero | sostenere = difendere un'idea | precisare = aggiungere un dettaglio
+
+### Costruisci
+A detta di mia nonna, cantava benissimo. | Secondo mia nonna, cantava benissimo. | Secondo mia nonna cantava benissimo. | A detta di mia nonna cantava benissimo. | Stando a mia nonna, cantava benissimo. = According to my grandmother, he sang beautifully.
+Stando al rapporto, l'incendio scoppiò alle otto. | Secondo il rapporto, l'incendio scoppiò alle otto. | Stando al rapporto, l'incendio è scoppiato alle otto. | Secondo il rapporto, l'incendio è scoppiato alle otto. = According to the report, the fire broke out at eight.
+A quanto pare, nessuno sapeva niente. | A quanto pare nessuno sapeva niente. | A quanto pare, nessuno sapeva nulla. | A quanto pare nessuno sapeva nulla. = Apparently nobody knew anything.
+A sentire lui, è tutto facile. | A sentir lui, è tutto facile. | A sentire lui è tutto facile. | A suo dire, è tutto facile. = To hear him talk, everything's easy.
+La chiave si è incastrata nella porta. | La chiave s'è incastrata nella porta. | La chiave si è incastrata nella serratura. = The key got stuck in the door.
+È la fonte di cui mi fido di più. | È la fonte della quale mi fido di più. = It's the source I trust most.
+
+## 215 | Nel cuore del Gran Sasso | Definire e spiegare
+img: gransasso
+goal: Spiegare una cosa difficile a chi non la conosce, senza farlo sentire stupido.
+breve: Definire: *il martello è **un attrezzo che serve a**…* · *per «lustro» **si intende**…*
+breve: Ridire: ***cioè***, ***ossia***, ***vale a dire***, ***in altre parole***, ***nel senso che***
+breve: Paragonare: ***una specie di***, ***è come se*** + congiuntivo imperfetto
+vedi: ref:r012, gym:g14, luogo:gransasso
+parla: Spiega il tuo lavoro, o quello che studi, a un bambino di sei anni. Niente parole difficili.
+
+### Storia
+*Turno|il turno* di notte, sotto millequattrocento metri di roccia. Sullo schermo, niente. Livia, che lavora *quaggiù* da trent'anni, tira fuori le *parole crociate*. = Night shift, under fourteen hundred metres of rock. On the screen, nothing. Livia, who has worked down here for thirty years, gets out the crossword.
+
+«Uno orizzontale» legge. «Otto lettere: passa attraverso tutto e non saluta nessuno.» = "One across," she reads. "Eight letters: passes through everything and says hello to no one."
+«Neutrino.» = "Neutrino."
+«E se te lo chiede tua zia?» = "And if your aunt asks you what it is?"
+«È una *particella*, cioè un pezzettino di quasi niente. Il sole ce ne manda miliardi al secondo per ogni *unghia|l'unghia*, e nessuna unghia se ne accorge.» = "It's a particle, that is, a little bit of almost nothing. The sun sends us billions a second for every fingernail, and no fingernail notices."
+«Il nome?» = "The name?"
+«Italiano. Vuol dire "piccolo neutro". Nacque, pare, per scherzo, intorno a Enrico Fermi.» = "Italian. It means 'little neutral one'. It was born, apparently, as a joke, in Enrico Fermi's circle."
+
+«Due verticale. Otto lettere: tetto molto spesso.» = "Two down. Eight letters: very thick roof."
+«Montagna. Ferma il resto, vale a dire la pioggia di particelle che cade dal cielo. È come se fuori ci fosse un concerto rock, e noi volessimo sentire una *formica*.» = "Mountain. It stops the rest, that is to say the shower of particles that falls from the sky. It's as if there were a rock concert outside, and we wanted to hear an ant."
+«Sei lettere: metallo grigio.» = "Six letters: grey metal." 
+«Piombo. Il nostro viaggiava su una nave romana, *affondata|affondare* davanti alla Sardegna. Dopo duemila anni ha smesso di fare rumore.» = "Lead. Ours was travelling on a Roman ship that sank off Sardinia. After two thousand years it's stopped making a noise."
+«Rumore?» = "Noise?"
+«Nel senso che non è più radioattivo.» = "In the sense that it's no longer radioactive."
+«Otto lettere: quello che si ascolta quaggiù.» = "Eight letters: what you listen to down here."
+«Silenzio.» = "Silence."
+«L'ultima. Ancora otto lettere: senza, qui, non si lavora.» = "Last one. Eight letters again: without it, you can't work here."
+Penso alla corrente, al casco, al caffè. Guardo lo schermo: niente da tre settimane. = I think of electricity, of helmets, of coffee. I look at the screen: nothing for three weeks.
+«Comincia per P» dice Livia. = "It starts with P," says Livia.
+? Qual è l'ultima parola? {Pazienza | Piombo | Pranzo}
+? A che cosa serve la montagna? {A fermare le altre particelle | A tenere caldo | A produrre energia}
+? Perché usano il piombo di una nave romana? {Non è più radioattivo | Costa poco | Pesa meno}
+
+### Lingua
+#### Definire
+
+*il martello è **un attrezzo** · **che serve a** piantare i chiodi*
+Prima la famiglia, poi la differenza. ~~Il martello è quando pianti un chiodo~~ è una risposta da bambini.
+
+| | |
+|---|---|
+| *per «lustro» **si intende** un periodo di cinque anni* | parole |
+| *il gioco **consiste nel** trovare la parola* | attività |
+| ***si tratta di** un esperimento molto lungo* | cose già nominate |
+| *il bugiardino, **detto anche** foglio illustrativo* | un altro nome |
+---
+#### Ridire
+***cioè, ossia, vale a dire***: ecco che cosa significa.
+***in altre parole, detto altrimenti***: adesso più semplice.
+***nel senso che***: attenzione, non prenderlo alla lettera.
+***anzi, o meglio***: mi correggo.
+---
+#### Paragonare
+- ***una specie di***, ***una sorta di***: *È **una specie di** ombrello.*
+- ***è come se*** + congiuntivo: ***È come se** fuori **ci fosse** un concerto.*
+- ***immagina di***, ***pensa a***: ***Immagina di** cercare una formica…*
+
+> Se dici *cioè* una volta, spieghi. Se lo dici dieci volte, hai quindici anni.
+
+### Parole
+il turno = shift; turn [m; il turno di notte; è il tuo turno]
+quaggiù = down here [avv; ≠ lassù]
+le parole crociate = crossword [fp; il cruciverba]
+la particella = particle [f]
+l'unghia = nail (finger, toe) [f]
+la formica = ant [f]
+affondare = to sink [v; è affondata]
+
+### Esercizi
+? Il martello è ___ a piantare i chiodi. {un attrezzo che serve | quando serve | una cosa di} = A hammer is a tool used for driving in nails.
+? Per «lustro» si ___ un periodo di cinque anni. {intende | tratta | consiste} = By "lustro" we mean a period of five years.
+? Il gioco consiste ___ trovare la parola nascosta. {nel | di | per} = The game consists in finding the hidden word.
+? È come se qualcuno ___ sempre la stessa canzone. {cantasse | canta | canterà} = It's as if someone were always singing the same song.
+? Quale parola può sostituire «vale a dire»? {cioè | però | quindi} = Which word can replace "that is to say"?
+> Una parola: Di che cosa si ___? → tratta = What is it about?
+> Una parola: Arrivo dopo cena, ___ a dire verso le dieci. → vale = I'll arrive after dinner, that's to say about ten.
+> Il verbo: È come se fuori ci ___ (essere) la neve. → fosse = It's as if there were snow outside.
+! Non è un gioco: si tratta un esperimento serio. → tratta un > tratta di un = It's not a game: it's a serious experiment.
+~ Il neutrino è così piccolo che attraversa le montagne. = A neutrino is so small that it passes through mountains.
+@ È una specie di ombrello, ma contro il sole, e sta in spiaggia. → Che cos'è? {Un ombrellone | Un cappello | Una sdraio} = It's a sort of umbrella, but against the sun, and it lives on the beach.
+& l'unghia = sta in cima al dito | la formica = insetto che lavora molto | il piombo = metallo grigio e pesante | il silenzio = quando nessuno parla
+
+### Costruisci
+Di che cosa si tratta? | Di cosa si tratta? | Di che si tratta? = What is it about?
+In altre parole, non funziona. | Detto altrimenti, non funziona. | In altri termini, non funziona. | In altre parole non funziona. = In other words, it doesn't work.
+Il mio lavoro consiste nell'aspettare. = My job consists in waiting.
+È come se la montagna ci ascoltasse. | È come se la montagna ci stesse ascoltando. = It's as if the mountain were listening to us.
+La nave affondò duemila anni fa. | La nave è affondata duemila anni fa. = The ship sank two thousand years ago.
+È il tuo turno: tocca a te. | È il tuo turno, tocca a te. | È il Suo turno: tocca a Lei. = It's your turn: it's up to you.
+
+## 216 | La panarda | Croccante, sapido, stucchevole: il gusto
+img: arrosticini
+goal: Raccontare un sapore a chi non l'ha assaggiato. E dire che non ti piace, con garbo.
+breve: ***Sa di*** *limone*, ***non sa di** niente*: il verbo del gusto è *sapere*.
+breve: Troppo zucchero: ***stucchevole***. Senza sale: ***insipido***. Troppi minuti: ***scotto***.
+breve: *Hot* sono due parole: ***caldo*** (temperatura) e ***piccante*** (peperoncino).
+vedi: cultura:c12, cultura:c14, luogo:arrosticini
+ok: hot panarda ventricina
+parla: Descrivi il piatto che ti piace di più, senza dirne il nome: colore, rumore, consistenza, sapore.
+
+### Storia
+Dal *taccuino* di un critico gastronomico. Abruzzo, gennaio. = From a food critic's notebook. Abruzzo, January.
+
+Ore 20. Stasera, panarda: una cena di quaranta *portate|la portata*. C'è una regola sola: chi si siede, finisce. Ho saltato il pranzo. Mi sento pronto. = 8 p.m. Tonight, a panarda: a dinner of forty courses. There's only one rule: whoever sits down, finishes. I skipped lunch. I feel ready.
+Portata 1. Pane croccante con la ventricina, un salame morbido, *piccante* al punto giusto. Sa di finocchio e di fumo. Un equilibrio commovente. = Course 1. Crunchy bread with ventricina, a soft salami, spicy to just the right degree. It tastes of fennel and smoke. A moving balance.
+Portata 7. Crespelle in brodo. *Soffici|soffice*, delicate, forse un filo *insipide|insipido*. Il mio vicino ci aggiunge del pecorino. Aveva ragione. = Course 7. Little pancakes in broth. Fluffy, delicate, perhaps a touch bland. My neighbour adds some pecorino. He was right.
+Portata 15. Maccheroni alla chitarra: la pasta si taglia con delle corde di metallo. Al dente. Sugo *sapido*. Bis non richiesto. = Course 15. Maccheroni alla chitarra: the pasta is cut with metal strings. Al dente. A savoury sauce. Second helping, unrequested.
+Portata 22. Agnello. Buono. = Course 22. Lamb. Good.
+Portata 26. Ho chiesto dell'acqua. Mi hanno portato altro agnello. = Course 26. I asked for some water. They brought me more lamb.
+
+Portata 31. Mi spiegano perché si fa. Un lupo aveva preso un neonato dalla *culla|la culla*; la madre pregò sant'Antonio, e il lupo lo riportò. Da allora, per ringraziare, si mangia. Il lupo, almeno, seppe fermarsi. = Course 31. They explain why they do it. A wolf had taken a newborn baby from its cradle; the mother prayed to St Anthony, and the wolf brought it back. Ever since then, to give thanks, people eat. The wolf, at least, knew when to stop.
+Portata 38. Dolce di mandorle. *Stucchevole*. O forse sono io. = Course 38. Almond cake. Sickly sweet. Or maybe it's me.
+Portata 40. Un tempo, raccontano, c'era un uomo con il fucile, per chi lasciava qualcosa nel piatto. Non serve più: c'è la signora Pina. Guarda. = Course 40. In the old days, they say, there was a man with a rifle, for anyone who left something on their plate. He's no longer needed: there's Signora Pina. She watches.
+
+Ore 5. Voto: dieci. Qualcuno, per favore, mi aiuti con la sedia. = 5 a.m. Marks: ten out of ten. Would somebody please help me with this chair.
+? Che cosa vuol dire, nella leggenda, la panarda? {È un ringraziamento | È una punizione | È una gara}
+? Che cosa succede alle frasi del critico? {Diventano sempre più corte | Diventano più poetiche | Sono tutte uguali}
+? Perché l'uomo con il fucile non serve più? {Basta lo sguardo di una signora | Nessuno ha più fame | Le portate sono diminuite}
+
+### Lingua
+#### Le parole del palato
+
+| | |
+|---|---|
+| **sapore** | *dolce, salato, amaro, aspro, piccante, **sapido**, **insipido**, **stucchevole*** |
+| **consistenza** | *croccante, morbido, **soffice**, cremoso, filante, gommoso, unto* |
+| **cottura** | *crudo, al sangue, al dente, ben cotto, **scotto**, bruciato* |
+| **età** | *acerbo* (la frutta), *raffermo* (il pane), *andato a male* (il latte) |
+---
+#### Sapere di
+*Questo vino **sa di** ciliegia. Questa minestra **non sa di niente**. **Sa di** bruciato.*
+
+E per regolare il volume:
+***un filo** insipido · **appena** amaro · **fin troppo** dolce · piccante **al punto giusto***
+***un pizzico di** sale · **uno spicchio d'**aglio · **un filo d'**olio · **una noce di** burro*
+---
+#### Non mi piace, ma con garbo
+- *Interessante…* · *Particolare.* · *Non è il mio genere.*
+- *È buonissimo, ma sono pieno.* · *Magari un altro giorno.*
+- *Forse con un pizzico di sale in più…*
+
+> Se un italiano ti dice che il tuo piatto è «particolare», non dargli la ricetta.
+
+### Parole
+il taccuino = notebook (small) [m]
+la portata = course (of a meal) [f; alla portata di tutti = within everyone's reach]
+piccante = spicy, hot [agg]
+soffice = soft, fluffy [agg]
+insipido = bland, tasteless [agg; ≠ sapido]
+sapido = savoury, well seasoned [agg]
+la culla = cradle [f; Firenze, culla del Rinascimento]
+stucchevole = sickly sweet, cloying [agg; anche di una persona]
+
+### Esercizi
+? Questa minestra non sa ___ niente. {di | a | per} = This soup doesn't taste of anything.
+? Troppo zucchero: questo dolce è ___. {stucchevole | insipido | acerbo} = Too much sugar: this cake is sickly.
+? La pasta ha bollito venti minuti: è ___. {scotta | al dente | cruda} = The pasta has been boiling for twenty minutes: it's overcooked.
+? Al primo boccone un italiano dice: «Particolare…». Che cosa vuol dire, probabilmente? {Che non gli piace | Che vuole la ricetta | Che è commosso} = At the first mouthful an Italian says: "Unusual…" What does it probably mean?
+? Il pane di ieri è ___. {raffermo | acerbo | al sangue} = Yesterday's bread is stale.
+> Una parola: Nel brodo manca il sale: è un po' ___. → insipido / sciapo / sciocco = The broth needs salt: it's a bit bland.
+> Una parola: Questo vino sa ___ tappo. → di = This wine is corked.
+> La misura: Basta un ___ di sale. → pizzico = A pinch of salt is enough.
+! Questo peperoncino è troppo caldo per me. → caldo > piccante = This chilli is too hot for me.
+~ Fuori è croccante, dentro è morbido. = It's crunchy on the outside and soft on the inside.
+@ Un filo meno di sale, e sarebbe perfetto. → Com'è il piatto? {Un po' salato | Senza sale | Troppo dolce} = A touch less salt and it would be perfect.
+& il latte = andato a male | il pane = raffermo | la pasta = scotta | la mela = acerba
+
+### Costruisci
+Sa di limone e di sale. | Sa di limone e sale. = It tastes of lemon and salt.
+È buono, ma un po' troppo dolce per me. | È buono, ma un po' troppo dolce per i miei gusti. | È buono ma un po' troppo dolce per me. = It's good, but a bit too sweet for me.
+Se non finisco il piatto, si offende. | Se non finisco il piatto, si offenderà. | Se non finisco il piatto si offende. = If I don't finish my plate, she'll be offended.
+Il lupo, almeno, seppe fermarsi. | Almeno il lupo seppe fermarsi. | Il lupo almeno seppe fermarsi. = The wolf, at least, knew when to stop.
+Il pane è raffermo, ma non si butta. | Il pane è raffermo, ma non si butta via. = The bread is stale, but you don't throw it away.
+Non è il mio genere, ma è interessante. | Non è il mio genere, però è interessante. = It's not my kind of thing, but it's interesting.
+
+## 217 | Ripasso della settimana 31
+img: gransasso
+
+### Romanzo | 31 | La regione che manca | Scanno
+La strada per il Molise era chiusa per una frana. = The road to Molise was closed by a landslide.
+«Allora è vero che non ci si arriva» disse Andrea. = "So it's true you can't get there," said Andrea.
+Ci fermammo a Scanno, un paese di scale sopra un lago a forma di cuore. La padrona della pensione si chiamava Ida, aveva ottantaquattro anni e una gonna nera lunga fino ai piedi. Nella sala da pranzo c'era una vecchia fotografia: donne in nero, di spalle, nella neve. = We stopped at Scanno, a village of steps above a heart-shaped lake. The owner of the guest house was called Ida; she was eighty-four and wore a black skirt down to her feet. In the dining room there was an old photograph: women in black, from behind, in the snow.
+«La terza sono io» disse. «I fotografi venivano da tutto il mondo. Volevano la schiena. Il nome non me lo chiedeva nessuno.» = "The third one's me," she said. "Photographers came from all over the world. They wanted our backs. Nobody ever asked my name."
+
+Dopo cena, per far passare il tempo, misi le cartoline in fila sulla tovaglia. Ida le contava con il cucchiaio. = After dinner, to pass the time, I lined the postcards up on the tablecloth. Ida counted them with her spoon.
+«Diciannove. E il Molise?» = "Nineteen. And Molise?"
+Ricontammo. C'erano tutte le regioni, perfino la Valle d'Aosta. Il Molise no. = We counted again. All the regions were there, even the Aosta Valley. Not Molise.
+«Nel '61 non c'era» disse Ida, tranquilla. «Cioè: c'era, ma attaccato all'Abruzzo. Si è staccato due anni dopo.» = "In '61 it wasn't there," said Ida calmly. "That is, it was there, but attached to Abruzzo. It came away two years later."
+«Quindi non manca una cartolina» disse Andrea. «Mancava una regione.» = "So there isn't a postcard missing," said Andrea. "There was a region missing."
+Pensai alla scheda verde di Proietti. = I thought of Proietti's green file.
+«Agnone» dissi. «Lui è nato lì. Ha raccolto le voci di tutti, e la sua non era nell'elenco.» = "Agnone," I said. "He was born there. He collected everyone's voices, and his own wasn't on the list."
+
+Ida posò il cucchiaio. = Ida put down her spoon.
+«Un ragazzo alto, con una macchina pesante? Si fermò qui a settembre del '61. Suo padre stava male, e la corriera passava il lunedì. Il mio partiva all'alba con le pecore, a piedi, per la Puglia. Gli chiese: hai buone gambe?» = "A tall lad, with a heavy machine? He stopped here in September '61. His father was ill, and the bus only came on Mondays. Mine was leaving at dawn with the sheep, on foot, for Puglia. He asked him: have you got good legs?"
+«Andò a piedi fino ad Agnone?» = "He walked all the way to Agnone?"
+«Tre giorni. Papà raccontava che la sera, sul prato, faceva risentire alle pecore i loro campanacci. E quelle rispondevano.» = "Three days. Dad used to say that in the evening, in the meadow, he'd play the sheep their own bells. And they'd answer."
+Rise. Poi toccò la fotografia, la terza schiena. = She laughed. Then she touched the photograph, the third back.
+«Lui, il nome, me lo chiese.» = "He did ask my name."
+? Perché tra le cartoline non c'è il Molise? {Nel 1961 non era ancora una regione | Tommaso l'ha dimenticato | La cartolina è andata persa}
+? Che cosa volevano i fotografi da Ida? {La sua figura in nero, di spalle | La sua storia | Il suo nome}
+? Perché Tommaso andò a piedi? {La corriera passava solo il lunedì | Voleva risparmiare | La strada era chiusa per frana}
+? Che cosa rende Tommaso diverso dagli altri? {Le ha chiesto come si chiamava | L'ha fotografata di fronte | Le ha dato dei soldi}
+
+### Costruisci
+Non manca una cartolina: mancava una regione. = There isn't a postcard missing: a region was missing.
+A detta di Ida, andò a piedi. | Secondo Ida, andò a piedi. | Stando a Ida, andò a piedi. | Secondo Ida, è andato a piedi. | A detta di Ida, è andato a piedi. = According to Ida, he went on foot.
+La chiusura della strada è dovuta a una frana. = The closure of the road is due to a landslide.
+Il lago si trova ai piedi del paese. | Il lago è ai piedi del paese. = The lake lies at the foot of the village.
+In altre parole, il suo paese non era nell'elenco. | In altre parole il suo paese non era nell'elenco. = In other words, his village wasn't on the list.
+La minestra sapeva di fumo e di festa. | La zuppa sapeva di fumo e di festa. | La minestra sapeva di fumo e festa. = The soup tasted of smoke and celebration.
+
+### Tocca a te | Ottanta parole
+it: Scegli un libro o un film che ami e riassumilo in ottanta parole: contale. Poi riassumilo in una parola sola. Chi legge deve capire la storia, non che cosa ne pensi tu.
+en: Pick a book or film you love and summarise it in eighty words: count them. Then sum it up in a single word. The reader should understand the story, not what you think of it.
+- Presente e terza persona
+- Nessun giudizio (vietati «bellissimo» e «noioso»)
+- Almeno una frase unita con un gerundio o un participio
+- Ottanta parole, cinque in più o in meno; poi una
+modello: Un falegname povero costruisce un burattino che, appena finito, scappa di casa. Invece di andare a scuola vende il libro, si fida di un gatto e di una volpe, perde le sue monete e dice bugie che gli allungano il naso. Trasformato in asino, venduto e gettato in mare, finisce nella pancia di un pesce enorme, dove ritrova il padre. Lo salva e, da quel giorno, lavora. Una mattina si sveglia bambino; il burattino, vuoto, resta appoggiato a una sedia. In una parola: crescere.

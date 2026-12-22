@@ -1,0 +1,551 @@
+# Settimana 37 | Puglia: pietra, mare, leggende | Verb families: porre, tenere, -durre, mettere, venire, correre; words for stealing | Puglia
+
+## 253 | Il castello a otto lati | Porre: proporre, imporre, supporre
+img: castelmonte
+goal: Imparare un verbo e portarne a casa sei.
+breve: ***proporre*** un'idea · ***imporre*** una regola · ***supporre*** che sia vero
+breve: *pongo, poni, pone…* · *posi* · *ponevo* · *posto*
+breve: ***Propongo di** partire.* · ***Suppongo di sì.*** · ***Mi oppongo!***
+vedi: verbo:porre, verbo:proporre, luogo:casteldelmonte
+ok: ponere
+parla: Descrivi un oggetto che usi tutti i giorni senza guardarlo. Che cosa supponi che pensi di te?
+
+### Storia
+Sono la *moneta* da un centesimo. La gente mi lascia cadere e non si china a raccogliermi. Eppure, sulla schiena, porto un castello. = I'm the one-cent coin. People drop me and don't bend down to pick me up. And yet I carry a castle on my back.
+
+L'imperatore Federico II lo *impose|imporre* a una collina della Puglia, verso il 1240. Ha otto lati, otto torri con otto lati, otto stanze per piano. Perché sempre otto? Federico non l'ha detto a nessuno. = The emperor Frederick II imposed it on a hill in Puglia, around 1240. It has eight sides, eight towers with eight sides, eight rooms on each floor. Why always eight? Frederick never told anyone.
+
+Da allora tutti *suppongono|supporre*. C'è chi *propone|proporre* una fortezza, ma manca perfino il *fossato*. C'è chi propone un tempio, chi un calendario di pietra, chi un messaggio segreto. Gli storici sospirano. Un professore suppose per trent'anni; poi cambiò castello. = Ever since, everyone has been supposing. Some suggest a fortress, but there isn't even a moat. Some suggest a temple, others a stone calendar, others a secret message. Historians sigh. One professor supposed for thirty years; then he switched castles.
+I pastori, invece, per secoli non *si posero il problema|porsi il problema*. Pioveva, c'era un tetto, ci portavano le pecore. = The shepherds, on the other hand, for centuries never gave it a second thought. It rained, there was a roof, they brought in their sheep.
+
+Nel 1876 lo Stato lo comprò per venticinquemila lire. Oggi lo potete avere per un centesimo: basta guardarmi. = In 1876 the State bought it for twenty-five thousand lire. Today you can have it for one cent: you only have to look at me.
+
+La prossima volta che mi vedete sul marciapiede, chinatevi. Non vi propongo un affare. Vi propongo un mistero. = Next time you see me on the pavement, bend down. I'm not offering you a bargain. I'm offering you a mystery.
+? Chi racconta? {Una moneta | Un pastore | Federico II}
+? Perché l'idea della fortezza non convince? {Non c'è un fossato | Ci vivevano le pecore | È troppo piccola}
+? Che cosa facevano i pastori nel castello? {Si riparavano dalla pioggia | Studiavano le stelle | Contavano i lati}
+
+### Lingua
+#### Porre, il capofamiglia
+***Porre*** vuol dire mettere, ma in giacca e cravatta: *porre una domanda*, *porre fine a una lite*.
+
+| | |
+|---|---|
+| presente | *pongo, poni, pone, poniamo, ponete, pongono* |
+| passato remoto | *posi, ponesti, pose, ponemmo, poneste, posero* |
+| imperfetto | *ponevo* (dal latino *ponere*) |
+| participio | *posto* |
+---
+#### I figli
+| | |
+|---|---|
+| **proporre** | mettere davanti: *Propongo una pausa.* |
+| **imporre** | mettere sopra, con la forza: *Ha imposto le sue regole.* |
+| **supporre** | mettere sotto, come base: *Suppongo che **sia** vero.* |
+| **esporre** | mettere fuori: *Il museo espone monete antiche.* |
+| **opporsi a** | mettersi contro: *Mi oppongo alla proposta.* |
+| **disporre di** | avere a disposizione: *Non dispongo di molto tempo.* |
+---
+#### Dettagli che contano
+- ***proporre di*** + infinito: *Propongo **di** partire.* (~~propongo partire~~)
+- *Suppongo **di sì**.* · *Suppongo **di no**.*
+- I nomi: *la **proposta***, *la **supposizione***, *l'**imposta*** (una tassa!)
+
+> Le chiavi si *mettono* sul tavolo. Le condizioni si *pongono*. Se le condizioni le metti sul tavolo, stai trattando.
+
+### Parole
+la moneta = coin; currency [f]
+imporre = to impose [v; impongo, ho imposto]
+supporre = to suppose, to assume [v; suppongo; + congiuntivo]
+proporre = to suggest, to propose [v; propongo; proporre di + infinito]
+il fossato = moat, ditch [m]
+porsi il problema = to give something a thought, to ask oneself the question [espr]
+
+### Esercizi
+? Che ne dite? ___ di fare una pausa. {Propongo | Suppongo | Espongo} = What do you say? I suggest we take a break.
+? Il museo ___ cento monete antiche. {espone | impone | suppone} = The museum is displaying a hundred ancient coins.
+? Suppongo che a quest'ora l'ufficio ___ chiuso. {sia | è | essere} = I suppose the office is closed at this hour.
+? Nessuno mi ha chiesto un parere: la decisione me l'hanno ___. {imposta | proposta | esposta} = Nobody asked my opinion: the decision was forced on me.
+? «Mi oppongo!» Che cosa vuol dire chi parla? {Che non è d'accordo | Che è in piedi | Che ha una proposta} = "I object!" What does the speaker mean?
+> Il verbo (presente): I bambini ___ (porre) domande difficilissime. → pongono = Children ask very difficult questions.
+> Il verbo (imperfetto): Da bambino, il cugino Pino ___ (proporre) giochi impossibili. → proponeva = As a child, cousin Pino used to suggest impossible games.
+> Una preposizione: — Vengono anche loro? — Suppongo ___ sì. → di = — Are they coming too? — I suppose so.
+! Vi propongo andare a piedi fino al castello. → andare > di andare = I suggest we walk to the castle.
+~ Non vi propongo un affare, vi propongo un mistero. = I'm not offering you a bargain, I'm offering you a mystery.
+@ Il Comune ha aumentato le imposte. → Che cosa pagheranno di più i cittadini? {Le tasse | Le finestre | Le monete} = The council has raised taxes.
+& proporre = Che ne dite di…? | imporre = Si fa così e basta | supporre = Immagino che… | opporsi = Non sono d'accordo
+
+### Costruisci
+Propongo di partire all'alba. | Vi propongo di partire all'alba. | Io propongo di partire all'alba. = I suggest leaving at dawn.
+Suppongo che il castello sia già chiuso. | Suppongo che il castello abbia già chiuso. = I suppose the castle is already closed.
+Mi ha imposto le sue condizioni. | Mi impose le sue condizioni. = He imposed his conditions on me.
+I pastori non si posero mai il problema. | I pastori non si sono mai posti il problema. | I pastori il problema non se lo posero mai. = The shepherds never gave it a second thought.
+Nessuno sa perché l'imperatore abbia scelto otto lati. | Nessuno sa perché l'imperatore ha scelto otto lati. | Nessuno sa perché l'imperatore scelse otto lati. = Nobody knows why the emperor chose eight sides.
+Posso porle una domanda? | Le posso porre una domanda? | Posso farle una domanda? | Le posso fare una domanda? = May I ask you a question? (formal) // *Porre una domanda* è più elegante di *fare una domanda*.
+
+## 254 | Case da smontare in una notte | Tenere: ottenere, trattenere, sostenere
+img: trullo
+goal: Usare la famiglia di *tenere* senza perdere un pezzo.
+breve: ***ottenere*** un permesso · ***mantenere*** una promessa · ***trattenere*** il fiato
+breve: ***appartenere a*** qualcuno · ***ritenere che*** + congiuntivo
+breve: *tengo → otten**go*** · *terrò → ott**errò*** · *tenni → ott**enni***
+vedi: verbo:ottenere, verbo:appartenere, luogo:trulli
+parla: Racconta una promessa difficile da mantenere: l'hai mantenuta?
+
+### Storia
+Lettera mai spedita. Alberobello, primavera del 1797. = A letter that was never sent. Alberobello, spring 1797.
+
+Maestà, vi scriviamo da un paese che non esiste. = Your Majesty, we are writing to you from a village that does not exist.
+
+Siamo in tremiladuecento, ma il conte sostiene che siamo pastori di passaggio. Per questo le nostre case, i trulli, non *contengono|contenere* un grammo di calce: lui l'ha vietata. Pietra su pietra, e basta. Un paese vero deve pagare le *tasse|la tassa* a voi. Un mucchio di pietre, no. = There are three thousand two hundred of us, but the count maintains we're shepherds passing through. That's why our houses, the trulli, don't contain a gram of mortar: he has forbidden it. Stone upon stone, and nothing else. A real village has to pay taxes to you. A pile of stones doesn't.
+
+I nonni raccontano che una sera si annunciò un'*ispezione|l'ispezione*. Bastò togliere la pietra in cima, e ogni tetto venne giù. All'alba l'ispettore trovò un bosco, molti sassi e un sacco di gente che guardava le nuvole. = Our grandparents tell how one evening an inspection was announced. It was enough to take out the stone at the top, and every roof came down. At dawn the inspector found a wood, lots of rocks and a whole crowd of people looking at the clouds.
+
+Maestà, siamo stanchi di guardare le nuvole. Vorremmo *ottenere* tre cose: *appartenere* a voi, e non più al conte; un sindaco; e un po' di calce. *Riteniamo|ritenere* di meritarla. = Your Majesty, we are tired of looking at the clouds. We should like to obtain three things: to belong to you, and no longer to the count; a mayor; and a little mortar. We believe we deserve it.
+
+Sette cittadini di un bosco = Seven citizens of a wood
+
+P.S. La lettera è inventata. Ma sette uomini di Alberobello andarono davvero dal re, e il 27 maggio ottennero la libertà. Subito dopo, si dice, qualcuno costruì un trullo a due piani. Con la calce. = PS The letter is made up. But seven men from Alberobello really did go to the king, and on 27 May they obtained their freedom. Straight afterwards, they say, someone built a two-storey trullo. With mortar.
+? Perché il conte vietava la calce? {Per non far sembrare vero il paese | Perché costava troppo | Perché rovinava la pietra}
+? Che cosa vide l'ispettore? {Sassi e gente che guardava in su | Un paese in festa | Tremila trulli}
+? Che cosa cambiò il 27 maggio 1797? {Il paese non fu più del conte | Il conte diventò re | Il bosco fu tagliato}
+
+### Lingua
+#### Tenere e i suoi
+| | |
+|---|---|
+| **ottenere** | riuscire ad avere: *ottenere un permesso* |
+| **mantenere** | rispettare, conservare: *mantenere una promessa* |
+| **contenere** | avere dentro: *La scatola contiene lettere.* |
+| **trattenere** | non lasciar andare: *trattenere le lacrime* |
+| **appartenere a** | essere di: *Questo bosco **appartiene al** conte.* |
+| **ritenere** | pensare, in modo formale: *Ritengo che **sia** giusto.* |
+---
+#### Uno per tutti
+| | *tenere* | *ottenere* |
+|---|---|---|
+| presente | *tengo, tieni, tiene…* | *ottengo, ottieni, ottiene…* |
+| futuro | *terrò* | *otterrò* |
+| passato remoto | *tenni, tenesti, tenne…* | *ottenni, ottenesti, ottenne…* |
+| congiuntivo | *che io tenga* | *che io ottenga* |
+---
+#### Gemelli diversi
+- ***intrattenere*** gli ospiti: farli divertire · ***trattenere*** gli ospiti: non farli andare via
+- ***mantenere*** la famiglia: pagare per tutti
+- ***tenere*** un discorso, una lezione, una conferenza
+
+> *Ogni promessa è debito*, dice il proverbio. Chi l'ha fatta la mantenga.
+
+### Parole
+contenere = to contain [v; il contenuto]
+la tassa = tax [f; pagare le tasse]
+l'ispezione = inspection [f]
+ottenere = to obtain, to get [v; ottengo, ottenni]
+appartenere = to belong [v; a qualcuno]
+ritenere = to believe, to consider [v; formale; ritengo che + congiuntivo]
+
+### Esercizi
+? Dopo sei mesi ho ___ il permesso di costruire. {ottenuto | contenuto | appartenuto} = After six months I obtained planning permission.
+? Il conte non ___ mai le promesse. {manteneva | conteneva | tratteneva} = The count never kept his promises.
+? Questo anello ___ a mia nonna. {apparteneva | otteneva | riteneva} = This ring belonged to my grandmother.
+? Gli ospiti vogliono andarsene, ma lui li ___ con un'altra storia. {trattiene | mantiene | contiene} = The guests want to leave, but he keeps them there with another story.
+? «Ritengo che Lei abbia torto.» Com'è il tono? {Formale | Scherzoso | Affettuoso} = "I believe you are mistaken." What's the tone?
+> Il verbo (futuro, tu): Con la gentilezza ___ (ottenere) tutto. → otterrai = With kindness you'll get everything.
+> Preposizione e articolo: Questo bosco appartiene ___ Comune. → al = This wood belongs to the council.
+> Il verbo (passato remoto): Nel 1797 gli abitanti ___ (ottenere) la libertà. → ottennero = In 1797 the inhabitants obtained their freedom.
+! La scatola contene tre lettere e una moneta. → contene > contiene = The box contains three letters and a coin.
+~ Bastò togliere la pietra in cima e ogni tetto venne giù. = It was enough to take out the top stone, and every roof came down.
+@ Il comico ha intrattenuto il pubblico per due ore. → Com'è andata la serata? {Il pubblico si è divertito | Nessuno poteva uscire | Il comico non è arrivato} = The comedian entertained the audience for two hours.
+& mantenere = Una promessa | trattenere = Il fiato | ottenere = Un permesso | tenere = Un discorso
+
+### Costruisci
+Vi scriviamo da un paese che non esiste. | Le scriviamo da un paese che non esiste. = We are writing to you from a village that doesn't exist. (to the king)
+Ha ottenuto tutto quello che voleva. | Ottenne tutto quello che voleva. | Ha ottenuto tutto ciò che voleva. | Ottenne tutto ciò che voleva. = She got everything she wanted.
+Se fai una promessa, devi mantenerla. | Se fai una promessa, la devi mantenere. | Se fai una promessa devi mantenerla. | Se fai una promessa la devi mantenere. = If you make a promise, you have to keep it. (to a friend)
+A chi appartiene questo bosco? | Questo bosco a chi appartiene? | Di chi è questo bosco? = Who does this wood belong to?
+Quella notte smontarono il paese intero. | Quella notte smontarono tutto il paese. | Quella notte smontarono l'intero paese. = That night they took the whole village apart. (novel)
+Ritengo che Lei abbia ragione. | Ritengo che abbia ragione Lei. = I believe you are right. (formal)
+
+## 255 | Lecce, il barocco di pietra | -durre e trarre: tradurre, ridurre, attrarre
+img: lecce
+goal: Riconoscere due famiglie che portano e che tirano.
+breve: ***-durre*** porta: *tradurre, ridurre, produrre, dedurre*
+breve: ***-trarre*** tira: *attrarre, distrarre, sottrarre, estrarre*
+breve: *traduco, tradussi, **tradotto*** · *attraggo, attrassi, **attratto***
+vedi: verbo:tradurre, verbo:ridurre, luogo:lecce
+parla: Scegli un edificio della tua città e «traducilo»: che cosa dice a chi passa?
+
+### Storia
+Lecce, basilica di Santa Croce. Cinque persone guardano la stessa facciata: mostri, angeli, frutta, foglie. = Lecce, basilica of Santa Croce. Five people are looking at the same façade: monsters, angels, fruit, leaves.
+
+Il parroco. «È un libro, e si legge dal basso. Sotto c'è il mondo, con i suoi mostri. In cima c'è la croce, che vince.» = The parish priest. "It's a book, and you read it from the bottom. Down below is the world, with its monsters. At the top is the cross, which wins."
+Un viaggiatore, due secoli fa. «Che incubo! C'è troppa roba. Mi *distrae|distrarre* perfino dalla porta.» = A traveller, two centuries ago. "What a nightmare! There's too much stuff. It even distracts me from the door."
+La geologa. «Io ci vedo un mare. Questa pietra è fatta di conchiglie: sei milioni di anni *ridotti|ridurre* in polvere, e poi in angeli.» = The geologist. "I see a sea. This stone is made of shells: six million years turned to dust, and then into angels."
+Lo scalpellino. «Appena tagliata è tenera come il burro: per questo da noi i santi hanno i *merletti|il merletto*. Poi l'aria la indurisce e *produce|produrre* quel colore. Miele.» = The stonecutter. "When it's freshly cut it's as soft as butter: that's why our saints wear lace. Then the air hardens it and produces that colour. Honey."
+Una bambina. «È un fumetto. Ma non capisco dove finisce.» = A little girl. "It's a comic strip. But I can't see where it ends."
+
+La sesta persona sono io. Di mestiere *traduco|tradurre* poesie, e credevo di essere in vacanza. Invece ne ho *dedotto|dedurre* una cosa: davanti a quel muro traducevamo tutti. Nessuna traduzione era sbagliata. A tutte mancava un pezzo. = The sixth person is me. I translate poems for a living, and I thought I was on holiday. But I drew one conclusion from it: in front of that wall we were all translating. None of the translations was wrong. They were all missing a piece.
+
+Mi ha *attratto|attrarre* un angelo in alto, piccolo, un po' storto. Guardava noi, e sembrava prendere appunti. = An angel high up caught my eye, small and slightly crooked. It was looking at us, and seemed to be taking notes.
+? Che cosa vede la geologa? {Un mare antico | Un libro | Un fumetto}
+? Perché la pietra di Lecce si scolpisce bene? {Appena tagliata è tenera | È piena di miele | È già bucata}
+? Che cosa pensa chi racconta? {Ogni traduzione dice solo una parte | Solo il parroco ha ragione | La facciata va rifatta}
+
+### Lingua
+#### -durre: portare
+| | |
+|---|---|
+| **tradurre** | portare in un'altra lingua |
+| **ridurre** | rendere più piccolo: *ridurre in polvere* |
+| **produrre** | fare: *Questa terra produce vino.* |
+| **condurre** | guidare: *condurre un programma* |
+| **dedurre** | arrivarci con la logica |
+| **introdurre** | far entrare, presentare un tema |
+
+*traduco, traduci, traduce… · tradussi · traducevo · tradurrò · **tradotto***
+---
+#### -trarre: tirare
+| | |
+|---|---|
+| **attrarre** | tirare verso di sé |
+| **distrarre** | tirare da un'altra parte |
+| **estrarre** | tirare fuori: *estrarre un dente* |
+| **contrarre** | prendersi: *contrarre un debito, una malattia* |
+| **ritrarre** | dipingere o fotografare qualcuno |
+
+*attraggo, attrai, attrae, attraiamo, attraete, attraggono · attrassi · **attratto***
+---
+#### Dal verbo al nome
+- *tradurre* → *la **traduzione*** · *ridurre* → *la **riduzione*** · *produrre* → *il **prodotto***
+- *attrarre* → *l'**attrazione*** · *ritrarre* → *il **ritratto*** · *contrarre* → *il **contratto***
+
+> *Traduttore, traditore*: il più celebre gioco di parole sul mestiere. Nessun traduttore è mai riuscito a tradurlo.
+
+### Parole
+distrarre = to distract [v; mi distraggo, ero distratto]
+ridurre = to reduce, to turn into [v; ridurre in polvere]
+il merletto = lace [m]
+produrre = to produce [v; il prodotto]
+tradurre = to translate [v; traduco, ho tradotto]
+dedurre = to deduce, to gather [v; ne deduco che…]
+attrarre = to attract [v; attraggo, ho attratto]
+
+### Esercizi
+? Il tempo ha ___ la pietra in polvere. {ridotto | tradotto | condotto} = Time has turned the stone to dust.
+? Il rumore mi ___: non riesco a leggere. {distrae | attrae | ritrae} = The noise is distracting me: I can't read.
+? Dalle scarpe bagnate ho ___ che pioveva. {dedotto | introdotto | prodotto} = From the wet shoes I gathered that it was raining.
+? Quale parola viene da «ritrarre»? {il ritratto | il ritardo | il ritorno} = Which word comes from "ritrarre"?
+? «Traduttore, traditore.» Che cosa vuol dire? {Chi traduce cambia sempre qualcosa | I traduttori sono spie | Tradurre è vietato} = "Translator, traitor." What does it mean?
+> Il verbo (presente): Questa vigna ___ (produrre) poco vino, ma buono. → produce = This vineyard produces little wine, but good.
+> Il verbo (presente): Le luci del porto ___ (attrarre) i pesci. → attraggono = The harbour lights attract the fish.
+> Il participio: Chi ha ___ (tradurre) questo romanzo? → tradotto = Who translated this novel?
+! Ieri ho traduto due pagine e mezza. → traduto > tradotto = Yesterday I translated two and a half pages.
+~ Davanti a quel muro traducevamo tutti qualcosa. = In front of that wall we were all translating something.
+@ Per comprare la casa ha contratto un debito enorme. → Che cosa ha fatto? {Ha preso soldi in prestito | Ha risparmiato | Ha venduto la casa} = To buy the house she took on an enormous debt.
+& ridurre = La riduzione | produrre = Il prodotto | attrarre = L'attrazione | contrarre = Il contratto
+
+### Costruisci
+Chi ha tradotto questa poesia? | Questa poesia chi l'ha tradotta? = Who translated this poem?
+Non distrarmi: sto traducendo. | Non distrarmi, sto traducendo. | Non mi distrarre: sto traducendo. | Non mi distrarre, sto traducendo. = Don't distract me: I'm translating. (to a friend)
+Ne deduco che nessuno ha chiuso la porta. | Ne deduco che nessuno abbia chiuso la porta. | Da questo deduco che nessuno ha chiuso la porta. = I gather from this that nobody shut the door.
+Questa terra produce olio e vino. | Questa terra produce vino e olio. = This land produces oil and wine.
+Mi attrae tutto quello che non capisco. | Mi attrae tutto ciò che non capisco. | Tutto quello che non capisco mi attrae. = I'm attracted to everything I don't understand.
+Nessuna traduzione era sbagliata, ma a tutte mancava un pezzo. | Nessuna traduzione era sbagliata: a tutte mancava un pezzo. | Nessuna traduzione era sbagliata, ma mancava un pezzo a tutte. = None of the translations was wrong, but they were all missing a piece.
+
+## 256 | Il morso della taranta | Mettere: ammettere, permettere, smettere
+img: lecce
+goal: Ammettere, promettere, smettere: con la preposizione giusta.
+breve: ***smettere di**, **promettere di**, **ammettere di*** + infinito
+breve: ***permettere a** qualcuno **di** fare qualcosa*
+breve: ***commettere** un errore* · ***scendere a compromessi*** · ***Permesso?***
+vedi: verbo:permettere, verbo:smettere, verbo:commettere
+ok: taranta
+parla: Di che cosa danno la colpa a te, in casa o al lavoro? Difenditi, ma ammetti qualcosa.
+
+### Storia
+Ammetto tutto: ho otto zampe, sono brutto e, se mi pesti, mordo. Non ammetto altro. = I admit everything: I have eight legs, I'm ugly and, if you tread on me, I bite. I admit nothing else.
+
+Mi chiamano taranta. Per secoli, nel Salento, in estate una donna tornava dai campi, cadeva a terra e non parlava più. «L'ha morsa la taranta!» Allora arrivavano un violino e un *tamburello*, e lei ballava per giorni, su un lenzuolo bianco, finché non *smetteva|smettere*. Guarita, dicevano. La colpa restava a me. = They call me taranta. For centuries, in Salento, in summer a woman would come back from the fields, fall to the ground and stop speaking. "The taranta has bitten her!" Then a violin and a tambourine would arrive, and she would dance for days, on a white sheet, until she stopped. Healed, they said. The blame stayed with me.
+
+Nel 1959 arrivò un professore, Ernesto De Martino, con uno psichiatra, un musicologo e un registratore. Finalmente qualcuno mi *permetteva|permettere* di *difendermi|difendersi*. = In 1959 a professor arrived, Ernesto De Martino, with a psychiatrist, a musicologist and a tape recorder. At last someone was allowing me to defend myself.
+
+Il mio *morso*, scoprirono, fa male e basta: non fa ballare nessuno. Allora il professore smise di guardare me e si mise ad ascoltare loro. Una donna aveva amato un uomo e ne aveva dovuto sposare un altro. Non le avevano mai permesso di dirlo. Il veleno c'era. Ma non era mio. = My bite, they discovered, hurts and that's all: it doesn't make anyone dance. So the professor stopped looking at me and started listening to them. One woman had loved a man and had had to marry another. They had never allowed her to say so. There was poison. But it wasn't mine.
+
+Oggi, in agosto, a Melpignano ballano a decine di migliaia, e nessuno è stato morso. Io *tengo il tempo|tenere il tempo* sotto una pietra. *Prometto|promettere* di non mordere. Scommetto, però, che in mezzo alla folla qualcuno è venuto a guarire. = Today, in August, they dance in Melpignano in their tens of thousands, and nobody has been bitten. I keep time under a stone. I promise not to bite. I bet, though, that somewhere in the crowd someone has come to be healed.
+? Chi racconta? {Un ragno | Un violinista | Il professore}
+? Che cosa scoprì la squadra del 1959? {Il morso non faceva ballare nessuno | Il ragno non esiste | La musica era sbagliata}
+? Qual era il vero veleno? {Un dolore che non si poteva dire | Un'erba dei campi | L'acqua di un pozzo}
+
+### Lingua
+#### Mettere e i suoi
+| | |
+|---|---|
+| **ammettere** | riconoscere che è vero |
+| **permettere** | lasciar fare |
+| **promettere** | dare la parola |
+| **smettere** | non fare più |
+| **commettere** | fare qualcosa di sbagliato: *un errore, un reato* |
+| **trasmettere** | far passare: *una partita, una malattia* |
+
+Passato remoto: *misi, mettesti, mise* → *smisi, permisi, ammisi*. Participio: *messo* → *smesso, permesso, ammesso*.
+---
+#### A chi, di che cosa
+- ***smettere di***, ***promettere di***, ***ammettere di*** + infinito
+- ***permettere a** qualcuno **di***: ***Mi** permetteva **di** uscire.*
+- *Ammettiamo che **abbia** ragione tu* = supponiamo: congiuntivo!
+---
+#### Dal verbo al nome
+- *il **permesso***, *la **promessa***, *la **scommessa***, *la **trasmissione***
+- ***Permesso?*** = Posso entrare? Posso passare?
+- ***scendere a compromessi***: cedere un po' ciascuno
+
+> *Rimorso* è un morso che torna: quello della coscienza. De Martino chiamò il suo libro *La terra del rimorso*.
+
+### Parole
+difendersi = to defend oneself [v; da qualcuno, da un'accusa]
+il tamburello = tambourine [m]
+smettere = to stop, to quit [v; smettere di + infinito]
+permettere = to allow [v; a qualcuno di fare qualcosa]
+il morso = bite [m; mordere]
+tenere il tempo = to keep time [espr]
+promettere = to promise [v; promettere di + infinito]
+
+### Esercizi
+? ___ di fumare dieci anni fa. {Ho smesso | Ho ammesso | Ho commesso} = I gave up smoking ten years ago.
+? Il medico non gli ha ___ di alzarsi. {permesso | smesso | commesso} = The doctor didn't allow him to get up.
+? Tutti ___ errori, prima o poi. {commettono | permettono | smettono} = Everyone makes mistakes sooner or later.
+? Ammettiamo che ___ ragione tu: che cosa facciamo? {abbia | ha | avrà} = Let's suppose you're right: what do we do?
+? — Permesso? — ___! {Avanti | Smettila | Promesso} = — May I come in? — Come in!
+> Una preposizione: Promettimi ___ non ridere. → di = Promise me you won't laugh.
+> Il verbo (passato remoto): A un tratto la donna ___ (smettere) di ballare. → smise = Suddenly the woman stopped dancing.
+> Il participio: La partita è stata ___ (trasmettere) alla radio. → trasmessa = The match was broadcast on the radio.
+! Il padre non permetteva sua figlia di uscire. → sua figlia > a sua figlia / alla figlia = The father didn't allow his daughter to go out.
+~ Il ragno promette di non mordere più nessuno. = The spider promises not to bite anyone any more.
+@ Siamo scesi a compromessi: una settimana al mare, una in montagna. → Com'è andata la discussione? {Ognuno ha ceduto un po' | Ha vinto il mare | Non partono più} = We reached a compromise: one week at the seaside, one in the mountains.
+& permettere = Il permesso | scommettere = La scommessa | trasmettere = La trasmissione | mordere = Il morso
+
+### Costruisci
+Ho smesso di fumare dieci anni fa. | Smisi di fumare dieci anni fa. | Dieci anni fa ho smesso di fumare. = I stopped smoking ten years ago.
+Mia madre non mi permetteva di uscire la sera. | Mia madre la sera non mi permetteva di uscire. = My mother didn't allow me to go out in the evening.
+Ammetto di aver commesso un errore. | Ammetto di avere commesso un errore. | Ammetto di aver fatto un errore. | Ammetto che ho commesso un errore. | Ammetto di aver sbagliato. = I admit I made a mistake.
+Promettimi di non dirlo a nessuno. | Promettimi che non lo dirai a nessuno. | Promettimi di non dirlo a nessuno! = Promise me you won't tell anyone. (to a friend)
+Ballarono per due giorni senza smettere mai. | Ballarono due giorni senza smettere mai. | Hanno ballato per due giorni senza smettere mai. = They danced for two days without ever stopping.
+Scommetto che non è stato il ragno. | Scommetto che il ragno non c'entra. | Scommetto che non è colpa del ragno. = I bet it wasn't the spider.
+
+## 257 | Otranto, l'albero e l'assedio | Venire, correre, cedere: intervenire, ricorrere, concedere
+img: polignano
+goal: Scegliere tra *occorre*, *conviene*, *succede* e i loro parenti.
+breve: ***intervenire**, **prevenire**, **convenire***: *Ti **conviene** prenotare.*
+breve: ***occorrere**, **ricorrere a**, **trascorrere***: ***Occorrono** soldi.*
+breve: *cedere → ced**uto***, ma *concedere → conc**esso***, *succedere → succ**esso***
+vedi: verbo:intervenire, verbo:occorrere, verbo:succedere
+parla: Sei il custode di una chiesa antica e un turista cammina sul mosaico. Che cosa gli dici?
+
+### Storia
+Otranto, cattedrale. Diario di *restauro|il restauro*. = Otranto, cathedral. Restoration diary.
+
+Giorno 1. Un albero lungo quanto la chiesa copre tutto il pavimento. Lo disegnò un monaco, Pantaleone, tra il 1163 e il 1165. Le tessere sono seicentomila. *Occorre|occorrere* pazienza. Mi tolgo le scarpe. = Day 1. A tree as long as the church covers the whole floor. It was designed by a monk, Pantaleone, between 1163 and 1165. There are six hundred thousand tiles. Patience is required. I take off my shoes.
+
+Giorno 9. In basso, due elefanti reggono il tronco. Più su incontro Noè, la torre di Babele, Alessandro Magno che vola tra due grifoni. E re Artù, a cavallo di un caprone. Pantaleone *ricorreva a|ricorrere a* tutto: la Bibbia, i romanzi, le favole. = Day 9. At the bottom, two elephants hold up the trunk. Further up I meet Noah, the tower of Babel, Alexander the Great flying between two griffins. And King Arthur, riding a goat. Pantaleone drew on everything: the Bible, romances, fables.
+
+Giorno 20. *Intervengo|intervenire* poco. Dove manca una tessera resta un vuoto, e il vuoto si deve vedere. = Day 20. I intervene very little. Where a tile is missing there's a gap, and the gap must be seen.
+
+Giorno 26. Il parroco si siede per terra, accanto a me. «1480» dice. «La flotta turca, due settimane d'*assedio|l'assedio*. Nessuno venne ad aiutarci. L'11 agosto le mura cedettero, e la gente era tutta qui dentro.» Tre giorni dopo, su una collina, ne furono uccisi ottocento. Non parliamo più. Passo la spugna su un ramo, piano. = Day 26. The parish priest sits down on the floor beside me. "1480," he says. "The Turkish fleet, a two-week siege. Nobody came to help us. On 11 August the walls gave way, and the people were all in here." Three days later, on a hill, eight hundred of them were killed. We stop talking. I run the sponge over a branch, gently.
+
+Giorno 27. Un bambino cammina a quattro zampe lungo il tronco: cerca gli elefanti. Gli *concedo|concedere* cinque minuti. Resta un'ora, e io non lo fermo. = Day 27. A child is crawling along the trunk: he's looking for the elephants. I allow him five minutes. He stays an hour, and I don't stop him.
+? Che cosa fa chi scrive quando manca una tessera? {Lascia vedere il vuoto | Ne mette una nuova | Chiama il parroco}
+? Che cosa ricorda il parroco? {Un assedio e una strage | Un terremoto | L'arrivo di re Artù}
+? Che cosa cerca il bambino? {Gli elefanti | La madre | Le sue scarpe}
+
+### Lingua
+#### Venire
+| | |
+|---|---|
+| **intervenire** | entrare in azione, prendere la parola |
+| **prevenire** | evitare prima che succeda |
+| **convenire** | essere un vantaggio: *Ti **conviene** prenotare.* |
+| **avvenire** | succedere (scritto) |
+| **provenire da** | venire da: *un treno **proveniente da** Bari* |
+---
+#### Correre
+| | |
+|---|---|
+| **occorrere** | essere necessario: ***occorre** pazienza, **occorrono** soldi* |
+| **ricorrere a** | usare, per risolvere: *ricorrere **a** un avvocato* |
+| **trascorrere** | passare il tempo |
+| **percorrere** | fare tutta una strada |
+| **soccorrere** | aiutare chi è in pericolo |
+---
+#### Cedere
+- ***cedere***: non resistere più, oppure dare: *cedere il posto* → *ceduto*
+- ***concedere***: dare un permesso, un favore → *concesso*
+- ***succedere***: capitare → *successo* · ***precedere***: venire prima → *preceduto*
+
+> Attenzione: *mi conviene* non vuol dire «mi è comodo», ma «ci guadagno».
+
+### Parole
+il restauro = restoration [m; restaurare]
+occorrere = to be needed, to be necessary [v; è occorso]
+ricorrere a = to resort to, to draw on [v]
+intervenire = to intervene; to speak up [v; sono intervenuto]
+l'assedio = siege [m]
+concedere = to grant, to allow [v; ho concesso]
+
+### Esercizi
+? Per un mosaico ___ molta pazienza. {occorre | occorrono | concorre} = A mosaic requires a lot of patience.
+? Ti ___ prenotare: ad agosto è tutto pieno. {conviene | interviene | proviene} = You'd better book: in August everything's full.
+? Quando non bastano le parole ricorro ___ gesti. {ai | dai | sui} = When words aren't enough I resort to gestures.
+? In autobus ho ___ il posto a una signora anziana. {ceduto | successo | preceduto} = On the bus I gave up my seat to an elderly lady.
+? «Mi conviene andare in treno.» Perché? {Ci guadagna qualcosa | È obbligatorio | Ha paura dell'aereo} = "I'm better off going by train." Why?
+> Il participio: Il re ci ha ___ (concedere) tre giorni di festa. → concesso = The king has granted us three days' holiday.
+> Una parola: ___ è meglio che curare. → Prevenire = Prevention is better than cure.
+> Il verbo (presente): Per finire ___ (occorrere) altre mille tessere. → occorrono = Another thousand tiles are needed to finish.
+! Mi conviene di partire subito. → di partire > partire = I'd better leave at once.
+~ Abbiamo trascorso l'estate a percorrere strade di campagna. = We spent the summer travelling along country roads.
+@ Il treno proveniente da Bari è in ritardo di dieci minuti. → Da dove arriva il treno? {Da Bari | Da un paese vicino a Bari | Non si sa} = The train from Bari is ten minutes late.
+& occorrere = Essere necessario | trascorrere = Passare il tempo | soccorrere = Aiutare chi è in pericolo | prevenire = Evitare prima che succeda
+
+### Costruisci
+Per restaurare un mosaico occorre molta pazienza. | Per restaurare un mosaico ci vuole molta pazienza. | Per restaurare un mosaico serve molta pazienza. = Restoring a mosaic takes a lot of patience.
+Ti conviene partire all'alba. | A te conviene partire all'alba. = You'd be better off leaving at dawn. (to a friend)
+Gli ho concesso cinque minuti, ma è rimasto un'ora. | Gli concessi cinque minuti, ma rimase un'ora. | Gli ho concesso cinque minuti, ma lui è rimasto un'ora. = I allowed him five minutes, but he stayed an hour.
+Dopo due settimane d'assedio le mura cedettero. | Dopo due settimane di assedio le mura cedettero. | Le mura cedettero dopo due settimane d'assedio. | Le mura cedettero dopo due settimane di assedio. = After a two-week siege the walls gave way. (novel)
+Dove manca una tessera, il vuoto si deve vedere. | Dove manca una tessera il vuoto si deve vedere. | Dove manca una tessera, il vuoto deve vedersi. = Where a tile is missing, the gap must be seen.
+Spero che non succeda più. | Spero che non accada più. | Spero che non capiti più. = I hope it doesn't happen again.
+
+## 258 | San Nicola, il santo rubato | Rubare, sottrarre, soffiare: sinonimi e registri
+img: polignano
+goal: Dire la stessa cosa al giornale, al bar e davanti a un giudice.
+breve: Neutro: ***rubare** qualcosa **a** qualcuno* · ***derubare** qualcuno*
+breve: Scritto: ***sottrarre**, **trafugare*** · Parlato: ***fregare**, **soffiare**, **sgraffignare***
+breve: ***andare a ruba*** · ***rubare il mestiere*** · ***Le rubo un minuto?***
+vedi: gym:g13, ref:r013, dialogo:d04
+ok: Sinterklaas
+parla: Hai preso in prestito qualcosa e non l'hai mai restituito. Raccontalo due volte: a un amico, e a un giudice.
+
+### Storia
+Porto di Bari, 9 maggio 1087. Un marinaio sbarca. Un monaco apre il registro. = The port of Bari, 9 May 1087. A sailor comes ashore. A monk opens his ledger.
+
+— Qualcosa da *dichiarare*? = — Anything to declare?
+— Olio, stoffe… e un santo. = — Oil, cloth… and a saint.
+— Un santo? = — A saint?
+— San Nicola. Le ossa. Vengono da Mira. = — Saint Nicholas. His bones. From Myra.
+— E i monaci di Mira ve le hanno regalate? = — And the monks of Myra gave them to you?
+— Regalate, no. = — Gave, no.
+— Quindi le avete *rubate|rubare*. = — So you stole them.
+— «Rubate» è una parola grossa. = — "Stole" is a strong word.
+— *Sottratte|sottrarre*? = — Removed?
+— Diciamo che le abbiamo *messe in salvo|mettere in salvo*. = — Let's say we took them to safety.
+— Eravate armati? = — Were you armed?
+— Un poco. In sessantadue. = — A little. Sixty-two of us.
+— I veneziani sono furiosi. Volevano prenderle loro. = — The Venetians are furious. They wanted to take them.
+— Gliele abbiamo *soffiate|soffiare* sotto il naso. = — We snatched them from under their noses.
+— Qui mancano le ossa piccole. = — The small bones are missing here.
+— Davvero? Meglio non dirlo ai veneziani. = — Really? Better not tell the Venetians.
+— E io che cosa scrivo? Un santo rubato non si può mica registrare! = — And what am I supposed to write? You can't just register a stolen saint!
+— Dicono che San Nicola protegga i marinai, i bambini e i ladri *pentiti|pentito*. = — They say Saint Nicholas protects sailors, children and repentant thieves.
+— E voi siete pentiti? = — And are you repentant?
+— Siamo marinai. Scriva «regalo». Vedrà che il santo *ci prenderà gusto|prenderci gusto*. = — We're sailors. Put down "gift". You'll see, the saint will get a taste for it.
+
+In olandese il santo dei doni si chiamò Sinterklaas. Oggi ha una slitta e l'indirizzo al Polo Nord. Chi vuole andare a trovarlo, però, deve prendere il treno per Bari. = In Dutch the gift-giving saint became Sinterklaas. Today he has a sleigh and an address at the North Pole. But anyone who wants to visit him has to take the train to Bari.
+? Che cosa portano i marinai, oltre all'olio? {Le ossa di un santo | Dei regali per i bambini | Un monaco di Mira}
+? Perché il marinaio non dice «rubate»? {Cerca una parola più comoda | Non conosce il verbo | Non è stato lui}
+? Che cosa c'entra il Polo Nord? {San Nicola è diventato Babbo Natale | Le ossa finirono là | I marinai si persero}
+
+### Lingua
+#### Un furto, tanti verbi
+| dove | verbo | esempio |
+|---|---|---|
+| ovunque | **rubare** | *Mi hanno rubato la bici.* |
+| al giornale, in tribunale | **sottrarre**, **trafugare** | *Trafugata una reliquia.* |
+| al bar | **fregare**, **soffiare** | *Mi hanno fregato l'ombrello!* |
+| in cucina | **sgraffignare** | *Chi ha sgraffignato un biscotto?* |
+| con ironia | **prendere in prestito** | *L'ho preso in prestito. Per sempre.* |
+---
+#### Come si ruba
+- ***rubare** una cosa **a** una persona* · ***derubare** una persona*
+- ***rapinare**: con le armi* · ***scippare**: strappando la borsa* · ***truffare**: con l'inganno*
+- I nomi: *il **furto***, *la **rapina***, *lo **scippo***, *la **truffa***
+---
+#### Rubare senza polizia
+- ***rubare il mestiere***: imparare guardando
+- ***andare a ruba***: *Il suo libro **va a ruba**.* (si vende subito)
+- ***Le rubo un minuto?***: una domanda cortese
+
+> *Fregare* va bene tra amici, non dal notaio. *Me ne frego*, poi, è sgarbato con tutti.
+
+### Parole
+dichiarare = to declare [v; alla dogana, in amore, al fisco]
+rubare = to steal [v; rubare qualcosa a qualcuno]
+sottrarre = to remove, to take away; to subtract [v; ho sottratto]
+mettere in salvo = to take to safety [espr]
+soffiare = to blow; (fig.) to snatch [v; soffiare qualcosa a qualcuno]
+pentito = repentant, sorry [agg; pentirsi di]
+prenderci gusto = to get a taste for it [espr; ci ha preso gusto]
+
+### Esercizi
+? Mi hanno ___ il portafoglio in autobus. {rubato | derubato | rapinato} = My wallet was stolen on the bus.
+? Due uomini armati hanno ___ la banca. {rapinato | soffiato | rubato} = Two armed men have robbed the bank.
+? Quale titolo trovi su un giornale serio? {«Trafugato un quadro del Seicento» | «Sgraffignato un quadro» | «Ci hanno fregato il quadro!»} = Which headline would you find in a serious newspaper?
+? Il suo romanzo va a ruba. Che cosa succede? {Si vende benissimo | Lo rubano nelle librerie | Nessuno lo compra} = Her novel is flying off the shelves. What's happening?
+? «Le rubo un minuto?» Che cosa chiede? {Un po' di tempo | L'orologio | Una firma} = "Can I steal a minute of your time?" What is being asked for?
+> Una preposizione: Hanno rubato la bici ___ mio fratello. → a = They stole my brother's bike.
+> Una parola: Volevo comprarlo io, ma me l'hanno ___ sotto il naso. → soffiato = I wanted to buy it, but they snatched it from under my nose.
+> Una parola: Il primo giorno odiava la palestra. Poi ci ha preso ___. → gusto = On the first day he hated the gym. Then he got a taste for it.
+! In metropolitana mi hanno derubato la borsa. → derubato > rubato = Someone stole my bag on the underground.
+~ Un santo rubato non si può mica registrare. = You can't just register a stolen saint.
+@ Da ragazzo ha rubato il mestiere a un vecchio falegname. → Che cosa ha fatto? {Ha imparato guardandolo | Gli ha tolto il lavoro | È finito in prigione} = As a boy he picked up the trade from an old carpenter.
+& rapinare = Con le armi | truffare = Con l'inganno | scippare = Strappando la borsa | sgraffignare = Di nascosto, una cosa piccola
+
+### Costruisci
+Mi hanno rubato la bici sotto casa. | Mi hanno rubato la bicicletta sotto casa. | Sotto casa mi hanno rubato la bici. = They stole my bike outside my house.
+Ha qualcosa da dichiarare? | Qualcosa da dichiarare? | Avete qualcosa da dichiarare? = Have you got anything to declare? (formal)
+Diciamo che l'abbiamo messo in salvo. | Diciamo che lo abbiamo messo in salvo. = Let's say we took him to safety. (the saint)
+Me l'hanno soffiato sotto il naso. | Me l'hanno soffiata sotto il naso. = They snatched it from under my nose.
+Le rubo solo un minuto. | Le rubo soltanto un minuto. | Le rubo un minuto solo. = I'll only take a minute of your time. (formal)
+I marinai non erano affatto pentiti. | I marinai non erano per niente pentiti. | I marinai non erano pentiti affatto. = The sailors weren't sorry at all.
+
+## 259 | Ripasso della settimana 37
+img: lecce
+ok: taranta
+
+### Romanzo | 37 | I tamburelli | Salento
+«Uccio? Seguite il rumore» ci disse una donna alla fermata dell'autobus. = "Uccio? Follow the noise," a woman at the bus stop told us.
+
+Lo trovammo in un cortile di pietra chiara. Aveva ottant'anni, una camicia bianca e due mani grandi come padelle. Batteva su un tamburello, e il tamburello rispondeva. = We found him in a courtyard of pale stone. He was eighty, with a white shirt and two hands as big as frying pans. He was beating a tambourine, and the tambourine was answering.
+
+«Tommaso tornò nel settembre del '63» raccontò. «Io avevo diciassette anni. Si sedette lì, dove sta lei, signorina, e mi disse: "Fammi guarire". Io gli chiesi dove l'avesse morso, la taranta. Lui si toccò la tasca della giacca.» = "Tommaso came back in September '63," he told us. "I was seventeen. He sat down there, where you are, miss, and said to me: 'Heal me.' I asked him where the taranta had bitten him. He touched his jacket pocket."
+Senza volerlo, mi toccai la tasca anch'io. = Without meaning to, I touched my pocket too.
+
+«La prima notte suonai per niente. Stava seduto, con il registratore in braccio come un bambino malato. La seconda batteva un piede. La terza si alzò.» = "The first night I played for nothing. He just sat there, holding his tape recorder like a sick child. The second, he was tapping his foot. The third, he stood up."
+«E ballò?» chiese Andrea. = "And did he dance?" asked Andrea.
+«Malissimo. Però smise solo all'alba. Poi dormì due giorni e, prima di ripartire, mi lasciò questa.» = "Terribly. But he only stopped at dawn. Then he slept for two days and, before leaving, he gave me this."
+
+Era la bobina numero 15. Sulla scatola, a matita, c'era scritto: «Da ascoltare in piedi». = It was reel number 15. On the box, in pencil, was written: "To be listened to standing up."
+
+Uccio ricominciò a suonare, più forte. Il ritmo mi entrò dai piedi. Non ballavo da prima del funerale della nonna. Andrea mi tese la mano. Non so quanto durò. So che a un certo punto smisi di pensare alla lettera, a Londra, a tutto, e che quando ci fermammo ridevo e piangevo, e la sua mano era ancora nella mia. = Uccio started playing again, louder. The rhythm got into me through my feet. I hadn't danced since before Grandma's funeral. Andrea held out his hand. I don't know how long it lasted. I know that at a certain point I stopped thinking about the letter, about London, about everything, and that when we stopped I was laughing and crying, and his hand was still in mine.
+
+Squillò il telefono. = The phone rang.
+«Sono Valli.» La voce non era la solita. «Sono a Bari. Ho ascoltato la numero dieci.» Un silenzio. «Venga, per favore.» = "This is Valli." It wasn't his usual voice. "I'm in Bari. I've listened to number ten." Silence. "Come, please."
+In nove mesi non gli avevo mai sentito dire «per favore». = In nine months I had never heard him say "please".
+? Che cosa chiese Tommaso a Uccio? {Di guarirlo con la musica | Di riparare il registratore | Di insegnargli a suonare}
+? Perché Emma si tocca la tasca? {Ci tiene la lettera mai aperta | Cerca il telefono | Ha freddo}
+? Quando si alzò, finalmente, Tommaso? {La terza notte | Appena arrivato | Dopo due giorni di sonno}
+? Che cosa colpisce Emma nella telefonata? {Il tono di Valli | L'ora | Il rumore di fondo}
+
+### Costruisci
+Suppongo che abbia smesso di piovere. | Suppongo che adesso abbia smesso di piovere. = I suppose it has stopped raining.
+Mi permette di proporle un'altra soluzione? | Posso proporle un'altra soluzione? | Mi permetta di proporle un'altra soluzione. = May I suggest another solution? (formal)
+Per ottenere il permesso occorre molta pazienza. | Per ottenere il permesso ci vuole molta pazienza. | Per ottenere il permesso serve molta pazienza. = You need a lot of patience to get the permit.
+Ha promesso di tradurre la lettera entro lunedì. | Ha promesso che avrebbe tradotto la lettera entro lunedì. | Ha promesso che tradurrà la lettera entro lunedì. = He promised to translate the letter by Monday.
+A un certo punto smisi di pensare alla lettera. | A un certo punto ho smesso di pensare alla lettera. = At a certain point I stopped thinking about the letter. (novel)
+Ballò malissimo, ma smise solo all'alba. | Ballò malissimo, ma smise soltanto all'alba. | Ballò malissimo ma smise solo all'alba. = He danced terribly, but only stopped at dawn. (novel)
+
+### Tocca a te | Una tradizione del mio paese
+it: Spiega a un italiano una tradizione del tuo paese, o della tua famiglia: come si fa, da dove viene, che cosa ne pensi. Da 130 a 190 parole.
+en: Explain to an Italian a tradition from your country, or your family: how it's done, where it comes from, what you think of it. From 130 to 190 words.
+- Spiega da dove viene. Se è una leggenda, dillo.
+- Descrivi i passi principali con il «si»: si accende, si mangia, si balla…
+- Usa almeno tre verbi delle famiglie della settimana (proporre, ottenere, permettere, ridurre, occorrere…).
+- Chiudi con un invito, o con un avvertimento.
+modello: Da noi, in Inghilterra, il 5 novembre si brucia un uomo. Niente panico: è un pupazzo. La tradizione ricorda Guy Fawkes, che nel 1605 cercò di far saltare in aria il Parlamento e non ci riuscì. Il pupazzo si prepara con vestiti vecchi e giornali; una volta i bambini lo portavano in giro per ottenere qualche moneta. La sera si accende un grande fuoco, si guardano i fuochi d'artificio e si mangiano mele caramellate, che riducono i denti in polvere. Occorrono un prato, una sciarpa e molta pazienza: di solito piove. Da bambina supponevo che Fawkes fosse un eroe, visto che ogni anno gli facevamo una festa. Poi la maestra mi ha spiegato che festeggiavamo il contrario. Ammetto che ancora oggi faccio un po' il tifo per lui. Se venite, vi propongo un compromesso: voi portate il vino, io porto l'ombrello. E tenete in casa il cane: i botti non li sopporta.

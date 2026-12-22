@@ -1,0 +1,561 @@
+# Settimana 39 | Basilicata, la terra di mezzo | Euphemisms, more false friends, words that judge, idioms of time, confusing pairs, verbs of the senses | Basilicata
+
+## 267 | Matera, da vergogna a capitale | Eufemismi e connotazioni
+img: sassi
+goal: Sentire che cosa nasconde, o che cosa vende, una parola gentile.
+breve: ***raccolto*** = piccolo · ***particolare*** = strano · ***di una certa età*** = vecchio
+breve: *vecchio* ≠ ***antico***: uno si butta, l'altro si vende
+breve: Domanda utile: *a chi **fa comodo** questa parola?*
+vedi: luogo:sassi, lettura:l11
+ok: suite
+parla: Descrivi casa tua come farebbe un'agenzia immobiliare. Poi dillo di nuovo, sinceramente.
+
+### Storia
+Una stanza nei Sassi di Matera, descritta cinque volte. = A room in the Sassi of Matera, described five times.
+
+1950, un medico. «Grotta senza finestre. Ci vivono in undici, con un mulo e un maiale. La culla è appesa sopra il letto. Dicono che sia la *vergogna|la vergogna* d'Italia. Ma quando hanno acceso il lume, a vergognarsi erano loro.» = 1950, a doctor. "Windowless cave. Eleven people live in it, with a mule and a pig. The cradle hangs above the bed. They say this is the shame of Italy. But when they lit the lamp, it was they who were ashamed."
+
+1953, un avviso. «Ai fini del *risanamento|il risanamento* dell'abitato, la famiglia sarà trasferita in un *alloggio|l'alloggio* più *idoneo*.» = 1953, a notice. "For the purposes of the rehabilitation of the built-up area, the family will be transferred to more suitable accommodation."
+Sotto, con il gesso: «Ci mandano via». = Underneath, in chalk: "They're sending us away."
+
+1993, una scheda per l'UNESCO. «Esempio straordinario di vita in armonia con l'ambiente.» = 1993, an entry for UNESCO. "An extraordinary example of life in harmony with the environment."
+
+2019, un annuncio. «Matera, capitale europea della cultura. Suite in grotta autentica, ambiente raccolto, luce *soffusa|soffuso*. Colazione dove un tempo dormiva il mulo.» = 2019, an advert. "Matera, European Capital of Culture. Suite in an authentic cave, intimate setting, soft lighting. Breakfast served where the mule once slept."
+
+2019, una recensione. Nunzia, 78 anni. «Il letto è comodo e la luce è bella. In questa stanza ci sono nata. Mancavano il mulo, l'odore e i miei fratelli, e non ho chiuso occhio: c'era *un silenzio di tomba*. Cinque stelle.» = 2019, a review. Nunzia, aged 78. "The bed is comfortable and the lighting is lovely. I was born in this room. The mule, the smell and my brothers were missing, and I didn't sleep a wink: it was as silent as the grave. Five stars."
+? Che cosa vuol dire, in parole povere, l'avviso del 1953? {Dovete andarvene | La casa sarà pulita | Vi diamo dei soldi}
+? A che cosa serve, nell'annuncio, la parola «autentica»? {A far pagare di più | Ad avvertire del freddo | A parlare del mulo}
+? Perché Nunzia dorme male? {È abituata a un'altra notte, piena di gente | Il letto è duro | C'è troppa luce}
+
+### Lingua
+#### Zucchero sulle parole
+| si dice | per non dire |
+|---|---|
+| **venire a mancare**, **passare a miglior vita** | morire |
+| **una signora di una certa età** | vecchia |
+| **un ambiente raccolto** | minuscolo |
+| **in carne**, **robusto** | grasso |
+| **un sapore particolare** | cattivo |
+| **un tipo originale** | strano |
+| **un piano di esuberi** | licenziamenti |
+---
+#### Rispetto o nebbia?
+- Certe parole rispettano: *una persona **con disabilità**, una persona **non vedente***.
+- Altre nascondono: *l'azienda **ridimensiona il personale*** = manda via la gente.
+- Per distinguerle: *a chi **fa comodo** questa parola?*
+---
+#### Vestiti diversi, stessa persona
+- *vecchio* → ***antico***, ***d'epoca***
+- *povero* → ***semplice***, ***essenziale***
+- *lontano da tutto* → ***immerso nella natura***
+- *rumoroso* → ***vivace***
+
+> *Vecchio* si butta, *antico* si vende. In mezzo c'è un negoziante.
+
+### Parole
+la vergogna = shame; disgrace [f; che vergogna!; vergognarsi]
+il risanamento = rehabilitation, clean-up [m; di un quartiere, dei conti]
+l'alloggio = accommodation, lodging [m; vitto e alloggio, board and lodging]
+idoneo = suitable, fit [agg; formale; idoneo a]
+soffuso = soft, diffused (of light) [agg]
+un silenzio di tomba = a deathly silence [espr]
+
+### Esercizi
+? «Ristorante raccolto e vivace.» Traduzione sincera? {Piccolo e rumoroso | Pulito e silenzioso | Grande e allegro} = "An intimate, lively restaurant." Honest translation?
+? «È venuto a mancare il nonno.» Che cosa è successo? {È morto | È arrivato tardi | Si è perso} = "Grandpa has passed away." What happened?
+? Quale parola aggiunge valore a un armadio? {antico | vecchio | usato} = Which word adds value to a wardrobe?
+? «L'azienda ha deciso di ridimensionare il personale.» Chi deve preoccuparsi? {I dipendenti | I clienti | Il direttore} = "The company has decided to downsize." Who should be worried?
+? «Ha un sapore… particolare.» Che cosa pensa chi parla? {Non gli piace | Lo adora | Vuole la ricetta} = "It has an… unusual taste." What does the speaker think?
+> Una parola: Una signora di una ___ età ci ha indicato la strada. → certa = A lady of a certain age showed us the way.
+> Una parola: Cerco un lavoro con vitto e ___. → alloggio = I'm looking for a job with board and lodging.
+> Una parola: Nessuno fiatava: c'era un silenzio di ___. → tomba = Nobody breathed a word: it was as silent as the grave.
+! È un locale idoneo di feste e matrimoni. → di > a = It's a venue suitable for parties and weddings.
+~ La colazione si serve dove un tempo dormiva il mulo. = Breakfast is served where the mule once slept.
+@ Vendesi villetta immersa nella natura. → Che cosa bisogna chiedere? {Quanto dista il primo negozio | Se c'è un giardino | Di che colore è} = For sale: small villa surrounded by nature.
+& in carne = Grasso | d'epoca = Vecchio | essenziale = Povero | originale = Strano
+
+### Costruisci
+Un tempo in questa stanza dormivano in undici. | Un tempo dormivano in undici in questa stanza. | In questa stanza un tempo dormivano in undici. = Eleven people once slept in this room.
+La famiglia sarà trasferita in un alloggio più idoneo. | La famiglia verrà trasferita in un alloggio più idoneo. = The family will be transferred to more suitable accommodation. (official)
+Il nonno è venuto a mancare a novant'anni. | Il nonno è mancato a novant'anni. = Grandpa passed away at ninety.
+È un appartamento raccolto, cioè minuscolo. | È un appartamento raccolto, vale a dire minuscolo. = It's a cosy flat, that is, a tiny one.
+Che vergogna! Non ho chiuso occhio per il rumore. | Che vergogna! Non ho chiuso occhio a causa del rumore. = What a disgrace! I didn't sleep a wink because of the noise.
+A chi fa comodo questa parola? | Questa parola a chi fa comodo? = Who does this word suit?
+
+## 268 | Cristo si è fermato a Eboli | Pretendere non è pretend: falsi amici 2
+img: cretesenesi
+goal: Smascherare venti parole che sembrano inglesi e non lo sono.
+breve: ***pretendere*** ≠ pretend (**fare finta**) · ***la confidenza*** ≠ confidence (**la fiducia**)
+breve: ***consistente*** ≠ consistent (**coerente**) · ***casuale*** ≠ casual (**informale**)
+breve: ***ricoverare*** ≠ recover (**guarire**) · ***la lettura*** ≠ lecture (**la lezione**)
+vedi: ref:r001, dialogo:d11
+ok: pretend confidence suggestive educated casual receipt recover treatment intoxicated visit consistent trivial lecture process assume friend
+parla: Qual è il falso amico che ti ha messo più in imbarazzo? Racconta la scena.
+
+### Storia
+Avevo otto anni quando ad Aliano arrivò il pericolo. = I was eight when danger arrived in Aliano.
+
+Era il 1935. Il pericolo scese da una macchina, fra due carabinieri, con una scatola di colori sotto il braccio. = It was 1935. Danger got out of a car, between two carabinieri, with a paintbox under his arm.
+«È al *confino|il confino*» ci spiegò il maestro. «Viene da Torino, è contro il governo. Non *dategli confidenza|dare confidenza*.» = "He's in internal exile," the schoolmaster explained. "He's from Turin, he's against the government. Don't get friendly with him."
+
+Naturalmente gli corremmo dietro tutti. Dipingeva. Noi bambini gli portavamo il *cavalletto* e litigavamo per tenere il rosso. = Naturally we all ran after him. He painted. We children carried his easel and fought over who got to hold the red.
+
+Si chiamava Carlo Levi, ed era anche medico, ma non voleva più farlo. I contadini lo seppero in un giorno. «Dottore, venga. È la malaria.» Lui li *visitava|visitare* e non pretendeva niente. = His name was Carlo Levi, and he was also a doctor, though he no longer wanted to be one. The peasants found out within a day. "Doctor, come. It's malaria." He examined them and didn't ask for anything.
+
+Fu lì che sentì dire: Cristo si è fermato a Eboli. A Eboli la strada e il treno lasciavano il mare. *Quassù|quassù* non era arrivato nessuno: né la storia, né lo Stato, se non per le tasse. = It was there that he heard people say: Christ stopped at Eboli. At Eboli the road and the railway left the sea behind. Nobody had ever come up here: neither history, nor the State, except to collect taxes.
+
+Nel 1945 quella frase diventò un libro. Oggi arrivano i turisti, e trovano *suggestive|suggestivo* le nostre colline d'argilla. Noi le trovavamo lontane da tutto. = In 1945 that phrase became a book. Today the tourists come, and they find our clay hills evocative. We used to find them far from everything.
+
+Lui morì a Roma nel 1975 e si fece seppellire qui, in cima al paese. Cristo si sarà pure fermato a Eboli. Il dottore, no. = He died in Rome in 1975 and had himself buried here, at the top of the village. Christ may well have stopped at Eboli. The doctor didn't.
+? Perché i bambini gli corrono dietro? {Il divieto li incuriosisce | Regala caramelle | È un parente del maestro}
+? Che cosa vuol dire «Cristo si è fermato a Eboli»? {Quassù ci hanno dimenticati | Eboli è una città santa | Il treno è in ritardo}
+? In che senso «il dottore, no»? {È rimasto in paese per sempre | Non è mai passato da Eboli | Non credeva in Dio}
+
+### Lingua
+#### Tra persone
+| italiano | vuol dire | e invece l'inglese… |
+|---|---|---|
+| **pretendere** | esigere | *pretend* = **fare finta** |
+| **la confidenza** | familiarità | *confidence* = **la fiducia**, **la sicurezza** |
+| **suggestivo** | che dà emozione | *suggestive* = **allusivo**, **provocante** |
+| **educato** | gentile, corretto | *educated* = **istruito**, **colto** |
+| **casuale** | per caso | *casual* = **informale** |
+---
+#### Dal medico
+| italiano | vuol dire | e invece l'inglese… |
+|---|---|---|
+| **la ricetta** | per la farmacia, o per la torta | *receipt* = **lo scontrino**, **la ricevuta** |
+| **ricoverare** | far entrare in ospedale | *recover* = **guarire**, **riprendersi** |
+| **la cura** | la terapia | *treatment* = **la cura** |
+| **intossicato** | avvelenato | *intoxicated* = **ubriaco** |
+| **visitare** | se lo fa un medico: esaminare | *visit a friend* = **andare a trovare** |
+---
+#### Tra gente che studia
+| italiano | vuol dire | e invece l'inglese… |
+|---|---|---|
+| **consistente** | sostanzioso | *consistent* = **coerente** |
+| **triviale** | volgare | *trivial* = **banale** |
+| **la lettura** | il leggere | *lecture* = **la lezione**, **la conferenza** |
+| **il processo** | in tribunale | *process* = **il procedimento** |
+| **assumere** | dare un lavoro | *assume* = **supporre** |
+
+> Chi dice al medico «sono intossicato» perché ha bevuto due bicchieri rischia una notte in ospedale. *Ricoverato*, appunto.
+
+### Parole
+il confino = internal exile [m; mandare al confino]
+dare confidenza = to be (over-)familiar [espr; a qualcuno; prendersi troppa confidenza]
+il cavalletto = easel; trestle [m]
+visitare = to examine (a patient); to visit (a place) [v; la visita medica]
+suggestivo = evocative, atmospheric [agg]
+quassù = up here [avv; lassù, up there; laggiù, down there]
+
+### Esercizi
+? Non dormiva davvero: ___ di dormire. {faceva finta | pretendeva | supponeva} = He wasn't really asleep: he was pretending to be asleep.
+? Ho perso ___: non posso cambiare la giacca. {lo scontrino | la ricetta | la lettura} = I've lost the receipt: I can't exchange the jacket.
+? L'hanno ricoverata ieri. Dov'è adesso? {In ospedale | A casa, guarita | Al lavoro} = They admitted her yesterday. Where is she now?
+? Cambia idea ogni giorno: non è molto ___. {coerente | consistente | casuale} = He changes his mind every day: he isn't very consistent.
+? «Mi ha fatto una battuta triviale.» Com'era la battuta? {Volgare | Banale | Spiritosa} = "He made a crude joke to me." What was the joke like?
+> Una parola: Domenica andiamo a ___ i nonni. → trovare = On Sunday we're going to visit our grandparents.
+> Una parola: Il professore ha tenuto una ___ su Carlo Levi. → lezione / conferenza = The professor gave a lecture on Carlo Levi.
+> Una parola: Ho piena ___ in te: ce la farai. → fiducia = I have complete confidence in you: you'll make it.
+! Ho pretenduto di non vederlo. → Ho pretenduto > Ho fatto finta = I pretended not to see him.
+~ Il medico visitava i contadini e non pretendeva niente. = The doctor examined the peasants and didn't ask for anything.
+@ L'incontro è stato del tutto casuale. → Com'è avvenuto l'incontro? {Per caso | In jeans | In segreto} = The meeting happened entirely by chance.
+& educato = Dice sempre grazie | istruito = Ha studiato molto | la ricetta = La vuole il farmacista | lo scontrino = Lo dà il cassiere
+
+### Costruisci
+Ha fatto finta di non riconoscermi. | Fece finta di non riconoscermi. | Finse di non riconoscermi. | Ha finto di non riconoscermi. = He pretended not to recognise me.
+Il medico mi ha visitato e mi ha dato una ricetta. | Il medico mi ha visitata e mi ha dato una ricetta. | Il medico mi ha visitato e mi ha fatto una ricetta. = The doctor examined me and gave me a prescription.
+L'hanno ricoverato, ma si riprenderà presto. | L'hanno ricoverato ma si riprenderà presto. | L'hanno ricoverato, ma guarirà presto. = They've admitted him to hospital, but he'll recover soon.
+È una persona colta, ma non sempre educata. | È una persona istruita, ma non sempre educata. | È una persona colta ma non sempre educata. = She's an educated person, but not always polite.
+Non dare confidenza agli sconosciuti. | Non dia confidenza agli sconosciuti. = Don't get too familiar with strangers.
+Si fece seppellire in cima al paese. | Si è fatto seppellire in cima al paese. = He had himself buried at the top of the village.
+
+## 269 | Briganti | Eroe o criminale? Le parole che giudicano
+img: gransasso
+goal: Riconoscere il giudizio nascosto in un nome, e smontarlo con i fatti.
+breve: *liberare / occupare* · *ribelle / bandito* · *rivolta / disordini*
+breve: *Io sono **deciso**, tu sei **ostinato**, lui è **un mulo**.*
+breve: ***per gli uni** un eroe, **per gli altri** un criminale*
+vedi: gym:g10, ref:r008
+parla: C'è una strada, nella tua città, che porta un nome discusso? Sentiamo le due parti.
+
+### Storia
+Dal verbale del consiglio comunale di un paese del Vulture. Punto 4: *intitolare* una strada a Carmine Crocco. = From the minutes of the town council of a village in the Vulture area. Item 4: naming a street after Carmine Crocco.
+
+Il consigliere Lapolla è a favore. «Un eroe. Figlio di un pastore, si mise alla testa di duemila uomini affamati. Avevano promesso loro la terra. Erano arrivate le tasse.» = Councillor Lapolla is in favour. "A hero. A shepherd's son, he put himself at the head of two thousand starving men. They had been promised land. What they got was taxes."
+La consigliera Grieco è contraria. «Un *assassino|l'assassino*. Di quei contadini rubava anche le pecore. Da noi, in famiglia, si racconta ancora di una casa bruciata.» = Councillor Grieco is against. "A murderer. He stole those same peasants' sheep. In my family they still talk about a house he burnt down."
+Il vicesindaco: «Un *voltagabbana|il voltagabbana*. Soldato del re, poi garibaldino, poi di nuovo per il re.» = The deputy mayor: "A turncoat. A soldier of the king, then one of Garibaldi's men, then for the king again."
+Il maestro: «Uno scrittore, a modo suo. Condannato all'ergastolo, raccontò la sua storia. Pare che qualche pagina l'abbia inventata.» = The schoolmaster: "A writer, in his way. Sentenced to life, he told his story. It seems he made up a page or two."
+Una voce dal pubblico: «Ma era bello?» = A voice from the public: "But was he good-looking?"
+
+Il sindaco chiede silenzio. Che cosa si scrive sulla *targa|la targa*? «Eroe», no. «Brigante», nemmeno. «*Ribelle|il ribelle*» piace a tutti e non convince nessuno. = The mayor asks for silence. What do we write on the plaque? "Hero", no. "Brigand", no either. "Rebel" pleases everyone and convinces no one.
+
+Alle undici e venti la segretaria alza la mano. «Carmine Crocco, 1830–1905.» = At twenty past eleven the secretary raises her hand. "Carmine Crocco, 1830–1905."
+«Tutto qui?» = "Is that all?"
+«Tutto qui. Il resto lo discuteranno i passanti.» = "That's all. The passers-by can argue about the rest."
+Approvato. Si passa al punto 5: le *buche|la buca*. = Approved. We move on to item 5: the potholes.
+? Perché per Lapolla Crocco è un eroe? {Guidò uomini a cui avevano promesso la terra | Scrisse un bel libro | Morì in battaglia}
+? Che cosa gli rimprovera il vicesindaco? {Ha cambiato parte più volte | Era povero | Non sapeva scrivere}
+? Che cosa propone la segretaria? {Un nome e due date, senza giudizi | Di cambiare strada | La parola «ribelle»}
+
+### Lingua
+#### Un fatto, due bandiere
+| chi approva | chi condanna |
+|---|---|
+| **liberare** una città | **occuparla** |
+| **un ribelle**, **un patriota** | **un bandito**, **un terrorista** |
+| **una rivolta** | **disordini** |
+| **riportare l'ordine** | **reprimere** |
+| **cambiare idea** | **voltare gabbana** |
+---
+#### Io, tu, lui
+Bertrand Russell giocava così alla radio, nel 1948. In italiano funziona benissimo:
+- *Io sono **deciso**, tu sei **ostinato**, lui è **un mulo**.*
+- *Io sono **prudente**, tu sei **pauroso**, lui è **un coniglio**.*
+- *Io sono **parsimonioso**, tu sei **avaro**, lui è **un taccagno**.*
+---
+#### Smontare un giudizio
+- Chiedi i fatti: *Che cosa ha fatto, **di preciso**?*
+- Metti le due voci: ***per gli uni** un eroe, **per gli altri** un criminale*
+- Di' chi parla: ***agli occhi di** chi perse la casa…* · ***secondo i vincitori**…*
+
+> La storia, si dice, la scrivono i vincitori. I vinti, di solito, la cantano.
+
+### Parole
+intitolare = to name after; to entitle [v; una strada a qualcuno]
+l'assassino = murderer [m; l'assassina]
+il voltagabbana = turncoat [mf; invariabile; voltare gabbana]
+la targa = plaque; number plate [f]
+il ribelle = rebel [mf; ribellarsi]
+la buca = hole, pothole [f; la buca delle lettere, letterbox]
+
+### Esercizi
+? Chi è a favore della rivolta chiama quegli uomini ___. {patrioti | banditi | terroristi} = Those in favour of the uprising call those men patriots.
+? Io sono prudente, tu sei pauroso, lui è ___. {un coniglio | un leone | un lupo} = I'm cautious, you're timid, he's a chicken.
+? Prima di destra, poi di sinistra, poi di nuovo di destra: è un ___. {voltagabbana | ribelle | patriota} = First right-wing, then left-wing, then right-wing again: he's a turncoat.
+? Quale frase racconta un fatto, senza giudicare? {«Guidò duemila uomini.» | «Fu un criminale.» | «Fu un grand'uomo.»} = Which sentence states a fact without judging?
+? Hanno intitolato la piazza ___ una partigiana. {a | di | per} = They named the square after a woman of the Resistance.
+> Una parola: ___ gli uni era un santo, per gli altri un ladro. → Per = To some he was a saint, to others a thief.
+> Una preposizione: Agli occhi ___ molti fu un eroe. → di = In the eyes of many he was a hero.
+> Una parola, con garbo: «taccagno» è brutto; meglio dire ___. → parsimonioso / risparmiatore = "Stingy" is ugly; better say thrifty.
+! Il sindaco vuole intitolare una strada per Carmine Crocco. → per > a = The mayor wants to name a street after Carmine Crocco.
+~ Il resto lo discuteranno i passanti. = The passers-by can argue about the rest.
+@ Attento, la strada è piena di buche. → A che cosa bisogna stare attenti? {All'asfalto rotto | Alle lettere | Ai briganti} = Careful, the road is full of potholes.
+& liberare = Occupare | ribelle = Bandito | deciso = Ostinato | rivolta = Disordini
+
+### Costruisci
+Per gli uni era un eroe, per gli altri un criminale. | Per gli uni fu un eroe, per gli altri un criminale. | Per alcuni era un eroe, per altri un criminale. = To some he was a hero, to others a criminal.
+Che cosa ha fatto, di preciso? | Cosa ha fatto, di preciso? | Di preciso, che cosa ha fatto? | Che cosa ha fatto di preciso? = What did he do, exactly?
+Avevano promesso loro la terra, ma arrivarono le tasse. | Gli avevano promesso la terra, ma arrivarono le tasse. | Avevano promesso loro la terra, ma sono arrivate le tasse. | Gli avevano promesso la terra, ma sono arrivate le tasse. = They had promised them land, but what came was taxes.
+Vogliono intitolare una strada a mia nonna. | Vorrebbero intitolare una strada a mia nonna. = They want to name a street after my grandmother.
+Io sono deciso, tu sei ostinato, lui è un mulo. | Io sono decisa, tu sei ostinato, lui è un mulo. | Io sono decisa, tu sei ostinata, lui è un mulo. = I'm determined, you're stubborn, he's a mule.
+Pare che si sia inventato qualche pagina. | Pare che abbia inventato qualche pagina. | Pare che qualche pagina l'abbia inventata. | Pare che qualche pagina se la sia inventata. = It seems he made up a few pages.
+
+## 270 | Orazio, cogli l'attimo | A ogni morte di papa: i modi di dire del tempo
+img: fiasco
+goal: Dire «mai», «subito» e «da sempre» come li direbbe un italiano di buonumore.
+breve: ***alle calende greche*** = mai · ***a ogni morte di papa*** = quasi mai
+breve: ***in un batter d'occhio*** = subito · ***da che mondo è mondo*** = da sempre
+breve: ***in tempo***: non in ritardo · ***per tempo***: in anticipo · ***a tempo perso***: nei momenti liberi
+vedi: cultura:c19, verbo:cogliere
+ok: Leuconoe Leuconoè calendae
+parla: Che cosa rimandi sempre? Racconta quando comincerai, e con quale scusa hai aspettato fin qui.
+
+### Storia
+Leuconoe a Orazio, salute. = Leuconoe to Horace, greetings.
+
+Ho ricevuto la tua poesia. È breve, è bella, e tutta Roma la recita. Avrei due o tre osservazioni. = I received your poem. It's short, it's beautiful, and all Rome is reciting it. I have two or three remarks.
+
+Mi dici di non chiedere agli astrologi quanto vivremo. D'accordo. Ma io, quel giorno, volevo solo sapere se sabato pioveva. = You tell me not to ask the astrologers how long we'll live. Fair enough. But that day I only wanted to know whether it was going to rain on Saturday.
+
+Mi dici di *filtrare* il vino. *Da che mondo è mondo|da che mondo è mondo*, in casa tua, il vino lo filtro io, mentre tu cerchi l'aggettivo. = You tell me to strain the wine. Since the world began, in your house, it's me who strains the wine, while you hunt for the adjective.
+
+Mi dici che *il tempo stringe* e che bisogna *cogliere l'attimo*. Io lo colgo ogni mattina, all'alba, insieme ai fichi. Tu a quell'ora russi. = You tell me time is short and we must seize the day. I seize it every morning, at dawn, along with the figs. At that hour you're snoring.
+
+Poi leggo un'altra tua poesia, e scopro che i tuoi versi dureranno più del bronzo. Strano, per uno che non si fida del domani! Quanto al tetto, che avevi promesso di riparare, immagino che se ne riparli *alle calende greche*. = Then I read another poem of yours, and I discover that your verses will outlast bronze. Odd, for someone who doesn't trust tomorrow! As for the roof, which you promised to mend, I imagine that'll be done when hell freezes over.
+
+Io *a tempo perso* scrivo lettere, e questa finisce qui. Vieni a cena domani? = I write letters in my spare time, and this one ends here. Will you come to dinner tomorrow?
+Anzi, no. Stasera. = Actually, no. Tonight.
+
+Leuconoe = Leuconoe
+
+(La poesia è vera, e ha più di duemila anni. La risposta è arrivata oggi.) = (The poem is real, and more than two thousand years old. The reply arrived today.)
+? Che tono ha la lettera? {Ironico e affettuoso | Solenne | Furioso}
+? Quale contraddizione trova Leuconoe? {Orazio vive nel presente, ma vuole l'eternità | Orazio ama il vino, ma non lo beve | Orazio scrive in greco}
+? Perché alla fine corregge «domani» in «stasera»? {Prende sul serio il consiglio del poeta | Domani è occupata | Ha già cucinato}
+
+### Lingua
+#### Quando?
+| | |
+|---|---|
+| **a ogni morte di papa** | rarissimamente |
+| **alle calende greche** | mai |
+| **in un batter d'occhio** | in un attimo |
+| **dall'oggi al domani** | da un giorno all'altro, senza avvisare |
+| **da che mondo è mondo** | da sempre |
+| **ai tempi che Berta filava** | in un passato lontanissimo |
+---
+#### Che cosa si fa, al tempo
+- ***perdere**, **guadagnare**, **ammazzare**, **ingannare** il tempo*
+- ***prendere tempo***: non rispondere subito
+- ***dare tempo al tempo***: avere pazienza
+- *Il tempo **vola**, **stringe**.* · ***Ne è passata di acqua sotto i ponti!***
+---
+#### Piccole preposizioni, grandi differenze
+- *Sono arrivato **in tempo***: non in ritardo.
+- *Mi sveglio **per tempo***: presto, con margine.
+- *Battono le mani **a tempo***: seguendo il ritmo.
+- *Dipingo **a tempo perso***: quando capita.
+
+> Le *calendae* erano il primo giorno del mese romano, quando si pagavano i debiti. Nel calendario greco non c'erano. Il creditore ci metteva un po' a capirlo.
+
+### Parole
+filtrare = to filter, to strain [v; il filtro]
+da che mondo è mondo = since the world began [espr]
+il tempo stringe = time is short, time is running out [espr]
+cogliere l'attimo = to seize the moment [espr; anche cogliere l'occasione]
+alle calende greche = when hell freezes over, never [espr; rimandare alle calende greche]
+a tempo perso = in one's spare time [espr]
+
+### Esercizi
+? Ci vediamo ___: l'ultima volta è stata sei anni fa. {a ogni morte di papa | a tempo perso | in un batter d'occhio} = We see each other once in a blue moon: the last time was six years ago.
+? Ha rimandato il dentista ___. {alle calende greche | in tempo | da che mondo è mondo} = He's put off the dentist indefinitely.
+? Il capo non ha risposto: ___ tempo. {prende | ammazza | perde} = The boss didn't answer: he's playing for time.
+? Sbrigati, il tempo ___! {stringe | inganna | filtra} = Hurry up, time's running out!
+? «Faccio il falegname a tempo perso.» Che cosa vuol dire? {È un passatempo | È un lavoro noioso | È sempre in ritardo} = "I do carpentry in my spare time." What does it mean?
+> Una preposizione: Siamo arrivati appena ___ tempo: il treno partiva. → in = We arrived just in time: the train was leaving.
+> Una parola: Ha finito i compiti in un ___ d'occhio. → batter = She finished her homework in the blink of an eye.
+> Una parola: Quanti anni! Ne è passata di ___ sotto i ponti. → acqua = So many years! A lot of water has gone under the bridge.
+! L'hanno licenziato dall'oggi a domani. → a domani > al domani = They sacked him from one day to the next.
+~ I tuoi versi dureranno più del bronzo. = Your verses will outlast bronze.
+@ Diamo tempo al tempo. → Che cosa consiglia chi parla? {Di avere pazienza | Di correre | Di comprare un orologio} = Let's give it time.
+& alle calende greche = Mai | da che mondo è mondo = Da sempre | in un batter d'occhio = Subito | a ogni morte di papa = Quasi mai
+
+### Costruisci
+Ci vediamo a ogni morte di papa. | Ci vediamo ad ogni morte di papa. | Noi ci vediamo a ogni morte di papa. = We see each other once in a blue moon.
+Il tempo stringe: dobbiamo decidere stasera. | Il tempo stringe, dobbiamo decidere stasera. | Il tempo stringe: bisogna decidere stasera. = Time is running out: we have to decide tonight.
+Da che mondo è mondo, i figli non ascoltano i genitori. | Da che mondo è mondo i figli non ascoltano i genitori. = Since the world began, children haven't listened to their parents.
+A tempo perso scrivo poesie. | Scrivo poesie a tempo perso. = I write poems in my spare time.
+Ha rimandato tutto alle calende greche. | Rimandò tutto alle calende greche. = He's put everything off till hell freezes over.
+Bisogna saper cogliere l'attimo. | Bisogna sapere cogliere l'attimo. | Si deve saper cogliere l'attimo. = You have to know how to seize the moment.
+
+## 271 | Il paese fantasma | Eminente o imminente? Somiglianze pericolose
+img: civita
+goal: Non confondere le parole che si vestono uguali.
+breve: ***eminente*** = importante · ***imminente*** = sta per succedere
+breve: ***esaudire*** un desiderio · ***esaurire*** la pazienza
+breve: ***di proposito*** = apposta · ***a proposito*** = già che ci siamo
+vedi: gym:g13, ref:r013
+ok: eludevano
+parla: Quali due parole italiane confondi sempre? Inventa una frase che contenga tutte e due.
+
+### Storia
+Craco, Basilicata. Domani si apre una mostra sul paese vecchio. Il presidente della pro loco prova il discorso; la segretaria ha una matita rossa. = Craco, Basilicata. Tomorrow an exhibition about the old village opens. The president of the local association is rehearsing his speech; the secretary has a red pencil.
+
+— «Eminenti ospiti! Nel 1963 la frana era eminente…» = — "Eminent guests! In 1963 the landslide was eminent…"
+— *Imminente*. Eminenti sono gli ospiti. = — Imminent. It's the guests who are eminent.
+— «Gli abitanti si eludevano che si fermasse.» = — "The inhabitants eluded themselves that it would stop."
+— Si illudevano. = — Deluded themselves.
+— «Chiedevano aiuto, ma nessuno esauriva le loro richieste.» = — "They asked for help, but nobody exhausted their requests."
+— Le *esaudiva|esaudire*. = — Granted them.
+— «Oggi il paese è vuoto. Eppure il nostro legame è effettivo.» = — "Today the village is empty. And yet our bond is effective."
+— *Affettivo*. = — Affective.
+— Be', è anche effettivo: ci salgo ogni domenica. = — Well, it's effective too: I go up there every Sunday.
+— Allora li metta tutti e due. = — Then put them both in.
+
+Il presidente posa il foglio. = The president puts down the sheet of paper.
+— Senta, e se lo dicessi a modo mio? = — Look, what if I said it my own way?
+— Provi. = — Try.
+— Avevo sei anni. Una mattina, in cucina, c'era una crepa. Mio padre ci mise sopra un pezzetto di vetro: «Se si rompe, la casa cammina.» *Di lì a* tre giorni si ruppe. Caricammo i letti sul carro. Mia madre uscì per ultima e *chiuse la porta a chiave|chiudere a chiave*. Il muro di dietro non c'era più. Lei, però, chiuse la porta a chiave. = — I was six. One morning, in the kitchen, there was a crack. My father put a little piece of glass over it: "If it breaks, the house is on the move." Within three days it broke. We loaded the beds onto the cart. My mother came out last and locked the door. The back wall wasn't there any more. She locked the door, though.
+— E la chiave? = — And the key?
+Il presidente si tocca la *tasca|la tasca*. = The president touches his pocket.
+La segretaria posa la matita. = The secretary puts down her pencil.
+— Questo non lo tocchi. = — Don't touch a word of that.
+? Che cosa corregge la segretaria? {Parole che si somigliano | I verbi al passato | La pronuncia}
+? A che cosa serviva il pezzetto di vetro? {A capire se il muro si muoveva | A chiudere la crepa | A fare luce}
+? Perché alla fine posa la matita? {Il racconto è perfetto così | È tardi | Ha finito l'inchiostro}
+
+### Lingua
+#### Una lettera, un altro mondo
+| | |
+|---|---|
+| **eminente**: importante | **imminente**: sta per succedere |
+| **effettivo**: reale | **affettivo**: dei sentimenti |
+| **esaudire**: realizzare un desiderio | **esaurire**: finire, consumare |
+| **illudere**: dare false speranze | **eludere**: evitare con astuzia |
+| **l'eccezione**: fuori dalla regola | **l'accezione**: uno dei significati |
+---
+#### Verbi da non scambiare
+- ***perpetrare** un delitto* · ***perpetuare** una tradizione*
+- ***evadere** dal carcere* · ***invadere** un paese*
+- ***adottare** un bambino, una soluzione* · ***addurre** una scusa*
+- ***prescrivere** una medicina* · ***proscrivere** un libro* (vietarlo)
+---
+#### Piccole trappole
+- ***a proposito***: *A proposito, hai chiuso il gas?* · ***di proposito***: *L'ha rotto **di proposito**.* (apposta)
+- ***abituale***: di sempre · ***abitudinario***: chi fa sempre le stesse cose
+- ***la collisione***: uno scontro · ***la collusione***: un accordo segreto
+
+> Un errore così si chiama ***strafalcione***. La parola somiglia già a una caduta dalle scale.
+
+### Parole
+imminente = imminent, about to happen [agg]
+esaudire = to grant, to fulfil [v; un desiderio, una preghiera]
+affettivo = emotional, of the affections [agg]
+di lì a = within, (time) later [espr; di lì a poco, shortly afterwards]
+chiudere a chiave = to lock [espr]
+la tasca = pocket [f; conoscere come le proprie tasche, to know inside out]
+
+### Esercizi
+? Il temporale è ___: guarda che nuvole! {imminente | eminente | affettivo} = The storm is imminent: look at those clouds!
+? Il genio della lampada ___ tre desideri. {esaudisce | esaurisce | esilia} = The genie of the lamp grants three wishes.
+? Non è stato un incidente: l'ha fatto ___. {di proposito | a proposito | in proposito} = It wasn't an accident: he did it on purpose.
+? «Verde» in quale accezione? Che cosa si chiede? {Il significato | L'eccezione | L'accento} = "Green" in which sense? What's being asked?
+? È riuscito a ___ dal carcere con un cucchiaio. {evadere | invadere | eludere} = He managed to escape from prison with a spoon.
+> Una parola: ___ proposito, com'è andato l'esame? → A = By the way, how did the exam go?
+> Il participio: Biglietti ___ (esaurire): non c'è più un posto. → esauriti = Sold out: there isn't a seat left.
+> Una parola: Conosco questa città come le mie ___. → tasche = I know this city like the back of my hand.
+! La mia pazienza è esaudita! → esaudita > esaurita / finita = My patience has run out!
+~ Mia madre uscì per ultima e chiuse la porta a chiave. = My mother came out last and locked the door.
+@ Mio nonno era un abitudinario. → Com'era il nonno? {Faceva ogni giorno le stesse cose | Conosceva tutti | Era molto importante} = My grandfather was a creature of habit.
+& imminente = Sta per succedere | affettivo = Dei sentimenti | abituale = Di sempre | effettivo = Reale
+
+### Costruisci
+L'ha fatto di proposito, ne sono sicura. | L'ha fatto di proposito, ne sono sicuro. | L'ha fatto apposta, ne sono sicura. | L'ha fatto apposta, ne sono sicuro. = He did it on purpose, I'm sure of it.
+Mia madre chiuse la porta a chiave e non si voltò. | Mia madre chiuse a chiave la porta e non si voltò. | Mia madre ha chiuso la porta a chiave e non si è voltata. = My mother locked the door and didn't look back.
+Di lì a tre giorni il vetro si ruppe. | Di lì a tre giorni il vetro si è rotto. = Within three days the glass broke.
+Purtroppo i biglietti sono esauriti. | I biglietti purtroppo sono esauriti. | Purtroppo i biglietti sono finiti. = Unfortunately the tickets are sold out.
+A proposito, hai chiuso la porta a chiave? | A proposito, hai chiuso a chiave la porta? = By the way, did you lock the door? (to a friend)
+Ti illudi se pensi che esaudirà ogni tua richiesta. | Ti illudi, se pensi che esaudirà ogni tua richiesta. | Se pensi che esaudirà ogni tua richiesta, ti illudi. = You're kidding yourself if you think he'll grant your every request. (to a friend)
+
+## 272 | Il sindaco poeta | Guardare, fissare, sbirciare: i verbi dei sensi
+img: sassi
+goal: Dire non solo che si guarda, ma come.
+breve: ***scorgere*** (appena) · ***fissare*** (senza muoversi) · ***sbirciare*** (di nascosto)
+breve: ***origliare*** · ***sfiorare*** · ***annusare*** · ***assaggiare***
+breve: ***sentire*** vale per tutti i sensi, meno la vista: *sento un rumore, un odore, il freddo*
+vedi: verbo:sentire, gym:g07
+ok: Rocco
+parla: Che cosa si vede, si sente e si annusa dalla tua finestra, in questo momento? Un minuto, senza dire «guardo».
+
+### Storia
+Abito di fronte alla *bottega del calzolaio|il calzolaio*. Non spio nessuno: *sbircio|sbirciare*. = I live opposite the cobbler's shop. I don't spy on anyone: I peep.
+
+Dalla *tenda|la tenda* si vede tutto. La moglie cuce e, per chi non sa scrivere, scrive lettere. Il figlio, Rocco, legge anche mentre mangia. = From behind the curtain you can see everything. The wife sews and, for people who can't write, writes letters. The son, Rocco, reads even while he's eating.
+
+Nel 1946, a Tricarico, si vota. Quella sera *scorgo|scorgere* una folla in fondo alla strada, e sopra la folla lui: sindaco, a ventitré anni. L'anno dopo vuole un ospedale. Soldi non ce ne sono, così ognuno porta quello che ha: una moneta, una giornata di lavoro. Io porto due lenzuola, e intanto do un'occhiata in giro. = In 1946, in Tricarico, there are elections. That evening I make out a crowd at the end of the street, and above the crowd, him: mayor, at twenty-three. The following year he wants a hospital. There's no money, so everyone brings what they have: a coin, a day's work. I bring two sheets, and while I'm there I take a look around.
+
+1950. Lo portano in carcere. Quarantacinque giorni. *Tengo d'occhio|tenere d'occhio* la strada finché non torna. I giudici, alla fine, dicono che non ha fatto niente. Lui lascia la politica e gira per le campagne, a raccogliere le vite dei contadini. = 1950. They take him to prison. Forty-five days. I keep an eye on the street until he comes back. In the end the judges say he hasn't done anything. He leaves politics and goes round the countryside, collecting the lives of the peasants.
+
+Muore a trent'anni, nel dicembre del 1953. Io *fisso|fissare* la loro finestra spenta. = He dies at thirty, in December 1953. I stare at their unlit window.
+
+L'anno dopo le sue poesie vincono un premio importante. Mia nipote me le legge ad alta voce. Ci sono i muli, le strade, le donne dietro le tende. = The year after, his poems win an important prize. My granddaughter reads them to me aloud. They have the mules in them, the streets, the women behind the curtains.
+Così anche lui ci guardava. = So he was watching us, too.
+? Che differenza fa chi racconta tra «spiare» e «sbirciare»? {La seconda parola la scusa | Sono la stessa cosa e lo ammette | Sbirciare è un reato}
+? Come nasce l'ospedale? {Ognuno porta qualcosa | Lo paga il re | Lo compra il calzolaio}
+? Che cosa scopre alla fine la vicina? {Che il poeta la osservava a sua volta | Che le poesie sono false | Che la bottega è in vendita}
+
+### Lingua
+#### Con gli occhi
+| | |
+|---|---|
+| **scorgere**, **intravedere** | vedere appena, da lontano o per un attimo |
+| **fissare** | non staccare gli occhi |
+| **sbirciare** | guardare di nascosto |
+| **scrutare** | guardare per capire |
+| **dare un'occhiata** | guardare in fretta |
+| **tenere d'occhio** | sorvegliare |
+| **squadrare** | guardare dalla testa ai piedi, con sospetto |
+---
+#### Con tutto il resto
+- Orecchie: ***origliare*** (di nascosto), ***tendere l'orecchio***
+- Mani: ***sfiorare*** (appena), ***tastare***, ***accarezzare***, ***stringere***
+- Naso: ***annusare***, ***fiutare*** (anche *un pericolo*, *un affare*)
+- Bocca: ***assaggiare***, ***sorseggiare***, ***divorare***
+---
+#### Volerlo o no
+- *guardare* e *ascoltare* si fanno; *vedere* e *sentire* capitano: ***Guardavo**, ma non **vedevo** niente.*
+- ***Sentire*** fa quattro mestieri: *sento un rumore, un profumo, il sale, il freddo*.
+
+> Anche la coscienza, in italiano, *si sente*. Gli occhi, invece, si possono sempre girare dall'altra parte.
+
+### Parole
+il calzolaio = cobbler, shoemaker [m]
+sbirciare = to peep, to sneak a look [v]
+la tenda = curtain; tent [f; tirare le tende]
+scorgere = to make out, to catch sight of [v; ho scorto; scorsi]
+tenere d'occhio = to keep an eye on [espr]
+fissare = to stare at; to fix, to arrange [v; fissare un appuntamento]
+
+### Esercizi
+? Nella nebbia ho appena ___ un'ombra. {scorto | fissato | squadrato} = In the fog I just made out a shadow.
+? Mi puoi ___ d'occhio la valigia un minuto? {tenere | dare | fissare} = Can you keep an eye on my suitcase for a minute?
+? Il cameriere mi ha ___ dalla testa ai piedi: avevo le scarpe sporche. {squadrato | sfiorato | origliato} = The waiter looked me up and down: my shoes were dirty.
+? Chi sta dietro la porta con l'orecchio appoggiato al legno sta ___. {origliando | sbirciando | annusando} = Someone behind the door with an ear pressed to the wood is eavesdropping.
+? ___ la finestra per ore, ma non vedevo niente. {Guardavo | Scorgevo | Intravedevo} = I looked at the window for hours, but I didn't see anything.
+> Una parola: Do solo un'___ e poi te lo restituisco. → occhiata = I'll just have a quick look and then I'll give it back.
+> Il verbo (presente, io): ___ (sentire) un profumo di pane appena sfornato. → Sento = I can smell freshly baked bread.
+> Il verbo (passato remoto): A un tratto la donna ___ (scorgere) una luce in fondo alla strada. → scorse = Suddenly the woman caught sight of a light at the end of the street.
+! Sbircia il vino e dimmi se è buono. → Sbircia > Assaggia = Taste the wine and tell me if it's good.
+~ Non staccava gli occhi dalla finestra spenta. = She never took her eyes off the unlit window.
+@ Il mercante fiutò subito l'affare. → Che cosa fece il mercante? {Capì che conveniva | Sentì un cattivo odore | Rifiutò} = The merchant smelt a bargain at once.
+& scorgere = Vedere appena | fissare = Non staccare gli occhi | sbirciare = Guardare di nascosto | tenere d'occhio = Sorvegliare
+
+### Costruisci
+Scorsi una folla in fondo alla strada. | In fondo alla strada scorsi una folla. | Ho scorto una folla in fondo alla strada. = I made out a crowd at the end of the street.
+Non origliare: è maleducato. | Non origliare, è maleducato. | Non si origlia: è maleducato. = Don't eavesdrop: it's rude. (to a friend)
+Puoi tenere d'occhio il forno, per favore? | Per favore, puoi tenere d'occhio il forno? | Mi puoi tenere d'occhio il forno, per favore? | Tieni d'occhio il forno, per favore? = Can you keep an eye on the oven, please? (to a friend)
+Mi fissava senza dire una parola. | Mi fissava senza dire niente. = He was staring at me without saying a word.
+Diventò sindaco a ventitré anni. | A ventitré anni diventò sindaco. | Divenne sindaco a ventitré anni. | È diventato sindaco a ventitré anni. | A ventitré anni divenne sindaco. = He became mayor at twenty-three.
+Mi ha sfiorato la mano, e ho sentito un brivido. | Mi ha sfiorato la mano e ho sentito un brivido. | Mi sfiorò la mano e sentii un brivido. | Mi sfiorò la mano, e sentii un brivido. = She brushed my hand, and I felt a shiver.
+
+## 273 | Ripasso della settimana 39
+img: sassi
+ok: brav
+
+### Romanzo | 39 | I Sassi respirano | Matera
+La signora dietro il banco dell'albergo guardò la fotografia, poi noi. = The lady behind the hotel desk looked at the photograph, then at us.
+«La gallina si chiamava Regina» disse. «Io mi chiamo Bruna.» = "The hen was called Regina," she said. "My name's Bruna."
+
+Aveva settantadue anni, gli occhiali in testa e nessuna intenzione di sorridere. L'albergo era stato casa sua. Dove adesso c'era il nostro letto, ci spiegò, dormiva il mulo. = She was seventy-two, with her glasses on her head and no intention of smiling. The hotel had been her home. Where our bed now stood, she explained, the mule used to sleep.
+«Il vostro letto» aveva detto. Al singolare. Andrea e io fissammo il pavimento. = "Your bed", she'd said. In the singular. Andrea and I stared at the floor.
+
+«Eravamo in nove. Quel signore della radio arrivò con la macchina che ascoltava, e di giorno non la accendeva mai. "Che cosa volete registrare?" gli chiese mio padre. "Voi che dormite."» = "There were nine of us. That gentleman from the radio arrived with his listening machine, and he never switched it on during the day. 'What do you want to record?' my father asked him. 'You, sleeping.'"
+
+Quando li mandarono via, il padre calò la bobina nella cisterna vuota, dentro una latta chiusa con la cera. Bruna l'aveva ritrovata due anni prima, facendo i lavori. = When they were sent away, her father lowered the reel into the empty cistern, in a tin sealed with wax. Bruna had found it two years earlier, during the building work.
+«Non l'ho mai ascoltata» disse. «Avevo paura.» = "I've never listened to it," she said. "I was afraid."
+La capivo benissimo. = I understood her perfectly.
+
+Andrea spense la luce. All'inizio credetti che il nastro fosse vuoto. Poi la stanza cominciò a respirare. = Andrea turned off the light. At first I thought the tape was blank. Then the room began to breathe.
+Un respiro lungo, uno corto, uno che fischiava. Un mulo che cambiava piede. Una goccia, lontanissima. = A long breath, a short one, one that whistled. A mule shifting its feet. A drip, very far away.
+
+«Quella è mia madre» disse Bruna, al buio. «Quello che russa è Nino: quattro anni, e russava come un prete. Quello che fischia è Michele.» = "That's my mother," said Bruna, in the dark. "The one snoring is Nino: four years old, and he snored like a priest. The one whistling is Michele."
+Aspettò che fischiasse ancora. = She waited for him to whistle again.
+«È morto in Germania, nel '74. Erano cinquantadue anni che non lo sentivo respirare.» = "He died in Germany, in '74. It's fifty-two years since I last heard him breathe."
+
+Nessuno riaccese la luce. Pensai a un messaggio di un minuto e venti, nel mio telefono, e per la prima volta non mi fece paura. = Nobody turned the light back on. I thought of a message one minute and twenty seconds long, in my phone, and for the first time it didn't frighten me.
+
+La mattina dopo Bruna ci portò il caffè. Non sorrideva, ma ci aveva messo due biscotti in più. = The next morning Bruna brought us coffee. She wasn't smiling, but she'd put out two extra biscuits.
+«Da qui scese in Calabria» disse. «Cercava un vecchio che parlava greco al pesce spada.» = "From here he went down to Calabria," she said. "He was looking for an old man who spoke Greek to the swordfish."
+? Che cosa registrò Tommaso a Matera? {Una famiglia che dormiva | Una festa di paese | Il mercato}
+? Perché Bruna non aveva mai ascoltato la bobina? {Aveva paura di quelle voci | Non l'aveva ancora trovata | Era vuota}
+? Che cosa cambia in Emma? {Il messaggio della nonna le fa meno paura | Vuole tornare a Londra | Non crede più a Tommaso}
+? Come mostra il suo affetto Bruna? {Con due biscotti | Con un sorriso | Con un regalo in soldi}
+
+### Costruisci
+Di lì a poco la stanza cominciò a respirare. | Di lì a poco la stanza ha cominciato a respirare. | Di lì a poco la stanza iniziò a respirare. = Shortly afterwards the room began to breathe. (novel)
+Faceva finta di non sentire. | Lui faceva finta di non sentire. = He was pretending not to hear.
+È venuto a mancare un uomo buono. | È venuto a mancare un brav'uomo. = A good man has passed away.
+Per gli uni è una grotta, per gli altri una suite. | Per alcuni è una grotta, per altri una suite. = To some it's a cave, to others a suite.
+Non rimandare tutto alle calende greche. | Non rimandare sempre tutto alle calende greche. | Non rimandare ogni cosa alle calende greche. = Don't put everything off till hell freezes over. (to a friend)
+Mi squadrò dalla testa ai piedi e non sorrise. | Mi squadrò dalla testa ai piedi, e non sorrise. | Mi ha squadrato dalla testa ai piedi e non ha sorriso. | Mi ha squadrata dalla testa ai piedi e non ha sorriso. = She looked me up and down and didn't smile.
+
+### Tocca a te | Lo stesso luogo, due sguardi
+it: Descrivi due volte lo stesso luogo: prima come chi lo vende, poi come chi ci vive. Da 130 a 190 parole.
+en: Describe the same place twice: first like someone who's selling it, then like someone who lives there. From 130 to 190 words.
+- Nella prima parte usa almeno tre eufemismi da annuncio.
+- Nella seconda di' le stesse cose senza zucchero.
+- Usa almeno due verbi dei sensi (scorgere, intravedere, annusare, sbirciare…).
+- Chiudi con un particolare che nessuno dei due aveva detto.
+modello: L'agenzia dice: «Delizioso monolocale d'epoca, raccolto e luminoso, in zona vivace, a due passi dai mezzi pubblici. Arredamento essenziale. Vicini cordiali. Ideale per chi ama l'autenticità.» Mia sorella, che ci abita, dice: «È un buco degli anni Trenta. Se apro il forno, non si apre più la porta. La luce c'è, soprattutto di notte: di fronte ho l'insegna di una farmacia. La zona è vivace fino alle tre, poi arrivano i camion. I mezzi pubblici sono così vicini che li sento salire dal letto. Arredamento: un tavolo, una sedia e un chiodo. La vicina è tanto cordiale che origlia.» Nessuno dei due mente. L'agenzia ha scelto le parole, mia sorella l'affitto. Le ho chiesto perché non se ne va. Non ha risposto: ha tirato la tenda. In fondo, tra due antenne, si intravedeva una striscia di mare. «Guarda bene» mi ha detto. Questo, nell'annuncio, si erano dimenticati di scriverlo.

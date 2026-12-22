@@ -1,0 +1,576 @@
+# Settimana 27 | Roma dei papi | Arguing a case, and doing it gracefully | Lazio
+
+## 183 | Il primo Giubileo | Sostenere una tesi
+img: sanpietro
+goal: Difendere un'idea con ordine: tesi, argomenti, obiezione, risposta.
+breve: Tesi → argomenti (***in primo luogo, inoltre, infine***) → obiezione → risposta → conclusione.
+breve: ***A mio avviso*** + indicativo · ***ritengo che, trovo che*** + congiuntivo: *Ritengo che **sia** giusto.*
+breve: ***Visto che, dato che, dal momento che*** = perché (lo sappiamo già tutti e due).
+vedi: gym:g10, ref:r008, luogo:sanpietro
+parla: Scegli una tesi assurda («Il lunedì va abolito») e difendila per un minuto con tre argomenti serissimi.
+
+### Storia
+Gennaio 1300. Davanti a San Pietro c'era una folla, e nessuno l'aveva invitata. = January 1300. Outside St Peter's there was a crowd, and nobody had invited it.
+«Che cosa vogliono?» chiese papa Bonifacio. = "What do they want?" asked Pope Boniface.
+«Il *perdono*, Santità. Sostengono che ogni cento anni si cancella tutto.» = "Forgiveness, Your Holiness. They maintain that every hundred years the slate is wiped clean."
+Io ero l'*archivista*. Cercai per tre giorni: nei libri non c'era scritto niente. = I was the archivist. I searched for three days: there was nothing about it in the books.
+
+*A sostegno della|a sostegno di* loro *tesi|la tesi*, i pellegrini portarono *a braccia* un uomo di centosette anni. = In support of their claim, the pilgrims carried in a man of a hundred and seven.
+«Nel 1200 c'ero» disse. «Avevo sette anni. Mio padre mi disse: fra cent'anni torna, se sei vivo.» = "In 1200 I was here," he said. "I was seven. My father told me: come back in a hundred years' time, if you're alive."
+Qualcuno *obiettò|obiettare* che un testimone solo non è una *prova*. = Someone objected that a single witness is not proof.
+Altri risposero che la prova era là fuori, al freddo, e cresceva ogni giorno. = Others replied that the proof was out there, in the cold, and growing by the day.
+Un cardinale aggiunse, sottovoce, che i pellegrini mangiano, dormono e lasciano monete. = One cardinal added, under his breath, that pilgrims eat, sleep and leave coins.
+Quest'ultimo argomento fu trovato molto profondo. = This last argument was found to be very profound.
+
+Il 22 febbraio il papa firmò, e venne mezza Europa. = On 22 February the pope signed, and half of Europe came.
+Sul ponte di Castel Sant'Angelo fu necessario il doppio senso. = On the bridge by Castel Sant'Angelo they had to introduce two-way traffic.
+A San Paolo due preti raccoglievano le monete con il *rastrello*, giorno e notte. = At St Paul's two priests gathered up the coins with rakes, day and night.
+
+A marzo rividi il vecchio, fermo in mezzo al ponte. = In March I saw the old man again, stuck in the middle of the bridge.
+«È come diceva Suo padre?» = "Is it as your father said?"
+«Uguale» rispose. «Tranne la fila.» = "Just the same," he replied. "Apart from the queue."
+? Perché l'archivista non è convinto, all'inizio? {Nei libri non c'è nessuna traccia | Il vecchio mente | Fa troppo freddo}
+? Quale argomento piace di più ai cardinali? {Quello delle monete | Quello del testimone | Quello del freddo}
+? Che cosa non aveva previsto il padre del vecchio? {La fila | Il ponte | Il freddo}
+
+### Lingua
+#### Lo scheletro di un ragionamento
+1. **Tesi**: che cosa sostengo? *Il centro va chiuso alle auto.*
+2. **Argomenti**: perché? ***In primo luogo** l'aria… **Inoltre** il rumore… **Infine**…*
+3. **Obiezione**: che cosa direbbero gli altri? ***Si potrebbe obiettare che**…*
+4. **Risposta**: ***È vero, ma**…*
+5. **Conclusione**: ***Per questo motivo**…*
+
+> Chi presenta anche l'obiezione sembra più onesto. E di solito lo è.
+---
+#### Come si presenta un'opinione
+
+| | |
+|---|---|
+| ***A mio avviso, a mio parere, secondo me*** | + indicativo: *A mio avviso **è** un errore.* |
+| ***Ritengo che, trovo che, sono convinto che*** | + congiuntivo: *Ritengo che **sia** un errore.* |
+| ***È evidente che, è un fatto che*** | + indicativo: *È un fatto che **costa** meno.* |
+| ***Non è detto che*** | + congiuntivo: *Non è detto che **costi** meno.* |
+---
+#### Le ragioni
+- ***Dal momento che, visto che, dato che*** + indicativo: la ragione è già sul tavolo. *Visto che **piove**, restiamo.*
+- ***Tanto più che***: aggiunge un peso. *Restiamo, **tanto più che** è tardi.*
+- ***Non perché*** + **congiuntivo**, ***ma perché*** + indicativo: *Me ne vado, **non perché sia** offeso, **ma perché ho** fame.*
+
+> Per le idee degli altri: *sostenere, affermare, far notare, obiettare, ribattere, ammettere*. Sono tutti meglio di *dire*.
+
+### Parole
+il perdono = forgiveness, pardon [m; perdonare]
+l'archivista = archivist [mf; l'archivio]
+a sostegno di = in support of [espr; sostenere]
+la tesi = thesis, claim [f; plurale: le tesi; la tesi di laurea]
+a braccia = by hand, in one's arms [espr; portare a braccia]
+obiettare = to object [v; l'obiezione]
+la prova = proof, evidence; test; rehearsal [f]
+il rastrello = rake [m]
+
+### Esercizi
+? Ritengo che l'ingresso ___ troppo caro. {sia | è | essere} = I think the entrance fee is too high.
+? A mio ___, è una pessima idea. {avviso | annuncio | punto} = In my view, it's a terrible idea.
+? Non lo compro: non perché ___ caro, ma perché è brutto. {sia | è | fosse} = I'm not buying it: not because it's expensive, but because it's ugly.
+? ___ la cucina è chiusa, mangiamo un panino. {Visto che | Nonostante | Affinché} = Seeing that the kitchen is closed, let's have a sandwich.
+? Si potrebbe ___ che la proposta costa troppo. {obiettare | obliterare | obbligare} = One might object that the proposal costs too much.
+> Il primo argomento: ___, è caro; in secondo luogo, è lontano. → In primo luogo / Innanzitutto / Prima di tutto / Anzitutto = In the first place it's expensive; secondly, it's far away.
+> Con «ritengo che»: Secondo me ha torto. → Ritengo che ___ torto. → abbia / lui abbia / lei abbia = I think he's wrong.
+> Aggiungi un peso: Restiamo a casa, ___ più che domani si lavora. → tanto = Let's stay at home, all the more so as we're working tomorrow.
+! A mio avviso che il prezzo è giusto. → avviso che > avviso = In my opinion the price is fair.
+~ Un testimone solo non è una prova. = A single witness is not proof.
+@ Visto che siamo tutti d'accordo, andiamo a pranzo. → Perché vanno a pranzo? {La discussione è finita | Hanno litigato | È finito il pane} = Since we all agree, let's go to lunch.
+& sostenere = dire con convinzione | obiettare = dire «però» | ammettere = riconoscere che è vero | ribattere = rispondere con forza
+
+### Costruisci
+Sono convinto che sia la scelta giusta. | Sono convinta che sia la scelta giusta. = I'm convinced it's the right choice.
+A mio avviso, il centro va chiuso alle macchine. | A mio avviso, il centro va chiuso alle auto. | A mio avviso il centro va chiuso alle macchine. = In my view, the centre should be closed to cars.
+Qualcuno potrebbe obiettare che costa troppo. | Si potrebbe obiettare che costa troppo. = Someone might object that it costs too much.
+Me ne vado, non perché sia offeso, ma perché ho fame. | Me ne vado, non perché sia offesa, ma perché ho fame. = I'm leaving, not because I'm offended, but because I'm hungry.
+Visto che sei qui, dammi una mano. | Dato che sei qui, dammi una mano. | Visto che sei qui, aiutami. = Since you're here, give me a hand.
+L'hanno portato fuori a braccia. | Lo hanno portato fuori a braccia. = They carried him out in their arms.
+
+## 184 | Michelangelo sulle impalcature | Sono d'accordo fino a un certo punto
+img: sistina
+goal: Dire di no, o di «ni», senza rompere un'amicizia.
+breve: Prima concedi, poi obietta: ***Sarà** anche vero, **ma**…* · ***Avrai** anche ragione, **però**…*
+breve: ***Su questo** sono d'accordo · **fino a un certo punto** · **mi permetto di dissentire**.*
+breve: Meglio di *hai torto*: ***non ne sarei così sicuro***, ***la vedo diversamente***.
+vedi: gym:g10, dialogo:d12, luogo:sistina
+parla: Un amico dice: «Il caffè inglese è migliore di quello italiano». Rispondi in tre modi: gentile, deciso, teatrale.
+
+### Storia
+Sono la barba di Michelangelo, e ho due o tre cose da *precisare*. = I'm Michelangelo's beard, and I've two or three points to clear up.
+
+Si dice che abbia dipinto la *volta* da sdraiato. Mi permetto di *dissentire*. = They say he painted the vault lying down. I beg to differ.
+Stava in piedi, con la testa *all'indietro*, e io puntavo verso il soffitto. = He stood, with his head tipped back, and I pointed at the ceiling.
+Il colore *gocciolava|gocciolare*. Indovinate su chi. = The paint dripped. Guess on whom.
+
+Si dice che abbia fatto tutto da solo. Sono d'accordo *fino a un certo punto*. = They say he did it all by himself. I agree up to a point.
+Chiamò alcuni amici da Firenze; una mattina, si racconta, trovarono la porta chiusa. = He sent for some friends from Florence; one morning, so the story goes, they found the door locked.
+Avrà anche dipinto lui, ma qualcuno i colori glieli macinava; e la minestra, credetemi, non la faceva nessun angelo. = He may well have done the painting, but somebody ground his colours for him; and the soup, believe me, wasn't made by any angel.
+
+Si dice che il papa fosse impaziente. D'accordissimo. = They say the pope was impatient. I couldn't agree more.
+Saliva fin lassù con il *bastone*. «Quando finisci?» «Quando potrò.» = He used to come all the way up there with his stick. "When will you finish?" "When I can."
+Una volta il bastone lo usò. = Once, he used the stick.
+
+Dopo quattro anni, per leggere una lettera, il mio padrone doveva tenerla in alto, sopra la testa. = After four years, to read a letter, my master had to hold it up high, above his head.
+
+Il giorno dell'apertura guardarono tutti in su, per ore, a bocca aperta. Di lui non si accorse nessuno. = On the opening day everybody looked up, for hours, open-mouthed. Nobody noticed him.
+Poi un cardinale si toccò il collo. «Però» disse «che male.» = Then a cardinal touched his neck. "Goodness," he said, "that hurts."
+Ecco: su questo siamo d'accordo tutti. = There: on that we all agree.
+? Chi racconta la storia? {La barba del pittore | Il soffitto | Un amico di Firenze}
+? In che posizione dipingeva Michelangelo? {In piedi, con la testa all'indietro | Sdraiato | In ginocchio}
+? Su che cosa sono d'accordo tutti, alla fine? {A guardare in su fa male il collo | Il papa aveva ragione | Il lavoro è stato lento}
+
+### Lingua
+#### La scala dell'accordo
+
+| | |
+|---|---|
+| ***Non posso che darti ragione.*** | cento su cento |
+| ***Su questo sono d'accordo.*** | su questo; sul resto no |
+| ***Sono d'accordo fino a un certo punto.*** | sessanta |
+| ***Ni.*** | né sì né no |
+| ***Non ne sarei così sicuro.*** | trenta |
+| ***Mi permetto di dissentire.*** | zero, con i guanti |
+| ***Ma figurati!*** | zero, senza guanti |
+---
+#### Prima concedi, poi colpisci
+L'italiano ha un futuro fatto apposta: non parla di domani, parla di quello che *tu* hai appena detto.
+- ***Sarà** anche bravo, **ma** non saluta mai.* = ammetto che è bravo, però…
+- ***Avrai** pure ragione, **però** potevi dirlo meglio.*
+- ***Costerà** poco, **ma** si rompe subito.*
+- ***Avrà** anche **dipinto** lui, **ma** qualcuno l'aiutava.* (fatto passato: futuro anteriore)
+---
+#### Frasi salvagente
+- ***Capisco il tuo punto di vista, tuttavia…***
+- ***Non dico che*** + congiuntivo: *Non dico che **sia** sbagliato: dico che è incompleto.*
+- ***Dipende da che cosa intendi per*** *«finito».*
+- ***La vedo diversamente.***
+
+> A tavola, in Italia, il disaccordo può essere una forma di affetto. Preoccupati quando ti rispondono: *«Come vuoi tu.»*
+
+### Parole
+precisare = to specify, to clarify [v; preciso]
+la volta = vault, vaulted ceiling; time (una volta) [f]
+dissentire = to disagree, to dissent [v; mi permetto di dissentire]
+all'indietro = backwards [espr; il contrario è «in avanti»]
+gocciolare = to drip [v; la goccia]
+fino a un certo punto = up to a point [espr]
+il bastone = stick, cane [m; mettere il bastone fra le ruote]
+
+### Esercizi
+? ___ anche bravo, ma arriva sempre in ritardo. {Sarà | Fosse | Sia} = He may well be good, but he's always late.
+? Ti seguo, ma solo fino a un certo ___. {punto | modo | giro} = I'm with you, but only up to a point.
+? Non dico che ___ colpa tua. {sia | è | essere} = I'm not saying it's your fault.
+? «Ti è piaciuto il film?» «___»: né sì né no. {Ni | Sì | No} = "Did you like the film?" "Yes and no."
+? Mi ___ di dissentire. {permetto | prometto | permette} = I beg to differ.
+> Concedi con il futuro: È caro, ma è comodo. → ___ anche caro, ma è comodo. → Sarà = It may well be expensive, but it's comfortable.
+> Concedi con il futuro: Hai ragione, però esageri. → ___ anche ragione, però esageri. → Avrai = You may well be right, but you're exaggerating.
+> Con il verbo «vedere»: Non sono d'accordo. → Io la ___ diversamente. → vedo = I see it differently.
+! Su questo non sono d'accordo che te. → che te > con te = On this I don't agree with you.
+~ Capisco il tuo punto di vista, ma non lo condivido. = I understand your point of view, but I don't share it.
+@ Sarà anche famoso, ma a me non dice niente. → Che cosa ne pensa chi parla? {Non lo trova interessante | Non l'ha mai sentito nominare | Lo ammira molto} = He may well be famous, but he does nothing for me.
+& non posso che darti ragione = d'accordissimo | fino a un certo punto = in parte | ni = né sì né no | ma figurati = per niente
+
+### Costruisci
+Sarà anche vero, ma non ci credo. | Sarà anche vero, però non ci credo. = It may well be true, but I don't believe it.
+Su questo sono d'accordo, sul resto no. = On this I agree, on the rest I don't.
+Mi permetto di dissentire, professore. | Professore, mi permetto di dissentire. = I beg to differ, Professor.
+Avrai anche ragione, però potevi dirmelo prima. | Avrai anche ragione, ma potevi dirmelo prima. = You may well be right, but you could have told me before.
+Non dico che sia brutto: dico che costa troppo. | Non dico che sia brutto, dico che costa troppo. = I'm not saying it's ugly: I'm saying it costs too much.
+Dipingeva in piedi, con la testa all'indietro. = He painted standing up, with his head tipped back.
+
+## 185 | Il sacco di Roma | Ossia, vale a dire, in altre parole
+img: castelsantangelo
+goal: Dire la stessa cosa due volte, la seconda meglio: spiegare, correggersi, definire.
+breve: Spiego: ***cioè, ossia, vale a dire***. Semplifico: ***in altre parole***. Mi correggo: ***anzi, o meglio***.
+breve: *È bravo, **anzi** bravissimo* (di più) · *Non è caro, **anzi**!* (il contrario).
+breve: Per definire: ***una specie di…***, ***ciò che…***, ***quella cosa che serve a…***
+vedi: gym:g10, ref:r008, luogo:castelsantangelo
+parla: Spiega cinque parole della tua lingua che in italiano non esistono: «Vale a dire…», «Una specie di…».
+
+### Storia
+Piccolo dizionario del 6 maggio 1527. = A little dictionary of 6 May 1527.
+
+Nebbia: ciò che quella mattina copre Roma. In altre parole, i cannoni del papa sparano *a caso*. = Fog: what covers Rome that morning. In other words, the pope's cannons are firing at random.
+Lanzichenecco: soldato tedesco a pagamento, *ossia* uno che combatte se lo pagano. Questi aspettano da mesi, *vale a dire* che si pagheranno da soli. = Landsknecht: German mercenary, that is, someone who fights if he's paid. This lot have been waiting for months, which is to say they'll be paying themselves.
+Guardia svizzera: la mattina centottantanove uomini, la sera quarantadue. Gli altri sono rimasti dove avevano promesso di restare. = Swiss Guard: a hundred and eighty-nine men in the morning, forty-two in the evening. The others have stayed where they had promised to stay.
+Passetto: corridoio sopra le case, dal Vaticano a Castel Sant'Angelo. Ci corre papa Clemente, vestito di bianco. Un amico gli butta *addosso* un mantello viola, *affinché* da sotto nessuno lo riconosca. = Passetto: corridor above the houses, from the Vatican to Castel Sant'Angelo. Pope Clement is running along it, dressed in white. A friend throws a purple cloak over him, so that nobody will recognise him from below.
+Sacco: quando una città viene svuotata, per l'appunto, come un sacco. = Sack: when a city is emptied – precisely – like a sack.
+*Scritta|la scritta*: parole incise con una punta su un affresco. Ne resta una, in tedesco, in una villa sul Tevere: «Perché chi scrive non dovrebbe ridere? I lanzichenecchi hanno fatto correre il papa.» = Writing: words scratched into a fresco with a sharp point. One survives, in German, in a villa on the Tiber: "Why shouldn't the writer laugh? The Landsknechts have made the pope run."
+*Lutto|il lutto*: la barba che Clemente si lascia crescere, e che non taglierà più. = Mourning: the beard that Clement lets grow, and will never shave off again.
+Memoria: ogni 6 maggio le nuove guardie giurano *fedeltà* al papa. Cioè: qualcuno li ricorda ancora, quei centoquarantasette. = Memory: every 6 May the new guards swear loyalty to the pope. In other words: someone still remembers them, those hundred and forty-seven.
+? Perché i soldati saccheggiano Roma? {Nessuno li ha pagati | Odiano gli affreschi | Lo ordina il papa}
+? A che cosa serve il mantello viola? {A nascondere il papa in fuga | A fare caldo al papa | A dare un segnale}
+? Perché le guardie giurano proprio il 6 maggio? {In ricordo dei compagni morti nel 1527 | È il compleanno del papa | È primavera}
+
+### Lingua
+#### Dirlo un'altra volta, meglio
+
+| | |
+|---|---|
+| ***cioè, ossia, vale a dire*** | la stessa cosa, spiegata: *il Passetto, **ossia** un corridoio* |
+| ***in altre parole, in altri termini*** | la stessa cosa, più semplice |
+| ***o meglio, per meglio dire, anzi*** | mi correggo: *È bravo, **anzi** bravissimo.* |
+| ***nel senso che*** | spiego il motivo: *È lento, **nel senso che** ci pensa molto.* |
+| ***per così dire*** | non prendetemi alla lettera |
+---
+#### Tre trappole
+- ***Ovvero*** di solito vale *ossia*; nei testi di legge, però, può valere *oppure*. Se non sei avvocato, lascialo stare.
+- ***Cioè*** è utile una volta. Ogni tre parole diventa un tic: *«Cioè, io, cioè, non so…»*
+- ***Anzi*** da solo capovolge tutto: *Non è caro, **anzi**!* = costa poco.
+---
+#### Come si definisce una cosa
+- ***ciò che, quello che***: *Nebbia: **ciò che** copre la città.*
+- ***una specie di, una sorta di***: *una specie **di** corridoio*
+- ***serve a, si usa per*** + infinito: ***quella cosa che serve a** tagliare la pasta*
+- ***quando*** (parlato): *Sacco: **quando** una città viene svuotata.*
+
+> Se ti manca una parola, non fermarti: definiscila. *«Quella cosa che serve a…»* ha salvato più conversazioni di qualsiasi dizionario.
+
+### Parole
+a caso = at random [espr; per caso = by chance]
+ossia = that is, namely [cong; cioè]
+vale a dire = that is to say [espr]
+addosso = on (one's body), on top of [avv; avere addosso]
+affinché = so that, in order that [cong; + congiuntivo]
+la scritta = writing, sign, inscription [f]
+il lutto = mourning, bereavement [m; essere in lutto]
+la fedeltà = loyalty, faithfulness [f; fedele]
+
+### Esercizi
+? È vegetariano, ___ non mangia carne. {cioè | anzi | tuttavia} = He's a vegetarian, that is, he doesn't eat meat.
+? È simpatica, ___ simpaticissima. {anzi | ossia | però} = She's nice – very nice, in fact.
+? È, per ___ dire, un artista. {così | come | tanto} = He is, so to speak, an artist.
+? Parla poco, nel ___ che ascolta molto. {senso | caso | fatto} = He doesn't talk much, in the sense that he listens a lot.
+? Sparavano a ___, senza vedere niente. {caso | posta | memoria} = They were firing at random, without seeing anything.
+> Correggiti, verso l'alto: È difficile, ___ impossibile. → anzi / o meglio / per meglio dire = It's difficult – no, impossible.
+> Completa: Partiamo il 31, ___ a dire domani. → vale = We're leaving on the 31st, that is to say tomorrow.
+> Al congiuntivo: Parlo piano affinché tutti ___ (capire). → capiscano = I speak slowly so that everyone will understand.
+! Gli diede un mantello affinché nessuno lo riconosceva. → riconosceva > riconoscesse = He gave him a cloak so that nobody would recognise him.
+~ In altre parole, non abbiamo più un euro. = In other words, we haven't a euro left.
+@ Non è antipatico, anzi! → Che cosa vuol dire? {È molto simpatico | È antipaticissimo | Nessuno lo conosce} = He's not unpleasant – quite the opposite!
+& cioè = spiego | anzi = mi correggo | per così dire = non alla lettera | in altre parole = lo dico più semplice
+
+### Costruisci
+Arriva a mezzanotte, vale a dire fra un'ora. | Arriva a mezzanotte, cioè fra un'ora. | Arriva a mezzanotte, ossia fra un'ora. = He's arriving at midnight, that is to say in an hour.
+È tardi, anzi tardissimo. | È tardi, anzi è tardissimo. = It's late – very late, in fact.
+In altre parole, hai ragione tu. = In other words, you're right.
+Ha scelto un libro a caso. = She chose a book at random.
+Te lo dico affinché tu possa decidere. | Te lo dico perché tu possa decidere. = I'm telling you so that you can decide.
+Non avevo addosso nemmeno un euro. | Non avevo neanche un euro addosso. | Addosso non avevo nemmeno un euro. = I didn't have even one euro on me.
+
+## 186 | Caravaggio in fuga | Luce, ombra, gesto: il lessico dell'arte
+img: piazzaspagna
+goal: Descrivere un quadro: la luce, le posizioni, le mani, quello che ti ha fermato.
+breve: Chi sta fermo vuole il **participio**: *è **seduto**, è **sdraiato**, è **appoggiato** al muro*.
+breve: La luce ***viene da** sinistra, **dall'**alto* · il quadro ***è appeso alla** parete*.
+breve: ***La tela*** (stoffa), ***la tavola*** (legno), ***l'affresco*** (muro), ***la natura morta*** (frutta e fiori).
+vedi: gym:g06, lettura:l06, luogo:piazzaspagna
+parla: Fai l'audioguida di un quadro (o di una foto) di casa tua. «Avvicinatevi. No, di più.»
+
+### Storia
+Benvenuti. Questo è il numero 12. Avvicinatevi. No, di più: lui voleva così. = Welcome. This is number 12. Come closer. No, closer: that's how he wanted it.
+La luce viene da sinistra, non si sa da dove. Il resto è *ombra*. = The light comes from the left, nobody knows from where. The rest is shadow.
+Un ragazzo, Davide, ha appena vinto. Ma osservate lo *sguardo*: non è contento. = A boy, David, has just won. But look at his expression: he isn't happy.
+Tiene per i capelli la testa del gigante, lontano da sé. È il *gesto* di chi porta via una cosa triste. = He's holding the giant's head by the hair, away from himself. It's the gesture of someone taking away a sad thing.
+Adesso guardate la testa: la bocca aperta, un occhio vivo e uno *spento*. = Now look at the head: the mouth open, one eye alive and one lifeless.
+È il ritratto del pittore. *Premete|premere* 2 per sapere perché. = It's a portrait of the painter. Press 2 to find out why.
+
+Roma, 28 maggio 1606. Michelangelo Merisi, detto Caravaggio, uccide un uomo dopo una partita a palla. = Rome, 28 May 1606. Michelangelo Merisi, known as Caravaggio, kills a man after a ball game.
+Condanna: la testa. Chiunque lo incontri può tagliargliela. = Sentence: his head. Anyone who meets him may cut it off.
+Scappa a Napoli, a Malta, in Sicilia. Si dice che dorma vestito, con il pugnale accanto. = He flees to Naples, to Malta, to Sicily. They say he sleeps fully dressed, with his dagger beside him.
+Premete 3 per il finale. = Press 3 for the ending.
+
+Questa *tela* la mandò, probabilmente, al nipote del papa, per chiedere la grazia. = This canvas he sent, probably, to the pope's nephew, to ask for a pardon.
+Come dire: la mia testa ve la do io, dipinta. = As if to say: here's my head, from me to you, in paint.
+La grazia stava arrivando. Anche lui. Non si incontrarono. = The pardon was on its way. So was he. They never met.
+Morì in viaggio, nel luglio del 1610, a trentotto anni. = He died on the journey, in July 1610, aged thirty-eight.
+
+Fine del percorso. Si prega di restituire l'*apparecchio*. = End of the tour. Please return the device.
+Se però avete ancora un minuto, restate lì. = But if you have a minute to spare, stay where you are.
+È lui che guarda voi. = It's he who is looking at you.
+? Di chi è la testa nel quadro? {Ha il viso del pittore | Ha il viso del papa | Ha il viso di un amico}
+? Perché Caravaggio scappa? {Ha ucciso un uomo ed è condannato a morte | Ha rubato una tela | Non ha pagato un modello}
+? Che cosa chiede, forse, con questo quadro? {Il perdono del papa | Del denaro | Un posto in un museo}
+
+### Lingua
+#### Leggere un quadro in cinque mosse
+1. **Che cosa vedo?** *Un ragazzo che tiene una testa.*
+2. **Dove?** *Al centro, in alto a destra, in primo piano, sullo sfondo.*
+3. **Da dove viene la luce?** *Da sinistra, dall'alto, da una finestra, da una candela.*
+4. **Che cosa fanno le mani?** *Indicano, stringono, sfiorano, afferrano, si tendono.*
+5. **Che cosa sento?** *È inquietante, solenne, intimo, commovente.*
+---
+#### Chi sta fermo vuole il participio
+Chi si è seduto, adesso ***è seduto***: l'azione è finita, resta la posizione.
+
+| Posizione | Azione |
+|---|---|
+| *è **seduta** accanto alla finestra* | *si sta sedendo* (è a metà strada) |
+| *è **sdraiato** sul letto* | *si sta sdraiando* |
+| *è **appoggiato** al muro* | *si sta appoggiando* |
+| *è **in piedi*** | *si sta alzando* |
+| *il quadro **è appeso** alla parete* | *lo stanno appendendo* |
+---
+#### Parole del mestiere
+- ***la tela*** (stoffa) · ***la tavola*** (legno) · ***l'affresco*** (muro) · ***la pennellata***
+- ***il chiaroscuro***: luce e ombra che litigano · ***la natura morta***: frutta, fiori, pesci
+- ***il committente***: chi paga · ***il falso***: chi inganna
+- *una luce **calda, fredda, radente*** · *colori **accesi, spenti, cupi***
+
+> Non dire soltanto *è bello*. Di' che cosa ti ha fermato: una mano, un occhio, una macchia di rosso.
+
+### Parole
+l'ombra = shadow, shade [f; all'ombra]
+lo sguardo = look, gaze [m; dare uno sguardo a]
+il gesto = gesture [m; parlare a gesti]
+spento = switched off, extinguished; lifeless [agg; spegnere]
+premere = to press [v; premere un tasto]
+la tela = canvas; cloth [f; la tela del ragno]
+l'apparecchio = device, appliance; dental brace [m]
+
+### Esercizi
+? Una donna è ___ davanti allo specchio. {seduta | sedendo | sedere} = A woman is sitting in front of the mirror.
+? Il vecchio è ___ al bastone. {appoggiato | appoggiando | appeso} = The old man is leaning on his stick.
+? La luce arriva ___ alto. {dall' | nell' | sull'} = The light comes from above.
+? Un quadro di frutta e fiori è una natura ___. {morta | viva | ferma} = A painting of fruit and flowers is a still life.
+? Gli occhi sono la prima cosa: che ___! {sguardo | guardia | guardiano} = The eyes come first: what a gaze!
+> Participio: Il gatto (sdraiare) è ___ sulla mia giacca. → sdraiato = The cat is lying on my jacket.
+> Participio: Il ritratto è ___ (appendere) in fondo al corridoio. → appeso = The portrait hangs at the end of the corridor.
+> Il contrario di «accesi»: colori ___ → spenti = dull colours
+! Davide tiene la testa dai capelli. → dai capelli > per i capelli = David is holding the head by the hair.
+~ La luce viene da sinistra, il resto è ombra. = The light comes from the left, the rest is shadow.
+@ Premete due per ascoltare la storia del pittore. → Dove siamo, probabilmente? {In un museo | In ascensore | In banca} = Press two to hear the painter's story.
+& la tela = stoffa | l'affresco = muro | la tavola = legno | la statua = marmo
+
+### Costruisci
+La ragazza è seduta vicino alla finestra. | La ragazza è seduta accanto alla finestra. = The girl is sitting by the window.
+Il quadro è appeso in salotto. | Il quadro è appeso in soggiorno. = The painting is hanging in the living room.
+La tiene per mano. = He's holding her by the hand.
+Quello che mi ha colpito è lo sguardo. | Ciò che mi ha colpito è lo sguardo. | Mi ha colpito lo sguardo. = What struck me is the look in his eyes.
+Premi qui per accendere la luce. | Prema qui per accendere la luce. | Premete qui per accendere la luce. = Press here to turn on the light.
+Nessuno sa da dove venga la luce. | Nessuno sa da dove viene la luce. = Nobody knows where the light comes from.
+
+## 187 | Bernini contro Borromini | A grandi linee, per lo più: attenuare
+img: piazza
+goal: Dire una cosa quasi vera senza dire una bugia: circa, per lo più, in un certo senso.
+breve: Numeri: ***circa cento, una ventina di, sui trent'anni, sulle nove***.
+breve: Non sempre, non tutto: ***per lo più, in genere, a grandi linee, nel complesso***.
+breve: Più morbido: ***non è proprio** bellissimo · **direi che** · **tende a** + infinito*.
+vedi: gym:g10, cultura:c03, luogo:trevi
+parla: Riassumi in un minuto la vita di un tuo parente, senza dare neanche una data precisa.
+
+### Storia
+Piazza Navona, gruppo delle undici. La *guida* parla. Le statue della fontana ascoltano, da più di tre secoli. = Piazza Navona, the eleven o'clock group. The guide is talking. The statues on the fountain are listening, as they have for over three centuries.
+
+«*A grandi linee*» dice la guida «Bernini e Borromini si odiavano.» = "Broadly speaking," says the guide, "Bernini and Borromini hated each other."
+«*Per lo più* si evitavano» mormora il Nilo. = "For the most part they avoided each other," murmurs the Nile.
+«Vedete la statua con la testa coperta? È il Nilo. Bernini non voleva che guardasse la chiesa del suo *rivale*, qui davanti.» = "Do you see the statue with its head covered? That's the Nile. Bernini didn't want him to look at his rival's church, just opposite."
+«Io sono del 1651» dice il Nilo. «Borromini cominciò due anni dopo. *I conti non tornano*.» = "I date from 1651," says the Nile. "Borromini started two years later. It doesn't add up."
+«E il Rio della Plata alza la mano: ha paura che la chiesa gli cada in testa.» = "And the River Plate is raising his hand: he's afraid the church will fall on his head."
+«È il sole» dice il Rio della Plata. «Ho il sole negli occhi.» = "It's the sun," says the River Plate. "I've got the sun in my eyes."
+
+Una signora chiede: «Ma è vero?» = A lady asks, "But is it true?"
+La guida ci pensa. «Più o meno. Rivali lo erano davvero: uno piaceva a tutti, l'altro litigava con tutti. Il resto, diciamo, è una bella storia.» = The guide thinks about it. "More or less. Rivals they really were: one was liked by everybody, the other quarrelled with everybody. The rest, let's say, is a good story."
+«Allora perché ha la testa coperta?» = "Then why is his head covered?"
+«Perché nessuno sapeva dove fosse la sua *sorgente*.» = "Because nobody knew where his source was."
+La signora sembra *delusa|deluso*. «Peccato. Era più bella l'altra.» = The lady looks disappointed. "What a pity. I preferred the other one."
+
+Il gruppo riparte. Il Nilo sospira sotto il velo. = The group moves on. The Nile sighs beneath his veil.
+«Poi la sorgente l'hanno trovata» dice. «Potrebbero anche scoprirmi.» = "They did find the source in the end," he says. "They might as well uncover me."
+? Perché la storia della testa coperta non può essere vera? {La fontana è più vecchia della facciata | Il Nilo è una copia | I due erano amici}
+? Perché la signora è delusa? {La leggenda era più bella della verità | La fontana è spenta | La guida non risponde}
+? Che cosa vuole il Nilo, alla fine? {Che gli tolgano il velo | Un po' d'ombra | Un'altra guida}
+
+### Lingua
+#### Quanto, più o meno
+
+| | |
+|---|---|
+| ***circa, più o meno, su per giù*** | *circa cento persone* |
+| ***una ventina, un centinaio*** | *una ventina **di** turisti* |
+| ***sui, sulle*** | *un uomo **sui** trent'anni · ci vediamo **sulle** nove* |
+| ***quasi, poco più di, poco meno di*** | *poco più di un mese* |
+| ***un paio di, due o tre*** | *un paio **di** giorni* |
+---
+#### Non sempre, non tutto
+- ***Per lo più, in genere, di solito***: quasi sempre.
+- ***A grandi linee, grosso modo, nel complesso***: senza i dettagli. (*Grosso modo* non vuole nessuna *a* davanti.)
+- ***In un certo senso, in parte, per certi versi***: è vero, se guardi da qui.
+- ***Tendere a*** + infinito: *Mio zio **tende a** esagerare.*
+---
+#### Più morbido
+- *È brutto* → ***non è proprio** bellissimo*
+- *È un disastro* → ***si può migliorare***
+- *Penso* → ***direi*** · *Devi* → ***forse ti conviene***
+- *un problema* → *un problem**ino*** · *in ritardo* → ***un po'** in ritardo*
+
+> *Non male* può essere un complimento enorme: dipende tutto da chi lo dice.
+
+### Parole
+la guida = guide (person or book); driving [f; anche per un uomo: Marco è una guida]
+a grandi linee = broadly speaking, in outline [espr]
+per lo più = for the most part, mostly [espr]
+il rivale = rival [m; la rivalità]
+i conti non tornano = it doesn't add up [espr; fare i conti]
+la sorgente = spring, source (of a river) [f]
+deluso = disappointed [agg; la delusione]
+
+### Esercizi
+? C'erano una ventina ___ turisti. {di | da | con} = There were about twenty tourists.
+? È un signore ___ sessant'anni, con la barba. {sui | nei | per i} = He's a man of about sixty, with a beard.
+? A ___ linee, il progetto mi piace. {grandi | lunghe | piccole} = Broadly speaking, I like the plan.
+? D'inverno le spiagge sono ___ vuote. {per lo più | per di più | per conto di} = In winter the beaches are mostly empty.
+? Mia sorella ___ a esagerare. {tende | pretende | attende} = My sister tends to exaggerate.
+> Più morbido: È brutto. → Non è ___ bellissimo. → proprio / esattamente = It's not exactly gorgeous.
+> Una parola sola: circa cento persone → un ___ di persone → centinaio = about a hundred people
+> Il condizionale: Penso che sia tardi. → ___ che è tardi. → Direi = I'd say it's late.
+! Erano a grosso modo cento persone. → a grosso modo > grosso modo = There were roughly a hundred people.
+~ Nel complesso, la mostra non è male. = On the whole, the exhibition isn't bad.
+@ Ci vediamo sulle nove. → A che ora? {Alle nove, più o meno | Alle nove precise | Dopo le dieci} = See you around nine.
+& su per giù = circa | per lo più = quasi sempre | nel complesso = senza i dettagli | un paio = due, o poco più
+
+### Costruisci
+A grandi linee sono d'accordo con te. | A grandi linee, sono d'accordo con te. = Broadly speaking, I agree with you.
+C'era una ventina di persone. | C'erano una ventina di persone. | C'erano circa venti persone. = There were about twenty people.
+I conti non tornano: manca un anno. = It doesn't add up: there's a year missing.
+Ad agosto i negozi sono per lo più chiusi. | I negozi ad agosto sono per lo più chiusi. = In August the shops are mostly closed.
+È un uomo sui cinquant'anni. | È un signore sui cinquant'anni. = He's a man of about fifty.
+Non è proprio bellissimo, però mi piace. | Non è proprio bellissimo, ma mi piace. = It's not exactly gorgeous, but I like it.
+
+## 188 | Pasquino, la statua che parla | Insomma, in definitiva: concludere
+img: trevi
+goal: Finire un discorso, una lettera, una discussione. E fermarsi davvero.
+breve: Riassumo: ***insomma, in breve, per farla breve***. Decido: ***in definitiva, tutto sommato***.
+breve: *«Come stai?» «**Insomma…**»* = così così. · ***Insomma!*** = adesso basta!
+breve: Per iscritto: ***in conclusione***. Tra amici: ***morale della favola***.
+vedi: gym:g10, ref:r008, lettura:l08
+parla: Racconta un viaggio disastroso in tre minuti, poi in tre frasi, poi in tre parole.
+
+### Storia
+Non ho più le braccia, e il mio viso è *consumato* come un pezzo di sapone. *In compenso* parlo. = I no longer have arms, and my face is as worn as a bar of soap. To make up for it, I talk.
+
+Nel 1501 mi misero all'angolo di un palazzo, vicino a piazza Navona. = In 1501 they put me at the corner of a palace, near Piazza Navona.
+Una notte qualcuno mi attaccò addosso un foglio: quattro versi sul papa. = One night somebody stuck a sheet of paper on me: four lines of verse about the pope.
+La mattina Roma rideva. Il papa no. = In the morning Rome was laughing. The pope wasn't.
+Da allora dico quello che gli altri pensano soltanto. = Since then I've been saying what other people only think.
+
+Un papa voleva buttarmi nel Tevere. Gli fecero notare, si racconta, che dal fondo avrei gridato più forte, come le rane. = One pope wanted to throw me into the Tiber. It was pointed out to him, so the story goes, that from the bottom I'd shout louder, like the frogs.
+In un'altra piazza avevo un collega, Marforio, che mi faceva le domande. = In another square I had a colleague, Marforio, who used to ask me the questions.
+Quando Napoleone portò a Parigi mezza Roma, mi chiese: «È vero che i francesi sono tutti ladri?» = When Napoleon carted half of Rome off to Paris, he asked me, "Is it true that the French are all thieves?"
+«Tutti no» risposi. «Ma *buona parte*.» = "Not all of them," I replied. "But a good part – a buona parte."
+
+Insomma, sono passati cinque secoli e una cinquantina di papi. = In short, five centuries have gone by, and some fifty popes.
+Accanto a me hanno messo un *pannello*: adesso i fogli si attaccano lì. = Next to me they've put up a board: the papers get stuck on that now.
+Ieri un bambino mi ha letto *da cima a fondo*, ad alta voce. Poi ha chiesto: «Ma lui da che parte sta?» = Yesterday a child read me from top to bottom, out loud. Then he asked, "But whose side is he on?"
+Bella domanda. *In definitiva*, sto contro chi *comanda|comandare*. = Good question. When all's said and done, I'm against whoever's in charge.
+E quando cambia chi comanda, cambio anch'io. = And when whoever's in charge changes, so do I.
+? Che cosa attaccano i romani a Pasquino? {Versi contro i potenti | Annunci di lavoro | Lettere d'amore}
+? Perché il papa non lo buttò nel fiume? {Avrebbe fatto ancora più rumore | Pesava troppo | Era una statua antica}
+? Che gioco di parole c'è nella risposta sui francesi? {Buona parte suona come Bonaparte | Ladri suona come quadri | Tutti è una parola francese}
+
+### Lingua
+#### Chiudere un discorso
+
+| | |
+|---|---|
+| ***insomma, in breve, per farla breve*** | riassumo |
+| ***in definitiva, in fin dei conti, tutto sommato*** | ho pesato tutto, e decido |
+| ***in conclusione, per concludere*** | per iscritto, o al microfono |
+| ***morale della favola*** | tra amici, dopo una storia |
+| ***e questo è quanto*** | non ho altro da dire |
+---
+#### Le tre vite di «insomma»
+1. **Riassume**: *Pioveva, l'autobus non passava… **insomma**, sono tornato a casa.*
+2. **Perde la pazienza**: ***Insomma!** La volete smettere?*
+3. **Né bene né male**: *«Come stai?» «**Insomma…**»*
+
+Le lettere sono le stesse: cambia la musica della voce.
+---
+#### Finire bene
+- **Torna all'inizio**: riprendi l'immagine della prima riga.
+- **Guarda avanti**: ***resta da vedere** se funzionerà*
+- **Lascia una domanda** che resti in testa.
+- **Taglia**: spesso l'ultima frase migliore è la penultima.
+
+> E poi fermati davvero. Quando un oratore dice *«Concludo subito»*, mancano venti minuti.
+
+### Parole
+consumato = worn, worn out [agg; consumare]
+in compenso = to make up for it, on the other hand [espr]
+buona parte di = a good part of, much of [espr]
+il pannello = board, panel [m; il pannello solare]
+da cima a fondo = from top to bottom [espr]
+in definitiva = ultimately, when all's said and done [espr]
+comandare = to be in charge, to command [v; il comando]
+
+### Esercizi
+? Ho perso il treno, pioveva, faceva freddo: ___, una giornataccia. {insomma | eppure | affinché} = I missed the train, it was raining, it was cold: in short, an awful day.
+? «Com'è andato l'esame?» «___… potevo fare meglio.» {Insomma | In conclusione | Ossia} = "How did the exam go?" "So-so… I could have done better."
+? Tutto ___, è andata bene. {sommato | sottratto | sopportato} = All things considered, it went well.
+? In fin dei ___, è solo un gioco. {conti | mesi | piatti} = At the end of the day, it's only a game.
+? Il libro è lungo; in ___, non annoia mai. {compenso | cambio | conto} = The book is long; on the other hand, it's never boring.
+> Completa: Per ___ breve: ci siamo sposati. → farla = To cut a long story short: we got married.
+> Una parola sola: In breve, ho deciso di restare. → ___, ho deciso di restare. → Insomma = In short, I've decided to stay.
+> Completa: Morale della ___: mai fidarsi delle scorciatoie. → favola / storia = The moral of the story: never trust short cuts.
+! In definitivo, non è colpa di nessuno. → definitivo > definitiva = Ultimately, it's nobody's fault.
+~ Resta da vedere chi pagherà il conto. = It remains to be seen who'll pay the bill.
+@ Insomma! Vi ho detto di abbassare la voce! → Come si sente chi parla? {Ha perso la pazienza | È contento | Ha sonno} = For heaven's sake! I told you to keep your voices down!
+& insomma = riassumo | tutto sommato = ho pesato tutto | questo è quanto = non ho altro da dire | resta da vedere = non si sa ancora
+
+### Costruisci
+Insomma, non è venuto nessuno. | Insomma: non è venuto nessuno. = In short, nobody came.
+Tutto sommato, è stata una bella serata. | Tutto sommato è stata una bella serata. = All things considered, it was a lovely evening.
+In definitiva, comanda lei. | In definitiva comanda lei. = When all's said and done, she's in charge.
+La casa è piccola; in compenso è luminosa. | La casa è piccola, in compenso è luminosa. = The house is small; on the plus side, it's bright.
+Ho letto la lettera da cima a fondo. = I read the letter from top to bottom.
+Per farla breve, ci siamo persi. | Per farla breve: ci siamo persi. = To cut a long story short, we got lost.
+
+## 189 | Ripasso della settimana 27
+img: pantheon
+
+### Romanzo | 27 | La tesi di Valli | Roma
+Il biglietto diceva: «Di chi sono le voci? Ne discutono R. Valli ed E. Hartley. Ingresso libero.» = The card said: "Who do voices belong to? A debate between R. Valli and E. Hartley. Admission free."
+«Ti sfida» disse Andrea. «In una libreria.» = "He's challenging you," said Andrea. "In a bookshop."
+Trenta sedie, undici persone e un cane. = Thirty chairs, eleven people and a dog.
+
+Valli si alzò e accese il sorriso. = Valli stood up and switched on his smile.
+«Sostengo una tesi semplice. In primo luogo, quei nastri erano della RAI, vale a dire di tutti. In secondo luogo, un documento dice che ne mancano diciannove. Infine, chi se ne va senza salutare ha qualcosa da nascondere. In altre parole, Tommaso Sabelli era un ladro. Simpatico, per carità.» = "My case is a simple one. In the first place, those tapes belonged to the RAI, that is to say to everybody. Secondly, a document states that nineteen are missing. Finally, a man who leaves without saying goodbye has something to hide. In other words, Tommaso Sabelli was a thief. A likeable one, no doubt."
+Qualcuno applaudì. Il cane no. = Somebody clapped. The dog didn't.
+
+Toccava a me. I fogli mi tremavano in mano, così li posai. = It was my turn. The papers were shaking in my hand, so I put them down.
+«Sono d'accordo fino a un certo punto» dissi. «I nastri non erano suoi, è vero. Ma un ladro tiene quello che ruba. Lui ha regalato tutto: a una sfoglina, a un muratore, a una donna cieca.» = "I agree up to a point," I said. "The tapes weren't his, that's true. But a thief keeps what he steals. He gave everything away: to a pasta-maker, to a bricklayer, to a blind woman."
+«Regalato o nascosto?» ribatté Valli. «Lei la chiama poesia, signorina. Io lo chiamo un buon piano.» = "Gave away, or hid?" retorted Valli. "You call it poetry, Miss Hartley. I call it a good plan."
+«E gli altri nastri?» chiesi. «Quelli rimasti in archivio. Chi li fece cancellare?» = "And the other tapes?" I asked. "The ones that stayed in the archive. Who had them wiped?"
+Il sorriso si spense. Per tre secondi, in quella libreria, si sentì soltanto il cane. = The smile went out. For three seconds, in that bookshop, only the dog could be heard.
+
+Fu allora che dall'ultima fila arrivò una voce di donna, ruvida e tranquilla. = It was then that a woman's voice came from the back row, rough and calm.
+«'A signorì, parlate bene tutti e due. Ma quer fijo nun ha rubbato gnente.» = "You both talk lovely, dear. But that lad never stole nothing."
+Ci voltammo tutti. = We all turned round.
+«E Lei come lo sa?» chiese Valli. = "And how would you know?" asked Valli.
+«Lo so» rispose la vecchia, alzandosi piano «perché je tenevo la scala.» = "I know," replied the old woman, getting slowly to her feet, "because I was holding the ladder for him."
+? Qual è la tesi di Valli? {Tommaso rubò i nastri | Tommaso fu licenziato | I nastri non esistono}
+? Come risponde Emma? {Un ladro non regala quello che ruba | Tommaso era innocente perché era simpatico | I nastri erano di Tommaso}
+? Quando si spegne il sorriso di Valli? {Quando Emma chiede chi fece cancellare i nastri | Quando il cane abbaia | Quando nessuno applaude}
+? Perché la vecchia signora è sicura? {Quella notte c'era anche lei | L'ha letto sul giornale | È la madre di Tommaso}
+
+### Costruisci
+Sarà anche un ladro, ma ha regalato tutto. | Sarà anche un ladro, però ha regalato tutto. = He may well be a thief, but he gave everything away.
+Un ladro tiene quello che ruba. | Un ladro tiene ciò che ruba. = A thief keeps what he steals.
+A mio avviso, le voci sono di chi parla. | A mio avviso le voci sono di chi parla. = In my view, voices belong to whoever is speaking.
+In altre parole, qualcuno ha mentito. = In other words, somebody lied.
+Tutto sommato, non è andata male. | Tutto sommato non è andata male. = All things considered, it didn't go badly.
+Valli non sapeva che cosa rispondere. | Valli non sapeva cosa rispondere. = Valli didn't know what to answer.
+
+### Tocca a te | Il turismo nelle città d'arte
+it: Un giornale ti chiede un breve commento: «Le città d'arte dovrebbero limitare i turisti?». Prendi posizione, difendila con tre argomenti e rispondi almeno a un'obiezione.
+en: A newspaper asks you for a short comment: "Should historic cities limit the number of tourists?" Take a side, defend it with three arguments and answer at least one objection.
+- Una tesi chiara nelle prime due righe
+- Tre argomenti in ordine: in primo luogo, inoltre, infine
+- Un'obiezione e la tua risposta: sarà anche vero che…, tuttavia…
+- Una conclusione che torni all'immagine dell'inizio
+modello: Abito in una città dove d'estate l'italiano si parla solo nei bar, e solo dietro il banco. Ritengo che le città d'arte debbano mettere un limite ai turisti, e provo a spiegare perché. In primo luogo, una piazza con diecimila persone non si vede: si attraversa. Inoltre, ogni appartamento affittato per tre notti è una famiglia che se ne va. Infine, chi passa per una foto, ossia per lo più di corsa, non lascia quasi niente, a parte i sacchetti. Si potrebbe obiettare che viaggiare è un diritto e che il turismo dà lavoro a mezza città. Sarà anche vero; tuttavia un teatro vende i posti che ha, e nessuno lo trova ingiusto. Non propongo muri: propongo una prenotazione, qualche autobus in meno e qualche asilo in più. In definitiva, una città senza abitanti non è una città d'arte: è un museo che ha dimenticato di chiudere. Vorrei che d'estate, dietro quel banco, ci fosse ancora qualcuno che abita qui.

@@ -1,0 +1,551 @@
+# Settimana 50 | Nasce la Repubblica | Remembering, the sequence of tenses, clear writing, the exact word, pronouns, debating | L'Italia dal 1943 al 1975
+
+## 344 | Le staffette | Ricordare, commemorare, rievocare
+img: langhe
+goal: Scegliere tra ricordare, commemorare e celebrare, e scrivere le due righe che restano sul marmo.
+breve: ***ricordare** qualcosa · **ricordarsi di** qualcosa · **ricordare a** qualcuno **di***
+breve: ***commemorare** i caduti · **celebrare** una vittoria · **rievocare** una giornata*
+breve: ***in memoria di** · **a ottant'anni da** · Qui **visse**…*
+vedi: gym:g12, ref:r010
+parla: Racconta una persona che nessun discorso ufficiale ha mai nominato. Cominci con «Mi ricordo di…».
+
+### Storia
+Discorso del sindaco per il 25 aprile, con le note a matita della signora Tina, novantotto anni, seduta in prima fila. = The mayor's speech for 25 April, with pencil notes by Mrs Tina, aged ninety-eight, sitting in the front row.
+
+«Oggi *commemoriamo|commemorare* le *staffette|la staffetta* partigiane (uno), eroine senza paura (due), che sfidando il nemico (tre) portavano messaggi (quattro) dalla città alle montagne. Torino le *celebra|celebrare* e non le dimenticherà mai (cinque).» = "Today we commemorate the partisan couriers (one), heroines without fear (two), who, defying the enemy (three), carried messages (four) from the city to the mountains. Turin honours them and will never forget them (five)."
+
+Uno. Avevo sedici anni e la bicicletta di mio fratello. = One. I was sixteen and had my brother's bicycle.
+
+Due. Paura ne avevo sempre. Cantavo per non sentirla. = Two. I was always afraid. I used to sing so as not to hear it.
+
+Tre. Il nemico, una mattina, aveva diciott'anni e mi ha *gonfiato|gonfiare* la *gomma*. Il messaggio era arrotolato dentro il *manubrio*, a dieci centimetri dalle sue mani. L'ho ringraziato in tedesco. = Three. The enemy, one morning, was eighteen years old and pumped up my tyre. The message was rolled up inside the handlebars, ten centimetres from his hands. I thanked him in German.
+
+Quattro. E medicine, farina, calze di lana. Una volta un paio di occhiali, per uno che di guardia non vedeva niente. = Four. And medicine, flour, woollen socks. Once a pair of glasses, for a man on guard duty who couldn't see a thing.
+
+Cinque. Nel maggio del '45 ci fu la *sfilata* della vittoria. A molte di noi dissero di restare a casa: che cosa avrebbe pensato la gente? Io ci sono andata lo stesso. In bicicletta. = Five. In May 1945 there was the victory parade. Many of us were told to stay at home: what would people think? I went all the same. By bicycle.
+
+(Tina è inventata. Le staffette e la sfilata no.) = (Tina is invented. The couriers and the parade aren't.)
+? Che cosa aggiungono le note al discorso? {La vita vera di chi c'era | Le date esatte | Gli errori del sindaco}
+? Dov'era il messaggio, mentre il soldato gonfiava la gomma? {Dentro il manubrio | Nella gomma | In tasca al sindaco}
+? Che cosa fece Tina il giorno della sfilata? {Ci andò comunque | Restò a casa | Fece un discorso}
+
+### Lingua
+#### Cinque modi di ricordare
+| | |
+|---|---|
+| ***ricordare*** qualcosa, ***ricordarsi di*** qualcosa | *Ricordo quella mattina. Mi ricordo **di** quella mattina.* |
+| ***ricordare a*** qualcuno ***di*** | *Ricorda**mi di** chiamare Tina.* |
+| ***commemorare*** | in pubblico, con un discorso, chi non c'è più |
+| ***celebrare*** | in pubblico, una vittoria, una festa, un matrimonio |
+| ***rievocare*** | raccontare il passato finché sembra di rivederlo |
+---
+#### Le formule
+- ***In memoria di** Ada Conti · **in ricordo delle** staffette*
+- ***A ottant'anni da** quella primavera · **nell'anniversario della** Liberazione*
+- ***Rendiamo omaggio a** chi ha avuto coraggio.*
+- *Una storia **tramandata** di nonna in nipote.*
+---
+#### Come parlano le lapidi
+Sulle case di mezza Italia c'è una lastra di marmo che racconta una vita in due righe. Usa il passato remoto e nessun aggettivo di troppo:
+- ***Qui visse** dal 1902 al 1944 il maestro Aldo Ferri.*
+- ***Qui cadde**, a diciannove anni, Mario Bianchi, partigiano.*
+
+*Cadere*, in guerra, vuol dire morire: **i caduti**.
+
+> Un discorso commemora. Una nota a matita ricorda.
+
+### Parole
+la staffetta = courier; relay race [f; la staffetta partigiana]
+commemorare = to commemorate [v; commemorare i caduti]
+celebrare = to celebrate, to honour [v; celebrare un matrimonio]
+gonfiare = to inflate, to pump up [v; gonfiare un palloncino]
+la gomma = tyre; rubber [f; ho bucato una gomma]
+il manubrio = handlebars [m; anche il peso da palestra]
+la sfilata = parade; fashion show [f; una sfilata di moda]
+
+### Esercizi
+? Mi ricordo ___ quella mattina come se fosse ieri. {di | a | per} = I remember that morning as if it were yesterday.
+? Ogni anno, in piazza, il sindaco ___ i caduti. {commemora | rammenda | si ricorda} = Every year, in the square, the mayor commemorates the fallen.
+? Su una lapide: «Qui ___ il pittore Aldo Ferri». {visse | viva | vivendo} = On a plaque: "The painter Aldo Ferri lived here".
+? Sul monumento ci sono i nomi dei caduti. Chi sono? {I morti in guerra | Quelli che sono inciampati | Gli atleti sconfitti} = On the monument there are the names of the fallen. Who are they?
+? Ho bucato: mi aiuti a cambiare la ___? {gomma | gonna | goccia} = I've got a puncture: will you help me change the tyre?
+> Una preposizione: A ottant'anni ___ quella primavera, la bicicletta c'è ancora. → da = Eighty years after that spring, the bicycle is still here.
+> Hanno messo una lapide in ___ delle staffette. → memoria / ricordo = They've put up a plaque in memory of the couriers.
+> Il participio: Il nonno ha ___ (rievocare) la battaglia con le posate sulla tovaglia. → rievocato = Grandpa re-enacted the battle with the cutlery on the tablecloth.
+! Ti ricordi a me? Eravamo a scuola insieme. → a me > di me = Do you remember me? We were at school together.
+~ Il messaggio era arrotolato dentro il manubrio della bicicletta. = The message was rolled up inside the handlebars of the bicycle.
+@ Qui cadde, a diciannove anni, Mario Bianchi, partigiano. → Dove si legge una frase così? {Su una lapide | Su un menù | Su un biglietto di auguri} = Here fell, at the age of nineteen, Mario Bianchi, partisan.
+& commemorare = Un discorso e dei fiori | celebrare = Un matrimonio | rievocare = Raccontare fino a rivedere | tramandare = Di nonna in nipote | ricordare a qualcuno = Domani c'è il dentista!
+
+### Costruisci
+Avevo sedici anni e la bicicletta di mio fratello. = I was sixteen and had my brother's bicycle.
+Cantavo per non sentire la paura. | Cantavo per non sentire paura. = I used to sing so as not to feel the fear.
+Mi ricordo di quella mattina come se fosse ieri. | Ricordo quella mattina come se fosse ieri. | Mi ricordo quella mattina come se fosse ieri. = I remember that morning as if it were yesterday.
+Ricordami di comprare il pane. = Remind me to buy bread. (to a friend)
+Ci dissero di restare a casa. | Ci hanno detto di restare a casa. | Ci dissero di rimanere a casa. | Ci hanno detto di rimanere a casa. = They told us to stay at home.
+Io ci sono andata lo stesso, in bicicletta. | Io ci sono andata lo stesso. In bicicletta. | Io ci andai lo stesso, in bicicletta. = I went all the same, by bicycle. (a woman)
+
+## 345 | Il primo voto delle donne | La concordanza dei tempi
+img: colosseo
+goal: Ripasso magistrale: mettere d'accordo i tempi, qualunque cosa sia successa prima o dopo.
+breve: *Credo che **sia arrivata** · Credevo che **fosse arrivata***
+breve: *Disse che non me l'**avrebbe** mai **detto**.*
+breve: *La cosa più bella che **abbia** mai visto · che **avessi** mai visto*
+vedi: gym:g02, gym:g09, ref:r001
+parla: Racconta una cosa che da bambino credevi vera. Credevi che… e poi hai scoperto che…
+
+### Storia
+In *coda* al seggio, telefono a nonna Lidia, che ha centouno anni e vota da ottanta. = In the queue at the polling station, I phone Grandma Lidia, who is a hundred and one and has been voting for eighty years.
+
+«Ti sei tolta il rossetto?» = "Have you taken off your lipstick?"
+«Nonna, perché dovrei?» = "Grandma, why should I?"
+«Perché nel '46 ce lo disse il giornale. La *scheda* si leccava, per chiuderla. Se ci avessimo lasciato un segno rosso, l'avrebbero *annullata|annullare*.» = "Because in '46 the newspaper told us to. You licked the ballot paper to close it. If we had left a red mark on it, they would have declared it void."
+
+Sospira. «Mia madre era *convinta|convinto* che ci avrebbero rimandate a casa. Credeva che fosse un errore. Ci eravamo alzate alle quattro, avevamo messo il vestito della festa, e in fila nessuna parlava: sembrava di essere in chiesa. Quando uscì dalla cabina piangeva. Le chiesi che cosa avesse votato. Mi disse che non me l'avrebbe mai detto.» = She sighs. "My mother was convinced that they would send us home. She thought it was a mistake. We had got up at four, we had put on our Sunday best, and in the queue not one woman was talking: it was like being in church. When she came out of the booth she was crying. I asked her what she had voted. She told me she would never tell me."
+«E perché piangeva?» = "And why was she crying?"
+«Perché non aveva mai avuto un *segreto*. Poi tirò fuori il rossetto e se lo mise, lì, in mezzo alla strada. Era la cosa più bella che le avessi mai visto fare.» = "Because she had never had a secret. Then she took out her lipstick and put it on, right there, in the middle of the street. It was the most beautiful thing I had ever seen her do."
+
+Tocca a me. Le schede, oggi, non si leccano più. Ma nella cabina, prima di aprire la mia, mi sono passata il fazzoletto sulle *labbra|le labbra*. = It's my turn. Nowadays you don't lick ballot papers any more. But in the booth, before opening mine, I wiped my lips with a handkerchief.
+? Perché nel '46 le donne dovevano togliersi il rossetto? {Un segno sulla scheda avrebbe annullato il voto | Era vietato truccarsi | Faceva troppo caldo}
+? Perché la bisnonna piangeva? {Aveva per la prima volta un segreto | Aveva sbagliato a votare | L'avevano rimandata a casa}
+? Che cosa fa la nipote nella cabina? {Si toglie il rossetto, anche se non serve | Telefona alla nonna | Lecca la scheda}
+
+### Lingua
+#### La griglia
+| | prima | intanto | dopo |
+|---|---|---|---|
+| ***So che*** | *è arrivata* | *arriva* | *arriverà* |
+| ***Sapevo che*** | *era arrivata* | *arrivava* | *sarebbe arrivata* |
+| ***Credo che*** | *sia arrivata* | *arrivi* | *arriverà* |
+| ***Credevo che*** | *fosse arrivata* | *arrivasse* | *sarebbe arrivata* |
+---
+#### Il futuro visto dal passato
+Per una cosa che, allora, doveva ancora succedere, l'italiano vuole il condizionale **passato**. Sempre, anche se poi è successa davvero.
+- ~~Mi disse che non me lo direbbe.~~
+- *Mi disse che non me l'**avrebbe detto**.*
+- *Sapevamo che quel giorno **sarebbe rimasto**.*
+---
+#### Chi non sta alla griglia
+- *Vorrei che tu **venissi***: dopo un desiderio al condizionale, il congiuntivo va all'imperfetto.
+- ***Come se** fosse ieri*: sempre imperfetto o trapassato.
+- *Ci insegnavano che la Terra **gira***: quello che è vero sempre resta al presente.
+- *La cosa più bella che **abbia** mai visto*, oggi. *La cosa più bella che **avessi** mai visto*, quel giorno.
+
+> Il 2 giugno 1946 votarono circa venticinque milioni di italiani. Le donne erano più della metà. Ventuno di loro andarono a scrivere la Costituzione.
+
+### Parole
+la coda = queue; tail [f; fare la coda]
+la scheda = ballot paper; card, form [f; la scheda elettorale]
+annullare = to cancel, to declare void [v; annullare un volo]
+convinto = convinced [agg; essere convinto che]
+il segreto = secret [m; mantenere un segreto]
+le labbra = lips [fp; singolare: il labbro]
+
+### Esercizi
+? Credevo che ___ uno scherzo, e invece era tutto vero. {fosse | sia | sarà} = I thought it was a joke, and instead it was all true.
+? Disse che non me l'___ mai detto. {avrebbe | avesse | abbia} = She said she would never tell me.
+? Penso che ieri ___ in pochi. {abbiano votato | votino | voteranno} = I think few people voted yesterday.
+? Vorrei che tu ___ con me. {venissi | venga | verrai} = I'd like you to come with me.
+? Era la torta più buona che ___ mai mangiato. {avessi | abbia | avrei} = It was the best cake I had ever eaten.
+> Al tempo giusto: Mi scrisse che ___ (arrivare, lei) il giorno dopo. → sarebbe arrivata = She wrote to me that she would arrive the next day.
+> Al tempo giusto: Non rispondono: credo che a quest'ora ___ (dormire). → dormano = They're not answering: I think they're asleep at this time.
+> Al tempo giusto: Mi guardava come se ___ (vedere) un fantasma. → avesse visto / vedesse = He was looking at me as if he had seen a ghost.
+! Mi promise che mi scriverebbe ogni giorno. → scriverebbe > avrebbe scritto = He promised me he would write to me every day.
+~ Le chiesi che cosa avesse votato, ma non rispose. = I asked her what she had voted, but she didn't answer.
+@ Credevo che fosse già partita. → È partita? {Probabilmente no | Sì, di sicuro | Partirà domani} = I thought she had already left.
+& So che = è arrivata ieri | Sapevo che = era arrivata il giorno prima | Credo che = sia arrivata ieri | Credevo che = fosse arrivata il giorno prima | Vorrei che = arrivasse domani
+
+### Costruisci
+Disse che non me l'avrebbe mai detto. | Ha detto che non me l'avrebbe mai detto. | Mi disse che non me l'avrebbe mai detto. | Mi ha detto che non me l'avrebbe mai detto. = She said she would never tell me.
+Credevo che fosse un errore. | Pensavo che fosse un errore. | Credevo fosse un errore. | Pensavo fosse un errore. = I thought it was a mistake.
+Vorrei che tu venissi con me. | Vorrei che venissi con me. = I'd like you to come with me. (to a friend)
+Era convinta che ci avrebbero rimandate a casa. | Era convinta che ci avrebbero rimandati a casa. | Era convinta che ci avrebbero rimandato a casa. = She was convinced that they would send us home.
+È la cosa più bella che abbia mai visto. | È la cosa più bella che io abbia mai visto. = It's the most beautiful thing I've ever seen.
+Ci eravamo alzate alle quattro. | Ci eravamo alzati alle quattro. = We had got up at four.
+
+## 346 | La Costituzione | Scrivere chiaro
+img: foro
+goal: Farsi capire al primo colpo: frasi corte, verbi, parole di tutti.
+breve: Una frase, una notizia. Se devi respirare due volte, tagliala.
+breve: *L'Italia è una Repubblica democratica, fondata sul lavoro.* Otto parole.
+breve: ***rinunciare a** · **condannare** · **ripudiare***: tre verbi, tre pesi.
+vedi: gym:g13, ref:r013, dialogo:d08
+ok: S.V.
+parla: Spiega una regola complicata (le tasse, il fuorigioco, il tuo contratto) a qualcuno che ha fretta, in tre frasi corte.
+
+### Storia
+Vivo in Italia da undici anni e ho una *cartella* piena di carte che non ho mai capito. «Si invita la S.V. a produrre la documentazione di cui all'oggetto.» L'ho fatta leggere a due vicini. Non l'hanno capita nemmeno loro. = I've lived in Italy for eleven years and I have a folder full of papers I've never understood. "The addressee is invited to produce the documentation referred to in the subject line." I got two neighbours to read it. They didn't understand it either.
+
+Stamattina, in municipio, me ne hanno data una nuova. Ho preso fiato e ho cominciato. = This morning, at the town hall, they gave me a new one. I took a deep breath and began.
+«L'Italia è una Repubblica democratica, fondata sul lavoro.» Otto parole. Ho capito tutto. Ho pensato: non può essere di un ufficio. = "Italy is a democratic Republic, founded on work." Eight words, in Italian. I understood everything. I thought: this can't come from an office.
+
+Articolo tre. «Tutti i *cittadini|il cittadino* hanno pari *dignità* sociale.» Ho cercato l'*eccezione*, scritta piccola, in fondo alla pagina. Non c'era. = Article three. "All citizens have equal social dignity." I looked for the exception, in small print, at the bottom of the page. There wasn't one.
+
+Articolo undici. «L'Italia *ripudia|ripudiare* la guerra.» Questo verbo non lo sapevo. = Article eleven. "Italy repudiates war." I didn't know this verb.
+«Perché non "rinuncia alla guerra"?» ho chiesto all'impiegata. = "Why not 'gives up war'?" I asked the clerk.
+Lei ci ha pensato. «Perché si rinuncia a una cosa buona» ha detto. «Al dolce, per esempio.» = She thought about it. "Because you give up something good," she said. "Dessert, for example."
+
+Poi mi hanno fatto alzare. Davanti al sindaco ho letto il *giuramento*, una frase sola: «Giuro di essere *fedele* alla Repubblica e di osservare la Costituzione e le leggi dello Stato.» = Then they had me stand up. In front of the mayor I read the oath, a single sentence: "I swear to be loyal to the Republic and to observe the Constitution and the laws of the State."
+Avevo paura di sbagliare un congiuntivo. Non ce n'era nemmeno uno. = I was afraid of getting a subjunctive wrong. There wasn't a single one.
+? Che cosa sta per diventare chi racconta? {Un cittadino italiano | Un impiegato del municipio | Un avvocato}
+? Perché si stupisce della nuova carta? {La capisce al primo colpo | È molto lunga | Non è firmata}
+? Come spiega «ripudia» l'impiegata? {Si rinuncia a quello che piace, e la guerra non è un dolce | È un verbo più moderno | È una parola più corta}
+
+### Lingua
+#### Quattro regole
+1. **Una frase, una notizia.** Leggila a voce alta: se devi respirare due volte, tagliala.
+2. **Verbi, non nomi.** ~~Il mancato rispetto degli orari~~ → *Chi arriva tardi*…
+3. **Chi fa che cosa.** ~~Verrà data comunicazione~~ → *Vi scriveremo noi.*
+4. **La parola che usa tua zia.** Se non la direbbe a tavola, cercane un'altra.
+---
+#### Tre verbi per una guerra
+Nel 1947 ne provarono tre, uno dopo l'altro:
+
+| | |
+|---|---|
+| *rinuncia **a*** | come se fosse una cosa buona, o un diritto |
+| *condanna* | un giudizio, detto da lontano |
+| ***ripudia*** | la caccia di casa, per sempre |
+
+Scelsero il terzo. Gli altri due ci stanno dentro.
+---
+#### La prova dell'ascensore
+- *Che cosa voglio dire?* Dillo in dieci secondi, a qualcuno che ha fretta. Quella è la tua prima frase.
+- ***In poche parole**: chiudiamo il ponte per due mesi.*
+- ***Tradotto**: domani si passa da un'altra parte.*
+
+> Tullio De Mauro contò le parole della Costituzione una per una. Tre su quattro fanno parte dell'italiano che conoscono tutti.
+
+### Parole
+la cartella = folder; school bag [f; una cartella di documenti]
+il cittadino = citizen [m; la cittadina, che è anche una piccola città]
+la dignità = dignity [f; con dignità]
+l'eccezione = exception [f; un'eccezione alla regola]
+ripudiare = to repudiate, to reject [v; ripudiare la violenza]
+il giuramento = oath [m; prestare giuramento]
+fedele = faithful, loyal [agg; fedele a un'idea]
+
+### Esercizi
+? Quale frase è la più chiara? {Il museo è chiuso il lunedì. | Il museo osserva la chiusura il lunedì. | Si informa della chiusura del museo il lunedì.} = Which sentence is the clearest?
+? Per la linea ho ___ al dolce. {rinunciato | ripudiato | condannato} = To keep my figure I've given up dessert.
+? Il giudice lo ha ___ a due anni di carcere. {condannato | rinunciato | giurato} = The judge sentenced him to two years in prison.
+? La tua frase ha quaranta parole. Che cosa conviene fare? {Tagliarla in due | Leggerla in fretta | Aggiungere un avverbio} = Your sentence has forty words. What's the best thing to do?
+? «Verrà data comunicazione.» Che cosa manca? {Chi scriverà, e a chi | Il congiuntivo | L'oggetto della guerra} = "Notification will be given." What's missing?
+> L'Italia ___ la guerra: è l'articolo undici. → ripudia = Italy repudiates war: it's article eleven.
+> Una preposizione: Giuro ___ essere fedele alla Repubblica. → di = I swear to be loyal to the Republic.
+> È un cane ___: aspetta il padrone alla stazione tutte le sere. → fedele = He's a faithful dog: he waits for his owner at the station every evening.
+! Il nuovo regolamento vale per tutti, senza eccezzioni. → eccezzioni > eccezioni = The new rules apply to everyone, without exceptions.
+~ Ho cercato l'eccezione in fondo alla pagina, ma non c'era. = I looked for the exception at the bottom of the page, but it wasn't there.
+@ Se non capisci una legge, forse non è colpa tua. → Di chi è la colpa, secondo chi parla? {Di chi l'ha scritta | Di chi la legge | Del giudice} = If you don't understand a law, perhaps it isn't your fault.
+& Verrà data comunicazione = Vi scriveremo noi | Il mancato pagamento = Se non paghi | È in possesso di un documento? = Ha un documento? | Si procederà alla chiusura = Chiuderemo
+
+### Costruisci
+Ho capito tutto al primo colpo. = I understood everything first time.
+Avevo paura di sbagliare un congiuntivo. | Avevo paura di sbagliare il congiuntivo. = I was afraid of getting a subjunctive wrong.
+Se una frase è troppo lunga, tagliala in due. | Se la frase è troppo lunga, tagliala in due. = If a sentence is too long, cut it in two. (to a friend)
+Tutti i cittadini hanno gli stessi diritti. = All citizens have the same rights.
+Ho rinunciato al dolce, non al caffè. = I've given up dessert, not coffee.
+Queste carte non le ho mai capite. | Non ho mai capito queste carte. = I've never understood these papers.
+
+## 347 | Primo Levi | Scegliere la parola esatta
+img: sacra
+goal: Trovare la parola che serve, e togliere quelle che non servono.
+breve: *mettere un quadro → **appenderlo** · dire un segreto → **confidarlo***
+breve: *una sedia **vecchia** · una sedia **antica** · una signora **anziana***
+breve: *Era povero* → *Aveva un solo paio di scarpe, e lo divideva con il fratello.*
+vedi: lettura:l01, ref:r012
+ok: Auschwitz
+parla: Descrivi la stanza dove sei adesso senza usare «cosa», «bello», «fare» e «mettere».
+
+### Storia
+Torino, 1947. Sono un libro, una di duemilacinquecento copie. Chi mi ha scritto fa il *chimico* ed è tornato vivo da Auschwitz. Un editore importante ha detto no. Mi ha stampato uno piccolo. = Turin, 1947. I'm a book, one of two thousand five hundred copies. The man who wrote me is a chemist and has come back alive from Auschwitz. An important publisher said no. A small one printed me.
+
+Dentro di me non grida nessuno. Dove un altro avrebbe scritto «orrore», lui ha scritto quanti erano, che ora era, che cosa avevano in mano. È *abituato* a pesare: una parola *superflua|superfluo*, per lui, è una bilancia che mente. = Inside me nobody shouts. Where someone else would have written "horror", he wrote how many they were, what time it was, what they had in their hands. He's used to weighing things: a superfluous word, to him, is a scale that lies.
+
+In millecinquecento trovano una casa. Noi altre, *invendute|invenduto*, finiamo in un magazzino di Firenze, al buio, una sull'altra. = Fifteen hundred of us find a home. The rest of us, unsold, end up in a warehouse in Florence, in the dark, one on top of the other.
+
+Nel 1958 ci arriva una notizia: l'editore importante ha cambiato idea. C'è una *ristampa*, e va a ruba. Le mie frasi girano per l'Italia senza di me. = In 1958 some news reaches us: the important publisher has changed his mind. There's a new edition, and it's selling like hot cakes. My sentences are travelling round Italy without me.
+
+4 novembre 1966. L'Arno entra in magazzino. Anneghiamo tutte, senza fare rumore. = 4 November 1966. The Arno enters the warehouse. We all drown, without making a sound.
+
+Non è una storia triste. Quel giorno le mie parole erano già uscite di casa: in inglese, in francese, perfino in tedesco. E l'acqua, in una parola *esatta|esatto*, non entra. = It isn't a sad story. By that day my words had already left home: in English, in French, even in German. And water can't get into an exact word.
+
+(Il libro è «Se questo è un uomo». Lui si chiamava Primo Levi.) = (The book is "If This Is a Man". His name was Primo Levi.)
+? Come racconta l'orrore, il libro? {Con i fatti, senza gridare | Con molti aggettivi | Con delle fotografie}
+? Che cosa succede nel 1958? {L'editore che aveva detto no lo pubblica | Il libro viene vietato | Il magazzino brucia}
+? Perché la fine non è triste? {Le parole erano già in giro per il mondo | Le copie si asciugarono | L'autore era famoso}
+
+### Lingua
+#### La parola generica e quella esatta
+| generica | esatta |
+|---|---|
+| *mettere un quadro al muro* | ***appendere*** |
+| *dire un segreto* | ***confidare*** |
+| *fare un buco nella terra* | ***scavare*** |
+| *avere una giacca blu* | ***indossare*** |
+| *una cosa da fare* | ***una faccenda, un impegno*** |
+---
+#### Vicine, non gemelle
+- *Una sedia **vecchia** scricchiola. Una sedia **antica** costa. Una signora **anziana** si siede.*
+- *Il **timore** bussa, la **paura** entra, il **terrore** chiude la porta a chiave.*
+- *Chi è **solo** aspetta qualcuno. Chi è **solitario** spera che non arrivi.*
+---
+#### Tre prove
+1. **Toglila.** Se la frase sta in piedi, era superflua: *un freddo ~~veramente~~ terribile*.
+2. **«Indescrivibile»?** Allora descrivilo.
+3. **Un fatto al posto dell'aggettivo.** *Era povero* → *Aveva un solo paio di scarpe, e lo divideva con il fratello.*
+
+> Prima di scrivere «orribile», scrivi che cosa hai visto.
+
+### Parole
+il chimico = chemist (scientist) [m; la chimica; il farmacista vende le medicine]
+abituato = used, accustomed [agg; abituato a + nome o infinito]
+superfluo = superfluous, unnecessary [agg; una spesa superflua]
+invenduto = unsold [agg; i biglietti invenduti]
+la ristampa = reprint, new edition [f; stampare]
+esatto = exact, correct [agg; esatto! = that's right!]
+
+### Esercizi
+? Tienimi la scala: questo quadro lo ___ qui. {appendo | aggiungo | indosso} = Hold the ladder for me: I'm hanging this picture here.
+? Una sedia del Settecento, che vale un patrimonio, è ___. {antica | anziana | adulta} = An eighteenth-century chair, worth a fortune, is an antique.
+? Mia nonna ha novant'anni: è una signora ___. {anziana | antica | arrugginita} = My grandmother is ninety: she's an elderly lady.
+? «Un freddo veramente, assolutamente terribile.» Quante parole sono superflue? {Due | Nessuna | Cinque} = "Really, absolutely terrible cold." How many words are superfluous?
+? Quale di queste è la più forte? {Terrore | Paura | Timore} = Which of these is the strongest?
+> Una preposizione: Sono abituata ___ alzarmi presto. → ad / a = I'm used to getting up early.
+> Il verbo esatto: Non dirlo in giro: te lo ___ (dire in segreto) perché mi fido. → confido = Don't tell everyone: I'm confiding it to you because I trust you.
+> La prima edizione passò inosservata, la ___ andò a ruba. → ristampa = The first edition went unnoticed, the reprint sold like hot cakes.
+! Sul palco è salita una signora molto antica, e ha ballato. → antica > anziana = A very elderly lady came up on stage, and danced.
+~ Se la frase sta in piedi da sola, la parola era superflua. = If the sentence stands on its own, the word was superfluous.
+@ Aveva un solo paio di scarpe, e lo divideva con il fratello. → Che cosa ci dice, senza dirlo? {Che erano poveri | Che amava le scarpe | Che il fratello era alto} = He had only one pair of shoes, and he shared it with his brother.
+& appendere = Un quadro | confidare = Un segreto | indossare = Una giacca | scavare = Un buco | aggiungere = Un pizzico di sale
+
+### Costruisci
+Una parola esatta vale più di tre aggettivi. = One exact word is worth more than three adjectives.
+Te lo confido perché mi fido di te. = I'm confiding it to you because I trust you. (to a friend)
+Se una parola non serve, toglila. | Se la parola non serve, toglila. = If a word isn't needed, take it out. (to a friend)
+Un editore importante aveva detto di no. | Un editore importante aveva detto no. | Un importante editore aveva detto di no. | Un importante editore aveva detto no. = An important publisher had said no.
+Aveva un solo paio di scarpe. | Aveva solo un paio di scarpe. | Aveva soltanto un paio di scarpe. = He had only one pair of shoes.
+In quel libro non grida nessuno. | In quel libro nessuno grida. | Dentro quel libro non grida nessuno. | Dentro quel libro nessuno grida. = In that book nobody shouts.
+
+## 348 | Il boom | I pronomi, tutti insieme
+img: galleria
+goal: Ripasso magistrale: me lo, gliela, ce ne, senza più contare sulle dita.
+breve: ***me lo** dai · **gliela** ricompro · **ce ne** sono due*
+breve: *da**mmelo** · per dir**telo** · signora, **me lo** dia*
+breve: *Di fette **ne** ho mangiat**e** due. · **Non ne posso più!***
+vedi: ref:r003, gym:g04, gym:g05
+parla: Hai tre oggetti prestati e mai restituiti. Racconta a chi li hai dati e come te li riprenderai.
+
+### Storia
+Milano, 1959. Il primo *frigorifero* della scala B sta in cucina dalla signora Colombo, al secondo piano. Sullo sportello, biglietti. = Milan, 1959. The first fridge on staircase B is in Mrs Colombo's kitchen, on the second floor. On its door, notes.
+
+«Le ho messo dentro il *burro*. Me lo riprendo domenica. Pina, terzo piano.» = "I've put my butter in it. I'll take it back on Sunday. Pina, third floor."
+
+«Il ghiaccio non finitelo: me ne servono sei *cubetti|il cubetto* per il ginocchio di mio marito.» = "Don't use up all the ice: I need six cubes for my husband's knee."
+
+«Qualcuno mi ha assaggiato la torta. Ne manca una *fetta*. Non sono arrabbiata: voglio solo che me lo dica. Pina.» = "Someone has been tasting my cake. There's a slice missing. I'm not angry: I just want them to tell me. Pina."
+
+«Sono stato io. Gliela ricompro. Era buonissima. Franco, nove anni.» = "It was me. I'll buy you another one. It was delicious. Franco, aged nine."
+
+«Le torte non si ricomprano, si rifanno. Vieni sabato, che te lo insegno.» = "You don't buy cakes again, you make them again. Come on Saturday and I'll teach you how."
+
+1962. «Il burro me lo sono ripreso: adesso il frigorifero ce l'abbiamo anche noi! Ce l'hanno portato su in quattro. E a Natale arriva la *lavatrice*.» = 1962. "I've taken my butter back: now we've got a fridge too! It took four of them to bring it up. And at Christmas the washing machine is coming."
+
+1965. L'ultimo biglietto è della signora Colombo. «Adesso ce l'avete tutti, e dal mio non passa più nessuno. Sul *pianerottolo* ci diciamo buongiorno e basta. Se vi va un cubetto di ghiaccio, la porta è aperta. Ve lo do volentieri. Anche due.» = 1965. The last note is from Mrs Colombo. "Now you've all got one, and nobody drops by mine any more. On the landing we say good morning and that's it. If you fancy an ice cube, the door is open. I'll gladly give you one. Two, even."
+? Perché tutti lasciano biglietti dalla signora Colombo? {È l'unica ad avere un frigorifero | È la portinaia | Vende dolci}
+? Come finisce la storia della torta? {Pina insegnerà a Franco a farla | Franco ne compra un'altra | Pina non gli parla più}
+? Che cosa manca alla signora Colombo nel 1965? {La compagnia | Il ghiaccio | La lavatrice}
+
+### Lingua
+#### In che ordine
+| | lo | la | li | le | ne |
+|---|---|---|---|---|---|
+| **mi** | *me lo* | *me la* | *me li* | *me le* | *me ne* |
+| **gli, le** | *glielo* | *gliela* | *glieli* | *gliele* | *gliene* |
+| **ci** | *ce lo* | *ce la* | *ce li* | *ce le* | *ce ne* |
+
+Prima del verbo: ***Me lo** dai? Signora, **me lo** dia.* Attaccati a infinito, gerundio e imperativo: *per dir**telo**, dicendo**glielo**, da**mmelo**!*
+---
+#### Il participio si accorge di loro
+- *La torta? **L'**ho finit**a**. · I biglietti? **Li** ho lett**i**.*
+- *Di fette **ne** ho mangiat**e** due.*
+- *Le scarpe? **Me le** ha regalat**e** Pina.*
+---
+#### Pronomi che non sono più nessuno
+| | |
+|---|---|
+| ***Me ne vado.*** | esco |
+| ***Non ce l'ho con te.*** | non sono arrabbiato |
+| ***Ci tengo.*** | per me è importante |
+| ***Non ce la faccio.*** | è troppo per me |
+| ***Non ne posso più!*** | basta! |
+
+> Nel 1955 aveva il frigorifero il 3 per cento delle famiglie italiane. Vent'anni dopo, il 94.
+
+### Parole
+il frigorifero = fridge [m; in casa si dice il frigo]
+il burro = butter [m; pane, burro e marmellata]
+il cubetto = (small) cube [m; un cubetto di ghiaccio]
+la fetta = slice [f; una fetta di torta]
+la lavatrice = washing machine [f; fare una lavatrice]
+il pianerottolo = landing (of a staircase) [m; il vicino di pianerottolo]
+
+### Esercizi
+? Signora Pina, la torta ___ ricompro io! {gliela | te la | gliene} = Mrs Pina, I'll buy you another cake!
+? Di fette ne ho ___ due, lo confesso. {mangiate | mangiando | mangia} = I ate two slices, I confess.
+? Signora, ___ un cubetto di ghiaccio, per favore. {mi dia | mi dai | dammi} = Madam, could you give me an ice cube, please?
+? Basta, spegni quella radio: non ___ posso più! {ne | ci | lo} = Enough, turn off that radio: I can't take any more!
+? Il frigorifero? ___ portato su in quattro. {Ce l'hanno | Ci l'hanno | Se l'hanno} = The fridge? It took four of them to bring it up to us.
+> Due pronomi e un verbo: La verità a Pina? Sì, ___ detta ieri sera. → gliel'ho = The truth to Pina? Yes, I told her last night.
+> Una parola sola: Quei biglietti sono miei: ___ (dare, a me) subito! → dammeli = Those notes are mine: give them to me at once!
+> Non te la prendere: non ___ l'ho con te. → ce = Don't take it personally: I'm not angry with you.
+! Ho visto Pina e gli ho chiesto scusa. → gli > le = I saw Pina and I apologised to her.
+~ Vieni sabato, che la torta la rifacciamo insieme. = Come on Saturday and we'll make the cake again together.
+@ Te l'avevo detto che non ce l'avremmo fatta! → Che cosa vuol dire «farcela»? {Riuscire | Arrabbiarsi | Andarsene} = I told you we wouldn't make it!
+& me ne vado = Esco | ce l'ho con te = Sono arrabbiato | ci tengo = Per me è importante | non ne posso più = Basta! | non ce la faccio = È troppo per me
+
+### Costruisci
+Il burro me lo riprendo domenica. | Me lo riprendo domenica, il burro. | Mi riprendo il burro domenica. | Domenica mi riprendo il burro. = I'll take my butter back on Sunday.
+Non sono arrabbiata: voglio solo che me lo dica. | Non sono arrabbiato: voglio solo che me lo dica. | Non sono arrabbiata, voglio solo che me lo dica. | Non sono arrabbiato, voglio solo che me lo dica. = I'm not angry: I only want him to tell me.
+La torta gliela ricompro io. | Gliela ricompro io, la torta. | Le ricompro io la torta. = I'll buy you another cake. (formal)
+Ce l'hanno portato su in quattro. | Ce lo hanno portato su in quattro. | Ce l'hanno portato in quattro. = It took four of them to bring it up to us. (the fridge)
+Se vi va un caffè, la porta è aperta. | Se vi va un caffè la porta è aperta. | La porta è aperta, se vi va un caffè. = If you fancy a coffee, the door is open. (to several people)
+Di fette ne ho mangiate due. | Ne ho mangiate due fette. | Ho mangiato due fette. = I ate two slices.
+
+## 349 | Gli anni dei diritti | Dibattere
+img: trevi
+goal: Reggere un dibattito: capire l'altro, tenere il punto, girare la domanda.
+breve: *essere **a favore di** · **contrario a** · **astenersi***
+breve: ***Se ho capito bene, Lei sostiene che**… · **Il punto è un altro**.*
+breve: *il diritto **al** voto · il diritto **di** votare*
+vedi: gym:g10, dialogo:d14, ref:r008
+parla: Scegli un tema da litigio leggero (mare o montagna? cani o gatti?) e difendi la posizione che NON è la tua.
+
+### Storia
+Roma, maggio 1974. Dalla *parrucchiera*, sotto il *casco*, non si sente niente. Perciò si grida. = Rome, May 1974. At the hairdresser's, under the hood dryer, you can't hear a thing. So people shout.
+
+«Io domenica voto sì!» grida la signora Elsa. = "On Sunday I'm voting yes!" shouts Mrs Elsa.
+«Allora Lei è *contraria|contrario* al *divorzio*?» = "So you're against divorce?"
+«Ma no! Sono *a favore*!» = "Of course not! I'm in favour!"
+«Allora deve votare no!» = "Then you have to vote no!"
+«Come, no?» = "What do you mean, no?"
+«La legge c'è già! Il referendum chiede se la vogliamo *abrogare*. Cancellare, insomma. Chi dice sì la toglie, chi dice no la tiene!» = "There's already a law! The referendum asks if we want to repeal it. Scrap it, in other words. Those who say yes get rid of it, those who say no keep it!"
+«Mio marito mi ha detto di votare sì!» = "My husband told me to vote yes!"
+«È contrario anche lui?» = "Is he against it too?"
+«No, è distratto!» = "No, he's absent-minded!"
+
+Dall'ultimo casco si alza un'altra voce. «Io voto sì, e so quello che faccio. Ho cinquant'anni e non ho mai avuto uno stipendio. Se domani lui se ne va, a me chi mi *mantiene|mantenere*?» = From the last dryer another voice rises. "I'm voting yes, and I know what I'm doing. I'm fifty and I've never had a salary. If he leaves tomorrow, who's going to support me?"
+
+La parrucchiera spegne tutto. Di colpo c'è silenzio, e nessuna ha più voglia di gridare. = The hairdresser switches everything off. Suddenly it's quiet, and nobody feels like shouting any more.
+«Ecco» dice piano. «Questa sì che era una domanda da referendum.» = "There," she says softly. "Now that was a question for a referendum."
+
+Tra quella domenica e il lunedì quasi sei italiani su dieci dissero no, e il divorzio restò. L'anno dopo un'altra legge scrisse che, in casa, moglie e marito contano uguale. = Between that Sunday and the Monday almost six Italians in ten said no, and divorce stayed. The following year another law laid down that, at home, wife and husband count the same.
+? Perché la signora Elsa si sbaglia? {Votare sì voleva dire togliere la legge | Non sa scrivere | È contraria al divorzio}
+? Di che cosa ha paura la donna dell'ultimo casco? {Di restare senza soldi | Del silenzio | Della parrucchiera}
+? Com'è andata a finire? {La legge sul divorzio fu confermata | La legge fu cancellata | Nessuno andò a votare}
+
+### Lingua
+#### Da che parte stai
+- *Sono **a favore della** proposta. · Sono **per il** sì.*
+- *Sono **contrario al** progetto. · Sono **contro** il progetto.*
+- *Mi **astengo**.* Né sì né no.
+- ***Mi schiero con** chi non ha voce.*
+---
+#### Reggere il gioco
+| | |
+|---|---|
+| **ridire l'idea dell'altro** | ***Se ho capito bene, Lei sostiene che**…* |
+| **dare e tenere** | *Su questo siamo d'accordo. **Il punto è un altro**.* |
+| **riportare a casa** | ***Restiamo sul punto**. · Lei non ha risposto alla mia domanda.* |
+| **girare la domanda** | ***Rovescio la domanda**: se la chiudiamo, dove vanno i ragazzi?* |
+
+Chi sa ridire bene l'idea dell'altro ha già vinto metà del dibattito.
+---
+#### Le parole dei diritti
+- *avere **diritto a*** + nome: ***al** voto, **alla** salute, **allo** studio*
+- *avere **il diritto di*** + verbo: ***di** votare, **di** restare in silenzio*
+- *un diritto si **conquista**, si **riconosce**, si **garantisce**; qualcuno, a volte, lo **nega***
+
+| | |
+|---|---|
+| *1970* | lo Statuto dei lavoratori; la legge sul divorzio |
+| *1975* | maggiorenni a diciott'anni; moglie e marito alla pari |
+| *1978* | la legge sull'aborto; chiudono i manicomi |
+
+> Per cancellare una legge si vota sì, per tenerla si vota no. Ancora oggi c'è chi lo scopre nella cabina.
+
+### Parole
+la parrucchiera = hairdresser [f; il parrucchiere]
+il casco = hood dryer; helmet [m; il casco della moto]
+contrario = against, opposed [agg; contrario a; il contrario = the opposite]
+il divorzio = divorce [m; divorziare]
+a favore = in favour [espr; a favore di]
+abrogare = to repeal [v; abrogare una legge]
+mantenere = to support, to keep [v; mantenere la famiglia; mantenere una promessa]
+
+### Esercizi
+? Siamo tutti ___ favore della proposta. {a | di | per} = We're all in favour of the proposal.
+? Io sono ___ al progetto, e vi spiego perché. {contrario | contro | nemico} = I'm against the project, and I'll explain why.
+? Ogni ragazzo ha diritto ___ studio. {allo | dello | di} = Every young person has a right to education.
+? Se ho ___ bene, Lei propone di chiudere la strada. {capito | saputo | sentito dire} = If I've understood correctly, you're proposing to close the road.
+? Abrogare una legge vuol dire ___. {cancellarla | firmarla | leggerla} = To repeal a law means to scrap it.
+> Una preposizione: Ha il diritto ___ restare in silenzio. → di = You have the right to remain silent.
+> Capisco, ma il ___ è un altro: chi paga? → punto = I understand, but that's not the point: who's paying?
+> Al passato: Non mi convinceva nessuno: mi ___ (astenersi). → sono astenuto / sono astenuta = Nobody convinced me: I abstained.
+! Sono contrario di questa proposta. → di > a = I'm against this proposal.
+~ Lei ha risposto a una domanda che nessuno Le ha fatto. = You have answered a question that nobody asked you.
+@ Rovescio la domanda: se chiudiamo la biblioteca, dove vanno i ragazzi? → Che cosa fa chi parla? {Costringe l'altro a rispondere | Cambia argomento | Gli dà ragione} = Let me turn the question round: if we close the library, where do the kids go?
+& a favore = Per il sì | contrario = Per il no | astenuto = Né sì né no | indeciso = Non lo so ancora
+
+### Costruisci
+Se ho capito bene, Lei è contrario. | Se ho capito bene, Lei è contraria. | Se ho capito bene Lei è contrario. | Se ho capito bene Lei è contraria. = If I've understood correctly, you're against it. (formal)
+Su questo siamo d'accordo: il punto è un altro. | Siamo d'accordo su questo: il punto è un altro. | Su questo siamo d'accordo, il punto è un altro. = We agree on this: that's not the point.
+Tutti hanno diritto alla salute. | Ognuno ha diritto alla salute. | Tutti hanno il diritto alla salute. = Everyone has a right to health.
+Se lui se ne va, chi mi mantiene? | Chi mi mantiene, se lui se ne va? | Se lui se ne va, a me chi mi mantiene? = If he leaves, who will support me?
+Lei non ha risposto alla mia domanda. | Non ha risposto alla mia domanda. = You haven't answered my question. (formal)
+Chi dice sì la toglie, chi dice no la tiene. = Those who say yes get rid of it, those who say no keep it. (the law)
+
+## 350 | Ripasso della settimana 50
+img: mole
+
+### Romanzo | 50 | La confessione di Adele | Torino
+Adele versò il caffè e non lo bevve nessuno. = Adele poured the coffee and nobody drank it.
+
+«Nel '61 ero innamorata anch'io» cominciò. «Di lui. Nora non se ne accorse mai: rideva sempre, lei. Verso la fine di ottobre arrivò una busta da Agnone. Nora era a letto con la febbre. La presi io, dalle mani del postino.» = "In '61 I was in love too," she began. "With him. Nora never noticed: she was always laughing. Towards the end of October an envelope arrived from Agnone. Nora was in bed with a temperature. It was I who took it, from the postman's hands."
+
+Tirai fuori la lettera dalla giacca e la misi sul tavolo. «Partita», c'era scritto, in rosso. = I took the letter out of my jacket and put it on the table. "Gone", it said, in red.
+«Non l'ho mai aperta» disse. «Ci ho scritto quella parola e l'ho rimandata indietro. Non avevo una penna. Avevo il rossetto.» = "I never opened it," she said. "I wrote that word on it and sent it back. I didn't have a pen. I had my lipstick."
+
+Nora aspettò fino all'ultimo giorno dell'Esposizione, alla stazione della monorotaia, finché non spensero le luci. Lui arrivò due settimane dopo, con un vestito nero troppo stretto. Adele gli andò incontro sul portone e gli disse che Nora era già in Inghilterra. = Nora waited until the last day of the Exhibition, at the monorail station, until they turned off the lights. He arrived two weeks later, in a black suit that was too tight. Adele went to meet him at the front door and told him that Nora was already in England.
+«E dov'era?» chiese mio padre. = "And where was she?" asked my father.
+«Di sopra. Stendeva i panni.» = "Upstairs. Hanging out the washing."
+
+«Perché non gliel'ha detto nel '99, quando è tornato?» chiese Andrea. = "Why didn't you tell him in '99, when he came back?" asked Andrea.
+«Perché dopo quarant'anni una bugia non è più una bugia: è una casa. Ci abiti dentro. Se la tocchi, ti cade addosso.» Si passò un dito sulle labbra. «Il rossetto lo metto da allora, tutte le mattine. Per non dimenticarmelo.» = "Because after forty years a lie isn't a lie any more: it's a house. You live in it. If you touch it, it falls on top of you." She ran a finger over her lips. "I've worn the lipstick ever since, every morning. So as not to forget."
+
+Avrei voluto odiarla. Ma toccava a mio padre: era la storia di sua madre. = I would have liked to hate her. But it was my father's turn: it was his mother's story.
+«Signora» disse lui alla fine «se lei avesse consegnato quella lettera, stasera non sarei qui ad arrabbiarmi. Non sarei nemmeno nato.» Le tolse la tazza dalle mani, perché tremavano. «Però adesso ci dica dov'è.» = "Madam," he said at last, "if you had delivered that letter, I wouldn't be here this evening getting angry. I wouldn't even have been born." He took the cup from her hands, because they were shaking. "But now tell us where he is."
+
+Adele guardò l'orologio. Mancavano dieci minuti a mezzanotte. = Adele looked at the clock. It was ten minutes to midnight.
+«Dove l'ha aspettato lei» disse. = "Where she waited for him," she said.
+? Che cosa fece Adele con la lettera? {La rimandò indietro senza aprirla | La lesse a Nora | La bruciò}
+? Dov'era Nora quando Tommaso arrivò a Torino? {Al piano di sopra | In Inghilterra | Alla monorotaia}
+? Perché Adele porta sempre il rossetto? {Per ricordarsi della sua colpa | Per piacere a Tommaso | Perché glielo regalò Nora}
+? Che cosa capisce David? {Che senza quella bugia lui non esisterebbe | Che Adele sta mentendo | Che Tommaso è suo padre}
+
+### Costruisci
+La lettera non l'ho mai aperta. | Non l'ho mai aperta, la lettera. | Non ho mai aperto la lettera. | Quella lettera non l'ho mai aperta. = I never opened the letter.
+Se lei avesse consegnato quella lettera, non sarei nato. | Se avesse consegnato quella lettera, non sarei nato. | Non sarei nato, se lei avesse consegnato quella lettera. = If you had delivered that letter, I wouldn't have been born. (a man, formal)
+Lo metto da allora, tutte le mattine. | Lo metto da allora, ogni mattina. = I've worn it ever since, every morning. (the lipstick)
+Aspettò finché non spensero le luci. | Ha aspettato finché non hanno spento le luci. | Aspettò finché spensero le luci. = She waited until they turned off the lights.
+Avrei voluto odiarla, ma non ci riuscivo. | Avrei voluto odiarla, ma non ci sono riuscito. | Avrei voluto odiarla, ma non ci sono riuscita. | Avrei voluto odiarla ma non ci riuscivo. = I would have liked to hate her, but I couldn't.
+Adesso ci dica dov'è. | Ora ci dica dov'è. = Now tell us where he is. (formal)
+
+### Tocca a te | Un minuto e mezzo per un valore
+it: Ti hanno chiesto di parlare per un minuto e mezzo alla festa di fine anno di una scuola. Scegli un valore (il dubbio, la puntualità, il coraggio di chiedere scusa…) e scrivi il discorso. Da 150 a 210 parole.
+en: You've been asked to speak for a minute and a half at a school's end-of-year party. Choose a value (doubt, punctuality, the courage to apologise…) and write the speech. From 150 to 210 words.
+- Cominci con una scena, non con «Oggi sono qui per».
+- C'è un gruppo di tre, e c'è un contrasto: non… ma, non vi chiedo… vi chiedo.
+- C'è almeno un verbo al congiuntivo o al condizionale, con i tempi d'accordo.
+- L'ultima parola è la più forte.
+modello: A nove anni ho rotto un vetro della scuola con un pallone. Eravamo in sette, e in sette siamo stati zitti. Per tre giorni il bidello ci ha guardati uno per uno, senza dire niente. Il quarto giorno la mia compagna Irene, che quella mattina non era nemmeno venuta, è andata da lui e gli ha detto: «Scusa per il vetro». Lui pensava che fosse stata lei. Lei gliel'ha lasciato credere. Da allora so che cosa vuol dire chiedere scusa. Non vuol dire perdere: vuol dire guardare in faccia qualcuno. Ci vuole un momento, ci vuole una voce, ci vuole un po' di coraggio. E sapete che cosa succede, dopo? Quasi sempre niente. L'altro dice «figurati», e la giornata ricomincia. A scuola ci insegnano a rispondere, a difenderci, a vincere. Vi dirò di più: ci riusciamo benissimo. Allora, stasera, non vi auguro di avere sempre ragione. Vi auguro di avere torto, qualche volta, davanti alle persone giuste, e di trovare in tempo una parola di cinque lettere. Quella di Irene: scusa.

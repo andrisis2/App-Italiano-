@@ -1,0 +1,589 @@
+# Settimana 25 | Roma antica | Registers: the same thing, three ways | Lazio
+
+## 169 | La lupa e i gemelli | Alto, medio, basso: i registri
+img: foro
+goal: Dire la stessa cosa in tre modi: a un giudice, a un collega, a un amico.
+breve: **Alto**: *recarsi, comprendere, decedere, egli*. **Medio**: *andare, capire, morire, lui*.
+breve: **Basso**: *'sto, mica, far fuori, incavolarsi*. Vive nella voce, muore sulla carta.
+breve: La regola d'oro: **non mescolare**. *Egregio direttore, mi sono rotto di aspettare* ✗
+vedi: gym:g13, ref:r013, luogo:foro
+parla: Racconta la stessa giornata due volte: prima a un giudice, poi a un amico al bar.
+
+### Storia
+Versione solenne. = The solemn version.
+Il Tevere depose la cesta sulla riva, e una *lupa*, anziché *divorare* i due *gemelli*, *porse|porgere* loro il latte. = The Tiber laid the basket upon its bank, and a she-wolf, rather than devour the two twins, offered them her milk.
+Divenuti uomini, essi interrogarono il cielo: a Remo apparvero sei *avvoltoi|l'avvoltoio*, a Romolo dodici. = Having become men, they consulted the heavens: to Remus appeared six vultures, to Romulus twelve.
+Questi tracciò con l'aratro il *solco* della città; quegli lo oltrepassò in armi, e *perì|perire* per mano fraterna. = The latter traced the furrow of the city with a plough; the former crossed it bearing arms, and perished by a brother's hand.
+
+Versione normale. = The normal version.
+Due fratelli volevano fondare una città, ma non erano d'accordo né sul posto né sul nome. = Two brothers wanted to found a city, but they didn't agree on either the place or the name.
+Romolo disegnò il confine con un aratro; Remo, per prenderlo in giro, lo saltò. = Romulus drew the boundary with a plough; Remus, to make fun of him, jumped over it.
+Romolo lo uccise. Era il 21 aprile. = Romulus killed him. It was 21 April.
+
+Versione da bar. = The version you hear in a bar.
+«Allora, 'sti due litigano, no? Uno fa una riga per terra e dice: *guai a* chi passa. = "So, these two are arguing, right? One of them draws a line on the ground and says: woe betide anyone who crosses it.
+E l'altro, per fare lo spiritoso, zac, salta. = And the other one, trying to be funny, hop, over he goes.
+Be', l'ha *fatto fuori|fare fuori*. Il fratello, capito? Mica per i soldi: per una riga!» = Well, he did him in. His own brother, see? And not for money, mind you: for a line!"
+
+Versione della lupa. = The she-wolf's version.
+Io ne avevo salvati due. = I had saved two.
+? Che cosa cambia da una versione all'altra? {Il modo di parlare | La data | Il nome dei fratelli}
+? Perché Remo muore? {Ha saltato il confine | Ha rubato il latte | Ha visto più avvoltoi}
+? Che cosa vuole dire la lupa? {Che il suo lavoro è stato inutile a metà | Che i gemelli erano tre | Che è contenta}
+
+### Lingua
+#### Tre vestiti per la stessa idea
+Il **registro** è il vestito delle parole: si sceglie guardando chi hai davanti.
+
+| Alto | Medio | Basso |
+|---|---|---|
+| *recarsi* | *andare* | *fare un salto* |
+| *comprendere* | *capire* | *arrivarci* |
+| *adirarsi* | *arrabbiarsi* | *incavolarsi* |
+| *decedere, perire* | *morire* | *tirare le cuoia* |
+| *denaro* | *soldi* | *grana* |
+| *egli, essi* | *lui, loro* | *quello, quelli lì* |
+---
+#### Non solo parole
+- **Alto**: congiuntivi, passivi, *qualora, affinché, anziché*; *questi* (il secondo nominato) e *quegli* (il primo).
+- **Medio**: frasi brevi e chiare. È l'italiano dei giornali buoni e delle persone gentili.
+- **Basso**: *'sto libro, ci ho fame, mica, che ne so, zac*. Frasi spezzate, gesti, *no?*, *capito?*
+---
+#### La regola d'oro
+Si può salire e si può scendere, ma non nella stessa frase.
+
+- ✗ *Egregio direttore, mi sono rotto di aspettare.*
+- ✓ *Gentile direttore, attendo una risposta da tre settimane.*
+- ✓ (all'amico) *Oh, mi sono stufato: muoviti!*
+
+> Il registro alto non è «italiano migliore»: chi dice *mi reco al supermercato* non è elegante, è ridicolo. L'eleganza è scegliere quello giusto.
+
+### Parole
+la lupa = she-wolf [f; il lupo; in bocca al lupo!]
+divorare = to devour [v; divorare un libro]
+il gemello = twin [m; f. la gemella; i gemelli, also cufflinks]
+porgere = to offer, to hold out [v; porse, porto; porgere la mano]
+l'avvoltoio = vulture [m]
+il solco = furrow, groove [m; il solco di un disco]
+perire = to perish [v; registro alto]
+guai a = woe betide [espr; guai a te!]
+fare fuori = to do in, to bump off; to polish off [espr; registro basso]
+
+### Esercizi
+? In una lettera: La ___ di inviarmi i documenti. {prego | chiedo | voglio} = Please send me the documents.
+? A un'amica: Mi sono ___ di aspettare, vengo lì io. {stufata | adirata | recata} = I'm fed up with waiting, I'm coming over. // *Adirata* esiste, ma appartiene all'altro armadio.
+? In un necrologio: Si è ___ serenamente il professor Riva. {spento | fatto fuori | rotto} = Professor Riva passed away peacefully.
+? «Denaro», al bar, può diventare: {grana | importo | capitale} = "Money", in a bar, can become:
+? Nella frase «Dante e Virgilio partirono: questi conosceva la strada», chi la conosceva? {Virgilio | Dante | Tutti e due} = In the sentence "Dante and Virgil set off: the latter knew the way", who knew it?
+> Dall'alto al medio: Mi reco al lavoro in treno. → ___ al lavoro in treno. → Vado = I go to work by train.
+> Dal medio all'alto: Lui non capì la domanda. → Egli non ___ la domanda. → comprese = He did not understand the question.
+> Dal basso al medio: Mio zio ha fatto fuori la torta. → Mio zio ha ___ tutta la torta. → mangiato / finito = My uncle has eaten the whole cake.
+! In un'email formale: Gentile dottoressa, Le scrivo perché mi sono incavolato con il corriere. → mi sono incavolato > ho avuto un problema = Dear Doctor, I'm writing because I've had a problem with the courier.
+~ Guai a chi tocca la mia bicicletta. = Woe betide anyone who touches my bike.
+@ Ma che, davvero? Mica male! → Dove la senti, una frase così? {Fra amici | In tribunale | In un contratto} = What, really? Not bad at all!
+& recarsi = andare | adirarsi = arrabbiarsi | comprendere = capire | decedere = morire
+
+### Costruisci
+La informo che la riunione è stata annullata. | La informiamo che la riunione è stata annullata. = This is to inform you that the meeting has been cancelled. (formal)
+Guarda che la riunione è saltata. | Oh, la riunione è saltata. = Hey, the meeting's off. (to a friend)
+Guai a te se lo dici a qualcuno! = Don't you dare tell anyone!
+La lupa non li divorò: li salvò. | La lupa non li ha divorati: li ha salvati. = The she-wolf didn't devour them: she saved them.
+I gemelli non si misero d'accordo sul nome. | I gemelli non si sono messi d'accordo sul nome. = The twins didn't agree on the name.
+Mi porse la mano e se ne andò. | Mi ha porto la mano e se n'è andato. | Mi porse la mano e andò via. = He held out his hand to me and left.
+
+## 170 | Il senato e il popolo | Mi dica, si accomodi: l'imperativo formale
+img: foro
+goal: Dare ordini con il Lei senza sembrare un sergente: mi dica, si accomodi, non si preoccupi.
+breve: Parti da **io** al presente: *dico → **dica*** · *vengo → **venga*** · *faccio → **faccia***.
+breve: I pronomi vanno **prima**: *mi dica, si accomodi, me lo dia, non si preoccupi*.
+breve: Irregolari: ***sia, abbia, stia, dia, sappia***. Con **pure** è un invito: *entri **pure***.
+vedi: gym:g13, dialogo:d11, cultura:c04
+parla: Sei un medico: ricevi un paziente ipocondriaco. Fallo accomodare, interrogalo, tranquillizzalo. Sempre con il Lei!
+
+### Storia
+«Avanti, *si accomodi|accomodarsi*. Nome?» = "Come in, have a seat. Name?"
+«Roma.» = "Rome."
+«Età?» = "Age?"
+«Duecentocinquantanove anni.» = "Two hundred and fifty-nine."
+«Professione?» = "Occupation?"
+«Repubblica. Da quindici anni.» = "Republic. For the past fifteen years."
+«*Si spogli|spogliarsi* pure, e mi dica tutto.» = "Do take your things off, and tell me everything."
+
+«Dottor Menenio, sono le mani: *hanno incrociato le braccia|incrociare le braccia*. Dicono che lavorano solo loro, e che lo stomaco sta seduto a mangiare.» = "It's my hands, Doctor Menenius: they've gone on strike. They say that only they do any work, and that the stomach just sits there eating."
+«E adesso dove sono?» = "And where are they now?"
+«Su una collina, fuori città. Non vogliono scendere.» = "On a hill, outside the city. They won't come down."
+«Apra la bocca. Respiri. Faccia vedere le gambe… Vede come tremano? Se lo stomaco non riceve niente, non può dare niente, e *si indeboliscono|indebolirsi* tutti, mani comprese. Glielo dica con calma, ma glielo dica.» = "Open your mouth. Breathe. Show me your legs... See how they're trembling? If the stomach gets nothing, it can give nothing, and everybody grows weak, hands included. Tell them so calmly, but do tell them."
+«È grave?» = "Is it serious?"
+«Non si preoccupi. Le scrivo una *ricetta*: due *tribuni* della plebe, subito. E stia attenta ai debiti: il male viene di lì.» = "Don't worry. I'll write you a prescription: two tribunes of the people, at once. And watch out for debts: that's where the trouble comes from."
+«Quanto Le devo, dottore?» = "How much do I owe you, doctor?"
+«Lasci stare.» = "Don't mention it."
+
+Quando Menenio Agrippa morì, in casa sua non c'era una moneta. = When Menenius Agrippa died, there wasn't a coin in his house.
+Le mani fecero una *colletta*, e il funerale lo pagarono loro. = The hands took up a collection, and it was they who paid for the funeral.
+? Chi è la paziente? {La repubblica romana | Una donna di nome Roma | La moglie di Menenio}
+? Chi sono «le mani»? {I plebei, che non lavorano più | I medici | I senatori}
+? Che cosa consiglia il dottore? {Di dare al popolo due tribuni | Di mandare i soldati | Di mangiare meno}
+
+### Lingua
+#### Come si forma
+Si parte dalla forma *io* del presente e si cambia la fine: verbi in **-are → -i**, tutti gli altri **→ -a**.
+
+| io | Lei | tu (per confronto) |
+|---|---|---|
+| *guardo* | ***guardi*** | *guarda* |
+| *prendo* | ***prenda*** | *prendi* |
+| *dico* | ***dica*** | *di'* |
+| *vengo · vado* | ***venga · vada*** | *vieni · va'* |
+| *faccio · esco* | ***faccia · esca*** | *fa' · esci* |
+| *(irregolari)* | ***sia · abbia · stia · dia · sappia*** | *sii · abbi · sta' · da' · sappi* |
+---
+#### I pronomi cambiano posto
+
+| tu: dopo, attaccati | Lei: prima, staccati |
+|---|---|
+| *dim**mi*** | ***mi** dica* |
+| *accomoda**ti*** | ***si** accomodi* |
+| *dam**melo*** | ***me lo** dia* |
+| *non preoccupar**ti*** | *non **si** preoccupi* |
+---
+#### Le frasi che sentirai dieci volte al giorno
+- ***Scusi…*** · ***Senta…*** · ***Guardi…*** aprono il discorso. · ***Mi dica!*** lo dice il barista.
+- Con ***pure*** l'ordine diventa un invito: *Faccia **pure**, entri **pure**, dica **pure**.*
+- ***Abbia pazienza*** · ***Stia tranquillo*** · ***Si figuri*** · ***Lasci stare*** · ***Mi creda***
+
+> Con più persone oggi si usa **voi**: *accomodatevi, dite pure*. *Si accomodino, desiderano?* sopravvive nei ristoranti con la tovaglia molto bianca.
+
+### Parole
+accomodarsi = to take a seat, to make oneself comfortable [v; si accomodi!]
+spogliarsi = to undress [v]
+incrociare le braccia = to go on strike; to fold one's arms [espr]
+indebolirsi = to grow weak [v; debole]
+la ricetta = prescription; recipe [f; medicines need one, so does carbonara]
+il tribuno = tribune [m; i tribuni della plebe]
+la colletta = whip-round, collection [f; fare una colletta]
+
+### Esercizi
+? Signora, ___ pure: arrivo subito. {si accomodi | accomodati | si accomoda} = Do take a seat, madam: I'll be right with you.
+? ___, sa dov'è la stazione? {Scusi | Scusa | Scusate Lei} = Excuse me, do you know where the station is?
+? Dottore, non ___ preoccupi. {si | ti | La} = Don't worry, doctor.
+? Se ha dei dubbi, ___ chieda. {me lo | melo | chiedi} = If you have any doubts, ask me.
+? Avvocato, ___ pazienza: ho quasi finito. {abbia | abbi | ha} = Please be patient, sir: I've almost finished.
+> Dal tu al Lei: Dimmi tutto. → ___ tutto. → Mi dica = Tell me everything.
+> Dal tu al Lei: Vieni qui e siediti. → ___ qui e si sieda. → Venga = Come here and sit down.
+> Dal tu al Lei: Dammelo! → ___! → Me lo dia = Give it to me!
+! Signor Rossi, non preoccuparsi. → non preoccuparsi > non si preoccupi = Don't worry, Mr Rossi.
+~ Stia attento a dove mette i piedi. = Watch where you put your feet.
+@ Prenda una compressa dopo i pasti e torni fra una settimana. → Chi parla? {Un medico | Un cameriere | Un tribuno} = Take one tablet after meals and come back in a week.
+& dimmi = mi dica | va' = vada | sta' tranquillo = stia tranquillo | non scusarti = non si scusi
+
+### Costruisci
+Si accomodi pure, dottoressa. | Si accomodi, dottoressa. = Do have a seat, doctor. (to a woman, formal)
+Mi dica dove Le fa male. | Mi dica dove Le fa male, signora. = Tell me where it hurts. (formal)
+Non si preoccupi, non è grave. = Don't worry, it isn't serious. (formal)
+Senta, avrei bisogno di un'informazione. | Senta, mi servirebbe un'informazione. = Excuse me, I need some information. (formal)
+Gli operai hanno incrociato le braccia per tre giorni. = The workers went on strike for three days.
+Abbiamo fatto una colletta per il suo regalo. | Abbiamo fatto una colletta per il suo regalo di compleanno. = We had a whip-round for his present.
+
+## 171 | La regina delle strade | Le sarei grato se: richieste formali
+img: colosseo
+goal: Chiedere qualcosa di scomodo con tanta cortesia che dire di no diventa difficile.
+breve: ***Le sarei grato/a se*** + congiuntivo **imperfetto**: *se volesse, se potesse, se mi inviasse*.
+breve: ***Qualora*** + congiuntivo = nel caso che: *Qualora non **fosse** possibile…*
+breve: Dal più diretto al più morbido: *Mi mandi · Può mandarmi · Potrebbe · La pregherei di · Le sarei grata se*.
+vedi: gym:g02, ref:r002, ref:r013
+parla: Devi chiedere al tuo vicino di non suonare la tromba alle sei di mattina. Fallo in tre modi, sempre più gentili.
+
+### Storia
+Roma, 312 avanti Cristo (mi dicono di scrivere così). = Rome, 312 before Christ (they tell me to write it like that).
+
+Gentile proprietario, = Dear landowner,
+come avrà notato, stiamo costruendo una strada da Roma a Capua. = as you will have noticed, we are building a road from Rome to Capua.
+La strada è dritta. La Sua casa, purtroppo, si trova nel mezzo. = The road is straight. Your house, unfortunately, is in the middle.
+*Le sarei grato se|essere grato a* volesse spostarla entro la fine del mese. = I would be grateful if you would move it by the end of the month.
+*Qualora* ciò non fosse possibile, *provvederemo|provvedere* noi. = Should this not be possible, we shall see to it ourselves.
+
+Mi permetto di segnalarLe che passeranno molti soldati, soprattutto di notte. = May I point out that a great many soldiers will be passing by, especially at night.
+La pregherei di non offrire loro del vino: camminano storto, e la strada, come dicevo, è dritta. = I would ask you not to offer them wine: they walk crookedly, and the road, as I was saying, is straight.
+Comprendo il Suo *disappunto*. = I understand your annoyance.
+Le ricordo tuttavia ciò che ripeto sempre: ciascuno è *artefice* della propria fortuna. = Let me remind you, however, of what I always say: each of us is the maker of his own fortune.
+
+RingraziandoLa *fin d'ora*, Le porgo cordiali saluti. = Thanking you in advance, I remain yours sincerely,
+Appio Claudio, censore = Appius Claudius, censor
+
+P.S. Se la firma è finita fuori dal foglio, mi scusi: ci vedo sempre meno. = P.S. If the signature has ended up off the page, forgive me: my sight is getting worse and worse.
+P.P.S. Stia tranquillo, il disagio è *provvisorio*: duemilatrecento anni al massimo. = P.P.S. Don't worry, the inconvenience is temporary: two thousand three hundred years at most.
+? Che cosa chiede Appio Claudio? {Di spostare la casa | Di pagare la strada | Di ospitare i soldati}
+? Perché i soldati non devono bere? {La strada è dritta e loro andrebbero storto | Il vino costa troppo | È vietato dalla legge}
+? Perché il secondo post scriptum fa sorridere? {La via Appia esiste ancora oggi | La strada non fu mai finita | La casa fu salvata}
+
+### Lingua
+#### La scala della cortesia
+Più la frase è lunga, più la richiesta è morbida.
+
+| | |
+|---|---|
+| diretto | *Mi mandi il documento.* |
+| normale | *Può mandarmi il documento?* |
+| gentile | ***Potrebbe** mandarmi il documento?* |
+| formale | ***La pregherei di** mandarmi il documento.* |
+| molto formale | ***Le sarei grata se volesse** mandarmi il documento.* |
+---
+#### Dopo «Le sarei grato se»: congiuntivo imperfetto
+È un periodo ipotetico travestito: *se Lei lo **facesse**, io Le **sarei** grato*.
+
+- *Le sarei grato se mi **rispondesse** entro venerdì.*
+- *Le saremmo grati se **potesse** anticipare l'incontro.*
+- Chi scrive è donna? *Le sarei grat**a**.* · Siete in due? *Le sar**emmo** grat**i**.*
+---
+#### Altri attrezzi del mestiere
+
+- ***Qualora*** + congiuntivo: *Qualora **avesse** bisogno di chiarimenti…* (= se per caso)
+- ***Mi permetto di*** + infinito: *Mi permetto di ricordarLe che…* (= Glielo ricordo, e non per la prima volta)
+- ***Avrebbe la cortesia di…? · Sarebbe possibile…? · Gradirei sapere se…***
+- ***RingraziandoLa fin d'ora*** · ***La ringrazio in anticipo*** (= so già che dirà di sì)
+
+> Nelle lettere formali *Lei, La, Le, Suo* si scrivono spesso con la maiuscola, anche dentro la parola: *ringraziando**L**a, segnalar**L**e*. Non è obbligatorio, ma chi riceve se ne accorge.
+
+### Parole
+essere grato a = to be grateful to [espr; Le sono molto grata]
+qualora = should, in the event that [cong; + congiuntivo; registro alto]
+provvedere = to see to it, to take steps [v; provvederò al più presto]
+il disappunto = annoyance, displeasure [m; non «disappointment»: quella è la delusione]
+l'artefice = maker, author [mf; l'artefice del successo]
+fin d'ora = from now, in advance [avv]
+provvisorio = temporary [agg; in Italia, niente è più duraturo]
+
+### Esercizi
+? Le sarei grata se mi ___ entro lunedì. {rispondesse | risponde | risponderebbe} = I would be grateful if you would reply by Monday.
+? Qualora ___ bisogno di aiuto, mi chiami. {avesse | ha | avrebbe} = Should you need help, call me.
+? La ___ di non fumare nel corridoio. {pregherei | chiederei | vorrei} = I would ask you not to smoke in the corridor.
+? Mi ___ di ricordarLe la scadenza di domani. {permetto | permesso | prometto} = May I remind you of tomorrow's deadline.
+? Le ___ grati se potesse anticipare la riunione. {saremmo | saremo stati | siamo stati} = We would be grateful if you could bring the meeting forward.
+> Più gentile: Può inviarmi il programma? → ___ inviarmi il programma? → Potrebbe = Could you send me the programme?
+> Con «volere»: Le sarei grato se ___ indicarmi una data. → volesse = I'd be grateful if you would suggest a date.
+> Una parola sola: Nel caso che non sia possibile… → ___ non fosse possibile… → Qualora = Should this not be possible…
+! Le sarei grato se mi manderebbe una copia. → manderebbe > mandasse = I'd be grateful if you'd send me a copy.
+~ La ringrazio fin d'ora per la Sua disponibilità. = Thank you in advance for your help.
+@ Avrebbe la cortesia di spostare la macchina? → Che cosa vuole? {Che la macchina non stia più lì | Che gli presti la macchina | Che compri una macchina} = Would you be so kind as to move the car?
+& Può = normale | Potrebbe = gentile | La pregherei di = formale | Muoviti = da non dire al direttore
+
+### Costruisci
+Le sarei grata se volesse rispondermi entro venerdì. | Le sarei grato se volesse rispondermi entro venerdì. | Le sarei grata se mi rispondesse entro venerdì. | Le sarei grato se mi rispondesse entro venerdì. = I would be grateful if you would reply to me by Friday. (formal)
+Qualora non fosse possibile, provvederò io. = Should it not be possible, I'll see to it myself.
+La pregherei di abbassare la voce. = I would ask you to lower your voice. (formal)
+Comprendo il Suo disappunto, ma la strada è dritta. = I understand your annoyance, but the road is straight. (formal)
+Sarebbe possibile spostare l'appuntamento? = Would it be possible to move the appointment?
+È una soluzione provvisoria, come tutte quelle che durano. = It's a temporary solution, like all the ones that last.
+
+## 172 | Una giornata a Roma nel I secolo | L'email formale
+img: ostia
+goal: Scrivere un'email a uno sconosciuto importante, dalla prima riga alla firma.
+breve: Oggetto → ***Gentile*** + titolo + cognome, → ***Le scrivo per…*** → richiesta → chiusura → saluti.
+breve: ***Resto in attesa di un Suo riscontro*** · ***In allegato trova…*** · ***Cordiali saluti***.
+breve: *Dottor**e** → dotto**r** Neri*; *professor**e** → professo**r** Riva*: davanti al cognome cade la **-e**.
+vedi: gym:g13, ref:r013, luogo:ostia
+parla: Vivi a Roma nel primo secolo, al sesto piano. Racconta la tua giornata, dalla fontana alle terme.
+
+### Storia
+Oggetto: stanza al sesto piano = Subject: room on the sixth floor
+Gentile signor Fausto, = Dear Mr Fausto,
+Le scrivo in risposta al Suo *annuncio*. Potrebbe dirmi se la stanza è ancora *disponibile* e se la zona è tranquilla? = I am writing in reply to your advertisement. Could you tell me whether the room is still available and whether the area is quiet?
+In attesa di un Suo *riscontro*, La saluto cordialmente. = I look forward to hearing from you. Kind regards,
+Quinto, da Rimini = Quintus, from Rimini
+
+Oggetto: RE: stanza al sesto piano = Subject: RE: room on the sixth floor
+Gentile Quinto, = Dear Quintus,
+la stanza è disponibile. L'acqua c'è: alla fontana, *a due passi da* casa, più centoventi gradini. = the room is available. There is water: at the fountain, a stone's throw from the building, plus a hundred and twenty steps.
+La cucina non c'è, ma al pianterreno vendono zuppa calda a tutte le ore, e le terme costano quasi niente. = There is no kitchen, but on the ground floor they sell hot soup at all hours, and the baths cost next to nothing.
+Quanto alla tranquillità, di giorno i carri non possono *circolare*. Di notte sì. Tutti. = As for peace and quiet, by day carts are not allowed on the streets. At night they are. All of them.
+In caso d'incendio non si preoccupi: il fuoco parte dal basso, e Lei, lassù, sarà l'ultimo a saperlo. = In case of fire, don't worry: fires start at the bottom, and you, up there, will be the last to know.
+Un solo consiglio: la sera cammini lontano dalle finestre, perché piovono *vasi*. = Just one piece of advice: in the evening walk well away from the windows, because it rains pots.
+Un poeta del quartiere raccomanda di fare *testamento* prima di uscire a cena. = A local poet recommends making your will before you go out to dinner.
+L'inquilino *precedente* era molto soddisfatto. È uscito a cena martedì, e la stanza è libera. = The previous tenant was very satisfied. He went out to dinner on Tuesday, and the room is free.
+Cordiali saluti, Fausto = Kind regards, Fausto
+? Che cosa manca nella stanza? {Acqua e cucina | Il tetto | La finestra}
+? Quando fanno rumore i carri? {Di notte | Di giorno | Solo il martedì}
+? Perché la stanza è libera? {All'inquilino è caduto qualcosa in testa, probabilmente | L'inquilino ha comprato casa | L'inquilino non pagava}
+
+### Lingua
+#### Lo scheletro di un'email formale
+
+| | |
+|---|---|
+| **Oggetto** | *Richiesta informazioni: corso di luglio* |
+| **Apertura** | *Gentile dottoressa Neri,* · *Spettabile Ditta,* · *Buongiorno,* |
+| **Perché scrivo** | *Le scrivo per… · in risposta a… · in seguito a…* |
+| **Richiesta** | *Potrebbe…? · Le sarei grata se…* |
+| **Chiusura** | *Resto in attesa di un Suo riscontro.* |
+| **Saluti** | *Cordiali saluti* · più freddo: *Distinti saluti* |
+---
+#### Titoli e cognomi
+- In Italia è ***dottore / dottoressa*** chiunque abbia una laurea. Nel dubbio, promuovi.
+- ***Professoressa, avvocato, ingegnere, architetto***: qui il titolo si usa davvero.
+- Davanti al cognome cade la *-e*: *dotto**r** Neri, professo**r** Riva, signo**r** Sala, ingegne**r** Bo*.
+- *Egregio* sa di polvere, *Caro* è per chi conosci, *Ciao* è per gli amici. ***Gentile*** va sempre bene.
+---
+#### Tre frasi inglesi da non tradurre
+
+| ✗ | ✓ |
+|---|---|
+| *Spero che questa email La trovi bene* | *Spero che stia bene* (o niente) |
+| *Guardo avanti a sentire da Lei* | *Resto in attesa di una Sua risposta* |
+| *Per favore trovi attaccato* | *In allegato trova…* · *Allego…* |
+
+> Dopo la virgola dell'apertura si va a capo e si continua con la minuscola: *Gentile signora Riva, / mi chiamo Paul Turner e…*
+
+### Parole
+l'annuncio = advertisement; announcement [m; gli annunci di lavoro]
+disponibile = available; helpful [agg; una persona molto disponibile]
+il riscontro = reply (formal); confirmation [m; in attesa di un Suo riscontro]
+a due passi da = a stone's throw from [espr; a due passi dal centro]
+circolare = to circulate, to be on the roads [v; circolare!, move along!]
+il vaso = pot, vase [m; il vaso da notte, chamber pot]
+il testamento = will [m; fare testamento]
+precedente = previous [agg; also noun: un precedente, a precedent]
+
+### Esercizi
+? ___ dottoressa Neri, Le scrivo per un'informazione. {Gentile | Ciao | Cordiale} = Dear Dr Neri, I am writing for some information.
+? Resto in ___ di un Suo riscontro. {attesa | aspetto | aspettativa} = I look forward to hearing from you.
+? In ___ trova il mio curriculum. {allegato | attaccato | incluso me} = Please find my CV attached.
+? Buongiorno, cerco il ___ Riva. {professor | professore | profe} = Good morning, I'm looking for Professor Riva.
+? L'albergo è a due ___ dalla stazione. {passi | gradini | piedi} = The hotel is a stone's throw from the station.
+> Completa l'apertura: ___ scrivo in risposta al Suo annuncio. → Le = I am writing in reply to your advertisement.
+> Completa la chiusura: ___ saluti, Anna Riva → Cordiali / Distinti = Kind regards, Anna Riva
+> Con «allegare»: ___ due fotografie della stanza. → Allego / Alleghiamo = I attach two photographs of the room.
+! Gentile dottore Neri, la ringrazio per la risposta. → dottore > dottor = Dear Dr Neri, thank you for your reply.
+~ Le scrivo in seguito alla nostra telefonata. = I am writing following our phone call.
+@ La stanza è tranquilla, luminosa e a due passi dalla metropolitana. → Che cos'è? {Un annuncio | Un testamento | Una ricetta} = The room is quiet, bright and a stone's throw from the underground.
+& Oggetto = di che si parla | Apertura = Gentile signora Riva | Chiusura = Resto in attesa | Saluti = Cordiali saluti
+
+### Costruisci
+Le scrivo in risposta al Suo annuncio. = I am writing in reply to your advertisement. (formal)
+La stanza è ancora disponibile? = Is the room still available?
+In allegato trova due fotografie. | Allego due fotografie. | Le allego due fotografie. = Please find two photographs attached. (formal)
+Resto in attesa di un Suo riscontro. | Resto in attesa di una Sua risposta. | In attesa di un Suo riscontro. = I look forward to hearing from you. (formal)
+Abito a due passi dalla fontana, ma al sesto piano. = I live a stone's throw from the fountain, but on the sixth floor.
+L'inquilino precedente non ha lasciato un indirizzo. | L'inquilino precedente non ha lasciato nessun indirizzo. = The previous tenant didn't leave an address.
+
+## 173 | Le Idi di marzo | Il reclamo: fermi e cortesi
+img: foro
+goal: Protestare in modo che ti rispondano: fatti, richiesta, scadenza. E nessun punto esclamativo.
+breve: ***Con la presente desidero segnalare che…*** → fatti → ***Chiedo pertanto…*** → ***entro…***
+breve: Non *avete rotto* ma *è arrivato rotto*: parla del **problema**, non delle persone.
+breve: L'ultima riga: ***In caso contrario, mi vedrò costretto a…***
+vedi: gym:g13, dialogo:d04, luogo:foro
+parla: L'albergo ti ha dato una camera senza finestre. Protesta alla reception: fermo, cortese e molto preciso.
+
+### Storia
+Spettabile Senato, = Dear Senators,
+sono l'*addetto* alle pulizie della sala che usate mentre la vostra è chiusa per lavori. = I am the person in charge of cleaning the hall you are using while your own is closed for repairs.
+Con la presente desidero *segnalare* le condizioni in cui l'ho trovata il 15 marzo, verso mezzogiorno. = I am writing to draw your attention to the condition in which I found it on 15 March, around midday.
+
+Una sedia dorata, rovesciata. = A gilded chair, overturned.
+Tre sandali *spaiati*. = Three odd sandals.
+Ai piedi della statua di Pompeo, macchie che con l'acqua fredda non *vengono via|venire via*. = At the foot of the statue of Pompey, stains that won't come out with cold water.
+Ho raccolto anche un biglietto mai aperto: c'erano i nomi, il luogo, l'ora. Bastava leggerlo. = I also picked up a note that had never been opened: it gave the names, the place, the time. All he had to do was read it.
+Faccio presente che un *indovino* l'aveva avvertito. = I would point out that a soothsayer had warned him.
+«Le Idi di marzo sono arrivate» gli ha detto il signor Cesare, ridendo. = "The Ides of March have come," said Mr Caesar to him, laughing.
+«Arrivate sì» ha risposto l'altro. «Passate no.» = "Come, yes," replied the other. "Not gone."
+
+Comprendo che eravate di fretta. = I understand that you were in a hurry.
+Tuttavia siete usciti in sessanta, gridando «libertà», e nessuno ha chiuso la porta. = However, sixty of you went out, shouting "freedom", and nobody closed the door.
+Chiedo pertanto il *rimborso* dello straccio e due giorni di riposo. = I therefore request a refund for the cleaning cloth and two days off.
+*In caso contrario*, mi vedrò costretto a *rivolgermi|rivolgersi a* a chi comanda. = Failing that, I shall be obliged to turn to whoever is in charge.
+Appena mi farete sapere chi è. = As soon as you let me know who that is.
+? Chi scrive? {L'uomo delle pulizie | Un senatore | Un amico di Cesare}
+? Che cosa c'era nel biglietto? {Il piano della congiura | Una lettera d'amore | Il conto delle pulizie}
+? Perché l'ultima frase è ironica? {Dopo la morte di Cesare nessuno sa chi comanda | L'uomo non sa scrivere | Comanda ancora Cesare}
+
+### Lingua
+#### Un reclamo in cinque mosse
+1. **I fatti**: *Il 12 maggio ho acquistato… · Purtroppo ho constatato che…*
+2. **Il problema**: *Contrariamente a quanto indicato, il pacco è arrivato aperto.*
+3. **La richiesta**: *Chiedo **pertanto** il rimborso / la sostituzione…*
+4. **La scadenza**: *…**entro** dieci giorni dal ricevimento della presente.*
+5. **La porta socchiusa**: ***In caso contrario**, mi vedrò costretta a… · Confido in una rapida soluzione.*
+---
+#### Dall'urlo alla lettera
+
+| Arrabbiato | Efficace |
+|---|---|
+| *È una vergogna!* | *La situazione è inaccettabile.* |
+| *Avete rotto tutto!* | *Il prodotto è arrivato danneggiato.* |
+| *Ridatemi i soldi!* | *Chiedo il rimborso dell'intero importo.* |
+| *Siete dei ladri!* | *L'importo non corrisponde al preventivo.* |
+| *Vi denuncio!* | *Mi riservo di agire nelle sedi opportune.* |
+---
+#### Togli le persone, metti i fatti
+Il passivo e l'impersonale sono la cortesia dei reclami: non *non mi avete risposto*, ma ***non ho ricevuto risposta***. Non accusi nessuno, e nessuno può offendersi.
+
+- *Faccio presente che…* = lo sapevate già, ma lo scrivo.
+- *Con la presente* = con questa lettera. Suona come una porta che si chiude piano.
+
+> Più sei arrabbiato, più devi essere gentile. Un reclamo italiano ben scritto è una lama avvolta nella seta.
+
+### Parole
+l'addetto = person in charge, attendant [m; addetto a; f. l'addetta; l'addetto stampa]
+segnalare = to report, to point out [v; la segnalazione]
+spaiato = odd, unmatched [agg; un calzino spaiato]
+venire via = to come off, to come out (stains) [espr]
+l'indovino = soothsayer, fortune-teller [m; indovinare]
+il rimborso = refund [m; rimborsare]
+in caso contrario = otherwise, failing that [espr]
+rivolgersi a = to turn to, to apply to [v; a chi devo rivolgermi?]
+
+### Esercizi
+? Con la ___ desidero segnalare un problema. {presente | presenza | passata} = I am writing to report a problem.
+? Chiedo ___ il rimborso del biglietto. {pertanto | siccome | nonostante} = I therefore request a refund of the ticket.
+? A chi devo ___ per un reclamo? {rivolgermi | girarmi | tornarmi} = Who should I speak to about a complaint?
+? Attendo una risposta ___ dieci giorni. {entro | fra di | dentro a} = I expect a reply within ten days.
+? La macchia di vino non viene ___. {via | fuori da | giù} = The wine stain won't come out.
+> Senza accusare: Non mi avete risposto. → Non ho ___ risposta. → ricevuto / avuto = I have received no reply.
+> Senza accusare: Avete perso la mia valigia. → La mia valigia è ___ persa. → stata / andata = My suitcase has been lost.
+> Completa: ___ contrario, mi rivolgerò a un avvocato. → In caso = Otherwise I shall consult a lawyer.
+! Mi vedrò costretto di cambiare albergo. → di > a = I shall be obliged to change hotels.
+~ Il pacco è arrivato con tre giorni di ritardo. = The parcel arrived three days late.
+@ Confido in una rapida soluzione. → Come finisce, questa lettera? {Con cortesia | Con un insulto | Con un invito a cena} = I trust in a prompt solution.
+& È una vergogna! = La situazione è inaccettabile | Ridatemi i soldi! = Chiedo il rimborso | Avete rotto tutto! = È arrivato danneggiato | Rispondete! = Attendo una risposta
+
+### Costruisci
+Con la presente desidero segnalare un problema. = I am writing to report a problem. (formal)
+Chiedo pertanto il rimborso del biglietto. = I therefore request a refund of the ticket.
+In caso contrario, mi vedrò costretto a cambiare albergo. | In caso contrario, mi vedrò costretta a cambiare albergo. = Otherwise, I shall be obliged to change hotels.
+A chi devo rivolgermi? | A chi mi devo rivolgere? = Who should I speak to?
+Queste macchie non vengono via con l'acqua fredda. | Queste macchie non vengono via con l'acqua. = These stains won't come out with cold water.
+Nessuno aveva letto il biglietto. | Il biglietto non l'aveva letto nessuno. = Nobody had read the note.
+
+## 174 | Il latino che usi senza saperlo | Gratis, ad hoc, in extremis: i latinismi
+img: pantheon
+goal: Usare il latino come lo usano gli italiani: senza accorgersene, e senza fare i professori.
+breve: ***gratis, ex, alibi, idem, bonus, forum, virus, lapsus***: al plurale non cambiano.
+breve: ***in extremis*** = all'ultimo momento · ***ad hoc*** = fatto apposta · ***una tantum*** = una volta sola.
+breve: Attenzione: ***un qui pro quo*** è un malinteso; lo scambio di favori è ***do ut des***.
+vedi: gym:g13, luogo:pantheon
+parla: Il latino a scuola: utile o tempo perso? Difendi la tua opinione, e conta quanti latinismi ti scappano.
+
+### Storia
+Mio nipote Leo ha sedici anni e quattro in latino. = My grandson Leo is sixteen and has four out of ten in Latin.
+«È una lingua morta, nonna. Non serve a niente.» = "It's a dead language, Grandma. It's no use for anything."
+«Scommettiamo? Un euro per ogni parola latina che dici oggi.» = "Shall we bet? One euro for every Latin word you say today."
+«*Affare fatto*. Soldi *gratis*.» = "Done. Money for nothing."
+«E uno» ho detto. = "That's one," I said.
+
+Alle otto ha perso il bus. Due. = At eight he missed the bus. Two.
+A pranzo mi ha raccontato la mattina: per i compiti aveva inventato un *alibi*, la versione l'aveva copiata *in extremis*, e la gara di matematica l'aveva vinta *ex aequo* con Giada. Cinque. = At lunch he told me about his morning: he'd invented an alibi for his homework, copied the translation at the very last minute, and come joint first with Giada in the maths competition. Five.
+Poi mi ha spiegato il referendum: «Se non c'è il *quorum*, nonna, non vale». Sette. = Then he explained the referendum to me: "If there isn't a quorum, Grandma, it doesn't count." Seven.
+Alle sei mi ha dato un *ultimatum*: «O smetti di contare, o cambio famiglia». Otto. = At six he gave me an ultimatum: "Either you stop counting, or I'm changing families." Eight.
+
+A cena ha tirato fuori il portafoglio, poi si è fermato. = At dinner he got out his wallet, then stopped.
+«Facciamo così. Tu domani mi interroghi, e io ti aggiusto il telefono. *Do ut des*.» = "Let's do this. Tomorrow you test me, and I'll fix your phone. Do ut des."
+L'accento era pessimo, il caso era giusto. = The accent was dreadful, the case was right.
+Nove. = Nine.
+Ma quella, a mia nonna, sarebbe piaciuta: gliel'ho regalata. = But my own grandmother would have liked that one: I let him have it for free.
+? Su che cosa scommettono? {Sulle parole latine che Leo dirà | Sul voto di latino | Sul referendum}
+? Quanti euro deve pagare Leo prima di cena? {Otto | Nove | Quattro}
+? Perché la nonna gli regala l'ultima? {È la prima che dice apposta, e bene | È sbagliata | Non è latino}
+
+### Lingua
+#### I latinismi di tutti i giorni
+
+| | |
+|---|---|
+| ***gratis*** | *L'ingresso è gratis.* (non *gratuitamente*, fra amici) |
+| ***in extremis*** | all'ultimo momento: *Ho consegnato in extremis.* |
+| ***ad hoc*** | fatto apposta: *una commissione ad hoc* |
+| ***una tantum*** | una volta sola: *un pagamento una tantum* |
+| ***ex aequo*** | a pari merito: *primi ex aequo* |
+| ***in primis*** | prima di tutto |
+| ***pro capite*** | a testa |
+| ***lapsus*** | quando la lingua tradisce il pensiero |
+---
+#### Tre trappole per chi parla inglese
+- ***Un qui pro quo*** in italiano è un **malinteso**. Per *a quid pro quo* si dice ***do ut des***.
+- ***In extremis*** non è «in punto di morte»: è *per un pelo*.
+- ***Il curriculum*** è il CV, non il programma di studi.
+---
+#### Come si leggono, come si contano
+- Si leggono **all'italiana**: *ex aequo* = «ecs èquo», *virus* = «vìrus», *una tantum* con l'accento sulla prima sillaba di *tantum*.
+- Il plurale non cambia: *i forum, i virus, i referendum, gli ultimatum*. (*I curricula* esiste, ma *i curriculum* va benissimo.)
+- ***Ex*** si mette davanti a tutto: *la mia ex casa, un ex ministro, il mio ex*. E basta la parola: *Ieri ho visto il mio ex.*
+
+> In italiano una parola latina non fa «cultura»: la usano il giornalaio e l'idraulico. Sono quelle inglesi, semmai, che qualcuno mette per farsi bello.
+
+### Parole
+affare fatto = it's a deal, done [espr; l'affare]
+gratis = free, for nothing [avv; dal latino «gratiis»]
+l'alibi = alibi, excuse [m; in latino: «altrove»]
+in extremis = at the very last minute [espr]
+ex aequo = joint, tied (first) [espr]
+il quorum = quorum, minimum turnout [m; raggiungere il quorum]
+l'ultimatum = ultimatum [m; pl. gli ultimatum]
+do ut des = tit for tat, a favour for a favour [espr; «do perché tu dia»]
+
+### Esercizi
+? Ho preso il treno in ___: le porte si stavano chiudendo. {extremis | aequo | hoc} = I caught the train at the very last minute: the doors were closing.
+? Hanno creato una commissione ___ per il problema. {ad hoc | ex aequo | in extremis} = They set up an ad hoc committee for the problem.
+? C'è stato un ___: io parlavo di mia sorella, lui della mia macchina. {qui pro quo | do ut des | una tantum} = There was a misunderstanding: I was talking about my sister, he about my car.
+? È un pagamento una ___: poi non si paga più. {tantum | volta sola di | hoc} = It's a one-off payment: after that you don't pay any more.
+? Il referendum non è valido: non si è raggiunto il ___. {quorum | forum | bonus} = The referendum isn't valid: the quorum wasn't reached.
+> Una parola latina: La persona con cui stavo prima è il mio ___. → ex = The person I used to be with is my ex.
+> Una parola latina: Quella sera ero altrove, e posso provarlo: ho un ___. → alibi = That evening I was elsewhere, and I can prove it: I have an alibi.
+> Al plurale: il virus → i ___ → virus = the viruses
+! I due atleti sono arrivati primi ex equo. → equo > aequo = The two athletes came joint first.
+~ Ci hanno dato un ultimatum: dentro o fuori. = They gave us an ultimatum: in or out.
+@ Volevo dire «amore» e ho detto «avvocato»: un lapsus. → Che cosa è successo? {Ha sbagliato parola | Ha cambiato lavoro | Ha perso la causa} = I meant to say "darling" and said "lawyer": a slip of the tongue.
+& gratis = senza pagare | idem = la stessa cosa | pro capite = a testa | in primis = prima di tutto
+
+### Costruisci
+Ho finito il lavoro in extremis. = I finished the job at the very last minute.
+Affare fatto: io cucino e tu lavi i piatti. | Affare fatto: io cucino, tu lavi i piatti. = It's a deal: I'll cook and you'll do the washing-up.
+Niente è gratis, nemmeno un consiglio. | Niente è gratis, neanche un consiglio. = Nothing is free, not even advice.
+Sono arrivate prime ex aequo. | Sono arrivati primi ex aequo. | Sono arrivate prime ex aequo, tutte e due. = They came joint first.
+È stato solo un qui pro quo. | Si è trattato solo di un qui pro quo. = It was just a misunderstanding.
+Ha sempre un alibi, ma mai una scusa. = He always has an alibi, but never an apology.
+
+## 175 | Ripasso della settimana 25
+img: trevi
+
+### Romanzo | 25 | Gentile Direttore | Roma
+Al bar davanti alla RAI Andrea lesse la mia email ad alta voce. = In the café opposite the RAI Andrea read my email aloud.
+«"Ciao, cerco un uomo che lavorava da voi nel 1961. Grazie, Emma." E non ti hanno risposto? Strano.» = "'Hi, I'm looking for a man who used to work for you in 1961. Thanks, Emma.' And they didn't reply? How odd."
+La riscrivemmo su un tovagliolo: «Gentile Direttore, mi permetto di disturbarLa per una ricerca. Le sarei grata se volesse indicarmi a chi rivolgermi». = We rewrote it on a napkin: "Dear Director, may I trouble you about some research. I should be grateful if you would let me know whom to approach."
+«Sembra scritta da un notaio» dissi. = "It sounds as if a notary wrote it," I said.
+«In Italia la cortesia è una chiave» rispose lui «e gli uffici hanno molte porte.» = "In Italy courtesy is a key," he replied, "and offices have a lot of doors."
+La risposta arrivò in due giorni. = The reply came within two days.
+
+Le porte furono quattro. = There were four doors.
+Alla prima mi dissero: «Si accomodi». Mi accomodai per un'ora. = At the first they said: "Do take a seat." I took a seat for an hour.
+Alla seconda occorreva un modulo; alla terza, la fotocopia del modulo. = At the second a form was required; at the third, a photocopy of the form.
+Alla quarta un'impiegata mi guardò con tenerezza. = At the fourth a clerk looked at me tenderly.
+«Abbia pazienza, signorina. Il dottor Proietti riceve il martedì, dalle dieci alle undici meno un quarto.» = "Do be patient, miss. Dr Proietti sees people on Tuesdays, from ten to a quarter to eleven."
+«Ma oggi è mercoledì.» = "But today is Wednesday."
+«Appunto.» = "Precisely."
+
+Il martedì dopo, in fondo a un corridoio senza finestre, trovai un uomo piccolo, con le bretelle, seduto fra le scatole come un gatto fra i cuscini. = The following Tuesday, at the end of a windowless corridor, I found a small man, in braces, sitting among his boxes like a cat among cushions.
+«Mi dica.» = "What can I do for you?"
+«Cerco un tecnico del suono. Sabelli, Tommaso. Lavorava qui nel 1961.» = "I'm looking for a sound engineer. Sabelli, Tommaso. He worked here in 1961."
+Si tolse gli occhiali, li pulì con calma, se li rimise. = He took off his glasses, cleaned them unhurriedly, and put them back on.
+«Sabelli» ripeté. «In trentasei anni non me l'ha mai chiesto nessuno. E questa settimana siete già in due.» = "Sabelli," he repeated. "In thirty-six years nobody has ever asked me for him. And this week you're already the second."
+? Perché la prima email non riceve risposta? {Il registro era sbagliato | L'indirizzo era sbagliato | Il direttore era malato}
+? Quando riceve il dottor Proietti? {Solo il martedì mattina | Tutti i giorni | Il mercoledì}
+? Che cosa fa Emma alla prima porta? {Aspetta un'ora | Compila un modulo | Se ne va}
+? Che cosa capiamo dall'ultima frase? {Qualcun altro cerca Sabelli | Proietti conosceva Tommaso | Emma ha sbagliato ufficio}
+
+### Costruisci
+Gentile Direttore, mi permetto di disturbarLa per una ricerca. = Dear Director, may I trouble you about some research. (formal)
+Le sarei grata se volesse indicarmi a chi rivolgermi. | Le sarei grato se volesse indicarmi a chi rivolgermi. = I would be grateful if you would tell me whom to approach. (formal)
+Si accomodi pure, il dottore arriva subito. | Si accomodi, il dottore arriva subito. = Do take a seat, the doctor will be right with you. (formal)
+Abbia pazienza: l'ufficio apre solo il martedì. | Abbia pazienza, l'ufficio apre solo il martedì. = Please be patient: the office only opens on Tuesdays. (formal)
+Ho trovato la scheda in extremis. = I found the file at the very last minute.
+Qualora la scheda non fosse disponibile, tornerò domani. = Should the file not be available, I'll come back tomorrow.
+
+### Tocca a te | Un'email formale di richiesta
+it: Scrivi un'email formale per ottenere qualcosa che ti serve davvero: un documento, un'informazione, un appuntamento, un permesso. Chi legge non ti conosce e ha poco tempo.
+en: Write a formal email to obtain something you really need: a document, some information, an appointment, a permit. The reader doesn't know you and has little time.
+- Un oggetto chiaro e un'apertura con il titolo giusto
+- «Le sarei grato/a se» con il congiuntivo imperfetto
+- «Qualora» o «in caso contrario»
+- Chiusura, saluti, firma: neanche un punto esclamativo
+modello: Oggetto: consultazione dell'archivio fotografico. Gentile dottoressa Mancini, mi chiamo Claire Benson e insegno storia a Leeds. Le scrivo perché sto preparando una mostra sulle strade romane, e so che il Suo archivio conserva alcune fotografie della via Appia degli anni Cinquanta. Le sarei grata se volesse indicarmi come consultarle. Potrei venire di persona nella seconda metà di ottobre; qualora non fosse possibile, mi basterebbe un elenco delle immagini disponibili. In allegato trova una breve descrizione del progetto. Mi rendo conto che la richiesta arriva con poco anticipo, e me ne scuso. Resto a disposizione per qualsiasi chiarimento e La ringrazio fin d'ora per il tempo che vorrà dedicarmi. Cordiali saluti, Claire Benson

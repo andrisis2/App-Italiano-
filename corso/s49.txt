@@ -1,0 +1,564 @@
+# Settimana 49 | Due Italie, una guerra, un regime | Openings, evidence and comment, sentences without verbs, rhetoric, propaganda, refuting | L'Italia dal 1861 al 1943
+
+## 337 | Cuore | Aprire un testo: l'introduzione
+img: bicerin
+goal: Scrivere un'introduzione che faccia venire voglia di leggere la riga dopo.
+breve: ***Partiamo da un fatto**: nessuno legge le istruzioni.*
+breve: ***A prima vista** è un libro per bambini. **Eppure**…*
+breve: L'imbuto: aggancio, argomento, tesi. ***Vorrei dimostrare che**…*
+vedi: ref:r008, lettura:l01
+ok: Franti
+parla: Scegli un film che conoscono tutti e comincia a parlarne in tre modi diversi: una scena, una domanda, una contraddizione.
+
+### Storia
+Cinque *fogli|il foglio* trovati nel *cestino* di una quinta C. Tema: «Cuore» di De Amicis, ieri e oggi. = Five sheets of paper found in the waste-paper basket of class 5C. Essay title: De Amicis's "Heart", yesterday and today.
+
+Primo foglio. «Fin dall'antichità l'uomo ha sempre scritto libri.» = First sheet. "Since ancient times man has always written books."
+
+Secondo. «Il dizionario definisce il cuore come un *muscolo*.» A margine, a matita: «E quindi?» = Second. "The dictionary defines the heart as a muscle." In the margin, in pencil: "So what?"
+
+Terzo. «In questo tema parlerò di un libro che uscì nel 1886 e che ho letto quasi tutto.» = Third. "In this essay I shall talk about a book that came out in 1886 and that I have read nearly all of."
+
+Quarto. «Ma si può ancora piangere con un libro in cui si muore un capitolo sì e uno no?» A margine: «Si può. Adesso però rispondi.» = Fourth. "But can you still cry over a book in which someone dies every other chapter?" In the margin: "You can. But now answer the question."
+
+Quinto. Nessuna parola: un cuore con gli occhiali. = Fifth. No words: a heart wearing glasses.
+
+Sul banco, alla fine, è rimasto un foglio solo. Comincia così. = On the desk, in the end, only one sheet was left. It begins like this.
+
+«In classe piangono tutti: il maestro, le madri, gli *eroi|l'eroe* di dodici anni. Uno solo ride. Si chiama Franti. Chi racconta la storia lo *detesta|detestare*, la scuola lo caccia, e tutti sono contenti. Eppure, dopo trecento pagine di buoni, è l'unico che vorrei conoscere. In queste righe proverò a spiegare perché un libro di santi ha bisogno di un *cattivo*.» = "In class everybody cries: the teacher, the mothers, the twelve-year-old heroes. Only one laughs. His name is Franti. The boy telling the story detests him, the school throws him out, and everyone is happy. And yet, after three hundred pages of good people, he's the only one I'd like to meet. In these lines I shall try to explain why a book full of saints needs a villain."
+
+Voto: otto. Nota della professoressa: «Finalmente uno che comincia.» = Mark: eight out of ten. Teacher's note: "At last, someone who actually begins."
+? Che cosa non va nel primo foglio? {Va bene per qualunque argomento | È pieno di errori | È troppo personale}
+? Che cosa vuole la professoressa, sul quarto foglio? {Una risposta alla domanda | Una domanda più bella | Un disegno}
+? Qual è l'idea dell'ultimo foglio? {Il cattivo è il personaggio di cui il libro ha bisogno | Il libro è noioso | I buoni sono troppo pochi}
+
+### Lingua
+#### Tre porte chiuse
+| | |
+|---|---|
+| **l'antichità** | *Fin dall'antichità l'uomo ha sempre…* Va bene per il pane, la guerra e i gatti: quindi non va bene per niente. |
+| **il dizionario** | *Il dizionario definisce il cuore…* Chi legge ne ha uno anche lui. |
+| **l'annuncio** | *In questo testo parlerò di…* Non annunciarlo: parlane. |
+---
+#### Quattro porte aperte
+| | |
+|---|---|
+| **una scena** | *In classe piangono tutti. Uno solo ride.* |
+| **una domanda vera** | ***Viene da chiedersi** perché ricordiamo solo il cattivo.* |
+| **un fatto** | ***Partiamo da un fatto**: nessuno legge le istruzioni.* |
+| **una contraddizione** | ***A prima vista** è un libro per bambini. **Eppure** fa piangere i grandi.* |
+---
+#### L'imbuto
+Un'introduzione è larga in alto e stretta in fondo.
+1. **L'aggancio**: *In classe piangono tutti. Uno solo ride.*
+2. **L'argomento**: *Si chiama Franti, ed è il cattivo di «Cuore».*
+3. **La tesi**: ***Vorrei dimostrare che** senza di lui il libro non starebbe in piedi.*
+
+Per la tesi: ***In queste righe proverò a spiegare**… · **La mia idea è semplice**:…*
+
+> L'introduzione si legge per prima e si scrive per ultima. Quanto a Franti, un avvocato l'ha trovato davvero: nel 1962 Umberto Eco scrisse il suo elogio.
+
+### Parole
+il foglio = sheet (of paper) [m; plurale: i fogli]
+il cestino = waste-paper basket [m; il cestino del computer]
+il muscolo = muscle [m; muscoloso]
+l'eroe = hero [m; l'eroina]
+detestare = to detest, to loathe [v; detesto aspettare]
+il cattivo = villain, baddie [m; il cattivo del film]
+
+### Esercizi
+? «Fin dall'antichità l'uomo ha sempre mangiato, viaggiato e litigato.» Che cosa promette questo inizio? {Niente: va bene per tutto | Una storia d'amore | Una tesi precisa} = "Since ancient times man has always eaten, travelled and quarrelled." What does this opening promise?
+? Partiamo ___ un fatto: nessuno legge le istruzioni. {da | di | con} = Let's start from a fact: nobody reads the instructions.
+? A prima vista è un gioco da bambini. ___ nessun adulto riesce a finirlo. {Eppure | Quindi | Siccome} = At first sight it's a children's game. And yet no adult can finish it.
+? Viene da ___ perché tutti ricordino il cattivo. {chiedersi | rispondersi | perdersi} = It makes you wonder why everyone remembers the villain.
+? Quale di queste frasi è una tesi? {Senza il cattivo il libro non starebbe in piedi. | Il libro uscì nel 1886. | Il libro si legge in una settimana.} = Which of these sentences is a thesis?
+> Una preposizione: In queste righe proverò ___ spiegare perché. → a = In these lines I'll try to explain why.
+> In classe piangono tutti: ne ride uno ___. → solo / soltanto = In class everyone cries: only one laughs.
+> Al presente: Il narratore lo ___ (detestare), la scuola lo caccia. → detesta = The narrator detests him, the school throws him out.
+! In questo tema parlerò dal mio libro preferito. → dal > del = In this essay I'll talk about my favourite book.
+~ L'introduzione si legge per prima e si scrive per ultima. = The introduction is read first and written last.
+@ Partiamo da un fatto: quel libro l'abbiamo comprato tutti, e nessuno l'ha finito. → Che cosa sta facendo chi parla? {Apre il discorso | Lo chiude | Si scusa} = Let's start from a fact: we've all bought that book, and nobody has finished it.
+& una scena = Alle tre di notte suona il telefono. | una domanda = Perché ridiamo quando qualcuno cade? | un fatto = Il libro uscì nell'ottobre del 1886. | una contraddizione = Ha paura dell'acqua, e fa il bagnino.
+
+### Costruisci
+Partiamo da un fatto: nessuno legge le istruzioni. | Partiamo da un fatto: le istruzioni non le legge nessuno. = Let's start from a fact: nobody reads the instructions.
+A prima vista sembra un libro per bambini. | A prima vista pare un libro per bambini. = At first sight it looks like a children's book.
+Viene da chiedersi se ne valesse la pena. | Viene da chiedersi se ne sia valsa la pena. | Viene da chiedersi se ne valeva la pena. = It makes you wonder whether it was worth it.
+In queste pagine vorrei dimostrare il contrario. | Vorrei dimostrare il contrario, in queste pagine. = In these pages I'd like to show the opposite.
+Ogni libro ha bisogno di un cattivo. | Tutti i libri hanno bisogno di un cattivo. = Every book needs a villain.
+Uno solo rideva, e lo cacciarono da scuola. | Uno solo rideva, e lo hanno cacciato da scuola. | Uno solo rideva e l'hanno cacciato da scuola. = Only one was laughing, and they threw him out of school.
+
+## 338 | Due Italie | Tesi, prova, commento
+img: vesuvio
+goal: Far parlare un dato: una prova da sola non basta, bisogna dire che cosa dimostra.
+breve: ***Basti pensare che** Garibaldi era sbarcato con mille uomini.*
+breve: ***Lo dimostra il fatto che**… · **Non a caso**…*
+breve: *…, **segno che** eravamo partiti prima noi. · …, **il che spiega** molte cose.*
+vedi: ref:r012, dialogo:d12
+parla: Prendi un numero qualunque della tua giornata (quanti caffè, quante scale, quanti messaggi) e fagli dire qualcosa di te.
+
+### Storia
+Mio nonno è napoletano, io sono nata a Torino. La domenica giochiamo a *carte|la carta*, ma su ogni carta c'è un fatto. La regola è una sola: una carta senza commento non vale. Vince chi spiega meglio il *divario* tra Nord e Sud. = My grandfather is from Naples, I was born in Turin. On Sundays we play cards, but on each card there's a fact. There's only one rule: a card without a comment doesn't count. Whoever best explains the gap between North and South wins.
+
+Taglio il *mazzo* e comincio io. «1861: in Piemonte sanno leggere quattro persone su dieci, in Calabria una. Segno che le due Italie partivano da punti diversi.» = I cut the pack and go first. "1861: in Piedmont four people in ten can read, in Calabria one. A sign that the two Italies were starting from different points."
+
+«1839» fa lui. «La prima *ferrovia* d'Italia, da Napoli a Portici. Segno che eravamo partiti prima noi.» = "1839," he goes. "The first railway in Italy, from Naples to Portici. A sign that we'd started first."
+
+«Vent'anni dopo, metà dei binari d'Italia è in Piemonte. In tutto il Sud, centoventisette chilometri. Il che vuol dire che poi vi siete fermati.» = "Twenty years later, half of Italy's tracks are in Piedmont. In the whole of the South, a hundred and twenty-seven kilometres. Which means that then you stopped."
+
+«1863» dice piano. «Più di centomila *soldati|il soldato* mandati al Sud contro i briganti. Basti pensare che Garibaldi era sbarcato con mille.» = "1863," he says softly. "More than a hundred thousand soldiers sent south against the brigands. Just think that Garibaldi had landed with a thousand."
+
+Punto suo. Mi resta l'*asso*: le fabbriche. Torino, Milano, Genova. Lo metto giù. = His point. I still have the ace: the factories. Turin, Milan, Genoa. I put it down.
+
+Lui guarda la carta, poi tira fuori dalla tasca una fotografia: la stazione di Porta Nuova, un ragazzo con un cappotto troppo leggero. = He looks at the card, then takes a photograph out of his pocket: Porta Nuova station, a boy in a coat that's too thin.
+«Questa non è nel mazzo.» = "That one's not in the pack."
+«Ma il commento ce l'ha» dice mio nonno. «Le vostre fabbriche sono diventate grandi. Ci lavoravo io.» = "But it does have a comment," says my grandfather. "Your factories grew big. I was working in them."
+? Quando vale una carta? {Quando la spieghi | Quando è alta | Quando è vecchia}
+? Che cosa dimostra, per il nonno, il 1839? {Che il Sud era partito prima | Che i treni erano lenti | Che Portici è lontana}
+? Chi è il ragazzo della fotografia? {Il nonno da giovane | Garibaldi | Il padre di chi racconta}
+
+### Lingua
+#### Tre gradini
+| | |
+|---|---|
+| **tesi** | *Il paese sta invecchiando.* La mia idea: si può discutere. |
+| **prova** | *Su dieci negozi nuovi, sei vendono occhiali.* Un fatto: si può controllare. |
+| **commento** | ***Segno che** i clienti hanno cambiato età.* Il ponte tra i due. |
+
+Il commento è il gradino che manca quasi sempre. I dati non parlano da soli: bisogna fargli da interprete.
+---
+#### Arriva la prova
+- ***Basti pensare che** Garibaldi era sbarcato con mille uomini. · **Basti pensare a** quanti sono partiti.*
+- ***Lo dimostra il fatto che** nessuno ha protestato.*
+- ***Non a caso** le prime fabbriche nacquero vicino ai fiumi.*
+- ***Prendiamo il caso di** Matera.*
+---
+#### Arriva il commento
+- *Vince sempre lui, **segno che** bara.*
+- *Le scuole erano poche, **il che spiega** tante firme con la croce.*
+- ***Da qui si capisce perché** partirono in tanti.*
+
+> Di «questione meridionale» si parla dal 1873. Quanto fosse grande il divario nel 1861, gli storici lo discutono ancora. Che poi sia cresciuto, molto meno.
+
+### Parole
+la carta = (playing) card; paper [f; giocare a carte]
+il divario = gap, divide [m; il divario tra Nord e Sud]
+il mazzo = pack (of cards); bunch [m; un mazzo di chiavi]
+la ferrovia = railway [f; ferroviario]
+il soldato = soldier [m; la soldatessa]
+l'asso = ace [m; avere un asso nella manica]
+
+### Esercizi
+? «1839: la prima ferrovia, da Napoli a Portici.» Che cos'è, in un ragionamento? {Una prova | Una tesi | Un commento} = "1839: the first railway, from Naples to Portici." What is this, in an argument?
+? Quale di queste frasi è un commento? {Segno che eravamo partiti prima noi. | La linea era lunga sette chilometri. | Era il mese di ottobre.} = Which of these sentences is a comment?
+? Basti ___ che qui, quarant'anni fa, c'erano tre cinema. {pensare | pensato | pensando} = Just think that forty years ago there were three cinemas here.
+? Che non gli piaccia lo dimostra ___ che non l'ha nemmeno finito. {il fatto | il modo | il motivo} = That he doesn't like it is shown by the fact that he hasn't even finished it.
+? Le scuole erano pochissime, ___ spiega tante firme con la croce. {il che | il quale | che cosa} = There were very few schools, which explains so many signatures with a cross.
+> Vince sempre lui, ___ che bara. → segno = He always wins: a sign that he cheats.
+> Nel 1839 la prima ___ d'Italia andava da Napoli a Portici. → ferrovia = In 1839 the first railway in Italy ran from Naples to Portici.
+> Ha ancora un ___ nella manica: non è finita. → asso = He still has an ace up his sleeve: it isn't over.
+! Basti pensare di quanti sono partiti. → di > a = Just think of how many left.
+~ Non a caso le prime fabbriche nacquero vicino ai fiumi. = It's no accident that the first factories sprang up near rivers.
+@ Nel 2010 gli alunni erano cento, oggi sono sessanta. Segno che le famiglie se ne vanno. → Che cosa c'è nella seconda frase? {Il commento | La prova | La fonte} = In 2010 there were a hundred pupils, today there are sixty. A sign that families are leaving.
+& tesi = Il paese sta invecchiando | prova = Su dieci negozi nuovi, sei vendono occhiali | commento = Segno che i clienti hanno cambiato età | fonte = Dati del Comune, 2024
+
+### Costruisci
+Una carta senza commento non vale. | Una carta senza commento non conta. = A card without a comment doesn't count.
+Basti pensare che Garibaldi era sbarcato con mille uomini. = Just think that Garibaldi had landed with a thousand men.
+Lo dimostra il fatto che nessuno ha protestato. | Lo dimostra il fatto che nessuno abbia protestato. = It's shown by the fact that nobody protested.
+Non a caso siamo arrivati tutti in ritardo. | Non a caso siamo arrivate tutte in ritardo. = It's no accident that we were all late.
+Vince sempre lui, segno che bara. | Vince sempre: segno che bara. | Vince sempre lui: segno che bara. = He always wins: a sign that he cheats.
+Le vostre fabbriche sono diventate grandi perché ci lavoravo io. | Le vostre fabbriche sono diventate grandi perché ci lavoravo anch'io. = Your factories grew big because I was working in them. (to several people)
+
+## 339 | La Grande Guerra | Lo stile nominale
+img: miramare
+goal: Raccontare senza verbi: poche parole, e chi legge vede tutto.
+breve: *Pioggia, fango, una fila di carri.*
+breve: *è scoppiata la guerra → **lo scoppio della** guerra · è crollato il fronte → **il crollo del** fronte*
+breve: *partire → la partenza · perdere → la perdita · scegliere → la scelta*
+vedi: ref:r010
+ok: Carso
+parla: Racconta la tua ultima vacanza come le scritte sotto le foto di un album: niente verbi.
+
+### Storia
+Un *album* di famiglia. Scritte sotto le foto, a penna. = A family album. Captions under the photos, in pen.
+
+Udine, maggio 1915. Pietro in divisa. *Baffi|i baffi* nuovi, sorriso troppo largo. = Udine, May 1915. Pietro in uniform. New moustache, smile too wide.
+
+Il Carso, un anno dopo. Una buca tra i sassi. Pietro, il secondo da sinistra. Niente baffi, niente sorriso. = The Karst, a year later. A hole among the stones. Pietro, second from left. No moustache, no smile.
+
+24 ottobre 1917, Caporetto. Nessuna foto. = 24 October 1917, Caporetto. No photo.
+
+Un *ponte*, qualche giorno dopo. Pioggia, fango, carri, soldati senza fucile, mucche. In mezzo a tutti, un *materasso* con due gambe: la zia Ida. Mezzo Friuli in fuga. = A bridge, a few days later. Rain, mud, carts, soldiers without rifles, cows. In the middle of it all, a mattress with two legs: Aunt Ida. Half of Friuli in flight.
+
+La bambina in primo piano: io. In braccio, una *gallina*. Salva lei, persa la casa. Di Pietro, nessuna notizia. = The little girl in the foreground: me. In my arms, a hen. The hen safe, the house lost. Of Pietro, no news.
+
+Aquileia, 28 ottobre 1921. Undici bare uguali, undici soldati senza nome. Una madre in nero, davanti a una. La scelta. = Aquileia, 28 October 1921. Eleven identical coffins, eleven soldiers without a name. A mother in black, in front of one of them. The choice.
+
+*Stazione|la stazione* di Treviso, il giorno dopo. Il treno del Milite Ignoto, lentissimo, verso Roma. Tutta la gente in ginocchio. Nostra madre in prima *fila*. = Treviso station, the day after. The train of the Unknown Soldier, very slow, bound for Rome. All the people on their knees. Our mother in the front row.
+
+Sotto quest'ultima foto, un'altra scrittura. La sua. A matita, una parola sola: «Forse». = Under this last photo, a different handwriting. Hers. In pencil, a single word: "Perhaps".
+
+(La famiglia è inventata. Il ponte, le undici bare e il treno no.) = (The family is invented. The bridge, the eleven coffins and the train aren't.)
+? Perché nella seconda foto Pietro non sorride più? {Ha conosciuto la guerra | Ha perso i baffi | È malato}
+? Chi c'è sotto il materasso? {Una zia che scappa | Un soldato | Una mucca}
+? Che cosa vuol dire quel «Forse»? {Che il soldato senza nome potrebbe essere Pietro | Che la foto è sbagliata | Che il treno è in ritardo}
+
+### Lingua
+#### Frasi senza verbo
+*Pioggia. Fango. Una fila di carri.* Chi legge vede, prima ancora di capire.
+
+Dove si usa: sotto le foto, nei titoli, nei diari, negli appunti, nelle telecronache. E nei racconti, quando tutto succede troppo in fretta.
+- ***Niente** baffi, **niente** sorriso. · **Nessuna** notizia. · **Mezzo** paese in fuga.*
+---
+#### Dal verbo al nome
+| | |
+|---|---|
+| *è scoppiata la guerra* | ***lo scoppio della** guerra* |
+| *il fronte è crollato* | ***il crollo del** fronte* |
+| *sono partiti* | ***la partenza*** |
+| *hanno perso la casa* | ***la perdita della** casa* |
+| *ha scelto* | ***la scelta*** |
+| *siamo tornati* | ***il ritorno*** |
+---
+#### Quanto basta
+- Troppi nomi, e sembra una lettera dell'ufficio tasse: ~~la perdita del possesso delle chiavi~~ → *ho perso le chiavi*.
+- Dopo tre frasi senza verbo, un verbo solo fa rumore: *Pioggia, fango, silenzio. Poi qualcuno **gridò**.*
+
+> Una parola nata in quelle trincee: *cecchino*. Gli italiani chiamavano «Cecco Beppe» l'imperatore Francesco Giuseppe. I suoi tiratori diventarono «cecchini».
+
+### Parole
+l'album = album [m; plurale: gli album]
+i baffi = moustache [mp; leccarsi i baffi]
+il ponte = bridge; long weekend [m; fare il ponte]
+il materasso = mattress [m]
+la gallina = hen [f; il gallo]
+la stazione = station [f; la stazione di servizio]
+la fila = row; queue [f; fare la fila]
+
+### Esercizi
+? Quale didascalia non ha verbi? {Pioggia, fango, una fila di carri. | Pioveva e i carri erano in fila. | I carri aspettano sotto la pioggia.} = Which caption has no verbs?
+? Sono partiti all'alba. Della loro ___ non sapeva niente nessuno. {partenza | partita | parte} = They left at dawn. Nobody knew anything about their departure.
+? Con lo ___ della guerra il pane raddoppiò di prezzo. {scoppio | scoppiato | scoppiare} = With the outbreak of war the price of bread doubled.
+? Il ___ del fronte, in due giorni, sorprese tutti. {crollo | colore | collo} = The collapse of the front, in two days, surprised everyone.
+? «Leccarsi i baffi»: quando si dice? {Davanti a un piatto buonissimo | Prima di farsi la barba | Dopo una sconfitta} = "To lick your moustache": when do people say it?
+> Il nome: La ___ (scegliere) toccò a una madre. → scelta = The choice fell to a mother.
+> Il nome: Il ___ (tornare) fu più lungo dell'andata. → ritorno = The return was longer than the outward journey.
+> Il nome: Aspettavano l'___ (arrivare) del treno in silenzio. → arrivo = They were waiting for the train's arrival in silence.
+! La perduta della casa cambiò la vita di tutti. → perduta > perdita = The loss of the house changed everyone's life.
+~ Undici bare uguali e una madre in nero. = Eleven identical coffins and a mother in black.
+@ Lunedì, otto e un quarto. Pioggia. Trecento metri di fila, un solo sportello aperto. → Dove potrebbe essere? {In un ufficio pubblico | Al mare | A teatro, dopo lo spettacolo} = Monday, a quarter past eight. Rain. A three-hundred-metre queue, only one counter open.
+& crollare = il crollo | perdere = la perdita | scoppiare = lo scoppio | scegliere = la scelta | partire = la partenza
+
+### Costruisci
+Pioggia, fango, una fila di carri. = Rain, mud, a line of carts.
+Niente baffi, niente sorriso. | Nessun sorriso, niente baffi. = No moustache, no smile.
+Allo scoppio della guerra aveva vent'anni. | Aveva vent'anni allo scoppio della guerra. | Allo scoppio della guerra lui aveva vent'anni. = At the outbreak of the war he was twenty.
+Il ritorno fu più lungo dell'andata. | Il ritorno è stato più lungo dell'andata. = The return was longer than the outward journey.
+Dopo la perdita della casa si trasferirono in città. | Dopo la perdita della casa si sono trasferiti in città. = After the loss of their home they moved to the city.
+Aspettavano l'arrivo del treno in silenzio. | Aspettavano in silenzio l'arrivo del treno. = They were waiting for the train's arrival in silence.
+
+## 340 | Matteotti | Parlare in pubblico: la retorica
+img: castelsantangelo
+goal: Costruire un discorso che resti in testa: tre parole, un contrasto, una pausa.
+breve: ***Non** vi chiedo di credermi: **vi chiedo di** controllare.*
+breve: *E sapete che cosa ci hanno risposto? Niente.*
+breve: ***Vi dirò di più.** · **Mi lasci finire**, poi Le rispondo. · **Concludo con** una domanda.*
+vedi: gym:g13, ref:r013
+ok: parlamentarmente imprudentemente Cosattini
+parla: Hai un minuto per convincere un'aula distratta di una cosa che ti sta a cuore. Usa un gruppo di tre, un contrasto e una domanda.
+
+### Storia
+Faccio lo *stenografo* alla Camera dei deputati. Scrivo tutto quello che si dice. Quello che non si dice lo metto tra parentesi: (Applausi), (Rumori). = I am a stenographer at the Chamber of Deputies. I write down everything that is said. What isn't said I put in brackets: (Applause), (Noise).
+
+30 maggio 1924. Parla l'onorevole Matteotti. Dice che le *elezioni* non sono valide, perché nessuno era libero di votare. Lo dice con nomi, luoghi e date. = 30 May 1924. The Honourable Matteotti is speaking. He says that the elections are not valid, because nobody was free to vote. He says it with names, places and dates.
+
+(Rumori.) (*Interruzioni|l'interruzione*.) (Proteste.) Non ho mai aperto tante parentesi in vita mia. = (Noise.) (Interruptions.) (Protests.) I've never opened so many brackets in my life.
+
+Il presidente gli consiglia di continuare, «ma prudentemente». Lui risponde: «Io chiedo di parlare non prudentemente, né imprudentemente, ma parlamentarmente!» Tre *avverbi|l'avverbio*. La *matita* mi trema, ma li prendo tutti e tre. = The speaker of the House advises him to go on, "but prudently". He replies: "I ask to speak neither prudently nor imprudently, but parliamentarily!" Three adverbs. My pencil is trembling, but I get all three.
+
+Quando finisce, si siede e dice qualcosa al compagno di banco. Nel verbale non c'è: l'ho saputo dopo. «Io, il mio discorso l'ho fatto. Ora voi preparate il discorso funebre per me.» = When he finishes, he sits down and says something to the man next to him. It isn't in the minutes: I found out later. "I have made my speech. Now you prepare my funeral oration."
+
+Il 10 giugno esce di casa a piedi, lungo il Tevere. Lo aspetta una macchina. = On 10 June he leaves home on foot, along the Tiber. A car is waiting for him.
+
+Alla seduta dopo il suo posto è vuoto. Cerco la parentesi giusta e non la trovo. Lascio una *riga* bianca. Nessuno me ne ha mai chiesto il motivo. = At the next sitting his seat is empty. I look for the right bracket and can't find it. I leave a blank line. Nobody has ever asked me why.
+
+(Lo stenografo è inventato. Le parole di Matteotti no.) = (The stenographer is invented. Matteotti's words aren't.)
+? Che cosa scrive tra parentesi lo stenografo? {I rumori della sala | I suoi commenti | Le parole difficili}
+? Con che cosa sostiene la sua accusa Matteotti? {Con nomi, luoghi e date | Con una poesia | Con gli applausi}
+? Perché lo stenografo lascia una riga bianca? {Non esiste una parentesi per quell'assenza | Non ha sentito bene | È finita la matita}
+
+### Lingua
+#### Quattro attrezzi
+| | |
+|---|---|
+| **la regola del tre** | *Nomi, luoghi, date.* Due sono pochi, quattro si dimenticano. |
+| **il contrasto** | ***Non** vi chiedo di credermi: **vi chiedo di** controllare.* |
+| **la ripetizione** | ***C'è chi** sa e tace. **C'è chi** non sa e parla. **C'è chi** sa, e stasera parlerà.* |
+| **la domanda retorica** | *E sapete che cosa ci hanno risposto? Niente.* |
+---
+#### Dal buonasera agli applausi
+| | |
+|---|---|
+| **aprire** | *Buonasera a tutti, e grazie di essere qui.* |
+| **andare avanti** | ***Vi dirò di più**. · **E qui arrivo al punto**.* |
+| **se ti interrompono** | ***Mi lasci finire**, poi Le rispondo.* |
+| **chiudere** | ***Concludo con** una domanda. · Vi ringrazio dell'attenzione.* |
+---
+#### La parola più forte sta in fondo
+- ~~Il lavoro ci hanno tolto, e altre cose.~~
+- *Ci hanno tolto una cosa sola: **il lavoro**.*
+
+Prima di quella parola, una pausa. Un secondo di silenzio, dal palco, sembra un'ora. Da sotto, sembra coraggio.
+
+> Quel giorno, a Montecitorio, la figura retorica più coraggiosa fu un elenco.
+
+### Parole
+lo stenografo = stenographer, shorthand writer [m; la stenografa]
+le elezioni = elections [fp; vincere le elezioni]
+l'interruzione = interruption [f; interrompere]
+l'avverbio = adverb [m; bene, piano, prudentemente]
+la matita = pencil [f; scrivere a matita]
+la riga = line; ruler [f; leggere tra le righe]
+
+### Esercizi
+? «E sapete quanti sono venuti? Due.» Che cos'è la prima frase? {Una domanda retorica | Una vera domanda | Un'interruzione} = "And do you know how many came? Two." What is the first sentence?
+? Non vi chiedo di essere d'accordo: vi chiedo ___ ascoltare. {di | a | per} = I'm not asking you to agree: I'm asking you to listen.
+? Vi dirò ___ più: c'ero anch'io. {di | in | a} = I'll tell you something more: I was there too.
+? Ti interrompono. Che cosa rispondi, senza perdere la calma? {Mi lasci finire, poi Le rispondo. | Stia zitto! | Ho finito, scusate.} = Someone interrupts you. What do you answer, without losing your temper?
+? «Leggere tra le righe» vuol dire capire ___. {quello che non è scritto | i numeri | le note a fondo pagina} = "To read between the lines" means to understand what isn't written.
+> L'avverbio: Parlò ___ (prudente) per dieci minuti, poi disse la verità. → prudentemente = He spoke prudently for ten minutes, then he told the truth.
+> Una preposizione: Concludo ___ una domanda: quando cominciamo? → con = I'll conclude with a question: when do we start?
+> C'è ___ parte e c'è chi resta. → chi = There are those who leave and those who stay.
+! Vi chiedo a controllare i numeri. → a > di = I'm asking you to check the numbers.
+~ C'è chi sa e tace, e c'è chi parla senza sapere. = There are those who know and keep quiet, and those who speak without knowing.
+@ Concludo con una domanda: se non lo facciamo noi, chi lo farà? → A che punto del discorso siamo? {Alla fine | All'inizio | A metà} = I'll conclude with a question: if we don't do it, who will?
+& la regola del tre = Nomi, luoghi, date | il contrasto = Non voglio soldi: voglio tempo | la domanda retorica = E sapete che cosa è cambiato? | la ripetizione = C'è chi parte, c'è chi resta, c'è chi torna
+
+### Costruisci
+Non vi chiedo di credermi: vi chiedo di controllare. | Non vi chiedo di credermi, vi chiedo di controllare. = I'm not asking you to believe me: I'm asking you to check. (to several people)
+Mi lasci finire, poi Le rispondo. | Mi faccia finire, poi Le rispondo. = Let me finish, then I'll answer you. (formal)
+E sapete che cosa ci hanno risposto? Niente. | E sapete cosa ci hanno risposto? Niente. | E sapete che cosa ci hanno risposto? Nulla. | E sapete cosa ci hanno risposto? Nulla. = And do you know what they answered us? Nothing. (to several people)
+Concludo con una domanda. | Vorrei concludere con una domanda. = I'll conclude with a question.
+Ci hanno tolto una cosa sola: il lavoro. | Ci hanno tolto una sola cosa: il lavoro. = They've taken only one thing from us: our jobs.
+Al suo posto ho lasciato una riga bianca. | Al suo posto ho lasciato una riga vuota. = In its place I left a blank line.
+
+## 341 | Vivere sotto il regime | Riconoscere la propaganda
+img: piazza
+goal: Accorgersi di quando una frase non vuole informare, ma comandare.
+breve: *«**Si è deciso** così.» **Da chi**? · «**Tutti** sono contenti.» **Tutti chi**?*
+breve: ***Ci hanno fatto credere che fosse** per il nostro bene.*
+breve: *E tu **te la sei bevuta**? · Chi protestava veniva **messo a tacere**.*
+vedi: gym:g08, ref:r005
+parla: Prendi una pubblicità o uno slogan e smontalo: chi parla? chi ci guadagna? che cosa non dice?
+
+### Storia
+Ottobre 1938. *Dettato|il dettato*. = October 1938. Dictation.
+
+«Tutta l'Italia lavora, virgola, canta e obbedisce. Punto.» Scrivo. «Nessuno resta indietro. Punto.» = "The whole of Italy works, comma, sings and obeys. Full stop." I write. "Nobody is left behind. Full stop."
+
+Alzo la mano. Il banco di Sara è vuoto da lunedì. «Maestra, dov'è Sara?» = I put my hand up. Sara's desk has been empty since Monday. "Miss, where's Sara?"
+«Questo non è nel dettato» dice lei. «*A capo*.» = "That isn't in the dictation," she says. "New line."
+
+«Tutti i bambini sono felici.» Scrivo anche questo, con una *maiuscola* bellissima. La maestra cammina tra i banchi. Davanti a quello vuoto si ferma e ci passa la mano, come per togliere la *polvere*. «Nessuno» ripete «resta indietro.» Ma la voce, a metà, le va via. = "All the children are happy." I write that too, with a beautiful capital letter. The teacher walks between the desks. In front of the empty one she stops and runs her hand over it, as if to wipe away the dust. "Nobody," she repeats, "is left behind." But halfway through, her voice goes.
+
+A casa lo chiedo a mio padre. Prima di rispondere, chiude la finestra. = At home I ask my father. Before answering, he closes the window.
+«Sara è ebrea. C'è una *legge*: non può più venire a scuola.» = "Sara is Jewish. There's a law: she can't come to school any more."
+«E chi l'ha deciso?» = "And who decided that?"
+«Sul giornale c'è scritto: si è deciso.» = "In the newspaper it says: it has been decided."
+
+Quel *quaderno* ce l'ho ancora. Il dettato è senza errori: «Brava», in rosso. In fondo, a matita, c'è una frase mia, che non mi aveva dettato nessuno. La maestra non l'ha corretta e non l'ha cancellata: «Manca Sara.» = I still have that exercise book. The dictation has no mistakes: "Well done", in red. At the bottom, in pencil, there's a sentence of my own, which nobody had dictated to me. The teacher neither corrected it nor rubbed it out: "Sara is missing."
+
+(Il quaderno è inventato. La legge no: dall'autunno del 1938 i bambini ebrei furono cacciati dalle scuole pubbliche, e i maestri ebrei con loro.) = (The exercise book is invented. The law isn't: from the autumn of 1938 Jewish children were expelled from state schools, and Jewish teachers with them.)
+? Perché la maestra dice «questo non è nel dettato»? {Per non rispondere | Perché non ha sentito | Perché Sara è malata}
+? Perché il padre chiude la finestra? {Ha paura che lo sentano | Ha freddo | C'è troppo rumore}
+? Quale frase del quaderno dice la verità? {Manca Sara | Nessuno resta indietro | Tutti i bambini sono felici}
+
+### Lingua
+#### Cinque spie
+| | |
+|---|---|
+| **parole senza eccezioni** | *tutti, nessuno, sempre, mai* |
+| **nessuno che firma** | ***Si è deciso**. **È stato stabilito**.* Da chi? |
+| **un nome gentile per una cosa terribile** | la *«difesa»* di qualcosa, e invece è una persecuzione |
+| **un «loro» senza faccia** | *Loro ci odiano.* Loro chi? |
+| **lo slogan al posto della ragione** | corto, in rima, impossibile da discutere |
+---
+#### Quattro domande per smontarla
+1. ***Chi lo dice?***
+2. ***Chi ci guadagna?***
+3. ***Tutti chi?***
+4. ***Chi manca?***
+
+L'ultima è la più difficile. La propaganda si riconosce soprattutto da quello che non dice.
+---
+#### Le parole per dirlo
+- ***far credere**: Ci **hanno fatto credere** che **fosse** per il nostro bene.*
+- ***spacciare per**: Lo **spacciavano per** progresso.*
+- ***dare la colpa a**: Davano la colpa **a** chi non poteva rispondere.*
+- ***mettere a tacere**: Chi protestava veniva **messo a tacere**.*
+- ***bersela**: E tu **te la sei bevuta**?*
+
+> Nel 1931 il regime chiese ai professori dell'università di giurare fedeltà. Erano più di milleduecento. Dissero di no in meno di venti.
+
+### Parole
+il dettato = dictation [m; dettare]
+a capo = new line, new paragraph [espr; punto e a capo]
+la maiuscola = capital letter [f; il contrario è la minuscola]
+la polvere = dust [f; togliere la polvere]
+la legge = law [f; per legge; fuori legge]
+il quaderno = exercise book, notebook [m; il quaderno a righe]
+
+### Esercizi
+? «È stato stabilito così.» Che cosa nasconde questa frase? {Chi ha deciso | Quanto costa | Che giorno è} = "It has been decided." What does this sentence hide?
+? Quale frase puzza di propaganda? {Tutti sono contenti e nessuno protesta. | Alcuni hanno protestato, altri no. | L'ufficio apre alle otto.} = Which sentence smells of propaganda?
+? Ci hanno fatto ___ che fosse per il nostro bene. {credere | credendo | creduto} = They made us believe it was for our own good.
+? Lo spacciavano ___ progresso, ed era un debito. {per | di | in} = They passed it off as progress, and it was a debt.
+? «Punto e a capo!» Che cosa si dice così, fuori da scuola? {Ricominciamo da zero | Ho finito l'inchiostro | Non sono d'accordo} = "Full stop, new line!" What do people mean by it outside school?
+> E tu te la sei ___? Era una bugia grande come una casa. → bevuta = And you swallowed that? It was a lie as big as a house.
+> Chi faceva domande veniva messo a ___. → tacere = Anyone who asked questions was silenced.
+> «Tutti» va bene, ma tutti ___? → chi = "Everybody", fine, but who exactly?
+! Ci hanno fatto credere che è un regalo. → è > fosse / era = They made us believe it was a present.
+~ Danno sempre la colpa a chi non può rispondere. = They always blame those who can't answer back.
+@ Lo sanno tutti che loro ci odiano. → Quale domanda la smonta? {Loro chi? | Che ore sono? | Quanto viene?} = Everybody knows that they hate us.
+& parole senza eccezioni = Nessuno si è mai lamentato | nessuno che firma = È stato deciso così | un nome gentile = Un piccolo ritocco ai prezzi | un «loro» senza faccia = Quelli là vogliono rovinarci
+
+### Costruisci
+Il banco di Sara è vuoto da lunedì. | È da lunedì che il banco di Sara è vuoto. = Sara's desk has been empty since Monday.
+Ci hanno fatto credere che fosse per il nostro bene. | Ci hanno fatto credere che era per il nostro bene. = They made us believe it was for our own good.
+E tu te la sei bevuta? = And you swallowed that? (to a friend)
+Chi protestava veniva messo a tacere. | Chiunque protestasse veniva messo a tacere. = Anyone who protested was silenced.
+Chi lo dice, e chi ci guadagna? | Chi lo dice e chi ci guadagna? = Who says so, and who gains from it?
+La propaganda si riconosce da quello che non dice. | La propaganda si riconosce da ciò che non dice. = You can recognise propaganda by what it doesn't say. (use «si»)
+
+## 342 | L'8 settembre | Confutare
+img: gransasso
+goal: Rispondere a un'accusa punto per punto, senza alzare la voce.
+breve: ***È vero che** siamo tornati a casa, **ma** il primo a partire fu il re.*
+breve: *Avevamo paura: **ciò non toglie che** gli ordini **mancassero**.*
+breve: *Non è pigro: **semmai** è stanco. · Un caso non fa una regola.*
+vedi: gym:g01, gym:g10
+ok: correggerLa
+parla: Qual è l'accusa più ingiusta che ti fanno? Rispondi in tre punti: è vero che… ciò non toglie che… semmai…
+
+### Storia
+Mio bisnonno portava in tasca un *foglietto* con tre risposte. Gli servivano al bar. = My great-grandfather carried a slip of paper in his pocket with three answers on it. He needed them at the bar.
+
+C'è sempre qualcuno, al bar, che dice: «L'8 settembre siete scappati tutti». = There's always someone, at the bar, who says: "On 8 September you all ran away."
+
+Numero uno. «È vero che molti di noi tornarono a casa a piedi, con la giacca di un altro. Ma il primo a partire fu il *re*, all'alba, in macchina. Noi aspettavamo un *ordine*.» = Number one. "It's true that many of us went home on foot, in someone else's jacket. But the first to leave was the king, at dawn, by car. We were waiting for an order."
+
+Numero due. «Ammettiamo pure che avessimo perso la testa. Ciò non toglie che la radio non fosse stata chiara. La guerra con gli americani era finita: questo si capiva. E poi dovevamo reagire ad attacchi "da qualsiasi altra provenienza". Quale, nessuno ebbe il coraggio di dirlo.» = Number two. "Let's admit that we'd lost our heads. That doesn't change the fact that the radio hadn't been clear. The war with the Americans was over: that much we understood. And then we were to react to attacks 'from any other quarter'. Which quarter, nobody had the courage to say."
+
+Numero tre. «Semmai la vera *fuga* era un'altra, e ce la offrirono loro. Ci portarono in Germania, in un *vagone* per le bestie. Chi tornava a *combattere* al loro fianco usciva dal campo. Dissero di no in seicentomila.» = Number three. "If anything, the real escape was a different one, and it was they who offered it to us. They took us to Germany, in a cattle wagon. Anyone who went back to fighting on their side got out of the camp. Six hundred thousand said no."
+
+Una sera un ragazzo gli chiese: «E lei?» Sul foglietto non c'era scritto niente. = One evening a boy asked him: "And you?" There was nothing written on the slip of paper.
+«Bastava dire sì» rispose. «Una parola di due lettere. Non mi venne.» = "All you had to do was say sì," he answered. "A two-letter word. It wouldn't come to me."
+
+(Il bisnonno e il bar sono inventati. Il re, la radio e i seicentomila no.) = (The great-grandfather and the bar are invented. The king, the radio and the six hundred thousand aren't.)
+? A che cosa serviva il foglietto? {A rispondere a un'accusa | A ricordare la spesa | A giocare a carte}
+? Che cosa non aveva detto chiaramente la radio? {Chi era il nuovo nemico | Che la guerra con gli americani era finita | Che giorno era}
+? Che cosa rispose il bisnonno alla proposta dei tedeschi? {Di no | Di sì | Che ci avrebbe pensato}
+
+### Lingua
+#### Concedere, poi rovesciare
+- ***È vero che*** + indicativo, ***ma***: *È vero che siamo tornati a casa, **ma** il primo a partire fu il re.*
+- ***Ammettiamo pure che*** + congiuntivo: *Ammettiamo pure che **avessimo** paura.*
+- ***Ciò non toglie che*** + congiuntivo: *Eravamo stanchi. **Ciò non toglie che** gli ordini **mancassero**.*
+- ***Semmai***: gira l'accusa dall'altra parte. *Non è pigro: **semmai** è stanco.*
+---
+#### Smontare la prova
+| | |
+|---|---|
+| ***Un caso non fa una regola.*** | hai un esempio solo |
+| ***Che c'entra?*** | è vero, ma parla d'altro |
+| ***Dopo non vuol dire per colpa di.*** | hai confuso il tempo con la causa |
+| ***Detto così, è vero a metà.*** | manca un pezzo |
+| ***Da dove viene questo numero?*** | manca la fonte |
+---
+#### Con che voce
+- Al lavoro: ***Mi permetta di correggerLa.** · **Non è del tutto esatto.***
+- Tra amici: ***Ma dai, fa acqua da tutte le parti!***
+- Una volta nella vita: ***Questo non glielo permetto.***
+
+> Si confuta l'idea, non la persona. *Hai detto una sciocchezza* si perdona. *Sei uno sciocco*, no.
+
+### Parole
+il foglietto = slip of paper, note [m; un piccolo foglio]
+il re = king [m; plurale: i re; la regina]
+l'ordine = order [m; dare un ordine; in ordine]
+la fuga = escape, flight; leak [f; una fuga di gas]
+il vagone = (railway) carriage, wagon [m; il vagone ristorante]
+combattere = to fight [v; combattere per un'idea]
+
+### Esercizi
+? È vero che pioveva, ___ potevi almeno telefonare. {ma | perché | siccome} = It's true that it was raining, but you could at least have phoned.
+? Ammettiamo pure che ___ tardi: la luce era accesa. {fosse | sarà | essendo} = Let's admit that it was late: the light was on.
+? Non è antipatico: ___ è timido. {semmai | tranne | siccome} = He isn't unfriendly: if anything, he's shy.
+? «Mio nonno fumava ed è arrivato a cent'anni.» Che cosa rispondi? {Un caso non fa una regola. | Allora comincio anch'io. | Da quanto tempo?} = "My grandfather smoked and lived to a hundred." What do you answer?
+? «Ho cambiato cravatta e abbiamo vinto.» Che errore c'è? {Dopo non vuol dire per merito di | Manca la cravatta | La fonte è vecchia} = "I changed my tie and we won." What's the mistake?
+> Il tuo ragionamento fa ___ da tutte le parti. → acqua = Your argument doesn't hold water at all.
+> Eri stanco. Ciò non toglie che ___ (potere) avvisare. → potessi = You were tired. That doesn't change the fact that you could have let us know.
+> Detto così, è vero solo a ___. → metà = Put like that, it's only half true.
+! Ciò non toglie che aveva ragione lui. → aveva > avesse = That doesn't change the fact that he was right.
+~ Si confuta l'idea, non la persona che la difende. = You refute the idea, not the person who defends it.
+@ Ma scusa, che c'entra? Stiamo parlando del conto, non della tua macchina. → Perché la prova non vale? {Parla d'altro | È falsa | È troppo vecchia} = But what's that got to do with it? We're talking about the bill, not your car.
+& Un caso non fa una regola = Hai un esempio solo | Che c'entra? = Stai parlando d'altro | Da dove viene questo numero? = Manca la fonte | È vero a metà = Manca un pezzo
+
+### Costruisci
+È vero che siamo tornati a casa, ma il primo a partire fu il re. | È vero che siamo tornati a casa, ma il primo a partire è stato il re. | È vero che tornammo a casa, ma il primo a partire fu il re. = It's true that we went home, but the first to leave was the king.
+Un caso non fa una regola. | Un caso non fa la regola. = One case doesn't make a rule.
+Ciò non toglie che avesse ragione lei. | Ciò non toglie che lei avesse ragione. | Ciò non toglie che avesse ragione. = That doesn't change the fact that she was right.
+Non è pigro: semmai è stanco. | Non è pigro, semmai è stanco. = He's not lazy: if anything, he's tired.
+Il tuo ragionamento fa acqua da tutte le parti. | Fa acqua da tutte le parti, il tuo ragionamento. = Your argument doesn't hold water at all. (to a friend)
+Quel foglietto ce l'aveva sempre in tasca. | Aveva sempre in tasca quel foglietto. | Aveva sempre quel foglietto in tasca. | Quel foglietto lo teneva sempre in tasca. = He always had that slip of paper in his pocket.
+
+## 343 | Ripasso della settimana 49
+img: mole
+ok: Sab lli
+
+### Romanzo | 49 | La casa sul fiume | Torino
+Arrivammo a Torino la sera del ventitré dicembre: mio padre, Andrea e io. Il fiume parlava piano, come sulla prima cartolina. = We arrived in Turin on the evening of the twenty-third of December: my father, Andrea and I. The river was speaking softly, as on the first postcard.
+
+Corso Casale 56. A gennaio, sui campanelli, avevo cercato «Ferrero», e non c'era. Adesso cercavo un altro nome. Eccolo, al secondo piano, mezzo cancellato: «Sab lli». = Corso Casale 56. In January, on the doorbells, I had looked for "Ferrero", and it wasn't there. Now I was looking for another name. There it was, on the second floor, half erased: "Sab lli".
+«Era qui» dissi. «Era qui dal primo giorno.» = "It was here," I said. "It was here from the first day."
+
+Suonammo. Suonammo ancora. Le persiane erano chiuse. = We rang. We rang again. The shutters were closed.
+
+Venne ad aprirci Salvatore, con il cane e le chiavi. Gli mostrai il campanello. = It was Salvatore who came to let us in, with the dog and the keys. I showed him the doorbell.
+«Lei sapeva tutto di tutti» dissi. «E a me non ha detto niente.» = "You knew everything about everybody," I said. "And you told me nothing."
+«L'avevo promesso a una signora» rispose, e guardò in su, verso il terzo piano. = "I had promised a lady," he replied, and looked up, towards the third floor.
+
+Il resto ce lo raccontò per le scale. Nel '99 il secondo piano era vuoto: una volta era stato dei Ferrero. Era arrivato un uomo alto, con una valigia sola, e l'aveva preso senza chiedere il prezzo. «Non parla quasi mai. Però la sera fischiava, dietro la persiana. Sempre quelle poche note. A gennaio ha smesso.» = The rest he told us on the stairs. In 1999 the second floor was empty: it had once belonged to the Ferreros. A tall man had arrived, with a single suitcase, and had taken it without asking the price. "He hardly ever speaks. But in the evening he used to whistle, behind the shutter. Always those few notes. In January he stopped."
+«Che giorno?» chiese Andrea. = "Which day?" asked Andrea.
+«La sera che è arrivata lei.» = "The evening she arrived."
+
+Mi appoggiai al muro. Quella sera, sotto la finestra, avevo detto a Salvatore che la nonna era morta a novembre. La persiana era chiusa. La finestra, evidentemente, no. = I leaned against the wall. That evening, under the window, I had told Salvatore that my grandmother had died in November. The shutter was closed. The window, evidently, wasn't.
+
+«E adesso dov'è?» chiese mio padre. = "And where is he now?" asked my father.
+«È uscito stamattina, come tutti i giorni. Col buio torna sempre.» = "He went out this morning, as he does every day. He's always back by dark."
+Era buio da tre ore. = It had been dark for three hours.
+
+Al terzo piano si aprì una porta. Adele stava in cima alle scale, piccola piccola, senza rossetto. Non l'avevo mai vista senza. = On the third floor a door opened. Adele was standing at the top of the stairs, tiny, without her lipstick. I had never seen her without it.
+«Salite» disse. «Mentre lo aspettiamo, vi devo una storia.» = "Come up," she said. "While we wait for him, I owe you a story."
+? Perché a gennaio Emma non aveva notato quel nome? {Ne cercava un altro | Era troppo buio | Non c'era ancora}
+? Perché Salvatore non le aveva detto niente? {L'aveva promesso a una vicina | Non si fidava dei giornalisti | Voleva dei soldi}
+? Quando ha smesso di fischiare Tommaso? {Quando ha saputo che Nora era morta | Quando è arrivato David | Nel '99}
+? Che cosa preoccupa tutti, alla fine? {È buio e lui non è tornato | Adele è malata | Il cane è scappato}
+
+### Costruisci
+Era qui dal primo giorno. = It was here from the first day.
+L'avevo promesso a una signora. | Lo avevo promesso a una signora. = I had promised a lady.
+La sera fischiava dietro la persiana. | Di sera fischiava dietro la persiana. | Fischiava la sera, dietro la persiana. = In the evening he used to whistle behind the shutter.
+L'ha preso senza chiedere il prezzo. | Lo prese senza chiedere il prezzo. | L'aveva preso senza chiedere il prezzo. | Lo ha preso senza chiedere il prezzo. = He took it without asking the price. (the flat)
+Era buio da tre ore. | Da tre ore era buio. = It had been dark for three hours.
+Mentre lo aspettiamo, vi devo una storia. | Vi devo una storia, mentre lo aspettiamo. = While we wait for him, I owe you a story. (to several people)
+
+### Tocca a te | L'inizio di un saggio
+it: Scegli una domanda su cui la gente litiga volentieri («Le città dovrebbero vietare le automobili?») e scrivi l'inizio di un saggio: l'introduzione con la tesi, poi un paragrafo con una prova e il suo commento. Da 130 a 180 parole.
+en: Choose a question people like to argue about ("Should cities ban cars?") and write the beginning of an essay: the introduction with the thesis, then a paragraph with a piece of evidence and your comment on it. From 130 to 180 words.
+- Le prime righe sono una scena, un fatto, una domanda o una contraddizione (e non l'antichità).
+- La tesi sta in una frase sola.
+- C'è un fatto, e c'è il commento: segno che, il che spiega, basti pensare che.
+- C'è un'obiezione, e c'è la tua risposta.
+modello: Nella mia via ci sono quarantadue automobili e nove bambini. Le automobili stanno fuori, i bambini dentro. Nessuno l'ha mai deciso: è successo, un parcheggio alla volta. Viene da chiedersi di chi sia, una strada. In queste righe vorrei dimostrare che le macchine ferme andrebbero tolte almeno dalle vie dove c'è una scuola. Non perché siano brutte, ma perché occupano l'unico posto che avevamo in comune. Basti pensare a quello che succede la prima domenica di maggio, quando la via resta chiusa per la festa: nel giro di mezz'ora compaiono una corda, due palloni e una signora di novant'anni con la sua sedia. Segno che la voglia di stare fuori c'è, e manca soltanto il posto. Si potrebbe obiettare che chi lavora ha bisogno della macchina. È vero, ma una macchina serve quando si muove. Ferma, per ventitré ore al giorno, è un armadio sul marciapiede. E gli armadi, di solito, si tengono in casa.

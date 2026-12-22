@@ -1,0 +1,543 @@
+# Settimana 33 | Napoli, una capitale | Telling stories out loud, taking the floor, protesting, exaggerating, persuading, reacting | Campania
+
+## 225 | La sirena sotto la città | Raccontare a voce
+img: vesuvio
+goal: Raccontare una storia a voce senza perdere nessuno per strada.
+breve: Racconta al presente: *Passa Ulisse. Lei **canta**. E lui, niente.*
+breve: Fatti le domande da solo: ***E che fa?*** · ***E chi ti arriva?***
+breve: Hai perso il filo? ***Dove eravamo rimasti?*** Alla fine: ***fatto sta che…***
+vedi: gym:g07, ref:r014, luogo:vesuvio
+parla: Racconta una leggenda del tuo paese come se fossi al volante, fermo nel traffico. Almeno una domanda a chi ti ascolta.
+
+### Storia
+«Mettetevi comodi, che qui non si muove nessuno. Lo vedete quel castello *a mollo* nel mare? Ecco: lì sotto c'è un uovo. = "Make yourselves comfortable, nobody's going anywhere. See that castle sitting in the sea? Well: there's an egg under there.
+
+Allora. Siamo, che so, tremila anni fa. C'è una sirena che canta, e chi la sente è perduto. Passa Ulisse. Lei canta. E lui, niente: si è fatto *legare* all'albero della nave, il furbo. E la *poveretta|poveretto* che fa? Muore di dolore, e le onde la portano qua, su questo scoglio. Come si chiamava? Come la strada dove siamo fermi: Partenope. = Right. We're, I don't know, three thousand years ago. There's a siren who sings, and whoever hears her is lost. Along comes Ulysses. She sings. And him? Nothing: he's had himself tied to the ship's mast, the crafty devil. So what does the poor thing do? She dies of grief, and the waves carry her here, onto this rock. What was her name? Same as the street we're stuck in: Partenope.
+
+Scusate un attimo. Ehi! La freccia! La freccia si mette! = Excuse me a second. Hey! Your indicator! You're meant to use your indicator!
+*Dove eravamo rimasti|dove eravamo rimasti?*? Ah, l'uovo. = Where were we? Ah, the egg.
+
+Passano i secoli, e chi ti arriva? Virgilio, il poeta. Solo che per i napoletani del Medioevo Virgilio era un *mago*. Prende un uovo, lo chiude in una gabbia, lo *nasconde|nascondere* sotto il castello. Finché resta intero l'uovo, resta in piedi Napoli. = Centuries go by, and who should turn up? Virgil, the poet. Except that for the Neapolitans of the Middle Ages Virgil was a wizard. He takes an egg, shuts it in a cage, hides it under the castle. As long as the egg stays whole, Naples stays standing.
+
+Poi, nel Trecento, crolla un arco. E tutti: "Si è rotto l'uovo!" Tanto che la regina Giovanna deve giurare di averne messo uno nuovo. = Then, in the fourteenth century, an arch collapses. And everyone goes: "The egg's broken!" So much so that Queen Joanna has to swear she's put in a new one.
+Sarà vero? Non lo so. *Fatto sta che* la città è ancora in piedi. = Is it true? I don't know. The fact is, the city's still standing.
+E noi siamo ancora fermi.» = And we're still not moving."
+? Dove si trova chi racconta? {In macchina, in mezzo al traffico | Dentro il castello | Su una nave}
+? Perché Ulisse si salva? {Perché si è fatto legare | Perché la sirena non canta | Perché la nave è lontana}
+? Che cosa dovette giurare la regina? {Di aver messo un uovo nuovo | Di non aver toccato l'uovo | Di aver rifatto la città}
+
+### Lingua
+#### Dalla pagina alla bocca
+Chi legge può tornare indietro. Chi ascolta, no. Quindi, a voce:
+
+| sulla pagina | a voce |
+|---|---|
+| *Ulisse passò di lì.* | ***Passa** Ulisse.* |
+| *Egli non reagì.* | *E lui, **niente**.* |
+| *Poi arrivò Virgilio.* | *E chi **ti** arriva? Virgilio!* |
+| *Gridarono che l'uovo si era rotto.* | *E tutti: «Si è rotto l'uovo!»* |
+
+Quel ***ti*** non vuol dire niente: prende sottobraccio chi ascolta.
+---
+#### Tenere il filo
+- **Cominciare**: *Allora, state a sentire.* · *La sapete, quella della sirena?*
+- **Interrompersi**: *Apro una parentesi.* · *Scusate un attimo.*
+- **Riprendere**: ***Dove eravamo rimasti?*** · ***Come dicevo…*** · ***Tornando a noi…***
+- **Chiudere**: ***Fatto sta che…*** · ***Morale della favola:*** · *E questo è quanto.*
+---
+#### Tre consigli da bar
+- Una frase, un fatto. *Prende un uovo. Lo chiude. Lo nasconde.*
+- Ogni tanto, una domanda: *E secondo voi, che fa?*
+- Prima della fine, una pausa.
+
+> **Fatto sta che** chiude tutte le discussioni: sarà vero, non sarà vero, ma le cose stanno così. Dopo vuole l'indicativo: *Fatto sta che la città **è** in piedi.*
+
+### Parole
+a mollo = in the water, soaking [espr; mettere i fagioli a mollo]
+legare = to tie [v]
+poveretto = poor thing, poor [agg; anche poverino, poveraccio]
+dove eravamo rimasti? = where were we? [espr]
+il mago = wizard, magician [m; plurale i maghi]
+nascondere = to hide [v; ho nascosto]
+fatto sta che = the fact is that [espr; con l'indicativo]
+
+### Esercizi
+? Stai raccontando e ti suona il telefono. Dopo, come riprendi? {«Dove eravamo rimasti?» | «E questo è quanto.» | «Morale della favola:»} = You're telling a story and your phone rings. How do you pick up the thread afterwards?
+? Passano dieci anni, e chi ___ arriva? Mio fratello! {ti | ne | lo} = Ten years go by, and who should turn up? My brother!
+? Discutono da un'ora: ___ il conto non l'ha pagato nessuno. {fatto sta che | affinché | come se} = They've been arguing for an hour: the fact is that nobody's paid the bill.
+? Quale frase è pronta per essere detta a voce? {«Apro la porta e chi vedo? Lei!» | «Aperta la porta, egli la vide.» | «La porta venne aperta da costui.»} = Which sentence is ready to be told out loud?
+> Il participio: L'uovo è ___ (nascondere) sotto il castello. → nascosto = The egg is hidden under the castle.
+> Una preposizione: I fagioli vanno lasciati ___ mollo tutta la notte. → a = The beans should be left to soak all night.
+> Una parola: Dove eravamo ___? Ah sì, al mago. → rimasti / rimaste = Where were we? Ah yes, the wizard.
+! Il marinaio si è fatto legato all'albero della nave. → legato > legare = The sailor had himself tied to the mast.
+~ Fatto sta che nessuno ha più visto quell'uovo. = The fact is that nobody has seen that egg since.
+@ E lui che fa? Prende l'uovo e scappa. → Che cosa fa? {Fugge con l'uovo | Rompe l'uovo | Compra un uovo} = And what does he do? He takes the egg and runs off.
+& cominciare = Allora, state a sentire | interrompersi = Apro una parentesi | riprendere = Come dicevo | chiudere = E questo è quanto
+
+### Costruisci
+Scusate, dove eravamo rimasti? | Scusate, dov'eravamo rimasti? | Scusa, dove eravamo rimasti? | Scusa, dov'eravamo rimasti? | Scusi, dove eravamo rimasti? = Sorry, where were we?
+Prende un uovo e lo nasconde sotto il castello. = He takes an egg and hides it under the castle.
+Si è fatto legare all'albero della nave. | Si fece legare all'albero della nave. = He had himself tied to the ship's mast.
+E chi ti arriva? Il poeta! | Ed ecco che arriva il poeta! = And who should turn up? The poet! // *E chi **ti** arriva*: il *ti* è per chi ascolta.
+Fatto sta che la città è ancora in piedi. | Fatto sta che la città sta ancora in piedi. = The fact is, the city's still standing.
+Finché l'uovo resta intero, il castello resta in piedi. | Finché resta intero l'uovo, resta in piedi il castello. | Finché l'uovo è intero, il castello resta in piedi. = As long as the egg stays whole, the castle stays standing.
+
+## 226 | L'università di un imperatore | Prendere la parola
+img: plebiscito
+goal: Entrare in una discussione, restarci e uscirne con eleganza.
+breve: Entrare: ***Posso?*** · ***Mi ricollego a*** *quello che diceva Anna.*
+breve: Restare: ***Se mi fa finire…*** · ***Arrivo al punto.***
+breve: Uscire: ***Ho finito.*** · ***Passo la parola a…***
+vedi: gym:g13, ref:r013, dialogo:d14
+parla: Sei in una riunione dove parlano tutti insieme. Entra, di' la tua in tre frasi e passa la parola a qualcuno.
+
+### Storia
+Da due mesi *alzavo la mano|alzare la mano*, ma solo con il pensiero. = For two months I'd been putting my hand up, but only in my mind.
+
+Quella mattina, in un'*aula* dell'università di Napoli, il professore leggeva una lettera del 1224. L'aveva mandata Federico II: imperatore, poeta, appassionato di falchi. Gli servivano giudici e li voleva formati in casa sua, non a Bologna. Nacque così la prima università fondata da uno Stato. = That morning, in a lecture room at the University of Naples, the professor was reading out a letter from 1224. It had been sent by Frederick II: emperor, poet, falcon enthusiast. He needed judges and he wanted them trained at home, not in Bologna. That's how the first university founded by a state came into being.
+
+«Affitti: al massimo due *once|l'oncia* d'oro» leggeva. «Prestiti agli studenti, lasciando i libri *in pegno*.» = "Rents: two ounces of gold at most," he read. "Loans for students, leaving their books as security."
+Qualcuno fischiò, ammirato. = Someone whistled, impressed.
+«Un momento. Ai suoi sudditi era proibito studiare altrove. E chi era già fuori doveva *rientrare* entro la fine di settembre.» = "Just a moment. His subjects were forbidden to study anywhere else. And anyone already abroad had to come back by the end of September."
+
+Si misero a parlare tutti insieme. «Posso?» «Se mi fai finire…» «Mi *ricollego|ricollegarsi* a quello che diceva lei…» Io avevo pronta una frase bellissima, con tutti i congiuntivi al loro posto. Quando trovai il coraggio, erano già passati al prezzo della mensa. = They all started talking at once. "May I?" "If you'd let me finish…" "To pick up on what she was saying…" I had a beautiful sentence ready, with all its subjunctives in place. By the time I found the courage, they'd already moved on to the price of the canteen.
+
+«Sentiamo la signorina in fondo» disse il professore. «È da ottobre che vuole dire qualcosa.» = "Let's hear from the young lady at the back," said the professor. "She's been wanting to say something since October."
+Silenzio. La frase bellissima era sparita. = Silence. The beautiful sentence had vanished.
+«Volevo solo dire» cominciai «che con gli affitti siamo peggiorati.» = "I only wanted to say," I began, "that as far as rents go, we've got worse."
+Rise perfino lui. Da allora *prendo la parola|prendere la parola* volentieri. Il difficile, semmai, è restituirla. = Even he laughed. Since then I've been happy to take the floor. The hard part, if anything, is giving it back.
+? Perché Federico II fondò un'università? {Per formare i suoi giudici | Per fare un favore a Bologna | Per studiare i falchi}
+? Che cosa era vietato ai suoi sudditi? {Studiare fuori dal regno | Vendere i libri | Affittare una stanza}
+? Perché la ragazza non parlava mai? {Quando era pronta, si parlava già d'altro | Non capiva l'italiano | Il professore non la lasciava parlare}
+
+### Lingua
+#### Le porte di una discussione
+| | tra amici | in riunione |
+|---|---|---|
+| **entrare** | *Posso?* | *Vorrei **aggiungere** una cosa.* |
+| **agganciarsi** | *A proposito…* | ***Mi ricollego a** quello che diceva Anna.* |
+| **interrompere** | *Aspetta, aspetta.* | ***Scusi se la interrompo.*** |
+| **restare** | *Fammi finire!* | ***Se mi fa finire**, arrivo al punto.* |
+| **uscire** | *Basta, ho finito.* | ***Passo la parola a** Marco.* |
+---
+#### La frase perfetta non esiste
+Chi aspetta la frase perfetta perde il turno. Meglio una frase corta, adesso:
+- *Una cosa sola.* · *Due parole.* · *Una domanda secca.*
+- E se ti manca il verbo: *Come dire…* Il turno resta tuo.
+---
+#### Che cosa si fa con la parola
+La parola si **chiede**, si **prende**, si **dà**, si **cede** e qualche volta si **toglie**.
+- *Il presidente gli **ha tolto la parola**.*
+- *È un uomo **di poche parole**.*
+
+> In una riunione ***un'ultima cosa*** non è mai l'ultima. Lo sanno tutti, e tutti fanno finta di niente.
+
+### Parole
+alzare la mano = to put one's hand up [espr]
+l'aula = classroom, lecture room [f]
+l'oncia = ounce [f; plurale le once]
+in pegno = as security, as a pledge [espr; lasciare in pegno]
+rientrare = to get back, to return [v; sono rientrato]
+ricollegarsi = to pick up on, to link back to [v; ricollegarsi a qualcosa]
+prendere la parola = to take the floor, to speak up [espr]
+
+### Esercizi
+? Vuoi riprendere l'idea di una collega. Che cosa dici? {«Mi ricollego a quello che diceva Anna.» | «Anna, hai finito?» | «Tolgo la parola ad Anna.»} = You want to pick up a colleague's idea. What do you say?
+? Scusi se la ___: avrei una domanda. {interrompo | rientro | cedo} = Sorry to interrupt you: I have a question.
+? «Se mi ___ finire, arrivo al punto.» {fate | date | dite} = "If you'd let me finish, I'll get to the point."
+? «Passo la parola a Marco.» Che cosa succede adesso? {Parla Marco | Marco esce | Marco tace} = "I'll hand over to Marco." What happens now?
+> Una preposizione: Ha lasciato l'orologio ___ pegno. → in = He left his watch as security.
+> Il participio: Siamo ___ (rientrare) a mezzanotte. → rientrati / rientrate = We got back at midnight.
+> Una parola: È timida: in classe non ___ mai la mano. → alza = She's shy: she never puts her hand up in class.
+! Mi ricollego di quello che diceva il professore. → di quello > a quello = To pick up on what the professor was saying.
+~ Quando ho trovato il coraggio di parlare, avevano già cambiato argomento. = By the time I'd found the courage to speak, they had already changed the subject.
+@ Vorrei aggiungere una cosa sola, poi passo la parola a Giulia. → Chi parlerà dopo? {Giulia | Nessuno | Il professore} = I'd like to add just one thing, then I'll hand over to Giulia.
+& chiedere la parola = Posso dire una cosa? | prendere tempo = Come dire… | difendere il turno = Fatemi finire | cedere la parola = Sentiamo Marco
+
+### Costruisci
+Vorrei aggiungere una cosa. | Vorrei aggiungere qualcosa. = I'd like to add something.
+Mi ricollego a quello che diceva Anna. | Mi ricollego a ciò che diceva Anna. | Mi ricollego a quanto diceva Anna. = To pick up on what Anna was saying. // **ricollegarsi a**
+Se mi fa finire, arrivo al punto. | Se mi lascia finire, arrivo al punto. = If you'd let me finish, I'll get to the point. (formal)
+Scusi se la interrompo, avrei una domanda. | Mi scusi se la interrompo, avrei una domanda. | Scusi se la interrompo, ho una domanda. | Mi scusi se la interrompo, ho una domanda. = Sorry to interrupt you, I have a question. (formal)
+È da ottobre che voglio dire qualcosa. | È da ottobre che voglio dire una cosa. = I've been wanting to say something since October.
+Il difficile non è prendere la parola: è restituirla. | Il difficile non è prendere la parola, è restituirla. | Il difficile non è prendere la parola, ma restituirla. = The hard part isn't taking the floor: it's giving it back.
+
+## 227 | Masaniello, re per dieci giorni | Protestare: le parole della rabbia
+img: vesuvio
+goal: Protestare in compagnia: slogan, cartelli e nomi giusti.
+breve: ***Abbasso** le tasse!* · ***Basta** promesse!* · ***Vogliamo che*** + congiuntivo
+breve: ***Non ne possiamo più di**… · **siamo stufi di**… · **ne abbiamo le tasche piene***
+breve: ***scendere in piazza**, **manifestare**, **scioperare***
+vedi: ref:r001, gym:g01, luogo:plebiscito
+parla: Fai un discorso di un minuto contro una piccola ingiustizia di ogni giorno: il caffè freddo, le code, il treno in ritardo.
+
+### Storia
+Sono la *bilancia* di piazza Mercato. Non ho opinioni: ho pesi. = I'm the scales of piazza Mercato. I don't have opinions: I have weights.
+
+7 luglio 1647. C'è una tassa sulla frutta, quasi l'unica cosa che i poveri mangiano. Stamattina i venditori dicono basta: le ceste finiscono per terra. Un *pescivendolo* di ventisette anni, *scalzo*, grida: «Viva il re di Spagna! *Abbasso* il malgoverno!» Si chiama Tommaso Aniello. Per tutti, Masaniello. = 7 July 1647. There's a tax on fruit, almost the only thing the poor eat. This morning the sellers say enough: the baskets end up on the ground. A fishmonger of twenty-seven, barefoot, shouts: "Long live the King of Spain! Down with bad government!" His name's Tommaso Aniello. To everybody, Masaniello.
+
+9 luglio. Comanda lui. Il pane, adesso, deve pesare trentadue once. Chi imbroglia paga. = 9 July. He's in charge. Bread must now weigh thirty-two ounces. Anyone who cheats pays for it.
+
+11 luglio. Il viceré ha ceduto: via le tasse! Ma il pescivendolo, davanti a lui, è *svenuto|svenire*. = 11 July. The viceroy has given in: no more taxes! But the fishmonger, in front of him, fainted.
+
+14 luglio. Dicono che sia impazzito. Dà un ordine, poi il contrario. Ieri lo portavano in trionfo; oggi ridono di lui. = 14 July. They say he's gone mad. He gives an order, then the opposite one. Yesterday they were carrying him in triumph; today they're laughing at him.
+
+16 luglio. L'hanno ucciso al Carmine. La testa è andata al viceré, il corpo in un fosso. Nessuno è *sceso in piazza|scendere in piazza*. = 16 July. They've killed him at the Carmine church. The head went to the viceroy, the body into a ditch. Nobody took to the streets.
+
+17 luglio. Stamattina il pane pesa trenta once. Una donna me l'ha rimesso sul piatto tre volte. Poi la piazza ha capito. Sono andati a cercarlo, gli hanno *ricucito|ricucire* la testa e gli hanno fatto il funerale di un re. = 17 July. This morning the bread weighs thirty ounces. A woman put it back on my pan three times. Then the square understood. They went to look for him, sewed his head back on and gave him a king's funeral.
+
+Due once. Ecco quanto pesa la differenza tra un pazzo e un eroe. = Two ounces. That's how much the difference between a madman and a hero weighs.
+? Contro che cosa protestano, all'inizio? {Una tassa sulla frutta | Il re di Spagna | Il prezzo del pesce}
+? Che cosa succede il 14 luglio? {La folla comincia a ridere di lui | Il viceré scappa | Il pane costa di più}
+? Che cosa fa cambiare idea alla gente, il 17 luglio? {Il pane è di nuovo più leggero | Il discorso della moglie | Una lettera del re}
+
+### Lingua
+#### Gridare in tre parole
+| | |
+|---|---|
+| ***Abbasso** + nome* | *Abbasso le tasse!* |
+| ***Viva** + nome* | *Viva la frutta!* |
+| ***Basta** (**con**) + nome* | *Basta promesse! · Basta con le promesse!* |
+| ***Vogliamo che** + congiuntivo* | *Vogliamo che il pane **costi** meno!* |
+| ***Giù le mani da** + nome* | *Giù le mani dal mercato!* |
+---
+#### Quando la pazienza è finita
+- ***Non ne possiamo più di** aspettare.*
+- ***Siamo stufi di** pagare.*
+- ***Ne abbiamo le tasche piene**.* (tra amici)
+- ***È una vergogna che*** + congiuntivo: *È una vergogna che il pane **pesi** così poco.*
+---
+#### Le parole dei giornali
+**scendere in piazza** · **manifestare** (*la manifestazione*) · **scioperare** (*lo sciopero*) · **il corteo** · **lo striscione**
+- Sempre più caldo: *la protesta* → *la rivolta* → *la rivoluzione*
+
+> Sui muri, in Italia, **W** vuol dire *viva*. E la stessa lettera capovolta? *Abbasso*.
+
+### Parole
+la bilancia = scales [f]
+il pescivendolo = fishmonger [m]
+scalzo = barefoot [agg]
+abbasso = down with…! [inter; ≠ viva]
+svenire = to faint [v; sono svenuto]
+scendere in piazza = to take to the streets [espr]
+ricucire = to sew back together [v; anche ricucire un'amicizia]
+
+### Esercizi
+? Quale slogan protesta contro qualcosa? {«Abbasso le tasse!» | «Viva le tasse!» | «Vogliamo più tasse!»} = Which slogan protests against something?
+? È una vergogna che un caffè ___ così tanto. {costi | costa | costerà} = It's a disgrace that a coffee costs so much.
+? Siamo stufi ___ fare la fila. {di | a | da} = We're fed up with queuing.
+? Domani niente treni: c'è lo ___. {sciopero | striscione | scalzo} = No trains tomorrow: there's a strike.
+> Due parole: Migliaia di ragazzi sono scesi ___ per il clima. → in piazza = Thousands of young people took to the streets for the climate.
+> Il verbo: Vogliamo che gli autobus ___ (passare) più spesso. → passino = We want the buses to run more often.
+> Il participio: Alla vista del sangue mia sorella è ___ (svenire). → svenuta = At the sight of blood my sister fainted.
+! Non ne possiamo più da aspettare. → da aspettare > di aspettare = We can't take any more waiting.
+~ Ieri lo portavano in trionfo, oggi ridono di lui. = Yesterday they were carrying him in triumph, today they're laughing at him.
+@ Ne abbiamo le tasche piene delle vostre promesse. → Come si sentono? {Stufi | Fieri | Ricchi} = We're sick and tired of your promises.
+& la gente che cammina e grida = il corteo | il lavoro che si ferma = lo sciopero | la stoffa con le parole = lo striscione | il governo che cade = la rivoluzione
+
+### Costruisci
+Abbasso le tasse sulla frutta! = Down with the taxes on fruit!
+Non ne possiamo più di aspettare. | Non ne possiamo più d'aspettare. = We can't take any more waiting.
+È una vergogna che il pane pesi così poco. | È una vergogna che il pane pesi tanto poco. = It's a disgrace that the bread weighs so little.
+Se la tassa resta, domani scendiamo in piazza. | Se la tassa resta, domani scenderemo in piazza. | Se resta la tassa, domani scendiamo in piazza. | Se la tassa rimane, domani scendiamo in piazza. = If the tax stays, tomorrow we're taking to the streets.
+Dicono che sia impazzito. | Dicono che è impazzito. = They say he's gone mad.
+Gli hanno fatto il funerale di un re. | Gli fecero il funerale di un re. = They gave him a king's funeral.
+
+## 228 | I primati dei Borbone | Da morire, un sacco, mille volte: esagerare
+img: plebiscito
+goal: Esagerare con arte: nessuno ci crede, tutti capiscono.
+breve: ***Da morire***, ***da matti***: *Mi piace **da morire**.*
+breve: ***Un sacco di***, ***un mare di***: *C'è **un sacco di** gente.*
+breve: ***Una vita***, ***un'eternità***, ***mille volte***: *Te l'ho detto **mille volte**.*
+vedi: dialogo:d12, cultura:c03, luogo:plebiscito
+parla: Racconta una giornata normalissima come se fosse stata la più incredibile della tua vita.
+
+### Storia
+«*Primati|il primato*! Primati freschi! Avvicinatevi, signora, che oggi *svendo|svendere* tutto. = "Records! Fresh records! Step right up, madam, everything must go today.
+
+Guardate che teatro: il San Carlo, 1737. Bello *da morire*, e tirato su in otto mesi. La Scala? Una ragazzina: ha quarantun anni di meno. = Look at this theatre: the San Carlo, 1737. To die for, and put up in eight months. La Scala? Just a girl: she's forty-one years younger.
+E questo trenino? 3 ottobre 1839, Napoli–Portici: la prima ferrovia d'Italia. Sette chilometri in nove minuti e mezzo! Alla festa c'era *un sacco di* gente, re compreso. = And this little train? 3 October 1839, Naples–Portici: the first railway in Italy. Seven kilometres in nine and a half minutes! There were loads of people at the party, king included.
+Se li prendete tutti e due, vi regalo l'osservatorio del Vesuvio. Il più antico del mondo, signora: dura *una vita*!» = If you take them both, I'll throw in the Vesuvius observatory. The oldest in the world, madam: it lasts a lifetime!"
+
+«E quello lì, sotto il telo?» = "And that one there, under the sheet?"
+«Quello niente. Non si vende.» = "That's nothing. It's not for sale."
+«Fatemi vedere.» = "Let me see."
+
+L'uomo sospira e alza il telo. È un *abbecedario* *nuovo di zecca*: non l'ha mai aperto nessuno. Nel 1861, al Sud, più di otto persone su dieci non sapevano leggere. E quel trenino così bello, in vent'anni, aveva fatto appena un centinaio di chilometri. = The man sighs and lifts the sheet. It's a brand-new spelling book: nobody has ever opened it. In 1861, in the South, more than eight people in ten couldn't read. And that lovely little train, in twenty years, had covered barely a hundred kilometres.
+
+La signora ci pensa *un'eternità|l'eternità*. Poi rimette a posto il teatro. = The lady thinks about it for ages. Then she puts the theatre back.
+«Datemi questo» dice. = "I'll take this one," she says.
+? Che cosa vende l'uomo? {I primati di un regno | Giocattoli usati | Biglietti per il teatro}
+? Perché non vuole mostrare l'abbecedario? {Perché racconta l'altra metà della storia | Perché è rotto | Perché costa troppo}
+? Nel 1861, al Sud, quante persone sapevano leggere? {Meno di due su dieci | Più di otto su dieci | Quasi tutte}
+
+### Lingua
+#### Tre macchine per esagerare
+| | | |
+|---|---|---|
+| **quanto** | *da morire, da matti, da impazzire* | *Fa freddo **da morire**.* |
+| **quanti** | *un sacco di, un mare di, una valanga di* | *Ho **un mare di** cose da fare.* |
+| **da quando** | *una vita, un'eternità, cent'anni* | *Non ti vedo **da una vita**.* |
+---
+#### Con i verbi
+- ***morire di***: *Muoio **di** fame, **di** sonno, **di** caldo.* Ma: *Siamo morti **dal** ridere.*
+- ***un sacco*** anche da solo: *Mi manchi **un sacco**.*
+- ***costare un occhio della testa*** · ***essere la fine del mondo***: *Quel gelato è la fine del mondo.*
+- ***non finire più***: *Una riunione che non finiva più.*
+---
+#### E al contrario
+Con le cose grandi si gonfia, con le piccole si sgonfia:
+- *Facciamo **due passi**. Facciamo **quattro chiacchiere**. Bevo **un goccio** di vino.*
+- *Arrivo **tra cinque minuti***: da cinque a quaranta.
+
+> Se dici *te l'ho detto mille volte* e uno risponde *novecento*, non ti sta ascoltando: ti sta contando.
+
+### Parole
+il primato = record, first place [m; anche detenere un primato]
+svendere = to sell off cheaply [v]
+da morire = to die for, terribly [espr; mi piace da morire]
+un sacco di = loads of [espr]
+una vita = ages, a lifetime [espr; è una vita che aspetto]
+l'abbecedario = spelling book [m]
+nuovo di zecca = brand new [espr; la zecca è il posto dove si fanno le monete]
+l'eternità = eternity, ages [f]
+
+### Esercizi
+? Quale frase esagera? {«Sto morendo di fame.» | «Ho un po' di fame.» | «Ho fame.»} = Which sentence is exaggerating?
+? C'era un ___ di gente. {sacco | goccio | primato} = There were loads of people.
+? Non ti vedo ___ una vita! {da | di | tra} = I haven't seen you for ages!
+? «Costa un occhio della testa.» Com'è? {Carissimo | Bellissimo | Pericoloso} = "It costs an arm and a leg." What's it like?
+> Una parola: Eravamo morti ___ ridere. → dal = We were dying with laughter.
+> Una preposizione: Ho un mare ___ lavoro arretrato. → di = I've got a mountain of work to catch up on.
+> Una parola: La bicicletta è nuova di ___. → zecca = The bike is brand new.
+! Muoio da sonno: vado a letto. → da sonno > di sonno = I'm dead tired: I'm going to bed.
+~ Te l'ho detto mille volte di spegnere la luce. = I've told you a thousand times to turn off the light.
+@ È una vita che aspetto questo autobus. → Com'è l'attesa, per chi parla? {Lunghissima | Brevissima | Divertente} = I've been waiting for this bus for ages.
+& ho fame = Mi mangerei un bue | fa caldo = Qui si scoppia | c'è folla = C'era tutta Napoli | è lontano = È in capo al mondo
+
+### Costruisci
+Questo teatro mi piace da morire. | Mi piace da morire questo teatro. | Questo teatro mi piace da impazzire. | Questo teatro mi piace da matti. = I'm absolutely crazy about this theatre.
+È una vita che non ti vedo. | Non ti vedo da una vita. = I haven't seen you for ages.
+Alla festa c'era un sacco di gente. | C'era un sacco di gente alla festa. = There were loads of people at the party.
+Te l'avrò detto mille volte. | Te l'ho detto mille volte. = I must have told you a thousand times. // Il futuro delle supposizioni: *te l'**avrò detto***.
+Il treno era nuovo di zecca, ma i binari finivano subito. | Il treno era nuovo di zecca ma i binari finivano subito. = The train was brand new, but the tracks ended almost at once.
+Ci ha pensato un'eternità. | Ci ha pensato per un'eternità. | Ci pensò un'eternità. = She thought about it for ages.
+
+## 229 | Eleonora e la rivoluzione | Convincere, insistere, dissuadere
+img: vesuvio
+goal: Far cambiare idea a qualcuno, con le parole giuste e le preposizioni giuste.
+breve: ***convincere** qualcuno **a** partire* · ***convincere** qualcuno **che** è tardi*
+breve: ***insistere per** pagare* · ***insistere perché** lui paghi*
+breve: ***dissuadere** qualcuno **dal** partire* · ***sconsigliare** a qualcuno **di** partire*
+vedi: ref:r007, gym:g06, dialogo:d16
+parla: Convinci un amico pigro a iscriversi con te a un corso di ballo. Lui trova cinque scuse: rispondi a tutte.
+
+### Storia
+Trentacinque *numeri|il numero*: tanti ne ho *composti|comporre*, lettera per lettera, con le dita nere di piombo. Il giornale si chiamava «Monitore Napoletano» e lo scriveva Eleonora, quasi da sola. = Thirty-five issues: that's how many I set, letter by letter, with my fingers black with lead. The paper was called the "Monitore Napoletano", and Eleonora wrote it, almost on her own.
+
+Era stata la bibliotecaria della regina. Poi la regina aveva cominciato a temere i libri, e lei era finita in prigione. Ne uscì nel gennaio del 1799: il re era scappato in Sicilia, e Napoli diventava una repubblica. = She had been the queen's librarian. Then the queen had begun to fear books, and she had ended up in prison. She came out in January 1799: the king had fled to Sicily, and Naples was becoming a republic.
+
+«Il popolo non ci legge» le dicevo. «Non sa leggere.» Lei lo sapeva. Già nel secondo numero chiedeva testi in napoletano, da leggere *ad alta voce* nelle piazze. Voleva *convincere* la gente, non comandarla. Ma non è facile convincere chi ha fame con la parola «libertà». = "The people don't read us," I used to tell her. "They can't read." She knew. As early as the second issue she was asking for texts in Neapolitan, to be read aloud in the squares. She wanted to persuade people, not to command them. But it isn't easy to persuade the hungry with the word "freedom".
+
+A giugno la repubblica cadde. Eleonora era già su una nave per la Francia: la fecero scendere. = In June the republic fell. Eleonora was already on a ship for France: they made her get off.
+
+Il 20 agosto, in piazza Mercato, salì sul *patibolo* per ultima. Aveva chiesto un caffè. Poi disse un verso di Virgilio, in latino. Io il latino non lo so: me lo sono fatto tradurre. «Forse un giorno ci farà bene ricordare anche questo.» = On 20 August, in piazza Mercato, she was the last to climb the scaffold. She had asked for a coffee. Then she spoke a line of Virgil's, in Latin. I don't know Latin: I had it translated. "Perhaps one day it will do us good to remember even this."
+
+Mia moglie insiste perché io venda i caratteri di piombo. Non mi lascio *dissuadere*. Certe sere compongo il numero trentasei. = My wife keeps insisting that I sell the lead type. I won't be talked out of it. Some evenings I set issue thirty-six.
+? Chi racconta questa storia? {L'uomo che stampava il giornale | Il marito di Eleonora | Un soldato del re}
+? Perché servivano testi in napoletano? {Perché il popolo li capisse | Perché costavano meno | Perché li chiedeva la regina}
+? Che cosa fa ancora chi racconta, certe sere? {Prepara un numero che non uscirà | Studia il latino | Vende i vecchi giornali}
+
+### Lingua
+#### Un verbo, una preposizione
+| | + infinito | + frase |
+|---|---|---|
+| **convincere** qualcuno | **a** *restare* | **che** *è tardi* |
+| **insistere** | **per** *pagare* | **perché** *tu **paghi*** |
+| **sconsigliare** a qualcuno | **di** *uscire* | |
+| **dissuadere** qualcuno | **dal** *firmare* | |
+
+- *L'ho convinta **a** venire*: verrà. · *L'ho convinta **che** avevo ragione*: ci crede.
+- Con un nome: *L'ho convinta **della** mia idea.*
+---
+#### Dal dolce al duro
+- *Ti va di…?* → *Dai, vieni!* → ***Dammi retta.*** → ***Non te ne pentirai.*** → ***Fa' come vuoi.***
+- *Fa' come vuoi* non è un permesso: vuol dire *stai sbagliando*.
+---
+#### Chi cede e chi no
+- ***farsi convincere***, ***lasciarsi convincere***: *Alla fine **mi sono fatto convincere**.*
+- ***non sentire ragioni***: *Gliel'ho spiegato, ma **non sente ragioni**.*
+- ***non c'è verso di*** + infinito: ***Non c'è verso di** fargli cambiare idea.*
+
+> Dentro **convincere** c'è *vincere*. Ma la vittoria più bella è quando l'altro crede di averci pensato da solo.
+
+### Parole
+il numero = issue, copy [m; di un giornale, di una rivista]
+comporre = to set in type, to compose [v; ho composto]
+ad alta voce = aloud [espr; ≠ a bassa voce]
+convincere = to convince, to persuade [v; ho convinto; convincere qualcuno a + infinito]
+il patibolo = scaffold, gallows [m]
+dissuadere = to dissuade, to talk out of [v; ho dissuaso; dissuadere qualcuno da]
+
+### Esercizi
+? L'ho convinto ___ restare a cena. {a | di | per} = I persuaded him to stay for dinner.
+? Mia madre insiste perché io ___ il cappotto. {metta | metto | mettere} = My mother keeps insisting that I put my coat on.
+? Il medico l'ha dissuaso ___ partire. {dal | di | per} = The doctor talked him out of leaving.
+? «Fa' come vuoi.» Che cosa pensa, di solito, chi lo dice? {Che stai sbagliando | Che hai ragione | Che decidi sempre bene} = "Do as you like." What is the speaker usually thinking?
+? Quale frase cerca di convincere? {«Dammi retta, non te ne pentirai.» | «Non so che dirti.» | «Ci devo pensare.»} = Which sentence is trying to persuade?
+> Una preposizione: Mi hanno sconsigliato ___ comprare quella casa. → di = They advised me against buying that house.
+> Il participio: Il suo discorso non mi ha ___ (convincere). → convinto / convinta = His speech didn't convince me.
+> Una parola: Leggi ad alta ___, per favore. → voce = Read aloud, please.
+! Ha insistito di pagare lui il conto. → insistito di > insistito per = He insisted on paying the bill.
+~ Non c'è verso di fargli cambiare idea. = There's no way to make him change his mind.
+@ Gliel'ho spiegato in tutti i modi, ma non sente ragioni. → Ha cambiato idea? {No, per niente | Sì, subito | Solo un po'} = I've explained it to him every way I can, but he won't listen to reason.
+& convincere = a fare qualcosa | insistere = per fare qualcosa | sconsigliare = di fare qualcosa | dissuadere = dal fare qualcosa
+
+### Costruisci
+L'ho convinta a venire con noi. = I persuaded her to come with us.
+Insiste perché io legga ad alta voce. | Insiste perché legga ad alta voce. | Insiste che io legga ad alta voce. = He insists that I read aloud.
+Ti sconsiglio di uscire stasera. | Ti sconsiglio di uscire questa sera. = I'd advise you against going out tonight. (to a friend)
+Dammi retta: non te ne pentirai. | Dai retta a me: non te ne pentirai. = Listen to me: you won't regret it. (to a friend)
+Alla fine mi sono fatto convincere. | Alla fine mi sono fatta convincere. | Alla fine mi sono lasciato convincere. | Alla fine mi sono lasciata convincere. = In the end I let myself be persuaded.
+Nessuno riuscì a dissuaderla. | Nessuno è riuscito a dissuaderla. = Nobody managed to talk her out of it.
+
+## 230 | Quattro giornate | Figurati, ci mancherebbe, macché: reagire
+img: plebiscito
+goal: Rispondere al volo con due parole: sorpresa, conferma, rifiuto, sollievo.
+breve: ***Ma va'!*** · ***Figurati se…*** · ***Neanche per sogno!***: non ci credo, non lo faccio.
+breve: ***Hai voglia!*** · ***Come no!***: certo, e di più.
+breve: ***E ti pareva!*** · ***Meno male!*** · ***Era ora!***: lo sapevo; che sollievo; finalmente.
+vedi: dialogo:d09, cultura:c03, luogo:vesuvio
+parla: Un'amica ti racconta la sua giornata tremenda. Rispondi solo con reazioni: almeno sei, tutte diverse.
+
+### Storia
+28 settembre 1943. Un vicolo di Napoli, due balconi uno di fronte all'altro. = 28 September 1943. An alley in Naples, two balconies facing each other.
+
+«Titina! Che sono questi spari?» = "Titina! What's that shooting?"
+«È cominciata. Al Vomero hanno fatto le barricate.» = "It's started. Up at the Vomero they've built barricades."
+«*Ma va'|ma va'!*!» = "No way!"
+«Te lo giuro. E tuo marito dov'è?» = "I swear. And where's your husband?"
+«*Figurati se* te lo dico dal balcone.» = "As if I'd tell you from the balcony."
+«Ma è nascosto bene?» = "But is he well hidden?"
+«*Hai voglia|hai voglia!*! I tedeschi ne volevano trentamila, da portare a lavorare in Germania. Se ne sono presentati centocinquanta.» = "You bet he is! The Germans wanted thirty thousand, to take off to work in Germany. A hundred and fifty turned up."
+«Senti, serve roba pesante per chiudere il vicolo. Tu che hai?» = "Listen, we need heavy stuff to block the alley. What have you got?"
+«L'*armadio* di mia *suocera*.» = "My mother-in-law's wardrobe."
+«Buttalo giù.» = "Throw it down."
+«È di *noce|il noce*!» = "It's walnut!"
+«Meglio.» = "Even better."
+«E i piatti?» = "What about the plates?"
+«*Ci mancherebbe altro*! I piatti restano dove sono.» = "I should think not! The plates stay where they are."
+Un rumore tremendo. Polvere. = A tremendous crash. Dust.
+
+1° ottobre, nove e mezza del mattino. Entrano gli inglesi, e di tedeschi non ce n'è più nemmeno uno. In mezzo al vicolo c'è un armadio di noce. = 1 October, half past nine in the morning. The British come in, and there isn't a single German left. In the middle of the alley there's a walnut wardrobe.
+
+«Concetta! È finita!» = "Concetta! It's over!"
+«Meno male… E Gennarino, quello che faceva il commesso?» = "Thank goodness… And Gennarino, the boy who worked in the shop?"
+Titina non risponde. Aveva undici anni. = Titina doesn't answer. He was eleven.
+Restano zitte tutte e due, a guardare giù. = They both stay silent, looking down.
+«E tua suocera?» chiede poi Titina. «Per l'armadio?» = "And your mother-in-law?" asks Titina after a while. "About the wardrobe?"
+«Ha detto che *era ora|era ora!*. Non le era mai piaciuto.» = "She said it was about time. She'd never liked it."
+? Perché il marito di Concetta è nascosto? {Perché i tedeschi cercano uomini da portare via | Perché ha litigato con la moglie | Perché ha rubato un armadio}
+? A che cosa serve l'armadio? {A chiudere il vicolo | A nascondere i piatti | A fare un regalo agli inglesi}
+? Che cosa capiamo di Gennarino? {Che non tornerà | Che è partito per la Germania | Che lavora ancora nel negozio}
+
+### Lingua
+#### Due parole, e hai già risposto
+| | |
+|---|---|
+| **non ci credo** | *Ma va'! · Ma dai! · Non ci posso credere!* |
+| **certo** | *Hai voglia! · Come no! · Altroché!* |
+| **no** | *Neanche per sogno! · Non se ne parla!* |
+| **lo sapevo** | *E ti pareva!* |
+| **finalmente** | *Era ora! · Meno male!* |
+
+Attenzione: *Come no!* detto con la faccia sbagliata vuol dire *no*.
+---
+#### «Figurati», tre mestieri
+- *Grazie!* → ***Figurati!*** = prego
+- *Disturbo?* → ***Figurati!*** = per niente
+- ***Figurati se** viene!* = non verrà di sicuro (+ indicativo)
+
+Con il Lei: ***Si figuri!***
+---
+#### «Ci mancherebbe», due mestieri e mezzo
+- *Posso sedermi?* → ***Ci mancherebbe!*** = ma certo, prego
+- *Pago io.* → ***Ci mancherebbe altro!*** = non se ne parla
+- ***Ci mancava solo questa!*** = un altro guaio, e proprio adesso
+
+> **Hai voglia!** non parla di desideri. *Il pane basta per tutti? — Hai voglia!* Ce n'è anche troppo.
+
+### Parole
+ma va'! = no way!, you don't say! [inter]
+figurati se = as if… [espr; figurati se ci vado]
+hai voglia! = you bet!, and how! [inter]
+l'armadio = wardrobe [m]
+la suocera = mother-in-law [f]
+il noce = walnut tree, walnut wood [m; la noce è il frutto]
+ci mancherebbe altro = I should think not!, no way [espr]
+era ora! = about time! [inter]
+
+### Esercizi
+? «Grazie mille del passaggio!» Come rispondi? {«Figurati!» | «E ti pareva!» | «Era ora!»} = "Thanks so much for the lift!" How do you reply?
+? «Basta la pasta per tutti?» «___ Ne ho fatta un chilo.» {Hai voglia! | E ti pareva! | Neanche per sogno!} = "Is there enough pasta for everyone?" "Plenty! I've made a kilo."
+? Piove proprio il giorno del picnic. Che cosa dici? {«E ti pareva!» | «Come no!» | «Figurati!»} = It rains on the very day of the picnic. What do you say?
+? Dopo un'ora arriva l'autobus. Che cosa dici? {«Era ora!» | «Ma va'!» | «Hai voglia!»} = After an hour the bus arrives. What do you say?
+? Ti chiedono di lavorare a Natale e non vuoi. Che cosa rispondi? {«Neanche per sogno!» | «Come no!» | «Meno male!»} = They ask you to work at Christmas and you don't want to. What do you answer?
+> Una parola: Figurati ___ gli presto la macchina! → se = As if I'd lend him my car!
+> Una parola: Hanno ritrovato il gatto: ___ male! → meno = They've found the cat: thank goodness!
+> Con il Lei: «La disturbo?» «Ma no, si ___ (figurarsi)!» → figuri = "Am I disturbing you?" "Not at all!"
+! Figurati se venga: è pigrissimo. → venga > viene = As if he'd come: he's incredibly lazy.
+~ Meno male che nessuno si è fatto male. = Thank goodness nobody got hurt.
+@ Tuo fratello ha lavato i piatti? Ma va'! → Che cosa prova chi parla? {Sorpresa | Paura | Rabbia} = Your brother washed the dishes? No way!
+& sorpresa = Ma va'! | conferma = Altroché! | rifiuto = Non se ne parla! | sollievo = Meno male!
+
+### Costruisci
+Figurati se te lo dico dal balcone! = As if I'd tell you from the balcony!
+Te lo giuro, non ne sapevo niente. | Te lo giuro: non ne sapevo niente. | Ti giuro, non ne sapevo niente. | Ti giuro che non ne sapevo niente. | Te lo giuro, non ne sapevo nulla. = I swear, I knew nothing about it. (to a friend)
+Buttate giù l'armadio, ma i piatti restano qui! | Buttate giù l'armadio, ma i piatti restano qua! | Butta giù l'armadio, ma i piatti restano qui! | Butta giù l'armadio, ma i piatti restano qua! = Throw the wardrobe down, but the plates stay here!
+L'armadio di mia suocera era di noce. | L'armadio di mia suocera era in noce. = My mother-in-law's wardrobe was made of walnut.
+Era ora che arrivassi! | Era ora che arrivaste! | Era ora che arrivasse! = It was about time you got here! // **È ora che** vuole il congiuntivo, anche quando brontola.
+Pago io, ci mancherebbe altro! | Ci mancherebbe altro, pago io! | Offro io, ci mancherebbe altro! = I'm paying, I won't hear of it!
+
+## 231 | Ripasso della settimana 33
+img: vesuvio
+
+### Romanzo | 33 | Chi tace sta cantando | Napoli, Rione Sanità
+Da Agnone in poi la lettera viaggiò nella tasca interna della mia giacca. La toccavo ogni dieci minuti, come si fa con il passaporto. Il telefono di Adele, intanto, squillava a vuoto. = From Agnone onwards the letter travelled in the inside pocket of my jacket. I touched it every ten minutes, the way you do with a passport. Adele's phone, meanwhile, rang and rang.
+
+Don Ciro stava seduto davanti a una porta blu, sotto un cartellone dipinto a quadretti, come un fumetto gigante. Per sessant'anni aveva raccontato storie nelle piazze, con una bacchetta in mano. Gli dissi chi ero e che cosa cercavo. Non rispose. Indicò una sedia, poi l'orecchio, poi il vicolo. = Don Ciro was sitting in front of a blue door, under a poster painted in little squares, like a giant comic strip. For sixty years he had told stories in the squares, with a pointer in his hand. I told him who I was and what I was looking for. He didn't answer. He pointed to a chair, then to his ear, then to the alley.
+
+Ascoltai. Un motorino, una radio, due donne che parlavano da un balcone all'altro, qualcuno che batteva un tappeto. Dopo cinque minuti mi accorsi che andavano tutti a tempo. = I listened. A moped, a radio, two women talking from one balcony to the other, someone beating a carpet. After five minutes I realised they were all keeping time.
+«In questa città» dissi «anche chi tace sta cantando.» = "In this city," I said, "even those who keep quiet are singing."
+Allora prese la parola. = Then he took the floor.
+
+«Siamo nel gennaio del '62. Piove. Bussano. E chi ti arriva? L'amico del registratore! Solo che tre mesi prima parlava con tutti, e adesso non diceva una parola. Gli chiedo qualcosa? Macché. Gli do un letto.» = "It's January '62. It's raining. There's a knock. And who should turn up? Our friend with the tape recorder! Only three months earlier he was talking to everybody, and now he wasn't saying a word. Do I ask him anything? No chance. I give him a bed."
+
+Tommaso era rimasto a Napoli un anno e mezzo, a registrare matrimoni. Vendeva il nastro agli sposi. Diceva che le promesse vanno conservate bene, perché la gente se le dimentica. = Tommaso had stayed in Naples for a year and a half, recording weddings. He sold the tape to the newlyweds. He used to say that promises have to be kept somewhere safe, because people forget them.
+
+«E la bobina?» chiesi. = "And the reel?" I asked.
+Don Ciro abbassò gli occhi. L'aveva nascosta dietro una statua di Sant'Antonio, perché fosse al sicuro. Ma davanti ai santi, si sa, c'è sempre una candela. La numero 14 era nera da un lato, come un pane dimenticato nel forno. = Don Ciro lowered his eyes. He had hidden it behind a statue of St Anthony, so that it would be safe. But in front of saints, as everyone knows, there's always a candle. Number 14 was black on one side, like a loaf forgotten in the oven.
+
+Gli mostrai la busta. Studiò a lungo quella parola scritta in rosso. = I showed him the envelope. He studied that word written in red for a long time.
+«Ho passato la vita a leggere le facce» disse. «Le scritture sono uguali. Questa mano non era cattiva, signorina. Tremava.» = "I've spent my life reading faces," he said. "Handwriting is just the same. This hand wasn't wicked, signorina. It was shaking."
+? Che cosa fa don Ciro, prima di parlare? {Fa ascoltare il vicolo a Emma | Le chiede un documento | Le canta una canzone}
+? Che lavoro fece Tommaso a Napoli? {Registrava matrimoni | Raccontava storie | Vendeva candele}
+? Perché la bobina è bruciata? {Era vicino a una candela | Era rimasta nel forno | L'aveva bruciata Tommaso}
+? Che cosa nota don Ciro sulla busta? {La mano che ha scritto tremava | L'indirizzo è sbagliato | La lettera è stata aperta}
+
+### Costruisci
+Prese la parola e non la restituì più. | Prese la parola e non la restituì mai più. | Ha preso la parola e non l'ha più restituita. = He took the floor and never gave it back.
+Non c'è verso di convincerlo a venire. | Non c'è modo di convincerlo a venire. = There's no way to persuade him to come.
+È una vita che non scendiamo in piazza. | Non scendiamo in piazza da una vita. = We haven't taken to the streets for ages.
+Figurati se mi faccio convincere! | Figurati se mi lascio convincere! = As if I'd let myself be persuaded!
+L'aveva nascosta dietro una statua, perché fosse al sicuro. | L'aveva nascosto dietro una statua, perché fosse al sicuro. | L'aveva nascosta dietro una statua perché fosse al sicuro. = He had hidden it behind a statue, so that it would be safe.
+Fatto sta che nessuno risponde al telefono. | Il fatto è che nessuno risponde al telefono. = The fact is, nobody's answering the phone.
+
+### Tocca a te | Una leggenda, a voce
+it: Racconta una leggenda del posto dove vivi (o inventane una) come se parlassi a due amici, in macchina, fermi nel traffico. Da 100 a 160 parole.
+en: Tell a legend from the place where you live (or make one up) as if you were talking to two friends, in the car, stuck in traffic. From 100 to 160 words.
+- Racconta al presente, con frasi corte.
+- Fatti almeno una domanda da solo: «E che fa?», «E chi ti arriva?»
+- Interrompiti una volta e riprendi il filo.
+- Chiudi con «fatto sta che».
+modello: Allora, state a sentire. Dalle mie parti, in Cornovaglia, c'è un paesino di quattro case che si chiama Zennor. In chiesa c'è una panca di legno, e sulla panca, scolpita, c'è una sirena. Una sirena in chiesa! E che ci fa? Dunque: ogni domenica entra una donna bellissima, che nessuno conosce. Si siede in fondo e ascolta. Chi? Matthew, il ragazzo che canta meglio di tutti. Lui la guarda. Lei lo guarda. Scusate, è verde… no, niente, non si muove nessuno. Dove eravamo rimasti? Ah, lui la guarda. Una sera la segue giù per il sentiero, fino agli scogli. E poi? E poi basta: non l'ha più visto nessuno. Dicono che d'estate, quando il mare è calmo, si senta cantare, là sotto. In due. Sarà vero? Non lo so. Fatto sta che la panca c'è ancora, e che a Zennor, da allora, chi è intonato canta piano.

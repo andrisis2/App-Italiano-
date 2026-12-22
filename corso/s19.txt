@@ -1,0 +1,562 @@
+# Settimana 19 | Siena, Pisa, Lucca, Livorno | The participle and the long sentence | Toscana
+
+## 127 | Novanta secondi: il Palio | Finita la corsa: il participio assoluto
+img: campo
+goal: Fold a whole clause into two words: finita la corsa, caduto il fantino, letta la lettera.
+breve: **Participle + noun** = once that was done: ***finita la corsa**, tornammo a casa*.
+breve: It agrees with **its own noun**: *lett**a** la lettera · spent**i** i fuochi · arrivat**e** le ragazze*.
+breve: Written, brisk, a bit literary. Spoken: *quando è finita la corsa…*
+vedi: gym:g11, ref:r011, luogo:campo, lettura:l07
+parla: Raccontami novanta secondi che non dimenticherai mai, come in una telecronaca.
+
+### Storia
+Tutti guardano i *fantini|il fantino*. = Everybody looks at the jockeys.
+Io sono quello sotto. = I'm the one underneath.
+
+Tirati a sorte i dieci cavalli, io sono toccato a una contrada che non vinceva da vent'anni. = Once the ten horses had been drawn by lot, I went to a contrada that hadn't won for twenty years.
+Per quattro giorni ho vissuto come un re: una *stalla* pulita, acqua fresca, e un uomo che mi dormiva accanto per non farmi avvelenare. = For four days I lived like a king: a clean stable, fresh water, and a man who slept beside me so that nobody could poison me.
+
+Il pomeriggio della corsa mi hanno portato in chiesa. = On the afternoon of the race they took me to church.
+Finita la *preghiera*, il prete mi ha guardato negli occhi: «Vai, e torna vincitore!». = Once the prayer was over, the priest looked me in the eye: "Go, and come back a winner!"
+
+Poi la piazza. = Then the square.
+Caduta la corda, non ho sentito più niente. = Once the rope had dropped, I heard nothing more.
+Alla prima *curva* il mio fantino è volato contro un materasso. = At the first bend my jockey flew into a mattress.
+Partito lui, sono partito davvero anch'io. = With him gone, I really got going too.
+Gli altri si prendevano a *frustate|la frustata*; io, non avendo più nessuno sopra, correvo e basta. = The others were lashing out at each other; I, with nobody on my back any more, simply ran.
+Tre giri, novanta secondi. = Three laps, ninety seconds.
+Passato il *traguardo*, mezzo quartiere mi ha baciato il naso, piangendo. = Once I'd passed the finishing line, half the neighbourhood kissed me on the nose, in tears.
+
+Qui il cavallo può vincere da solo. = Here the horse can win on his own.
+Il fantino no. = The jockey can't.
+Alla cena della vittoria mi hanno messo *a capotavola*. = At the victory dinner they put me at the head of the table.
+Lui era seduto un po' più in là. = He was sitting a little further down.
+? Chi racconta? {Un cavallo | Un fantino | Un prete}
+? Che cosa succede alla prima curva? {Il fantino cade | Il cavallo si ferma | La corsa finisce}
+? Perché il cavallo può festeggiare lo stesso? {Vince anche senza fantino | È arrivato secondo | Il fantino è risalito}
+
+### Lingua
+#### Two words, one clause
+
+| Full clause | Participle |
+|---|---|
+| *Dopo che la corsa fu finita…* | ***Finita la corsa**…* |
+| *Quando ebbe letto la lettera…* | ***Letta la lettera**…* |
+| *Dopo che il fantino era caduto…* | ***Caduto il fantino**…* |
+
+The participle comes **first** and agrees with **its noun**: *spent**i** i fuochi, chius**a** la porta, arrivat**e** le ragazze.*
+---
+#### Which verbs can do it?
+
+- Verbs with an object: *lett**a** la lettera, fatt**i** i compiti.*
+- Verbs with *essere*: *arrivat**a** a casa, Marta si sdraiò.*
+- **Not** verbs like *dormire, telefonare, camminare*: ✗ *~~dormito~~* → *dopo aver dormito*.
+
+#### Pronouns hang on (literary)
+***Vistala**, le corse incontro.* = On seeing her…
+
+> The proverb: ***Passata la festa, gabbato lo santo***: once the feast is over, the saint is forgotten. For people whose promises last until they've got what they want.
+
+### Parole
+il fantino = jockey [m]
+la stalla = stable, cowshed [f]
+la preghiera = prayer [f; pregare; prego!]
+la curva = bend, curve; the stands behind the goal [f]
+la frustata = lash (of a whip) [f; la frusta, whip (also in the kitchen: whisk)]
+il traguardo = finishing line; goal, milestone [m; tagliare il traguardo]
+a capotavola = at the head of the table [espr]
+
+### Esercizi
+? ___ la cena, tutti si misero a cantare. {Finita | Finito | Finendo} = Once dinner was over, everybody started singing.
+? ___ le luci, il film cominciò. {Spente | Spento | Spegnendo} = Once the lights were off, the film began.
+? ___ a casa, Anna si tolse le scarpe. {Arrivata | Arrivato | Arrivando a} = Once she got home, Anna took off her shoes.
+? ___ i bambini, finalmente ci sedemmo. {Addormentati | Addormentato | Addormentando} = Once the children had fallen asleep, we finally sat down.
+? Dopo ___ tre ore, ero come nuova. {aver dormito | dormita | dormito} = After sleeping for three hours, I was as good as new.
+> Riduci: Dopo che ebbe letto la lettera, uscì. → ___ la lettera, uscì. → Letta = Having read the letter, he went out.
+> Riduci: Quando ebbero chiuso i negozi, la città si svuotò. → ___ i negozi, la città si svuotò. → Chiusi = Once the shops had closed, the city emptied.
+> Riduci: Quando fu tornata la luce, ridemmo. → ___ la luce, ridemmo. → Tornata = Once the light had come back, we laughed.
+! Finito la guerra, tornarono a casa. → Finito > Finita = Once the war was over, they went home.
+~ Passata la festa, gabbato lo santo. = Once the feast is over, the saint is forgotten.
+@ Tagliato il traguardo, scoppiò a piangere. → Quando ha pianto? {Dopo la fine della corsa | Durante la corsa | Prima della corsa} = Once over the finishing line, she burst into tears.
+& il fantino = a cavallo | la stalla = per gli animali | il traguardo = alla fine | la preghiera = in chiesa
+
+### Costruisci
+Finita la partita, scendemmo tutti in piazza. | Finita la partita, siamo scesi tutti in piazza. | Finita la partita, siamo scese tutte in piazza. = Once the match was over, we all went down to the square.
+Arrivata in cima, si accorse di aver perso le chiavi. | Arrivata in cima, si è accorta di aver perso le chiavi. = Once she got to the top, she realised she'd lost the keys.
+Fatti i conti, non ci conviene. = All things considered, it isn't worth our while.
+Salutati gli amici, salì sul treno. | Salutati gli amici, è salito sul treno. | Salutati gli amici, è salita sul treno. = Having said goodbye to her friends, she got on the train.
+A capotavola si siede sempre la nonna. | A capotavola si siede sempre nonna. = It's always grandma who sits at the head of the table.
+Il cavallo tagliò il traguardo senza fantino. | Il cavallo ha tagliato il traguardo senza fantino. = The horse crossed the finishing line without a jockey.
+
+## 128 | Il Buon Governo | Le lettere scritte da lui: il participio al posto della relativa
+img: campo
+goal: Trade «che è stato…» for a single participle: i campi coltivati, le lettere arrivate ieri.
+breve: *Il quadro che **è stato dipinto** da lui* → *il quadro **dipinto** da lui*.
+breve: Also with **essere** verbs, unlike English: *i turisti **arrivati** ieri* = the tourists **who arrived** yesterday.
+breve: Not with *telefonare, dormire, ridere…*: *la donna **che ha telefonato***.
+vedi: gym:g14, ref:r012, luogo:campo
+parla: Descrivi la tua città ideale come in un annuncio immobiliare. E poi quella da cui scapperesti.
+
+### Storia
+AFFITTASI città dipinta, centro di Siena, Palazzo Pubblico, primo piano. = TO LET: painted city, central Siena, Palazzo Pubblico, first floor.
+Costruita nel 1338 da Ambrogio Lorenzetti, molto *luminosa*, mai *ristrutturata|ristrutturare* del tutto. = Built in 1338 by Ambrogio Lorenzetti, very bright, never fully renovated.
+
+Circondata da mura rosa e da colline coltivate, offre botteghe ben fornite, una scuola frequentata da ragazzi attenti, un cantiere sempre aperto e un *corteo* di nozze ogni mattina. = Surrounded by pink walls and cultivated hills, it offers well-stocked shops, a school attended by attentive pupils, a building site that's always busy and a wedding procession every morning.
+In piazza si balla tenendosi per mano. = In the square people dance hand in hand.
+Gli *inquilini|l'inquilino* sono pregati di non litigare: la città è tenuta insieme da una corda, passata di mano in mano da ventiquattro cittadini. = Tenants are requested not to quarrel: the city is held together by a rope, passed from hand to hand by twenty-four citizens.
+Se uno la lascia, viene giù tutto. = If one lets go, the whole thing comes down.
+*Custode|il custode* del palazzo: la Pace, una signora vestita di bianco, sdraiata su *un mucchio di* armi. = Caretaker of the building: Peace, a lady dressed in white, lying on a heap of weapons.
+
+Stessa stanza, parete di fronte: altra città, prezzo *trattabile*. = Same room, opposite wall: another city, price negotiable.
+Governata da un signore con le corna. = Governed by a gentleman with horns.
+Case bruciate, campi abbandonati; unica bottega rimasta aperta, quella delle armi. = Burnt houses, abandoned fields; only shop left open: the one that makes weapons.
+
+Avviso: le due città distano pochi passi. = Please note: the two cities are only a few steps apart.
+Il trasloco dall'una all'altra, in genere, è più rapido del previsto. = Moving from one to the other is generally quicker than expected.
+? Che tipo di testo imita la storia? {Un annuncio immobiliare | Una guida turistica | Una lettera}
+? Che cosa rappresenta la corda? {L'accordo fra i cittadini | La prigione | Le tasse}
+? Che cosa vuol dire l'avviso finale? {È facile passare dal buon governo al cattivo | Le stanze sono piccole | Il trasporto è compreso}
+
+### Lingua
+#### Drop «che è stato»
+
+| With **che** | With the participle |
+|---|---|
+| *le lettere **che sono state scritte** da lui* | *le lettere **scritte** da lui* |
+| *una città **che è circondata** da mura* | *una città **circondata** da mura* |
+| *il pacco **che è arrivato** ieri* | *il pacco **arrivato** ieri* |
+
+The last line is where English gives up: ✗ *the parcel arrived yesterday*. Italian does it with **every verb that takes essere**: *i turisti **scesi** dal pullman, una moda **nata** a Milano.*
+---
+#### Where it doesn't work
+
+- *Avere* verbs without an object: *la donna **che ha telefonato*** (✗ *telefonata*).
+- When someone is doing it now: *l'uomo **che sta dormendo***.
+
+#### Small ads love participles
+***Affittasi / Vendesi** bilocale **arredato**, **ristrutturato**, ben **collegato**. **Cercasi** cameriera…*
+*Affittasi* = *si affitta*: the **si** hides at the end.
+
+> Add **appena, mai, ben, mal**: *pane **appena sfornato**, un silenzio **mai sentito**, un lavoro **ben fatto**, un appartamento **mal ridotto**.*
+
+### Parole
+luminoso = bright, full of light [agg; la luce]
+ristrutturare = to renovate, to refurbish [v; la ristrutturazione]
+il corteo = procession; march, demonstration [m]
+l'inquilino = tenant [m; l'inquilina; il padrone di casa]
+il custode = caretaker, custodian [m; la custode; custodire]
+un mucchio di = a heap of; lots of [espr; un mucchio di soldi]
+trattabile = negotiable [agg; trattare sul prezzo, to haggle]
+
+### Esercizi
+? Le foto ___ da mia zia sono bellissime. {scattate | che scattate | scattando} = The photos taken by my aunt are beautiful.
+? I passeggeri ___ ieri sono ancora all'aeroporto. {arrivati | arrivanti | che arrivati} = The passengers who arrived yesterday are still at the airport.
+? La signora ___ stamattina richiamerà domani. {che ha telefonato | telefonata | telefonando} = The lady who phoned this morning will call back tomorrow.
+? ___ camera singola, zona università. {Affittasi | Si affittasi | Affitta} = Single room to let, university area.
+? È un borgo ___ da boschi. {circondato | che circondato | circondante} = It's a village surrounded by woods.
+> Riduci: Il romanzo che è stato scritto in prigione. → Il romanzo ___ in prigione. → scritto = The novel written in prison.
+> Riduci: Le leggi che sono nate dopo la guerra. → Le leggi ___ dopo la guerra. → nate = The laws born after the war.
+> Allarga: I libri rimasti sullo scaffale. → I libri che ___ sullo scaffale. → sono rimasti = The books that were left on the shelf.
+! Il pane sfornato appena è ancora caldo. → sfornato appena > appena sfornato = The freshly baked bread is still warm.
+~ Cercasi custode con esperienza, no perditempo. = Caretaker wanted, experience required, no time-wasters.
+@ Prezzo trattabile. → Che cosa posso fare? {Chiedere uno sconto | Pagare in ritardo | Niente} = Price negotiable.
+& l'inquilino = paga l'affitto | il custode = sorveglia il palazzo | il corteo = sfila per strada | il mucchio = si accumula
+
+### Costruisci
+Le case costruite negli anni Sessanta non hanno l'ascensore. = The houses built in the sixties don't have a lift.
+Gli inquilini arrivati a marzo sono già andati via. | Gli inquilini arrivati a marzo se ne sono già andati. = The tenants who arrived in March have already left.
+È una città governata bene ma abitata da scontenti. | È una città ben governata ma abitata da scontenti. = It's a well-governed city, but inhabited by malcontents.
+Vendesi appartamento luminoso, ristrutturato da poco. | Vendesi appartamento luminoso, appena ristrutturato. = Bright, recently renovated flat for sale.
+Chi è l'uomo seduto accanto al custode? | Chi è quell'uomo seduto accanto al custode? = Who's the man sitting next to the caretaker?
+Ho un mucchio di cose da fare. = I've got heaps of things to do.
+
+## 129 | La torre storta | Una volta arrivati, appena letto
+img: pisa
+goal: Sharpen the timing: una volta arrivati, appena finito; and open sentences with visto che, detto questo.
+breve: ***Una volta** + participle* = once: ***una volta arrivati**, telefonateci*.
+breve: ***(Non) appena** + participle* = as soon as: ***appena finito** di mangiare, si alzò*.
+breve: Fossils you already use: ***visto che, dato che, detto questo, tutto sommato, a conti fatti***.
+vedi: gym:g11, ref:r011, luogo:pisa
+parla: Un errore che, tutto sommato, è diventato la tua fortuna: racconta.
+
+### Storia
+Paziente: la Torre. = Patient: the Tower.
+Età al momento del *ricovero*: 817 anni. = Age on admission: 817.
+Sintomi: pende. = Symptoms: she leans.
+
+Storia clinica. = Medical history.
+La malattia comincia da bambina: arrivati al terzo piano, i muratori si accorgono che il terreno cede. = The illness begins in childhood: having reached the third floor, the bricklayers notice that the ground is giving way.
+Scoppia una guerra, il cantiere si ferma per un secolo: per fortuna, perché il terreno, lasciato in pace, *si indurisce|indurirsi*. = War breaks out, work stops for a century: luckily, because the ground, left in peace, hardens.
+Una volta ripreso il lavoro, per nascondere il difetto fanno i piani nuovi più alti da una parte. = Once work has started again, to hide the defect they make the new floors taller on one side.
+Risultato: la paziente è storta e pure un po' a banana. = Result: the patient is crooked and a bit banana-shaped as well.
+Nel 1934 il capo del governo, offeso da quella torre, ordina un'*iniezione* di cemento. = In 1934 the head of government, offended by that tower, orders an injection of cement.
+Appena fatta l'iniezione, la paziente *peggiora|peggiorare*. = The injection hardly given, the patient gets worse.
+
+7 gennaio 1990: ricovero d'urgenza. = 7 January 1990: emergency admission.
+Si prova con il *piombo*, a tonnellate. = They try lead, tons of it.
+Poi, nel 1999, la cura giusta: non spingere la torre, ma togliere un po' di terra dal lato opposto, una cucchiaiata alla volta. = Then, in 1999, the right cure: not pushing the tower, but taking away a little earth from the opposite side, one spoonful at a time.
+Tolta la terra, la paziente *si raddrizza|raddrizzarsi* di una quarantina di centimetri. = Once the earth is removed, the patient straightens up by about forty centimetres.
+
+Dicembre 2001: *dimessa|dimettere*. = December 2001: discharged.
+Una volta guarita del tutto, però, chi verrebbe a trovarla? = Once completely cured, though, who would come and visit her?
+I medici si sono fermati in tempo. = The doctors stopped in time.
+? Che forma ha questa storia? {Una cartella clinica | Una lettera | Una ricetta}
+? Perché l'interruzione dei lavori fu una fortuna? {Il terreno diventò più solido | Trovarono i soldi | La torre si raddrizzò}
+? Perché i medici non hanno raddrizzato del tutto la torre? {La gente viene a vederla perché è storta | Era impossibile | Mancava il tempo}
+
+### Lingua
+#### Two little boosters
+
+| | |
+|---|---|
+| ***una volta** + participle* | *Una volta **arrivati**, chiamateci.* = Once you've arrived… |
+| ***(non) appena** + participle* | ***Appena uscita**, si accorse di essere scalza.* |
+| ***subito dopo** + participle* | *subito dopo **mangiato*** |
+
+The participle agrees with the subject or with its noun: *una volta **aperta la porta***.
+With a full verb you can always say: ***non appena** ebbe aperto · **una volta che** hai finito*.
+---
+#### Participles that became connectors
+
+| | |
+|---|---|
+| ***visto che / dato che*** | since, seeing that |
+| ***detto questo*** | having said that |
+| ***tutto sommato*** | all things considered |
+| ***a conti fatti*** | when all's said and done |
+| ***detto fatto*** | no sooner said than done |
+| ***compreso, escluso*** | including, excluding (they agree: *spese **comprese***) |
+
+> *Una volta* on its own is *once (upon a time)* or *one time*: ***C'era una volta**… · **Una volta** qui era tutta campagna.*
+
+### Parole
+il ricovero = admission (to hospital) [m; essere ricoverato; also shelter]
+indurirsi = to harden, to go hard [v; duro]
+l'iniezione = injection [f; la puntura]
+peggiorare = to get worse [v; il contrario: migliorare]
+il piombo = lead (metal) [m; andare con i piedi di piombo: to tread carefully]
+raddrizzarsi = to straighten up [v; raddrizzare; dritto]
+dimettere = to discharge (from hospital) [v; dimettersi, to resign]
+
+### Esercizi
+? Una volta ___ in albergo, si buttarono sul letto. {arrivati | arrivando | arrivare} = Once they'd got to the hotel, they threw themselves on the bed.
+? ___ finito di piovere, usciamo. {Appena | Una volta che | Dopo} = As soon as it's stopped raining, we'll go out.
+? ___ che non rispondi, ti scrivo. {Visto | Vista | Vedendo} = Since you're not answering, I'm writing to you.
+? Tutto ___, è stata una bella giornata. {sommato | sommando | sommare} = All things considered, it was a nice day.
+? L'affitto è di 600 euro, spese ___. {comprese | compreso | comprendendo} = The rent is 600 euros, bills included.
+> Completa: Una volta ___ (aprire) la finestra, il gatto scappò. → aperta = Once the window was open, the cat escaped.
+> Completa: Appena ___ (tornare) a casa, Giulia accese la radio. → tornata = As soon as she got home, Giulia turned on the radio.
+> In due parole: Mi chiese un favore e io lo feci subito: detto ___! → fatto = No sooner said than done!
+! Una volta letto la lettera, la strappò. → letto > letta = Once he'd read the letter, he tore it up.
+~ In certe cose bisogna andare con i piedi di piombo. = In certain matters you have to tread carefully.
+@ Detto questo, gli voglio bene. → Che cosa ha fatto prima? {Lo ha criticato | Lo ha lodato | Lo ha salutato} = Having said that, I'm fond of him.
+& visto che = siccome | detto questo = però | tutto sommato = nell'insieme | detto fatto = subito
+
+### Costruisci
+Una volta guarita, tornerò a correre. | Una volta guarito, tornerò a correre. = Once I've recovered, I'll go back to running.
+Appena arrivati a Pisa, corsero a vedere la torre. | Appena arrivati a Pisa, sono corsi a vedere la torre. = As soon as they got to Pisa they ran to see the tower.
+Visto che il tempo peggiora, restiamo a casa. | Visto che il tempo sta peggiorando, restiamo a casa. | Dato che il tempo peggiora, restiamo a casa. = Since the weather is getting worse, let's stay at home.
+A conti fatti, è costato meno del previsto. | A conti fatti è costato meno del previsto. = When all's said and done, it cost less than expected.
+L'hanno dimessa dall'ospedale dopo una settimana. | È stata dimessa dall'ospedale dopo una settimana. = She was discharged from hospital after a week.
+Una volta tolto il quadro, il muro sembrava nudo. = Once the picture was taken down, the wall looked bare.
+
+## 130 | Puccini e l'opera senza finale | Dopo che ho, dopo aver, …to: scegliere la forma
+img: lucca
+goal: Choose among four ways of saying «after»: one speaker or two, chat or page.
+breve: **Same subject**: *dopo **aver letto*** · *avendo letto* · *letta la lettera*.
+breve: **Two subjects**: *dopo **che** lui **ha finito**…* · or the participle with its own noun: ***uscito lui**…*
+breve: ***Dopo che ebbe finito*** (trapassato remoto) lives only in books: recognise it.
+vedi: gym:g11, ref:r011, luogo:lucca, ref:r010
+parla: Hai mai lasciato qualcosa a metà: un libro, una lettera, un lavoro? Come sarebbe finito?
+
+### Storia
+Suono il *triangolo*. = I play the triangle.
+È un mestiere di *attesa*: conti duecento battute, colpisci, ricominci a contare. = It's a job that's all waiting: you count two hundred bars, strike, start counting again.
+
+Milano, 25 aprile 1926, prima di Turandot alla Scala. = Milan, 25 April 1926, first night of Turandot at La Scala.
+Puccini non c'era: era morto un anno e mezzo prima, a Bruxelles, dopo aver fumato tutta la vita, lasciando il finale in ventitré fogli di *appunti*. = Puccini wasn't there: he had died a year and a half before, in Brussels, after smoking all his life, leaving the ending on twenty-three sheets of notes.
+Dopo che lui era morto, un altro aveva scritto le ultime scene. = After his death, somebody else had written the last scenes.
+Toscanini, dopo averle lette, ne aveva tagliate parecchie pagine. = Toscanini, having read them, had cut quite a few pages.
+
+Terzo *atto*. = Third act.
+Liù, la schiava innamorata, si uccide per non parlare. = Liù, the slave girl in love, kills herself rather than talk.
+Portata via Liù, il *coro* canta sempre più piano. = Once Liù has been carried away, the chorus sings more and more softly.
+Io conto: mancano poche battute al mio triangolo. = I'm counting: only a few bars to go to my triangle.
+
+E Toscanini posa la bacchetta. = And Toscanini puts down his baton.
+Si volta. = He turns round.
+Dice, a voce bassa, che l'opera finisce lì, perché lì il maestro è morto. = He says, in a low voice, that the opera ends there, because there the maestro died.
+Sceso il sipario, nessuno respirò. = When the curtain had come down, nobody breathed.
+Poi qualcuno gridò «Viva Puccini!», e *venne giù il teatro|venire giù il teatro*. = Then someone shouted "Viva Puccini!", and they brought the house down.
+
+Il finale lo suonammo due sere dopo. = We played the ending two evenings later.
+Bello, *per carità*. = Lovely, don't get me wrong.
+Ma arrivato il mio momento, colpii pianissimo. = But when my moment came, I struck it ever so softly.
+Avevo paura di svegliare qualcuno. = I was afraid of waking somebody up.
+? Perché Toscanini si ferma? {La musica scritta da Puccini finisce lì | Il pubblico fischia | Il coro ha sbagliato}
+? Quando fu suonato il finale? {Due sere dopo | Quella sera stessa | Mai}
+? Perché il narratore suona piano, alla fine? {Per rispetto verso Puccini | Perché è stanco | Perché ha sbagliato a contare}
+
+### Lingua
+#### One subject or two?
+
+| | Same person | Two people |
+|---|---|---|
+| everyday | *Dopo **aver mangiato**, uscì.* | *Dopo **che** Ugo **ebbe / ha mangiato**, uscimmo.* |
+| written | ***Avendo mangiato**…* | ***Uscito Ugo**, parlammo.* |
+
+✗ *Dopo che ho mangiato sono uscita* isn't wrong, but *dopo aver mangiato* is neater.
+---
+#### Which tense after «dopo che»?
+
+- With *passato prossimo* or *imperfetto*: **trapassato prossimo**: *Dopo che **era partito**, telefonò la madre.*
+- With the future: **futuro anteriore**: *Dopo che **avrai firmato**, ti spiego.*
+- With *passato remoto*, only in books: **trapassato remoto**: *Dopo che **ebbe parlato**, tacquero tutti.*
+
+The *trapassato remoto* = *ebbi, avesti, ebbe…* / *fui, fosti, fu…* + participle. It needs a time word: *dopo che, quando, appena*.
+
+> ***Dopo*** or ***poi***? *Dopo* needs something behind it: *dopo cena, dopo di te*. *Poi* = then: *Ho mangiato, **poi** sono uscita.*
+
+### Parole
+il triangolo = triangle [m]
+l'attesa = wait, waiting [f; la sala d'attesa; in attesa di]
+gli appunti = notes [mp; prendere appunti; il blocco per appunti]
+l'atto = act [m; un'opera in tre atti; prendere atto di]
+il coro = choir, chorus [m; in coro, all together]
+venire giù il teatro = to bring the house down [espr; anche venire giù dalle risate]
+per carità = don't get me wrong; heaven forbid! [inter]
+
+### Esercizi
+? Dopo ___ i piatti, si sedette in poltrona. {aver lavato | che lavare | lavando} = After washing the dishes, he sat down in the armchair.
+? Dopo che Marta ___, cominciammo a ridere. {fu uscita | uscendo | essere uscita} = After Marta had gone out, we started laughing.
+? Ho cenato, ___ ho visto un film. {poi | dopo che | dopo di} = I had dinner, then I watched a film.
+? Dopo che ___ il contratto, ti darò le chiavi. {avrai firmato | firmare | firmando} = After you've signed the contract, I'll give you the keys.
+? ___ il medico, la nonna si alzò. {Uscito | Dopo uscire | Avendo uscito} = Once the doctor had left, grandma got up.
+> Riduci (stesso soggetto): Dopo che ha finito l'esame, è partito. → Dopo ___ l'esame, è partito. → aver finito / avere finito = After finishing the exam, he left.
+> Riduci: Dopo che i genitori erano partiti, fece una festa. → ___ i genitori, fece una festa. → Partiti = Once her parents had left, she threw a party.
+> Letterario: Quando ___ (lui, finire) di parlare, nessuno rispose. → ebbe finito = When he had finished speaking, nobody answered.
+! Dopo sono arrivata, ho telefonato. → Dopo sono arrivata > Dopo essere arrivata = After arriving, I phoned.
+~ Bello, per carità, ma un po' lungo. = Lovely, don't get me wrong, but a bit long.
+@ Alla fine venne giù il teatro. → Che cosa successe? {Il pubblico applaudì moltissimo | Crollò il soffitto | Tutti fischiarono} = In the end they brought the house down.
+& l'atto = di un'opera | gli appunti = di una lezione | il coro = di voci | l'attesa = del treno
+
+### Costruisci
+Dopo che gli ospiti se ne furono andati, lavammo i piatti. | Dopo che gli ospiti se n'erano andati, abbiamo lavato i piatti. = After the guests had left, we washed the dishes.
+Dopo aver preso appunti per due ore, mi faceva male la mano. = After taking notes for two hours, my hand hurt.
+Usciti i bambini, la casa sembrava vuota. = Once the children had gone out, the house seemed empty.
+Dopo che avrai finito, chiudi la porta a chiave. | Dopo aver finito, chiudi la porta a chiave. = After you've finished, lock the door.
+Non mi disturba, per carità, ma sono quasi le due. | Non mi disturbi, per carità, ma sono quasi le due. = You're not disturbing me, not at all, but it's almost two o'clock.
+Hanno risposto tutti in coro. | Risposero tutti in coro. = They all answered in chorus.
+
+## 131 | La beffa delle teste di Modigliani | Smontare una frase lunga
+img: elba
+goal: Take a forty-word Italian sentence apart without panicking, and build one yourself.
+breve: 1. Find the **main verb**. 2. Put **brackets** round what sits between commas. 3. Ask who does what.
+breve: Participles and gerunds are **hidden clauses**: *deriso dagli amici* = *che era stato deriso*.
+breve: **Che / cui** point back to the nearest sensible noun: check gender and number.
+vedi: gym:g14, ref:r012, gym:g11
+parla: Racconta la burla più riuscita che hai fatto o subito. Ci sei cascato?
+
+### Storia
+«Queste pietre, ripescate dal fango dopo settantacinque anni, in cui si riconosce, intatta, la mano del maestro, sono un miracolo.» = "These stones, fished out of the mud after seventy-five years, in which one can recognise, intact, the hand of the master, are a miracle."
+Così, più o meno, parlavano gli esperti in televisione, nell'agosto del 1984. = That's more or less how the experts were talking on television, in August 1984.
+Io guardavo la televisione, e poi guardavo il giardino dei vicini. = I looked at the television, and then I looked at the neighbours' garden.
+
+Secondo una vecchia *diceria*, Modigliani, deriso dagli amici, aveva buttato le sue sculture nel *fosso*. = According to an old rumour, Modigliani, mocked by his friends, had thrown his sculptures into the canal.
+Il museo di Livorno, che per il centenario voleva *stupire* il mondo, fece cercare nel fango: uscirono scarpe, biciclette, e poi una testa, due, tre. = The museum in Livorno, which wanted to amaze the world for the centenary, had the mud searched: out came shoes, bicycles, and then one head, two, three.
+I critici piangevano di gioia. = The critics wept for joy.
+
+Peccato che una di quelle teste io l'avessi sentita nascere. = Pity I'd heard one of those heads being born.
+Una sera tre studenti, ridendo come matti, avevano fatto un *fracasso* infernale con un *trapano* elettrico. = One evening three students, laughing like mad, had made a hellish racket with an electric drill.
+Quando confessarono la *beffa*, nessuno ci credette: dovettero scolpirne un'altra *in diretta*, davanti a mezza Italia. = When they confessed to the hoax, nobody believed it: they had to carve another one live on TV, in front of half of Italy.
+Le altre due erano di un pittore che lavorava al porto. = The other two were by a painter who worked at the docks.
+
+E le sculture vere? = And the real sculptures?
+Forse in acqua non ci sono mai finite. = Perhaps they never ended up in the water.
+O forse sono ancora lì, e non le cerca più nessuno. = Or perhaps they're still there, and nobody's looking for them any more.
+? Di chi erano le tre teste? {Una degli studenti, due di un pittore | Tutte di Modigliani | Due degli studenti, una vera}
+? Perché gli studenti scolpirono un'altra testa in televisione? {Nessuno credeva alla loro confessione | Volevano venderla | Era un concorso}
+? Che cosa c'è di ironico nel finale? {Se le sculture vere esistono, nessuno le cerca più | Il museo è diventato ricco | Gli esperti avevano ragione}
+
+### Lingua
+#### Dismantling kit
+*Il museo, **che per il centenario voleva stupire il mondo**, fece cercare le sculture **che Modigliani**, **deriso dagli amici**, **aveva buttato nel fosso**.*
+
+1. **Main verb** with its subject: *Il museo … fece cercare le sculture.*
+2. **Between commas** = extra information; skip it at first.
+3. **Che + verb** = which one? *Le sculture **che** Modigliani aveva buttato.*
+4. **Participle / gerund** = a clause in disguise: *deriso* = *che era stato deriso*.
+---
+#### Now the other way round
+Three short sentences → one long one:
+
+- *Tre studenti facevano rumore. Ridevano. Usavano un trapano.*
+- → *Tre studenti, **ridendo** come matti, facevano rumore **con** un trapano.*
+
+- *Il pittore lavorava al porto. Aveva scolpito due teste.*
+- → *Il pittore **che aveva scolpito** due teste lavorava al porto.*
+
+> Long isn't better. Italian bureaucrats write sentences of ninety words; good writers alternate: a long one, then a short one. Like this.
+
+### Parole
+la diceria = rumour, hearsay [f; dire]
+il fosso = ditch, canal [m]
+stupire = to amaze, to astonish [v; stupisco; stupirsi di; lo stupore]
+il fracasso = racket, din [m; fracassare, to smash]
+il trapano = drill [m; also the dentist's]
+la beffa = hoax, prank [f; farsi beffe di; il danno e la beffa: to add insult to injury]
+in diretta = live (on air) [espr; una partita in diretta]
+
+### Esercizi
+? «La ragazza che il cane del vicino ha morso è mia cugina.» Chi è stato morso? {La ragazza | Il cane | Il vicino} = The girl the neighbour's dog bit is my cousin.
+? «Il ponte, costruito dai Romani e distrutto dai tedeschi, è stato rifatto dagli abitanti.» Chi l'ha rifatto? {Gli abitanti | I Romani | I tedeschi} = The bridge, built by the Romans and destroyed by the Germans, was rebuilt by the locals.
+? «Marta, vista la madre uscire, telefonò a Ugo.» Chi uscì? {La madre | Marta | Ugo} = Marta, having seen her mother leave, phoned Ugo.
+? «Il libro di cui parlava il professore che hai conosciuto ieri è esaurito.» Che cosa è esaurito? {Il libro | Il professore | La lezione} = The book the teacher you met yesterday was talking about is sold out.
+? In «deriso dagli amici, buttò tutto», «deriso» vuol dire: {siccome era stato deriso | mentre derideva | per deridere} = Mocked by his friends, he threw everything away.
+> Unisci con «che»: Ho comprato un trapano. Il trapano non funziona. → Il trapano ___ ho comprato non funziona. → che = The drill I bought doesn't work.
+> Unisci con un participio: La lettera è stata trovata in soffitta. È del 1920. → La lettera ___ in soffitta è del 1920. → trovata = The letter found in the attic dates from 1920.
+> Unisci con un gerundio: Camminava. Cantava. → Camminava ___. → cantando = He was walking along singing.
+! La città che sono nata è sul mare. → che > in cui / dove = The town where I was born is by the sea.
+~ Oltre al danno, la beffa! = To add insult to injury!
+@ È solo una diceria. → Che cosa vuol dire? {Non è sicuro che sia vero | È stato dimostrato | È una bella storia} = It's only a rumour.
+& il trapano = fa buchi | il fosso = porta acqua | la diceria = gira di bocca in bocca | la beffa = fa ridere qualcuno
+
+### Costruisci
+Lo scultore, deriso dagli amici, lasciò la città. | Lo scultore, deriso dagli amici, ha lasciato la città. = The sculptor, mocked by his friends, left the city.
+La casa in cui sono cresciuta non esiste più. | La casa in cui sono cresciuto non esiste più. | La casa dove sono cresciuta non esiste più. | La casa dove sono cresciuto non esiste più. = The house where I grew up no longer exists.
+Il quadro che ti avevo mostrato, dipinto da mio nonno, è sparito. = The picture I'd shown you, painted by my grandfather, has vanished.
+Mi stupisce che nessuno se ne sia accorto. = It amazes me that nobody noticed.
+La partita sarà trasmessa in diretta. | Trasmetteranno la partita in diretta. = The match will be broadcast live.
+Chi ha fatto tutto questo fracasso? = Who made all this racket?
+
+## 132 | Pinocchio doveva morire | Virgole, due punti, virgolette: la punteggiatura 1
+img: valdorcia
+goal: Punctuate like an Italian: commas that breathe, colons that explain, quotation marks « ».
+breve: **Never** a comma between subject and verb: ✗ *Il burattino, scappò*.
+breve: The **colon** explains, lists, lets someone speak: *Non esco**:** piove*. Italians love it.
+breve: Extras go between **two** commas: *Geppetto**,** povero**,** vendette la giacca*.
+vedi: gym:g10, ref:r008
+parla: Scrivi (a voce) una lettera di protesta a un autore che ha fatto morire il tuo personaggio preferito.
+
+### Storia
+Ottobre 1881. = October 1881.
+Sul «Giornale per i bambini» finisce la storia *a puntate* di un *burattino*: impiccato a un *ramo* della *Quercia* grande, Pinocchio stira le gambe e muore. = In the "Giornale per i bambini" the serial story of a puppet comes to an end: hanged from a branch of the Great Oak, Pinocchio stretches out his legs and dies.
+Niente Fata, niente balena, niente bambino vero. = No Fairy, no whale, no real boy.
+
+In *redazione* cominciarono ad arrivare lettere che possiamo immaginare così. = Letters began to arrive at the editorial office which we can imagine like this.
+«Egregio signor Collodi, ho sette anni e una sorella di cinque, che piange. Può, per favore, far passare qualcuno sotto quell'albero?» = "Dear Mr Collodi, I'm seven and I have a sister of five, who's crying. Could you, please, make someone walk past that tree?"
+«Signore, mio fratello dice: "È di legno, non può morire". Allora perché muore?» = "Sir, my brother says: 'He's made of wood, he can't die.' So why does he die?"
+«Caro autore, il gatto, la volpe, le monete: ha fatto tutto lei, non lui!» = "Dear author, the cat, the fox, the coins: it was all your doing, not his!"
+
+Collodi aveva cominciato per soldi, e quella storia la chiamava una *bambinata*. = Collodi had begun for the money, and he called that story childish nonsense.
+Ma il giornale insisteva; i debiti, anche. = But the paper insisted; so did his debts.
+A febbraio una bambina dai capelli turchini si affacciò alla finestra, vide il burattino e batté tre volte le mani: era la *Fata*. = In February a little girl with blue hair looked out of the window, saw the puppet and clapped her hands three times: it was the Fairy.
+Pinocchio riaprì un occhio. = Pinocchio opened one eye again.
+
+Oggi parla più di duecento lingue. = Today he speaks more than two hundred languages.
+Morale, se ce n'è una: scrivete agli autori. = The moral, if there is one: write to the authors.
+? Come finiva la prima versione della storia? {Con la morte del burattino | Con la balena | Con un matrimonio}
+? Perché Collodi riprese a scrivere? {Per le proteste dei lettori e per i soldi | Per amore dei bambini | Per ordine del re}
+? Le lettere citate sono vere? {No, il narratore le immagina | Sì, sono in un museo | Sì, le scrisse Collodi}
+
+### Lingua
+#### The comma
+
+- **No**: between subject and verb, or verb and object. ✗ *Il gatto, dorme.*
+- **Yes**: around an extra (**two** commas!): *Collodi, pieno di debiti, accettò.*
+- **Yes**: before *ma, però, anzi*; when you call someone: *Ciao**,** Anna!* · *Vieni qui**,** Pinocchio!*
+- **Lists**: no comma before *e*: *il gatto, la volpe **e** il grillo*.
+- With **che** it changes the meaning: *Gli alunni che studiano* (only those) / *Gli alunni**,** che studiano**,*** (all of them).
+---
+#### The colon: king of Italian punctuation
+
+- because: *Vado a letto**:** sono distrutta.*
+- so: *Pioveva**:** restammo a casa.*
+- a list · a speech: *Disse**:** «Arrivo».*
+
+After it, a small letter (unless someone speaks).
+
+#### Quotation marks and semicolon
+
+- « » or " " for speech; the full stop goes **outside**: *Disse: «Vengo».*
+- The **semicolon** separates two complete, related sentences: *Ma il giornale insisteva; i debiti, anche.*
+
+> And *però*, *invece*, *infatti* don't need a comma after them: *Io **invece** resto*.
+
+### Parole
+a puntate = in instalments [espr; la puntata, episode]
+il burattino = puppet [m; il burattinaio, puppeteer]
+il ramo = branch [m; un ramo di pazzia, a streak of madness]
+la quercia = oak [f]
+la redazione = editorial office, editorial staff [f; il redattore]
+la bambinata = childish thing, childish behaviour [f; smettila con le bambinate!]
+la fata = fairy [f; una fiaba, fairy tale]
+
+### Esercizi
+? Quale frase è scritta bene? {Mio fratello lavora a Pisa. | Mio fratello, lavora a Pisa. | Mio, fratello lavora a Pisa.} = My brother works in Pisa.
+? Quale frase è scritta bene? {Non vengo: ho la febbre. | Non vengo, che: ho la febbre. | Non vengo ho: la febbre.} = I'm not coming: I've got a temperature.
+? Quale frase è scritta bene? {Anna, vieni qui! | Anna vieni, qui! | Anna: vieni qui!} = Anna, come here!
+? «Gli invitati, che avevano fame, protestarono.» Chi aveva fame? {Tutti gli invitati | Solo alcuni invitati | Nessuno} = The guests, who were hungry, protested.
+? «Gli invitati che avevano fame protestarono.» Chi protestò? {Solo quelli affamati | Tutti gli invitati | Nessuno} = The guests who were hungry protested.
+? Il punto e virgola separa: {due frasi complete e vicine | il soggetto e il verbo | le parole di un elenco corto} = The semicolon separates two complete, related sentences.
+> Che segno ci vuole? «Ho un solo difetto ___ sono perfetta.» (scrivi il nome del segno) → due punti / i due punti = I have only one fault: I'm perfect.
+> Che segno ci vuole prima di «ma»? «È tardi ___ ma resto.» (scrivi il nome) → virgola / la virgola = It's late, but I'm staying.
+! Il romanzo uscì a puntata sul giornale. → a puntata > a puntate = The novel came out in instalments in the newspaper.
+~ Smettila con queste bambinate! = Stop this childish nonsense!
+@ È uscita l'ultima puntata! → Di che cosa parla? {Di una serie | Di un libro di cucina | Di un viaggio} = The last episode is out!
+& il burattino = si muove con i fili | la quercia = ha i rami | la redazione = prepara il giornale | la fata = ha la bacchetta magica
+
+### Costruisci
+Non piangere: è solo un burattino. = Don't cry: he's only a puppet.
+Geppetto, che era povero, vendette la giacca. | Geppetto, che era povero, ha venduto la giacca. = Geppetto, who was poor, sold his jacket.
+Il romanzo uscì a puntate su un giornale. | Il romanzo è uscito a puntate su un giornale. = The novel came out in instalments in a newspaper.
+Le bugie, si sa, hanno le gambe corte. = Lies, as everyone knows, have short legs.
+Mi serve una cosa sola: un po' di silenzio. | Mi serve solo una cosa: un po' di silenzio. = I need only one thing: a bit of silence.
+Il gatto salì sul ramo più alto; la volpe, no. | Il gatto è salito sul ramo più alto; la volpe, no. = The cat climbed on to the highest branch; the fox didn't.
+
+## 133 | Ripasso della settimana 19
+img: campo
+
+### Romanzo | 19 | Il giorno del Palio | Siena
+Era il 2 luglio, e Siena tratteneva il fiato. = It was 2 July, and Siena was holding its breath.
+Finiti i due mesi che mi aveva concesso Fiona, ne avevo chiesti altri due; aveva detto di sì con un sospiro lungo un chilometro. = Once the two months Fiona had granted me were over, I had asked for two more; she had said yes with a sigh a kilometre long.
+
+Andrea aveva un amico con una finestra sulla piazza. = Andrea had a friend with a window overlooking the square.
+«Nel nastro di Oreste, verso la metà, c'è un silenzio» mi aveva detto. «Il silenzio di quarantamila persone. Venga a sentirlo dal vivo.» = "On Oreste's tape, about halfway through, there's a silence," he had told me. "The silence of forty thousand people. Come and hear it live."
+Allineati i cavalli dietro la corda, la piazza tacque. = Once the horses were lined up behind the rope, the square fell silent.
+Fu come entrare in acqua. = It was like going underwater.
+Poi la corda cadde, e quarantamila bocche si aprirono insieme. = Then the rope dropped, and forty thousand mouths opened together.
+Novanta secondi dopo, un uomo di sessant'anni, mai visto prima, piangeva sulla mia spalla. = Ninety seconds later a sixty-year-old man I had never seen before was crying on my shoulder.
+
+Usciti in strada, in mezzo ai tamburi, vidi un vestito grigio. = Once we were out in the street, amid the drums, I saw a grey suit.
+«Bella corsa» disse Riccardo Valli, accendendo il sorriso. «Lo sa che qui il vero sconfitto è chi arriva secondo?» = "A fine race," said Riccardo Valli, switching on his smile. "Did you know that here the real loser is the one who comes second?"
+Aprì un quaderno pieno di nomi: Baciccia, Ines, maestro Guido, Iolanda. = He opened a notebook full of names: Baciccia, Ines, Maestro Guido, Iolanda.
+I miei testimoni, scritti in bella calligrafia, ognuno con una cifra accanto. = My witnesses, written in elegant handwriting, each with a figure beside it.
+«Hanno detto tutti di no» disse. «Per ora.» = "They've all said no," he said. "For now."
+«E come li ha trovati?» = "And how did you find them?"
+«Ma me lo dice lei, ogni venerdì, alla fine della puntata: "La prossima volta andremo in Umbria". Non ne perdo una. È molto brava.» = "But you tell me yourself, every Friday, at the end of the episode: 'Next time we'll be going to Umbria.' I never miss one. You're very good."
+
+Andato via lui, restammo lì con i tamburi nelle orecchie. = When he'd gone, we stood there with the drums in our ears.
+«Da oggi» disse Andrea «niente indirizzi.» = "From today," said Andrea, "no addresses."
+Ma l'Umbria, ormai, l'avevo detta. = But Umbria, by now, I had said.
+? Perché Emma va a Siena? {Per sentire dal vivo un silenzio registrato sul nastro | Per comprare un cavallo | Per incontrare Valli}
+? Che cosa ha fatto Valli? {Ha offerto soldi ai testimoni | Ha rubato le bobine | Ha vinto il Palio}
+? Come ha trovato i testimoni? {Ascoltando il podcast di Emma | Pagando Andrea | Leggendo un giornale}
+? Perché Emma si preoccupa, alla fine? {Ha già annunciato la prossima tappa | Ha perso un nastro | Fiona è arrabbiata}
+
+### Costruisci
+Finito il lavoro, chiusero la bottega e andarono a cena. | Finito il lavoro, hanno chiuso la bottega e sono andati a cena. = Once the work was done, they closed the shop and went to dinner.
+Le bobine trovate finora sono nove. | Finora le bobine trovate sono nove. = The reels found so far are nine.
+Una volta partita la corsa, nessuno respirava più. | Una volta partita la corsa, non respirava più nessuno. = Once the race had started, nobody was breathing any more.
+Dopo averlo visto, capii tutto. | Dopo averlo visto, ho capito tutto. = After seeing him, I understood everything.
+L'uomo che mi aveva parlato, vestito di grigio, era sparito. = The man who had spoken to me, dressed in grey, had vanished.
+Non dirmi dove vai: potrebbero ascoltarci. = Don't tell me where you're going: they might be listening to us.
+
+### Tocca a te | Una storia intera in un solo paragrafo
+it: Scegli un film, un romanzo o una fiaba e riassumi tutta la trama in un unico paragrafo di 80–120 parole. Ogni parola deve guadagnarsi il posto: usa participi e gerundi per stringere, e alterna frasi lunghe e brevi.
+en: Choose a film, a novel or a fairy tale and sum up the whole plot in a single paragraph of 80–120 words. Every word must earn its place: use participles and gerunds to tighten it, and alternate long and short sentences.
+- Two absolute participles (finita la festa, morto il padre…)
+- One participle in place of a relative clause (una scarpa persa sulla scala)
+- One colon that explains and one pair of commas around an extra
+- At least one very short sentence
+modello: Morta la madre, il padre di Cenerentola si risposa e poi, distratto come certi padri delle fiabe, sparisce dalla storia. La ragazza, ridotta a serva dalla matrigna e da due sorellastre senza orecchio musicale, vive fra la cenere e i topi. Un giorno il principe dà un ballo: cerca moglie, o almeno qualcuno con cui parlare. Aiutata da una fata, Cenerentola ci va con un vestito preso in prestito e un orario di rientro severissimo. Ballano. A mezzanotte lei scappa, perdendo una scarpa di vetro sulla scala. Trovata la scarpa, il principe la prova a tutti i piedi del regno, il che dimostra due cose: che era innamorato, e che non l'aveva guardata bene in faccia. La scarpa calza. Fine. Nessuno chiese mai alla ragazza se il principe le piacesse.

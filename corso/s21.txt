@@ -1,0 +1,589 @@
+# Settimana 21 | Umbria: santi, lupi, cioccolato | Word order | Umbria
+
+## 141 | Francesco, il ricco che si spogliò | Il giornale lo compro io: la dislocazione a sinistra
+img: assisi
+goal: Put the topic first, as Italians do all day long: il conto lo pago io, di soldi non ne ho.
+breve: Topic first, then a pronoun: ***Il vino lo** porto io* · ***Di soldi** non **ne** ho* · ***A Roma ci** vado domani*.
+breve: With an object the pronoun is **compulsory**, and the participle agrees: *I soldi **li** ha spes**i** lui*.
+breve: It's often the best translation of an English passive: *Questa casa **l'ha costruita** mio nonno*.
+vedi: gym:g04, gym:g05, ref:r003, luogo:assisi
+parla: In casa tua chi fa che cosa? Il bucato lo faccio io, la spesa la fa… Raccontami la divisione dei compiti.
+
+### Storia
+Le *stoffe|la stoffa* le vendevo io, le migliori di Assisi. = I was the one who sold the cloth, the finest in Assisi.
+I soldi li spendeva lui. = He was the one who spent the money.
+Le cene agli amici le offriva Francesco, e le pagava suo padre. = It was Francesco who treated his friends to dinner, and his father who paid.
+Voleva diventare cavaliere: il cavallo gliel'ho comprato. = He wanted to be a knight: I bought him the horse.
+Alla prima battaglia l'hanno preso: il *riscatto* l'ho pagato. = In his very first battle they captured him: I paid the ransom.
+
+Poi è cambiato. = Then he changed.
+I poveri li invitava a tavola, i *lebbrosi|il lebbroso* li abbracciava. = The poor he invited to the table, the lepers he embraced.
+Un giorno ha preso le mie stoffe, le ha vendute a Foligno, cavallo compreso, e i soldi li ha portati a un *prete*, per riparare una chiesetta *in rovina*. = One day he took my cloth, sold it in Foligno, horse included, and took the money to a priest, to repair a little church in ruins.
+
+L'ho portato davanti al vescovo. = I took him before the bishop.
+«Restituiscimi tutto» gli ho detto. = "Give me everything back," I told him.
+E lui mi ha restituito tutto: i soldi, la giacca, la camicia, le calze. = And he gave me everything back: the money, the jacket, the shirt, the stockings.
+È rimasto *nudo* davanti a tutta Assisi, e ha detto che da quel giorno un padre ce l'aveva solo in cielo. = He stood there naked in front of all Assisi, and said that from that day on the only father he had was in heaven.
+I suoi vestiti li ho riportati a casa io. = I was the one who carried his clothes back home.
+Non *pesavano|pesare* niente. = They weighed nothing.
+
+Dicono che adesso parli agli uccelli, e che gli uccelli lo ascoltino. = They say he talks to the birds now, and that the birds listen to him.
+Con me, da allora, non ci ha più parlato. = To me he has never spoken since.
+? Chi racconta la storia? {Il padre di Francesco | Un amico di Francesco | Il vescovo}
+? A che cosa dovevano servire i soldi delle stoffe? {A riparare una chiesa | A comprare un cavallo | A pagare il riscatto}
+? Che cosa si sente sotto la rabbia del padre? {Il dolore di averlo perso | La gioia | L'indifferenza}
+
+### Lingua
+#### Topic first
+Say what you're talking about, then say something about it. A little pronoun picks it up.
+
+| First comes… | picked up by | |
+|---|---|---|
+| an object | **lo, la, li, le** | *La macchina **la** prendo io.* |
+| *di* + something | **ne** | *Di soldi non **ne** ho.* |
+| a place, *a* + thing | **ci** | *A Roma **ci** vado domani.* |
+| *a* + person | **gli, le** (optional) | *A Marta (**le**) ho già scritto.* |
+
+With objects the pronoun is **compulsory**, and the past participle agrees: *Le chiavi **le** ho pres**e** io.*
+---
+#### What is it for?
+
+- To share things out: *Il vino lo porto **io**, il dolce lo porti **tu**.*
+- To go back to something already mentioned: *Quel film? **L'ho** già visto.*
+- To say what English says with a passive: *Questo quadro **l'ha dipinto** Giotto.* = This picture was painted by Giotto.
+
+> Sick and almost blind, around 1224 Francis composed the *Cantico delle creature*, one of the first poems written in an Italian vernacular. Its music is still ours: *Laudato si', mi' Signore, per sora luna e le stelle…*
+
+### Parole
+la stoffa = fabric, cloth [f; avere la stoffa del campione, to have the makings of a champion]
+il riscatto = ransom; redemption [m; riscattarsi]
+il lebbroso = leper [m; la lebbra]
+il prete = priest [m]
+in rovina = in ruins [espr; andare in rovina, to go to ruin]
+nudo = naked, bare [agg; a piedi nudi]
+pesare = to weigh [v; il peso; pesante, heavy]
+
+### Esercizi
+? Il conto ___ pago io. {lo | ne | gli} = I'll pay the bill.
+? Di amici veri ___ ha pochi. {ne | li | ci} = She hasn't got many real friends.
+? In quel ristorante non ___ torno più. {ci | lo | ne} = I'm never going back to that restaurant.
+? Le chiavi le ___ io. {ho prese | ho preso | sono prese} = I'm the one who took the keys.
+? A mio fratello questa storia non ___ ho mai raccontata. {gliel' | lo | ne} = I've never told my brother this story.
+> Metti l'oggetto all'inizio: Porto io il vino. → Il vino ___ io. → lo porto = I'll bring the wine.
+> Metti l'oggetto all'inizio: Ho già visto questi film. → Questi film ___ già visti. → li ho = I've already seen these films.
+> Senza passivo: Questa chiesa è stata riparata da Francesco. → Questa chiesa ___ Francesco. → l'ha riparata = This church was repaired by Francis.
+! I compiti ha fatto lui, non io. → I compiti ha fatto > I compiti li ha fatti = He did the homework, not me.
+~ Il giornale lo compro io, il latte lo prendi tu. = I'll buy the paper, you get the milk.
+@ Le stoffe le vendeva il padre, i soldi li spendeva il figlio. → Chi lavorava? {Il padre | Il figlio | Tutti e due} = The father sold the cloth, the son spent the money.
+& il riscatto = si paga per liberare qualcuno | nudo = senza vestiti | in rovina = mezzo crollato | la stoffa = ci si fanno i vestiti
+
+### Costruisci
+Questo ponte l'hanno costruito i Romani. | Questo ponte è stato costruito dai Romani. | Questo ponte lo costruirono i Romani. = This bridge was built by the Romans.
+Di scuse ne ho sentite abbastanza. | Ne ho sentite abbastanza, di scuse. | Ho sentito abbastanza scuse. = I've heard enough excuses.
+Il caffè lo prendo senza zucchero. | Prendo il caffè senza zucchero. = I take my coffee without sugar.
+A Foligno non ci sono mai stato. | A Foligno non ci sono mai stata. | Non sono mai stato a Foligno. | Non sono mai stata a Foligno. = I've never been to Foligno.
+I soldi li ha dati tutti ai poveri. | Ha dato tutti i soldi ai poveri. = He gave all the money to the poor.
+Questa stoffa dove l'hai comprata? | Dove l'hai comprata, questa stoffa? | Dove hai comprato questa stoffa? = Where did you buy this fabric?
+
+## 142 | Il lupo e i Ceri di Gubbio | Lo compro io, il giornale; c'è chi, c'è uno che
+img: orvieto
+goal: Add the topic as an afterthought and introduce people: l'hai vista, la partita? C'è uno che ti cerca.
+breve: Pronoun first, noun after: ***L**'hai vista, **la partita**?* · ***Ce l**'hai, **il biglietto**?* · ***Ne** ho due, **di fratelli***.
+breve: ***C'è** una signora **che** ti cerca* = there's a lady looking for you.
+breve: ***C'è chi** dice che…* + singular = some people say that…
+vedi: gym:g04, gym:g05, ref:r009, ref:r012
+parla: Qual è la tradizione più strana del tuo paese? Spiegala a uno che non ci crede.
+
+### Storia
+Lo vede, quel monte? = You see that mountain?
+Il 15 maggio lo saliamo *di corsa*, con tre torri di legno sulle spalle. = On 15 May we go up it at a run, with three wooden towers on our shoulders.
+Peseranno tre *quintali|il quintale* l'una. = They must weigh three hundred kilos each.
+In cima c'è un santo per torre: Ubaldo, Giorgio, Antonio. = On top there's a saint for each tower: Ubaldo, George, Anthony.
+«E chi vince?» chiede sempre qualcuno. = "And who wins?" someone always asks.
+Sant'Ubaldo. = Saint Ubaldo.
+Tutti gli anni: *sorpassare* è vietato. = Every year: overtaking is forbidden.
+«E allora perché correte?» = "So why do you run?"
+Ecco, a questa domanda non ha mai risposto nessuno. = Well, that's a question nobody has ever answered.
+
+C'è chi dice che a Gubbio siamo tutti matti. = Some people say we're all mad in Gubbio.
+Ce l'abbiamo anche, la *patente* di matto: bastano tre giri di corsa intorno a una fontana. = We've even got one, a madman's licence: three laps round a fountain are enough.
+
+E poi ce l'avevamo noi, il lupo. = And then we were the ones who had the wolf.
+Se le mangiava tutte, le *pecore|la pecora*, e ogni tanto anche il pastore. = It used to eat them all up, the sheep, and now and then the shepherd too.
+Andò a parlargli Francesco, da solo. = It was Francis who went to talk to it, alone.
+I *patti|il patto* erano chiari: niente più morti, e da mangiare tutti i giorni. = The deal was clear: no more deaths, and food every day.
+Il lupo gli mise la zampa in mano, e per due anni girò di casa in casa come un cane. = The wolf put its paw in his hand, and for two years it went from house to house like a dog.
+
+È una leggenda, lo so. = It's a legend, I know.
+Però nell'Ottocento, sotto una chiesetta, uno l'hanno trovato davvero, di *scheletro*. = But in the nineteenth century, under a little church, they really did find one, a skeleton.
+«Sarà stato un cane» dice qualcuno. = "It must have been a dog," someone says.
+Li lasci parlare, quelli che non sono di qui. = Let them talk, the people who aren't from here.
+? Perché Sant'Ubaldo arriva sempre primo? {Non si può sorpassare | È il più leggero | Corre da solo}
+? Che cosa promise il lupo, secondo la leggenda? {Di non uccidere più | Di lasciare la città | Di seguire Francesco}
+? Che cosa pensa chi racconta dello scheletro? {Che fosse del lupo | Che fosse di un cane | Che sia un falso}
+
+### Lingua
+#### The afterthought
+You start with the pronoun, then make clear what you mean:
+
+- ***L**'hai vista, **la partita**?* = Did you see the match?
+- ***Ce l**'hai, **la macchina**?* = Have you got a car?
+- ***Ne** ho mangiati quattro, **di cannoli**.* = I ate four of them. Cannoli, I mean.
+- ***Ci** vai spesso, **al mare**?* = Do you go to the seaside often?
+
+It's friendly, spoken Italian, and it's everywhere in **questions**.
+---
+#### C'è… che
+Italian prefers not to start with something brand new. *C'è* opens the door:
+
+- ***C'è** una signora **che** ti cerca.* = A lady's looking for you.
+- ***C'era** un cane **che** abbaiava.* = A dog was barking.
+- ***C'è chi** parte e **c'è chi** resta.* = Some leave and some stay. (*chi* + singular)
+
+#### Time works the same way
+
+- ***È** un'ora **che** aspetto!* = I've been waiting for an hour!
+- ***Sono** anni **che** non lo vedo.* = I haven't seen him for years.
+
+> *Avere* + pronoun wants *ce*: *Il biglietto **ce l'ho**. I documenti **ce li ho**.* In formal writing: *lo possiedo, li ho con me*.
+
+### Parole
+di corsa = at a run, in a rush [espr; vado di corsa, I'm in a hurry]
+il quintale = hundred kilos [m; cento chili]
+sorpassare = to overtake [v; il sorpasso]
+la patente = (driving) licence [f; prendere la patente]
+la pecora = sheep [f; la pecora nera della famiglia]
+il patto = pact, deal [m; patti chiari, amicizia lunga; a patto che, on condition that]
+lo scheletro = skeleton [m; uno scheletro nell'armadio]
+
+### Esercizi
+? ___ hai visto, il lupo? {L' | Ne | Ci} = Did you see it, the wolf?
+? ___ hai, i documenti? {Ce li | Ne li | Ci} = Have you got them, your papers?
+? Ne ho letti tre, ___ suoi libri. {dei | i | ai} = I've read three of them, her books.
+? C'è chi ___ in macchina e c'è chi va a piedi. {va | vanno | vada a} = Some go by car and some go on foot.
+? ___ due ore che ti chiamo! {Sono | È | Da} = I've been calling you for two hours!
+> Con «c'è… che»: Un signore vuole parlarti. → C'è un signore ___ parlarti. → che vuole = There's a gentleman who wants to talk to you.
+> Con «c'è chi»: Alcuni non ci credono. → ___ non ci crede. → C'è chi = Some people don't believe it.
+> Aggiungi il pronome: ___ conosci, mia sorella? → La = Do you know her, my sister?
+! Ci sono chi dicono che era un cane. → Ci sono chi dicono > C'è chi dice = Some people say it was a dog.
+~ L'hai presa, la patente? = Did you get it, your driving licence?
+@ Vado di corsa, ci sentiamo stasera! → Che cosa vuol dire? {Che ha fretta | Che fa sport | Che è in macchina} = I'm in a rush, talk to you tonight!
+& il quintale = cento chili | la patente = serve per guidare | la pecora = dà la lana | il patto = si fa in due
+
+### Costruisci
+C'è un signore che ti aspetta. = There's a gentleman waiting for you.
+Ce l'hai, la patente? | Hai la patente? | La patente ce l'hai? = Have you got a driving licence?
+Sono anni che non la vedo. | Non la vedo da anni. = I haven't seen her for years.
+C'è chi ama il mare e c'è chi preferisce la montagna. | C'è chi ama il mare e chi preferisce la montagna. = Some people love the sea and some prefer the mountains.
+L'ho sentita mille volte, questa storia. | Questa storia l'ho sentita mille volte. | Ho sentito questa storia mille volte. = I've heard this story a thousand times.
+Vengo anch'io, a patto che guidi tu. = I'm coming too, as long as you drive.
+
+## 143 | Perugia, il pane senza sale | È stato lui a dirlo: la frase scissa
+img: piazza
+goal: Spotlight one piece of the sentence: è stato lui a dirlo, è per questo che ti chiamo.
+breve: Subject: ***È stato lui a** dirlo* / ***È lui che** l'ha detto*. Always make *essere* agree: ***Sono** stat**i loro** a…*
+breve: Anything else: ***È** qui **che** abito* · ***È** per questo **che** sono venuta*.
+breve: ***È che…*** = it's just that… · ***Com'è che…?*** = how come…?
+vedi: gym:g14, ref:r012
+parla: Quale storia ti raccontavano da bambino e poi hai scoperto che non era vera? Chi è stato a dirtelo?
+
+### Storia
+«Papà, perché questa strada ha il soffitto?» = "Dad, why has this street got a ceiling?"
+È una domanda da cinquenne, ed è quella giusta. = It's a five-year-old's question, and it's the right one.
+La *scala mobile* sale piano fra porte, finestre e torri: una strada vera, ma senza cielo. = The escalator climbs slowly past doors, windows and towers: a real street, but with no sky.
+
+«È stato un papa a metterglielo.» = "It was a pope who put it there."
+«E perché?» = "Why?"
+«Per il sale.» = "Because of salt."
+Nel 1540 Paolo III vuole più soldi per il sale, Perugia *si ribella|ribellarsi*, e perde. = In 1540 Paul III wants more money for salt, Perugia rebels, and loses.
+È proprio sopra le case dei capi della rivolta che il papa fa costruire una *fortezza* enorme. = It is right on top of the rebel leaders' houses that the pope has an enormous fortress built.
+Le strade restano sotto, al buio, per tre secoli. = The streets stay underneath, in the dark, for three centuries.
+Poi sono i perugini stessi a *demolirla|demolire*, con il *piccone* e con molto piacere. = Then it's the people of Perugia themselves who demolish it, with pickaxes and with great pleasure.
+
+«E il pane?» = "And the bread?"
+Da noi il pane è *sciapo*, cioè senza sale. = Here bread is "sciapo", that is, without salt.
+«La nonna dice che è per fare un *dispetto* al papa che non ce lo mettiamo.» = "Grandma says it's to spite the pope that we don't put any in."
+«Lo dicono tutti. Ma uno storico ha controllato i conti di un ospedale di allora: il sale per il pane non lo compravano neanche prima.» = "Everyone says that. But a historian checked the accounts of a hospital from those days: they weren't buying salt for the bread even before."
+
+Lei ci pensa per due piani. = She thinks about it for two floors.
+«Allora la nonna dice le *bugie|la bugia*?» = "So Grandma tells lies?"
+«No. È che una bella storia, col prosciutto, ci sta benissimo.» = "No. It's just that a good story goes very well with ham."
+? Perché quella strada ha il soffitto? {Ci hanno costruito sopra una fortezza | È dentro un centro commerciale | Per proteggerla dalla pioggia}
+? Che cosa si racconta del pane di Perugia? {Che è senza sale per protesta | Che lo inventò il papa | Che si mangia solo a Natale}
+? Che cosa pensa davvero il padre? {Che probabilmente è una leggenda | Che la nonna ha ragione | Che lo storico sbaglia}
+
+### Lingua
+#### Turning on the spotlight
+*Il papa ha costruito la fortezza* is neutral. To point at one piece, cut the sentence in two:
+
+| Spotlight on… | |
+|---|---|
+| the subject | ***È stato il papa a** costruirla. / **È il papa che** l'ha costruita.* |
+| the object | ***È te che** cerco!* |
+| when, where, why | ***È** nel 1540 **che**… · **È** qui **che**… · **È** per questo **che**…* |
+
+*A* + infinitive works **only for the subject**.
+---
+#### Make «essere» agree
+
+- ***Sono** io! · **Siamo stati noi** a chiamare. · **Sei stata tu** a dirlo!*
+- *It's me* is never *è me*: ***sono io***.
+
+#### In questions, very spoken
+
+- ***Dov'è che** abiti? · **Chi è che** ha suonato? · **Cos'è che** hai detto?*
+- ***Com'è che** non mangi?* = How come you're not eating?
+
+#### È che…
+***È che** non ho tempo.* = It's just that I haven't got time. The gentle Italian way to begin an excuse.
+
+> English clefts: *It was Marta who called* → *È stata Marta **a chiamare***, more natural than *che ha chiamato*.
+
+### Parole
+la scala mobile = escalator [f; le scale mobili]
+ribellarsi = to rebel [v; mi ribello; la ribellione]
+la fortezza = fortress [f]
+demolire = to demolish, to pull down [v; demolisco]
+il piccone = pickaxe [m]
+sciapo = saltless, bland (central Italy) [agg; altrove si dice «sciocco» o «insipido»]
+il dispetto = spiteful trick [m; fare un dispetto a qualcuno]
+la bugia = lie [f; dire una bugia; il bugiardo]
+
+### Esercizi
+? È stata Marta ___ aprire la porta. {a | che | di} = It was Marta who opened the door.
+? È per te ___ l'ho fatto. {che | a | chi} = It's for you that I did it.
+? ___ noi a chiamare la polizia. {Siamo stati | È stato | È stati} = It was us who called the police.
+? Chi è? — ___! {Sono io | È me | È io} = Who is it? — It's me!
+? ___ non rispondi mai al telefono? {Com'è che | Chi è che | Cos'è} = How come you never answer the phone?
+> Metti in evidenza il soggetto: Luca ha rotto il vaso. → È stato Luca ___ il vaso. → a rompere = It was Luca who broke the vase.
+> Metti in evidenza il luogo: Ci siamo conosciuti qui. → È qui ___ ci siamo conosciuti. → che = It's here that we met.
+> Comincia una scusa: «Non vieni?» — «___ sono stanco.» → È che = It's just that I'm tired.
+! Sono stati i perugini che demolire la fortezza. → che demolire > a demolire = It was the people of Perugia who demolished the fortress.
+~ È proprio per questo che ti ho chiamato. = That's exactly why I called you.
+@ Non è stato il cane a mangiare la torta. → Che cosa vuol dire? {È stato qualcun altro | La torta è ancora intera | Il cane ha mangiato altro} = It wasn't the dog that ate the cake.
+& il piccone = per demolire | la fortezza = per difendersi | la scala mobile = per salire senza fatica | la bugia = per nascondere la verità
+
+### Costruisci
+È stata mia nonna a insegnarmi a cucinare. | È mia nonna che mi ha insegnato a cucinare. = It was my grandmother who taught me to cook.
+È qui che ci siamo visti la prima volta. | È qui che ci siamo visti per la prima volta. | È qui che ci siamo incontrati la prima volta. | È qui che ci siamo incontrati per la prima volta. = It was here that we first met.
+Non sono stato io a dirglielo. | Non sono stata io a dirglielo. = I wasn't the one who told him.
+È che non voglio dire bugie. = It's just that I don't want to tell lies.
+Com'è che il pane è senza sale? = How come the bread has no salt in it?
+L'ha fatto solo per dispetto. = He only did it out of spite.
+
+## 144 | Un cazzotto di cioccolato | È arrivato Marco: il soggetto dopo il verbo
+img: bicerin
+goal: Put the news last: è arrivato Marco, pago io, mancano due giorni, è finito il latte.
+breve: The **new** information goes at the end: *Chi paga? — Pago **io***.
+breve: Verbs of arriving, happening, missing: *È nat**a** Giulia! · È success**a** una cosa · Manc**ano** due giorni*.
+breve: *Marco è arrivato* = the one we were expecting · *È arrivato **Marco*** = guess who's here.
+vedi: gym:g07, luogo:tartufo
+parla: Racconta una festa come se fosse una telefonata: è arrivato chi? È successo che cosa? Che cosa mancava?
+
+### Storia
+La sera, sul tavolo, restavamo solo noi: le *briciole|la briciola*. = In the evening, on the table, only we were left: the crumbs.
+Arrivava una donna con uno *straccio*, e addio. = A woman would come with a cloth, and goodbye.
+
+Durante la guerra, con gli uomini al fronte, la Perugina l'avevano mandata avanti Luisa Spagnoli e i suoi figli. = During the war, with the men at the front, it was Luisa Spagnoli and her sons who had kept Perugina going.
+Buttare via la roba, a lei, faceva male al cuore. = Throwing things away broke her heart.
+Un giorno ci ha mescolate col cioccolato, e in cima ha messo una *nocciola* intera. = One day she mixed us with chocolate, and on top she put a whole hazelnut.
+È venuta fuori una cosa storta: sembrava un *pugno* chiuso. = Out came a lopsided thing: it looked like a clenched fist.
+E così ci ha chiamate: *Cazzotti|il cazzotto*. = And that's what she called us: Punches.
+
+A questo punto è intervenuto il giovane Giovanni Buitoni. = At this point young Giovanni Buitoni stepped in.
+Come fa un fidanzato a entrare in un negozio e a chiedere un cazzotto alla *commessa*? = How can a boyfriend walk into a shop and ask the shop assistant for a punch?
+Era il 1922, e così sono nati i Baci. = It was 1922, and that's how the Kisses were born.
+Più tardi sono arrivati anche i *bigliettini|il bigliettino* con le frasi d'amore, dentro la *carta stagnola*. = Later the little notes with words of love arrived too, inside the silver paper.
+
+Dicono che l'idea venisse da lei, che a Giovanni i cioccolatini li mandava così. = They say the idea came from her, who used to send Giovanni his chocolates that way.
+Fra loro, infatti, era nato un amore, e a Perugia non se ne poteva parlare. = Between them, you see, a love had been born, and in Perugia it couldn't be talked about.
+Ne parlavano tutti. = Everyone talked about it.
+Le uniche zitte eravamo noi. = The only ones who kept quiet were us.
+E dire che avevamo visto tutto. = And to think we'd seen everything.
+? Chi racconta? {Gli avanzi di nocciola | Le operaie | Luisa Spagnoli}
+? Perché Buitoni cambiò il nome? {Era difficile da chiedere in negozio | Era troppo lungo | Esisteva già}
+? Che cosa si sa dell'idea dei bigliettini? {Forse è una leggenda legata a un amore | L'ebbe di sicuro una commessa | Non esistono più}
+
+### Lingua
+#### News goes last
+Italian word order follows one simple rule: **what you already know first, what's new at the end**.
+
+| Question in the air | |
+|---|---|
+| *Chi ha chiamato?* | *Ha chiamato **tua madre**.* |
+| *Che cosa ha fatto tua madre?* | *Mia madre **ha chiamato**.* |
+| *Chi paga?* | *Pago **io**.* (never *io pago*) |
+---
+#### Verbs that love it
+
+- arriving and leaving: *È arrivat**o l'idraulico**. È uscit**o il sole**.*
+- being born, happening: *È nat**a Giulia**! È success**o un guaio**.*
+- being left, lacking, needed: *Rest**ano due posti**. Manc**a il sale**. Mi serv**ono le chiavi**.*
+- running out: *È finit**o il latte**.*
+
+The verb still **agrees** with the subject, even when it comes later: *Sono arrivat**e le tue sorelle***.
+
+> *Marco è arrivato* answers "And Marco?". *È arrivato Marco* answers "What's all this noise?".
+
+### Parole
+la briciola = crumb [f; andare in briciole, to crumble to bits]
+lo straccio = cloth, rag [m; sentirsi uno straccio, to feel like a wreck]
+la nocciola = hazelnut [f; il gelato alla nocciola]
+il pugno = fist; punch [m; tenere in pugno]
+il cazzotto = punch (informal) [m; fare a cazzotti, to have a fist fight]
+la commessa = shop assistant [f; il commesso]
+il bigliettino = little note [m; il biglietto]
+la carta stagnola = tinfoil, silver paper [f]
+
+### Esercizi
+? Pronto, chi parla? — ___. {Parla Luca | Luca parla | È parlando Luca} = Hello, who's speaking? — It's Luca.
+? È ___ una cosa incredibile! {successa | successo | succede} = Something incredible has happened!
+? ___ solo due biglietti. {Restano | Resta | Restiamo} = There are only two tickets left.
+? Accidenti, ___ il caffè! {è finito | ha finito | finisce} = Damn, we've run out of coffee!
+? Chi ha rotto la finestra? — ___ i bambini. {L'hanno rotta | Hanno rotto | È rotta} = Who broke the window? — The children did.
+> Rispondi: Chi cucina stasera? (io) → ___. → Cucino io = Who's cooking tonight? — I am.
+> La notizia alla fine: Le tue sorelle sono arrivate. → Sono arrivate ___. → le tue sorelle = Your sisters are here.
+> Con «mancare»: Non c'è il sale. → ___ il sale. → Manca = The salt's missing.
+! È arrivato le tue amiche! → È arrivato > Sono arrivate = Your friends are here!
+~ Oggi non mi sento bene: mi sento uno straccio. = I don't feel well today: I feel like a wreck.
+@ Ragazzi, è nata! → Che cosa annuncia? {La nascita di una bambina | L'arrivo di un treno | La fine di un film} = Guys, she's been born!
+& la commessa = lavora in un negozio | lo straccio = serve per pulire | la briciola = resta sulla tovaglia | la nocciola = sta nel cioccolato
+
+### Costruisci
+È finito il latte e manca anche il pane. = We're out of milk, and there's no bread either.
+Mi è venuta un'idea. = I've had an idea.
+Stasera pago io, la prossima volta paghi tu. = Tonight I'm paying, next time you are.
+È successa una cosa strana. = Something strange has happened.
+Mancano due giorni alla partenza. | Alla partenza mancano due giorni. = There are two days to go before we leave.
+Le ha lasciato un bigliettino e sono spariti tutti e due. = He left her a note and they both vanished.
+
+## 145 | Norcia, Benedetto e i norcini | Sempre, già, anche, solo: il posto degli avverbi
+img: castelluccio
+goal: Put small adverbs where they belong: non ci sono mai stato, anche Luca lo sa, Luca sa anche questo.
+breve: Between auxiliary and participle: *Ho **già** mangiato · Non è **ancora** arrivato · Ci sono **sempre** stata*.
+breve: ***Anche, solo, proprio, perfino*** go right **before** the word they touch: ***anche Luca** parla russo* ≠ *Luca parla **anche russo***.
+breve: ***Ancora un** caffè* = another · ***non** … **ancora*** = not yet · ***ancora oggi*** = still.
+vedi: ref:r014, luogo:castelluccio, luogo:prosciutto
+parla: Che cosa hai sempre voluto fare e non hai ancora fatto? E che cosa hai fatto una volta sola nella vita?
+
+### Storia
+Da noi il maiale è una cosa seria. = Where I come from, pork is a serious matter.
+In mezza Italia chi lo lavora si chiama ancora *norcino*, anche se a Norcia non c'è mai stato. = In half of Italy the person who prepares it is still called a "norcino", even if he's never been to Norcia.
+I miei antenati avevano il coltello sottile e la mano sempre ferma. = My ancestors had a thin knife and an always steady hand.
+Così ferma che, qualche secolo fa, da queste parti si operavano anche le persone: *calcoli|il calcolo*, ernie, occhi. = So steady that, a few centuries ago, people were operated on around here as well: stones, hernias, eyes.
+Uno, si racconta, andò perfino a Londra, a curare gli occhi della regina. = One of them, they say, even went to London, to treat the queen's eyes.
+Il maiale, almeno, dopo non *si lamenta|lamentarsi*. = The pig, at least, doesn't complain afterwards.
+
+Siamo anche il paese di un santo. = We're also the home town of a saint.
+Benedetto nacque qui verso il 480, e per i suoi *monaci|il monaco* scrisse una regola *ragionevole*: pregare, lavorare, leggere, e dormire abbastanza. = Benedict was born here around 480, and for his monks he wrote a reasonable rule: pray, work, read, and get enough sleep.
+Con quella regola hanno tirato su mezza Europa. = With that rule they built up half of Europe.
+
+Il 30 ottobre 2016, la mattina presto, la terra *tremò|tremare*. = On 30 October 2016, early in the morning, the earth shook.
+Della sua basilica restò in piedi solo la facciata: davanti la chiesa, dietro il cielo. = Of his basilica only the façade was left standing: in front, the church; behind, the sky.
+Dormivamo nelle *casette|la casetta* di legno, ma la mattina eravamo già al lavoro. = We slept in little wooden houses, but in the morning we were already at work.
+Nove anni dopo, quasi lo stesso giorno, la porta si è riaperta. = Nine years later, almost on the same day, the door opened again.
+C'erano l'arcivescovo, le autorità e mezzo paese. = The archbishop was there, the authorities and half the town.
+C'era anche un profumo di *salame*. = There was also a smell of salami.
+Quello, però, veniva da me. = That, though, was coming from me.
+? Che cosa facevano, oltre ai salami, gli antenati di queste parti? {Operavano le persone | Costruivano chiese | Copiavano libri}
+? Com'era la regola di Benedetto, secondo chi racconta? {Equilibrata | Durissima | Incomprensibile}
+? Che cosa rimase della basilica nel 2016? {Solo la facciata | Solo il tetto | Niente}
+
+### Lingua
+#### In the middle
+With compound tenses, short adverbs slip **between the auxiliary and the participle**:
+
+| | |
+|---|---|
+| ***già, ancora, appena*** | *Ho **già** finito. Non è **ancora** tornata. Sono **appena** arrivati.* |
+| ***mai, sempre, più*** | *Non ci sono **mai** stato. L'ha **sempre** saputo. Non l'ho **più** visto.* |
+| ***anche, quasi, proprio*** | *Abbiamo **quasi** finito. Mi hai **proprio** stancato.* |
+
+But *bene, male, molto, tardi* follow the participle: *Ho dormito **male**. Sei arrivato **tardi**.*
+---
+#### Right before what they touch
+
+- ***Anche** Luca parla russo.* = Luca speaks Russian too (like the others).
+- *Luca parla **anche** russo.* = Luca speaks Russian as well (as French).
+- ***Solo** lui mi capisce.* ≠ *Mi capisce **solo** qualche volta.*
+
+Before a pronoun: ***anch'io**, **neanche tu**, **perfino noi***.
+
+#### Ancora and sempre, three lives
+
+- ***ancora** un caffè* (another) · ***ancora** oggi* (still) · *non **ancora*** (not yet)
+- ***sempre** più caro* (more and more) · *abiti **sempre** lì?* (still)
+
+> *Purtroppo, per fortuna, secondo me* go first or last, never in the middle: ***Purtroppo** è già partito.*
+
+### Parole
+il norcino = pork butcher [m; la norcineria]
+il calcolo = calculation; (kidney) stone [m; la calcolatrice]
+lamentarsi = to complain, to moan [v; mi lamento di; il lamento]
+il monaco = monk [m; pl. i monaci; la monaca]
+ragionevole = reasonable [agg; la ragione]
+tremare = to tremble, to shake [v; tremare di freddo]
+la casetta = little house [f; la casa]
+il salame = salami; silly person (affectionate) [m; Che salame che sei!]
+
+### Esercizi
+? Non ___ in Umbria. {sono mai stato | sono stato mai | mai sono stato} = I've never been to Umbria.
+? Sei di Norcia? ___ sono di Norcia! {Anch'io | Io anche | Sono anche io che} = You're from Norcia? I'm from Norcia too!
+? Luca suona la chitarra e ___ il piano. {suona anche | anche suona | suona più} = Luca plays the guitar, and the piano as well.
+? Il treno è ___ partito: ti dispiace aspettare il prossimo? {già | ancora | mai} = The train has already left: do you mind waiting for the next one?
+? Le case sono ___ care. {sempre più | più sempre | ancora molto più che} = Houses are more and more expensive.
+> Con «ancora»: Aspetto la sua risposta. → Non mi ha ___ risposto. → ancora = She hasn't answered me yet.
+> Con «appena»: Sono usciti un minuto fa. → Sono ___ usciti. → appena = They've just gone out.
+> Con «solo»: Nessun altro mi capisce. → ___ lei mi capisce. → Solo = Only she understands me.
+! Ho visto già questo film due volte. → visto già > già visto = I've already seen this film twice.
+~ Non mi sono mai lamentato di niente. = I've never complained about anything.
+@ Abiti sempre a Perugia? → Che cosa vuole sapere? {Se ci abiti ancora | Se ci vai ogni giorno | Se ti piace} = Do you still live in Perugia?
+& il monaco = prega e lavora | il norcino = fa i salami | il calcolo = matematica o rene | tremare = per il freddo o per la paura
+
+### Costruisci
+Non sono ancora riuscito a parlarle. | Non sono ancora riuscita a parlarle. = I haven't managed to talk to her yet.
+Si lamenta sempre, ma non fa mai niente. = He's always complaining, but he never does anything.
+L'avevo sempre saputo, ma non l'ho mai detto a nessuno. | L'ho sempre saputo, ma non l'ho mai detto a nessuno. = I'd always known, but I never told anyone.
+Prendi ancora un po' di salame? | Vuoi ancora un po' di salame? = Will you have a little more salami?
+Perfino i bambini tremavano di freddo. | Tremavano di freddo perfino i bambini. = Even the children were shivering with cold.
+Anche questa mi sembra una soluzione ragionevole. | Anche questa mi pare una soluzione ragionevole. = This seems a reasonable solution to me too.
+
+## 146 | Annibale nella nebbia | Ciò, tale, il che, quest'ultimo: riprendere il discorso
+img: cretesenesi
+goal: Tie sentences together without repeating yourself: ciò, il che, tale decisione, quest'ultimo.
+breve: ***Ciò*** = questa cosa · ***ciò che*** = quello che · ***ciò nonostante*** = despite this.
+breve: ***…, il che*** = which (the whole sentence before): *Non risponde, **il che** mi preoccupa*.
+breve: ***Tale*** + noun = this (already mentioned) · ***quest'ultimo*** = the latter.
+vedi: gym:g10, gym:g13, ref:r008, ref:r013
+parla: Fai un rapporto ufficiale su una piccola catastrofe domestica: una lavatrice rosa, una torta bruciata, un gatto sul tetto.
+
+### Storia
+Al Senato di Roma, sui fatti del 21 giugno. = To the Senate of Rome, on the events of 21 June.
+
+Il console Flaminio ha dato l'ordine di partire all'alba, senza aspettare il collega. = Consul Flaminius gave the order to set off at dawn, without waiting for his colleague.
+Ciò gli era stato *sconsigliato|sconsigliare* da tutti. = Everyone had advised him against this.
+Sul lago Trasimeno c'era una nebbia fitta, il che ci è sembrato un vantaggio: se noi non vedevamo il *nemico*, il nemico non vedeva noi. = On Lake Trasimeno there was a thick fog, which seemed to us an advantage: if we couldn't see the enemy, the enemy couldn't see us.
+Tale *ragionamento* si è rivelato sbagliato. = This reasoning proved to be mistaken.
+Il nemico era sulle colline, al sole. = The enemy was on the hills, in the sunshine.
+
+Siamo entrati *in fila indiana* fra il monte e l'acqua. = We went in single file between the mountain and the water.
+Era un *agguato*. = It was an ambush.
+Abbiamo sentito gridare davanti, dietro e dall'alto, e nella nebbia ci siamo colpiti anche fra di noi. = We heard shouting in front, behind and from above, and in the fog we struck one another as well.
+Dicono che in quelle tre ore ci sia stato perfino un *terremoto*: non se n'è accorto nessuno. = They say that during those three hours there was even an earthquake: nobody noticed it.
+Il console è caduto combattendo. = The consul fell fighting.
+Quest'ultimo, almeno, non dovrà leggere il presente *rapporto*. = The latter, at least, will not have to read the present report.
+
+Quanto ad Annibale, ha perso un occhio nelle paludi. = As for Hannibal, he has lost an eye in the marshes.
+Ciò nonostante, ci vede meglio di noi. = Despite this, he sees better than we do.
+
+Siamo tornati *alla spicciolata*. = We came back in dribs and drabs.
+Alle porte di Roma c'erano le madri, che ci guardavano in faccia uno per uno. = At the gates of Rome were the mothers, looking each of us in the face, one by one.
+Su questo punto il rapporto non ha altro da aggiungere. = On this point the report has nothing further to add.
+? Perché la nebbia sembrava un vantaggio? {I Romani pensavano di non essere visti | Copriva il rumore | Rallentava Annibale}
+? Che cosa aveva sbagliato Flaminio? {A partire senza aspettare | A fidarsi di Annibale | A cambiare strada}
+? Che effetto fa il tono ufficiale? {Rende il disastro ancora più triste | Fa pensare a una vittoria | Dà la colpa ai soldati}
+
+### Lingua
+#### Pointing back
+
+| | | |
+|---|---|---|
+| ***ciò*** | = questa cosa | *Ciò **non significa** che abbia torto.* |
+| ***il che*** | = e questa cosa (a whole sentence) | *È in ritardo, **il che** è strano.* |
+| ***tale, tali*** + noun | = questo, appena nominato | *Tale **decisione** ha stupito tutti.* |
+| ***quest'ultimo/a*** | = the last one mentioned | *C'erano Ugo e Pia; **quest'ultima** dormiva.* |
+
+In conversation you'd say ***questo*** or ***questa cosa***; *ciò* and *tale* belong to writing.
+---
+#### Little compounds of «ciò»
+
+- ***ciò che*** = quello che: *Ciò **che** dici è vero.*
+- ***perciò*** = so · ***ciò nonostante*** = despite this · ***e con ciò?*** = so what?
+
+#### Sum it up with a noun
+The elegant trick: pack the previous sentence into a word that also judges it.
+
+*Hanno chiuso la scuola. **Questa decisione / Questo errore / Questa follia**…*
+
+> *Il quale* or *il che*? *Il che* never refers to one thing or person, only to the whole idea.
+
+### Parole
+sconsigliare = to advise against [v; il contrario: consigliare; sconsigliare qualcosa a qualcuno]
+il nemico = enemy [m; pl. i nemici]
+il ragionamento = reasoning [m; ragionare]
+in fila indiana = in single file [espr; fare la fila, to queue]
+l'agguato = ambush [m; tendere un agguato]
+il terremoto = earthquake; a very lively child [m]
+il rapporto = report; relationship [m; un rapporto difficile]
+alla spicciolata = in dribs and drabs, a few at a time [espr]
+
+### Esercizi
+? Non mi ha salutato, ___ mi ha stupito. {il che | che | ciò che} = He didn't say hello to me, which surprised me.
+? ___ che mi preoccupa è il silenzio. {Ciò | Il | Tale} = What worries me is the silence.
+? Ho parlato con Anna e con suo marito; ___ non sapeva niente. {quest'ultimo | quest'ultima | il che} = I spoke to Anna and her husband; the latter knew nothing.
+? Il comune ha chiuso il ponte. ___ decisione ha creato molti problemi. {Tale | Ciò | Il che} = The council has closed the bridge. This decision has created many problems.
+? È stanco; ___, continua a lavorare. {ciò nonostante | perciò | il che} = He's tired; despite this, he goes on working.
+> Una sola frase: Ha smesso di piovere. Questo ci ha salvati. → Ha smesso di piovere, ___ ci ha salvati. → il che = It stopped raining, which saved us.
+> Più formale: Questa cosa non è possibile. → ___ non è possibile. → Ciò = This is not possible.
+> Più formale: Questi documenti vanno firmati. → ___ documenti vanno firmati. → Tali = These documents must be signed.
+! Mi ha mentito, che non mi è piaciuto per niente. → che non > il che non = He lied to me, which I didn't like at all.
+~ Il medico mi ha sconsigliato di partire. = The doctor advised me against leaving.
+@ Hai sbagliato. — E con ciò? → Che cosa vuol dire la risposta? {Non mi importa | Scusami tanto | Non ho capito} = You made a mistake. — So what?
+& perciò = quindi | ciò nonostante = però, malgrado questo | ciò che = quello che | e con ciò? = e allora?
+
+### Costruisci
+Non ha risposto, il che è molto strano. | Non ha risposto, il che è stranissimo. = She hasn't answered, which is very strange.
+Ciò che dici non ha senso. | Quello che dici non ha senso. = What you say makes no sense.
+Tale ragionamento è sbagliato. | Questo ragionamento è sbagliato. = This reasoning is wrong.
+Gli invitati se ne andarono alla spicciolata. | Gli invitati se ne sono andati alla spicciolata. = The guests left a few at a time.
+Me l'avevano sconsigliato tutti; ciò nonostante, ho accettato. | Me l'avevano sconsigliato tutti, ma ho accettato lo stesso. = Everyone had advised me against it; despite that, I accepted.
+Era un agguato, e noi ci siamo caduti in pieno. | Era un agguato e noi ci siamo caduti in pieno. | Era un agguato e ci siamo caduti in pieno. = It was an ambush, and we fell right into it.
+
+## 147 | Ripasso della settimana 21
+img: assisi
+
+### Romanzo | 21 | Gli uccelli rispondono | Assisi
+«La bobina? L'ho venduta» disse fra Ginepro, e arrossì come un bambino. = "The reel? I've sold it," said Brother Ginepro, and he blushed like a child.
+Eravamo all'Eremo delle Carceri, nel bosco sopra Assisi. = We were at the Eremo delle Carceri, in the woods above Assisi.
+Nel 1961 lui aveva ventun anni, ed era stato lui a insegnare a Tommaso i nomi degli uccelli. = In 1961 he was twenty-one, and it was he who had taught Tommaso the names of the birds.
+«È venuto un signore molto elegante. Mi ha detto che lavorava con voi. Con quei soldi abbiamo rifatto il tetto alla mensa dei poveri.» = "A very elegant gentleman came. He told me he worked with you. With that money we've put a new roof on the soup kitchen."
+
+Valli: era arrivato prima di noi di quattro giorni. = Valli: he had got there four days before us.
+Avrei voluto arrabbiarmi con qualcuno, ma con chi? = I'd have liked to be angry with someone, but with whom?
+«È colpa mia» dissi. «L'Umbria l'avevo annunciata io, nel podcast.» = "It's my fault," I said. "I was the one who announced Umbria, on the podcast."
+
+Andrea, che una battuta ce l'ha sempre pronta, stava zitto. = Andrea, who always has a joke ready, was silent.
+Poi chiese: «Lei quel nastro l'aveva mai ascoltato?» = Then he asked: "Had you ever listened to that tape?"
+«E con che cosa? Qui un registratore non ce l'ha mai avuto nessuno.» = "With what? Nobody here has ever had a tape recorder."
+Fece una pausa. = He paused.
+«Però quella sera c'ero anch'io. Il nastro è finito per colpa degli uccelli. Le ultime note le ha fischiate qui, seduto su quel muretto.» = "But I was there too that evening. The tape ran out because of the birds. He whistled the last notes here, sitting on that low wall."
+«E se le ricorda?» = "And do you remember them?"
+
+Il frate chiuse gli occhi e fischiò: sei note, lente, sicure. = The friar closed his eyes and whistled: six notes, slow and sure.
+Nel bosco ci fu un silenzio. = There was a silence in the woods.
+Poi, da un albero, rispose un merlo. = Then, from a tree, a blackbird answered.
+«Gliele faccio sentire tutte le sere, da sessantacinque anni» disse fra Ginepro. «Ormai le sanno a memoria i nipoti dei nipoti.» = "I've been letting them hear them every evening for sixty-five years," said Brother Ginepro. "By now their grandchildren's grandchildren know them by heart."
+
+Andrea aveva già acceso il registratore. = Andrea had already switched on the recorder.
+«Il nastro l'ha comprato Valli» mi disse piano. «Gli uccelli no.» = "Valli bought the tape," he said to me softly. "Not the birds."
+? Perché fra Ginepro ha venduto la bobina? {Ha creduto che il compratore lavorasse con Emma | Voleva diventare ricco | Non gli piaceva Tommaso}
+? Perché Emma si sente in colpa? {Aveva detto lei in pubblico dove sarebbe andata | Era arrivata in ritardo apposta | Aveva perso la cartolina}
+? Che cosa ha conservato il frate? {Le note fischiate, a memoria | Una copia del nastro | Una fotografia}
+? Che cosa vuol dire l'ultima frase di Andrea? {Che la cosa più importante non si può comprare | Che gli uccelli costano troppo | Che Valli odia gli animali}
+
+### Costruisci
+Queste note le sanno tutti a memoria. | Queste note le sanno a memoria tutti. | Tutti sanno a memoria queste note. = Everybody knows these notes by heart.
+È stato il frate a insegnargli i nomi degli uccelli. = It was the friar who taught him the names of the birds.
+Il nastro non ce l'abbiamo più, il che è un problema. = We haven't got the tape any more, which is a problem.
+Non avevo mai sentito rispondere un merlo. | Non avevo mai sentito un merlo rispondere. = I'd never heard a blackbird answer.
+C'è chi compra e c'è chi regala. | C'è chi compra e chi regala. = Some people buy and some people give.
+Ti sei ricordata anche tu di quella sera? | Ti sei ricordato anche tu di quella sera? | Anche tu ti sei ricordata di quella sera? | Anche tu ti sei ricordato di quella sera? = Did you remember that evening too?
+
+### Tocca a te | Un aneddoto di famiglia, a voce
+it: Racconta un aneddoto che nella tua famiglia si ripete a ogni pranzo. Scrivilo come lo diresti a voce, a tavola, con il bicchiere in mano: poi leggilo davvero ad alta voce e registralo.
+en: Tell an anecdote that gets repeated at every lunch in your family. Write it the way you'd say it, at table, glass in hand: then really read it aloud and record yourself.
+- Two topics up front with their pronoun: la macchina la guidava…, di soldi non ne avevamo…
+- One afterthought: l'avete mai vista, la zia…?
+- One spotlight: è stato lui a…, è per questo che…
+- News at the end: mancava il nonno, è arrivata la polizia…
+modello: Questa ve la racconto come la raccontava mia zia. La macchina il nonno non la guidava più da dieci anni: gliel'avevano tolta i figli, per prudenza. Una domenica, però, a tavola mancava lui. «Dov'è finito il nonno?» «Sarà in giardino.» In giardino non c'era nessuno, e in garage non c'era più la macchina. È stata mia cugina, la più piccola, a dirlo: «È andato a prendere il gelato». Si sono alzati tutti: c'era chi cercava il telefono e c'era chi piangeva già. Dopo un'ora è arrivato lui, a quindici all'ora, con tre chili di gelato sul sedile e dietro una fila di macchine lunga così. «Che cos'avete da guardare?» ha detto. «Il pistacchio buono ce l'hanno solo a Foligno.» Le chiavi, da quel giorno, le ha nascoste la zia. Dove, non l'ha mai detto a nessuno. Ma il gelato, quella domenica, se lo sono mangiato tutti.

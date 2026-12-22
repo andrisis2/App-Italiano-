@@ -1,0 +1,546 @@
+# Settimana 41 | Sicilia: greci, arabi, normanni | Point of view, describing with the senses, words from Arabic, the storytelling imperfect, reading verse, difficult sounds | Sicilia
+
+## 281 | Eureka | Chi racconta? Il punto di vista
+img: noto
+goal: Riconoscere chi parla in un testo, che cosa sa e se dice la verità.
+breve: **Chi parla?** · **Che cosa sa?** · **Ci possiamo fidare?**
+breve: *narratore **onnisciente*** = sa tutto · ***inattendibile*** = non ci si può fidare
+breve: Gli indizi: *quel tale, dicono, pare, come se*
+vedi: ref:r006, gym:g09
+ok: eureka
+parla: Racconta la tua mattina di oggi dal punto di vista di un oggetto: la sveglia, la tazza, l'ascensore.
+
+### Storia
+L'inserviente dei bagni pubblici. = The attendant at the public baths.
+«Siracusa, un pomeriggio qualunque. Avevo appena *asciugato|asciugare* il pavimento. Quel tale entra nella *vasca*, l'acqua esce, e lui la guarda come se non l'avesse mai vista. Poi grida: "Eureka!", e scappa per strada, nudo. Dicono che sia un genio. L'acqua, comunque, l'ho raccolta io.» = "Syracuse, an ordinary afternoon. I'd just dried the floor. This character gets into the tub, the water spills out, and he looks at it as if he'd never seen it before. Then he shouts 'Eureka!' and runs off down the street, naked. They say he's a genius. The water, in any case, was mopped up by me."
+
+L'orafo. = The goldsmith.
+«Il re mi aveva dato dell'oro per una corona. Io ci ho messo anche un po' d'*argento*. Poco! Nessun occhio *se ne sarebbe accorto|accorgersi*. E infatti non è stato un occhio: è stata una vasca da bagno.» = "The king had given me gold for a crown. I put a bit of silver in as well. Just a bit! No eye would have noticed. And indeed it wasn't an eye: it was a bathtub."
+
+Il soldato romano. = The Roman soldier.
+«La città era caduta. Il generale il vecchio lo voleva vivo, ma io come facevo a saperlo? Disegnava cerchi per terra. Gli ho ordinato di seguirmi. "*Un attimo|un attimo*" mi ha risposto. "Non ho finito." Nessuno mi aveva mai detto "un attimo".» = "The city had fallen. The general wanted the old man alive, but how was I to know that? He was drawing circles on the ground. I ordered him to follow me. 'One moment,' he answered. 'I haven't finished.' Nobody had ever said 'one moment' to me."
+
+Questo raccontano gli altri. Lui, Archimede, non ha raccontato niente. Sulla tomba volle una *sfera* dentro un cilindro. Era la scoperta di cui andava più fiero. Di parole, si dice, nemmeno una. = That's what the others tell. He, Archimedes, told nothing. On his tomb he wanted a sphere inside a cylinder. It was the discovery he was proudest of. As for words, they say, not a single one.
+? Perché l'inserviente dice «quel tale»? {Non lo stima molto | Non lo ha visto | È suo amico}
+? Quale parola tradisce l'orafo? {«Poco!» | «Corona» | «Bagno»}
+? Che cosa cerca di fare il soldato? {Giustificarsi | Vantarsi | Imparare la geometria}
+
+### Lingua
+#### Tre domande a un testo
+1. **Chi parla?** Un personaggio (*io c'ero*) o una voce da fuori?
+2. **Che cosa sa?** Tutto, anche i pensieri: è un narratore ***onnisciente***. Oppure solo quello che vede.
+3. **Ci possiamo fidare?** Chi racconta può mentire, o non capire: è un narratore ***inattendibile***.
+---
+#### Gli indizi
+| indizio | che cosa rivela |
+|---|---|
+| *quel tale*, *quello lì* | distanza, antipatia |
+| *poco!*, *io come facevo a…?* | chi parla si difende |
+| *come se non l'avesse mai vista* | interpreta, non sa |
+| *dicono*, *pare*, *a sentire lui* | riporta voci altrui |
+| *L'acqua l'ho raccolta **io*** | vuole un po' di giustizia |
+---
+#### Cambiare testa
+Un uomo corre nudo per Siracusa:
+- la moglie: *Un'altra volta!*
+- una bambina: *Mamma, ma quel signore non ha freddo?*
+- un mercante: *Se è nudo, non ha con sé il portafoglio.*
+
+> Davanti a ogni racconto conviene chiedersi non solo *che cosa è successo*, ma *a chi conviene raccontarlo così*.
+
+### Parole
+asciugare = to dry, to mop up [v; asciugarsi le mani]
+la vasca = bathtub; basin, tank [f; la vasca da bagno]
+l'argento = silver [m]
+accorgersi = to notice, to realise [v; di qualcosa; mi sono accorto]
+un attimo = a moment, just a second [espr]
+la sfera = sphere [f; sferico]
+
+### Esercizi
+? «Nessuno dei due sapeva che, al piano di sotto, un terzo uomo stava piangendo.» Il narratore è ___. {onnisciente | inattendibile | un personaggio} = "Neither of them knew that, downstairs, a third man was crying." The narrator is omniscient.
+? «Bevo pochissimo: ieri, per dire, solo sei bicchieri.» Possiamo fidarci? {No, si tradisce da solo | Sì, conta bene | Sì, è astemio} = "I drink very little: yesterday, for instance, only six glasses." Can we trust him?
+? «Quel tale si è presentato di nuovo.» Che cosa prova chi parla? {Fastidio | Ammirazione | Nostalgia} = "That character showed up again." What does the speaker feel?
+? «A sentire lui, ha vinto il Nobel.» Chi parla ___. {non ci crede molto | è molto fiero di lui | era presente} = "To hear him talk, he won the Nobel Prize." The speaker doesn't really believe it.
+? Mi guardava come se ___ un fantasma. {avesse visto | ha visto | abbia visto} = He was looking at me as if he'd seen a ghost.
+> Una parola: Prova a raccontarlo dal ___ di vista del cane. → punto = Try telling it from the dog's point of view.
+> Il verbo (passato prossimo, io, femminile): Non mi ___ (accorgersi) di niente. → sono accorta = I didn't notice anything.
+> Una parola: Un narratore che non dice la verità è ___. → inattendibile / bugiardo = A narrator who doesn't tell the truth is unreliable.
+! Non si è accorto che l'acqua usciva, e adesso va fiero per la sua idea. → per la > della = He didn't notice the water spilling out, and now he's proud of his idea.
+~ Il re mi aveva dato dell'oro per una corona. = The king had given me gold for a crown.
+@ Io come facevo a saperlo? → Che cosa fa chi parla? {Si difende | Chiede un'informazione | Accusa un amico} = How was I to know?
+& una bambina = Ma quel signore non ha freddo? | l'inserviente = Il pavimento era asciutto! | il re = Voglio sapere se è oro. | il soldato = Ho solo eseguito un ordine.
+
+### Costruisci
+Non me ne sono accorta. | Non me ne sono accorto. | Io non me ne sono accorta. = I didn't notice.
+Mi guardava come se non mi avesse mai vista. | Mi guardava come se non mi avesse mai visto. = He was looking at me as if he'd never seen me before.
+Vado fiero di mia figlia. | Vado fiera di mia figlia. | Sono fiero di mia figlia. | Sono fiera di mia figlia. = I'm proud of my daughter.
+A sentire lui, è tutta colpa mia. | A sentir lui, è tutta colpa mia. | A sentire lui è tutta colpa mia. = To hear him talk, it's all my fault.
+Un attimo, non ho ancora finito. | Un attimo: non ho ancora finito. | Un momento, non ho ancora finito. = One moment, I haven't finished yet.
+E io come facevo a saperlo? | Io come facevo a saperlo? | Come facevo a saperlo? = And how was I supposed to know?
+
+## 282 | La valle dei templi | Descrivere con i sensi
+img: tempio
+goal: Far sentire un luogo anche a chi non lo vede.
+breve: Il naso ricorda, la pelle misura, l'orecchio avverte. Gli occhi per ultimi.
+breve: *una voce **calda**, un colore **squillante**, un silenzio **pesante***
+breve: Un particolare solo, ma giusto: ***ruvida come la lingua di un gatto***
+vedi: luogo:templi, verbo:sentire
+parla: Descrivi la cucina della tua infanzia senza usare la vista: odori, rumori, superfici, sapori.
+
+### Storia
+Caro collega, = Dear colleague,
+
+da stanotte al tempio della Concordia fai la guardia tu. Ti lascio le chiavi, una torcia e qualche consiglio. = as of tonight it's you who'll be guarding the Temple of Concordia. I'm leaving you the keys, a torch and a few pieces of advice.
+
+La torcia tienila spenta. Con la luce vedi trentaquattro colonne, come i turisti. Al buio, invece, il tempio si presenta da solo. = Keep the torch off. With the light you see thirty-four columns, like the tourists. In the dark, though, the temple introduces itself.
+
+Comincia dal naso: terra calda, finocchio *selvatico*, un po' di *capra*. Poi le orecchie. Le *cicale|la cicala* smettono al tramonto e attaccano i grilli. Se tacciono anche i grilli, c'è qualcuno. Di solito è una volpe. = Start with your nose: warm earth, wild fennel, a hint of goat. Then your ears. The cicadas stop at sunset and the crickets take over. If the crickets go quiet too, there's somebody there. It's usually a fox.
+
+Appoggia la mano alla pietra. A mezzanotte è ancora *tiepida|tiepido*, e ruvida come la lingua di un gatto. Dentro ci sono delle *conchiglie|la conchiglia*: qui, prima di noi, c'era il mare. = Put your hand on the stone. At midnight it's still warm, and rough as a cat's tongue. There are shells inside: before us, the sea was here.
+
+Verso le tre viene sonno. *Mastica|masticare* una foglia di menta e pensa a Empedocle, che era di queste parti. Dei suoi concittadini diceva, pare, che mangiavano come se dovessero morire *l'indomani*, e costruivano come se non dovessero morire mai. Di notte, qui, gli dai ragione due volte. = At about three you'll feel sleepy. Chew a mint leaf and think of Empedocles, who was from round here. It seems he used to say that his fellow citizens ate as if they were to die the next day, and built as if they were never to die. At night, here, you agree with him twice.
+
+All'alba, finalmente, guarda. La pietra diventa rosa, poi arancione, poi oro. Dura sei minuti. Per quell'ora non esiste il biglietto. = At dawn, at last, look. The stone turns pink, then orange, then gold. It lasts six minutes. For that hour there's no such thing as a ticket.
+? Perché la torcia deve restare spenta? {Al buio funzionano meglio gli altri sensi | Le pile sono finite | Disturba le volpi}
+? Che cosa vuol dire il silenzio dei grilli? {Si avvicina qualcuno | È mattina | Sta per piovere}
+? Perché chi legge dà ragione a Empedocle «due volte»? {Il tempio è ancora lì, e la vita è breve | Ha fame e sonno | Ha letto i suoi libri}
+
+### Lingua
+#### Gli aggettivi dei cinque sensi
+| senso | parole |
+|---|---|
+| vista | *abbagliante, opaco, sbiadito, dorato* |
+| udito | *assordante, sordo, squillante, roco* |
+| olfatto | *pungente, dolciastro, di chiuso, di bucato* |
+| tatto | *ruvido, liscio, appiccicoso, tiepido* |
+| gusto | *aspro, sapido, amarognolo, stucchevole* |
+---
+#### Scambiare i sensi
+La **sinestesia** presta a un senso le parole di un altro:
+- *una voce **calda***, *una luce **fredda***
+- *un colore **squillante***, *un silenzio **pesante***
+- *parole **dolci***, *un profumo **fresco***
+---
+#### Tre consigli da narratore
+- **Uno, non cinque.** Un particolare giusto vale più di un elenco.
+- **Il verbo prima dell'aggettivo.** *Il pavimento è vecchio* → *Il pavimento **scricchiola**.*
+- **Un paragone di casa.** *ruvida **come la lingua di un gatto***
+
+> L'olfatto è il senso della memoria: basta un odore di gesso, e abbiamo di nuovo sette anni.
+
+### Parole
+selvatico = wild (of plants, animals) [agg; un gatto selvatico]
+la capra = goat [f]
+la cicala = cicada [f]
+tiepido = lukewarm, mild, warm [agg]
+la conchiglia = shell [f]
+masticare = to chew [v; masticare un po' di russo, to have a smattering of Russian]
+l'indomani = the next day [avv; formale o letterario]
+
+### Esercizi
+? La luce sulla neve era ___: ho dovuto chiudere gli occhi. {abbagliante | sorda | tiepida} = The light on the snow was dazzling: I had to close my eyes.
+? In quella stanza c'era odore di ___: nessuno apriva mai la finestra. {chiuso | bucato | pane} = That room smelt stuffy: nobody ever opened the window.
+? Il miele mi ha lasciato le dita ___. {appiccicose | sbiadite | roche} = The honey left my fingers sticky.
+? Quale frase usa una sinestesia? {Ha una voce calda. | Ha le mani calde. | Fa caldo.} = Which sentence uses synaesthesia?
+? Per far «sentire» una casa vecchia, quale frase funziona meglio? {Le scale scricchiolavano. | La casa era vecchia. | La casa era molto, molto vecchia.} = To make the reader "feel" an old house, which sentence works best?
+> Una parola: Dopo tre giorni di raffreddore aveva una voce bassa e ___. → roca = After three days with a cold he had a low, hoarse voice.
+> Con l'articolo: Litigarono la sera e ___ fecero pace. → l'indomani = They quarrelled in the evening and made up the next day.
+> Una parola: Non parlo il russo, ma lo ___ un po'. → mastico = I don't speak Russian, but I have a smattering of it.
+! Mangiavano come se devono morire l'indomani. → devono > dovessero = They ate as if they were to die the next day.
+~ La pietra era ruvida come la lingua di un gatto. = The stone was as rough as a cat's tongue.
+@ Le lenzuola sapevano di bucato. → Com'erano le lenzuola? {Appena lavate | Sporche | Bucate} = The sheets smelt of fresh laundry.
+& abbagliante = La vista | assordante = L'udito | pungente = L'olfatto | ruvido = Il tatto
+
+### Costruisci
+A mezzanotte la pietra è ancora tiepida. | La pietra è ancora tiepida a mezzanotte. | La pietra a mezzanotte è ancora tiepida. = At midnight the stone is still warm.
+La casa sapeva di pane e di legna bruciata. | La casa odorava di pane e di legna bruciata. | La casa sapeva di pane e legna bruciata. = The house smelt of bread and burnt wood.
+Vivono come se non dovessero morire mai. | Vivono come se non dovessero mai morire. = They live as if they were never going to die.
+Se i grilli tacciono, c'è qualcuno. | Se tacciono i grilli, c'è qualcuno. | Se i grilli smettono di cantare, c'è qualcuno. = If the crickets go quiet, there's somebody there.
+La torcia tienila spenta. | Tieni la torcia spenta. | Tieni spenta la torcia. = Keep the torch off. (to a friend)
+Aveva una voce calda e le mani fredde. | Aveva la voce calda e le mani fredde. = She had a warm voice and cold hands.
+
+## 283 | Zucchero, arancia, zagara | Le parole arabe
+img: arancino
+goal: Scoprire quante parole di ogni giorno arrivano dall'arabo.
+breve: In cucina: *zucchero, arancia, limone, albicocca, **carciofo**, **melanzana**, spinaci*
+breve: Al lavoro: ***magazzino**, dogana, tariffa, **zero**, cifra*
+breve: *al-* era l'articolo: ***al**bicocca, **al**gebra, **al**col*
+vedi: luogo:cassata, luogo:arancino
+ok: magazine cipher sugar orange gebel
+parla: Scegli tre parole che la tua lingua ha preso da un'altra e racconta che viaggio hanno fatto, secondo te.
+
+### Storia
+Una mattina, a Palermo, le parole arabe *scioperarono|scioperare*. = One morning in Palermo the Arabic words went on strike.
+
+La signora Lo Cascio entrò al bar. «Buongiorno, un…» disse, e si fermò. Il barista capì lo stesso. Prese la polvere nera, l'acqua, quella cosa rotonda con il manico. = Mrs Lo Cascio walked into the bar. "Good morning, a…" she said, and stopped. The barman understood all the same. He took the black powder, the water, that round thing with a handle.
+«Con o senza…?» chiese. = "With or without…?" he asked.
+«Con» disse lei. «Due cucchiaini.» = "With," she said. "Two teaspoons."
+
+Al mercato, metà dei cartelli era bianca. Le *melanzane|la melanzana* c'erano, viola e lucide, ma per comprarle bisognava indicarle col dito. In banca era sparito lo *zero*, e per tutta la mattina i ricchi furono poveri. Al porto i *facchini|il facchino* restarono seduti sulle casse: non si sapeva più in quale *magazzino* portarle. = At the market, half the signs were blank. The aubergines were there, purple and shiny, but to buy them you had to point. At the bank the zero had vanished, and all morning the rich were poor. At the harbour the porters stayed sitting on the crates: nobody knew any more which warehouse to take them to.
+
+Se la passarono peggio gli innamorati. Era aprile, la città profumava di fiori d'arancio, e nessuno riusciva più a dire di che cosa. = It was the lovers who had the worst of it. It was April, the city smelt of orange blossom, and nobody could say any more what it smelt of.
+
+Verso sera le parole tornarono, una alla volta. Le prime erano arrivate nell'827, per mare, con gli agrumi e con l'arte di far correre l'acqua nei giardini. Altre le avevano portate i mercanti. Da allora non avevano mai preso un giorno di *ferie|le ferie*. = Towards evening the words came back, one at a time. The first ones had arrived in 827, by sea, with citrus trees and with the art of making water run through gardens. Others had been brought by merchants. Since then they had never taken a day's holiday.
+
+«*Zagara|la zagara*» disse piano la signora Lo Cascio, alla finestra. = "Zagara," Mrs Lo Cascio said softly, at her window.
+Nessuno chiese i documenti a nessuno. = Nobody asked anybody for their papers.
+? Che cosa aveva ordinato la signora Lo Cascio? {Un caffè con lo zucchero | Un tè al limone | Una melanzana}
+? Perché in banca i ricchi diventano poveri? {Senza zeri, un milione è uno | I soldi sono stati rubati | La banca è chiusa}
+? Che cosa suggerisce l'ultima frase? {Le parole straniere sono ormai di casa | La polizia era in sciopero | I documenti erano spariti}
+
+### Lingua
+#### In cucina e in giardino
+*lo **zucchero** · il **caffè** · l'**arancia** · il **limone** · l'**albicocca** · il **carciofo** · la **melanzana** · gli **spinaci** · lo **sciroppo** · il **sorbetto** · la **zagara***
+- *al-* era l'articolo arabo, rimasto incollato: ***al**bicocca, **al**col, **al**gebra, **al**ambicco*
+---
+#### Al porto, in banca, a letto
+| italiano | che cosa voleva dire |
+|---|---|
+| **il magazzino** | i depositi |
+| **lo zero** e **la cifra** | il vuoto: sono la stessa parola |
+| **la dogana** e **il divano** | il registro, l'ufficio: fratelli anche loro |
+| **l'ammiraglio** | il comandante |
+| **il materasso** | il posto dove si butta qualcosa |
+---
+#### Parenti inglesi
+- *zucchero* → sugar · *arancia* → orange · *cifra* → cipher
+- *magazzino* → magazine: stesso padre, mestieri diversi
+- Sulle carte geografiche: ***Marsala*** (il porto), ***Gibellina*** (la collinetta)
+- L'Etna, in Sicilia, si chiama anche ***Mongibello***: latino *monte* più arabo *gebel*, «monte». Il Monte Monte.
+
+> Anche *ragazzo*, probabilmente, è arabo: era il messaggero, quello che si manda di qua e di là. Chi ha un figlio di sedici anni sa che poi il significato è cambiato.
+
+### Parole
+scioperare = to go on strike [v; fare sciopero]
+la melanzana = aubergine, eggplant [f]
+lo zero = zero, nought [m; sotto zero; partire da zero]
+il facchino = porter [m]
+il magazzino = warehouse, storeroom [m; attenzione: magazine è la rivista]
+le ferie = holidays, annual leave [fp; andare in ferie]
+la zagara = orange (or lemon) blossom [f; arabo di Sicilia]
+
+### Esercizi
+? Quale di queste parole viene dall'arabo? {carciofo | formaggio | pane} = Which of these words comes from Arabic?
+? «Albicocca», «algebra», «alcol»: che cos'era quell'«al»? {L'articolo | Una preposizione | Un nome} = Albicocca, algebra, alcol: what was that "al"?
+? La merce è già in ___: la consegniamo domani. {magazzino | rivista | tariffa} = The goods are already in the warehouse: we'll deliver them tomorrow.
+? Hanno perso tutto e sono ripartiti da ___. {zero | capolinea | magazzino} = They lost everything and started again from scratch.
+? «Mongibello» vuol dire due volte la stessa cosa. Quale? {Monte | Fuoco | Bello} = "Mongibello" says the same thing twice. Which thing?
+> Una parola: Ad agosto l'ufficio chiude: vanno tutti in ___. → ferie / vacanza = In August the office closes: everybody goes on holiday.
+> Una parola: Per la tosse il medico mi ha dato uno ___. → sciroppo = The doctor gave me a syrup for my cough.
+> Una parola: Il fiore dell'arancio, in Sicilia, si chiama ___. → zagara = In Sicily, orange blossom is called zagara.
+! Ho letto un articolo interessante su un magazzino di moda. → un magazzino > una rivista = I read an interesting article in a fashion magazine.
+~ Per comprarle bisognava indicarle col dito. = To buy them you had to point at them.
+@ Fuori ci sono dieci gradi sotto zero. → Che tempo fa? {Fa molto freddo | Fa caldo | Piove} = It's ten degrees below zero outside.
+& la cifra = Un numero | l'ammiraglio = Il comandante di una flotta | il facchino = Porta i bagagli | lo sciroppo = Si prende per la tosse
+
+### Costruisci
+Le parole viaggiano senza passaporto. | Le parole viaggiano senza il passaporto. = Words travel without a passport.
+Domani i facchini del porto scioperano. | Domani scioperano i facchini del porto. | I facchini del porto domani scioperano. | Domani i facchini del porto fanno sciopero. = The harbour porters are going on strike tomorrow.
+Abbiamo perso tutto e siamo ripartiti da zero. | Abbiamo perso tutto e siamo ripartite da zero. | Abbiamo perso tutto, e siamo ripartiti da zero. = We lost everything and started again from scratch.
+Quest'anno non ho preso nemmeno un giorno di ferie. | Quest'anno non ho preso neanche un giorno di ferie. | Non ho preso nemmeno un giorno di ferie, quest'anno. = I haven't taken a single day's holiday this year.
+La città profumava di zagara. | La città odorava di zagara. | La città sapeva di zagara. = The city smelt of orange blossom.
+Le casse sono ancora in magazzino. | Le casse sono ancora nel magazzino. = The crates are still in the warehouse.
+
+## 284 | Il re delle tre lingue | Nel 1130 nasceva un regno: l'imperfetto narrativo
+img: monreale
+goal: Usare l'imperfetto come una macchina fotografica della storia.
+breve: *Il 26 febbraio 1154 **moriva** Ruggero II.* = morì, ma visto da vicino
+breve: Serve sempre una data, o un *quel giorno*, *tre anni dopo*, *all'alba*
+breve: Lo usano i giornali, gli storici e i cronisti sportivi: *Al novantesimo Rossi **segnava**.*
+vedi: gym:g12, ref:r014
+parla: Fai la tua rubrica «Accadde oggi»: racconta un giorno importante della tua vita con l'imperfetto narrativo.
+
+### Storia
+Buongiorno e ben svegliati. «Accadde oggi»: il 26 febbraio del 1154, a Palermo, moriva Ruggero II, re di Sicilia. = Good morning and rise and shine. "On this day": on 26 February 1154, in Palermo, Roger II, King of Sicily, died.
+
+Da bambino aveva avuto maestri greci e arabi. Il giorno di Natale del 1130 *saliva al trono|salire al trono*: nasceva un regno in cui gli uffici scrivevano in latino, in greco e in arabo. Tre anni dopo si faceva cucire un mantello rosso, con due leoni e una scritta araba lungo tutto il bordo. = As a child he had had Greek and Arab teachers. On Christmas Day 1130 he came to the throne: a kingdom was born in which offices wrote in Latin, in Greek and in Arabic. Three years later he had a red cloak made, with two lions and an Arabic inscription running all along the edge.
+
+Intorno al 1138 *convocava|convocare* a corte un *geografo|il geografo*, al-Idrisi, e gli faceva una domanda sola: com'è fatto il mondo? = Around 1138 he summoned to court a geographer, al-Idrisi, and asked him a single question: what is the world like?
+Al-Idrisi ci metteva quindici anni. Interrogava i viaggiatori, e credeva soltanto alle cose su cui andavano d'accordo in due. All'inizio del 1154 *consegnava|consegnare* al re un *disco|il disco* d'argento. Sopra c'era *inciso|incidere* tutto il mondo conosciuto, con il sud in alto. = Al-Idrisi took fifteen years over it. He questioned travellers, and believed only the things that two of them agreed on. At the beginning of 1154 he delivered to the king a silver disc. Engraved on it was the whole known world, with the south at the top.
+
+Ruggero ebbe poche settimane per guardarlo. Sette anni più tardi, durante una *rivolta*, qualcuno rubava il disco e lo fondeva. Restano il libro e le carte. Per trovare Palermo bisogna girare la testa, o il foglio. = Roger had just a few weeks to look at it. Seven years later, during a revolt, someone stole the disc and melted it down. The book and the maps remain. To find Palermo you have to turn your head, or the page.
+
+E adesso il meteo. A sud, cioè in alto, cielo sereno. = And now the weather. In the south, that is, at the top, clear skies.
+? Che cosa rendeva speciale la corte di Ruggero? {Ci si scriveva in tre lingue | Non c'erano soldati | Il re era un geografo}
+? Come controllava le notizie al-Idrisi? {Voleva almeno due testimoni d'accordo | Viaggiava solo di notte | Copiava un libro antico}
+? Su che cosa scherza il giornalista alla fine? {Sul sud in cima alla carta | Sul re | Sull'argento}
+
+### Lingua
+#### Un'azione sola, all'imperfetto
+- *Nel 1130 **nasceva** un regno.* = nacque, una volta sola
+- È l'**imperfetto narrativo**: ferma l'azione, come una fotografia, e ci fa entrare il lettore.
+- Vuole un momento preciso: ***Il 26 febbraio** moriva…* · ***Tre anni dopo** si faceva cucire…* · ***All'alba** partivano.*
+---
+#### Dove si incontra
+| | |
+|---|---|
+| nei libri di storia | *Nel 1453 **cadeva** Costantinopoli.* |
+| sui giornali | *Due ore dopo la polizia lo **arrestava**.* |
+| nello sport | *Al novantesimo Rossi **segnava** il gol della vittoria.* |
+| nei romanzi | *Il giorno dopo **ripartiva** senza salutare.* |
+---
+#### I sei mestieri dell'imperfetto
+| mestiere | esempio |
+|---|---|
+| descrivere | *Il mare **era** calmo.* |
+| ripetere | *Ogni sera **telefonava**.* |
+| chiedere con garbo | ***Volevo** un'informazione.* |
+| giocare | *Facciamo che io **ero** il re.* |
+| rimpiangere, parlando | *Se lo **sapevo**, **venivo**.* |
+| raccontare | *Quel giorno **nasceva** un regno.* |
+
+> Non usarlo per tutto il racconto. Due o tre fotografie, e poi di nuovo il passato remoto, che cammina.
+
+### Parole
+salire al trono = to come to the throne [espr]
+convocare = to summon, to call (a meeting) [v; la convocazione]
+il geografo = geographer [m; la geografia]
+consegnare = to deliver, to hand over [v; la consegna]
+il disco = disc; record [m; cambia disco!, change the record!]
+incidere = to engrave; to record (a song) [v; ho inciso; anche incidere su, to affect]
+la rivolta = revolt, uprising [f; rivoltarsi]
+
+### Esercizi
+? «Nel 1861 nasceva il Regno d'Italia.» Perché l'imperfetto? {Per effetto narrativo: accadde una volta sola | Perché accadeva ogni anno | Per cortesia} = "In 1861 the Kingdom of Italy was born." Why the imperfect?
+? «Volevo sapere a che ora aprite.» Che imperfetto è? {Di cortesia | Narrativo | Di gioco} = "I wanted to know what time you open." What kind of imperfect is it?
+? Quale frase contiene un imperfetto narrativo? {Alle nove in punto il treno entrava in stazione. | Da bambina andavo a scuola a piedi. | Fuori pioveva.} = Which sentence contains a narrative imperfect?
+? «Se lo sapevo, venivo.» In un testo formale si scrive: {Se lo avessi saputo, sarei venuto. | Se lo saprei, verrei. | Se lo so, vengo.} = "If I'd known, I'd have come." In a formal text you write:
+? Il direttore ha ___ tutti per le nove. {convocato | consegnato | inciso} = The director has called everyone in for nine o'clock.
+> Il verbo (imperfetto): Il 21 aprile del 753 avanti Cristo, dice la leggenda, ___ (nascere) Roma. → nasceva = On 21 April 753 BC, so the legend goes, Rome was born.
+> Il verbo (imperfetto): Al novantesimo Rossi ___ (segnare) il gol della vittoria. → segnava = In the ninetieth minute Rossi scored the winning goal.
+> Il participio: Sull'anello c'è ___ (incidere) il suo nome. → inciso = Her name is engraved on the ring.
+! Ogni estate Ruggero partì per la caccia. → partì > partiva = Every summer Roger would leave for the hunt.
+~ Qualcuno rubava il disco e lo fondeva. = Someone stole the disc and melted it down.
+@ Cambia disco, per favore! → Che cosa vuole chi parla? {Che l'altro parli d'altro | Una canzone nuova | Un piatto diverso} = Change the record, please!
+& Il mare era calmo = Descrivere | Ogni sera telefonava = Ripetere | Volevo un caffè = Chiedere con garbo | Nel 1130 nasceva un regno = Raccontare
+
+### Costruisci
+Il giorno di Natale del 1130 saliva al trono Ruggero II. | Il giorno di Natale del 1130 Ruggero II saliva al trono. = On Christmas Day 1130 Roger II came to the throne. (use the storytelling imperfect)
+Due ore dopo la polizia lo arrestava. | Due ore più tardi la polizia lo arrestava. | La polizia lo arrestava due ore dopo. = Two hours later the police arrested him. (use the storytelling imperfect)
+Il pacco è stato consegnato ieri mattina. | Il pacco è stato consegnato ieri di mattina. | Hanno consegnato il pacco ieri mattina. | Il pacco l'hanno consegnato ieri mattina. = The parcel was delivered yesterday morning.
+Sull'anello è inciso il nome di sua moglie. | Sull'anello c'è inciso il nome di sua moglie. | Il nome di sua moglie è inciso sull'anello. = His wife's name is engraved on the ring.
+Per leggere la carta bisogna girare la testa. | Per leggere la mappa bisogna girare la testa. | Per leggere la carta si deve girare la testa. = To read the map you have to turn your head.
+Il re gli fece una domanda sola: com'è fatto il mondo? | Il re gli fece una sola domanda: com'è fatto il mondo? | Il re gli ha fatto una domanda sola: com'è fatto il mondo? = The king asked him a single question: what is the world like?
+
+## 285 | Dove è nato il sonetto | Contare le sillabe: leggere i versi
+img: castelmonte
+goal: Leggere un verso italiano ad alta voce, con le pause al posto giusto.
+breve: **L'endecasillabo**: *Nel·mez·zo·del·cam·min·di·no·stra·vi·ta* = 11
+breve: Due vocali che si incontrano fanno una sillaba: *sel·va‿o·scu·ra*
+breve: **Il sonetto**: 14 versi, otto più sei
+vedi: cultura:c16, lettura:l03
+ok: Amor desio ven core Petrarca cam min mez zo mor na ra scu sel si o ta vì enjambement
+parla: Leggi ad alta voce, battendo le dita: «Amor è un desio che ven da core». Poi spiega con parole tue che cos'è, per te, l'amore, in una frase di undici sillabe. O quasi.
+
+### Storia
+Siamo le dita di Giacomo da Lentini, *notaio|il notaio* alla corte di Federico II. Dieci, come tutti. = We are the fingers of Giacomo da Lentini, notary at the court of Frederick II. Ten, like everyone's.
+
+Di giorno teniamo la *penna* e contiamo navi, terre, pecore. La sera viene il bello. Lui chiude il registro, si siede alla finestra e comincia a battere sul tavolo: indice, medio, anulare. «A-mor-è un-de-si-o…» = By day we hold the pen and count ships, lands, sheep. In the evening the fun begins. He closes the register, sits down at the window and starts tapping on the table: index, middle, ring finger. "Love is a longing…"
+Conta le *sillabe|la sillaba*. = He's counting syllables.
+
+All'inizio eravamo contente. Se noi siamo dieci, pensavamo, le sillabe saranno dieci. *Macché!* Ne vuole undici. L'undicesima se la segna sul naso. = At first we were pleased. If there are ten of us, we thought, there'll be ten syllables. Not a bit of it! He wants eleven. The eleventh he marks on his nose.
+
+Resta il problema di dove smettere. Le canzoni, a quei tempi, non finivano mai. Una sera ne scrive otto, di versi, e dentro ci mette una domanda. Poi ne aggiunge sei, e risponde. Posa la penna. Quattordici. = There remains the problem of where to stop. Songs, in those days, never ended. One evening he writes eight of them, eight lines, and puts a question in them. Then he adds six, and answers it. He puts down the pen. Fourteen.
+«Basta così» dice al *mignolo|il mignolo*. = "That'll do," he says to the little finger.
+
+Lo chiameranno *sonetto|il sonetto*, «piccolo suono». Lo useranno Dante, Petrarca e mezza Europa. Del notaio si ricorderanno in pochi. = They'll call it a sonnet, "little sound". Dante, Petrarch and half of Europe will use it. Few will remember the notary.
+Ma se un giorno leggerete dei versi, e vi sorprenderete a battere le dita sul tavolo, salutateci. Siamo noi. = But if one day you read some verse and catch yourselves tapping your fingers on the table, say hello. It's us.
+? Perché le dita sono deluse? {Le sillabe sono una più di loro | Devono scrivere troppo | Il notaio le dimentica}
+? Com'è costruita la nuova poesia? {Otto versi per chiedere, sei per rispondere | Dieci versi e un titolo | Undici versi uguali}
+? Chi sono, alla fine, «noi»? {Le dita di chiunque conti un verso | I poeti siciliani | I notai}
+
+### Lingua
+#### Contare
+- Il verso italiano più usato ha undici sillabe: l'***endecasillabo***.
+| 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|
+| *Nel* | *mez* | *zo* | *del* | *cam* | *min* |
+
+| 7 | 8 | 9 | 10 | 11 | |
+|---|---|---|---|---|---|
+| *di* | *no* | *stra* | *vi* | *ta* | |
+- Se una parola finisce per vocale e la seguente comincia per vocale, si fondono: *per u·na sel·va‿o·scu·ra*. Si chiama ***sinalefe***.
+- L'ultimo accento cade sempre sulla decima: *vì-ta*.
+---
+#### Come si legge
+- Non fermarti a fine verso se la frase continua: *«e questa siepe, che da tanta parte / dell'ultimo orizzonte il guardo esclude»*. È un ***enjambement***.
+- Parole utili: *il verso, la strofa, la rima*. Rima ***baciata***: AA. Rima ***alternata***: ABAB.
+- Il sonetto: due **quartine** (la domanda) e due **terzine** (la risposta).
+---
+#### Endecasillabi in borghese
+Gli italiani li dicono senza saperlo:
+- *Si prega di allacciare le cinture.*
+- *È vietato attraversare i binari.*
+- *Il treno è in ritardo di tre minuti.*
+Prova a contare: Dante, in stazione, si sarebbe trovato benissimo.
+
+> Quando una frase ti suona bene e non sai perché, conta. Spesso sono undici.
+
+### Parole
+il notaio = notary, solicitor [m; il rogito si firma dal notaio]
+la penna = pen; feather [f]
+la sillaba = syllable [f]
+macché! = not at all!, far from it! [inter]
+il mignolo = little finger, little toe [m]
+il sonetto = sonnet [m; quattordici versi]
+
+### Esercizi
+? «Tanto gentile e tanto onesta pare»: quante sillabe ha questo verso di Dante? {Undici | Quattordici | Otto} = How many syllables are there in this line by Dante?
+? Quanti versi ha un sonetto? {Quattordici | Undici | Dodici} = How many lines does a sonnet have?
+? cuore / amore / colore / dolore: che rima è? {Sempre la stessa: AAAA | Alternata: ABAB | Non c'è rima} = What rhyme is it?
+? «Sei stanco?» «___! Potrei camminare fino a domani.» {Macché | Magari | Purtroppo} = "Are you tired?" "Not at all! I could walk till tomorrow."
+? La frase continua nel verso dopo. Come si chiama? {Enjambement | Rima baciata | Sinalefe} = The sentence runs on into the next line. What is it called?
+> Una parola: Due strofe di quattro versi e due di tre: le prime si chiamano quartine, le altre ___. → terzine = Two stanzas of four lines and two of three: the first are called quatrains, the others tercets.
+> Una parola: «Cuore» fa ___ con «amore». → rima = "Cuore" rhymes with "amore".
+> Una parola: Per comprare casa bisogna firmare davanti al ___. → notaio = To buy a house you have to sign before a notary.
+! Un sonetto ha quattordici versi, e ogni verso ha undici rime. → rime > sillabe = A sonnet has fourteen lines, and each line has eleven syllables.
+~ Lo chiameranno sonetto, piccolo suono. = They'll call it a sonnet, little sound.
+@ Mi sono sorpresa a cantare per strada. → Che cosa è successo? {Cantava senza accorgersene | Ha ascoltato un cantante | Ha avuto paura} = I caught myself singing in the street.
+& il verso = Una riga di poesia | la strofa = Un gruppo di versi | la rima = Due finali uguali | l'endecasillabo = Undici sillabe
+
+### Costruisci
+Quante sillabe ha questo verso? | Questo verso quante sillabe ha? | Di quante sillabe è questo verso? = How many syllables does this line have?
+Mi sono sorpresa a contare le sillabe. | Mi sono sorpreso a contare le sillabe. = I caught myself counting syllables.
+Macché stanco! Potrei ballare tutta la notte. | Macché stanca! Potrei ballare tutta la notte. | Ma quale stanco! Potrei ballare tutta la notte. = Tired? Not at all! I could dance all night.
+Se ne ricorderanno in pochi. | In pochi se ne ricorderanno. | Se lo ricorderanno in pochi. = Few people will remember it.
+Nei primi otto versi fa una domanda, negli ultimi sei risponde. | Nei primi otto versi fa una domanda e negli ultimi sei risponde. = In the first eight lines he asks a question, in the last six he answers.
+Battendo le dita sul tavolo, cercava la parola giusta. | Cercava la parola giusta battendo le dita sul tavolo. | Battendo le dita sul tavolo cercava la parola giusta. = Tapping his fingers on the table, he was looking for the right word.
+
+## 286 | Una parola per morire | Gli, gn, sci: i suoni difficili
+img: cannolo
+goal: Pronunciare i suoni che tradiscono gli stranieri, e riconoscerli.
+breve: ***gli*** e ***gn***: la lingua larga contro il palato: *fi**gli**o, so**gn**o*
+breve: *fi**l**i / fi**gl**i* · *so**n**o / so**gn**o* · *pa**l**a / pa**ll**a*
+breve: *c* e *g* dolci davanti a *e*, *i*; con l'***h*** diventano dure: *cena / che*
+vedi: ref:r007, dialogo:d08
+ok: ciciri sisirì scisciri Guillaume ano capìto càpito subìto sùbito figl glio gn sc sce fi so
+parla: Leggi forte, tre volte, sempre più in fretta: «Sul tagliere l'aglio taglia, non tagliare la tovaglia: la tovaglia non è aglio, se la tagli fai uno sbaglio».
+
+### Storia
+Palermo, 31 marzo 1282. = Palermo, 31 March 1282.
+La rivolta contro i francesi era scoppiata il giorno prima, all'ora dei vespri. Li cercavano casa per casa, e li riconoscevano, si racconta, con un pugno di *ceci|il cece*. = The revolt against the French had broken out the day before, at the hour of vespers. They were hunting them house by house and recognising them, so the story goes, with a handful of chickpeas.
+«Come si chiamano questi?» = "What are these called?"
+Chi rispondeva ciciri viveva. Chi rispondeva sisirì, no. = Those who answered ciciri lived. Those who answered sisirì didn't.
+
+Guillaume faceva il fornaio, a Palermo, da nove anni. Agata, sua moglie, spense la *candela* e gli mise un cece in mano. = Guillaume had been a baker in Palermo for nine years. Agata, his wife, blew out the candle and put a chickpea in his hand.
+«Di' ciciri.» = "Say ciciri."
+«Sisirì.» = "Sisirì."
+«No. La lingua contro il *palato*. E l'*accento* all'inizio.» = "No. Your tongue against your palate. And the stress at the beginning."
+«Scisciri.» = "Scisciri."
+«Così muori in francese» disse lei. «Ancora.» = "That way you'll die in French," she said. "Again."
+Provarono tutta la notte, *sottovoce*, come si prega. = They practised all night, in low voices, the way people pray.
+
+All'alba bussarono. Erano in cinque, con i *coltelli|il coltello*. Uno aprì la mano. = At dawn there was a knock. There were five of them, with knives. One opened his hand.
+Guillaume guardò i ceci. Poi guardò Agata. = Guillaume looked at the chickpeas. Then he looked at Agata.
+«Ciciri» disse. «E sono pure duri: vanno *messi a mollo|mettere a mollo*.» = "Ciciri," he said. "And they're hard, too: they need soaking."
+Quelli risero e passarono alla porta accanto. = They laughed and moved on to the next door.
+
+Visse altri trent'anni, e il suo pane era il migliore del quartiere. Ceci, in quella casa, non se ne mangiarono più. = He lived another thirty years, and his bread was the best in the neighbourhood. Chickpeas were never eaten in that house again.
+
+(La prova dei ceci è una leggenda. Guillaume e Agata, un'invenzione.) = (The chickpea test is a legend. Guillaume and Agata are made up.)
+? A che cosa servivano i ceci? {A riconoscere l'accento | A sfamare la folla | A pagare i soldati}
+? Che cosa corregge Agata, oltre al suono? {L'accento della parola | La grammatica | Il volume}
+? Perché la battuta sui ceci duri lo salva del tutto? {Parla come uno di casa | Fa capire che ha fame | Offende i soldati}
+
+### Lingua
+#### Contro il palato
+| suono | esempi | non confondere |
+|---|---|---|
+| **gli** | *figlio, sbaglio, moglie* | *fili / figli* · *palla / paglia* |
+| **gn** | *sogno, bagno, ogni* | *sono / sogno* · *campana / campagna* |
+| **sci, sce** | *pesce, uscire, sciarpa* | *pesce / pesche* · *esce / esche* |
+- Tra due vocali questi suoni sono sempre lunghi: *fi**gl**io* quasi *fi**gl**-**gl**io*.
+---
+#### Dolce o duro?
+| | dolce | duro |
+|---|---|---|
+| **c** | *cena, ciao, ciuffo* | *casa, chiesa, che* |
+| **g** | *gelo, giallo, giusto* | *gatto, ghiaccio, laghi* |
+| **sc** | *scena, sciopero* | *scarpa, schiena* |
+- In *ciao*, *giallo*, *sciopero* la *i* non si sente: serve solo ad addolcire.
+---
+#### Doppie e accenti
+- *nono / nonno* · *capello / cappello* · *pala / palla* · *sete / sette*
+- *Buon a**nn**o!* con due *n*: con una sola, è l'augurio a una parte del corpo.
+- *àncora / ancóra* · *prìncipi / princìpi* · *sùbito / subìto* · *càpito / capìto / capitò*
+
+> Un accento straniero racconta una storia. Va tolto solo quando nasconde la parola, non quando nasconde chi parla.
+
+### Parole
+il cece = chickpea [m; la farina di ceci]
+la candela = candle; spark plug [f]
+il palato = palate [m; avere il palato fine]
+l'accento = stress; accent [m; parlare con un forte accento]
+sottovoce = in a low voice, under one's breath [avv]
+il coltello = knife [m]
+mettere a mollo = to leave to soak [espr]
+
+### Esercizi
+? Sotto l'albero c'era un tappeto di ___ secche. {foglie | folle | voglie} = Under the tree there was a carpet of dry leaves.
+? Qual è la parola con il suono «gn»? {campagna | campana | gomma} = Which word has the "gn" sound?
+? In quale parola la «c» è dura? {chiesa | cena | ciuffo} = In which word is the "c" hard?
+? «Subìto», con l'accento sulla «i», è ___. {il participio di «subire» | un avverbio di tempo | un nome} = "Subìto", stressed on the "i", is the past participle of "subire".
+? A Capodanno si dice: {Buon anno! | Buon ano! | Buona nonna!} = On New Year's Day people say:
+> Una lettera cambia tutto: Ho bevuto pochissimo e ho una gran ___ (sette). → sete = I've drunk very little and I'm really thirsty.
+> Una lettera cambia tutto: Fa freddo: mettiti il ___ (capello). → cappello = It's cold: put your hat on.
+> Una parola: Parlate ___, il bambino dorme. → sottovoce / piano = Speak quietly, the baby's asleep.
+! Ieri ho sonnato di volare. → sonnato > sognato = Last night I dreamt I was flying.
+~ La lingua deve toccare il palato. = Your tongue must touch the palate.
+@ I figli erano sul divano. → Chi era sul divano? {I bambini della coppia | I pezzi di filo | I fogli} = The children were on the sofa.
+& pala = Serve per scavare | palla = Serve per giocare | capello = Cresce sulla testa | cappello = Si mette in testa
+
+### Costruisci
+Mia moglie ha sognato una campagna piena di foglie. | Mia moglie ha sognato una campagna piena di foglie secche. = My wife dreamt of a countryside full of leaves.
+I ceci vanno messi a mollo la sera prima. | I ceci si mettono a mollo la sera prima. | I ceci bisogna metterli a mollo la sera prima. = Chickpeas need to be soaked the night before.
+Parla italiano con un leggero accento francese. | Parla l'italiano con un leggero accento francese. | Parla italiano con un lieve accento francese. = He speaks Italian with a slight French accent.
+Bussarono all'alba, ma nessuno aprì. | Bussarono all'alba ma nessuno aprì. | Hanno bussato all'alba, ma nessuno ha aperto. = They knocked at dawn, but nobody opened.
+Lo dissero sottovoce, per non svegliare il bambino. | Lo dissero sottovoce per non svegliare il bambino. | L'hanno detto sottovoce per non svegliare il bambino. | L'hanno detto sottovoce, per non svegliare il bambino. = They said it in a low voice, so as not to wake the baby.
+L'accento va sulla prima sillaba. | L'accento cade sulla prima sillaba. | L'accento è sulla prima sillaba. = The stress goes on the first syllable.
+
+## 287 | Ripasso della settimana 41
+img: etna
+
+### Romanzo | 41 | Padre e figlia | Siracusa
+Mio padre uscì dall'aeroporto di Catania con una giacca di lana, una valigia minuscola e l'aria di chi ha sbagliato fila. = My father came out of Catania airport with a wool jacket, a tiny suitcase and the look of someone who's got into the wrong queue.
+«Buongiorno» mi disse. «Sono stanco come un cane. Si dice?» = "Buongiorno," he said to me. "I'm as tired as a dog. Is that right?"
+Si diceva. = It was right.
+
+Il suo italiano si era fermato a otto anni. Sapeva dire «ho fame», «è caduto da solo», «non sono stato io». Non sapeva dire «mutuo». = His Italian had stopped at the age of eight. He could say "I'm hungry", "it fell by itself", "it wasn't me". He couldn't say "mortgage".
+
+A Siracusa lo portammo all'Orecchio di Dionisio, una grotta alta come una cattedrale. Il tiranno, si racconta, ci chiudeva i prigionieri e da un buco in alto ascoltava quello che si dicevano sottovoce. = In Syracuse we took him to the Ear of Dionysius, a cave as high as a cathedral. The tyrant, they say, used to lock prisoners in there and listen, through a hole at the top, to what they whispered to one another.
+Mio padre camminò fino in fondo, al buio. Io rimasi all'entrata, con Andrea. = My father walked right to the back, in the dark. I stayed at the entrance, with Andrea.
+
+Prima fece quello che fanno tutti: fischiò. Un pezzetto di canzone, che andava su, poi giù, e si fermava di colpo. = First he did what everybody does: he whistled. A snatch of a tune, which went up, then down, and stopped dead.
+Poi la grotta parlò. = Then the cave spoke.
+«Scusa» disse. «Scusa, scusa, scusa.» = "Sorry," it said. "Sorry, sorry, sorry."
+Era un filo di voce, e riempiva tutto. = It was a thread of a voice, and it filled everything.
+
+La sera, a cena, lesse le cartoline una per una, muovendo le labbra, come a scuola. = That evening, at dinner, he read the postcards one by one, moving his lips, as if he were at school.
+«Che cos'era» gli chiese Andrea «quello che ha fischiato nella grotta?» = "What was that," Andrea asked him, "that you whistled in the cave?"
+«Quello? Lo fischiava la mamma, quando stendeva i panni. Arrivava sempre allo stesso punto e si fermava. Una volta le chiesi come andava a finire.» = "That? Mum used to whistle it when she hung out the washing. She always got to the same point and stopped. Once I asked her how it ended."
+«E lei?» = "And what did she say?"
+Mio padre ci pensò. Voleva dirlo bene. = My father thought about it. He wanted to say it properly.
+«Disse: "Non lo so. Non me l'hanno mai detto."» = "She said: 'I don't know. Nobody ever told me.'"
+
+Andrea posò la forchetta, tirò fuori il quaderno e scrisse qualcosa. Non ci disse che cosa. = Andrea put down his fork, took out his notebook and wrote something. He didn't tell us what.
+? Che cosa rivelano le frasi che David sa dire? {Ha imparato l'italiano da bambino | Ha studiato in Italia | Non vuole parlare}
+? Come chiede scusa alla figlia? {Al buio, sottovoce, e la grotta lo ripete | Con una lettera | Al telefono}
+? Che cosa fischiava la nonna? {Una canzone senza finale | Una canzone inglese | L'inno di Mameli}
+? Che cosa pensi che abbia capito Andrea? {Che c'entrano le note dei nastri | Che la cena era cara | Che David mente}
+
+### Costruisci
+Mi guardò come se non mi vedesse da anni. | Mi guardava come se non mi vedesse da anni. | Mi ha guardato come se non mi vedesse da anni. | Mi ha guardata come se non mi vedesse da anni. = He looked at me as if he hadn't seen me for years.
+Aveva l'aria di chi ha sbagliato fila. | Aveva l'aria di uno che ha sbagliato fila. = He had the look of someone who's got into the wrong queue.
+Quel giorno mio padre tornava a parlare italiano. | Quel giorno mio padre ricominciava a parlare italiano. = That day my father started speaking Italian again. (use the storytelling imperfect)
+Nessuno le aveva mai detto come andava a finire. | Nessuno le aveva mai detto come finiva. | Non le avevano mai detto come andava a finire. = Nobody had ever told her how it ended.
+La grotta sapeva di umido e di pietra fredda. | La grotta odorava di umido e di pietra fredda. | La grotta sapeva di umido e pietra fredda. = The cave smelt of damp and cold stone.
+Non se ne accorse nessuno, tranne Andrea. | Nessuno se ne accorse, tranne Andrea. | Non se ne accorse nessuno tranne Andrea. | Non se n'è accorto nessuno, tranne Andrea. = Nobody noticed, except Andrea.
+
+### Tocca a te | Un ricordo d'infanzia con i cinque sensi
+it: Racconta un ricordo d'infanzia facendo lavorare tutti e cinque i sensi. Da 130 a 190 parole.
+en: Tell a childhood memory, putting all five senses to work. From 130 to 190 words.
+- Comincia da un senso che non sia la vista.
+- Usa almeno un paragone di casa («come la lingua di un gatto»).
+- Metti almeno una sinestesia o un verbo che faccia rumore (scricchiolare, frusciare…).
+- Chiudi con una frase brevissima.
+modello: Prima arrivava l'odore: carta, colla e pioggia. Voleva dire che la nonna aveva aperto la cartoleria. Io entravo dopo la scuola, con le scarpe bagnate, e il pavimento di legno scricchiolava sempre nello stesso punto, come se mi salutasse. La nonna non alzava la testa. Sapeva che ero io dal rumore. Sul banco c'erano i quaderni nuovi: ci passavo sopra un dito, erano lisci e freddi come la faccia di uno specchio. Lei mi dava una caramella all'anice, che bruciava un po' e durava fino ai compiti di matematica. Aveva una voce ruvida, da fumatrice, ma quando leggeva i prezzi diventava quasi dolce. Un inverno la vetrina restò spenta. Per anni non ci sono più passato. Il mese scorso ho aperto una scatola di matite, in ufficio, durante una riunione. Mi è arrivata addosso, tutta intera, quella stanza: la colla, l'anice, la pioggia. Ho chiesto scusa e sono uscito. Fuori, naturalmente, pioveva.

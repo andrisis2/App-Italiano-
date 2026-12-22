@@ -1,0 +1,14 @@
+# n | titolo | livello | illustrazione | descrizione (EN)
+1 | Dove tutto comincia | B2 | mole | Piedmont, Aosta Valley and Liguria. Past tenses, pronouns, comparisons, future, conditional and relatives, at full speed.
+2 | Laghi, fabbriche e Dolomiti | B2 | duomomi | Lombardy and Trentino-Alto Adige. The passato remoto, «si», verbs like farcela, the first subjunctives, verbs and their prepositions.
+3 | La Serenissima e il confine | B2 | sanmarco | Venice, the Veneto and Friuli-Venezia Giulia. The imperfect subjunctive, every kind of «if», reported speech and the passive.
+4 | La via Emilia | B2+ | duetorri | Emilia-Romagna and San Marino. Connecting ideas, building words, choosing the right one, and the little words of real speech.
+5 | La culla della lingua | B2+ | duomofi | Tuscany. Infinitives, gerunds and participles: the elegant short forms, and shades of meaning.
+6 | Colline, santi e poeti | C1 | assisi | Umbria and Marche. Word order, the subjunctive like a native, and describing beautifully.
+7 | Roma, tremila anni | C1 | colosseo | Rome from the she-wolf to cinema. Registers, offices, newspapers, arguing a point, the language of the street. Lessons in Italian from here on.
+8 | L'Appennino | C1 | gransasso | Hidden Lazio, Abruzzo and Molise. Complex sentences, cohesive texts, summarising and explaining, irony.
+9 | La voce di Napoli | C1 | vesuvio | Campania. Storytelling out loud, persuading, reacting, quarrelling, joking: Italian as it is spoken.
+10 | Il tacco e la punta | C1 | trullo | Puglia, Basilicata and Calabria. Verb families, idioms, synonyms, false friends and shades of meaning.
+11 | L'isola dei racconti | C1 | tempio | Sicily. Reading great writers closely and borrowing their tricks.
+12 | Sardegna e l'altra Italia | C1+ | barumini | Sardinia, the emigrants, the dialects. Varieties of Italian, loanwords, neologisms, forms of address.
+13 | Fare gli italiani | C1+ | foro | From 1861 to today, and back to Turin. Essays, speeches, debates: everything you know, put to work.

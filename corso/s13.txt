@@ -1,0 +1,576 @@
+# Settimana 13 | Bologna la dotta, la grassa, la rossa | Connecting ideas | Emilia-Romagna
+
+## 85 | L'università degli studenti | Siccome, dato che, visto che: la causa
+img: duetorri
+goal: Give reasons in the right place and in the right tone: siccome first, perché after.
+breve: **Siccome** opens the sentence: ***Siccome** piove, resto a casa* · *Resto a casa **perché** piove*.
+breve: **Dato che, visto che, dal momento che**: the reason is already known. **Poiché**: written Italian.
+breve: With a noun: **a causa di** (bad), **grazie a** (good), **per colpa di** (blame), **per via di** (neutral, spoken).
+vedi: gym:g10, ref:r008, luogo:duetorri
+parla: Se fossi tu a scrivere le regole per i tuoi insegnanti (o per il tuo capo), quali sarebbero? Spiega il perché di ognuna.
+
+### Storia
+Bologna, novembre 1321. = Bologna, November 1321.
+Caro padre, siccome so che aprirai questa lettera con il cuore e la chiuderai con la borsa, te lo dico subito: sono di nuovo *al verde*. = Dear Father, since I know you'll open this letter with your heart and close it with your purse, I'll tell you straight away: I'm broke again.
+
+Non è colpa mia. = It's not my fault.
+Dato che i professori li abbiamo assunti noi studenti, li paghiamo noi. = Given that we students hired the teachers, we're the ones who pay them.
+Anche il *rettore* è uno di noi: ha venticinque anni e una barba ridicola, ma è *severo*. = The rector too is one of us: he's twenty-five and has a ridiculous beard, but he's strict.
+Chi comincia la lezione in ritardo prende una *multa*. = Any teacher who starts class late gets a fine.
+Chi *salta* un passo difficile prende una multa. = Any who skips a difficult passage gets a fine.
+Chi vuole lasciare la città, anche per un giorno solo, versa una *cauzione*, perché non ci fidiamo. = Any who wants to leave town, even for a single day, pays a deposit, because we don't trust them.
+
+Giovedì, per via di una festa, il dottore di diritto ha trovato meno di cinque studenti: visto che la legge è legge, ha pagato come se fosse stato assente lui. = On Thursday, because of a party, the doctor of law found fewer than five students: seeing that the law is the law, he paid as if he were the one who had been absent.
+Ha pagato per colpa mia, padre, dal momento che il quinto ero io. = He paid through my fault, Father, since I was the fifth.
+
+Mandami dieci fiorini. = Send me ten florins.
+E siccome me lo chiederai: sì, studio. = And since you'll ask me: yes, I am studying.
+Grazie al freddo non riesco a dormire, e in *prima fila* si sta più vicini alla *stufa*. = Thanks to the cold I can't sleep, and in the front row you're closer to the stove.
+? Chi comandava nell'università di Bologna? {Gli studenti | I professori | Il vescovo}
+? Perché il dottore di diritto dovette pagare? {Aveva troppo pochi studenti | Era arrivato in ritardo | Aveva saltato un passo}
+? Perché il figlio scrive al padre? {Per chiedergli soldi | Per raccontargli l'esame | Per invitarlo a Bologna}
+
+### Lingua
+#### Siccome comes first
+English *because* and *since* are free to move. Italian prefers an order:
+
+| Before the main clause | After the main clause |
+|---|---|
+| ***Siccome** piove, resto a casa.* | *Resto a casa **perché** piove.* |
+| ***Poiché** pioveva, restammo a casa.* (written) | |
+
+- **Dato che, visto che, dal momento che** can go in either place. They present the reason as something everybody already knows: *given that, seeing that*.
+- Starting with *Perché piove…* sounds like the answer to a question.
+---
+#### With a noun
+
+| | |
+|---|---|
+| **a causa di** | *chiuso **a causa del** maltempo*: official, negative |
+| **per via di** | ***per via di** una festa*: everyday |
+| **grazie a** | ***grazie al** tuo aiuto*: positive, or ironic |
+| **per colpa di** | ***per colpa** tua*: somebody's to blame |
+
+#### With a verb
+**Per + past infinitive**: the reason for a reward or a punishment. *È stato multato **per aver parlato**. Grazie **per essere venuta**.*
+
+> And **da**, for what the body can't help: *tremare **dal** freddo, morire **dalle** risate, piangere **dalla** gioia*.
+
+### Parole
+al verde = broke, penniless [avv; essere al verde; informal]
+il rettore = rector, vice-chancellor (head of a university) [m; la rettrice]
+severo = strict, stern [agg; false friend: a «severe illness» is una malattia grave]
+la multa = fine [f; prendere una multa; multare]
+saltare = to skip; to jump [v; saltare la cena, to skip dinner]
+la cauzione = deposit; bail [f; versare una cauzione]
+in prima fila = in the front row [avv; la fila, row, queue; fare la fila]
+la stufa = stove, heater [f; essere stufo, to be fed up]
+
+### Esercizi
+? ___ l'autobus non arrivava, sono andata a piedi. {Siccome | Perché | A causa di} = As the bus wasn't coming, I walked.
+? La partita è stata rinviata ___ nebbia. {a causa della | siccome la | poiché la} = The match was postponed because of the fog.
+? ___ tuo ho perso il treno! {Per colpa | Grazie | Dato che} = I missed the train because of you!
+? ___ sei già in piedi, mi prendi un bicchiere d'acqua? {Visto che | A causa di | Per colpa di} = Seeing that you're already up, would you get me a glass of water?
+? Rideva così forte che piangeva ___ risate. {dalle | per colpa | delle} = She was laughing so hard that she was crying.
+> Riscrivi cominciando con «siccome»: Non ti ho chiamato perché era tardi. → Siccome era tardi, non ti ho chiamato = As it was late, I didn't call you.
+> Con «per» e l'infinito passato: L'hanno multata perché aveva parcheggiato qui. → L'hanno multata ___ qui. → per aver parcheggiato / per avere parcheggiato = She was fined for parking here.
+! Resto a letto siccome ho la febbre. → siccome > perché / dato che / visto che / poiché / dal momento che = I'm staying in bed because I have a temperature.
+~ Grazie per avermi aspettato sotto la pioggia. = Thanks for waiting for me in the rain.
+@ Sono al verde fino a venerdì. → Che cosa gli manca? {I soldi | Il giardino | La salute} = I'm broke until Friday.
+& prendere = una multa | versare = una cauzione | saltare = la cena | fare = la fila
+
+### Costruisci
+Siccome non avevo le chiavi, ho aspettato sulle scale. | Siccome ero senza chiavi, ho aspettato sulle scale. = As I didn't have the keys, I waited on the stairs.
+Visto che paghi tu, prendo anche il dolce. | Visto che offri tu, prendo anche il dolce. = Seeing that you're paying, I'll have dessert too.
+Abbiamo litigato per colpa di una parola. = We quarrelled because of one word.
+Hanno chiuso la strada a causa della neve. | La strada è stata chiusa a causa della neve. = They've closed the road because of the snow.
+È stata premiata per aver salvato un bambino. | L'hanno premiata per aver salvato un bambino. = She was given an award for saving a child.
+Dal momento che nessuno risponde, entro. | Dato che nessuno risponde, entro. = Since nobody's answering, I'm going in.
+
+## 86 | Le torri e i portici | Quindi, perciò, tanto che: la conseguenza
+img: duetorri
+goal: Draw conclusions and show how far things go: quindi, ecco perché, così… che, tanto che.
+breve: Conversation: **quindi, così, allora, per questo, ecco perché**. Written: **perciò, dunque, pertanto**.
+breve: ***Così / talmente / tanto** alta **che** non si vedeva la cima.*
+breve: Too… to: ***troppo** vecchia **per** cambiare*. A real fact → indicative, not subjunctive.
+vedi: gym:g10, ref:r008
+parla: C'è un posto della tua città che nessuno guarda più e che invece meriterebbe una storia? Raccontala.
+
+### Storia
+Sono la Garisenda, la più bassa delle due. = I'm the Garisenda, the shorter of the two.
+Tutti fotografano mia sorella, l'Asinelli: novantasette metri, quasi cinquecento *gradini*. = Everybody photographs my sister, the Asinelli: ninety-seven metres, nearly five hundred steps.
+Per *scaramanzia* gli studenti non ci salgono prima della laurea, tanto che molti bolognesi non hanno mai visto la loro città dall'alto. = Out of superstition students don't climb it before they graduate, so much so that many Bolognese have never seen their city from above.
+
+Nel Medioevo qui le famiglie ricche litigavano a colpi di torri: ce n'erano così tante che Bologna, da lontano, sembrava un *riccio*. = In the Middle Ages the rich families here fought with towers: there were so many of them that from a distance Bologna looked like a hedgehog.
+La mia cominciò subito a *pendere*, quindi nel Trecento mi tagliarono la testa: dodici metri. = I began to lean at once, so in the fourteenth century they cut off my head: twelve metres.
+Ero talmente *storta* che Dante mi mise nell'Inferno. = I was so crooked that Dante put me in the Inferno.
+
+Intanto la città cresceva, e gli studenti cercavano camere; perciò le case si allargarono sopra la strada, su colonne di legno. = Meanwhile the city was growing, and the students were looking for rooms; so the houses widened out over the street, on wooden columns.
+Nel 1288 il Comune fece una legge: portici per tutti, abbastanza alti da lasciar passare un uomo a cavallo. = In 1288 the city council passed a law: porticoes for everyone, high enough to let a man on horseback through.
+Oggi sono sessantadue chilometri. = Today there are sixty-two kilometres of them.
+Ecco perché i bolognesi perdono sempre l'ombrello: non sanno mai quando *serve*. = That's why the Bolognese are always losing their umbrellas: they never know when they need one.
+
+Dal 2023 mi hanno chiusa in un *recinto*: sono troppo stanca per stare in piedi da sola. = Since 2023 they've had me shut in an enclosure: I'm too tired to stand on my own.
+Per *sostenermi|sostenere* hanno preso in prestito i cavi che salvarono la mia collega di Pisa. = To hold me up they've borrowed the cables that saved my colleague in Pisa.
+Dicono che ci vorranno dieci anni. = They say it will take ten years.
+*Pazienza*: ne ho novecento. = Oh well: I'm nine hundred.
+? Perché la Garisenda è più bassa di prima? {La accorciarono perché pendeva | Crollò durante una guerra | Dante la criticò}
+? Perché nacquero i portici? {Servivano più camere | Pioveva troppo | I cavalli avevano caldo}
+? Perché molti bolognesi non sono mai saliti sull'Asinelli? {Porta sfortuna farlo prima della laurea | È chiusa da secoli | Costa troppo}
+
+### Lingua
+#### So…
+
+| Where | Connectors |
+|---|---|
+| in conversation | ***quindi**, **così**, **allora**, **per questo**, **ecco perché*** |
+| in an essay | ***perciò**, **dunque**, **di conseguenza*** |
+| in an office | ***pertanto*** |
+
+*Ero stanca, **quindi** sono andata a letto. — **Ecco perché** non rispondevi!*
+
+> **Quindi** at the end of a sentence, with a question mark, is a push: ***Quindi?*** — So? What next?
+---
+#### So… that
+
+*Così, tanto, talmente* + adjective + **che**:
+
+- *Era **così** alta **che** non se ne vedeva la cima.*
+- *Ho **talmente** sonno **che** dormirei in piedi.*
+- *Piove, **tanto che** hanno chiuso il ponte.* (tanto che together = so much so that)
+
+If the result is real → **indicative**. If it's only desired or possible, the subjunctive: *Parla **in modo che** tutti **capiscano***.
+
+#### Too and enough
+
+- ***troppo** stanco **per** uscire* = too tired to go out
+- ***abbastanza** alto **da** toccare il soffitto* = tall enough to touch the ceiling
+- *troppo bello **perché** sia vero* = too good to be true
+
+### Parole
+il gradino = step (of a staircase) [m; i gradini; the whole flight is la scala]
+la scaramanzia = superstition, warding off bad luck [f; per scaramanzia, touch wood]
+il riccio = hedgehog; curl [m; i capelli ricci, curly hair]
+pendere = to lean; to hang [v; la torre pendente]
+storto = crooked [agg; il contrario di dritto; andare storto, to go wrong]
+servire = to be needed, to be of use; to serve [v; mi serve un'ora; non serve a niente]
+il recinto = enclosure, fence [m]
+sostenere = to support, to hold up; to claim [v; like tenere; sostengo, sosterrò]
+pazienza! = oh well!, never mind! [inter; also «patience»: avere pazienza]
+
+### Esercizi
+? Faceva così caldo ___ dormivamo in terrazza. {che | da | per} = It was so hot that we slept on the terrace.
+? Sono troppo stanco ___ cucinare. {per | da | che} = I'm too tired to cook.
+? Il tavolo è abbastanza grande ___ ospitare dodici persone. {da | che | di} = The table is big enough to seat twelve.
+? Ah, eri in riunione! ___ non rispondevi. {Ecco perché | Pertanto | Tanto che} = Ah, you were in a meeting! That's why you weren't answering.
+? È una storia troppo bella perché ___ vera. {sia | è | sarebbe} = It's too good a story to be true.
+> Unisci con «così… che»: Il film era noioso. Mi sono addormentata. → Il film era ___ mi sono addormentata. → così noioso che = The film was so boring that I fell asleep.
+> Unisci con «quindi»: Non c'era posto. Siamo rimasti in piedi. → Non c'era posto, quindi siamo rimasti in piedi = There was no room, so we stood.
+! Era tanto forte che spaccasse le noci con le mani. → spaccasse > spaccava = He was so strong that he used to crack walnuts with his hands.
+~ Quel giorno è andato tutto storto. = That day everything went wrong.
+@ Mi servono due uova. → Che cosa vuol dire? {Ho bisogno di due uova | Ho servito due uova | Mi restano due uova} = I need two eggs.
+& liscio = il contrario di riccio | dritto = il contrario di storto | severo = il contrario di indulgente | basso = il contrario di alto
+
+### Costruisci
+Parlava così piano che nessuno lo sentiva. | Parlava talmente piano che nessuno lo sentiva. = He spoke so softly that nobody could hear him.
+Sei abbastanza grande da capire. | Sei grande abbastanza da capire. = You're old enough to understand.
+Ecco perché non mi hai mai scritto! = So that's why you never wrote to me!
+Il quadro è storto, quindi lo raddrizzo. | Il quadro è storto, quindi adesso lo raddrizzo. = The picture's crooked, so I'm straightening it.
+Non ti serve l'ombrello: ci sono i portici. | L'ombrello non ti serve: ci sono i portici. = You don't need an umbrella: there are the porticoes.
+Il treno è partito? Pazienza, prenderemo il prossimo. | Il treno è partito? Pazienza, prendiamo il prossimo. = Has the train left? Oh well, we'll get the next one.
+
+## 87 | Gli spaghetti alla bolognese non esistono | Invece, anzi, bensì: il contrasto
+img: tagliatelle
+goal: Correct, contrast and go one better: ma, invece, anzi, bensì, mentre, al contrario.
+breve: **Invece** = whereas, on the other hand (it moves around). **Mentre** joins two halves.
+breve: **Anzi** = on the contrary, or rather: *Non mi disturbi, **anzi**!* · *È tardi, **anzi** tardissimo*.
+breve: *Non A, **ma** B* (everyday) · *Non A, **bensì** B* (written).
+vedi: gym:g10, ref:r008, luogo:tagliatelle, cultura:c07
+parla: Quale piatto del tuo paese viene fatto male all'estero? Difendilo!
+
+### Storia
+Una stella su cinque. = One star out of five.
+«Ho chiesto gli spaghetti alla bolognese e il cameriere mi ha guardato come se volessi sposare sua madre. Kevin, Liverpool» = "I asked for spaghetti bolognese and the waiter looked at me as if I wanted to marry his mother. Kevin, Liverpool"
+
+Risposta del *proprietario*: = Reply from the owner:
+Gentile Kevin, mio nipote non è maleducato, anzi: è molto *sensibile*. = Dear Kevin, my nephew isn't rude; on the contrary, he's very sensitive.
+Il fatto è che gli spaghetti alla bolognese non esistono. = The fact is that spaghetti bolognese doesn't exist.
+Il ragù invece esiste, eccome, ma si mangia con le tagliatelle: la *sfoglia* all'uovo è *ruvida* e *trattiene|trattenere* il sugo, mentre gli spaghetti sono *lisci* e lo lasciano tutto nel piatto. = Ragù, on the other hand, does exist, and how, but you eat it with tagliatelle: egg pasta is rough and holds the sauce, whereas spaghetti is smooth and leaves it all on the plate.
+
+Penserà che esageri. = You'll think I'm exaggerating.
+Al contrario! = On the contrary!
+Dal 1972 la Camera di Commercio conserva una tagliatella d'oro: è la misura ufficiale, otto millimetri da cotta. = Since 1972 the Chamber of Commerce has kept a gold tagliatella: it's the official measure, eight millimetres when cooked.
+Dicono che la inventò nel 1487 un cuoco di corte, pensando ai capelli biondi di Lucrezia d'Este. = They say it was invented in 1487 by a court cook, thinking of Lucrezia d'Este's blonde hair.
+Bella storia; non è però una leggenda medievale, bensì lo scherzo di un umorista del 1931. = A lovely story; it's not a medieval legend, though, but a joke by a humorist in 1931.
+
+Torni, Kevin. = Come back, Kevin.
+Non Le porterò un menù, ma un piatto. = I won't bring you a menu, but a plateful.
+Anzi, due. = Two, actually.
+E la prossima volta, invece di una *recensione*, mi scriva una cartolina. = And next time, instead of a review, write me a postcard.
+? Perché il cameriere reagì così? {Quel piatto a Bologna non esiste | Kevin era stato maleducato | La cucina era chiusa}
+? Perché le tagliatelle sono meglio degli spaghetti, con il ragù? {Trattengono il sugo | Sono più economiche | Sono più lisce}
+? Che cosa si scopre sulla leggenda dei capelli di Lucrezia? {È stata inventata nel Novecento | È documentata | È nata a Liverpool}
+
+### Lingua
+#### Invece
+*Invece* is a small lamp that lights up the difference. It can stand almost anywhere:
+
+- *Io parto. **Invece** Luca resta. / Luca **invece** resta. / Luca resta, **invece**.*
+- ***Invece di** + noun or infinitive* = instead of: ***invece di** lamentarti, aiutami*.
+
+**Mentre** joins the two halves in one sentence: *Io parto, **mentre** Luca resta.*
+---
+#### Anzi: the most Italian of them all
+
+1. **On the contrary**: *Non è antipatico, **anzi**!* (and you can stop there: the rest is understood)
+2. **Or rather, in fact**: *Ti chiamo domani, **anzi**, stasera.*
+
+#### Not A but B
+
+| | |
+|---|---|
+| spoken | *Non è un cuoco, **ma** un poeta.* |
+| written | *Non è un cuoco, **bensì** un poeta.* |
+
+*Bensì* only works after a negative.
+
+#### Però
+Like *ma*, but it can move: *È caro, **però** è buono. / È buono, **però**. / È **però** vero che…*
+
+> ***Eccome!*** = and how! — *Ti piace? — **Eccome!***
+
+### Parole
+il proprietario = owner [m; la proprietaria]
+sensibile = sensitive [agg; false friend: «sensible» is ragionevole, di buon senso]
+la sfoglia = sheet of fresh egg pasta [f; la pasta sfoglia, puff pastry; la sfoglina, the woman who rolls it]
+ruvido = rough (to the touch) [agg]
+trattenere = to hold back, to retain [v; like tenere; trattenere il respiro, to hold one's breath]
+liscio = smooth [agg; capelli lisci, straight hair; un whisky liscio, neat]
+la recensione = review [f; recensire]
+
+### Esercizi
+? Mio fratello è ordinato, io ___ sono un disastro. {invece | anzi | bensì} = My brother is tidy; I, on the other hand, am a disaster.
+? Non mi disturbi affatto, ___! {anzi | invece | mentre} = You're not disturbing me at all, quite the opposite!
+? Non fu un incidente, ___ un delitto. {bensì | anzi che | mentre} = It wasn't an accident but a crime.
+? Lei lavora ___ lui dorme. {mentre | anzi | bensì} = She works while he sleeps.
+? ___ guardare il telefono, guarda la strada! {Invece di | Mentre | Anzi} = Instead of looking at your phone, look at the road!
+> Correggiti con «anzi»: Ci vediamo alle otto. (No, alle nove!) → Ci vediamo alle otto, ___ alle nove. → anzi = See you at eight, or rather nine.
+> Stile scritto: Non è una fine, ma un inizio. → Non è una fine, ___ un inizio. → bensì = It isn't an end but a beginning.
+! È bensì caro, ma buonissimo. → bensì > sì / certo / davvero / molto = It's expensive all right, but delicious.
+~ Invece di lamentarti dammi una mano. = Instead of complaining, give me a hand.
+@ Ti è piaciuto? — Eccome! → Che cosa risponde? {Che gli è piaciuto moltissimo | Che non sa | Che non gli è piaciuto} = Did you like it? — And how!
+& ruvido = come la carta vetrata | liscio = come il marmo | dolce = come il miele | sottile = come un capello
+
+### Costruisci
+Non sono arrabbiata, anzi! | Non sono arrabbiato, anzi! = I'm not angry, quite the opposite!
+Io adoro il mare, mentre lui preferisce la montagna. | Io adoro il mare, lui invece preferisce la montagna. = I love the sea, whereas he prefers the mountains.
+Invece di prendere l'autobus, sono andata a piedi sotto i portici. | Invece di prendere l'autobus, sono andato a piedi sotto i portici. = Instead of taking the bus, I walked under the porticoes.
+Il cameriere era un po' ruvido, ma il ragù era un sogno. | Il cameriere era un po' ruvido, però il ragù era un sogno. = The waiter was a bit rough, but the ragù was a dream.
+Ho letto la tua recensione: non è severa, è crudele. = I read your review: it isn't harsh, it's cruel.
+Mia figlia è molto sensibile. = My daughter is very sensitive.
+
+## 88 | Le 10:25 del 2 agosto | Benché, nonostante, pur: la concessione
+img: piazza
+goal: Say «although» and «despite» in five ways, with the right mood after each.
+breve: **Anche se** + indicative. **Benché, sebbene, nonostante, malgrado** + **subjunctive**.
+breve: ***Pur** sapendo* = although he knew (same subject). ***Nonostante** la pioggia* = in spite of the rain.
+breve: **Comunque, lo stesso** = anyway, all the same: they close the sentence.
+vedi: gym:g01, gym:g10, ref:r008
+parla: Come si ricordano, nel tuo paese, i giorni che hanno fatto male? Servono, secondo te, le cerimonie?
+
+### Storia
+Il 2 agosto 1980 era un sabato, il primo delle vacanze. = 2 August 1980 was a Saturday, the first of the holidays.
+Benché fosse mattina, alla stazione di Bologna faceva già molto caldo; la *sala d'aspetto* di seconda classe era piena di famiglie, di zaini, di bambini con il *secchiello*. = Although it was morning, it was already very hot at Bologna station; the second-class waiting room was full of families, rucksacks, children with their buckets.
+Alle 10:25 una bomba lasciata in una valigia la fece *crollare*. = At 10:25 a bomb left in a suitcase brought it down.
+Morirono ottantacinque persone. = Eighty-five people died.
+
+Le ambulanze non bastavano. = There weren't enough ambulances.
+I bolognesi, pur non sapendo che cosa fosse successo, *si precipitarono|precipitarsi* a scavare con le mani, accanto ai *vigili del fuoco*. = The Bolognese, although they didn't know what had happened, rushed to dig with their hands, beside the firefighters.
+I taxi portavano i feriti; un autobus della linea 37 fece avanti e indietro tutto il giorno. = Taxis carried the injured; a number 37 bus went back and forth all day.
+Medici e infermieri, nonostante fossero in ferie, tornarono in *corsia*. = Doctors and nurses, despite being on holiday, went back to the wards.
+
+Per quella strage sono stati condannati dei terroristi neofascisti; malgrado le bugie di chi aveva cercato di nascondere la verità, i familiari non hanno mai smesso di chiederla. = Neo-fascist terrorists were convicted for that massacre; in spite of the lies of those who had tried to hide the truth, the families have never stopped asking for it.
+
+Sulla *facciata* c'è un orologio. = On the façade there's a clock.
+Anni dopo fu riparato, e sebbene funzionasse benissimo la città chiese che lo fermassero di nuovo. = Years later it was repaired, and although it worked perfectly the city asked for it to be stopped again.
+Così adesso, anche se il treno è in ritardo, chi alza gli occhi legge sempre le 10:25. = So now, even if the train is late, whoever looks up always reads 10:25.
+? Perché la stazione era così piena? {Cominciavano le vacanze | C'era uno sciopero | C'era una festa}
+? Che cosa fecero medici e infermieri? {Tornarono dalle ferie | Partirono | Guidarono l'autobus}
+? Perché l'orologio segna le 10:25? {La città ha voluto così, per ricordare | È rotto e nessuno lo ripara | È in ritardo}
+
+### Lingua
+#### One idea, two moods
+
+| + indicative | + subjunctive |
+|---|---|
+| ***Anche se** piove, esco.* | ***Benché** piova, esco.* |
+| | ***Sebbene** piova, esco.* |
+| | ***Nonostante** piova, esco.* |
+| | ***Malgrado** piova, esco.* |
+
+*Anche se* rules conversation; the others make a written page more elegant. In the past: ***benché fosse** tardi, **benché avesse** già **mangiato***.
+---
+#### Three short cuts
+
+- **Pur + gerund**, only with the same subject: ***Pur essendo** stanca, ballò tutta la notte.*
+- **Nonostante / malgrado + noun**: ***nonostante** la pioggia, **malgrado** le proteste*. No *di*: ✗ *nonostante della pioggia*.
+- **Malgrado me, mio malgrado** = against my will.
+
+#### Closing the circle
+*Piove. Esco **lo stesso**. / Esco **comunque**.*
+
+> ***Per quanto*** + subjunctive = however much: ***per quanto** ci **provi**, non ci riesco* — however hard I try, I can't do it.
+
+### Parole
+la sala d'aspetto = waiting room [f; le sale d'aspetto]
+il secchiello = (child's) bucket [m; secchiello e paletta, bucket and spade]
+crollare = to collapse [v; il crollo; crollare dal sonno, to be dead on one's feet]
+precipitarsi = to rush, to dash [v]
+i vigili del fuoco = firefighters [mp; also i pompieri]
+la corsia = hospital ward; lane [f; la corsia di sorpasso, overtaking lane]
+la facciata = façade, front [f]
+
+### Esercizi
+? Benché ___ tardi, nessuno voleva andarsene. {fosse | era | sarebbe} = Although it was late, nobody wanted to leave.
+? Anche se non lo ___, ti voglio bene. {dico | dica | dicessi} = Even though I don't say it, I love you.
+? ___ conoscendo il pericolo, tornò indietro. {Pur | Benché | Anche se} = Although he knew the danger, he went back.
+? Nonostante ___, sono partiti in bicicletta. {la neve | della neve | alla neve} = Despite the snow, they set off by bike.
+? Per quanto ___, non ricordo il suo nome. {mi sforzi | mi sforzo | mi sforzerei} = However hard I try, I can't remember her name.
+> Con «benché»: Anche se era stanca, sorrideva. → Benché ___, sorrideva. → fosse stanca = Although she was tired, she was smiling.
+> Con «pur» e il gerundio: Anche se abita qui da anni, non parla italiano. → Pur ___ qui da anni, non parla italiano. → abitando = Although he's lived here for years, he doesn't speak Italian.
+> Con «nonostante» e il congiuntivo: Anche se avevano perso, cantavano. → Nonostante ___, cantavano. → avessero perso = Although they had lost, they were singing.
+! Sebbene ha studiato molto, non ha passato l'esame. → ha studiato > abbia studiato = Although she studied hard, she didn't pass the exam.
+~ Malgrado il freddo abbiamo mangiato in terrazza. = In spite of the cold we ate on the terrace.
+@ Sto crollando dal sonno. → Come sta? {Ha un sonno terribile | È caduto | Ha dormito bene} = I'm dead on my feet.
+& i vigili del fuoco = spengono gli incendi | l'infermiere = lavora in corsia | il macchinista = guida il treno | il controllore = chiede i biglietti
+
+### Costruisci
+Benché fossero in ferie, tornarono tutti. | Sebbene fossero in ferie, tornarono tutti. | Nonostante fossero in ferie, tornarono tutti. = Although they were on holiday, they all came back.
+Anche se piove, andiamo lo stesso. | Andiamo lo stesso, anche se piove. | Anche se piove, ci andiamo lo stesso. = Even though it's raining, we're going all the same.
+Pur essendo ricco, viveva in due stanze. | Benché fosse ricco, viveva in due stanze. = Although he was rich, he lived in two rooms.
+Nonostante il ritardo, il treno era pieno di gente allegra. = Despite the delay, the train was full of cheerful people.
+Per quanto ci provi, non riesco a dormire. = However hard I try, I can't sleep.
+Appena ho sentito il rumore, mi sono precipitata in strada. | Appena ho sentito il rumore, mi sono precipitato in strada. = As soon as I heard the noise, I rushed out into the street.
+
+## 89 | Marconi, tre punti nell'aria | Affinché, in modo da: lo scopo
+img: duetorri
+goal: Say what you do things for: per, pur di, in modo da, in modo che, perché and affinché.
+breve: Same subject → **per / in modo da** + infinitive: *Studio **per** capire*.
+breve: Different subject → **perché / in modo che / affinché** + **subjunctive**: *Parlo piano **perché tu capisca***.
+breve: **Pur di** + infinitive = anything, just to: ***pur di** vederla prese tre treni*.
+vedi: gym:g10, gym:g01, ref:r008
+parla: Qual è la notizia più importante che hai ricevuto da lontano? Come ti è arrivata?
+
+### Storia
+Mi chiamo Mignani e sono il *maggiordomo* di Villa Griffone. = My name is Mignani and I'm the butler at Villa Griffone.
+Nei libri mi troverete per un colpo di fucile. = You'll find me in the books on account of a rifle shot.
+
+Il signorino Guglielmo aveva ventun anni e una *soffitta*. = Master Guglielmo was twenty-one and had an attic.
+Ci si chiudeva giorno e notte, per non essere disturbato, e sua madre, irlandese, gli lasciava la cena davanti alla porta. = He shut himself up there day and night, so as not to be disturbed, and his mother, who was Irish, would leave his dinner outside the door.
+Il padre brontolava: pur di comprare pile e fili di rame, il ragazzo avrebbe venduto le scarpe. = His father grumbled: just to buy batteries and copper wire, the boy would have sold his shoes.
+
+Un giorno del 1895 mi mandò dietro la collina con una scatola e un fucile. = One day in 1895 he sent me behind the hill with a box and a rifle.
+«Se la scatola suona, spari in aria, in modo che io la senta.» = "If the box makes a noise, fire into the air, so that I can hear you."
+Io la villa non la vedevo più, e dalla villa nessuno vedeva me. = I could no longer see the villa, and from the villa nobody could see me.
+Poi la scatola cantò come un *grillo*: tre volte. = Then the box sang like a cricket: three times.
+Sparai. = I fired.
+
+Sei anni dopo era dall'altra parte dell'Atlantico, sotto una *bufera*, con un *aquilone* al posto dell'antenna. = Six years later he was on the other side of the Atlantic, in a gale, with a kite in place of an aerial.
+Gli dicevano che la terra è curva, e che le onde si sarebbero perse. = They told him that the earth is curved, and that the waves would get lost.
+*Tese l'orecchio|tendere l'orecchio* e sentì tre *punti*: la lettera S, partita dalla Cornovaglia. = He strained his ears and heard three dots: the letter S, sent from Cornwall.
+
+Nel 1912 bastarono pochi segnali perché una nave corresse a salvare settecento persone del Titanic. = In 1912 a few signals were enough for a ship to rush and save seven hundred people from the Titanic.
+Io ero solo quello del fucile. = I was only the one with the rifle.
+Ma il primo messaggio *senza fili* l'ho ricevuto io. = But the first wireless message was received by me.
+? Perché Mignani doveva sparare? {Per far sapere che il segnale era arrivato | Per spaventare i ladri | Per chiamare a cena}
+? Che cosa usò Marconi come antenna in America? {Un aquilone | Un fucile | Una torre}
+? Di che cosa va fiero il maggiordomo? {Di aver ricevuto il primo segnale | Di aver costruito la scatola | Di aver salvato una nave}
+
+### Lingua
+#### One subject or two?
+
+| Same person | Two different people |
+|---|---|
+| *Parlo piano **per** non **svegliare** nessuno.* | *Parlo piano **perché** nessuno **si svegli**.* |
+| *Scrivo tutto **in modo da ricordarmelo**.* | *Scrivo tutto **in modo che** tu **te lo ricordi**.* |
+
+> *Perché* + indicative = because. *Perché* + **subjunctive** = so that. The verb decides!
+> *Parlo piano perché **dorme*** (because she's asleep) · *Parlo piano perché **dorma*** (so that she'll sleep).
+---
+#### Register
+
+- **perché** + subjunctive: everyday and written
+- **affinché** + subjunctive: formal, speeches, laws
+- **al fine di, allo scopo di** + infinitive: offices and reports
+- **così**: conversation: *Dammi il numero, **così** ti chiamo.*
+
+#### Pur di: whatever it takes
+***Pur di** non pagare, scappò dalla finestra.* The aim is so strong that any price is all right.
+
+#### After a main verb in the past
+→ imperfect subjunctive: *Mi mandò dietro la collina perché **sentissi** il segnale.*
+
+### Parole
+il maggiordomo = butler [m]
+la soffitta = attic, loft [f]
+tendere l'orecchio = to strain one's ears [espr; tendere, to stretch; past participle teso]
+il grillo = cricket [m; il Grillo Parlante, the Talking Cricket in Pinocchio]
+la bufera = gale, storm [f; una bufera di neve]
+l'aquilone = kite [m; gli aquiloni; the bird is il nibbio]
+il punto = dot; full stop; point [m; punto e virgola, semicolon; due punti, colon]
+senza fili = wireless [agg; al telefono: il wi-fi]
+
+### Esercizi
+? Ti scrivo l'indirizzo, in modo che non ___. {ti perda | ti perdi | perderti} = I'll write down the address for you, so that you don't get lost.
+? Si alzò alle quattro ___ vedere l'alba. {per | perché | affinché} = She got up at four to see the dawn.
+? Parlo piano perché il bambino non ___. {si svegli | si sveglia | svegliarsi} = I'm speaking softly so that the baby won't wake up.
+? ___ vincere farebbe qualunque cosa. {Pur di | Affinché | In modo che} = He'd do anything to win.
+? Gli spiegò tutto due volte perché ___ bene. {capisse | capiva | capire} = She explained everything to him twice so that he would understand properly.
+> Con «in modo da»: Parti presto, così non trovi traffico. → Parti presto, ___ trovare traffico. → in modo da non = Leave early, so as not to run into traffic.
+> Due soggetti! Con «perché»: Apro la finestra. (Il gatto deve uscire.) → Apro la finestra perché il gatto ___. → esca / possa uscire = I'm opening the window so that the cat can get out.
+! Ti ho telefonato perché non ti preoccupavi. → preoccupavi > preoccupassi = I phoned you so that you wouldn't worry.
+~ Pur di non perderla, imparò il giapponese. = Just so as not to lose her, he learned Japanese.
+@ Punto. → Che cosa vuol dire, alla fine di una discussione? {È deciso, non se ne parla più | Ricominciamo | Hai vinto tu} = Full stop. End of story.
+& l'aquilone = vola | il grillo = canta | la pila = si scarica | la soffitta = è sotto il tetto
+
+### Costruisci
+Parla più forte, in modo che ti sentano tutti. | Parla più forte, così ti sentono tutti. | Parla più forte, perché ti sentano tutti. = Speak louder, so that everyone can hear you.
+Pur di non sentirlo, ho alzato la radio. = Just so as not to hear him, I turned the radio up.
+Le ho lasciato un biglietto perché non si preoccupasse. | Le ho lasciato un biglietto affinché non si preoccupasse. = I left her a note so that she wouldn't worry.
+Ho messo la sveglia per non perdere il treno. | Ho messo la sveglia in modo da non perdere il treno. = I set the alarm so as not to miss the train.
+In soffitta c'è una pila di vecchi giornali. | C'è una pila di vecchi giornali in soffitta. = There's a pile of old newspapers in the attic.
+Dammi il tuo numero, così ti chiamo. = Give me your number, so I can call you.
+
+## 90 | I canali nascosti e la seta | Anzitutto, da un lato, infine: ordinare le idee
+img: duetorri
+goal: Lead your listener by the hand: anzitutto, poi, inoltre, da un lato… dall'altro, infine, insomma.
+breve: Open: **anzitutto, innanzitutto, per prima cosa** · Add: **inoltre, per di più, tra l'altro**.
+breve: Weigh: **da un lato… dall'altro** · **per quanto riguarda** = as for.
+breve: Close: **infine** (last item) · **insomma** (in short) · **in conclusione**. ≠ **finalmente** = at last!
+vedi: gym:g10, ref:r008
+parla: Fai da guida: presenta la tua città in due minuti, con un inizio, tre tappe e una conclusione.
+
+### Storia
+Anzitutto, buongiorno a tutti. = First of all, good morning everyone.
+In secondo luogo, aprite quella *finestrella*. = Secondly, open that little window.
+Sì, signora, quella nel muro di via Piella: si può, non è di nessuno. = Yes, madam, the one in the wall in via Piella: you may, it doesn't belong to anybody.
+Che cosa vedete? = What do you see?
+Esatto: Venezia. = Exactly: Venice.
+E invece siamo a Bologna. = And yet we're in Bologna.
+
+Per quanto riguarda l'acqua, bisogna sapere due cose. = As for the water, you need to know two things.
+Da un lato la città non ha un grande fiume; dall'altro ha sempre avuto grandi idee. = On the one hand the city has no big river; on the other it has always had big ideas.
+Dal dodicesimo secolo i bolognesi portarono qui l'acqua, un canale dopo l'altro, e la fecero lavorare: mulini per il grano, per la carta e soprattutto per la *seta*. = From the twelfth century onwards the Bolognese brought the water here, one canal after another, and put it to work: mills for grain, for paper and above all for silk.
+Erano macchine di legno alte come case, con migliaia di *fusi*, e *giravano* da sole. = They were wooden machines as tall as houses, with thousands of spindles, and they turned by themselves.
+Per secoli nessuno, in Europa, seppe fare un *filo* così sottile e così forte; inoltre Bologna custodiva il segreto come un segreto di Stato. = For centuries nobody in Europe knew how to make a thread so fine and so strong; moreover, Bologna guarded the secret like a state secret.
+C'era perfino un porto, da cui i veli partivano in barca per Venezia. = There was even a port, from which the veils left by boat for Venice.
+
+Poi arrivarono le macchine a vapore, le automobili, i *parcheggi*, e i canali furono coperti. = Then came steam engines, cars, car parks, and the canals were covered over.
+Insomma, state camminando sull'acqua. = In short, you're walking on water.
+E infine, un consiglio: quando piove molto, ascoltate i *tombini*. = And finally, a piece of advice: when it rains a lot, listen to the manholes.
+Ogni tanto l'acqua si ricorda la strada. = Every now and then the water remembers the way.
+? A che cosa servivano soprattutto i canali? {A far girare i mulini | A lavare le strade | A pescare}
+? Che cosa partiva dal porto di Bologna? {Veli di seta | Carbone | Automobili}
+? Che cosa significa l'ultima frase? {L'acqua può tornare in superficie | L'acqua è pulita | I turisti si perdono}
+
+### Lingua
+#### Signposts
+A good speech has signposts. These are the ones Italians use:
+
+| Job | Signposts |
+|---|---|
+| open | ***anzitutto, innanzitutto, per prima cosa, per cominciare*** |
+| number | ***in primo luogo… in secondo luogo…*** (written) |
+| add | ***inoltre, per di più, tra l'altro, non solo… ma anche*** |
+| change topic | ***per quanto riguarda…, quanto a…*** |
+| weigh | ***da un lato… dall'altro; da una parte… dall'altra*** |
+| explain | ***cioè, ossia, vale a dire*** |
+| close | ***infine, insomma, in conclusione, in breve*** |
+---
+#### Three false twins
+
+- **Infine** = lastly. **Finalmente** = at last! (you've been waiting for it)
+  *Ho visto Roma, Napoli e **infine** Palermo. — **Finalmente** sei arrivata!*
+- **Alla fine** = in the end, after all: ***alla fine** abbiamo deciso di restare*.
+- **Insomma** = in short; but alone, with a grimace, it means *so-so*: *Come va? — **Insomma…***
+
+> With *non solo… ma anche* the verb goes only once: ***Non solo** Bologna aveva i canali, **ma anche** un porto.*
+
+### Parole
+la finestrella = little window [f]
+la seta = silk [f; il baco da seta, silkworm; liscio come la seta]
+il fuso = spindle [m; fare le fusa, to purr; il fuso orario, time zone]
+girare = to turn, to go round [v; girare a destra; mi gira la testa, I feel dizzy]
+il filo = thread, wire [m; perdere il filo, to lose the thread; per filo e per segno, in every detail]
+il parcheggio = car park; parking space [m; parcheggiare]
+il tombino = manhole (cover), drain [m]
+
+### Esercizi
+? Ho visitato Parma, Modena e ___ Bologna. {infine | finalmente | insomma} = I visited Parma, Modena and lastly Bologna.
+? ___ sei arrivato! Ti aspetto da un'ora. {Finalmente | Infine | Insomma} = At last you're here! I've been waiting for you for an hour.
+? ___ è caro, dall'altro dura vent'anni. {Da un lato | Inoltre | Insomma} = On the one hand it's expensive, on the other it lasts twenty years.
+? ___ il prezzo, ne parliamo dopo. {Per quanto riguarda | Per di più | Vale a dire} = As for the price, we'll talk about that later.
+? La stanza era fredda, piccola e, ___, rumorosa. {per di più | finalmente | anzitutto} = The room was cold, small and, what's more, noisy.
+> Metti in ordine il discorso: ___, grazie a tutti di essere qui. (l'apertura) → Anzitutto / Innanzitutto / Per prima cosa / Per cominciare = First of all, thank you all for being here.
+> Come va? (Né bene né male.) → Insomma = How's it going? — So-so.
+! Ho cercato dappertutto e infine l'ho trovato! → infine > finalmente / alla fine = I looked everywhere and at last I found it!
+~ Mi ha raccontato tutto per filo e per segno. = He told me everything in every detail.
+@ Scusa, ho perso il filo. → Che cosa gli è successo? {Non sa più che cosa stava dicendo | Ha perso un oggetto | Si è perso per strada} = Sorry, I've lost my thread.
+& la seta = il baco | la lana = la pecora | il miele = l'ape | le uova = la gallina
+
+### Costruisci
+Anzitutto vorrei ringraziare chi ha lavorato con me. | Innanzitutto vorrei ringraziare chi ha lavorato con me. = First of all I'd like to thank those who worked with me.
+Da un lato mi piace viaggiare, dall'altro odio fare la valigia. | Da un lato mi piace viaggiare, dall'altro odio fare le valigie. = On the one hand I like travelling, on the other I hate packing.
+Per quanto riguarda l'albergo, ci penso io. = As for the hotel, I'll see to it.
+Insomma, alla fine siete venuti o no? = So, in short, did you come in the end or not?
+Il gatto fa le fusa quando ti vede. | Quando ti vede, il gatto fa le fusa. = The cat purrs when it sees you.
+Mi gira la testa: fermiamoci un attimo. = I feel dizzy: let's stop for a moment.
+
+## 91 | Ripasso della settimana 13
+img: duetorri
+
+### Romanzo | 13 | Tavole lunghe | Bologna
+«Tavole lunghe, voci alte: qui nessuno mangia da solo.» = "Long tables, loud voices: here nobody eats alone."
+Siccome la cartolina numero otto odorava ancora, dopo sessant'anni, di noce moscata, non feci altro che seguire il naso. = Since postcard number eight still smelled, after sixty years, of nutmeg, I did nothing but follow my nose.
+In una cantina di via Pietralata sei signore stendevano la sfoglia, ridendo. = In a cellar in via Pietralata six ladies were rolling out pasta, laughing.
+La più piccola, e la più vecchia, si chiamava Iolanda. = The smallest, and the oldest, was called Iolanda.
+
+«Tommaso!» disse, e il matterello si fermò a mezz'aria. «Quel ragazzo mangiava per tre.» = "Tommaso!" she said, and the rolling pin stopped in mid-air. "That boy ate for three."
+«Lo conosceva bene?» = "Did you know him well?"
+«Bene no. Però una sera, pur essendo in ritardo per Ravenna, si sedette e registrò mia madre che tirava la sfoglia. Un'ora di rumore! Diceva che era come il mare.» = "Well, no. But one evening, although he was late for Ravenna, he sat down and recorded my mother rolling out the pasta. An hour of noise! He said it was like the sea."
+La bobina numero otto era in un barattolo della farina, avvolta in un tovagliolo. = Reel number eight was in a flour jar, wrapped in a napkin.
+
+Mi fecero sedere a tavola con altre undici persone, benché non conoscessi nessuno. = They sat me down at the table with eleven other people, although I didn't know anyone.
+A metà del secondo piatto Iolanda mi guardò le mani. = Halfway through my second plateful Iolanda looked at my hands.
+«Tua nonna sapeva cucinare?» = "Could your grandmother cook?"
+«Benissimo. Ma diceva sempre che le ricette erano inglesi.» = "Beautifully. But she always said the recipes were English."
+«E i tortellini, erano inglesi anche quelli?» = "And the tortellini, were they English too?"
+Risero tutti, tranne me. = Everyone laughed, except me.
+
+Quella notte non dormii. = That night I didn't sleep.
+La nonna mi aveva insegnato a piegare i tortellini, a fischiare, a dire «Adesso tocca a te». = Grandma had taught me to fold tortellini, to whistle, to say "Now it's your turn".
+Mi aveva dato tutto, insomma, tranne la cosa più importante: il motivo. = She had given me everything, in short, except the most important thing: the reason.
+Perché non mi aveva mai detto niente? = Why had she never told me anything?
+Presi il telefono e cercai il suo ultimo messaggio. = I picked up the phone and looked for her last message.
+Rimasi con il dito sospeso, poi scrissi a mio padre: «Papà, tu sapevi di Tommaso?» = I stayed there with my finger in the air, then I wrote to my father: "Dad, did you know about Tommaso?"
+? Che cosa aveva registrato Tommaso a Bologna? {Il rumore della sfoglia | Una canzone | Il mare di Ravenna}
+? Dov'era nascosta la bobina? {In un barattolo della farina | In una cassaforte | In un cappello}
+? Che cosa diceva la nonna delle sue ricette? {Che erano inglesi | Che erano di Bologna | Che erano segrete}
+? A chi scrive Emma alla fine? {A suo padre | A Tommaso | A Iolanda}
+
+### Costruisci
+Siccome avevo fame, mi sono fermata a pranzo. | Siccome avevo fame, mi sono fermato a pranzo. = As I was hungry, I stopped for lunch.
+Pur essendo in ritardo, si sedette con noi. | Benché fosse in ritardo, si sedette con noi. = Although he was late, he sat down with us.
+Non era un ristorante, bensì una cucina di famiglia. | Non era un ristorante, ma una cucina di famiglia. = It wasn't a restaurant but a family kitchen.
+Hai mangiato così tanto che ti gira la testa. | Hai mangiato talmente tanto che ti gira la testa. = You've eaten so much that you feel dizzy.
+Te lo dico adesso perché tu non lo sappia da altri. | Te lo dico adesso in modo che tu non lo sappia da altri. = I'm telling you now so that you don't hear it from others.
+Insomma, mi ha dato tutto tranne una spiegazione. = In short, she gave me everything except an explanation.
+
+### Tocca a te | Vale ancora la pena di andare all'università?
+it: Scrivi un breve testo argomentativo: vale ancora la pena di andare all'università? Prendi posizione, ma concedi qualcosa a chi la pensa diversamente.
+en: Write a short argumentative text: is it still worth going to university? Take a position, but concede something to those who think differently.
+- An opening that asks the question or tells a tiny story
+- One reason with siccome or dato che, one consequence with quindi or tanto che
+- One concession with benché, nonostante or pur + gerund
+- da un lato… dall'altro, and a final insomma or in conclusione
+modello: Mio cugino fa l'idraulico, guadagna il doppio di me e non ha mai aperto un libro di diritto. Ogni Natale mi domanda a che cosa sia servita la mia laurea. Da un lato ha ragione: benché abbia studiato cinque anni, i primi stipendi mi facevano ridere, o piangere. Dall'altro, all'università non ho comprato un lavoro, bensì tempo: il tempo di sbagliare, di cambiare idea, di passare una notte intera a discutere di cose inutili con persone che non mi somigliavano. Siccome il mondo cambia in fretta, un mestiere imparato a vent'anni può sparire a quaranta; chi invece ha imparato a studiare, può ricominciare. Certo, non è per tutti, e costa troppo, tanto che molti rinunciano prima di provarci. Insomma, vale la pena, purché non ci si vada soltanto per il pezzo di carta. Quanto a mio cugino, gli ho chiesto di aggiustarmi il lavandino. Mi ha fatto lo sconto: dice che è una borsa di studio.
