@@ -1,0 +1,550 @@
+# Settimana 9 | Venezia, nascita di una potenza | The imperfect subjunctive | Veneto
+
+## 57 | Una città sugli alberi | Che io fossi, che tu andassi
+img: rialto
+goal: Say what people wanted, thought and feared in the past: volevano che, pensavano che, era meglio che.
+breve: Past main verb → **congiuntivo imperfetto**: *Volevo che **venissi**. Pensavo che **fosse** tardi.*
+breve: Endings: *-**ssi, -ssi, -sse, -ssimo, -ste, -ssero***: *parla**ssi**, scrive**ssi**, dormi**ssi***.
+breve: Irregular: *essere → **fossi**, dare → **dessi**, stare → **stessi**, fare → **facessi**, dire → **dicessi**, bere → **bevessi***.
+vedi: gym:g02, ref:r001, luogo:rialto, lettura:l04
+parla: Che cosa volevano i tuoi genitori che tu diventassi? E tu, che cosa volevi?
+
+### Storia
+«Nonno, è vero che Venezia sta su una foresta?» = "Grandad, is it true that Venice stands on a forest?"
+«Una foresta *a testa in giù*. Rema piano e ti racconto.» = "An upside-down forest. Row slowly and I'll tell you."
+
+I primi che arrivarono qui scappavano: dalla terraferma scendevano i *barbari*, e bisognava che le famiglie trovassero un posto dove i cavalli non potessero seguirle. = The first people who came here were on the run: barbarians were pouring down the mainland, and families had to find a place where horses couldn't follow them.
+Trovarono acqua bassa, canne e zanzare. = They found shallow water, reeds and mosquitoes.
+Sul *fango* non si costruisce, lo sanno tutti. = You can't build on mud, everybody knows that.
+Loro ci piantarono dentro i tronchi degli alberi, migliaia, uno accanto all'altro, finché non toccarono la terra dura; sopra ci misero le pietre, e sulle pietre i palazzi. = They drove tree trunks into it, thousands of them, side by side, until they touched hard ground; on top they put stones, and on the stones palaces.
+
+«E il legno non *marcisce*, nell'acqua?» = "And doesn't wood rot, in water?"
+«Tutti pensavano che marcisse. Invece nel fango l'aria non arriva, e dopo cinque secoli è diventato duro come il ferro.» = "Everyone thought it would rot. But air doesn't get into the mud, and after five centuries it's become as hard as iron."
+«E se la *laguna* si asciugava?» = "And what if the lagoon dried up?"
+«Bravo. Avevano paura proprio di quello: che i fiumi la riempissero di terra. Così la Repubblica spostò i fiumi.» = "Good question. That's exactly what they were afraid of: that the rivers would fill it with earth. So the Republic moved the rivers."
+«Tutti?» = "All of them?"
+«Quelli che davano fastidio. L'acqua era il loro muro: era meglio che restasse acqua.» = "The ones that were a nuisance. Water was their wall: it was better for it to stay water."
+
+La *marea* cominciò a scendere, e sui *pali* apparve il verde delle alghe. = The tide began to go out, and the green of the seaweed appeared on the posts.
+«Rema, adesso, prima che *restiamo a secco*.» = "Row now, before we're left high and dry."
+? Perché i primi abitanti scelsero la laguna? {Per mettersi al sicuro | Per commerciare | Perché c'era molto legno}
+? Perché il legno resiste? {Nel fango non c'è aria | È coperto di ferro | Lo cambiano ogni secolo}
+? Che cosa fece la Repubblica con i fiumi? {Ne cambiò il percorso | Li riempì di terra | Ci costruì sopra dei palazzi}
+
+### Lingua
+#### The past of the subjunctive
+When the main verb moves into the past, the subjunctive moves too. *Voglio che tu **venga*** → *Volevo che tu **venissi***.
+
+| | parlare | scrivere | dormire |
+|---|---|---|---|
+| io, tu | *parl**assi*** | *scriv**essi*** | *dorm**issi*** |
+| lui, lei | *parl**asse*** | *scriv**esse*** | *dorm**isse*** |
+| noi | *parl**assimo*** | *scriv**essimo*** | *dorm**issimo*** |
+| voi | *parl**aste*** | *scriv**este*** | *dorm**iste*** |
+| loro | *parl**assero*** | *scriv**essero*** | *dorm**issero*** |
+
+It is wonderfully regular. *Fare, dire, bere, tradurre* start from their long stem: ***facessi, dicessi, bevessi, traducessi***. Three are truly irregular: ***fossi, dessi, stessi***.
+---
+#### When you need it
+Exactly where you'd use the present subjunctive, but in the past:
+
+- **wanting**: *Volevano che io **studiassi** legge.*
+- **thinking**: *Credevo che **fosse** tuo fratello.*
+- **fearing**: *Avevano paura che i fiumi **riempissero** la laguna.*
+- **bisognava, era meglio, era strano che…**: *Bisognava che qualcuno **parlasse**.*
+- **prima che, senza che, benché…**: *Uscì prima che io **potessi** rispondere.*
+
+> English often hides it behind *would* or an infinitive: *I wanted **you to come**, I thought **it would rot**.*
+
+#### Stress
+***Pàrlassero** no, **parlàssero** sì*: the stress is always on the vowel before **ss**.
+
+### Parole
+a testa in giù = upside down, head first [avv]
+il barbaro = barbarian [m]
+il fango = mud [m]
+marcire = to rot [v; marcio, rotten]
+la laguna = lagoon [f]
+la marea = tide [f; alta marea, bassa marea; una marea di gente, crowds of people]
+il palo = pole, post, stake [m]
+restare a secco = to be left high and dry; to run out (of money, petrol) [espr]
+
+### Esercizi
+? I miei volevano che io ___ medicina. {studiassi | studiavo | studi} = My parents wanted me to study medicine.
+? Pensavo che voi ___ già a casa. {foste | eravate | siate} = I thought you were already home.
+? Bisognava che qualcuno ___ i cani. {tenesse | teneva | tenga} = Somebody had to hold the dogs.
+? Non sapevo che tu ___ il violino! {suonassi | suoni | suonare} = I didn't know you played the violin! // Non sapere che → subjunctive.
+> Al passato: Voglio che lui mi dica la verità. → Volevo che lui mi dicesse la verità / Volevo che mi dicesse la verità = I wanted him to tell me the truth.
+> Al passato: Ho paura che facciano tardi. → Avevo paura che facessero tardi = I was afraid they'd be late.
+> Credevo che questo pesce ___ (essere) marcio. → fosse = I thought this fish was rotten.
+! Speravo che vieni anche tu. → vieni > venissi = I was hoping you'd come too.
+~ Uscì prima che potessi rispondergli. = He went out before I could answer him.
+@ Siamo rimasti a secco in autostrada. → Che cosa è successo? {È finita la benzina | È finita l'acqua | C'era l'alta marea} = We ran out of petrol on the motorway.
+& io do = che io dessi | io sto = che io stessi | io dico = che io dicessi | io bevo = che io bevessi
+
+### Costruisci
+Volevo che tu lo sapessi da me. | Volevo che lo sapessi da me. = I wanted you to hear it from me.
+Credevo che fosse sua sorella. | Pensavo che fosse sua sorella. = I thought she was his sister.
+Avevamo paura che si arrabbiasse. | Temevamo che si arrabbiasse. = We were afraid he'd get angry.
+Era meglio che restassero a casa. | Era meglio che rimanessero a casa. = It was better for them to stay at home.
+Non sapevo che ci fosse una marea così alta. = I didn't know there was such a high tide.
+Dormiva a testa in giù, come un pipistrello. = He used to sleep upside down, like a bat.
+
+## 58 | Il furto di San Marco | Pensavo che fosse: la concordanza
+img: basilicasm
+goal: Move a whole sentence into the past without losing the subjunctive.
+breve: *Penso che **sia*** → *Pensavo che **fosse*** · same time, one step back.
+breve: *Pensavo che **sarebbe** venuto* = the future seen from the past → past conditional.
+breve: *Ho pensato, pensai, avevo pensato, penserei* all behave like **pensavo**.
+vedi: gym:g02, ref:r001, luogo:basilicasm
+parla: Hai mai pensato una cosa di una persona, per poi scoprire che era tutto il contrario?
+
+### Storia
+Io facevo il *doganiere* al porto di Alessandria, e di *mercanti* veneziani ne avevo visti tanti. = I was a customs officer in the port of Alexandria, and I had seen plenty of Venetian merchants.
+Quella mattina due di loro, Bono e Rustico, camminavano dietro a due portatori con una *cesta* enorme, e sudavano. = That morning two of them, Bono and Rustico, were walking behind two porters with an enormous basket, and they were sweating.
+Pensai che nascondessero argento. = I thought they were hiding silver.
+Volevo che aprissero, e loro aprirono, senza protestare: cavoli, e sotto i cavoli carne di *maiale*. = I wanted them to open it, and they did, without protesting: cabbages, and under the cabbages, pork.
+
+Che *schifo*. = Revolting.
+Credevo che i cristiani avessero un po' di rispetto, almeno in casa d'altri. = I thought Christians had a little respect, at least in someone else's house.
+Ordinai che portassero via *quella roba* subito, prima che *puzzasse* tutto il porto. = I ordered them to take that stuff away at once, before the whole port began to stink.
+Mi parve che sorridessero, ma non ci feci caso. = I had the impression they were smiling, but I paid no attention.
+
+Solo il giorno dopo scoppiò il pianto nella chiesa dei cristiani: dalla tomba era sparito il corpo del loro santo, Marco, quello del Vangelo. = Only the next day did the weeping break out in the Christians' church: the body of their saint, Mark, the one of the Gospel, had vanished from its tomb.
+Era sotto il maiale. = It was underneath the pork.
+La nave era già lontana, nell'anno 828, e io capii perché avevano tanta fretta. = The ship was already far away, in the year 828, and I understood why they were in such a hurry.
+Mi dicono che a Venezia gli hanno costruito una basilica d'oro, e che sopra la porta c'è un mosaico con la scena. = They tell me that in Venice they built him a golden basilica, and that above the door there is a mosaic of the scene.
+Ci sono anch'io: sono quello che *si tappa* il naso. = I'm in it too: I'm the one holding my nose.
+? Che cosa pensava il doganiere? {Che nascondessero argento | Che rubassero un santo | Che vendessero cavoli}
+? Perché non controllò bene? {Il maiale gli faceva schifo | Aveva fretta | Gli diedero dei soldi}
+? Che cosa c'era davvero nella cesta? {Il corpo di san Marco | Argento | Un mosaico}
+
+### Lingua
+#### Same distance, different time
+The subjunctive keeps the **distance** between the two actions. If you move the first verb into the past, the second follows:
+
+| Now | Then |
+|---|---|
+| *Penso che **sia** argento.* | *Pensavo che **fosse** argento.* |
+| *Vogliono che **apra**.* | *Volevano che **aprissi**.* |
+| *È strano che non **protestino**.* | *Era strano che non **protestassero**.* |
+
+And it doesn't matter **which** past: *pensavo, ho pensato, pensai, avevo pensato* → all take the imperfect subjunctive.
+---
+#### The future seen from the past
+With verbs of thinking and hoping, *later* uses the **past conditional**, as you saw in week 4:
+
+- *Pensavo che **venisse*** — I thought he was coming (or: would come)
+- *Pensavo che **sarebbe venuto*** — I thought he would come (and he didn't)
+
+With verbs of **wanting**, never: *Volevo che tu **venissi*** (not *saresti venuto*).
+
+> Watch out for *sapere* and *dire*, which state facts: *Sapevo che **era** argento. Diceva che **era** maiale.* Indicative. But *Non sapevo che **fosse**…*
+
+#### A past that is still true
+*Ho sempre pensato che la Terra **fosse** rotonda.* Italian doesn't worry: past first → past second, even if the Earth still is.
+
+### Parole
+il doganiere = customs officer [m; la dogana, customs]
+il mercante = merchant [m]
+la cesta = (large) basket [f; il cestino, small basket, bin]
+il maiale = pig; pork [m]
+lo schifo = disgust [m; che schifo!, how disgusting!; mi fa schifo, it makes me sick]
+quella roba = that stuff [espr; la roba, stuff, things; roba da matti!, it's crazy!]
+puzzare = to stink [v; puzzare di]
+tapparsi = to block, to plug (one's nose, ears) [v; il tappo, cork, stopper]
+
+### Esercizi
+? Pensavo che Marco ___ medico. {fosse | è | sia} = I thought Marco was a doctor.
+? Mi parve che ___ qualcosa. {nascondessero | nascondono | nascondano} = I had the impression that they were hiding something.
+? Voleva che noi ___ zitti. {stessimo | stavamo | stiamo} = He wanted us to be quiet.
+? Sapevo che Laura ___ un altro. {amava | amasse | ami} = I knew that Laura loved someone else. // Sapevo → a fact.
+> Al passato: Credo che abbiano fretta. → Credevo che avessero fretta = I thought they were in a hurry.
+> Al passato: Mi sembra che lui stia male. → Mi sembrava che lui stesse male / Mi sembrava che stesse male = He seemed unwell to me.
+> Ordinò che tutti ___ (uscire). → uscissero = He ordered everyone to leave.
+! Ho sempre pensato che il pomodoro è una verdura. → è > fosse = I've always thought the tomato was a vegetable.
+~ Volevano che portassimo via quella roba. = They wanted us to take that stuff away.
+@ Roba da matti! → Che cosa esprime? {Incredulità | Noia | Ammirazione} = It's crazy!
+& la dogana = i bagagli | la cesta = la frutta | il tappo = la bottiglia | il naso = gli odori
+
+### Costruisci
+Pensavo che costasse di più. | Credevo che costasse di più. = I thought it cost more.
+Non volevano che nessuno se ne accorgesse. = They didn't want anyone to notice.
+Mi sembrava che tu fossi triste. | Mi sembrava che fossi triste. = You seemed sad to me.
+Che schifo! Puzza di pesce marcio. = How disgusting! It stinks of rotten fish.
+Sapevo che era una bugia, ma non ho detto niente. | Sapevo che era una bugia, ma non dissi niente. = I knew it was a lie, but I didn't say anything.
+Di chi è tutta questa roba? = Whose is all this stuff?
+
+## 59 | Eleggere un doge | Credevo che fosse già partito
+img: palazzoducale
+goal: Talk about what you thought had already happened: credevo che avesse capito, era strano che fossero partiti.
+breve: **Congiuntivo trapassato** = *avessi / fossi* + participle: *Pensavo che **avessi capito***.
+breve: One step **before** a past: *Era felice che **fossimo arrivati***.
+breve: In English: *I thought you **had** already **left*** = *Credevo che **fossi** già **partito***.
+vedi: gym:g02, ref:r001, luogo:palazzoducale
+parla: Secondo te sarebbe un sistema stupido tirare a sorte chi ci governa? Perché?
+
+### Storia
+Avevo nove anni, e tornavo a casa con il pane sotto il braccio. = I was nine years old, and I was walking home with the bread under my arm.
+In piazza un signore vestito di nero mi fermò: credetti che qualcuno mi avesse visto rubare le pere, il giorno prima. = In the square a gentleman dressed in black stopped me: I thought someone had seen me stealing pears the day before.
+Invece mi prese per mano e mi portò a Palazzo. = Instead he took me by the hand and led me to the Palace.
+Così diventai il «ballottino», il bambino che *estrae* le *palline*. = That's how I became the "ballottino", the boy who draws the balls.
+
+Il vecchio doge era morto, e bisognava farne un altro, ma in modo che nessuno potesse *imbrogliare*. = The old doge was dead, and they had to make another one, but in such a way that nobody could cheat.
+Io infilavo la mano nel sacchetto e tiravo a sorte trenta nomi; di quei trenta ne restavano nove, i nove ne votavano quaranta, i quaranta diventavano dodici, e così via, avanti e indietro, per dieci volte. = I would put my hand into the bag and draw thirty names; of those thirty nine remained, the nine voted for forty, the forty became twelve, and so on, back and forth, ten times over.
+Alla fine quarantuno uomini, chiusi a chiave, scelsero il doge. = In the end forty-one men, under lock and key, chose the doge.
+Quando la porta si aprì, metà della città pensava che si fossero addormentati. = When the door opened, half the city thought they had fallen asleep.
+
+Nella grande sala mi mostrarono i ritratti di tutti i dogi, e uno coperto da un *velo* nero. = In the great hall they showed me the portraits of all the doges, and one covered by a black veil.
+Marin Falier aveva organizzato una *congiura* per diventare *signore assoluto*; credeva che nessuno avesse parlato, ma qualcuno aveva parlato, e nel 1355 gli tagliarono la testa sulla *scala* del palazzo. = Marin Falier had organised a conspiracy to become absolute lord; he believed that nobody had talked, but somebody had, and in 1355 they cut off his head on the palace staircase.
+«Capito?» mi disse il signore in nero. = "Understand?" the gentleman in black said to me.
+Capii. = I understood.
+Il giorno dopo restituii le pere. = The next day I gave the pears back.
+? Perché il bambino si spaventò? {Credeva di essere stato scoperto | Aveva perso il pane | Non conosceva la strada}
+? Perché il sistema era così complicato? {Per evitare imbrogli | Per far divertire i bambini | Perché i candidati erano pochi}
+? Perché il ritratto di Falier è coperto? {Aveva tradito la Repubblica | Non era ancora finito | Era morto di peste}
+
+### Lingua
+#### One step further back
+Four subjunctives, two for each time. Yesterday's rule, plus one:
+
+| Main verb | Same time | Before |
+|---|---|---|
+| present: *credo* | *che **parta*** | *che **sia partito*** |
+| past: *credevo* | *che **partisse*** | *che **fosse partito*** |
+
+*Congiuntivo trapassato* = the imperfect subjunctive of **avere** or **essere** + participle:
+
+- *Pensavo che **avessi finito**.* — I thought you had finished.
+- *Era strano che non **fosse** ancora **arrivata**.* — It was odd that she hadn't arrived yet.
+---
+#### Same person → infinitive
+*Credevo **di aver** chiuso la porta.* (I thought I had closed the door.) The infinitive doesn't care about present or past: *credo / credevo **di aver chiuso***.
+
+#### The favourite sentence of all Italians
+*Credevo che **avessi capito**!* · *Pensavo che lo **sapessi**!* · *Non mi aspettavo che…*
+
+> **Imperfect or pluperfect?** Ask whether English has *had* + participle. *I thought she **was** tired* → ***fosse** stanca*. *I thought she **had left*** → ***fosse partita***.
+
+### Parole
+estrarre = to draw (lots), to extract [v; past participle estratto]
+la pallina = small ball [f]
+imbrogliare = to cheat, to swindle [v; l'imbroglio, swindle; un imbroglione, a crook]
+il velo = veil [m]
+la congiura = conspiracy, plot [f]
+assoluto = absolute [agg; assolutamente no!, absolutely not!]
+la scala = staircase; ladder; scale [f; le scale, stairs]
+
+### Esercizi
+? Credevo che tu ___ già ___. {avessi – mangiato | abbia – mangiato | avevi – mangiare} = I thought you had already eaten.
+? Era strano che non ___ nessuno. {avesse telefonato | abbia telefonato | telefoni} = It was strange that nobody had phoned.
+? Pensavamo che voi ___ in vacanza. {foste partiti | siate partiti | eravate partendo} = We thought you had gone on holiday.
+? Era convinto ___ chiuso la porta. {di aver | che aveva | che abbia} = He was convinced he had closed the door.
+> Al passato: Credo che abbia vinto lui. → Credevo che avesse vinto lui = I thought he had won.
+> Al passato: Mi dispiace che siano andati via. → Mi dispiaceva che fossero andati via = I was sorry they had gone away.
+> Non sapevo che voi ___ (conoscersi) a Venezia. → vi foste conosciuti / vi foste conosciute = I didn't know you had met in Venice.
+! Pensavo che l'autobus era già passato. → era > fosse = I thought the bus had already gone by.
+~ Credeva che qualcuno l'avesse visto rubare. = He thought someone had seen him stealing.
+@ Mi hanno imbrogliato! → Che cosa è successo? {Ha pagato troppo per una cosa che non vale niente | Si è perso | Ha vinto alla lotteria} = I've been swindled!
+& salire = le scale | estrarre = un numero | coprire = con un velo | tagliare = la testa
+
+### Costruisci
+Credevo che fossi già partito. | Credevo che fossi già partita. | Pensavo che fossi già partito. | Pensavo che fossi già partita. | Credevo che tu fossi già partito. = I thought you'd already left.
+Non sapevo che si fossero lasciati. = I didn't know they had split up.
+Era convinta che qualcuno avesse letto le sue lettere. = She was convinced that someone had read her letters.
+Mi sembrava di averti già detto tutto. | Mi pareva di averti già detto tutto. = I thought I'd already told you everything.
+Aveva paura che avessimo sbagliato strada. | Temeva che avessimo sbagliato strada. = She was afraid we had taken the wrong road.
+L'hanno imbrogliato e non se n'è nemmeno accorto. | L'hanno imbrogliato e non se n'è neanche accorto. = They cheated him and he didn't even notice.
+
+## 60 | L'Arsenale, una nave al giorno | Come se, magari, se solo
+img: rialto
+goal: Compare with things that aren't true, and make wishes: come se fosse, magari potessi, se solo sapessi.
+breve: **Come se** + imperfect/pluperfect subjunctive, always: *Parla come se **sapesse** tutto*.
+breve: **Magari / Se solo** + imperfect subj. = a wish about now: *Magari **potessi**!*
+breve: + pluperfect subj. = a regret: *Se solo l'**avessi saputo**!*
+vedi: gym:g03, ref:r001, ref:r002
+parla: Se solo avessi… Completa la frase e raccontami la storia che c'è dietro.
+
+### Storia
+Immaginate una fabbrica del Trecento. = Imagine a factory in the fourteenth century.
+Suona una campana, si aprono le porte, ed entrano duemila uomini, come se fosse l'Inghilterra dell'Ottocento. = A bell rings, the gates open, and two thousand men walk in, as if it were nineteenth-century England.
+C'è chi *pianta* chiodi, chi tesse *corde*, chi *bolle|bollire* la *pece*: un fumo nero, un rumore d'inferno. = Some hammer nails, some weave ropes, some boil pitch: black smoke, an infernal noise.
+Dante lo vide, o se lo fece raccontare, e quando dovette immaginare un lago bollente per punire i politici corrotti, ci mise dentro l'Arsenale. = Dante saw it, or had someone tell him about it, and when he had to imagine a boiling lake to punish corrupt politicians, he put the Arsenal in it.
+
+Le *galee* passavano lungo il canale come se camminassero: a ogni finestra qualcuno aggiungeva un pezzo, i *remi*, le *vele*, il pane, le armi. = The galleys passed along the canal as if they were walking: at every window someone added a piece, the oars, the sails, the bread, the weapons.
+Si racconta che nel 1574 ne montarono una mentre il re di Francia cenava; lui posò il tovagliolo e guardò la nave come se l'avesse fatta apparire un mago. = They say that in 1574 they put one together while the King of France was having dinner; he laid down his napkin and looked at the ship as if a wizard had conjured it up.
+
+Agli operai la Repubblica dava la casa, la pensione e il vino, da bere quanto ne volevano. = The Republic gave its workers a house, a pension and wine, as much as they wanted to drink.
+«Magari facessero così anche oggi!» ha detto ieri un visitatore. = "If only they did that today!" said a visitor yesterday.
+Se solo quei muri potessero parlare! = If only those walls could speak!
+Adesso ci sono le mostre della Biennale, silenzio e aria condizionata, come se qui non avesse mai lavorato nessuno. = Now it houses the Biennale's exhibitions, silence and air conditioning, as if nobody had ever worked here.
+? Che cosa c'è di moderno nell'Arsenale? {Le navi venivano montate a tappe, come in una catena | Le macchine a vapore | Gli operai erano robot}
+? A che cosa servì l'Arsenale a Dante? {A descrivere un luogo dell'Inferno | A costruire una nave | A trovare un lavoro}
+? Che cosa vide, stupito, il re di Francia? {Una nave costruita durante la cena | Un mago | Il vino degli operai}
+
+### Lingua
+#### As if
+**Come se** always describes something that isn't so. That is why the present subjunctive is impossible after it, whatever the tense of the first verb:
+
+- *Mi guarda **come se fossi** un fantasma.* — He looks at me as if I were a ghost.
+- *Parlava **come se avesse visto** tutto.* — He talked as if he had seen everything.
+
+*Imperfetto* = at the same time. *Trapassato* = before.
+---
+#### If only
+**Magari** and **se solo** open a wish. Again, only two tenses:
+
+| | |
+|---|---|
+| wish about **now** | ***Magari** **fosse** vero! **Se solo** **avessi** più tempo!* |
+| regret about **then** | ***Se solo** ti **avessi ascoltato**! **Magari** me l'**avessi detto**!* |
+
+You can also do without them: ***Avessi** vent'anni! L'**avessi saputo**!*
+
+> **Magari** has a second job, with the indicative: *maybe*. *Magari **viene** domani* — maybe he'll come tomorrow. The mood tells you which *magari* it is.
+
+#### Come and quasi
+*Quasi* + imperfect subjunctive = almost as if: *Lo stringeva, **quasi avesse** paura di perderlo.*
+
+### Parole
+bollire = to boil [v; l'acqua bolle; bollente, boiling hot]
+la corda = rope, string [f]
+la pece = pitch, tar [f; buio come la pece, pitch dark]
+la galea = galley (ship) [f]
+il remo = oar [m; tirare i remi in barca, to give up, to retire]
+la vela = sail; sailing [f; andare in barca a vela]
+piantare = to plant, to stick in; to dump (a partner) [v; piantare un chiodo]
+
+### Esercizi
+? Spende come se ___ milionario. {fosse | sia | è} = He spends as if he were a millionaire.
+? Mi ha salutata come se non ___ mai ___. {ci fossimo – conosciute | ci siamo – conosciute | ci siamo – conoscere} = She greeted me as if we had never met.
+? Magari ___ più spesso! {venissero | vengano | verranno} = If only they came more often!
+? Se solo ti ___ dato retta! {avessi | abbia | avrei} = If only I had listened to you!
+> Mi trattano come se ___ (avere, io) cinque anni. → avessi = They treat me as if I were five.
+> Un desiderio: Magari ___ (sapere, io) suonare il piano! → sapessi = If only I could play the piano!
+> Un rimpianto: Se solo me l'___ (avere, tu) detto prima! → avessi = If only you'd told me before!
+! Si comporta come se è il padrone di casa. → è > fosse = He behaves as if he owned the place.
+~ L'acqua bolle come se fosse arrabbiata. = The water is boiling as if it were angry.
+@ Magari piove, prendi l'ombrello. → Che cosa vuol dire «magari»? {Forse | Come vorrei | Per fortuna} = Maybe it'll rain, take your umbrella. // Indicative → maybe.
+& la vela = il vento | il remo = le braccia | la corda = il nodo | la pentola = l'acqua che bolle
+
+### Costruisci
+Parla come se sapesse tutto. = He talks as if he knew everything.
+Mi hanno abbracciato come se fossi loro figlio. | Mi hanno abbracciata come se fossi loro figlia. = They hugged me as if I were their own child.
+Magari fosse vero! = If only it were true!
+Se solo potessi tornare indietro! = If only I could go back!
+Ha fatto finta di niente, come se non avesse sentito. = He pretended nothing had happened, as if he hadn't heard.
+Fuori era buio come la pece. = It was pitch dark outside.
+
+## 61 | Il milione di Marco Polo | Vorrei che tu venissi
+img: rialto
+goal: Ask other people to do things, elegantly: vorrei che tu venissi, mi piacerebbe che foste qui.
+breve: **Vorrei / mi piacerebbe / preferirei che** + **imperfect** subjunctive: *Vorrei che tu **restassi***.
+breve: For yourself: infinitive: *Vorrei **restare***.
+breve: Regret: *Avrei voluto che tu **fossi** lì* · *Vorrei che non fosse mai **successo***.
+vedi: gym:g02, gym:g03, ref:r002
+parla: Vorrei che i miei amici… Dimmi tre cose che vorresti dagli altri e che non hai mai chiesto.
+
+### Storia
+Genova, 1298, una prigione. = Genoa, 1298, a prison.
+«Rustichello, tu scrivi *romanzi*. Vorrei che scrivessi il mio libro.» = "Rustichello, you write romances. I'd like you to write my book."
+«Di che cosa parla?» = "What's it about?"
+«Di tutto. Sono partito da Venezia a diciassette anni, e sono tornato dopo ventiquattro.» = "Everything. I left Venice at seventeen, and I came back after twenty-four years."
+«Mi piacerebbe che ci fosse una principessa.» = "I'd like there to be a princess in it."
+«Ci sono i *cammelli*. Scrivi.» = "There are camels. Write."
+
+E Marco Polo racconta. = And Marco Polo tells his story.
+In Cina bruciano certe pietre nere, e fanno più calore del legno. = In China they burn certain black stones, and they give more heat than wood.
+Pagano con pezzi di carta, e nessuno ha il coraggio di rifiutarli. = They pay with pieces of paper, and nobody dares refuse them.
+In un'isola lontana ha visto gli *unicorni*: grossi, brutti, con i piedi da elefante, sempre nel fango. = On a faraway island he saw unicorns: big, ugly, with elephant's feet, always in the mud.
+Erano *rinoceronti*, ma lui rimase molto deluso. = They were rhinoceroses, but he was very disappointed.
+Dell'imperatore, Kublai Khan, dice che lo mandava in giro per il paese solo per sentirsi raccontare ciò che aveva visto. = Of the emperor, Kublai Khan, he says that he used to send him around the country just to hear him tell what he had seen.
+
+«Vorrei che mi credessero» sospira Marco. = "I wish they'd believe me," sighs Marco.
+«Preferirei che *esagerassi* di meno. *Milioni* di qua, milioni di là… ti chiameranno Milione.» = "I'd rather you exaggerated less. Millions here, millions there… they'll call you Million."
+Il libro girò tutta l'Europa; due secoli dopo Colombo ne riempiva i *margini* di note. = The book went all round Europe; two centuries later Columbus was filling its margins with notes.
+Sul *letto di morte*, a Venezia, gli amici lo pregarono di dire la verità. = On his deathbed, in Venice, his friends begged him to tell the truth.
+«Non ho raccontato» rispose «nemmeno la metà di quello che ho visto.» = "I haven't told," he replied, "even half of what I saw."
+? Che cosa vorrebbe Rustichello nel libro? {Una principessa | Più cammelli | Meno pagine}
+? Che cosa erano, in realtà, gli «unicorni»? {Rinoceronti | Elefanti | Cavalli}
+? Che cosa rispose Marco agli amici prima di morire? {Che aveva visto molto di più | Che aveva inventato tutto | Che voleva tornare in Cina}
+
+### Lingua
+#### I'd like you to…
+English: *I'd like **you to come***. Italian needs a *che* and, surprise, a **past** subjunctive:
+
+*Vorrei che tu **venissi**.*
+
+Why past? Because *vorrei* is unreal, and unreality in Italian wears past clothes, exactly like the English *I wish you **were** here*.
+
+| For me → infinitive | For someone else → che + imperfect subj. |
+|---|---|
+| *Vorrei **partire**.* | *Vorrei che tu **partissi**.* |
+| *Mi piacerebbe **restare**.* | *Mi piacerebbe che voi **restaste**.* |
+| *Preferirei non **parlarne**.* | *Preferirei che non ne **parlasse** nessuno.* |
+
+> *Voglio che tu **venga*** (present) is an order. *Vorrei che tu **venissi*** (imperfect) is a wish. Same request, another temperature.
+---
+#### Regrets
+- *Vorrei che non **fosse** mai **successo**.* — I wish it had never happened.
+- *Avrei voluto che mi **avessero creduto**.* — I wish they had believed me.
+- *Sarebbe meglio che lo **sapesse** anche lui.* — It would be better if he knew too.
+
+#### Wishing in a few words
+*I wish I could* → ***Magari potessi!*** · *I wish you were here* → ***Vorrei che fossi qui.*** · *I wish I hadn't* → ***Vorrei non averlo fatto.***
+
+### Parole
+il romanzo = novel [m; un romanzo giallo, a crime novel]
+il cammello = camel [m]
+l'unicorno = unicorn [m]
+il rinoceronte = rhinoceros [m]
+esagerare = to exaggerate; to overdo it [v; non esagerare!]
+il milione = million [m; un milione di abitanti]
+il margine = margin [m]
+il letto di morte = deathbed [m]
+
+### Esercizi
+? Vorrei che tu mi ___ una mano. {dessi | dai | dia} = I'd like you to give me a hand.
+? Preferirei ___ da solo. {andarci | che ci andassi | che ci vada} = I'd rather go there alone.
+? Mi piacerebbe che la gente ___ di più. {leggesse | legge | legga} = I'd like people to read more.
+? Sarebbe bello che ___ anche i tuoi genitori. {venissero | vengono | verranno} = It would be nice if your parents came too.
+> Più gentile di «voglio che tu dica»: Vorrei che tu ___ la verità. → dicessi = I'd like you to tell the truth.
+> Scrivilo su una cartolina: Vorrei che tu ___ qui con me. → fossi = I wish you were here with me.
+> Vorrei non ___ (dire) quella cosa. → aver detto / avere detto = I wish I hadn't said that.
+! Vorrei che i miei figli mangiano più verdura. → mangiano > mangiassero = I'd like my children to eat more vegetables.
+~ Preferirei che non ne parlassi con nessuno. = I'd rather you didn't talk about it with anyone.
+@ Non esageriamo! → Quando si dice? {Quando qualcuno dice o fa troppo | Quando qualcuno è timido | Quando si parte} = Let's not get carried away!
+& il cammello = il deserto | l'elefante = la proboscide | l'unicorno = le favole | il rinoceronte = il corno sul naso
+
+### Costruisci
+Vorrei che tu fossi sincero con me. | Vorrei che tu fossi sincera con me. | Vorrei che fossi sincera con me. = I'd like you to be honest with me.
+Mi piacerebbe che ci vedessimo più spesso. = I'd like us to see each other more often.
+Preferirei che non lo sapesse nessuno. = I'd rather nobody knew.
+Vorrei che non fosse mai successo. = I wish it had never happened.
+Avrei voluto che mio nonno fosse lì. = I wish my grandfather had been there.
+Non esagerare, saranno state trenta persone! | Non esagerare, c'erano al massimo trenta persone! = Don't exaggerate, there can't have been more than thirty people!
+
+## 62 | Il doge cieco e i quattro cavalli | La concordanza: il quadro completo
+img: basilicasm
+goal: See the whole system at a glance and pick the right subjunctive in any sentence.
+breve: Present/future in the main clause → *sia* (same time, later) or *sia stato* (before).
+breve: Past or conditional → *fosse* (same time) or *fosse stato* (before); later = *sarebbe stato*.
+breve: The indicative for certainty: *so che era, dicono che è*.
+vedi: gym:g01, gym:g02, ref:r001
+parla: Le opere rubate secoli fa andrebbero restituite? Che cosa ne pensi?
+
+### Storia
+Siamo quattro, di *bronzo* dorato, e non sappiamo chi ci abbia fatti. = There are four of us, of gilded bronze, and we don't know who made us.
+Qualcuno pensa che siamo greci, qualcun altro che siamo nati a Roma. = Some think we're Greek, others that we were born in Rome.
+A Costantinopoli stavamo sopra l'*ippodromo*, e credevamo che nessuno ci avrebbe mai spostati di lì. = In Constantinople we stood above the hippodrome, and we believed that nobody would ever move us from there.
+
+Poi arrivarono i *crociati*. = Then came the crusaders.
+Dovevano andare a Gerusalemme, ma non avevano i soldi per pagare le navi, e le navi erano di Venezia. = They were supposed to go to Jerusalem, but they didn't have the money to pay for the ships, and the ships belonged to Venice.
+Il doge, Enrico Dandolo, era vecchissimo e *cieco*; molti pensavano che avesse più di novant'anni. = The doge, Enrico Dandolo, was very old and blind; many people thought he was over ninety.
+Eppure fu lui a scendere per primo sulla spiaggia, con lo *stendardo* di San Marco in mano, e a gridare agli altri che lo seguissero. = And yet he was the first to go down onto the beach, with the banner of Saint Mark in his hand, shouting to the others to follow him.
+Era il 1204: cristiani contro cristiani. = It was 1204: Christians against Christians.
+*Saccheggiarono* la città per tre giorni, e noi facevamo parte del *bottino*. = They sacked the city for three days, and we were part of the loot.
+
+A Venezia ci misero sulla facciata della basilica. = In Venice they put us on the façade of the basilica.
+Ci dissero che saremmo rimasti per sempre, e nel 1797 un generale francese ci portò a Parigi. = They told us we would stay for ever, and in 1797 a French general took us to Paris.
+Siamo tornati nel 1815. = We came back in 1815.
+Oggi viviamo al chiuso, e fuori ci sono quattro copie, che i turisti fotografano come se fossero noi. = Today we live indoors, and outside there are four copies, which tourists photograph as if they were us.
+Vorremmo che qualcuno ci chiedesse, una volta, dove ci piacerebbe *galoppare*. = We wish that someone would ask us, just once, where we'd like to gallop.
+? Chi racconta la storia? {Quattro statue | Il doge | Un turista}
+? Perché i crociati aiutarono Venezia? {Non potevano pagare le navi | Volevano i cavalli | Odiavano Gerusalemme}
+? Dove si trovano oggi gli originali? {Al chiuso, a Venezia | A Parigi | Sulla facciata}
+
+### Lingua
+#### The whole map
+
+| Main verb | Before | Same time | Later |
+|---|---|---|---|
+| **present**: *penso, penserò* | *che **sia venuto*** | *che **venga*** | *che **venga / verrà*** |
+| **past**: *pensavo, ho pensato, pensai* | *che **fosse venuto*** | *che **venisse*** | *che **venisse / sarebbe venuto*** |
+| **conditional**: *vorrei, preferirei* | *che **fosse venuto*** | *che **venisse*** | *che **venisse*** |
+
+Two questions are enough: **When is the main verb?** (row) · **Before, same time or later?** (column)
+---
+#### Three fine points
+
+1. **Present now, past habit**: *Penso che da giovane **fosse** bellissima.* A present main verb takes the *imperfect* subjunctive when the indicative would be an *imperfetto* (*era* bellissima).
+2. **Certainty is stronger than tense**: *So che **era** lui. Mi ricordo che **pioveva**.*
+3. ***Dicono che*** → indicative if you believe it, subjunctive if you keep your distance: *Dicono che **è** ricco / che **sia** ricco.*
+
+> Don't calculate while you speak: learn the four sentences by heart. *Penso che venga. Penso che sia venuto. Pensavo che venisse. Pensavo che fosse venuto.*
+
+### Parole
+il bronzo = bronze [m; medaglia di bronzo]
+l'ippodromo = racecourse, hippodrome [m]
+il crociato = crusader [m; la crociata, crusade]
+cieco = blind [agg; un cieco, a blind person; un vicolo cieco, a blind alley]
+lo stendardo = banner, standard [m]
+saccheggiare = to sack, to loot [v]
+il bottino = loot, booty [m]
+galoppare = to gallop [v; andare al galoppo]
+
+### Esercizi
+? Penso che ieri Marco ___ a casa. {sia rimasto | rimanga | rimanesse stato} = I think Marco stayed at home yesterday.
+? Pensavo che i cavalli ___ d'oro. {fossero | siano | sono} = I thought the horses were made of gold.
+? Credo che da giovane mio nonno ___ molto timido. {fosse | sia | sarà} = I think my grandfather was very shy as a young man. // Habit or description in the past.
+? Vorrei che qualcuno ci ___ la verità. {dicesse | dica | dirà} = I wish someone would tell us the truth.
+> Temo che loro ___ (perdersi) ieri sera nel bosco. → si siano persi / si siano perse = I'm afraid they got lost in the woods last night.
+> Temevo che loro ___ (perdersi) la sera prima nel bosco. → si fossero persi / si fossero perse = I was afraid they had got lost in the woods the evening before.
+> Ci dissero che ___ (rimanere, noi) per sempre. → saremmo rimasti / saremmo rimaste = They told us we would stay for ever.
+! Mi ricordo che piovesse quando siamo arrivati. → piovesse > pioveva = I remember it was raining when we arrived. // Certainty → indicative.
+~ Molti credevano che il doge fosse cieco. = Many believed that the doge was blind.
+@ Siamo in un vicolo cieco. → Che cosa vuol dire, in senso figurato? {Non c'è via d'uscita | Non si vede bene | Abbiamo fretta} = We're at a dead end.
+& penso che = venga | pensavo che = venisse | so che = viene | sapevo che = veniva
+
+### Costruisci
+Non credo che l'abbia fatto apposta. | Non penso che l'abbia fatto apposta. = I don't think he did it on purpose.
+Non credevo che l'avesse fatto apposta. | Non pensavo che l'avesse fatto apposta. = I didn't think he had done it on purpose.
+Penso che da bambina fosse molto sola. | Credo che da bambina fosse molto sola. = I think she was very lonely as a child.
+Pensavamo che nessuno ci avrebbe trovati. | Pensavamo che nessuno ci avrebbe trovato. = We thought nobody would ever find us.
+Vorrei che i musei restituissero quello che hanno rubato. | Vorrei che i musei restituissero ciò che hanno rubato. = I'd like museums to give back what they stole.
+Sapevo che era lì, ma non sapevo chi fosse. = I knew he was there, but I didn't know who he was.
+
+## 63 | Ripasso della settimana 9
+img: rialto
+
+### Romanzo | 9 | I nomi dell'acqua | Venezia
+«E se l'acqua sapesse i nomi di tutti quelli che ha portato?» = "And what if the water knew the names of all those it has carried?"
+Sulla cartolina numero sei c'era una gondola, e sotto, a matita, un indirizzo: squero, San Trovaso. = On postcard number six there was a gondola, and underneath, in pencil, an address: squero, San Trovaso.
+Lo squero è il posto dove nascono le gondole, e sembra una casa di montagna caduta in laguna. = A "squero" is the place where gondolas are born, and it looks like a mountain chalet that has fallen into the lagoon.
+Bepi, ottantasei anni, stava passando la pece sul fondo di una barca come se accarezzasse un animale. = Bepi, eighty-six, was spreading pitch on the bottom of a boat as if he were stroking an animal.
+
+«Il Tommaso!» gridò. «Pensavo che non venisse più nessuno a chiedermi di lui.» = "Tommaso!" he shouted. "I thought nobody would ever come and ask me about him any more."
+Mi spiegò che una gondola è fatta di otto legni diversi e che è storta, più larga da una parte: se fosse dritta, girerebbe in tondo. = He explained to me that a gondola is made of eight different kinds of wood and that it's crooked, wider on one side: if it were straight, it would go round in circles.
+«Il tuo Tommaso voleva che gli dessi il nome di ogni legno, e poi lo batteva con le nocche e registrava.» = "Your Tommaso wanted me to give him the name of each wood, and then he'd knock on it with his knuckles and record it."
+«E la bobina?» = "And the reel?"
+Bepi smise di lavorare. = Bepi stopped working.
+
+«Quattro novembre 1966. La marea salì e non scese più. Un metro e novantaquattro. Pensavamo che da un momento all'altro l'acqua avrebbe cominciato a calare, e invece saliva, nera di nafta. Io salvai mia madre e il gatto. La bobina era in un cassetto a pianterreno.» = "The fourth of November 1966. The tide came up and didn't go down again. One metre ninety-four. We thought that at any moment the water would start to fall, and instead it kept rising, black with fuel oil. I saved my mother and the cat. The reel was in a drawer on the ground floor."
+Abbassò la voce, come se il canale potesse sentirlo. = He lowered his voice, as if the canal could hear him.
+«Me l'aveva affidata, e io l'ho lasciata annegare.» = "He had entrusted it to me, and I let it drown."
+
+Avrei voluto dirgli che non importava; ma lui avrebbe capito che era una bugia. = I would have liked to tell him that it didn't matter; but he would have known it was a lie.
+Rimasi seduta sui gradini finché non fece buio, ad ascoltare l'acqua che batteva sotto le barche. = I sat on the steps until it got dark, listening to the water slapping under the boats.
+Se sapeva dei nomi, non me li disse. = If it knew any names, it didn't tell me them.
+«Torna per Carnevale» mi gridò Bepi. «Voglio chiedere una cosa alla Marisa.» = "Come back for Carnival," Bepi shouted to me. "I want to ask Marisa something."
+? Che cos'è uno squero? {Il posto dove si costruiscono le gondole | Una casa di montagna | Un tipo di barca}
+? Che cosa voleva sapere Tommaso da Bepi? {I nomi e i suoni dei legni | Il prezzo di una gondola | La strada per il mare}
+? Che cosa successe alla bobina? {Finì sott'acqua nell'alluvione | La rubarono | Bepi la vendette}
+? Come si sente Bepi? {In colpa | Arrabbiato con Emma | Indifferente}
+
+### Costruisci
+Credevo che la bobina fosse al sicuro. | Pensavo che la bobina fosse al sicuro. = I thought the reel was safe.
+Voleva che gli dicessi il nome di ogni legno. = He wanted me to tell him the name of each wood.
+Parlava piano, come se qualcuno potesse sentirci. = He spoke softly, as if someone might hear us.
+Vorrei che tu l'avessi conosciuta. = I wish you had known her.
+Non sapevamo che l'acqua sarebbe salita così tanto. | Non sapevamo che l'acqua sarebbe salita tanto. = We didn't know the water would rise so much.
+Se solo l'avessi messa al primo piano! = If only I had put it on the first floor!
+
+### Tocca a te | Un sogno strano
+it: Racconta un sogno, vero o inventato. Eri in un posto che non conoscevi, qualcuno voleva qualcosa da te, e niente funzionava come dovrebbe.
+en: Tell a dream, real or invented. You were in a place you didn't know, someone wanted something from you, and nothing worked as it should.
+- At least five imperfect subjunctives (volevano che…, pensavo che…, era strano che…)
+- Two «come se»
+- One «credevo che» + pluperfect subjunctive (fosse partito, avesse detto…)
+- The moment you woke up, and one wish: magari… / se solo…
+modello: Ero a Venezia, ma al posto dell'acqua c'era il caffè. La gente remava come se fosse normale. Un signore vestito da doge voleva che io contassi le finestre del suo palazzo, e aveva paura che ne mancasse una. Io contavo, ma ogni volta che arrivavo a trenta le finestre cambiavano posto. Mia sorella mi salutava da un ponte: credevo che fosse partita per l'Australia, e invece era lì, e vendeva pesci di carta. Volevo che mi aiutasse, ma lei mi guardava come se non mi avesse mai visto. Poi il doge si è arrabbiato, ha suonato una campana, e la campana era la mia sveglia. Mi sono alzato e sono andato a farmi un caffè. Magari i sogni avessero un finale!
