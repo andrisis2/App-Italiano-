@@ -1755,13 +1755,17 @@
   .pass-card .pass-txt>b{font-family:var(--serif);font-size:20px;line-height:1.2}
   .pass-card .pass-txt p{font-size:13.5px;line-height:1.45;color:var(--muted);margin-bottom:6px}
   .pass-card .rg-map{flex:0 0 112px;width:112px;pointer-events:none}
-  .rg-motto{text-align:center;padding:4px 8px;cursor:pointer}
+  .rg-motto{text-align:center;padding:14px 16px;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-sm);width:100%}
   .rg-motto b{display:block;font-family:var(--serif);font-size:20px;font-weight:600;font-style:italic;line-height:1.35}
+  .rg-motto i{display:block;font-style:normal;font-size:14.5px;line-height:1.4;margin-top:4px}
   .rg-motto span{font-size:13px;color:var(--muted)}
+  .rg-r{padding:10px 0;border-bottom:1px solid var(--line)} .rg-r:last-child{border-bottom:0;padding-bottom:0}
+  .rg-r button{border:0;background:none;padding:0;font:inherit;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--accent-ink);cursor:pointer;text-align:left}
+  .rg-r p{margin:2px 0;font-size:15px;line-height:1.45} .rg-r small{display:block;font-size:12.5px;color:var(--muted);line-height:1.4}
   .rg-date{display:flex;flex-direction:column}
-  .rg-d{display:flex;gap:13px;border:0;background:none;font:inherit;color:var(--text);text-align:left;padding:9px 0;border-bottom:1px solid var(--line);width:100%}
+  .rg-d{display:flex;gap:13px;align-items:baseline;color:var(--text);text-align:left;padding:9px 0;border-bottom:1px solid var(--line);width:100%}
   .rg-d:last-child{border-bottom:0;padding-bottom:0}
-  .rg-d b{flex:0 0 58px;font-family:var(--serif);font-size:16.5px;color:var(--accent-ink)}
+  .rg-d button{flex:0 0 72px;border:0;background:none;padding:0;font:inherit;font-family:var(--serif);font-weight:700;font-size:16px;color:var(--accent-ink);text-align:left;cursor:pointer}
   .rg-d i{font-style:normal;font-size:15px;line-height:1.45;display:block}
   .rg-d small{font-size:12.5px;color:var(--muted);line-height:1.4}
   .chip-daqui{white-space:nowrap}
@@ -9160,14 +9164,14 @@ function runGiorno(g){
   const s = corsoStato(), info = s.g[g] || {}, fatti = new Set(info.p||[]);
   const passi = passiDi(d), core = passiCore(d), nf = core.filter(p=>fatti.has(p)).length;
   const m = moduloDi(g), sw = settimanaDi(g), M = modInfo(m), S = settInfo(sw);
-  const reg = (S.regs||[])[0];
+  const regs = d.regs && d.regs.length ? d.regs : (S.regs||[]);
   const hero = heroGiorno(d, {kick:`Week ${sw} · Module ${m} · ${M.livello}`, sub: d.tipo === 'lezione' ? esc(d.lingua||'') : esc(S.titolo)});
   stage.appendChild(hero);
   const stato = $(`<div class="gd-stato"></div>`);
   if(info.f) stato.innerHTML = `<span class="pill green">${ic('check')} Done on ${fmtData(info.f)}</span>`;
   else if(info.n) stato.innerHTML = `<span class="pill gold">⭐ Marked as already known</span>`;
   else stato.innerHTML = (g === s.cur ? `<span class="pill red">Today</span> ` : '') + `<span class="pill${nf ? ' blue' : ''}">${nf} of ${core.length} steps</span> <span class="pill">${ic('clock')} about ${minutiDi(d, true)} min</span>`;
-  if(reg){ const r = $(`<button class="pill gd-reg" type="button">${ic('pin')} ${esc(nomeRegione(reg))}</button>`); r.onclick = ()=>navigateTo(()=>runRegione(reg)); stato.append(' ', r); }
+  regs.slice(0, 2).forEach(reg=>{ const r = $(`<button class="pill gd-reg" type="button">${ic('pin')} ${esc(nomeRegione(reg))}</button>`); r.onclick = ()=>navigateTo(()=>runRegione(reg)); stato.append(' ', r); });
   stage.appendChild(stato);
   if(d.goal){ const p = $(`<p class="gd-obj"></p>`); p.innerHTML = mdInline(d.goal); stage.appendChild(p); attivaTap(p); }
   // a day further ahead than yours: you can look at it and do it, but the course stays where it is
@@ -9199,6 +9203,13 @@ function runGiorno(g){
   });
   stage.appendChild(list);
   if((d.parole||[]).length) stage.appendChild(elencoParole('The words of the day', d.parole));
+  const arrivi = regs.filter(id=>schedaRegione(id) && (giorniRegione(id)[0]||{}).g === g);
+  if(arrivi.length){
+    stage.appendChild($(`<div class="sec-h">Where you are</div>`));
+    const l = $(`<div class="list"></div>`);
+    arrivi.forEach(id=>l.appendChild(rowTile('🗺️', nomeRegione(id), 'Its history in five minutes, the people, the food, the words', ()=>navigateTo(()=>runRegione(id)))));
+    stage.appendChild(l);
+  }
   const vedi = (d.vedi||[]).map(vediLink).filter(Boolean);
   if(vedi.length){
     stage.appendChild($(`<div class="sec-h">If you want more</div>`));
@@ -9371,9 +9382,10 @@ function runRegioni(){
   wrap.appendChild(mappaRegioni(id=>navigateTo(()=>runRegione(id))));
   stage.appendChild(wrap);
   stage.appendChild($(`<div class="rg-leg"><span><i class="fatta"></i> stamped</span><span><i class="via"></i> on the way</span><span><i></i> still to visit</span></div>`));
+  if(((CORSO && CORSO.regioni)||[]).length > 3) stage.appendChild(rowTile('🧭', 'Which region?', 'Ten clues: a person, a dish, a word of dialect, a date', ()=>navigateTo(runQuizRegioni)));
   const grid = $(`<div class="atl-grid"></div>`);
   Object.keys(REGIONI).forEach(id=>{
-    const st = statoRegione(id), R = ((CORSO && CORSO.regioni)||[]).find(x=>x.id === id);
+    const st = statoRegione(id), R = schedaRegione(id);
     const c = $(`<button class="atl-card" type="button"><div class="atl-art">${illIMG(illRegione(id), true)}</div><div class="atl-tx"><b lang="it"></b><small></small></div>${st.finita ? `<span class="rg-timbro">${ic('check')}</span>` : ''}</button>`);
     c.querySelector('b').textContent = nomeRegione(id);
     c.querySelector('small').textContent = [R && R.capoluogo, st.tot ? `${st.fatti}/${st.tot} days` : ''].filter(Boolean).join(' · ');
@@ -9383,9 +9395,10 @@ function runRegioni(){
   stage.appendChild(grid);
 }
 const ILL_REGIONE = {piemonte:'mole', vda:'montebianco', liguria:'cinqueterre', lombardia:'duomomi', trentino:'dolomiti', veneto:'sanmarco', fvg:'miramare', emilia:'duetorri', toscana:'duomofi', umbria:'assisi', marche:'urbino', lazio:'colosseo', abruzzo:'gransasso', molise:'molise', campania:'vesuvio', puglia:'trullo', basilicata:'sassi', calabria:'tropea', sicilia:'tempio', sardegna:'barumini'};
-const illRegione = id => { const R = ((CORSO && CORSO.regioni)||[]).find(x=>x.id === id); return (R && R.ill) || (id === 'molise' ? 'valdorcia' : ILL_REGIONE[id]) || 'piazza'; };
+const schedaRegione = id => ((CORSO && CORSO.regioni)||[]).find(x=>x.id === id) || null;
+const illRegione = id => { const R = schedaRegione(id); return (R && R.ill) || (id === 'molise' ? 'valdorcia' : ILL_REGIONE[id]) || 'piazza'; };
 function runRegione(id){
-  const nome = nomeRegione(id), R = ((CORSO && CORSO.regioni)||[]).find(x=>x.id === id), st = statoRegione(id);
+  const nome = nomeRegione(id), R = schedaRegione(id), st = statoRegione(id);
   const stage = header(nome);
   const h = $(`<div class="atl-hero st-hero"><div class="atl-art">${illIMG(illRegione(id))}</div><div class="atl-cap"><div class="gd-kick"></div><h2 role="button" tabindex="0"><span></span>${ic('vol')}</h2><div class="dove"></div></div></div>`);
   h.querySelector('h2 span').textContent = nome; h.querySelector('h2').onclick = ()=>speak(nome);
@@ -9393,19 +9406,35 @@ function runRegione(id){
   h.querySelector('.dove').textContent = R ? `${R.capoluogo} · ${R.abitanti}` : '';
   stage.appendChild(h);
   if(R){
-    if(R.motto){ const q = $(`<div class="rg-motto" role="button" tabindex="0"><b lang="it"></b><span></span></div>`); q.querySelector('b').textContent = `«${R.motto[0]}»`; q.querySelector('span').textContent = R.motto[1]; q.onclick = ()=>speak(R.motto[0]); stage.appendChild(q); }
+    if(R.motto){
+      const q = $(`<div class="rg-motto" role="button" tabindex="0"><b lang="it"></b><i lang="it"></i><span></span></div>`);
+      q.querySelector('b').textContent = `«${R.motto[0]}»`; q.querySelector('i').textContent = R.motto[2] || ''; q.querySelector('span').textContent = R.motto[1];
+      q.onclick = ()=>speak(R.motto[0]); stage.appendChild(q);
+    }
     const righe = (R.testo||[]).map((t, k)=>[t[0], t[1], t[2] || (k === 0 ? 1 : 0)]);
     if(righe.length){
       const corpo = $(`<div class="pcard st-card"></div>`), T = testoStoria(corpo, righe, 0);
       stage.appendChild(barraStoria(righe, T, corpo)); stage.appendChild(corpo);
     }
+    const toccabile = (host, it, en) => testoCliccabile(host, it, (el, w, prev)=>popParola(el, w, {glossario:CORSO.gloss, prev, tag:['corso'], frase:{it, en}}));
     if((R.date||[]).length){
       const c = $(`<div class="pcard rg-date"><h3>${ic('clock')} Its history in ${R.date.length} dates</h3></div>`);
-      R.date.forEach(([q, it, en])=>{ const r = $(`<button class="rg-d" type="button"><b></b><span><i lang="it"></i><small></small></span></button>`); r.querySelector('b').textContent = q; r.querySelector('i').textContent = it; r.querySelector('small').textContent = en; r.onclick = ()=>speak(it); c.appendChild(r); });
+      R.date.forEach(([q, it, en])=>{ const r = $(`<div class="rg-d"><button type="button" title="Listen"></button><span><i lang="it"></i><small></small></span></div>`); r.querySelector('button').textContent = q; toccabile(r.querySelector('i'), it, en); r.querySelector('small').textContent = en; r.querySelector('button').onclick = ()=>speak(it); c.appendChild(r); });
       stage.appendChild(c);
     }
-    const blocco = (tit, icona, arr) => { if(!(arr||[]).length) return; const c = $(`<div class="pcard"><h3>${ic(icona)} ${tit}</h3><div class="kw-list"></div></div>`); arr.forEach(([it, en])=>c.querySelector('.kw-list').appendChild(kwRow(it, en, {}))); stage.appendChild(c); };
+    const blocco = (tit, icona, arr) => {
+      if(!(arr||[]).length) return;
+      const c = $(`<div class="pcard"><h3>${ic(icona)} ${tit}</h3></div>`);
+      arr.forEach(([n, it, en])=>{
+        const r = $(`<div class="rg-r"><button type="button" lang="it" title="Listen"></button><p lang="it"></p><small></small></div>`), b = r.querySelector('button');
+        b.textContent = n; b.onclick = ()=>speak(n);
+        toccabile(r.querySelector('p'), it, en); r.querySelector('small').textContent = en;
+        c.appendChild(r);
+      });
+      stage.appendChild(c);
+    };
     blocco('People', 'users', R.gente); blocco('At the table', 'utensils', R.tavola); blocco('Heard in the street', 'chat', R.parole);
+    stage.appendChild(rowTile('🧭', `How well do you know it?`, `Eight questions on ${nome}`, ()=>navigateTo(()=>runQuizRegione(id))));
   }
   if(st.giorni.length){
     stage.appendChild($(`<div class="sec-h">In the course</div>`));
@@ -9422,6 +9451,37 @@ function runRegione(id){
     stage.appendChild($(`<div class="sec-h">In the atlas</div>`));
     const grid = $(`<div class="atl-grid"></div>`), visti = new Set(extraStore().luoghi||[]); L.forEach(l=>grid.appendChild(atlCard(l, visti))); stage.appendChild(grid);
   }
+}
+
+// «Which region?»: people, dishes, words and dates from the twenty pages. A
+// clue that names its region isn't asked; the regions where it would also be
+// right (4th field: «controra» is said all over the South) are never offered.
+const SPIE_REGIONI = {piemonte:/piemont/i, vda:/aost|valdost|\bin valle\b/i, liguria:/ligur/i, lombardia:/lombard/i, trentino:/trentin|alto adige|sudtirol/i, veneto:/venet|venezian/i, fvg:/friul/i, emilia:/emilia|romagn/i, toscana:/toscan/i, umbria:/umbr/i, marche:/\bmarche\b|marchigian/i, lazio:/\blazio\b|\broma\b|roman[oie]/i, abruzzo:/abruzz/i, molise:/molis/i, campania:/campan|\bnapol/i, puglia:/pugli/i, basilicata:/basilicat|lucan/i, calabria:/calabr/i, sicilia:/sicil/i, sardegna:/sard[aeio]\b|sardegna/i};
+const INDIZI = [['gente', 'Who', '👤'], ['tavola', 'At the table', '🍽️'], ['parole', 'In dialect', '💬'], ['date', 'A date', '📅']];
+function runQuizRegioni(){
+  const R = (CORSO && CORSO.regioni)||[], qs = [], viste = new Set();
+  const tutti = INDIZI.map(([k, t, e])=>shuffle(R.flatMap(r=>(r[k]||[]).map(x=>({r:r.id, k, t, e, x}))).filter(o=>!SPIE_REGIONI[o.r].test(`${o.x[0]} ${o.x[1]}`))));
+  for(let n=0; n<40 && qs.length<10; n++){
+    const o = tutti[n % tutti.length].pop(); if(!o || viste.has(o.r + o.k)) continue;
+    viste.add(o.r + o.k);
+    const [nome, it, en, no] = o.x, fuori = new Set([o.r, ...(no||[])]);
+    const altre = R.map(r=>r.id).filter(id=>!fuori.has(id) && !SPIE_REGIONI[id].test(it));
+    qs.push({kick:`${o.e} ${o.t}`, q:nome, sub:it, correct:nomeRegione(o.r), opts:shuffle([o.r, ...sample(altre, 3)]).map(nomeRegione), speak:nome, speakAfter:true,
+      after:`<b>${esc(nomeRegione(o.r))}</b> · ${esc(en)}`, frase:{it, en}, err:{it:`${nome}: ${it}`, en:nomeRegione(o.r), fonte:'The twenty regions'}});
+  }
+  runMCQ(qs, 'Which region?', ()=>sostituisci(runQuizRegioni), {onAnswer:(Q, ok)=>{ recordActivity(ok); contaExtra('atlante', ok); }});
+}
+// eight questions on one region: who, when, what is it, what does it mean
+function runQuizRegione(id){
+  const S = schedaRegione(id), R = (CORSO && CORSO.regioni)||[], nome = nomeRegione(id);
+  if(!S) return runRegione(id);
+  const altri = (k, campo, no) => sample([...new Set(R.filter(r=>r.id !== id).flatMap(r=>r[k]||[]).map(x=>x[campo]))].filter(x=>x !== no), 3);
+  const fonte = `The twenty regions: ${nome}`, Q = [];
+  sample(S.date, 2).forEach(([q, it, en])=>Q.push({kick:'📅 When?', q:it, correct:q, opts:shuffle([q, ...sample(S.date.map(x=>x[0]).filter(x=>x !== q), 3)]), after:esc(en), frase:{it, en}, err:{it, en:q, fonte}}));
+  sample(S.gente, 2).forEach(([n, it, en])=>Q.push({kick:'👤 Who is it?', q:it, correct:n, opts:shuffle([n, ...altri('gente', 0, n)]), after:`<b>${esc(n)}</b> · ${esc(en)}`, frase:{it, en}, err:{it:n, en, fonte}}));
+  sample(S.tavola, 2).forEach(([n, it, en])=>Q.push({kick:'🍽️ What is it called?', q:it, correct:n, opts:shuffle([n, ...altri('tavola', 0, n)]), after:`<b>${esc(n)}</b> · ${esc(en)}`, frase:{it, en}, err:{it:n, en, fonte}}));
+  sample(S.parole, 2).forEach(([n, it, en])=>Q.push({kick:'💬 What does it mean here?', q:n, correct:it, opts:shuffle([it, ...altri('parole', 1, it)]), speak:n, after:esc(en), frase:false, err:{it:n, en, fonte}}));
+  runMCQ(shuffle(Q), nome, ()=>sostituisci(()=>runQuizRegione(id)), {onAnswer:(q, ok)=>{ recordActivity(ok); contaExtra('atlante', ok); }});
 }
 
 // ---------- on the home page and in Progress ----------

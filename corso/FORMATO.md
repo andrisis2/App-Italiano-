@@ -79,3 +79,25 @@ en: The same in English.
 modello: Un testo di 80–120 parole.
 ```
 Il riepilogo, il quiz della settimana e il test del modulo si compongono da soli.
+
+## Le schede delle regioni (`regioni.txt`)
+Una scheda per regione, nell'ordine del viaggio. Si aprono dalla mappa («The twenty regions») e dai
+giorni del corso; dalle righe nascono i due quiz («Which region?» e «How well do you know it?»).
+```
+## piemonte | Piemonte
+capoluogo: Torino
+abitanti: 4,3 milioni di abitanti
+ill: mole                                          (facoltativa: img/luoghi/<ill>.webp)
+ok: parole che il dizionario non conosce           (facoltativa, separate da spazi)
+motto: Detto o verso | in italiano, o da dove viene = English
+
+- Frase = Translation                              (la storia; una riga vuota prima = nuovo capoverso)
+* 1563 | che cosa succede = English                (5–8 date)
+@ Nome | chi era = English                         (4–6 persone)
+% piatto | com'è = English                         (3–5 piatti)
+" parola | che cosa vuol dire = English            (3–5 parole di dialetto o d'uso locale)
+```
+In fondo a una riga ` ~ toscana, sud` dice per quali altre regioni l'indizio andrebbe bene lo stesso
+(Marco Polo e la Liguria, i cavatelli e tutto il Sud): il quiz non le offre come risposte sbagliate.
+Valgono gli id delle regioni e `nord`, `centro`, `sud`. Un indizio che nomina la propria regione viene
+saltato da solo. Controllo: `python3 tools/build_corso.py --solo regioni`.

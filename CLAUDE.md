@@ -95,6 +95,9 @@ giorni il test del modulo, il giorno 365 l'esame e il diploma. Nessun giorno è 
 - Le spiegazioni sono in inglese fino alla settimana 24, in italiano dalla 25.
 - Un giorno che manca non rompe niente: l'app dice che è ancora da scrivere.
 - `integraCorso()` unisce le parole del corso a `DB.voci` e calcola indici e regioni.
+- Le **venti schede delle regioni** (storia, date, gente, tavola, parole) stanno in `corso/regioni.txt`
+  e finiscono in `corso.json` → `regioni`; `python3 tools/build_corso.py --solo regioni` le controlla.
+  In app: `runRegioni`, `runRegione(id)`, `runQuizRegioni` (di che regione è?), `runQuizRegione(id)`.
 
 ## Struttura di `knowledge.json`
 

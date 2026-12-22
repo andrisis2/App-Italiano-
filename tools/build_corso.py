@@ -279,27 +279,54 @@ def controlla_giorno(f, n, d):
     if img and not os.path.exists(os.path.join(ROOT, 'img', 'luoghi', img + '.webp')): avviso(f, n, f'giorno {d["g"]}: manca l\'illustrazione «{img}»')
 
 # ---------- le schede delle regioni ----------
+REGIONI = 'piemonte vda liguria lombardia trentino veneto fvg emilia toscana umbria marche lazio abruzzo molise campania puglia basilicata calabria sicilia sardegna'.split()
+MACRO = {'nord': REGIONI[:8], 'centro': REGIONI[8:13], 'sud': REGIONI[12:19]}
 def leggi_regioni(f):
-    """## Piemonte | cp = Torino | …  poi campi e sezioni (vedi corso/regioni.txt)"""
-    out, cur = [], None
+    """Una scheda per regione (com'è fatta: FORMATO.md, «Le schede delle regioni»)"""
+    out, cur, vuota = [], None, True
     if not os.path.exists(f): return out
+    def tre(r, n):                                      # «nome | italiano = inglese ~ regioni per cui andrebbe bene lo stesso»
+        r, _, anche = r.partition(' ~ ')
+        nome, _, resto = r.partition('|'); a, b = due(resto)
+        if not (nome.strip() and a and b): avviso(f, n, f'manca un pezzo: {r[:50]}')
+        anche = [y for x in re.split(r'[,\s]+', anche.strip()) if x for y in MACRO.get(x, [x])]
+        for x in anche:
+            if x not in REGIONI: avviso(f, n, f'regione sconosciuta: {x}')
+        return [nome.strip(), a, b] + ([sorted(set(anche) - {cur['id']})] if anche else [])
     for n, r in enumerate(open(f, encoding='utf-8').read().split('\n'), 1):
         r = r.rstrip()
-        if not r or r.startswith('# '): continue
+        if not r: vuota = True; continue
+        if r.startswith('# '): continue
         m = re.match(r'##\s+(\w+)\s*\|\s*(.+)', r)
-        if m: cur = OrderedDict(id=m.group(1), nome=m.group(2).strip(), testo=[], date=[], parole=[], gente=[]); out.append(cur); continue
-        m = re.match(r'(\w+)\s*:\s*(.*)', r)
-        if m and cur is not None and m.group(1) in ('capoluogo', 'abitanti', 'ill', 'motto', 'tavola', 'giorni'): cur[m.group(1)] = m.group(2).strip(); continue
+        if m:
+            cur = OrderedDict(id=m.group(1), testo=[], date=[], gente=[], tavola=[], parole=[]); cur['_n'] = n; out.append(cur)
+            if cur['id'] not in REGIONI: avviso(f, n, f'regione sconosciuta: {cur["id"]}')
+            continue
         if cur is None: avviso(f, n, 'riga fuori da una regione'); continue
-        if r.startswith('- '):
-            a, b = due(r[2:]); cur['testo'].append([a, b])
-        elif r.startswith('* '):
-            q, resto = [x.strip() for x in r[2:].split('|', 1)]; a, b = due(resto); cur['date'].append([q, a, b])
-        elif r.startswith('@ '):
-            a, b = due(r[2:]); cur['gente'].append([a, b])
-        elif r.startswith('" '):
-            a, b = due(r[2:]); cur['parole'].append([a, b])
+        m = re.match(r'(capoluogo|abitanti|ill|motto|ok)\s*:\s*(.*)', r)
+        if m:
+            k, v = m.group(1), m.group(2).strip()
+            if k == 'motto':
+                nome, a, b = tre(v, n)[:3]; v = [nome, b, a]
+            cur[k] = v
+        elif r.startswith('- '):
+            a, b = due(r[2:])
+            if not (a and b): avviso(f, n, f'manca la traduzione: {r[:50]}')
+            cur['testo'].append([a, b, 1] if vuota else [a, b]); vuota = False
+        elif r[:2] in ('* ', '@ ', '% ', '" '): cur[{'*': 'date', '@': 'gente', '%': 'tavola', '"': 'parole'}[r[0]]].append(tre(r[2:], n))
         else: avviso(f, n, f'riga non capita: {r[:50]}')
+    for c in out:
+        n = c.pop('_n'); np = sum(len(t[0].split()) for t in c['testo'])
+        for k in ('capoluogo', 'abitanti', 'motto'):
+            if not c.get(k): avviso(f, n, f'{c["id"]}: manca «{k}»')
+        if not 130 <= np <= 280: avviso(f, n, f'{c["id"]}: testo di {np} parole')
+        for k, a, b in (('date', 5, 8), ('gente', 4, 6), ('tavola', 3, 5), ('parole', 3, 5)):
+            if not a <= len(c[k]) <= b: avviso(f, n, f'{c["id"]}: {len(c[k])} righe di «{k}»')
+        ill = c.get('ill')
+        if ill and not os.path.exists(os.path.join(ROOT, 'img', 'luoghi', ill + '.webp')): avviso(f, n, f'{c["id"]}: manca l\'illustrazione «{ill}»')
+        c['_righe'] = n
+    for k in REGIONI:
+        if k not in [c['id'] for c in out]: avviso(f, 1, f'manca la regione «{k}»')
     return out
 
 # ---------- ortografia ----------
@@ -338,41 +365,44 @@ def testo_breve(d):
 ACCENTI = [(r"\bperchè\b|\bpoichè\b|\bfinchè\b|\bbenchè\b|\banzichè\b|\bnè\b|\bsè\b(?!\sstess)|\baffinchè\b|\bcosicchè\b", 'accento: é, non è'), (r"\bE'", "È, non E'"), (r"\bpò\b", "po'"), (r"qual'è", 'qual è'), (r"\bun'(altro|amico|uomo|anno|italiano)\b", 'un senza apostrofo'), (r"[‘’]", "apostrofo dritto"), (r"[“”]", 'virgolette «»'), (r"\bpiu\b|\bgia\b|\bcosi\b|\bcitta\b|\bcioe\b|\bpuo\b", 'manca un accento'), (r"  +", 'due spazi')]
 # i pezzi di parola delle lezioni («-zione», «ri-») non sono parole da cercare nel dizionario
 AFFISSI = re.compile(r"(?<![\w-])\**-[^\W\d_]+|\b[^\W\d_]+-(?!\w)")
-def controlla_testi(giorni, file_di, solo):
+def controlla_testi(voci):
+    """voci: (file, riga, etichetta, testi italiani, testi inglesi, parole ammesse)"""
     ok = set()
     fn = os.path.join(SRC, 'parole_ok.txt')
     if os.path.exists(fn): ok = {x.split('#')[0].strip().lower() for x in open(fn, encoding='utf-8') if x.split('#')[0].strip()}
     dove_it, dove_en, nomi = {}, {}, {}
-    for d in giorni:
-        if solo and d['s'] != solo: continue
-        it, en = testi(d); suoi = OK_GIORNO.get(d['g'], ())
+    for v in voci:
+        f, n, tag, it, en, suoi = v
         for s in it:
             for rx, msg in ACCENTI:
                 m = re.search(rx, s)
-                if m and m.group(0).lower() not in suoi: avviso(file_di[d['g']], d['g'], f'giorno {d["g"]}: {msg}: …{s[max(0, m.start() - 20):m.end() + 20]}…')
+                if m and m.group(0).lower() not in suoi: avviso(f, n, f'{tag}: {msg}: …{s[max(0, m.start() - 20):m.end() + 20]}…')
             for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))):
                 pezzi = [p for p in tk.split("'") if p]
                 for i, p in enumerate(pezzi):
                     if (i < len(pezzi) - 1 or tk.endswith("'")) and p.lower() in ELISE or p.lower() in suoi: continue
-                    dove_it.setdefault(p, d['g'])
+                    dove_it.setdefault(p, v)
         for s in en:
             for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))):
-                if tk.strip("'").lower() not in suoi: dove_en.setdefault(tk.strip("'"), d['g'])
+                if tk.strip("'").lower() not in suoi: dove_en.setdefault(tk.strip("'"), v)
     for w in sorted(hunspell(list(dove_it), 'it_IT')):
+        f, n, tag = dove_it[w][:3]
         if w.lower() in ok: continue
-        if w[0].isupper(): nomi[w] = dove_it[w]; continue
-        avviso(file_di[dove_it[w]], dove_it[w], f'giorno {dove_it[w]}: «{w}» non è nel dizionario italiano')
+        if w[0].isupper(): nomi[w] = tag; continue
+        avviso(f, n, f'{tag}: «{w}» non è nel dizionario italiano')
     ignote = hunspell(list(dove_en), 'en_GB')
     ignote &= hunspell(sorted(ignote), 'it_IT')            # negli obiettivi in inglese ci sono parole italiane
     for w in sorted(ignote):
+        f, n, tag = dove_en[w][:3]
         if w.lower() in ok or w[0].isupper() or w.lower() in {x.lower() for x in dove_it}: continue
-        avviso(file_di[dove_en[w]], dove_en[w], f'giorno {dove_en[w]}: «{w}» non è nel dizionario inglese')
+        avviso(f, n, f'{tag}: «{w}» non è nel dizionario inglese')
     return nomi
 
 # ---------- costruzione ----------
 def main():
     args = sys.argv[1:]
-    solo = int(args[args.index('--solo') + 1]) if '--solo' in args else 0
+    solo = args[args.index('--solo') + 1] if '--solo' in args else ''          # una settimana, o «regioni»
+    solo = '' if not solo else 'regioni.txt' if solo == 'regioni' else f's{int(solo):02d}.txt'
     moduli = []
     for r in open(os.path.join(SRC, 'moduli.txt'), encoding='utf-8'):
         if r.strip() and not r.startswith('#'):
@@ -420,13 +450,17 @@ def main():
         for t in d.get('costruisci', []):
             w = [p['id'] for p in intro if contiene(p['it'], t['it'])]
             if w: t['w'] = w[-4:]
-    nomi = controlla_testi(giorni, file_di, solo)
-    regioni = leggi_regioni(os.path.join(SRC, 'regioni.txt'))
+    fr = os.path.join(SRC, 'regioni.txt'); regioni = leggi_regioni(fr)
+    voci = [(file_di[d['g']], d['g'], f'giorno {d["g"]}', *testi(d), OK_GIORNO.get(d['g'], ())) for d in giorni]
+    for c in regioni:                                       # i nomi dei piatti e le parole in dialetto non si controllano
+        righe = c['testo'] + [x[1:] for k in ('date', 'gente', 'tavola', 'parole') for x in c[k]] + [[c['motto'][2], c['motto'][1]]]
+        voci.append((fr, c.pop('_righe'), c['id'], [x[0] for x in righe], [x[1] for x in righe], set(c.pop('ok', '').lower().split())))
+    nomi = controlla_testi([v for v in voci if not solo or os.path.basename(v[0]) == solo])
     corso = OrderedDict(versione=1, aggiornato=datetime.date.today().isoformat(), titolo='Un anno in Italia', moduli=moduli, settimane=settimane, giorni=giorni)
     if regioni: corso['regioni'] = regioni
     with open(OUT, 'w', encoding='utf-8') as fo: json.dump(corso, fo, ensure_ascii=False, separators=(',', ':'))
     for f, n, m in avvisi:
-        if solo and f and f != f's{solo:02d}.txt': continue
+        if solo and f and f != solo: continue
         print(f'  {f}:{n}  {m}')
     if '--nomi' in args: print('nomi propri:', ', '.join(f'{w} ({g})' for w, g in sorted(nomi.items())))
     lez = [d for d in giorni if d['tipo'] == 'lezione']
