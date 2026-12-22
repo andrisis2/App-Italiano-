@@ -1,8 +1,11 @@
 # Italiano B2–C1
 
-Advanced Italian for English speakers: a static PWA (one `index.html` + `knowledge.json`),
+Advanced Italian for English speakers: a static PWA (one `index.html` + `knowledge.json` + `corso.json`),
 live at **https://andrisis2.github.io/App-Italiano-/**.
 
+- **Un anno in Italia**: a 365-day course from B2 to C1+. Every day a true story from one of the twenty
+  regions, its grammar, real expressions, exercises and six sentences to build in Italian; every seventh
+  day an episode of a serial novel, the weekly quiz and a text of your own.
 - **Daily review**: ten mixed activities a day (words, a verb, sentences, grammar, articles, false friends, the atlas), with spaced repetition.
 - **Grand Tour d'Italia**: twelve stages from Turin to Palermo, each with its own grammar theme, reading, dialogue and place.
 - **Read & listen**: city readings and C1 essays; tap any word for its translation and grammar, or open *Explain* for a word-by-word analysis.

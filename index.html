@@ -9914,6 +9914,7 @@ function runImpostazioni(){
 async function runCrediti(){
   const stage = header('Image credits');
   stage.appendChild($(`<p class="sg-intro">The illustrations of places and dishes are paintings made from photos (and a few old paintings) on <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>. Each one is a modified version of the original, shared under the same licence. Thank you to the authors.</p>`));
+  stage.appendChild($(`<p class="sg-intro">The map of the regions is drawn from the boundaries published by <a href="https://www.istat.it" target="_blank" rel="noopener">ISTAT</a> (<a href="https://creativecommons.org/licenses/by/3.0/it/" target="_blank" rel="noopener">CC BY 3.0 IT</a>), via openpolis.</p>`));
   const list = $(`<div class="list"></div>`);
   stage.appendChild(list);
   try{

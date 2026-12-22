@@ -1,0 +1,521 @@
+# Settimana 4 | Liguria, tra mare e monti | Future, conditional, relatives | Liguria
+
+## 22 | Genova la Superba | Sarà vero? Il futuro delle supposizioni
+img: lanterna
+goal: Use the future to guess, as Italians do all day long: saranno le otto, avrà perso il treno.
+breve: Guessing about **now** → futuro semplice: *Chi sarà a quest'ora? Avrà trent'anni.*
+breve: Guessing about the **past** → futuro anteriore: *Avrà perso il treno. Saranno già partiti.*
+breve: After *quando, appena, finché* the future needs a future: *Quando **arriverò**, ti **chiamerò***.
+vedi: luogo:lanterna, ref:r008
+parla: Guarda una persona sconosciuta (dalla finestra o in una foto): chi sarà, che lavoro farà, che cosa le sarà successo oggi?
+
+### Storia
+Genova non si mostra subito. = Genoa doesn't show itself straight away.
+Arrivi, vedi un'autostrada sospesa in aria e i *vicoli* bui dietro al porto, e pensi: sarà tutta qui? = You arrive, you see a motorway hanging in the air and the dark alleys behind the port, and you think: can this be it?
+Poi da un *portone* aperto alzi gli occhi, e sul *soffitto* c'è un *affresco* degno di una reggia. = Then through an open front door you look up, and on the ceiling there is a fresco worthy of a royal palace.
+Chi abiterà lì sopra? = Who can be living up there?
+Quel signore in ciabatte che scende con la spazzatura sarà l'ultimo discendente di un doge, o avrà solo trovato un buon affitto? = Is that gentleman in slippers coming down with the rubbish the last descendant of a doge, or has he simply found a cheap flat?
+
+Nel Cinquecento questa città prestava soldi ai re di mezza Europa. = In the sixteenth century this city lent money to the kings of half of Europe.
+La Repubblica non aveva una reggia, ma aveva un elenco, il «rollo»: chi possedeva un bel palazzo doveva ospitare principi e ambasciatori, estratti *a sorte* come i numeri del lotto. = The Republic had no royal palace, but it had a list, the "rollo": anyone who owned a fine palace had to put up princes and ambassadors, drawn by lot like lottery numbers.
+Petrarca la chiamò «*superba*», e ancora oggi non si capisce se fosse un complimento. = Petrarch called it "superba", and to this day it isn't clear whether it was a compliment.
+Quanto alla fama di *tirchi*, i genovesi scuotono la testa: «Tirchi noi? Saremo prudenti.» = As for their reputation for stinginess, the Genoese shake their heads: "Stingy, us? Careful, perhaps."
+? Che cosa sorprende chi guarda dentro certi portoni? {Un soffitto affrescato | Una spiaggia | Un mercato del pesce}
+? Che cos'era il «rollo»? {L'elenco dei palazzi che ospitavano gli ospiti illustri | Un tipo di nave | Una tassa sui poveri}
+? Come rispondono i genovesi a chi li chiama tirchi? {Che sono solo prudenti | Che è verissimo | Che i tirchi sono i torinesi}
+
+### Lingua
+#### The future of guessing
+English guesses with **must, probably, I suppose, can**. Italian simply puts the verb in the future:
+
+- *Che ore sono? — **Saranno** le otto.* — It must be about eight.
+- *Suonano. **Sarà** il postino.* — The bell's ringing. That'll be the postman.
+- *Quanti anni **avrà**?* — How old do you think she is?
+
+It isn't about tomorrow at all: it is about **now**, and it means «I don't know, but I imagine».
+
+> It is also a polite way to disagree: ***Sarà** anche bravo, ma è antipatico.* — He may be good, but he's unpleasant.
+---
+#### Guessing about the past
+Use the **futuro anteriore** (*avrò, avrai… / sarò, sarai…* + participle):
+
+- *Non risponde: **sarà uscita**.* — She's not answering: she must have gone out.
+- *Avrà perso il treno.* — He must have missed the train.
+
+The same tense also marks what will be finished **before** another future action: *Quando **avrai finito**, chiamami.*
+
+#### When I get there
+After *quando, appena, se, finché* English switches to the present («when I **arrive**»). Italian keeps the future: *Quando **arriverò**, ti scriverò.* In conversation two presents are fine as well: *Quando arrivo, ti scrivo.*
+
+### Parole
+il vicolo = alley, narrow lane [m; vicolo cieco, dead end]
+il portone = main door (of a building) [m]
+il soffitto = ceiling [m]
+l'affresco = fresco [m]
+a sorte = by lot, at random [espr; estrarre a sorte, to draw lots]
+superbo = proud, haughty; superb [agg]
+tirchio = stingy, tight-fisted [agg; the polite word is parsimonioso]
+
+### Esercizi
+? Bussano alla porta. Chi ___ a quest'ora? {sarà | è stato | sia} = Someone's knocking at the door. Who can it be at this hour?
+? Marta è in ritardo: ___ traffico. {avrà trovato | troverà | trovi} = Marta is late: she must have hit traffic. // Guess about the past → futuro anteriore.
+? Quando ___ i soldi, mi comprerò una bicicletta. {avrò | ho avuto | avessi} = When I have the money, I'll buy myself a bicycle. // English: «when I have». Italian: future.
+? ___ anche ricco, ma è tirchio da morire. {Sarà | Era | Fosse} = He may be rich, but he's incredibly stingy.
+> Fa' una supposizione: Probabilmente ha quarant'anni. → Avrà quarant'anni / Avrà una quarantina d'anni = He must be about forty.
+> Fa' una supposizione: Forse sono già usciti. → Saranno già usciti / Saranno usciti = They must have gone out already.
+> Appena ___ (finire, tu) di mangiare, usciamo. → avrai finito / finisci = As soon as you've finished eating, we'll go out.
+! Quando arrivo a Genova, ti avrò chiamato. → avrò chiamato > chiamerò / chiamo = When I get to Genoa, I'll call you.
+~ Chissà quanto sarà costato quell'affresco! = I wonder how much that fresco cost!
+@ Non vedo la sua macchina: sarà andato in piscina. → Chi parla è sicuro? {No, immagina soltanto | Sì, l'ha visto | Sì, gliel'ha detto lui} = I can't see his car: he must have gone to the swimming pool.
+
+### Costruisci
+Saranno le nove: i negozi sono già chiusi. | Saranno le nove, i negozi sono già chiusi. = It must be about nine: the shops are already closed.
+Chi avrà lasciato aperto il portone? | Chi avrà lasciato il portone aperto? = Who can have left the front door open?
+Avrà sbagliato vicolo: qui sono tutti uguali. | Avrà sbagliato vicolo, qui sono tutti uguali. = He must have taken the wrong alley: they all look the same here.
+Quando sarai grande, capirai. = When you're grown up, you'll understand.
+Sarà anche tirchio, ma ieri ha pagato lui. | Sarà anche tirchio, ma ieri ha offerto lui. = He may be stingy, but yesterday he paid.
+Appena avrò notizie, ti scriverò. | Appena ho notizie, ti scrivo. | Appena avrò notizie ti scriverò. = As soon as I have news, I'll write to you.
+
+## 23 | Colombo, l'uomo che sbagliò i conti | Vorrei, dovresti, si potrebbe
+img: portofino
+goal: Use the present conditional to ask, advise, imagine and take your distance from a fact.
+breve: Polite requests and wishes: ***Vorrei** un consiglio. Mi **piacerebbe** partire.*
+breve: Advice: ***dovresti** dormire di più, **potresti** chiederglielo, al posto tuo **accetterei***.
+breve: Unconfirmed news: *Il ladro **sarebbe** un vicino di casa* = is said to be.
+vedi: gym:g03, ref:r002
+parla: Racconta un errore che, alla fine, ti ha portato fortuna.
+
+### Storia
+Immagina di essere un professore alla corte di Spagna, verso il 1490. = Imagine you are a professor at the court of Spain, around 1490.
+Ti presentano un marinaio genovese, figlio di un tessitore di lana, che dice: «Vorrei arrivare in Oriente navigando verso Occidente. Mi servirebbero tre navi.» = You are introduced to a sailor from Genoa, the son of a wool weaver, who says: "I would like to reach the East by sailing west. I'd need three ships."
+Che cosa gli risponderesti? = What would you tell him?
+
+Forse penserai che lui aveva ragione e che i professori credevano la Terra piatta. = Perhaps you'll think that he was right and that the professors believed the Earth was flat.
+È una leggenda: che la Terra è rotonda lo sapevano già i Greci. = That's a legend: the Greeks already knew the Earth was round.
+Il problema era la distanza: secondo i calcoli di Colombo il Giappone sarebbe a quattro o cinquemila chilometri dalle Canarie; in realtà sono quasi ventimila. = The problem was the distance: according to Columbus's calculations Japan would be four or five thousand kilometres from the Canaries; in reality it's almost twenty thousand.
+Su una *rotta* così lunga l'*equipaggio* *morirebbe di fame* e di sete. = On such a long route the crew would starve and die of thirst.
+Dovresti dirgli di no, e avresti ragione. = You should say no, and you'd be right.
+
+La sua fortuna è stata trovarsi in mezzo un continente che non c'era su nessuna *carta geografica*. = His good fortune was to find a continent in the way that wasn't on any map.
+Lui, a quanto pare, non l'ha mai *ammesso|ammettere*: fino alla morte ha sostenuto di essere arrivato in Asia. = He, it seems, never admitted it: until his death he claimed that he had reached Asia.
+Potremmo dire che nessuno, nella storia, ha mai *avuto torto* con risultati così grandi. = We could say that nobody in history has ever been wrong with such great results.
+? Perché i professori erano contrari al viaggio? {Perché la distanza era troppo grande | Perché credevano la Terra piatta | Perché Colombo era povero}
+? Qual era l'errore di Colombo? {Credeva l'Asia molto più vicina | Credeva la Terra quadrata | Aveva sbagliato stagione}
+? Che cosa ha sostenuto fino alla morte? {Di essere arrivato in Asia | Di aver scoperto un nuovo continente | Di essere spagnolo}
+
+### Lingua
+#### A verb with good manners
+The present conditional has one set of endings for every verb: **-ei, -esti, -ebbe, -emmo, -este, -ebbero**.
+
+It shares its stem with the future, irregular ones included: *avrò → **avrei**, verrò → **verrei**, vorrò → **vorrei**, dovrò → **dovrei**, saprò → **saprei***.
+
+| Careful with one letter! | |
+|---|---|
+| *vorre**mo*** — we will want | *vorre**mmo*** — we would like |
+---
+#### Four jobs
+- **To be polite**: *Mi **darebbe** una mano? **Saprebbe** dirmi dov'è la stazione?*
+- **To advise**: ***Dovresti** riposarti. Io, al posto tuo, **accetterei**.*
+- **To imagine**: *Con un giardino **sarei** felice.*
+- **To report without vouching**: the conditional of newspapers. *Secondo la polizia i ladri **sarebbero** due.* — According to police there are two thieves (we can't confirm it).
+
+> English «would» has a double life. *Every summer we **would** go to Genoa* is a habit, so imperfetto: *Ogni estate **andavamo** a Genova*. Only the imaginary «would» is a conditional.
+
+#### Could, should
+*Potresti* covers «you could», *dovresti* covers «you should» and «you ought to». To suggest something together: ***Si potrebbe** andare al mare* or *E se andassimo al mare?*
+
+### Parole
+la rotta = route, course [f; cambiare rotta, to change course]
+l'equipaggio = crew [m]
+morire di fame = to starve, to be starving [espr; sto morendo di fame!]
+la carta geografica = map [f]
+ammettere = to admit [v; past participle ammesso]
+avere torto = to be wrong [espr; the opposite is avere ragione]
+
+### Esercizi
+? Scusi, ___ dirmi che ore sono? {saprebbe | saprà | sapesse} = Excuse me, could you tell me the time?
+? Hai un'aria stanca: ___ dormire di più. {dovresti | dovessi | dovrai} = You look tired: you should sleep more.
+? Da bambini ___ sempre il pesce il venerdì. {mangiavamo | mangeremmo | mangeremo} = As children we would always eat fish on Fridays. // A habit in the past → imperfetto, not conditional.
+? Secondo i giornali, il ministro ___ malato. {sarebbe | fosse | starebbe} = According to the newspapers, the minister is ill (so they say). // Unconfirmed news → conditional.
+> Più gentile, con il condizionale: Voglio un'informazione. → Vorrei un'informazione = I'd like some information.
+> Più gentile, con il condizionale: Può aiutarmi? → Potrebbe aiutarmi / Mi potrebbe aiutare = Could you help me?
+> Al posto tuo io non ___ (accettare). → accetterei = If I were you I wouldn't accept.
+! Noi vorremo un tavolo vicino alla finestra, per favore. → vorremo > vorremmo = We'd like a table by the window, please. // One m: future. Two: conditional.
+~ Al posto tuo cambierei rotta. = If I were you I'd change course.
+@ Il ladro sarebbe un ex dipendente. → La notizia è sicura? {Non ancora | Sì, è certa | No, è falsa} = The thief is said to be a former employee.
+& avere torto = to be wrong | avere ragione = to be right | avere fretta = to be in a hurry | avere voglia = to feel like it
+
+### Costruisci
+Mi piacerebbe vivere vicino al mare. | Mi piacerebbe abitare vicino al mare. = I'd like to live near the sea.
+Dovresti ammettere che avevi torto. = You should admit that you were wrong.
+Sto morendo di fame: che cosa si potrebbe mangiare? | Sto morendo di fame, che cosa potremmo mangiare? | Muoio di fame: che cosa potremmo mangiare? = I'm starving: what could we eat?
+Potresti prestarmi la carta geografica? | Mi potresti prestare la carta geografica? | Mi presteresti la carta geografica? = Could you lend me the map?
+Al posto tuo non glielo direi. | Io al posto tuo non glielo direi. = If I were you, I wouldn't tell him.
+Senza di te non saprei che cosa fare. | Senza di te non saprei cosa fare. | Senza di te non saprei che fare. = Without you I wouldn't know what to do.
+
+## 24 | Mille camicie rosse | Disse che sarebbe partito
+img: portofino
+goal: Use the past conditional for regrets and for «the future seen from the past».
+breve: Regrets and lost chances: ***Avrei voluto** dirtelo. **Avresti dovuto** avvisarmi.*
+breve: Future seen from the past → **past** conditional, where English has «would»: *Ha detto che **sarebbe venuto***.
+breve: Never *ha detto che verrebbe* for a simple announcement.
+vedi: ref:r002, ref:r006, gym:g09
+parla: C'è qualcosa che avresti voluto fare a vent'anni e non hai fatto?
+
+### Storia
+Nella notte tra il 5 e il 6 maggio 1860, sugli *scogli* di Quarto, più di mille uomini aspettavano due navi che sarebbero dovute arrivare molto prima. = In the night between 5 and 6 May 1860, on the rocks at Quarto, more than a thousand men were waiting for two ships that should have arrived much earlier.
+Sono apparse solo verso l'alba. = They appeared only towards dawn.
+I volontari erano avvocati, medici, studenti, operai; il più giovane aveva undici anni, e la sola donna si chiamava Rosalia Montmasson, moglie di Francesco Crispi. = The volunteers were lawyers, doctors, students and workmen; the youngest was eleven years old, and the only woman was called Rosalia Montmasson, wife of Francesco Crispi.
+Il marito le aveva detto che non l'avrebbe portata; secondo la leggenda è salita *a bordo* *lo stesso*, vestita da uomo. = Her husband had told her that he wouldn't take her; according to legend she went aboard all the same, dressed as a man.
+
+Nella confusione le barche con la *polvere da sparo* si sono perse nel buio, e in mare aperto Garibaldi ha capito che avrebbe conquistato un regno senza munizioni. = In the confusion the boats with the gunpowder got lost in the dark, and out at sea Garibaldi realised that he would be conquering a kingdom without ammunition.
+Allora si è fermato in Toscana, ha indossato una vecchia divisa da generale piemontese e se n'è fatte dare un po' dall'esercito. = So he stopped in Tuscany, put on an old Piedmontese general's uniform and got the army to give him some.
+L'11 maggio i Mille sono *sbarcati* a Marsala. = On 11 May the Thousand landed at Marsala.
+Nessuno avrebbe *scommesso|scommettere* una lira su di loro; quattro mesi dopo erano a Napoli. = Nobody would have bet a lira on them; four months later they were in Naples.
+? Chi era Rosalia Montmasson? {L'unica donna della spedizione | La madre di Garibaldi | La proprietaria delle navi}
+? Che cosa mancava ai volontari? {La polvere da sparo | Le navi | Le camicie}
+? Come se l'è procurata Garibaldi? {Vestito da generale, in Toscana | Rubandola a Napoli | Comprandola a Genova}
+
+### Lingua
+#### Too late now
+*Avrei / sarei* + participle is English «would have», and with modals «should have» and «could have»:
+
+- *Con più tempo **avrei fatto** meglio.* — With more time I would have done better.
+- ***Avresti dovuto** dirmelo.* — You should have told me.
+- ***Avremmo potuto** perdere tutto.* — We could have lost everything.
+- ***Mi sarebbe piaciuto** conoscerlo.* — I would have liked to meet him.
+
+> Note where the past goes: English *should **have told***; Italian ***avresti dovuto** dire*. The modal goes into the past, the second verb stays in the infinitive.
+---
+#### The future in the past
+This is where even good learners slip. English: *He said he **would come***. Italian looks at it from today: it is over, so it takes the **past** conditional.
+
+| Direct | Reported in the past |
+|---|---|
+| *«Verrò.»* | *Ha detto che **sarebbe venuto**.* |
+| *«Ti scriverò.»* | *Mi ha promesso che mi **avrebbe scritto**.* |
+| *«Pioverà.»* | *Sapevo che **avrebbe piovuto**.* |
+
+It doesn't matter whether he came in the end or not.
+
+In conversation you'll often hear the imperfetto instead: *Ha detto che **veniva**.* It is natural and relaxed; in writing, prefer the conditional.
+
+### Parole
+lo scoglio = rock (in the sea), reef [m; plural gli scogli]
+a bordo = on board, aboard [espr]
+lo stesso = all the same, anyway [avv; ci vado lo stesso]
+la polvere da sparo = gunpowder [f; la polvere, dust]
+sbarcare = to land, to disembark [v]
+scommettere = to bet [v; past participle scommesso; la scommessa, a bet]
+
+### Esercizi
+? Mi avevi promesso che ___ in tempo! {saresti arrivato | arriveresti | arrivassi} = You had promised me you would arrive on time! // Future seen from the past → past conditional.
+? ___ dirmelo prima: adesso è tardi. {Avresti dovuto | Dovresti avere | Avessi dovuto} = You should have told me sooner: it's too late now.
+? Non avevo soldi, ma sono partito ___. {lo stesso | uguale a | stesso} = I had no money, but I went all the same.
+? Con un po' di fortuna ___ la scommessa. {avremmo vinto | vinceremmo stati | avessimo vinto} = With a bit of luck we would have won the bet.
+> Riferisci al passato: «Partirò domani.» Ha detto che ___ il giorno dopo. → sarebbe partito / sarebbe partita / partiva = He said he would leave the next day.
+> Riferisci al passato: «Ti aiuteremo.» Mi hanno detto che mi ___. → avrebbero aiutato / avrebbero aiutata / aiutavano = They told me they would help me.
+> Trasforma in un rimpianto: Vorrei studiare medicina. → Avrei voluto studiare medicina = I would have liked to study medicine.
+! Ero sicuro che verrebbe alla festa. → verrebbe > sarebbe venuto / sarebbe venuta = I was sure he would come to the party.
+~ Mi sarebbe piaciuto salire a bordo con loro. = I would have liked to go aboard with them.
+@ Avremmo potuto prendere il treno, ma abbiamo preso l'autobus. → Che mezzo hanno usato? {L'autobus | Il treno | Tutti e due} = We could have taken the train, but we took the bus.
+& scommettere = una cena | mantenere = una promessa | vincere = una gara | perdere = una coincidenza
+
+### Costruisci
+Mi ha promesso che mi avrebbe scritto, e non l'ha mai fatto. | Mi aveva promesso che mi avrebbe scritto, e non l'ha mai fatto. = He promised he would write to me, and he never did.
+Avresti dovuto vedere la sua faccia! = You should have seen his face!
+Sapevamo che non sarebbe stato facile. | Sapevamo che non sarebbe stata facile. = We knew it wouldn't be easy.
+Pioveva a dirotto, ma siamo usciti lo stesso. | Pioveva a dirotto, ma siamo uscite lo stesso. = It was pouring with rain, but we went out anyway.
+Avrei voluto dirtelo prima, ma non ho avuto il coraggio. | Te l'avrei voluto dire prima, ma non ho avuto il coraggio. = I would have liked to tell you before, but I didn't have the courage.
+Chi avrebbe scommesso su di noi? = Who would have bet on us?
+
+## 25 | Cinque paesi appesi agli scogli | Che, cui, il quale
+img: cinqueterre
+goal: Join sentences elegantly with che, a cui, in cui, su cui, and il quale when it matters.
+breve: **Che** = who, whom, which, that; never after a preposition, and never left out: *il vino **che** bevo*.
+breve: **Preposition + cui**: *la casa **in cui** vivo, l'amico **a cui** scrivo, il motivo **per cui** sono qui*.
+breve: **Il quale / la quale** agree and avoid doubts: *la figlia di Marco, **la quale** vive a Genova*.
+vedi: gym:g14, ref:r012, luogo:cinqueterre
+parla: Un luogo bellissimo può morire di troppi turisti? Che cosa si potrebbe fare?
+
+### Storia
+Mi chiamo Lina, ho ottantun anni e vivo a Manarola, un paese che sulle cartoline sembra finto. = My name is Lina, I'm eighty-one and I live in Manarola, a village that looks fake on postcards.
+Le case sono colorate, il mare è sotto la finestra e la collina è così *ripida* che le galline, diceva mio padre, dovevano portare le mutande per non perdere le uova. = The houses are colourful, the sea is beneath the window and the hillside is so steep that the hens, my father used to say, had to wear knickers so as not to lose their eggs.
+Quello che i turisti fotografano, però, non l'ha fatto la natura. = What the tourists photograph, however, wasn't made by nature.
+L'hanno fatto i nostri nonni, pietra su pietra, senza cemento: chilometri di *muretti a secco* che *reggono* le terrazze su cui cresce l'uva. = Our grandfathers made it, stone upon stone, with no cement: kilometres of dry-stone walls holding up the terraces on which the grapes grow.
+
+La *vendemmia*, qui, si faceva con le ceste sulla testa, e il vino migliore, lo sciacchetrà, lo bevevamo solo quando nasceva un bambino. = Here we used to do the grape harvest with baskets on our heads, and the best wine, sciacchetrà, we only drank when a baby was born.
+Poi i giovani, per i quali la vigna era solo fatica, sono scesi a lavorare in città. = Then the young people, for whom the vineyard was just hard labour, went down to work in the city.
+Un muretto che nessuno ripara cade, e dietro il muretto viene giù la *frana*. = A wall that nobody repairs falls down, and behind the wall comes the landslide.
+Nell'ottobre del 2011, in un pomeriggio, l'acqua e il fango hanno sepolto le strade di Vernazza, *a picco sul* mare, dove il giorno prima si prendeva il sole. = In October 2011, in a single afternoon, water and mud buried the streets of Vernazza, perched above the sea, where the day before people had been sunbathing.
+Oggi ci sono ragazzi che imparano di nuovo a costruire i muretti: sono loro la ragione per cui dormo tranquilla. = Today there are young people learning to build the walls again: they are the reason why I sleep soundly.
+? Chi ha creato il paesaggio delle Cinque Terre? {I contadini, con i muretti a secco | Soltanto la natura | Un architetto famoso}
+? Quando si beveva lo sciacchetrà? {Quando nasceva un bambino | Tutte le domeniche | Durante la vendemmia}
+? Che cosa succede se nessuno ripara i muretti? {La collina frana | Il vino diventa più buono | Arrivano più turisti}
+
+### Lingua
+#### Che: one word for who, whom, which, that
+- *il signore **che** abita qui* — subject
+- *il vino **che** bevo* — object
+
+English often drops it («the wine I drink»). **Italian never does**: *il vino bevo* is not a sentence.
+
+#### Cui: after a preposition
+English sends the preposition to the end of the sentence. In Italian it must stay **in front**:
+
+| English | Italian |
+|---|---|
+| the house I live **in** | *la casa **in cui** vivo* |
+| the friend I'm writing **to** | *l'amico **a cui** scrivo* |
+| the people I work **with** | *le persone **con cui** lavoro* |
+| the reason **why** | *il motivo **per cui*** |
+
+> For places and times, **dove** and **in cui** both work: *il paese **dove** sono nata*, *il giorno **in cui** ci siamo conosciuti* (not *il giorno quando*).
+---
+#### Il quale
+*Il quale, la quale, i quali, le quali* mean the same as *che* and *cui*, but they show gender and number. Use them:
+
+- **to avoid doubts**: *Ho parlato con la figlia di Marco, **la quale** ora vive a Genova.* (the daughter, not Marco)
+- **after long prepositions**: *il muro **dietro il quale** ci nascondevamo*
+- **in formal writing**: *i giovani **per i quali** la vigna era fatica*
+
+With a preposition the article combines: *al quale, della quale, nei quali, sulle quali*.
+
+### Parole
+ripido = steep [agg]
+il muretto a secco = dry-stone wall [m; a UNESCO heritage skill since 2018]
+reggere = to hold up, to support [v; past participle retto; non ti reggo!, I can't stand you!]
+la vendemmia = grape harvest [f]
+la frana = landslide; disaster (person) [f; in cucina sono una frana]
+a picco su = sheer above, perched over [espr; a picco sul mare]
+
+### Esercizi
+? È una persona ___ mi fido. {di cui | che | di chi} = She's a person I trust. // Fidarsi di → di cui.
+? Il film ___ abbiamo visto ieri era noioso. {che | cui | quale} = The film we saw yesterday was boring.
+? Ecco la ragione ___ me ne vado. {per cui | per che | che} = This is the reason I'm leaving.
+? Ho telefonato al fratello di Anna, ___ mi ha dato una bella notizia. {il quale | la quale | cui} = I phoned Anna's brother, who gave me some good news. // Il quale = il fratello, without any doubt.
+> Unisci le frasi: Questa è la casa. Sono nato in questa casa. → Questa è la casa in cui sono nato / Questa è la casa dove sono nato / Questa è la casa in cui sono nata / Questa è la casa dove sono nata / Questa è la casa nella quale sono nato = This is the house I was born in.
+> Unisci le frasi: Il ragazzo è simpatico. Esco con lui. → Il ragazzo con cui esco è simpatico / Il ragazzo con il quale esco è simpatico / Il ragazzo col quale esco è simpatico = The guy I'm going out with is nice.
+> La sedia ___ sei seduto è rotta. (preposizione + cui) → su cui = The chair you're sitting on is broken.
+! Ti ricordi il giorno quando ci siamo conosciuti? → quando > in cui / che = Do you remember the day we met? // After a noun of time → in cui (che in speech).
+~ La collina su cui cresce l'uva è ripidissima. = The hillside the grapes grow on is extremely steep.
+@ L'amica di cui ti parlavo arriva domani. → Chi arriva domani? {Un'amica di chi parla | Un'amica di chi ascolta | Nessuno} = The friend I was telling you about arrives tomorrow.
+& la frana = landslide | la vendemmia = grape harvest | il muretto = low wall | lo scoglio = rock in the sea
+
+### Costruisci
+Il paese in cui sono nata è a picco sul mare. | Il paese dove sono nata è a picco sul mare. | Il paese in cui sono nato è a picco sul mare. | Il paese dove sono nato è a picco sul mare. = The village I was born in is perched above the sea.
+Le persone con cui lavoro sono tutte più giovani di me. = The people I work with are all younger than me.
+Non è questo il motivo per cui ti ho chiamato. | Non è questo il motivo per cui ti ho chiamata. | Non è per questo che ti ho chiamato. = That's not the reason I called you.
+La scala era così ripida che ho dovuto fermarmi tre volte. | La scala era così ripida che mi sono dovuto fermare tre volte. | La scala era così ripida che mi sono dovuta fermare tre volte. = The staircase was so steep that I had to stop three times.
+In cucina sono una frana, ma so scegliere il vino. = I'm hopeless in the kitchen, but I know how to choose wine.
+Ti ricordi l'estate in cui abbiamo fatto la vendemmia? | Ti ricordi l'estate che abbiamo fatto la vendemmia? = Do you remember the summer we did the grape harvest?
+
+## 26 | Il pesto e la cucina dei marinai | Chi, ciò che, quello che, il cui
+img: pesto
+goal: Say «those who», «what», «whose» and «which (is why)» without translating word for word.
+breve: **Chi** = the person who, those who; always singular: ***Chi** dorme non piglia pesci.*
+breve: **Quello che / ciò che** = what: *Non capisco **quello che** dici. Tutto **quello che** vuoi.*
+breve: **Il cui, la cui, i cui, le cui** = whose, agreeing with the thing owned: *uno chef **la cui** cucina adoro*.
+vedi: gym:g14, ref:r012, luogo:pesto, luogo:farinata, luogo:focaccia
+parla: Che cosa ti manca della cucina di casa quando sei lontano?
+
+### Storia
+La cucina ligure è la cucina di chi torna. = Ligurian cooking is the cooking of those who come home.
+Per mesi i marinai mangiavano quello che si conservava a bordo: gallette dure come il legno, pesce secco, legumi. = For months sailors ate whatever would keep on board: biscuits as hard as wood, dried fish, pulses.
+Quando sbarcavano, trovavano in tavola ciò che gli era mancato di più, cioè tutto quello che è verde. = When they came ashore, they found on the table what they had missed most, that is, everything green.
+Il pesto, il cui nome viene da «*pestare*», è nato così: basilico, aglio, pinoli, formaggio, sale e olio, schiacciati in un *mortaio* di marmo. = Pesto, whose name comes from "pestare", to pound, came about this way: basil, garlic, pine nuts, cheese, salt and oil, crushed in a marble mortar.
+Chi lo fa sul serio ci mette venti minuti; chi ha fretta usa il *frullatore*, e di solito non lo confessa. = Those who make it properly take twenty minutes; those in a hurry use a blender, and usually don't own up to it.
+
+Della farinata, invece, si racconta una leggenda. = As for farinata, there is a legend.
+Nel 1284, dopo la vittoria su Pisa, una *tempesta* sorprese le navi genovesi: i sacchi di farina di ceci e i barili d'olio si rovesciarono nell'acqua salata. = In 1284, after the victory over Pisa, a storm caught the Genoese ships: the sacks of chickpea flour and the barrels of oil spilled into the salt water.
+Chi aveva fame mangiò quella *poltiglia*; chi la lasciò al sole, il giorno dopo trovò una sfoglia dorata e *croccante*. = Those who were hungry ate that mush; those who left it in the sun found, the next day, a golden, crispy sheet.
+La chiamarono «l'oro di Pisa», per prendere in giro gli sconfitti. = They called it "Pisa's gold", to make fun of the losers.
+Un'ultima cosa: la mattina vedrai genovesi che *inzuppano* la focaccia nel cappuccino. = One last thing: in the morning you'll see Genoese people dunking focaccia in their cappuccino.
+Non giudicare ciò che non hai ancora provato. = Don't judge what you haven't tried yet.
+? Che cosa mancava di più ai marinai? {Il verde, cioè le verdure e le erbe | Il pesce | I legumi}
+? Come sarebbe nata la farinata? {Per caso, dopo una tempesta | In un ristorante di Pisa | Per una scommessa}
+? Che cosa fanno alcuni genovesi a colazione? {Bagnano la focaccia nel cappuccino | Mangiano il pesto con il pane | Bevono olio}
+
+### Lingua
+#### Chi: the people who
+**Chi** needs no noun before it and is always **singular**, even when English says «those who»:
+
+- ***Chi** arriva tardi **resta** in piedi.* — Those who arrive late have to stand.
+- *Non mi fido di **chi** non mangia.* — I don't trust people who don't eat.
+- *C'è **chi** dice di sì e **chi** dice di no.* — Some say yes and some say no.
+
+It is the favourite word of proverbs: ***Chi** va piano va sano e va lontano.*
+---
+#### Quello che, ciò che, il che
+When «what» means «the thing that», don't use *che cosa*: use **quello che** (everyday) or **ciò che** (a bit more formal).
+
+- *Fa' **quello che** vuoi.* · *Non è **ciò che** pensi.*
+- With *tutto*: ***tutto quello che** so* — everything I know. Never *tutto che*.
+- To comment on a whole sentence: *Non ha risposto, **il che** è strano.* — …which is strange.
+
+> *Dimmi **che cosa** vuoi* or *dimmi **quello che** vuoi*: both work, because there is a hidden question in it.
+---
+#### Whose: il cui
+**Cui** goes between the article and the noun, and the article agrees with the **thing owned**, not with the owner:
+
+- *un uomo **la cui figlia** vive a Genova* — a man whose daughter…
+- *una donna **i cui figli** vivono a Genova* — a woman whose children…
+
+It sounds elegant. In conversation people turn it round: *un uomo che ha la figlia a Genova*. To ask «whose is it?» use ***Di chi** è?*
+
+### Parole
+pestare = to pound, to crush; to tread on [v; mi hai pestato un piede!]
+il mortaio = mortar [m]
+il frullatore = blender [m]
+la tempesta = storm [f; una tempesta in un bicchier d'acqua, a storm in a teacup]
+la poltiglia = mush, sludge [f]
+croccante = crispy, crunchy [agg]
+inzuppare = to dunk, to soak [v]
+
+### Esercizi
+? ___ trova un amico trova un tesoro. {Chi | Quello | Che} = Whoever finds a friend finds a treasure. (proverb)
+? Non ho capito ___ hai detto. {quello che | che | il che} = I didn't understand what you said.
+? È uno scrittore ___ libri sono tradotti in tutto il mondo. {i cui | il cui | cui i} = He's a writer whose books are translated all over the world. // The article agrees with «libri».
+? È arrivato puntuale, ___ non succede mai. {il che | che | quale} = He arrived on time, which never happens. // It comments on the whole sentence → il che.
+> Ho perso tutto ___ avevo. (due parole) → quello che = I lost everything I had.
+> Di' la stessa cosa con «chi»: Le persone che cercano trovano. → Chi cerca trova = Those who seek find.
+> Una ragazza ___ madre è genovese. (articolo + cui) → la cui = a girl whose mother is Genoese
+! Chi vanno al mare devono portare l'acqua. → vanno al mare devono > va al mare deve = Those who go to the seaside must bring water. // Chi is always singular.
+~ C'è chi inzuppa la focaccia nel cappuccino. = Some people dunk focaccia in their cappuccino.
+@ Non fidarti di chi ti promette tutto subito. → Di chi non bisogna fidarsi? {Di chi promette troppo | Di chi parla poco | Di chi arriva tardi} = Don't trust those who promise you everything at once.
+& chi va piano = va sano e va lontano | chi dorme = non piglia pesci | chi fa da sé = fa per tre | chi tardi arriva = male alloggia
+
+### Costruisci
+Chi non ha mai assaggiato il pesto fresco non sa che cosa si perde. | Chi non ha mai assaggiato il pesto fresco non sa cosa si perde. = Those who have never tasted fresh pesto don't know what they're missing.
+Non è quello che volevo dire. | Non è ciò che volevo dire. = That's not what I meant.
+Prendi tutto quello che ti serve. | Prendi tutto ciò che ti serve. = Take everything you need.
+Ho conosciuto una signora il cui padre costruiva navi. = I met a lady whose father built ships.
+Piove da tre giorni, il che è normale a novembre. = It's been raining for three days, which is normal in November.
+È stata una tempesta in un bicchier d'acqua. | È stata una tempesta in un bicchiere d'acqua. = It was a storm in a teacup.
+
+## 27 | De André e i vicoli | Qualche, alcuni, ognuno, chiunque
+img: lanterna
+goal: Handle «some, any, every, each, anyone, no» without mixing singular and plural.
+breve: *Qualche* and *ogni* always take the **singular**: *qualche giorno, ogni volta*. *Alcuni, tutti* take the plural.
+breve: **-uno** words stand alone: *qualcuno, ognuno, nessuno, chiunque*. The others need a noun: *qualche, ogni, qualunque*.
+breve: **Nessuno/niente** after the verb wants *non*; before the verb it doesn't: *Non è venuto nessuno. Nessuno è venuto.*
+vedi: ref:r012
+parla: C'è una canzone che racconta bene il posto da cui vieni? Di che cosa parla?
+
+### Storia
+Fabrizio De André era nato in una famiglia ricca, ma nei *salotti* si annoiava. = Fabrizio De André was born into a wealthy family, but he got bored in drawing rooms.
+Preferiva i vicoli del porto, dove ognuno aveva una storia e nessuno faceva domande. = He preferred the alleys of the port, where everyone had a story and nobody asked questions.
+Le sue canzoni sono piene di *ultimi*: prostitute, ladri, soldati, impiccati. = His songs are full of outcasts: prostitutes, thieves, soldiers, hanged men.
+Alcuni benpensanti si *scandalizzavano*; lui rispondeva che dai diamanti non nasce niente, dal letame nascono i fiori. = Some respectable people were scandalised; he would reply that nothing grows from diamonds, while flowers grow from manure.
+
+Nell'agosto del 1979, in Sardegna, qualcuno l'ha *rapito* insieme alla compagna, Dori Ghezzi: sono rimasti quattro mesi incatenati nel bosco. = In August 1979, in Sardinia, someone kidnapped him together with his partner, Dori Ghezzi: they spent four months in chains in the woods.
+Al processo ha perdonato i *carcerieri*, povera gente senza alcuna istruzione, ma non i mandanti, che erano ricchi. = At the trial he forgave their jailers, poor people with no education at all, but not those behind the kidnapping, who were rich.
+Cinque anni dopo ha fatto un disco che qualunque *casa discografica* avrebbe sconsigliato: tutto in genovese, una lingua che quasi nessuno capiva. = Five years later he made a record that any label would have advised against: entirely in Genoese, a language hardly anyone understood.
+Oggi «Crêuza de mä» è considerato uno dei dischi più belli mai usciti in Italia. = Today "Crêuza de mä" is considered one of the finest records ever released in Italy.
+Per il suo funerale, nel gennaio del 1999, sono scese in strada più di diecimila persone, e a Genova chiunque, anche adesso, sa *canticchiare* qualche sua canzone. = For his funeral, in January 1999, more than ten thousand people took to the streets, and in Genoa anyone, even now, can hum a song or two of his.
+? Di chi parlano le canzoni di De André? {Di chi vive ai margini | Dei ricchi genovesi | Di sua madre}
+? Chi ha perdonato al processo? {Chi lo teneva prigioniero | I mandanti del rapimento | Nessuno}
+? Che cosa aveva di strano il disco del 1984? {Era tutto in genovese | Era solo strumentale | Era in sardo}
+
+### Lingua
+#### Some
+| Word | Goes with | Example |
+|---|---|---|
+| **qualche** | singular noun | *qualche **amico*** — a few friends |
+| **alcuni / alcune** | plural noun | *alcuni **amici*** |
+| **dei, delle, degli** | plural noun | *degli **amici*** |
+| **un po' di** | uncountable | *un po' di **tempo*** |
+
+*Qualche* is always singular, even though it means more than one: *qualche **giorno** fa*, a few days ago.
+
+#### Every, each
+- ***Ogni*** + singular: *ogni **mattina**, ogni **due giorni*** (every other day)
+- ***Tutti i*** + plural: *tutte **le mattine***
+- ***Ognuno, ciascuno*** stand alone: ***Ognuno** ha i suoi difetti.*
+---
+#### Anyone, any
+English «any» splits in two:
+
+- **No matter which → qualunque, qualsiasi; chiunque** (people): ***Chiunque** può farlo. Chiamami a **qualunque** ora.*
+- **In questions and negatives → qualcuno, nessuno, niente**: *C'è **qualcuno**? Non c'è **nessuno**. Hai bisogno di **qualcosa**?*
+
+> **Chiunque** is only for people and always singular. With another verb it takes the subjunctive: *chiunque **sia***, whoever it is.
+
+#### No
+**Nessuno** behaves like *un*: *nessun dubbio, nessuno sbaglio, nessun'idea, nessuna fretta*. It has no plural: *Non ho **nessun amico** qui* — I have no friends here. More elegant, after the noun or *senza*: *senza **alcun** dubbio*.
+
+### Parole
+il salotto = living room, drawing room [m]
+gli ultimi = the least, the outcasts [mp; literally, the last]
+scandalizzarsi = to be shocked, scandalised [v]
+rapire = to kidnap, to abduct [v; -isc-: rapisco; il rapimento]
+il carceriere = jailer [m; il carcere, prison]
+la casa discografica = record label [f; la casa editrice, publisher]
+canticchiare = to hum, to sing to oneself [v]
+
+### Esercizi
+? Ci siamo visti ___ fa. {qualche giorno | qualche giorni | alcuni giorno} = We saw each other a few days ago. // Qualche + singular.
+? Prendo quella medicina ___ sei ore. {ogni | ognuna | tutte} = I take that medicine every six hours.
+? È facile: ___ può impararlo. {chiunque | qualunque | qualcuno} = It's easy: anyone can learn it.
+? Non ho ___ intenzione di scusarmi. {nessuna | qualche | niente} = I have no intention of apologising.
+> Cambia «alcuni» con «qualche»: Ho comprato alcuni libri. → Ho comprato qualche libro = I bought a few books.
+> Cambia «ogni» con «tutti»: ogni sera → tutte le sere = every evening
+> Il contrario: C'è qualcuno. → Non c'è nessuno = There is nobody.
+! Tutti hanno i suoi problemi. → suoi > loro = Everyone has their own problems. // Tutti → loro; ognuno → i suoi.
+~ Ognuno canticchiava la sua canzone preferita. = Everyone was humming their favourite song.
+@ Puoi chiamarmi a qualsiasi ora. → Quando può chiamare? {Quando vuole | Solo di mattina | Mai} = You can call me at any time.
+& chiunque = anyone at all | qualcuno = someone | ognuno = each one | nessuno = no one
+
+### Costruisci
+Ognuno è libero di pensare quello che vuole. | Ognuno è libero di pensare ciò che vuole. = Everyone is free to think what they want.
+Chiunque al posto mio avrebbe fatto lo stesso. | Chiunque, al posto mio, avrebbe fatto lo stesso. = Anyone in my place would have done the same.
+Ho ancora qualche dubbio. | Ho ancora alcuni dubbi. = I still have a few doubts.
+Non conosco nessuno che la sappia cantare. | Non conosco nessuno che sappia cantarla. = I don't know anyone who can sing it.
+Ogni volta che la sento, mi viene da piangere. | Ogni volta che la sento mi viene da piangere. = Every time I hear it, I feel like crying.
+Non si scandalizza più nessuno. | Nessuno si scandalizza più. = Nobody is shocked any more.
+
+## 28 | Ripasso della settimana 4
+img: lanterna
+
+### Romanzo | 4 | Il porto prima dell'alba | Genova
+«Ascolta il porto prima dell'alba: è un'orchestra che si accorda.» = "Listen to the port before dawn: it's an orchestra tuning up."
+Sulla terza cartolina c'era la Lanterna, e io, alla fine della mia prima settimana di ferie, ero in un bar del porto a fare a tutti la stessa domanda. = On the third postcard there was the Lanterna lighthouse, and at the end of my first week's holiday I was in a bar at the port asking everyone the same question.
+«Un uomo con un registratore? Nel sessantuno?» ha detto il barista. «Quello di cui parla sarà passato da Baciccia. Qualunque cosa cerchi, chieda a Baciccia.» = "A man with a tape recorder? In sixty-one?" said the barman. "The man you're talking about must have gone to see Baciccia. Whatever you're looking for, ask Baciccia."
+
+Baciccia aveva novant'anni e due mani grandi come badili: per quarant'anni aveva fatto il camallo, cioè lo scaricatore di porto. = Baciccia was ninety and had two hands as big as shovels: for forty years he had been a "camallo", that is, a docker.
+«La bobina ce l'ho» ha ammesso subito. «Ma il tuo Tommaso mi ha fatto promettere una cosa: non l'avrei data a chi non aveva mai sentito il porto svegliarsi. Vieni domani, alle quattro.» = "I've got the reel," he admitted at once. "But your Tommaso made me promise one thing: I wouldn't give it to anyone who had never heard the port wake up. Come tomorrow, at four."
+«Di pomeriggio?» = "In the afternoon?"
+Mi ha guardata come si guarda chi non ha capito niente. = He looked at me the way you look at someone who hasn't understood a thing.
+
+Alle quattro di mattina faceva un freddo che tagliava la faccia. = At four in the morning it was so cold it cut your face.
+Prima ho sentito una catena, poi un motore, poi una nave che chiamava e un'altra che rispondeva, più bassa. = First I heard a chain, then an engine, then a ship calling and another one answering, deeper.
+I gabbiani, un fischio, una gru. = Seagulls, a whistle, a crane.
+Ognuno provava la sua nota, ognuno per conto suo, e a un certo punto, non saprei dire come, tutto è andato a tempo. = Each was trying out its own note, each on its own, and at a certain point, I couldn't say how, everything fell into time.
+«Eccola» ha detto Baciccia. «L'orchestra.» = "There it is," said Baciccia. "The orchestra."
+Senza accorgermene, avevo tirato fuori il mio registratore. = Without noticing, I had taken out my own recorder.
+
+Lunedì avrei dovuto essere a Bristol. = On Monday I should have been in Bristol.
+Invece ho scritto a Fiona, la mia capa: «Ho una storia che nessuno ha mai raccontato. Vorrei farne un podcast. Mi daresti un mese?» = Instead I wrote to Fiona, my boss: "I have a story nobody has ever told. I'd like to make a podcast out of it. Would you give me a month?"
+Ha risposto dopo dieci minuti: «Te ne do due. Ma chi è questo T.?» = She replied ten minutes later: "I'll give you two. But who is this T.?"
+Era esattamente quello che volevo sapere anch'io. = That was exactly what I wanted to know too.
+? Che cosa faceva Baciccia prima della pensione? {Lo scaricatore di porto | Il pescatore | Il musicista}
+? Perché non dà subito la bobina a Emma? {Prima lei deve ascoltare il porto che si sveglia | Vuole essere pagato | Non la trova più}
+? Che cosa decide di fare Emma? {Restare in Italia e fare un podcast | Tornare a Bristol lunedì | Comprare una casa a Genova}
+? Come risponde la sua capa? {Le dà più tempo di quello che ha chiesto | La licenzia | Le dice di tornare subito}
+
+### Costruisci
+Avrei dovuto essere al lavoro, invece ero al porto alle quattro di mattina. | Sarei dovuta essere al lavoro, invece ero al porto alle quattro di mattina. = I should have been at work; instead I was at the port at four in the morning.
+Il motivo per cui sono rimasta è difficile da spiegare. | Il motivo per cui sono rimasto è difficile da spiegare. = The reason I stayed is hard to explain.
+Mi aveva promesso che mi avrebbe dato la bobina. = He had promised me that he would give me the reel.
+Avrà novant'anni, ma cammina più veloce di me. = He must be ninety, but he walks faster than me.
+Chi non ha mai sentito il porto di notte non può capire. = Anyone who has never heard the port at night cannot understand.
+Quello che cercavo non era in nessun archivio. | Ciò che cercavo non era in nessun archivio. = What I was looking for wasn't in any archive.
+
+### Tocca a te | Un anno in Italia: che cosa faresti?
+it: Hai vinto un premio strano: un anno in Italia, casa e viaggi pagati, a una condizione: non puoi restare più di un mese nella stessa regione. Che cosa faresti? Dove cominceresti e perché?
+en: You have won a strange prize: a year in Italy, housing and travel paid, on one condition: you can't stay more than a month in the same region. What would you do? Where would you start and why?
+- At least six verbs in the conditional (vorrei, partirei, mi piacerebbe, potrei…)
+- One regret in the past conditional (avrei dovuto…)
+- Two relative clauses with cui, quello che or chi
+- One guess with the future (sarà, avrà…)
+modello: Comincerei dalla Liguria, perché è la regione di cui mi parlava sempre mio nonno. A gennaio non ci sarà nessuno, e potrei camminare per i vicoli di Genova senza fretta. Poi scenderei piano piano verso sud, con la primavera. Non vorrei vedere tutto: mi piacerebbe piuttosto conoscere qualcuno in ogni posto, un panettiere, una maestra, chiunque avesse voglia di parlare con me. Terrei un diario, in cui scriverei solo quello che ho sentito, non quello che ho visto. L'ultimo mese lo passerei in Sicilia, dove sarei dovuto andare con mia sorella dieci anni fa. E alla fine, probabilmente, dovrei ammettere che un anno non basta.

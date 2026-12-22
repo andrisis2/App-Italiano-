@@ -19,12 +19,19 @@ illustrazioni **realistiche ad acquarello leggero** di monumenti, paesaggi e pia
 «Immagini»). L'utente **non** vuole né la striscia tricolore né l'orlo ad archi («grechina»)
 sotto la testata o sulla scheda del ripasso: non rimetterli.
 
+Dal 22/12/2026 il percorso principale dell'app è **«Un anno in Italia», il corso in 365 giorni**
+(sorgenti in `corso/`, vedi sotto): i contenuti nuovi vanno lì. A che punto è la scrittura delle
+settimane: **`corso/STATO.md`**.
+
 ## File
 
 | File | Ruolo |
 |------|-------|
-| `index.html` | **L'intera app**: CSS, sprite SVG (icone + illustrazioni) e tutto il JS. Carica i dati da `knowledge.json`. |
-| `knowledge.json` | Unica sorgente dei contenuti (vedi sotto). |
+| `index.html` | **L'intera app**: CSS, sprite SVG (icone + illustrazioni) e tutto il JS. Carica i dati da `knowledge.json` e `corso.json`. |
+| `knowledge.json` | Contenuti di riferimento: dizionario, verbi, grammatica, palestra, atlante, letture, dialoghi (vedi sotto). |
+| `corso/` | **I sorgenti del corso in 365 giorni**: `PROGRAMMA.md` (piano dei giorni e del romanzo), `FORMATO.md` (come si scrive un giorno), `STATO.md`, `moduli.txt`, `s01.txt` … `s52.txt` (una settimana per file), `regioni.txt`, `parole_ok.txt`. |
+| `corso.json` | **Generato** da `tools/build_corso.py`: non modificarlo a mano. |
+| `tools/build_corso.py` | Costruisce `corso.json` dai sorgenti e controlla tutto (vedi «Il corso»). |
 | `sw.js` | Service Worker **network-first**. Se cambia l'elenco `ASSETS`, incrementare `CACHE` (`italiano-b2-vN`). |
 | `manifest.json` | Manifest PWA (tema crema `#f6f2ec`). |
 | `icon.png` / `apple-touch-icon.png` / `icon.svg` | Icona: lo stivale color crema su fondo terracotta. |
@@ -50,19 +57,44 @@ Il JS è diviso in sezioni, nell'ordine in cui compaiono nel file:
 | atlante | `runAtlante(cat)` (monumenti, paesaggi, cibo, con ricerca per nome/città/regione), `runLuogo`, `runAtlasQuiz` |
 | palestra | `runPalestra`, `runGymTopic`, `runGymQuiz`, `runArticoli`, giochi (`runGiochi`, memory, `runLampo`) |
 | percorso | «Grand Tour d'Italia»: 12 tappe da Torino a Palermo (`runPercorso`, `runTappa`, `avviaPasso`, `passoCompletato`) |
+| corso | «Un anno in Italia»: stato e scelta degli esercizi, attività, sessioni, pagina del giorno (`runGiorno`), panoramica (`runCorso`), passi (`runStoria`, `runLezioneCorso`, `runParoleNuove`, `runEserciziCorso`, `runCostruisciGiorno`, `runRipassoCorso`, `runParlane`, `runRiepilogo`, `runTestCorso`, `runToccaATe`), `runCostruisci` (frasi da costruire, anche fuori dal giorno), `runRomanzo`, `runRegioni`/`runRegione` (mappa e passaporto), `runScritti` |
 | progressi | `runProgressi` (statistiche, traguardi), `runImpostazioni` (tema, voce, backup, aggiornamento), `runCrediti` (crediti delle immagini) |
 | andrea | tutor AI «Andrea» (Gemini, chiave in `sofia_gemini_key`): `runAndrea`, `AndreaSession` |
 | boot | carica `knowledge.json`, `montaVoci`, registra il SW |
 
 Modalità di `start(mode)`: `daily, esercizi, flash, write, conj, frasi, palestra, ascolto, giochi,
 stats, andrea, vocab, verbi, dialoghi, frasario, cultura, atlante, ref, idiomi, pop, anatomia,
-percorso, settings, proverbi, memory, lampo, articoli, phrase, compose, letture`.
+percorso, settings, proverbi, memory, lampo, articoli, phrase, compose, letture`, e quelle del corso:
+`corso, traduci, romanzo, regioni, scritti`.
 
 ### Chiavi localStorage (da non rinominare: contengono i progressi dell'utente)
 `italiano_srs_v1`, `italiano_user_items`, `italiano_esercizi_v1`, `italiano_settings_v1`,
 `italiano_extra_v1`, `italiano_activity_v1`, `italiano_errori_v1`, `italiano_memory_best_v1`, `italiano_install_nascosto` (scheda «Install» chiusa: torna dopo 30 giorni),
+`italiano_corso_v1` (giorno corrente, passi fatti, risultati dei test), `italiano_corso_sess_v1` (sessioni lasciate a metà), `italiano_scritti_v1` (i testi di «Tocca a te»), `italiano_traduci_v1` (impostazioni di Costruisci),
 `sofia_*` (tutor: il nome storico è rimasto), `flashDir`, `scritturaModo`. Il backup
 esporta tutto ciò che inizia con `italiano_` / `sofia_` tranne la chiave API.
+
+## Il corso: «Un anno in Italia», 365 giorni
+
+Per chi ha **già un B2** e vuole arrivare al C1 e oltre: un viaggio da Torino a Torino attraverso le
+venti regioni, 13 moduli × 4 settimane. Sei giorni di lezione (storia vera → lingua → parole →
+esercizi → **Costruisci**, frasi dall'inglese all'italiano → ripasso → Parlane) e il settimo di
+ripasso (un episodio del romanzo «Diciannove cartoline», riepilogo, quiz, «Tocca a te»); ogni 28
+giorni il test del modulo, il giorno 365 l'esame e il diploma. Nessun giorno è bloccato.
+
+**Come si modifica**
+1. Si cambia il sorgente della settimana (`corso/sNN.txt`) seguendo `corso/FORMATO.md`.
+2. `python3 tools/build_corso.py --solo NN` (controlli: sezioni mancanti, parole introdotte due
+   volte, parole del giorno assenti dalla storia, opzioni ripetute, rimandi e immagini inesistenti,
+   accenti, ortografia con hunspell: `apt install hunspell hunspell-it hunspell-en-gb`).
+3. Zero avvisi, poi commit **sia** dei sorgenti **sia** di `corso.json`.
+
+- Una parola si introduce **una sola volta** in tutto l'anno; gli id degli esercizi nascono dal testo
+  italiano (cambiare una frase ne azzera il ripasso).
+- **I fatti devono essere veri**: date, nomi e numeri si controllano; le leggende si dicono leggende.
+- Le spiegazioni sono in inglese fino alla settimana 24, in italiano dalla 25.
+- Un giorno che manca non rompe niente: l'app dice che è ancora da scrivere.
+- `integraCorso()` unisce le parole del corso a `DB.voci` e calcola indici e regioni.
 
 ## Struttura di `knowledge.json`
 

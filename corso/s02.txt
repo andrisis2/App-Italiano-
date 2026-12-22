@@ -1,0 +1,529 @@
+# Settimana 2 | Piemonte: fabbriche e colline | Pronouns at full speed | Piemonte
+
+## 8 | La Fiat e la città operaia | Lo o gli?
+img: mole
+goal: Know which verbs take «lo» and which take «gli», especially when English does the opposite.
+breve: No preposition in Italian: *ascoltare, aspettare, cercare, guardare, pagare* → **lo, la, li, le**.
+breve: With **a** in Italian: *telefonare, chiedere, rispondere, somigliare, volere bene* → **gli, le**.
+breve: *Aiutare, ringraziare, seguire* take a direct object: *l'ho aiutata*, *li ringrazio*.
+vedi: gym:g04, ref:r003, luogo:mole, cultura:c18
+parla: Ti sei mai trasferito in un'altra città per lavoro? Che cosa ti è mancato di più?
+
+### Storia
+L'11 luglio 1899 un gruppo di signori torinesi ha fondato una fabbrica di automobili: un *capriccio* da ricchi, secondo molti. = On 11 July 1899 a group of gentlemen from Turin founded a car factory: a rich man's whim, according to many.
+Fra loro c'era un ex ufficiale di cavalleria, Giovanni Agnelli, che qualche anno dopo è andato in America, ha visitato gli *stabilimenti* Ford e li ha studiati con attenzione. = Among them was a former cavalry officer, Giovanni Agnelli, who a few years later went to America, visited the Ford plants and studied them carefully.
+Nel 1923 ha aperto il Lingotto, lungo mezzo chilometro: le automobili salivano di piano in piano e, una volta finite, le provavano su una pista costruita sul tetto. = In 1923 the Lingotto opened, half a kilometre long: the cars went up from floor to floor and, once finished, they were tested on a track built on the roof.
+
+Dopo la guerra la Fiat ha messo gli italiani *al volante*, e Torino è diventata una *calamita*: in vent'anni sono arrivate centinaia di migliaia di persone, quasi tutte dal Sud. = After the war Fiat put the Italians behind the wheel, and Turin became a magnet: in twenty years hundreds of thousands of people arrived, almost all from the South.
+Cercavano casa, e su qualche portone li aspettava un *cartello*: «Non si affitta ai meridionali». = They were looking for somewhere to live, and on some front doors a sign was waiting for them: "No renting to southerners".
+Alla *catena di montaggio* hanno imparato a *stringere i denti*. = On the assembly line they learned to grit their teeth.
+La domenica telefonavano alla mamma e non le dicevano la verità: le raccontavano che andava tutto bene. = On Sundays they phoned their mothers and didn't tell them the truth: they said that everything was fine.
+Oggi Mirafiori è quasi vuota, ma se chiedi a un torinese da dove viene la sua famiglia, spesso ti risponde, con un sorriso: «Da giù». = Today Mirafiori is almost empty, but if you ask someone from Turin where their family comes from, they often answer, with a smile: "From down there".
+? Che cosa c'era di strano nel Lingotto? {La pista di prova sul tetto | Le automobili di legno | Gli operai tutti americani}
+? Che cosa trovavano su certi portoni i nuovi arrivati? {Cartelli che li rifiutavano | Offerte di lavoro | I nomi dei parenti}
+? Che cosa raccontavano alla mamma, la domenica? {Che andava tutto bene | Che volevano tornare | Che avevano comprato una 500}
+
+### Lingua
+#### When English says «to» and Italian doesn't
+Choosing between **lo** and **gli** is easy: *lo* answers «whom? what?», *gli* answers «to whom?». The trouble is that the two languages don't agree on the verb.
+
+| English: with a preposition | Italian: direct object |
+|---|---|
+| to listen **to** someone | ascoltare qualcuno → ***lo** ascolto* |
+| to wait **for** someone | aspettare qualcuno → ***la** aspetto* |
+| to look **for** / look **at** | cercare / guardare → ***li** cerco* |
+| to pay **for** something | pagare qualcosa → ***l'**ho pagato io* |
+| to ask **for** something | chiedere qualcosa → ***l'**ho chiesto* |
+
+> *Aspetto per te* and *ascolto a te* are the two mistakes that stay longest with English speakers. Say *ti aspetto*, *ti ascolto*.
+---
+#### When Italian says «a» and English doesn't
+These verbs take a **person with a**, so the pronoun is **gli** (to him, to them) or **le** (to her):
+
+- *telefonare, rispondere, chiedere, dire a* — ***Le** ho telefonato, ma non **mi** ha risposto.*
+- *insegnare, permettere, consigliare a* — ***Gli** ho insegnato a guidare.*
+- *somigliare a* — *Tua figlia **ti** somiglia.*
+- *volere bene, fare male, credere a* — ***Le** voglio bene, ma non **le** credo.*
+
+With **ringraziare, aiutare, seguire, incontrare** there is no *a*: ***la** ringrazio, **l'**ho aiutato*.
+
+#### And «to them»?
+*Ho detto **loro**…* is formal and written. In speech everybody uses **gli** for the plural too: *I ragazzi? **Gli** ho detto di aspettare.*
+
+### Parole
+il capriccio = whim; tantrum [m; fare i capricci, to throw a tantrum]
+lo stabilimento = plant, factory [m; lo stabilimento balneare is a beach club]
+il volante = steering wheel [m; al volante, behind the wheel]
+la calamita = magnet [f; not la calamità, calamity]
+il cartello = sign, notice [m]
+la catena di montaggio = assembly line [f]
+stringere i denti = to grit one's teeth [espr]
+
+### Esercizi
+? Marta non risponde: ___ ho telefonato tre volte. {le | la | l'} = Marta isn't answering: I've phoned her three times. // Telefonare a qualcuno → le.
+? Scusa il ritardo! Mi ___ da molto? {aspetti | aspetti per | aspetti a} = Sorry I'm late! Have you been waiting for me long? // Aspettare qualcuno: no preposition.
+? I miei nonni? Non ___ ho mai conosciuti. {li | gli | loro} = My grandparents? I never met them.
+? Hai fatto un favore a Luca, e lui non ___ ha nemmeno ringraziato. {ti | gli | a te} = You did Luca a favour, and he didn't even thank you. // Ringraziare qualcuno → direct object.
+> A mia sorella ho dato dei buoni consigli. Usa un pronome: ___ ho dato dei buoni consigli. → Le = I gave her some good advice. // Dare qualcosa a qualcuno → le.
+> Paolo cercava le chiavi. Usa un pronome: Paolo ___ cercava. → le = Paolo was looking for them. // Cercare qualcosa → direct: le chiavi → le.
+> Rispondi con un pronome: Hai chiesto a Franco di venire? → Sì, gli ho chiesto di venire / Gli ho chiesto di venire / Sì, gliel'ho chiesto / Gliel'ho chiesto = Have you asked Franco to come? Yes, I've asked him.
+! Ho incontrato Lucia e gli ho dato il tuo regalo. → gli > le = I met Lucia and gave her your present. // To her → le. You will hear «gli» in casual speech, but don't write it.
+~ Suo figlio gli somiglia come una goccia d'acqua. = His son is the spitting image of him.
+@ Quando la chiamo non mi ascolta mai. → Che cosa non fa lei? {Non lo ascolta | Non lo chiama | Non lo aspetta} = When I call her she never listens to me.
+& ascoltare = to listen to | aspettare = to wait for | cercare = to look for | somigliare a = to look like
+
+### Costruisci
+Ti ho aspettato per un'ora, poi me ne sono andato. | Ti ho aspettata per un'ora, poi me ne sono andata. | Ti ho aspettato un'ora, poi me ne sono andato. = I waited for you for an hour, then I left.
+Le ho telefonato ieri, ma non mi ha risposto. | Ieri le ho telefonato, ma non mi ha risposto. = I phoned her yesterday, but she didn't answer me.
+Se hai bisogno di aiuto, chiedi a mio fratello: gli piace aiutare la gente. = If you need help, ask my brother: he likes helping people.
+Il pranzo l'ha pagato lei. | Il pranzo lo ha pagato lei. = She paid for lunch. // The object first, then «lo»: this stresses who paid.
+Abbiamo stretto i denti e siamo arrivati alla fine. | Abbiamo stretto i denti e siamo arrivati fino in fondo. = We gritted our teeth and made it to the end.
+Chi c'era al volante? Non l'ho visto bene. | Chi era al volante? Non l'ho visto bene. = Who was behind the wheel? I didn't see him clearly.
+
+## 9 | Olivetti, la fabbrica dal volto umano | Me lo, te la, glielo
+img: piazza
+goal: Fire off double pronouns without stopping to think: me l'ha detto, gliel'ho data, te ne parlo.
+breve: The person comes first and **mi, ti, ci, vi** become **me, te, ce, ve**: *me lo dai? ve ne parlo dopo*.
+breve: To him, to her, to them + lo/la/li/le/ne → one word: **glielo, gliela, glieli, gliele, gliene**.
+breve: The participle still agrees: *La lettera? Gliel'ho spedit**a** ieri.*
+vedi: gym:g04, ref:r003
+parla: Che cosa deve dare un'azienda ai suoi dipendenti, oltre allo stipendio?
+
+### Storia
+Negli anni Cinquanta, a Ivrea, gli operai dell'Olivetti avevano una biblioteca in fabbrica: i libri glieli prestava l'azienda, e durante la *pausa pranzo* potevano ascoltare un concerto o discutere con uno scrittore. = In the 1950s, in Ivrea, the workers at Olivetti had a library in the factory: the company lent them the books, and during the lunch break they could listen to a concert or have a discussion with a writer.
+Quella fabbrica di macchine da scrivere Adriano Olivetti l'aveva *ereditata* dal padre, insieme a un'idea: il lavoro prende molto agli uomini, e un imprenditore deve *restituirglielo*. = Adriano Olivetti had inherited that typewriter factory from his father, together with an idea: work takes a lot from people, and a businessman must give it back to them.
+E così ai *dipendenti* ha dato *asili*, case, medici e stipendi più alti della media. = And so he gave his employees nurseries, houses, doctors and higher-than-average wages.
+
+Anche la bellezza, secondo lui, gliela doveva. = Beauty, too, he believed, was something he owed them.
+Per disegnare le sue macchine chiamava artisti e architetti: la Lettera 22, *leggera come una piuma*, è finita al MoMA di New York, e i giornalisti se la portavano dappertutto. = To design his machines he called in artists and architects: the Lettera 22, light as a feather, ended up at MoMA in New York, and journalists took it with them everywhere.
+Nel 1965 l'azienda ha presentato la Programma 101, uno dei primi computer da tavolo del mondo: la NASA ne ha comprati alcuni e li ha usati per preparare il viaggio sulla Luna. = In 1965 the company unveiled the Programma 101, one of the world's first desktop computers: NASA bought some and used them to prepare the journey to the Moon.
+Adriano non ha fatto in tempo a vederla: era morto su un treno, all'improvviso, nel 1960. = Adriano didn't live to see it: he had died on a train, suddenly, in 1960.
+A Ivrea, se chiedi dell'ingegner Adriano, te ne parlano ancora *con gli occhi lucidi*. = In Ivrea, if you ask about "Mr Adriano", they still talk to you about him with tears in their eyes.
+? Che cosa potevano fare gli operai nella pausa pranzo? {Ascoltare un concerto | Usare un computer | Vendere macchine da scrivere}
+? A che cosa è servita la Programma 101? {A preparare il viaggio sulla Luna | A scrivere articoli di giornale | A calcolare gli stipendi}
+
+### Lingua
+#### Two pronouns, one breath
+The **person** goes first, the **thing** second. *Mi, ti, ci, vi, si* change their vowel to **e**:
+
+| | lo | la | ne |
+|---|---|---|---|
+| mi → | *me lo* | *me la* | *me ne* |
+| ti → | *te lo* | *te la* | *te ne* |
+| ci → | *ce lo* | *ce la* | *ce ne* |
+| vi → | *ve lo* | *ve la* | *ve ne* |
+| gli, le → | ***glielo*** | ***gliela*** | ***gliene*** |
+
+*Glielo* covers everybody: to him, to her, to them, and to you (formal). *Signora, **glielo** porto subito.*
+
+> *Li* and *le* work the same way: *me li, te le, glieli, gliele*.
+---
+#### In the past
+*Lo* and *la* lose the vowel before *avere*, and the participle agrees:
+
+- *Il segreto? **Me l'ha** detto Anna.*
+- *La torta? **Gliel'ho** portat**a** io.*
+- *I soldi? **Ve li** ho già dat**i**.*
+- *Caffè? **Te ne** ho preparat**i** due.*
+
+#### «For myself»
+With a reflexive meaning *si* becomes **se**: *se la portavano dappertutto* — they took it along (with them). It adds a personal touch: *Me lo sono letto in una notte* — I read it (all, with pleasure) in one night. We'll come back to this in Milan.
+
+### Parole
+la pausa pranzo = lunch break [f]
+ereditare = to inherit [v; l'eredità, inheritance]
+restituire = to give back, to return [v; -isc-: restituisco]
+il dipendente = employee [m; f. la dipendente]
+l'asilo = nursery, kindergarten [m; l'asilo nido, for babies]
+leggero come una piuma = light as a feather [espr]
+con gli occhi lucidi = with tears in one's eyes [espr; lucido, shiny]
+
+### Esercizi
+? Mi presti la macchina? — Sì, ___ presto volentieri. {te la | ti la | tela} = Will you lend me the car? — Yes, I'll gladly lend it to you.
+? Hai detto a Giorgio che partiamo? — Sì, ___ ieri sera. {gliel'ho detto | gli l'ho detto | l'ho dettogli} = Have you told Giorgio we're leaving? — Yes, I told him last night.
+? Signora, il conto ___ porto subito. {glielo | glie lo | Le lo} = Madam, I'll bring you the bill straight away. // «To you» (formal) + lo → glielo, one word.
+? Quanti gelati hai comprato ai bambini? — ___ ho comprati tre. {Gliene | Glieli | Ne li} = How many ice creams did you buy the children? — I bought them three. // A quantity → ne.
+> Rispondi con due pronomi: Hai dato le chiavi a Marta? → Sì, gliele ho date / Gliele ho date = Did you give Marta the keys? Yes, I gave them to her. // Le chiavi → gliele… date.
+> Rispondi con due pronomi: Ci mandi le foto? → Sì, ve le mando / Ve le mando = Will you send us the photos? Yes, I'll send them to you.
+> Riscrivi con due pronomi: Racconto la storia a voi. → Ve la racconto = I'll tell it to you.
+! Il libro me lo ha regalata mia zia. → regalata > regalato = My aunt gave me the book as a present. // «Lo» = il libro → regalato.
+~ Questa storia non te l'ho mai raccontata. = I've never told you this story.
+@ Se non le trovi, te le cerco io. → Che cosa potrebbe cercare? {Le chiavi | Il telefono | Gli occhiali} = If you can't find them, I'll look for them for you.
+& restituire = un prestito | ereditare = una casa | firmare = un contratto | rispettare = una scadenza
+
+### Costruisci
+Chi te l'ha detto? — Me l'ha detto tua sorella. = Who told you? — Your sister told me.
+Mi piaceva la sua giacca e me l'ha prestata. = I liked his jacket and he lent it to me.
+Gli ho chiesto i soldi e me li ha restituiti subito. | Gli ho chiesto i soldi e me li ha restituiti immediatamente. = I asked him for the money and he gave it back to me straight away.
+Se vuoi, te ne parlo durante la pausa pranzo. | Se vuoi te ne parlo in pausa pranzo. = If you like, I'll tell you about it during the lunch break.
+La lettera gliel'ho spedita ieri. | Gliel'ho spedita ieri, la lettera. = I sent her the letter yesterday.
+La casa l'abbiamo ereditata da mio nonno, e lui l'aveva ereditata dal suo. = We inherited the house from my grandfather, and he had inherited it from his.
+
+## 10 | Le Langhe, il vino della nebbia | Dammelo, non dirmelo
+img: langhe
+goal: Put the pronouns in the right place with orders, infinitives and gerunds.
+breve: **Tu, noi, voi** orders, infinitives and gerunds → at the end, one word: *dammelo, per dirtelo, guardandola*.
+breve: **Lei** orders → before: *me lo dia, si accomodi, non si preoccupi*.
+breve: With *volere, potere, dovere, sapere* you choose: *voglio dirtelo* = *te lo voglio dire*.
+vedi: gym:g04, ref:r003, luogo:langhe, luogo:tartufo
+parla: C'è un vino, un formaggio o un piatto che per te ha il sapore di un luogo? Raccontalo.
+
+### Storia
+«*Dammi retta*: non berlo subito» mi dice Renzo, *vignaiolo* da quattro generazioni, e mi mette in mano un bicchiere. = "Listen to me: don't drink it straight away," says Renzo, a winegrower for four generations, and he puts a glass in my hand.
+«Guardalo, fallo girare, annusalo. E adesso dimmi: che cosa senti?» = "Look at it, swirl it, smell it. And now tell me: what can you smell?"
+Fuori la nebbia *avvolge* le colline fino ai castelli: qui il Nebbiolo si raccoglie a ottobre, e forse il nome gliel'ha dato proprio lei. = Outside, the fog wraps the hills all the way up to the castles: here Nebbiolo is picked in October, and perhaps it was the fog itself that gave it its name.
+
+Due secoli fa, mi spiega, il Barolo era un vino quasi dolce. = Two centuries ago, he explains to me, Barolo was an almost sweet wine.
+Secondo la tradizione l'ha trasformato una nobildonna di origine francese, Giulia Colbert, marchesa di Barolo. = According to tradition it was transformed by a noblewoman of French origin, Giulia Colbert, Marchioness of Barolo.
+Un giorno re Carlo Alberto le ha detto, scherzando: «Di questo vino tutti parlano. Quando me lo fa assaggiare?» = One day King Carlo Alberto said to her, jokingly: "Everyone talks about this wine. When will you let me taste it?"
+Lei gliene ha mandate trecentoventicinque *botti*, una per ogni giorno dell'anno, esclusi i quaranta della *Quaresima*. = She sent him three hundred and twenty-five barrels of it, one for each day of the year, except the forty days of Lent.
+«È vero?» chiedo io. = "Is it true?" I ask.
+Renzo *alza le spalle*: «Non chiedermelo. Però raccontalo *in giro*: con una bella storia il vino è più buono.» = Renzo shrugs: "Don't ask me. But do spread it around: with a good story the wine tastes better."
+? Che cosa bisogna fare prima di bere, secondo Renzo? {Guardare e annusare il vino | Mangiare un pezzo di formaggio | Uscire nella nebbia}
+? Perché le botti erano trecentoventicinque? {Perché in Quaresima non si beveva | Perché il re non ne voleva altre | Perché il vino era finito}
+? Che cosa pensa Renzo di questa storia? {Che forse non è vera, ma fa bene al vino | Che è un'offesa alla marchesa | Che nessuno deve raccontarla}
+
+### Lingua
+#### After the verb, in one word
+Pronouns jump to the end and stick to the verb with:
+
+- orders with **tu, noi, voi**: *guarda**lo**, parliamo**ne**, dite**melo***
+- **infinitives**, which lose the final -e: *per dir**telo**, senza veder**la***
+- **gerunds**: *guardando**la**, parlando**ne***
+- **ecco**: *ecco**lo**, ecco**ti** qua*
+
+The five short imperatives double the consonant: *da' → da**mm**i, di' → di**mm**elo, fa' → fa**ll**o, sta' → sta**mm**i vicino, va' → va**cc**i*. Not with *gli*: *digli, dagli*.
+
+> The stress doesn't move, however long the word gets: *raccontamelo* is still pronounced rac**co**ntamelo.
+---
+#### Before the verb
+- orders with **Lei**: ***me lo** dica, **si** accomodi, **mi** dia retta*
+- **non** + tu: you can choose. *Non dir**melo*** or *non **me lo** dire*. Both are perfectly good.
+
+#### Two places are possible
+With *volere, potere, dovere, sapere, stare per, cominciare a* the pronouns either stay at the end or climb up in front, always together:
+
+- *Posso dir**telo**?* = ***Te lo** posso dire?*
+- *Sto cercando**lo*** = ***Lo** sto cercando*
+
+In conversation Italians love the second one.
+
+### Parole
+dare retta a = to listen to, to heed (advice) [espr; dammi retta, take my advice]
+il vignaiolo = winegrower [m]
+avvolgere = to wrap, to envelop [v; past participle avvolto]
+la botte = barrel, cask [f]
+la Quaresima = Lent [f]
+alzare le spalle = to shrug one's shoulders [espr]
+in giro = around, about [avv; prendere in giro, to make fun of]
+
+### Esercizi
+? È un segreto: non ___ a nessuno! {dirlo | dillo | lo dillo} = It's a secret: don't tell anyone! // Non + tu → infinitive: non dirlo (or non lo dire).
+? Signor Bianchi, ___ pure! {si accomodi | accomodasi | accomodisi} = Mr Bianchi, please take a seat! // Lei: the pronoun comes first.
+? Le chiavi sono lì: ___, per favore. {dammele | dammile | mi dale} = The keys are there: give them to me, please.
+? Sto ancora ___: non me l'aspettavo. {pensandoci | ci pensando | pensandolo} = I'm still thinking about it: I wasn't expecting it.
+> Un amico non ha ancora visto il film. Tu gli dici: ___! (guardare + lo) → Guardalo = Watch it!
+> Con il «Lei»: Dimmelo! → Me lo dica = Tell me!
+> Cambia posto al pronome: Non posso dirtelo. → Non te lo posso dire = I can't tell you.
+> Al negativo: Fallo adesso! → Non farlo adesso / Non lo fare adesso = Don't do it now!
+! Se vedi Sandra, dilla che la cerco. → dilla > dille = If you see Sandra, tell her I'm looking for her. // Dire a qualcuno → le: dille.
+~ Dammi retta e non pensarci più. = Take my advice and don't think about it any more.
+@ Parlagliene tu, a me non dà retta. → A chi non dà retta? {A chi parla | A nessuno | A sua madre} = You talk to him about it, he doesn't listen to me.
+
+### Costruisci
+Dammi retta: non dirglielo. | Dammi retta: non glielo dire. = Take my advice: don't tell him.
+Raccontamelo dall'inizio. | Raccontamelo dal principio. = Tell me about it from the beginning.
+Non preoccuparti, te lo riporto domani. | Non ti preoccupare, te lo riporto domani. = Don't worry, I'll bring it back to you tomorrow.
+Mi dica, dottore, è grave? = Tell me, doctor, is it serious?
+Ha alzato le spalle ed è uscito senza guardarmi. | Ha alzato le spalle ed è uscito senza guardarci. = He shrugged his shoulders and went out without looking at me.
+La nebbia avvolgeva le colline e non si vedeva niente. | La nebbia avvolgeva le colline e non si vedeva nulla. = The fog wrapped the hills and you couldn't see a thing.
+
+## 11 | La rivincita della lumaca | Ci: pensarci, crederci, riuscirci
+img: tartufo
+goal: Use «ci» for ideas and things, not only for places: ci penso, ci credo, non ci riesco.
+breve: **Ci** = there: *ci vado spesso*. But also **a + a thing or an idea**: *ci penso, ci credo, ci tengo*.
+breve: *Riuscirci, provarci, abituarsi, rinunciare*: *Non ci riesco! Provaci ancora. Ci sono abituato.*
+breve: *Contarci* (on it), *farci caso* (notice), *non c'entra* (it's got nothing to do with it).
+vedi: gym:g05, ref:r009, cultura:c07
+parla: A che cosa, nella vita di ogni giorno, non rinunceresti mai?
+
+### Storia
+Nel marzo del 1986 il primo McDonald's di Roma ha aperto in piazza di Spagna, e per molti è stato uno *schiaffo*. = In March 1986 Rome's first McDonald's opened in Piazza di Spagna, and for many it was a slap in the face.
+C'era chi protestava e chi urlava slogan; un gruppo di piemontesi, invece, ha distribuito piatti di penne al pomodoro. = Some protested and some shouted slogans; a group of people from Piedmont, instead, handed out plates of penne with tomato sauce.
+Li guidava Carlo Petrini, un giornalista di Bra, una cittadina in cui nessuno andava di corsa. = They were led by Carlo Petrini, a journalist from Bra, a small town where nobody was in a hurry.
+
+La sua idea era semplice, e lui ci credeva *sul serio*: mangiare bene è un piacere, ma anche un modo di difendere la terra e chi la lavora. = His idea was simple, and he really believed in it: eating well is a pleasure, but also a way of defending the land and those who work it.
+Come simbolo hanno scelto la *lumaca*, che è lenta, è *prudente* e la casa se la porta sulle spalle. = As their symbol they chose the snail, which is slow, is cautious and carries its house on its back.
+Nel dicembre del 1989, a Parigi, i delegati di quindici paesi hanno firmato il manifesto di Slow Food. = In December 1989, in Paris, the delegates of fifteen countries signed the Slow Food manifesto.
+
+Da allora hanno salvato formaggi, *legumi* e *razze* di animali a cui nessuno pensava più, perché non ci si guadagnava abbastanza. = Since then they have saved cheeses, pulses and animal breeds that nobody gave a thought to any more, because there wasn't enough money in them.
+Cambiare il modo in cui il mondo mangia sembrava una *follia*, e del tutto non ci sono riusciti. = Changing the way the world eats seemed madness, and they haven't entirely managed it.
+Ma se oggi al supermercato leggi da dove viene una mela, e magari ci fai caso, un po' è merito della lumaca. = But if today you read at the supermarket where an apple comes from, and perhaps even notice it, that's partly thanks to the snail.
+? Che cosa hanno fatto i piemontesi davanti al McDonald's? {Hanno distribuito piatti di pasta | Hanno aperto un ristorante | Hanno rotto una vetrina}
+? Perché certi prodotti stavano scomparendo? {Perché non rendevano abbastanza | Perché erano proibiti | Perché non erano buoni}
+? Il movimento ha raggiunto il suo scopo? {Solo in parte | Del tutto | Per niente}
+
+### Lingua
+#### Not only «there»
+You know *ci* for places: *A Torino **ci** vado spesso.* The same little word stands for **a + thing, idea or action**:
+
+| Verb | With ci |
+|---|---|
+| pensare **a** qualcosa | ***Ci** penso io!* — I'll see to it! |
+| credere **a/in** qualcosa | *Non **ci** credo!* — I don't believe it! |
+| riuscire **a** fare qualcosa | *Non **ci** riesco.* — I can't do it. |
+| tenere **a** qualcosa | ***Ci** tengo molto.* — It matters a lot to me. |
+| rinunciare **a** qualcosa | *Non **ci** rinuncio.* — I won't give it up. |
+| provare **a** fare qualcosa | *Prova**ci**!* — Try! |
+
+> For **people** use *a lui, a lei*: *Penso spesso **a lei**.* And with *credere* the person is *gli/le*: *Non **gli** credo.*
+---
+#### Ci with su and con
+- *contare **su** qualcosa* → *Verrò di sicuro: conta**ci**.*
+- *che fare **con** qualcosa* → *Che **ci** faccio con tre ombrelli?*
+
+#### Four expressions to learn whole
+- ***Farci caso***: *Aveva una scarpa blu e una nera, ma nessuno **ci ha fatto caso**.*
+- ***Entrarci***: *I soldi non **c'entrano**.* — Money has nothing to do with it.
+- ***Averci a che fare***: *Io non **c'ho a che fare**.* — I've got nothing to do with it (spoken).
+- ***Abituarsi***: *Mi **ci** sono abituato* — I've got used to it.
+
+In the past the verb decides the auxiliary, as usual: *ci **ho** pensato*, *ci **sono** riuscita*.
+
+### Parole
+lo schiaffo = slap [m; uno schiaffo, a slap in the face]
+sul serio = seriously, for real [avv; fare sul serio, to mean business]
+la lumaca = snail [f; lento come una lumaca]
+prudente = cautious, careful [agg]
+il legume = pulse (beans, lentils, chickpeas) [m]
+la razza = breed; race [f]
+la follia = madness, folly [f]
+
+### Esercizi
+? È un'offerta interessante: ___ e ti faccio sapere. {ci penso | lo penso | ne penso} = It's an interesting offer: I'll think about it and let you know. // Pensare a qualcosa → ci.
+? Aprire questo barattolo? Non ___! {ci riesco | lo riesco | ne riesco} = Open this jar? I can't!
+? A quella foto tengo moltissimo. Senza nome: ___ tengo moltissimo. {Ci | La | Ne} = It means a great deal to me.
+? Mi ha mentito tre volte: non ___ credo più. {gli | ci | lo} = He's lied to me three times: I don't believe him any more. // Credere a una persona → gli.
+> Rispondi con «ci»: Hai provato a telefonare al direttore? → Sì, ci ho provato / Ci ho provato = Did you try phoning the manager? Yes, I tried.
+> Rispondi con «ci»: Riesci a dormire con questo caldo? → No, non ci riesco / Non ci riesco / Sì, ci riesco = Can you sleep in this heat? No, I can't.
+> Aveva i capelli verdi, ma io non ___ ho fatto caso. → ci = Her hair was green, but I didn't notice. // Fare caso a qualcosa.
+! Il fumo? Non lo rinuncio, purtroppo. → lo > ci = Smoking? I can't give it up, unfortunately. // Rinunciare a qualcosa → ci.
+~ Non ci avevo mai pensato sul serio. = I had never seriously thought about it.
+@ Stai tranquilla, ci penso io. → Che cosa vuol dire? {Me ne occupo io | Ho cambiato idea | Penso sempre a te} = Don't worry, I'll take care of it.
+& farci caso = to notice | contarci = to count on it | entrarci = to be relevant | tenerci = to care about it
+
+### Costruisci
+Ci ho provato, ma non ci sono riuscito. | Ci ho provato, ma non ci sono riuscita. = I tried, but I couldn't do it.
+Pensaci bene prima di rispondere. = Think carefully about it before you answer.
+Al compleanno di mia madre ci tengo davvero. | Ci tengo davvero, al compleanno di mia madre. = My mother's birthday really matters to me.
+Questo non c'entra. | Non c'entra. | Questo non c'entra niente. | Non c'entra niente. = That's got nothing to do with it.
+Lo dici sul serio? Non ci credo! | Dici sul serio? Non ci credo! = Are you serious? I don't believe it!
+All'inizio il rumore mi dava fastidio, poi mi ci sono abituato. | All'inizio il rumore mi dava fastidio, poi mi ci sono abituata. = At first the noise bothered me, then I got used to it.
+
+## 12 | La repubblica di Alba | Ne: parlarne, averne, andarne fieri
+img: langhe
+goal: Use «ne» for quantities and for everything Italian says with «di».
+breve: Quantity: *Quanti ne vuoi? Ne prendo due. Non ce n'è più.*
+breve: **Di** + thing or person: *parlarne, averne bisogno, andarne fiero, accorgersene, rendersene conto*.
+breve: Ready-made: *Che ne dici? Non ne posso più. Ne vale la pena. Non ne so niente.*
+vedi: gym:g05, ref:r009
+parla: C'è un momento della storia del tuo paese di cui vai fiero, e uno di cui ti vergogni?
+
+### Storia
+«Alba la presero in duemila il 10 ottobre e la persero in duecento il 2 novembre dell'anno 1944»: comincia così il racconto più famoso di Beppe Fenoglio. = "Two thousand of them took Alba on 10 October and two hundred lost it on 2 November in the year 1944": so begins Beppe Fenoglio's most famous short story.
+Per ventitré giorni, mentre i tedeschi occupavano ancora il Nord, a governare una cittadina di provincia sono stati i *partigiani*. = For twenty-three days, while the Germans still occupied the North, it was the partisans who ran a small provincial town.
+La gente ne aveva sentito parlare, ma non li aveva mai visti *da vicino*: ragazzi di vent'anni, con *divise* di tutti i colori, che *sfilavano* per il centro in macchina suonando il clacson. = People had heard about them, but had never seen them close up: lads of twenty, in uniforms of every colour, parading through the centre in cars, sounding their horns.
+
+Fenoglio c'era, e non ne ha fatto degli eroi: ce n'erano di coraggiosi e di *spacconi*, di onesti e di ladri. = Fenoglio was there, and he didn't turn them into heroes: there were brave ones and braggarts, honest ones and thieves.
+Poi, sotto la pioggia di novembre, i fascisti sono tornati, e i partigiani si sono ritirati nel fango delle colline. = Then, in the November rain, the Fascists came back, and the partisans withdrew into the mud of the hills.
+Dell'Inghilterra e dei suoi poeti Fenoglio era innamorato: ne conosceva la lingua così bene che il suo grande romanzo, «Il partigiano Johnny», l'ha scritto in un italiano pieno d'inglese. = Fenoglio was in love with England and its poets: he knew the language so well that he wrote his great novel, "Johnny the Partisan", in an Italian full of English.
+È uscito *postumo*, nel 1968: lui era morto a quarant'anni, e in pochi se n'erano accorti. = It came out posthumously, in 1968: he had died at forty, and few had noticed.
+Oggi Alba *ne va fiera|andare fiero di*, e gli studenti seguono i suoi passi tra le vigne. = Today Alba is proud of him, and students follow in his footsteps through the vineyards.
+? Quanto è durata la repubblica di Alba? {Ventitré giorni | Due anni | Fino alla fine della guerra}
+? Come descrive i partigiani Fenoglio? {Senza nascondere i loro difetti | Come eroi perfetti | Come semplici ladri}
+? Che cosa c'è di particolare nel suo grande romanzo? {È scritto in un italiano pieno d'inglese | Parla dell'Inghilterra | È stato pubblicato prima della guerra}
+
+### Lingua
+#### Ne counts
+You already use *ne* with quantities: *Quante sorelle hai? **Ne** ho due.* In Italian the pronoun is not optional: *ho due*, on its own, sounds unfinished.
+
+- *Vuoi del vino? Grazie, **ne** prendo un goccio.*
+- *Ce **n'**erano tanti.* — There were lots of them.
+- *Lettere? **Ne** ho scritt**e** cento.* — the participle agrees.
+---
+#### Ne replaces «di»
+Any verb or adjective that wants **di** wants **ne**:
+
+| With di | With ne |
+|---|---|
+| parlare **di** qualcosa | ***Ne** parliamo domani.* |
+| avere bisogno **di** | *Prendilo, **ne** hai bisogno.* |
+| essere sicuro, fiero, stufo **di** | ***Ne** sono sicura.* |
+| accorgersi, rendersi conto **di** | *Non me **ne** sono accorto.* |
+| intendersi **di** | *Di vini non me **ne** intendo.* |
+
+It works for people as well: *È simpatica, tutti **ne** parlano bene.*
+
+> Compare: *Ci penso* (pensare **a**: I'll think about it) and *Che **ne** pensi?* (pensare **di**: what's your opinion of it?).
+---
+#### Phrases to learn whole
+- ***Non ne posso più!*** — I can't take it any more!
+- ***Ne vale la pena.*** — It's worth it.
+- ***Che ne dici di** uscire?* — How about going out?
+- ***Non ne so niente.*** — I know nothing about it.
+
+### Parole
+il partigiano = partisan, resistance fighter [m]
+da vicino = close up, from close by [avv; the opposite is da lontano]
+la divisa = uniform [f]
+sfilare = to parade, to march past [v; la sfilata, parade or fashion show]
+lo spaccone = braggart, show-off [m]
+postumo = posthumous [agg; i postumi della sbornia, a hangover]
+andare fiero di = to be proud of [espr; or essere fiero di]
+
+### Esercizi
+? Hai del sale? — No, non ___ ho più. {ne | lo | ci} = Have you got any salt? — No, I haven't got any left.
+? Che ___ di andare al mare? {ne dici | ci dici | lo dici} = How about going to the seaside?
+? Mi ha tradito e non me ___ sono accorto per anni. {ne | lo | ci} = He betrayed me and for years I didn't notice. // Accorgersi di → me ne.
+? È un ragazzo in gamba: i suoi genitori ___ vanno fieri. {ne | gli | ci} = He's a bright lad: his parents are proud of him.
+> Rispondi con «ne»: Quanti caffè hai bevuto? (tre) → Ne ho bevuti tre = How many coffees have you drunk? I've had three.
+> Rispondi con «ne»: Hai bisogno della macchina? → Sì, ne ho bisogno / No, non ne ho bisogno / Ne ho bisogno / Non ne ho bisogno = Do you need the car? Yes, I need it.
+> Basta con questo rumore! Non ___ posso più. → ne = Enough of this noise! I can't take it any more.
+! È un film lungo, ma vale la pena: guardalo! → vale la pena > ne vale la pena = It's a long film, but it's worth it: watch it! // Valere la pena di qualcosa → ne.
+~ Di calcio non me ne intendo per niente. = I don't know the first thing about football.
+@ Meglio parlarne domani, a mente fredda. → Quando preferisce discutere? {Domani | Subito | Mai} = Better to talk about it tomorrow, with a cool head.
+& ne ho abbastanza = I've had enough | ne vale la pena = it's worth it | non ne so niente = I know nothing about it | che ne pensi? = what do you think of it?
+
+### Costruisci
+Quante cartoline hai spedito? — Ne ho spedite dieci. | Quante cartoline hai spedito? — Ne ho mandate dieci. = How many postcards did you send? — I sent ten.
+Non ne so niente, chiedi a lui. | Non ne so nulla, chiedi a lui. = I know nothing about it, ask him.
+Ne abbiamo parlato per ore senza trovare una soluzione. = We talked about it for hours without finding a solution.
+È stata dura, ma ne è valsa la pena. | È stato difficile, ma ne è valsa la pena. = It was hard, but it was worth it.
+Vista da vicino, la casa era più piccola. | Da vicino la casa era più piccola. = Seen close up, the house was smaller.
+Mio nonno era partigiano e ne andava fiero. | Mio nonno era un partigiano e ne era fiero. = My grandfather was a partisan and he was proud of it.
+
+## 13 | Gianni Rodari e l'errore creativo | Ce l'ho, ci vuole, ci metto
+img: lagodorta
+goal: Handle the everyday «ci» that has no English translation: ce l'ho, ci vuole, ci metto, ce n'è.
+breve: *Avere* + pronoun → **ce l'ho, ce li ho, ce ne ho**: *Hai il biglietto? Ce l'ho.*
+breve: **Ci vuole / ci vogliono** (it takes, in general) · **ci metto** (it takes me): *Ci vuole un'ora, ma io ci metto due ore.*
+breve: *C'è → ce n'è, ce ne sono*: *Di errori ce ne sono tanti.*
+vedi: gym:g05, ref:r009, luogo:lagodorta
+parla: Qual è l'errore più bello, o più divertente, che hai fatto parlando una lingua straniera?
+
+### Storia
+Gianni Rodari è nato nel 1920 a Omegna, *in riva al* lago d'Orta: il padre era *fornaio*. = Gianni Rodari was born in 1920 in Omegna, on the shore of Lake Orta: his father was a baker.
+Per fare un buon pane ci vuole pazienza; per fare una buona storia, ha scoperto lui, a volte basta uno *sbaglio*. = To make good bread takes patience; to make a good story, he discovered, sometimes a mistake is all you need.
+Un bambino scrive «l'ago di Garda» al posto di «lago di Garda»? = A child writes "l'ago di Garda" instead of "lago di Garda"?
+Non *buttatelo via*: adesso c'è un *ago* gigantesco da raccontare, e di storie così ce ne sono in ogni quaderno. = Don't throw it away: now there is a gigantic needle to tell a story about, and there are stories like that in every exercise book.
+
+Maestro elementare, poi giornalista, Rodari ci ha messo anni a spiegare agli adulti che la *fantasia* è una cosa seria, come la matematica. = A primary school teacher, then a journalist, Rodari took years to explain to adults that imagination is a serious matter, like mathematics.
+Il suo gioco preferito era semplice: prendete due parole che non *c'entrano niente* l'una con l'altra, «cane» e «armadio», e mettetele insieme. = His favourite game was simple: take two words that have nothing to do with each other, "dog" and "wardrobe", and put them together.
+Che cosa ci fa un cane nell'armadio? Ecco la storia. = What is a dog doing in the wardrobe? There's your story.
+Nel 1970 ha vinto il premio Andersen, una specie di Nobel dei libri per ragazzi. = In 1970 he won the Andersen Award, a kind of Nobel Prize for children's books.
+«Gli errori» scriveva «sono necessari, utili come il pane e spesso anche belli: per esempio, la torre di Pisa.» = "Mistakes," he wrote, "are necessary, as useful as bread and often beautiful too: the tower of Pisa, for example."
+? Perché «l'ago di Garda» gli piaceva? {Perché da uno sbaglio nasce una storia | Perché suo padre vendeva aghi | Perché abitava sul lago di Garda}
+? Come funzionava il suo gioco? {Si univano due parole lontane | Si correggevano gli errori | Si imparava una poesia a memoria}
+? Che cosa dice della torre di Pisa? {Che è un bell'errore | Che bisogna raddrizzarla | Che serve ai bambini}
+
+### Lingua
+#### Ce l'ho
+When *avere* meets *lo, la, li, le, ne*, spoken Italian adds a **ci** that means nothing: it is there for the sound.
+
+- *Hai il passaporto? — Sì, **ce l'ho**.*
+- *Le chiavi? — **Ce le ha** Marco.*
+- *Monete? — **Ce ne ho** due.* (or simply *ne ho due*)
+
+> *Avercela con qualcuno* means to be angry with someone: ***Ce l'hai con me?*** — Are you cross with me?
+---
+#### It takes, it takes me
+
+| General: volerci | Personal: metterci |
+|---|---|
+| ***Ci vuole** pazienza.* | *Quanto **ci metti** ad arrivare?* |
+| ***Ci vogliono** due ore.* | ***Ci metto** due ore.* |
+| ***Ci è voluto** un anno.* | ***Ci ho messo** un anno.* |
+
+- *Volerci* agrees with what is needed (*un'ora* / *due ore*) and takes **essere**.
+- *Metterci* agrees with the person, takes **avere** and wants **a** + infinitive: *ci ha messo anni **a** capirlo*.
+---
+#### C'è, ce n'è
+- *C'è del pane? — Sì, **ce n'è** ancora un po'.*
+- *Di libri così **ce ne sono** pochi.*
+- *Non **ce n'erano** più.*
+
+And don't forget ***Che ci fai qui?*** — What are you doing here?
+
+### Parole
+in riva a = on the shore of, on the bank of [espr; in riva al mare]
+il fornaio = baker [m]
+lo sbaglio = mistake, slip [m; per sbaglio, by mistake]
+buttare via = to throw away [v]
+l'ago = needle [m; cercare un ago in un pagliaio]
+la fantasia = imagination [f; not «fantasy»]
+non c'entrare niente = to have nothing to do with it [espr; non c'entra niente]
+
+### Esercizi
+? Hai tu le chiavi di casa? — Sì, ___. {ce le ho | le ci ho | ce l'ho} = Have you got the house keys? — Yes, I have. // Le chiavi → le: ce le ho.
+? Per arrivare in cima ___ tre ore. {ci vogliono | ci vuole | ci mettono} = It takes three hours to get to the top. // Tre ore: plural → ci vogliono.
+? Quanto ___ a prepararti? Siamo in ritardo! {ci metti | ci vuoi | ci vuole} = How long are you taking to get ready? We're late! // You personally → metterci.
+? C'è ancora del vino? — No, non ___ più. {ce n'è | c'è ne | ci n'è} = Is there any wine left? — No, there isn't any more. // Watch the spelling: ce n'è.
+> Rispondi: Hai il biglietto? → Sì, ce l'ho / Ce l'ho / No, non ce l'ho / Non ce l'ho = Have you got the ticket? Yes, I have.
+> Al passato: Ci vuole un'ora. → Ci è voluta un'ora / C'è voluta un'ora = It took an hour. // Volerci → essere: un'ora → voluta.
+> Al passato: Ci metto due giorni. → Ci ho messo due giorni = It took me two days.
+! Ci vuole due persone per spostare questo armadio. → vuole > vogliono = It takes two people to move this wardrobe.
+~ Non buttare via i tuoi sbagli. = Don't throw away your mistakes.
+@ Scusa, ho preso il tuo ombrello per sbaglio. → Voleva prenderlo? {No, è stato un errore | Sì, l'ha rubato | Sì, il suo era rotto} = Sorry, I took your umbrella by mistake.
+& per sbaglio = by mistake | in riva al mare = by the sea | a memoria = by heart | al posto di = instead of
+
+### Costruisci
+Quanto ci metti ad arrivare al lavoro? | Quanto ci metti per arrivare al lavoro? = How long does it take you to get to work?
+Per imparare bene una lingua ci vogliono anni. | Ci vogliono anni per imparare bene una lingua. = It takes years to learn a language well.
+Il passaporto ce l'ho, ma non trovo il biglietto. | Ho il passaporto, ma non trovo il biglietto. = I've got my passport, but I can't find my ticket.
+Che cosa ci fai qui a quest'ora? | Che ci fai qui a quest'ora? = What are you doing here at this hour?
+Io non c'entro niente: è stato lui. | Io non c'entro: è stato lui. = I've got nothing to do with it: it was him.
+Ci ho messo un'ora a trovare parcheggio. | Ci ho messo un'ora per trovare parcheggio. | Ci ho messo un'ora a trovare un parcheggio. = It took me an hour to find a parking space.
+
+## 14 | Ripasso della settimana 2
+img: mole
+
+### Romanzo | 2 | La hostess di Italia '61 | Torino
+Il portinaio si chiamava Salvatore e sapeva tutto di tutti. = The caretaker's name was Salvatore and he knew everything about everybody.
+«Sua nonna io non l'ho conosciuta» mi ha detto, «ma al terzo piano c'è chi gliene può parlare per ore.» = "I never met your grandmother," he told me, "but on the third floor there's someone who can talk to you about her for hours."
+Adele aveva ottantasette anni, i capelli bianchissimi e il rossetto rosso. = Adele was eighty-seven, with snow-white hair and red lipstick.
+Quando le ho detto chi ero, si è aggrappata alla porta. = When I told her who I was, she held on to the door.
+
+Poi ha preso una fotografia dalla credenza e me l'ha messa in mano: due ragazze in divisa blu, a braccetto, davanti a un treno che volava sopra gli alberi. = Then she took a photograph from the sideboard and put it in my hand: two girls in blue uniforms, arm in arm, in front of a train flying above the trees.
+«La monorotaia di Italia '61» ha detto. «L'Italia compiva cent'anni e a Torino c'era il mondo intero. Noi eravamo le hostess: io parlavo tedesco, lei inglese.» = "The Italia '61 monorail," she said. "Italy was turning a hundred and the whole world was in Turin. We were the hostesses: I spoke German, she spoke English."
+«E T. chi è?» = "And who is T.?"
+«Tommaso, un tecnico della RAI. Andava in giro per l'Italia con un registratore pesante come una valigia: voleva raccogliere le voci di tutte le regioni. Un giorno gliel'hanno presentato, a Nora, e da quel momento non mi ha più ascoltata.» = "Tommaso, a sound engineer at RAI. He went around Italy with a tape recorder as heavy as a suitcase: he wanted to collect the voices of every region. One day they introduced him to Nora, and from that moment on she stopped listening to me."
+
+Si è alzata a fatica ed è tornata con un pacchetto. = She got up with difficulty and came back with a small package.
+Dentro c'era una bobina di nastro, grande come un piattino, con un numero: 1. = Inside was a reel of tape, the size of a saucer, with a number on it: 1.
+«Me l'ha lasciata lui. Tienila tu: io non ho niente per ascoltarla.» = "He left it with me. You keep it: I've got nothing to play it on."
+«E Tommaso, poi, che fine ha fatto?» = "And Tommaso, what became of him?"
+Adele ha abbassato gli occhi e ha cominciato a piegare un tovagliolo, con molta cura. = Adele lowered her eyes and began to fold a napkin, very carefully.
+«È passato tanto tempo» ha detto. «Ne vuoi un altro, di caffè?» = "It was such a long time ago," she said. "Would you like another coffee?"
+Scendendo le scale, al secondo piano, ho rallentato. = On my way down, on the second floor, I slowed down.
+Dietro la porta non fischiettava più nessuno. = Behind the door nobody was whistling any more.
+? Che cosa facevano Adele e Nora nel 1961? {Le hostess all'esposizione di Torino | Le annunciatrici della RAI | Le impiegate delle ferrovie}
+? Che cosa cercava Tommaso in giro per l'Italia? {Le voci di tutte le regioni | Una casa per Nora | Vecchie fotografie}
+? Che cosa fa Adele quando Emma le chiede che fine ha fatto Tommaso? {Abbassa gli occhi e cambia discorso | Le dà il suo indirizzo | Si mette a ridere}
+? Perché Emma non può ascoltare subito la bobina? {Non c'è niente per farla suonare | È rotta | Adele non gliela vuole dare}
+
+### Costruisci
+La fotografia me l'ha data Adele. | Me l'ha data Adele, la fotografia. = It was Adele who gave me the photograph.
+Le ho chiesto di Tommaso, ma non me ne ha voluto parlare. | Le ho chiesto di Tommaso, ma non ha voluto parlarmene. = I asked her about Tommaso, but she wouldn't talk to me about him.
+Se la bobina non ti serve, dammela. = If you don't need the reel, give it to me.
+Ci ho pensato tutta la notte. = I thought about it all night.
+Per ascoltarla ci vuole un vecchio registratore, e io non ce l'ho. | Per ascoltarla ci vuole un registratore vecchio, e io non ce l'ho. = To listen to it you need an old tape recorder, and I haven't got one.
+Non dirglielo: ci tiene troppo. | Non glielo dire: ci tiene troppo. = Don't tell her: it means too much to her.
+
+### Tocca a te | Come è nato un marchio
+it: Scegli un'azienda, un prodotto o un oggetto che usi ogni giorno e raccontane la storia a un amico: chi l'ha inventato, com'è cresciuto, che cosa ha cambiato nella vita della gente.
+en: Choose a company, a product or an object you use every day and tell a friend its story: who invented it, how it grew, what it changed in people's lives.
+- At least three double pronouns (me l'ha regalata, gliene ha parlato, se lo portano dietro…)
+- One «ci» that isn't a place (ci credeva, ci ha messo anni, non ci è riuscito)
+- Two «ne» (ne ha venduti, ne va fiero, non se ne accorge nessuno)
+- An expression of the week: dare retta, sul serio, non c'entra niente, stringere i denti…
+modello: La moka me l'ha regalata mia zia quando sono andato a vivere da solo, e da allora non me ne separo mai. L'ha inventata nel 1933 Alfonso Bialetti, un artigiano piemontese che lavorava l'alluminio. All'inizio ne vendeva poche, solo nei mercati della zona. È stato suo figlio Renato a crederci sul serio: ha messo sulla scatola un omino con i baffi, l'ha portato in televisione, e gli italiani se ne sono innamorati. Oggi ce n'è una in quasi tutte le case. Per fare un buon caffè ci vogliono cinque minuti e una regola sola, che mi ha insegnato mia zia: «Non lavarla mai con il detersivo. Dammi retta!»
