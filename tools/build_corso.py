@@ -184,7 +184,7 @@ def leggi_settimana(f):
             if r.strip(): avviso(f, n, 'riga fuori da un giorno')
             continue
         if sez is None:
-            m = re.match(r'(img|goal|breve|vedi|parla)\s*:\s*(.*)', r)
+            m = re.match(r'(img|goal|breve|vedi|parla|reg)\s*:\s*(.*)', r)
             if m: cur['campi'][m.group(1)].append(m.group(2).strip())
             elif r.strip(): avviso(f, n, f'campo non capito: {r[:50]}')
             continue
@@ -200,7 +200,7 @@ def componi(f, sett, g):
     if not esame and (n - 1) // 7 + 1 != sett['n']: avviso(f, g['riga'], f'il giorno {n} non è della settimana {sett["n"]}')
     d['titolo'] = g['titolo']
     if g['lingua']: d['lingua'] = g['lingua']
-    for k in ('img', 'goal', 'parla'):
+    for k in ('img', 'goal', 'parla', 'reg'):
         if c[k]: d[k] = c[k][0]
     if c['breve']: d['breve'] = c['breve']
     if c['vedi']: d['vedi'] = [x.strip() for x in ','.join(c['vedi']).split(',') if x.strip()]
@@ -391,6 +391,14 @@ def main():
             for e in d.get(lst, []):
                 if e['id'] in ids: avviso(file_di[d['g']], d['g'], f'giorno {d["g"]}: esercizio ripetuto ({e.get("q") or e.get("it") or e["id"]})')
                 ids[e['id']] = 1
+    # i rimandi «vedi:» devono esistere
+    dove = dict(gym='palestra', ref='riferimento', luogo='luoghi', dialogo='dialoghi', lettura='letture', cultura='cultura')
+    for d in giorni:
+        for v in d.get('vedi', []):
+            k, _, i = v.partition(':')
+            if k == 'verbo': buono = any(x['inf'] == i for x in kn['verbi'])
+            else: buono = k in dove and any(x['id'] == i for x in kn[dove[k]])
+            if not buono: avviso(file_di[d['g']], d['g'], f'giorno {d["g"]}: rimando che non esiste: {v}')
     # le parole-aiuto delle frasi da costruire
     intro = []
     for d in giorni:
