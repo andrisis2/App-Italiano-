@@ -2264,9 +2264,11 @@ function genereDi(v){
   return null;
 }
 // plural of a noun (regular patterns + the "pl" field for irregular ones)
+const SENZA_PLURALE = new Set(['salute','fame','sete','gente','sangue','latte','coraggio','pazienza','fretta','burro','miele','pepe','buonsenso','nord','sud','est','ovest','prole','sole']);
 function pluraleDi(v, sicuro){
   if(!v) return '';
   if(v.pl) return v.pl;
+  if(SENZA_PLURALE.has(v.it)) return '';
   if(sicuro){
     const w0 = String(v.it||'').trim();
     // -co/-go, -ca/-ga, -cia/-gia, -io: troppe eccezioni per indovinare
@@ -2368,10 +2370,10 @@ function gerundio(v){
 // fare, stare and their compounds) and -ire verbs not in the irregular list.
 // -ere verbs are too irregular (passato remoto, participle): only those in
 // knowledge.json are conjugated.
-const IRE_NO_ISC = new Set(['dormire','sentire','partire','aprire','offrire','soffrire','coprire','scoprire','seguire','servire','vestire','fuggire','bollire','avvertire','divertire','convertire','consentire','acconsentire','mentire','pentire','riaprire','ricoprire','inseguire','conseguire','proseguire','investire','rivestire','travestire','assentire','risentire','presentire','sovvertire','ripartire','rifuggire','sfuggire','invertire','pervertire','riempire','dissentire','riconvertire']);
+const IRE_NO_ISC = new Set(['dormire','sentire','partire','aprire','offrire','soffrire','coprire','scoprire','seguire','servire','vestire','fuggire','bollire','avvertire','divertire','convertire','consentire','acconsentire','mentire','pentire','riaprire','ricoprire','inseguire','conseguire','proseguire','investire','rivestire','travestire','assentire','risentire','presentire','sovvertire','ripartire','rifuggire','sfuggire','invertire','pervertire','riempire','dissentire','riconvertire','applaudire','tossire']);
 const IRE_IRREG = /^(ri|con|sov|a|di|inter|pre|pro|sopra|s|per|av)?(venire|uscire|dire|salire|morire|udire|cucire|apparire|comparire|scomparire|parire|riuscire)$/;
 const IRE_PP_ERTO = {aprire:'aperto', coprire:'coperto', offrire:'offerto', soffrire:'sofferto', scoprire:'scoperto', riaprire:'riaperto', ricoprire:'ricoperto', riscoprire:'riscoperto'};
-const AUX_ESSERE = new Set(['arrivare','entrare','tornare','ritornare','restare','diventare','partire','ripartire','andare','venire','uscire','riuscire','salire','scendere','sembrare','costare','durare','bastare','mancare','riuscire','nascere','morire','cadere','succedere','accadere','capitare','crescere','dimagrire','ingrassare','invecchiare','guarire','fuggire','scappare','sparire','apparire','scomparire','emergere','esplodere','affondare','annegare','piacere','dispiacere','occorrere','servire','esistere','dipendere','rimanere','stare','essere','evadere','svenire','sbocciare','impazzire','arrossire','ammalarsi','inciampare','atterrare','decollare','sfociare','appassire','avanzare']);
+const AUX_ESSERE = new Set(['arrivare','entrare','tornare','ritornare','restare','diventare','partire','ripartire','andare','venire','uscire','riuscire','salire','scendere','sembrare','costare','durare','bastare','mancare','riuscire','nascere','morire','cadere','succedere','accadere','capitare','crescere','dimagrire','ingrassare','invecchiare','guarire','fuggire','scappare','sparire','apparire','scomparire','emergere','esplodere','affondare','annegare','piacere','dispiacere','occorrere','servire','esistere','dipendere','rimanere','stare','essere','evadere','svenire','sbocciare','impazzire','arrossire','ammalarsi','inciampare','atterrare','decollare','sfociare','appassire','avanzare','affiorare','cascare','emigrare','immigrare','ingiallire','marcire','spuntare','garbare','precipitare','distare']);
 let _verbiAuto = null;
 function coniugaRegolare(inf, en){
   inf = String(inf||'').trim().toLowerCase();
@@ -2455,6 +2457,7 @@ function indiceForme(){
     add(v.base || v.inf, 'infinitive');
     if(v.rifl) _addForma(m, v.inf, Object.assign({}, base, {nota:'infinitive (reflexive)'}));
     Object.entries(v.coniugazioni||{}).forEach(([tk, forms])=>{
+      if(tk==='indic.passrem' && /[^aeiou]ei$/.test(forms[0]||'') && /ere$/.test(v.base||v.inf)){ const st = forms[0].slice(0,-1); add(st+'tti', 'passato remoto · io'); add(st+'tte', 'passato remoto · lui/lei'); add(st+'ttero', 'passato remoto · loro'); }
       (forms||[]).forEach((f,p)=>{ if(f) add(f, tk==='imperativo' ? `imperativo · ${IMPER_PRONOUNS[p].replace(/[()]/g,'')}` : `${tenseLabel(tk).toLowerCase()} · ${PERS_EN[p]}`); });
     });
     if(v.pp){
@@ -2472,7 +2475,7 @@ function indiceForme(){
     const base = {lemma:it, en:v.en, cat: pos==='noun' ? 'nome' : pos==='adjective' ? 'agg' : 'voce', voce:v};
     if(pos==='noun'){
       const g = genereDi(v);
-      _addForma(m, it, Object.assign({}, base, {nota: g ? `noun, ${GENERE_EN[g]} singular` : 'noun'}));
+      _addForma(m, it, Object.assign({}, base, {nota: g ? `noun, ${GENERE_EN[g]} ${v.np ? 'plural' : 'singular'}` : 'noun'}));
       const pl = pluraleDi(v);
       if(pl && pl!==it) _addForma(m, pl, Object.assign({}, base, {nota:`plural of «${it}»`}));
       if(g==='mf' && /a$/.test(it)) _addForma(m, it.slice(0,-1)+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`}));
@@ -2482,8 +2485,11 @@ function indiceForme(){
       _addForma(m, it, Object.assign({}, base, {nota:'adjective'}));
       if(/o$/.test(it)){ const s = it.slice(0,-1); const h = /[cg]$/.test(s) ? 'h' : '';
         _addForma(m, s+'a', Object.assign({}, base, {nota:`feminine of «${it}»`}));
-        const ci = /ico$/.test(it) && !/^(antico|carico)$/.test(it) || /^(greco|amico|nemico)$/.test(it);
+        const ci = /(ic|iac)o$/.test(it) && !/^(antico|carico|scarico|ubriaco|opaco)$/.test(it) || /^(greco|amico|nemico)$/.test(it);
         _addForma(m, /io$/.test(it) ? s : s+(h && !ci ? 'hi' : 'i'), Object.assign({}, base, {nota:`masculine plural of «${it}»`}));
+        _addForma(m, /[cg]io$/.test(it) ? s.slice(0,-1)+'e' : s+h+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`})); }
+      else if(/(ist|dalmat|belg|entusiast|idiot|ipocrit|cosmopolit|cid)a$/.test(it)){ const s = it.slice(0,-1), h = /[cg]$/.test(s) ? 'h' : '';
+        _addForma(m, s+'i', Object.assign({}, base, {nota:`masculine plural of «${it}»`}));
         _addForma(m, s+h+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`})); }
       else if(/e$/.test(it)) _addForma(m, it.slice(0,-1)+'i', Object.assign({}, base, {nota:`plural of «${it}»`}));
       return;
@@ -2545,7 +2551,7 @@ function analisiDerivata(k){
   // absolute superlative: bellissimo → bello, stanchissime → stanco, gentilissima → gentile
   let m = k.match(/^(.{2,}?)issim([oaie])$/);
   if(m){
-    const st = m[1], b = trova([st+'o', st+'e', st.replace(/h$/,'')+'o'], ['agg','avv','voce']);
+    const st = m[1], b = trova([st+'o', st+'e', st+'io', st.replace(/h$/,'')+'o'], ['agg','avv','voce']);
     if(b) return [{lemma:b.lemma, en:'very ' + primoSenso(b.en), cat: b.cat==='avv' ? 'avv' : 'agg', voce:b.voce,
       note:[`absolute superlative of «${b.lemma}» (‑issimo = very…)` + (b.cat!=='avv' ? `, ${FINALE_EN[m[2]]}` : '')]}];
   }
@@ -2559,22 +2565,179 @@ function analisiDerivata(k){
   }
   const n = numeroItaliano(k);
   if(n) return [{lemma:k, en:n.toLocaleString('en-GB'), cat:'num', note:['number written in words']}];
+  // ordinals: ventesimo, trecentotrentesimo
+  m = k.match(/^(.{4,}?)esim[oaie]$/);
+  if(m) for(const v of ['','o','a','e','i']){ const o = numeroItaliano(m[1]+v); if(o) return [{lemma:k, en:ordinaleEn(o), cat:'num', note:['ordinal number written in words']}]; }
+  return [];
+}
+const ordinaleEn = n => n.toLocaleString('en-GB') + (/1[123]$/.test(n) ? 'th' : ['th','st','nd','rd'][n % 10] || 'th');
+const numeroRomano = s => [...s].reduce((t, c, i, a)=>{ const V = {I:1,V:5,X:10,L:50,C:100}, x = V[c], y = V[a[i+1]]||0; return t + (x < y ? -x : x); }, 0);
+const SIGLE = {rai:'RAI, the state broadcaster', iva:'VAT', gra:'GRA, Rome\'s orbital motorway (Grande Raccordo Anulare)', mose:'MOSE, the flood barriers of the Venice lagoon', cap:'postcode', dna:'DNA', unesco:'UNESCO', nasa:'NASA', ue:'the EU', onu:'the UN', sos:'SOS', fiat:'Fiat, the Turin car maker', atm:'ATM, Milan\'s public transport company', cnr:'CNR, the national research council', istat:'ISTAT, the national statistics office', usa:'the USA', tv:'TV'};
+
+// clitics attached to infinitives, gerunds, participles and imperatives: dirglielo, facendolo, andiamoci, mettilo, dammela
+const CLITICI = /(glielo|gliela|glieli|gliele|gliene|mel[oaie]|tel[oaie]|cel[oaie]|vel[oaie]|sel[oaie]|mene|tene|cene|vene|sene|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)$/;
+const MONOSILLABI = {da:'dà', di:"di'", fa:'fa', sta:'sta', va:'va'}, INF_MONO = {da:'dare', di:'dire', fa:'fare', sta:'stare', va:'andare'};
+const PORTA_CLITICI = /infinitive|gerundio|participio|imperativo/;
+function analisiConClitici(k){
+  const idx = indiceForme(), provate = [];
+  const un = k.match(/(glie(?:l[oaie]|ne)|m[ei]|t[ei]|s[ei]|c[ei]|v[ei]|l[oaie]|gli|ne)$/);
+  if(!un) return [];
+  const m = k.match(CLITICI);
+  // «mettilo» = metti + lo (before trying met + ti + lo); «andarsene» = andar + se + ne
+  const tagli = [];
+  const corto = (k.match(/(glielo|gliela|glieli|gliele|gliene|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)$/)||[])[1];
+  if(corto) tagli.push([k.slice(0, -corto.length), corto]);
+  if(m && m[1] !== corto) tagli.push([k.slice(0, -m[1].length), m[1].replace(/^([mtcvs]e)(l[oaie]|ne)$/, '$1+$2')]);
+  if(corto){ const resto = k.slice(0, -corto.length), m2 = resto.match(/(mi|ti|si|ci|vi)$/); if(m2) tagli.push([resto.slice(0, -2), m2[1] + '+' + corto]); }
+  for(const [resto, cl] of tagli){
+    if(resto.length < 2) continue;
+    // dam-mi, dim-mi, fal-lo, stam-mi, vac-ci (the consonant doubles), di-glielo
+    const mono = Object.keys(MONOSILLABI).find(x=>resto === x + cl[0] || (resto === x && /^gli/.test(cl)));
+    if(mono){
+      const v = verbById(INF_MONO[mono]);
+      if(v) return [{lemma:v.inf, en:v.en||'', cat:'verbo', verbo:v, note:[`imperativo · tu + ${cl}`], clitici:cl}];
+    }
+    const cand = /r$/.test(resto) ? [resto + 'e', resto + 're', resto] : [resto];     // dir → dire, parlar → parlare, produr → produrre
+    for(const x of cand){
+      const hit = (idx.get(x)||[]).filter(a=>a.cat==='verbo');
+      provate.push(...hit.map(a=>[a, cl]));
+      const buoni = hit.filter(a=>a.note.some(n=>PORTA_CLITICI.test(n)));
+      const primi = buoni.filter(a=>a.note.some(n=>!/participio/.test(n) && PORTA_CLITICI.test(n)));
+      if(buoni.length) return (primi.length ? primi : buoni).map(a=>Object.assign({}, a, {note:a.note.filter(n=>PORTA_CLITICI.test(n)).map(n=>`${n} + ${cl}`), clitici:cl}));
+    }
+  }
+  return provate.length ? provate.slice(0,1).map(([a, cl])=>Object.assign({}, a, {note:a.note.map(n=>`${n} + ${cl}`), clitici:cl})) : [];
+}
+// words cut short: tutt', grand', dev', quattr' · saper, ingegner, buon cuor, ventun
+function analisiTronca(k){
+  const idx = indiceForme(), st = k.replace(/'$/, '');
+  if(st === k && !/[lnrm]$/.test(k) || st.length < 3) return [];
+  for(const v of (st === k ? ['e','o'] : ['o','a','e','i'])){
+    const hit = idx.get(st + v), n = !hit && numeroItaliano(st + v);
+    if(hit) return hit.map(a=>Object.assign({}, a, {note:[`short form of «${st + v}»`]}));
+    if(n) return [{lemma:st + v, en:n.toLocaleString('en-GB'), cat:'num', note:[`short form of «${st + v}»`]}];
+  }
   return [];
 }
 
-// clitics attached to infinitives, gerunds and imperatives: dirglielo, facendolo, andiamoci
-const CLITICI = /(glielo|gliela|glieli|gliele|gliene|mel[oaie]|tel[oaie]|cel[oaie]|vel[oaie]|sel[oaie]|mene|tene|cene|vene|sene|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)$/;
-function staccaClitici(w){
-  let resto = w, presi = [];
-  for(let k=0; k<2; k++){
-    const m = resto.match(CLITICI);
-    if(!m || resto.length - m[1].length < 3) break;
-    presi.unshift(m[1]); resto = resto.slice(0, -m[1].length);
+// Homographs («mostra»: an exhibition, or «he shows»? «russa»: Russian, or «he snores»?):
+// the words before and after decide. A low score comes first.
+// prev: undefined at the start of a sentence, ',' after a comma; next: '' at the end, ':' before a colon
+const DAVANTI_NOME = new Set("questo questa questi queste quest' quel quello quella quell' quei quegli quelle mio mia miei mie tuo tua tuoi tue suo sua suoi sue nostro nostra nostri nostre vostro vostra vostri vostre loro ogni qualche alcuni alcune alcun alcuna nessun nessuna nessun' altro altra altri altre primo prima primi prime ultimo ultima ultimi ultime molti molte tanti tante pochi poche parecchi parecchie troppi troppe certo certa certi certe quanti quante quale quali qualunque qualsiasi stesso stessa stessi stesse mezzo mezza doppio doppia tal tale tali vari varie diversi diverse entrambi entrambe proprio propria propri proprie".split(' '));
+const DAVANTI_VERBO = new Set("io tu lui lei noi voi egli ella essi chi non mi ti si ci vi ne me te se ve ce cui li glielo gliela glieli gliele gliene quando mentre perché chiunque dove finché appena sebbene benché affinché purché qualora".split(' '));
+const PREP_INFINITO = new Set("di a ad da per senza dopo oltre invece fino prima".split(' '));
+// what a determiner agrees with: m/f + s/p ('' = either)
+const ACCORDO = {};
+[['ms',"il lo un uno del dello al allo dal dallo nel nello sul sullo col questo quel quello mio tuo suo nostro vostro altro primo ultimo stesso nessun nessuno alcun qualcun certo mezzo tutto molto poco tanto troppo quanto proprio"],
+ ['fs',"la una un' della alla dalla nella sulla questa quella mia tua sua nostra vostra altra prima ultima stessa nessuna alcuna certa mezza tutta molta poca tanta troppa quanta propria"],
+ ['mp',"i gli dei degli ai agli dai dagli nei negli sui sugli coi questi quei quegli miei tuoi suoi nostri vostri altri primi ultimi stessi alcuni certi tutti molti pochi tanti troppi quanti vari diversi parecchi propri"],
+ ['fp',"le delle alle dalle nelle sulle queste quelle mie tue sue nostre vostre altre prime ultime stesse alcune certe tutte molte poche tante troppe quante varie diverse parecchie proprie"],
+ ['s',"l' dell' all' dall' nell' sull' quest' quell' ogni qualche qualunque qualsiasi tal tale quale"],
+ ['p',"due tre quattro cinque sei sette otto nove dieci undici dodici venti trenta quaranta cinquanta cento mille quali tali"]
+].forEach(([c, ww])=>ww.split(' ').forEach(w=>ACCORDO[w] = c));
+// gender and number of a noun, an adjective or a participle in this very form
+function generi(a, k){
+  const nota = a.note.join(' / '), v = a.voce;
+  if(a.cat==='nome' && v){
+    const g = genereDi(v), gg = g==='mf' ? ['m','f'] : [g || 'm'], pl = pluraleDi(v), out = [];
+    if(k===v.it.toLowerCase()) gg.forEach(x=>out.push(x + (v.np ? 'p' : 's')));
+    if(pl && k===pl.toLowerCase()) gg.forEach(x=>out.push((v.gpl || x) + 'p'));
+    if(/feminine plural/.test(nota)) out.push('fp');
+    return out;
   }
-  if(!presi.length) return null;
-  const cand = [resto];
-  if(/r$/.test(resto)) cand.unshift(resto + 'e', resto + 're');      // dir → dire, parlar → parlare, produr → produrre
-  return {cand, clitici:presi.join('+')};
+  if(a.cat==='agg' || /participio/.test(nota)){
+    const out = [];
+    if(/feminine of|passato, feminine/.test(nota)) out.push('fs');
+    if(/masculine plural|masc\. plural/.test(nota)) out.push('mp');
+    if(/feminine plural|fem\. plural/.test(nota)) out.push('fp');
+    if(/(^|\/ )plural of/.test(nota)) out.push('mp','fp');
+    if(!out.length) out.push(...(/o$/.test(k) ? ['ms'] : /e$/.test(k) ? ['ms','fs'] : ['ms','fs','mp','fp']));      // rosa, blu, pari
+    return out;
+  }
+  return [];
+}
+const concorda = (codice, gg) => !codice || gg.some(g=>g.includes(codice) || codice===g);
+let _ausiliari = null;
+const ausiliare = p => { if(!_ausiliari){ _ausiliari = {}; ['essere','avere'].forEach(i=>{ const v = verbById(i); if(v) Object.values(v.coniugazioni).forEach(ff=>ff.forEach(f=>{ if(f) _ausiliari[f] = i; })); }); Object.assign(_ausiliari, {stato:'essere', stata:'essere', stati:'essere', state:'essere', essere:'essere', esser:'essere', essendo:'essere', avere:'avere', aver:'avere', avendo:'avere', viene:'essere', venne:'essere', veniva:'essere', vengono:'essere', vennero:'essere', venivano:'essere'}); } return Object.prototype.hasOwnProperty.call(_ausiliari, p) ? _ausiliari[p] : ''; };
+const DI_SOLITO_NOME = new Set(['posto','punto','risposta','porto','numero','squadra','causa','figura']);          // not porre, pungere, rispondere, porgere, numerare…
+// after these an adjective or a participle: resta chiusa, sembra stanco, va cotta
+const COPULE = new Set(['restare','rimanere','sembrare','diventare','divenire','parere','risultare','stare','apparire']);
+const ANDARE_PASSIVO = /^(va|vanno|andava|andavano|andrà|andranno|andrebbe|andrebbero)$/;
+const FREQUENTI = new Set(['essere','avere','fare','dire','andare','stare','dare']);
+const analisiSemplice = p => indiceForme().get(p) || analisiTronca(p);
+function pesoAnalisi(a, k, prev, next){
+  // «chiuse», «prese»: a participle and a passato remoto at once → the better of the two
+  if(a.cat==='verbo' && a.note.length > 1){
+    const pp = a.note.filter(t=>/participio/.test(t)), altre = a.note.filter(t=>!/participio/.test(t));
+    if(pp.length && altre.length) return Math.min(pesoForma(Object.assign({}, a, {note:pp}), k, prev, next), pesoForma(Object.assign({}, a, {note:altre}), k, prev, next));
+  }
+  return pesoForma(a, k, prev, next);
+}
+function pesoForma(a, k, prev, next){
+  let x = (CAT_ORD[a.cat]??5) * 10;
+  if(!['verbo','nome','agg'].includes(a.cat)) return x - (a.lemma===k ? 1 : 0);
+  x += 5;
+  const n = a.cat==='nome', g = a.cat==='agg', v = a.cat==='verbo', nota = a.note.join(' / ');
+  const inf = v && /infinitive/.test(nota), pp = v && /participio/.test(nota);
+  const terza = v && a.note.some(t=>/^presente · (lui|loro|noi|voi)|^(imperfetto|futuro|passato remoto|condizionale|congiuntivo imperfetto) ·|gerundio/.test(t));
+  const io = v && !terza && a.note.some(t=>/^presente · io/.test(t)), debole = v && !inf && !pp && !terza && !io;      // (che) io numeri, (tu) segni
+  const finito = v && !inf && !pp;
+  if(a.lemma===k && !v) x -= 1;
+  if(v && FREQUENTI.has(a.lemma) && !debole) x -= 3;
+  if(io) x += 2.5;
+  if(debole) x += 2;
+  if(pp) x += .5;
+  if(n && DI_SOLITO_NOME.has(k)) x -= 4;
+  if(n && k==='morti' && a.lemma==='morte') x += 1;
+  // the word after
+  if(next !== undefined){
+    const q = normApo(next).toLowerCase(), qf = PAROLE_FUNZIONE[q], qc = qf ? qf[2]||'funz' : '';
+    const diNome = /^(di|del|dello|della|dei|degli|delle|d'|dell')$/.test(q);
+    if(n && diNome && !DAVANTI_VERBO.has(prev) && prev!=='che') x -= 1;
+    if(finito && /^(mi|ti|si|ci|vi|me|te|ce|ve|ne|gli)$/.test(q)) x += 3;                                                      // che figura ci faccio
+    if(n && prev==='che' && /^[!,]?$/.test(q)) x -= 1.5;                                                                       // che profumo!
+    if(finito && !debole && (qc==='art' || ACCORDO[q] && !/^(s|p)$/.test(ACCORDO[q]) || qc==='avv' && q!=='come')) x -= 1.5;
+    if(pp && /^(da|dal|dallo|dalla|dai|dagli|dalle|dall')$/.test(q)) x -= 1.5;
+    if(!qf && q.length > 1){
+      const dopo = analisiSemplice(q);
+      if(n && dopo.length && dopo.every(y=>y.cat==='verbo' && !/infinitive|participio/.test(y.note.join(' ')))) x -= 1.5;      // che lavoro fai
+      if(g && dopo.length && dopo.every(y=>y.cat==='nome')) x -= 1.5;                                                         // in piena notte
+    }
+    if(k==='numero' && n && (qc==='num' || /^\d/.test(q) || numeroItaliano(q))) return x - 9;
+    if(prev === undefined && n) x += q==='' ? -.5 : diNome ? -1 : (q===':' || q==='che' || /^\d/.test(q) || qc==='num' || q==='numero') ? -2 : 2;     // «Domanda numero uno», «Voto: dieci»
+  }
+  if(prev === undefined) return x - (terza ? 2 : io && next ? 2 : 0);
+  if(prev === ',') return x - (terza ? 1 : 0) + (n && next ? 1.5 : 0);
+  // the word before
+  const p = normApo(prev).toLowerCase(), pf = PAROLE_FUNZIONE[p], cat = pf ? pf[2]||'funz' : '', aus = ausiliare(p), acc = ACCORDO[p];
+  if(p==='da' && /^sol[oaie]$/.test(k)) return x - (g ? 6 : 0);
+  if(aus==='avere') return x - (pp ? 5 : n ? 1 : 0);
+  if(aus==='essere') return x - (pp ? 4 : g ? 4.5 : n ? 1 : 0);
+  const gg = finito || inf ? [] : generi(a, k);
+  // «lo» and «gli» before a plain consonant are pronouns: lo perdono, gli porto
+  if(p==='lo' && !/^(s[^aeiou]|z|gn|ps|pn|x|y|i[aeiou])/.test(k) || p==='gli' && !/^(s[^aeiou]|z|gn|ps|pn|x|y|[aeiou])/.test(k)) return x - (finito ? 5 : 0) + (n ? 1 : 0);
+  if(p==='che') return x - (finito ? 4 : 0);
+  if(DAVANTI_VERBO.has(p)) return x - (finito ? 5 : pp ? .5 : 0) + (n ? 1 : 0);
+  if(cat==='art' || acc || DAVANTI_NOME.has(p) || cat==='num'){
+    const ok = concorda(acc, gg), avverbio = /^(molto|poco|tanto|troppo|quanto|tutto|tutta|tutti|tutte|proprio)$/.test(p);
+    if(avverbio) return x - (n && ok && p!=='proprio' ? 2 : g ? 3 : pp ? 3 : finito ? 1 : 0);
+    if(finito && /^(lo|la|le|l')$/.test(p)) return x - 1;
+    return x - (n ? (ok ? 7 : -3) : g ? (ok ? 5 : 0) : pp ? (ok ? 2 : 0) : 0);
+  }
+  if(cat==='prep' || PREP_INFINITO.has(p)) return x - (inf && PREP_INFINITO.has(p) ? 4 : n ? 3 : g ? 1 : finito && !['tra','fra','dopo'].includes(p) ? -4 : 0);
+  if(cat==='avv' && p!=='come') return x - (pp ? 3 : g ? 3 : terza ? 2 : finito ? 1.5 : 0) + (n ? 2 : 0);
+  const di = pf ? [] : analisiSemplice(p);
+  const nomi = di.filter(y=>y.cat==='nome');
+  if(ANDARE_PASSIVO.test(p) || di.some(y=>y.cat==='verbo' && COPULE.has(y.lemma)) && !nomi.length) return x - (g ? 4 : pp ? 3.5 : inf ? 3 : n ? 1 : 0);
+  if(nomi.length || (!pf && !di.length && /^[A-ZÀ-Ý]/.test(prev))){
+    const cod = [].concat(...nomi.map(y=>generi(y, p))), stesso = !cod.length || gg.some(z=>cod.includes(z)), sing = !cod.length || cod.some(z=>/s$/.test(z)), plur = cod.some(z=>/p$/.test(z));
+    if(di.some(y=>y.cat==='verbo')) return x - (inf ? 3 : g ? (stesso ? 2.2 : 0) : pp ? (stesso ? 1.5 : 0) : terza ? 1 : n ? .8 : 0);      // «porta», «prese»: noun or verb
+    const numero = !cod.length || (/ · lui\/lei/.test(nota) && sing) || (/ · loro/.test(nota) && plur);
+    return x - (g ? (stesso ? 3.5 : -1) : pp ? (stesso ? 3 : 0) : terza ? (numero ? 3.2 : .5) : 0) + (n ? .5 : 0);
+  }
+  if(di.some(y=>y.cat==='agg')) return x - (n ? 3 : g ? 1 : pp ? 1 : terza ? 1 : 0);
+  if(di.some(y=>y.cat==='verbo')) return x - (inf ? 4 : n ? 1 : g ? 2 : pp ? 1 : 0);
+  return x - (terza ? 1.5 : g ? 1 : 0);
 }
 
 // Analysis of a word in context: the previous words help (after «che» a
@@ -2583,23 +2746,27 @@ function analizzaParola(tok, ctx){
   ctx = ctx || {};
   const k = normApo(String(tok)).toLowerCase();
   let an = (indiceForme().get(k) || []).map(a=>Object.assign({}, a, {note:a.note.slice()}));
-  if(!an.length){
-    const c = staccaClitici(k);
-    if(c){
-      for(const x of c.cand){
-        const hit = (indiceForme().get(x)||[]).filter(a=>a.cat==='verbo');
-        if(hit.length){ an = hit.map(a=>Object.assign({}, a, {note:a.note.map(n=>n + ` + ${c.clitici}`), clitici:c.clitici})); break; }
-      }
-    }
-  }
+  if(!an.length && /'$/.test(k)) an = (indiceForme().get(k.slice(0,-1)) || []).filter(a=>a.cat!=='nome').map(a=>Object.assign({}, a, {note:a.note.slice()}));      // de', fa', va'
+  if(!an.length && numeroItaliano(k)) an = analisiDerivata(k);
+  if(!an.length) an = analisiConClitici(k);
   if(!an.length) an = analisiDerivata(k);
+  if(!an.length) an = analisiTronca(k);
+  // Umberto II, il XVI secolo, Carlo V
+  if(/^[IVXLC]+$/.test(tok) && (!an.length && tok.length > 1 || (tok.length > 1 || /^[IVX]$/.test(tok)) && (/^[A-ZÀ-Ý][a-zà-ÿ]{2,}/.test(ctx.prev||'') || ctx.next==='secolo'))) an = [{lemma:tok, en:`${ordinaleEn(numeroRomano(tok))} (Roman numeral)`, cat:'num', note:[]}];
   const gramm = an.filter(a=>!['voce','gloss'].includes(a.cat));
   if(gramm.length) an = gramm.concat(an.filter(a=>['voce','gloss'].includes(a.cat) && !gramm.some(b=>b.lemma===a.lemma)));
-  an.sort((a,b)=>(CAT_ORD[a.cat]??5) - (CAT_ORD[b.cat]??5) || (b.lemma===k) - (a.lemma===k));
+  if(an.length > 1) an = an.map(a=>[pesoAnalisi(a, k, ctx.prev, ctx.next), a]).sort((a,b)=>a[0] - b[0]).map(x=>x[1]);
   const g = ctx.glossario && ctx.glossario.get ? ctx.glossario.get(k) : null;
   if(!an.length && g) an = [{lemma:tok, en:g, cat:'gloss', note:[]}];
-  if(!an.length && NOMI_PROPRI[k]) an = [{lemma:tok, en:NOMI_PROPRI[k], cat:'nomep', note:[]}];
-  if(!an.length && ctx.prev !== undefined && /^[A-ZÀ-Ý]/.test(tok)) an = [{lemma:tok, en:'proper noun (a name or a place)', cat:'nomep', note:[]}];
+  // names: Toscana, Croce, Nora. In the middle of a sentence a capital letter is a name; «ZUPPA» in capitals isn't
+  const maiuscola = /^[A-ZÀ-Ý]/.test(tok) && !(tok.length > 1 && tok === tok.toUpperCase());
+  if(maiuscola && NOMI_PROPRI[k]) an = [{lemma:tok, en:NOMI_PROPRI[k], cat:'nomep', note:[]}, ...an.filter(a=>['nome','agg'].includes(a.cat))];
+  else if(maiuscola && !an.length) an = [{lemma:tok, en:'proper noun (a name or a place)', cat:'nomep', note:[]}];
+  else if(!an.length && /^[A-ZÀ-Ý]{2,}$/.test(tok)) an = [{lemma:tok, en:SIGLE[k] || NOMI_PROPRI[k] || 'a name or an acronym', cat:'nomep', note:[]}];
+  else if(maiuscola && ctx.prev !== undefined && ['verbo','nome','agg'].includes(an[0].cat) && !MAIUSCOLE.has(k)){
+    const n = an.find(a=>a.cat==='nome' || a.cat==='agg');
+    an = n ? [Object.assign({}, n, {en:`${n.en} (here a name)`}), ...an.filter(a=>a!==n)] : [{lemma:tok, en:'proper noun (a name or a place)', cat:'nomep', note:[]}, ...an];
+  }
   if(an.length && g && !['art','prep'].includes(an[0].cat)) an[0] = Object.assign({}, an[0], {enCtx:g});
   // why this mood? a subjunctive after a trigger, a conditional in a hypothetical sentence
   let perche = '';
@@ -2613,7 +2780,10 @@ function analizzaParola(tok, ctx){
   }
   return {parola:tok, an, perche};
 }
+// common words often written with a capital letter: they keep their own meaning
+const MAIUSCOLE = new Set(['stato','stati','paese','paesi','lei','suo','sua','suoi','sue','chiesa','comune','repubblica','costituzione','parlamento','senato','camera','governo','regno','impero','dio','duomo','duce','papa','re','italiani','borsa','questura','stretto','risorgimento','resistenza','liberazione','natale','pasqua','capodanno','ferragosto','nord','sud','est','ovest','meridione','settentrione','quattrocento','cinquecento','seicento','settecento','ottocento','novecento','duecento','trecento','etruschi','longobardi','goti','sanniti','saraceni','romani','greci','arabi','normanni','signore','signora','signor','stella','borghese','settentrionale','inferno','paradiso','purgatorio','svizzera']);
 const NOMI_PROPRI = {
+  dover:'Dover', svizzera:'Switzerland', argentina:'Argentina', mosca:'Moscow', latina:'Latina, a city in southern Lazio', 'levi':'Levi (a surname)', croce:'Benedetto Croce, philosopher', londra:'London', parigi:'Paris', vienna:'Vienna', berlino:'Berlin', madrid:'Madrid', barcellona:'Barcelona', atene:'Athens', costantinopoli:'Constantinople', ravenna:'Ravenna', ferrara:'Ferrara', perugia:'Perugia', ancona:'Ancona', lecce:'Lecce', taranto:'Taranto', messina:'Messina', siracusa:'Syracuse', bergamo:'Bergamo', brescia:'Brescia', cremona:'Cremona', trento:'Trento', bolzano:'Bolzano', udine:'Udine', aosta:'Aosta', campobasso:'Campobasso', potenza:'Potenza', catanzaro:'Catanzaro', abruzzo:'Abruzzo', molise:'Molise', francia:'France', spagna:'Spain', germania:'Germany', austria:'Austria', inghilterra:'England', grecia:'Greece', albania:'Albania', africa:'Africa', america:'America', adriatico:'the Adriatic', tirreno:'the Tyrrhenian Sea', mediterraneo:'the Mediterranean', appennino:'the Apennines', appennini:'the Apennines',
   italia:'Italy', roma:'Rome', milano:'Milan', torino:'Turin', venezia:'Venice', firenze:'Florence', napoli:'Naples', genova:'Genoa', bologna:'Bologna', palermo:'Palermo', verona:'Verona', siena:'Siena', pisa:'Pisa', padova:'Padua', catania:'Catania', matera:'Matera', amalfi:'Amalfi', positano:'Positano', sorrento:'Sorrento', capri:'Capri', pompei:'Pompeii', assisi:'Assisi', bari:'Bari', trieste:'Trieste', mantova:'Mantua', parma:'Parma', modena:'Modena', cagliari:'Cagliari',
   sicilia:'Sicily', sardegna:'Sardinia', toscana:'Tuscany', lombardia:'Lombardy', piemonte:'Piedmont', campania:'Campania', puglia:'Apulia', liguria:'Liguria', veneto:'Veneto', lazio:'Lazio', umbria:'Umbria', calabria:'Calabria', basilicata:'Basilicata', vesuvio:'Vesuvius', etna:'Etna', stromboli:'Stromboli', dolomiti:'the Dolomites', alpi:'the Alps', tevere:'the Tiber', arno:'the Arno', europa:'Europe',
   dante:'Dante Alighieri, poet (1265–1321)', petrarca:'Petrarch, poet', boccaccio:'Boccaccio, writer', leonardo:'Leonardo da Vinci', michelangelo:'Michelangelo, sculptor and painter', raffaello:'Raphael, painter', brunelleschi:'Filippo Brunelleschi, architect of Florence\'s dome', galileo:'Galileo Galilei, scientist', colombo:'Christopher Columbus', garibaldi:'Giuseppe Garibaldi, hero of Italian unification', manzoni:'Alessandro Manzoni, novelist («I promessi sposi»)', verdi:'Giuseppe Verdi, composer', puccini:'Giacomo Puccini, composer', shakespeare:'Shakespeare', bernini:'Gian Lorenzo Bernini, sculptor', caravaggio:'Caravaggio, painter', machiavelli:'Niccolò Machiavelli', napoleone:'Napoleon',
@@ -3441,11 +3611,13 @@ function pagFrase(it, en, opts){
   }
   box.appendChild($(`<div class="sec-h" style="margin:4px 2px 0">Word by word</div>`));
   const list = $(`<div class="wbw"></div>`);
-  const toks = tokenizza(it).slice(0, 44);
-  let trig = null;
+  const toks = tokenizza(it).slice(0, 44), vicine = paroleVicine(normApo(it)).filter(x=>x.parola);
+  let trig = null, qui = 0;
   toks.forEach((w, i)=>{
     const cur = curata ? (curata.parti||[]).find(p=>normW(p.it)===normW(w)) : null;
-    const r = analizzaParola(w, {prev:toks[i-1], glossario:opts.glossario, trigger:trig});
+    const j = vicine.findIndex((x, n)=>n >= qui && x.tok===w), c = j >= 0 ? vicine[j] : {prev:toks[i-1]};
+    if(j >= 0) qui = j + 1;
+    const r = analizzaParola(w, {prev:c.prev, next:c.next, glossario:opts.glossario, trigger:trig});
     trig = aggiornaTrigger(trig, w, r, toks[i-1]);
     const a = r.an[0];
     const tr = cur ? cur.en : a ? (a.enCtx || a.en) : '';
@@ -3464,7 +3636,7 @@ function pagFrase(it, en, opts){
       alt.textContent = 'or: ' + r.an.slice(1,3).map(x=>`${x.en}${x.note.length ? ' ('+sintesiNote(x.note)[0]+')' : ''}`).join('; ');
       row.querySelector('.wbw-txt').appendChild(alt);
     }
-    const apri = ()=>sheetApri('The word', ()=>pagParola(w, tr, {glossario:opts.glossario, prev:toks[i-1]}));
+    const apri = ()=>sheetApri('The word', ()=>pagParola(w, tr, {glossario:opts.glossario, prev:c.prev, next:c.next}));
     row.onclick = apri;
     row.onkeydown = e=>{ if(e.key==='Enter'){ e.preventDefault(); apri(); } };
     list.appendChild(row);
@@ -3476,7 +3648,7 @@ function pagFrase(it, en, opts){
 function pagParola(w, en, opts){
   opts = opts || {};
   const box = $(`<div class="sh-page"></div>`);
-  const r = analizzaParola(w, {prev:opts.prev, glossario:opts.glossario});
+  const r = analizzaParola(w, {prev:opts.prev, next:opts.next, glossario:opts.glossario});
   const a = r.an[0];
   const lemma = a && a.cat!=='nomep' ? a.lemma : w;
   const tr = en || (a ? (a.enCtx || a.en) : '');
@@ -6093,17 +6265,15 @@ const LT_LIVELLI = [[1,'B2 · portraits of Italy'],[2,'C1 · essays, opinion, so
 // text → words you can tap (elisions stay attached: «dell'», «po'»)
 const RE_PAROLE = /[A-Za-zÀ-ÖØ-öø-ÿ]+['’]?|[^A-Za-zÀ-ÖØ-öø-ÿ]+/g;
 function testoCliccabile(host, testo, onTap, isGloss, prev0){
-  let prev = prev0;
-  (String(testo).match(RE_PAROLE) || []).forEach(tok=>{
-    if(!/[A-Za-zÀ-ÿ]/.test(tok)){ host.appendChild(document.createTextNode(tok)); if(/[.!?:;]/.test(tok)) prev = undefined; return; }
+  paroleVicine(testo, prev0).forEach(({tok, parola, prev, next})=>{
+    if(!parola){ host.appendChild(document.createTextNode(tok)); return; }
     const w = $(`<span class="lt-w" role="button" tabindex="0"></span>`);
     w.textContent = tok;
-    const p = prev;
+    w.dopo = next;
     if(isGloss && isGloss(tok)) w.classList.add('gl');
-    w.onclick = e=>{ e.stopPropagation(); onTap(w, tok.replace(/’/g,"'"), p); };
+    w.onclick = e=>{ e.stopPropagation(); onTap(w, tok.replace(/’/g,"'"), prev); };
     w.onkeydown = e=>{ if(e.key==='Enter'){ e.preventDefault(); w.onclick(e); } };
     host.appendChild(w);
-    prev = tok;
   });
 }
 function glossarioDi(l){
@@ -6111,11 +6281,31 @@ function glossarioDi(l){
   Object.entries((l && l.glossario)||{}).forEach(([k,v])=>m.set(normApo(k).toLowerCase(), v));
   return m;
 }
-function traduciParola(w, gl, prev){
-  const r = analizzaParola(w, {glossario:gl, prev});
+function traduciParola(w, gl, prev, next){
+  const r = analizzaParola(w, {glossario:gl, prev, next});
   const a = r.an[0];
   if(!a) return null;
-  return {en: a.enCtx || a.en, an:a, desc: a.cat==='gloss' || a.cat==='nomep' ? '' : descriviAnalisi(a, '')};
+  // the same form can also be another word: «la costa» / «costa caro»
+  const altre = ['verbo','nome','agg'].includes(a.cat) && !a.enCtx ? r.an.slice(1).filter(x=>['verbo','nome','agg'].includes(x.cat) && primoSenso(x.en)!==primoSenso(a.en)).slice(0,2).map(x=>`${primoSenso(x.en)} (${CAT_NOME[x.cat]})`) : [];
+  return {en: a.enCtx || a.en, an:a, altre, desc: a.cat==='gloss' || a.cat==='nomep' ? '' : descriviAnalisi(a, '')};
+}
+// every word of a text with its neighbours: prev is undefined at the start of a sentence and ',' after
+// a comma; next is '' at the end of a sentence, ':' or ',' before those marks, undefined when unknown
+function paroleVicine(testo, prev0){
+  const toks = String(testo).match(RE_PAROLE) || [], out = [];
+  let prev = prev0;
+  toks.forEach((tok, i)=>{
+    if(!/[A-Za-zÀ-ÿ]/.test(tok)){
+      if(/[.!?:;«“…—]/.test(tok)) prev = undefined; else if(/,/.test(tok)) prev = ','; else if(/\d/.test(tok)) prev = tok.trim();
+      out.push({tok}); return;
+    }
+    const dopo = toks[i+1], m = dopo && !/[A-Za-zÀ-ÿ]/.test(dopo) ? dopo.trim() : '';
+    let next = m ? (/^[.!?;…»”)]/.test(m) ? '' : m[0]) : dopo===undefined || (toks[i+2]===undefined && !/['’]$/.test(tok)) ? undefined : /[A-Za-zÀ-ÿ]/.test(dopo) ? dopo : toks[i+2];
+    if(/^[«“"(—–-]$/.test(next||'')) next = undefined;
+    out.push({tok, parola:true, prev, next: next===undefined ? undefined : next.replace(/’/g,"'")});
+    prev = tok;
+  });
+  return out;
 }
 // popover under a tapped word: translation, analysis, Listen / Explain / Save
 function popParola(el, parola, opts){
@@ -6124,12 +6314,13 @@ function popParola(el, parola, opts){
   document.querySelectorAll('.lt-w.on,.tutor-word.on').forEach(p=>p.classList.remove('on'));
   el.classList.add('on');
   const pc = opts.parolaCorso;                      // a word of the day of the course: its own card
-  const tr = traduciParola(parola, opts.glossario, opts.prev);
+  const tr = traduciParola(parola, opts.glossario, opts.prev, el.dopo);
   const pop = $(`<div class="pop" role="dialog"><b></b><div class="pop-en"></div><div class="pop-an"></div><div class="pop-row"></div></div>`);
   pop.querySelector('b').textContent = pc ? pc.it : parola;
   pop.querySelector('.pop-en').textContent = pc ? pc.en : tr ? tr.en : 'Not in the app\'s dictionary: see the translation of the sentence.';
   if(pc ? pc.nota : tr && tr.desc) pop.querySelector('.pop-an').textContent = pc ? pc.nota : tr.desc; else pop.querySelector('.pop-an').remove();
   const row = pop.querySelector('.pop-row');
+  if(!pc && tr && tr.altre.length){ const o = $(`<div class="pop-an"></div>`); o.textContent = 'elsewhere also: ' + tr.altre.join('; '); pop.insertBefore(o, row); }
   if(opts.frase){
     const f = $(`<div class="pop-fr"><small>The whole sentence</small><span></span></div>`);
     f.querySelector('span').textContent = opts.frase.en;
@@ -6142,7 +6333,7 @@ function popParola(el, parola, opts){
   sg.onclick = e=>{
     e.stopPropagation(); chiudi();
     if(/\s/.test(parola) && opts.frase) spiega(opts.frase.it, opts.frase.en, {glossario:opts.glossario, tag:opts.tag});
-    else sheetApri('The word', ()=>pagParola(parola, tr ? tr.en : '', {glossario:opts.glossario, prev:opts.prev}));
+    else sheetApri('The word', ()=>pagParola(parola, tr ? tr.en : '', {glossario:opts.glossario, prev:opts.prev, next:el.dopo}));
   };
   row.append(sp, sg);
   if(opts.daQui){
