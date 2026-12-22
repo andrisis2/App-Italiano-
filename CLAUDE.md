@@ -46,7 +46,7 @@ Il JS è diviso in sezioni, nell'ordine in cui compaiono nel file:
 | Sezione | Contenuto principale |
 |---------|----------------------|
 | core | `$`, `esc`, `ic()` (icone), `speak`/`pickVoice` (TTS), SRS (`italiano_srs_v1`), impostazioni, XP (`xpTotale`), attività giornaliera, errori |
-| lingua | articoli (`articolo`, `articoloInd`), genere/plurale (`genereDi`, `pluraleDi`), motore di coniugazione (`conjForm`, `coniugaRegolare` per i verbi regolari -are/-ire), indice di tutte le forme (`indiceForme`), `analizzaParola` (forme, clitici, superlativi -issimo, avverbi -mente, numeri in lettere, nomi propri), `tokenizza`, `PAROLE_FUNZIONE` |
+| lingua | articoli (`articolo`, `articoloInd`), genere/plurale (`genereDi`, `pluraleDi`), motore di coniugazione (`conjForm`, `coniugaRegolare` per i verbi regolari -are/-ire), indice di tutte le forme (`indiceForme`), `analizzaParola(tok, ctx)` (forme, clitici, forme tronche, superlativi -issimo, avverbi -mente, numeri in lettere e romani, ordinali, sigle, nomi propri), `paroleVicine(testo)` + `pesoAnalisi` (gli omografi si scelgono dalle parole vicine: vedi «Analisi delle parole»), `tokenizza`, `PAROLE_FUNZIONE` |
 | ui | `renderHome()` (tab Practice/Theory, scheda «Install the app»), `installaApp()` / `guidaInstallazione()` (installazione: prompt nativo su Android/desktop, guida passo-passo Condividi → «Aggiungi a Home» su iPhone, dove non esiste un prompt), `start(mode)` (router), `header`, `navigateTo` (back), `illIMG(id, piccola)` (le illustrazioni), `aggiornaCielo()` (panorama in testa secondo l'ora e il tema) |
 | spiega | `spiega(it, en)`: il bottom-sheet «Explain» con l'analisi parola per parola e i perché del modo verbale |
 | vocab | `runVocabolario()` (dizionario + ricerca online), `runVerbi()`, `runVerboDetail()` |
@@ -98,6 +98,9 @@ giorni il test del modulo, il giorno 365 l'esame e il diploma. Nessun giorno è 
 - Le **venti schede delle regioni** (storia, date, gente, tavola, parole) stanno in `corso/regioni.txt`
   e finiscono in `corso.json` → `regioni`; `python3 tools/build_corso.py --solo regioni` le controlla.
   In app: `runRegioni`, `runRegione(id)`, `runQuizRegioni` (di che regione è?), `runQuizRegione(id)`.
+- Un giorno può avere la foto di un altro luogo (l'elenco è in `corso/STATO.md`): per questo ogni
+  immagine in testa al giorno porta la targhetta con il nome di quello che si vede (`targaLuogo`),
+  e un tocco apre la sua scheda nell'Atlante.
 
 ## Struttura di `knowledge.json`
 
@@ -105,7 +108,8 @@ giorni il test del modulo, il giorno 365 l'esame e il diploma. Nessun giorno è 
 {
   "meta":        { project, level, version, updated },
   "dizionario":  [{ id, it, en, pos, tag[], g ('m'|'f'|'mf'), pl?, gpl?, livello? ('C1') }],  // parole da studiare (flashcard)
-  "lessico":     [{ id 'x…', it, en, pos, g?, pl? }],   // parole di base e specialistiche: solo per l'analisi, NON nelle flashcard
+  "lessico":     [{ id 'x…', it, en, pos, g?, pl?, np? }],   // parole di base e specialistiche: solo per l'analisi, NON nelle flashcard
+                 // np: true = nome che esiste solo al plurale (gli occhiali, le nozze): `pl` ripete la stessa parola
   "verbi":       [{ inf, en, gruppo, coniugazioni{ 'indic.pres': [6 forme], … }, pp, aux, ger?, rifl? }],
   "frasi":       [{ id, it, en, tag, difficolta (1|2|3) }],
   "riferimento": [ sezioni di grammatica ],
@@ -122,7 +126,20 @@ giorni il test del modulo, il giorno 365 l'esame e il diploma. Nessun giorno è 
 - In app `DB.voci` è costruito da `montaVoci()`: `dizionario` + le parole salvate dall'utente.
 - I verbi regolari del dizionario e del lessico che non sono in `verbi` vengono coniugati
   automaticamente (`verbiAuto()`); i verbi in -ere e gli irregolari vanno messi in `verbi`.
+- Il file si modifica aggiungendo o cambiando le singole righe: non riscriverlo tutto con uno script
+  (cambierebbero la formattazione e il diff di tutto il file).
 - `luoghi[].ill` e `percorso[].ill` sono id di immagini in `img/luoghi/` (`<ill>.webp` e `<ill>-s.webp`).
+
+### Analisi delle parole (tocca-e-traduci ed «Explain»)
+Ogni parola di ogni testo si tocca e si traduce. Se una parola delle storie resta senza traduzione,
+va aggiunta in `lessico` (o in `verbi`), non risolta con un caso speciale nel codice.
+- `paroleVicine(testo)` dà a ogni parola quella prima e quella dopo (`prev` è `undefined` all'inizio
+  di frase; `next` è `''` alla fine). `analizzaParola(tok, {prev, next, glossario})` raccoglie tutte
+  le analisi possibili e `pesoAnalisi` le ordina, punteggio basso per primo: accordo con l'articolo
+  (`ACCORDO`), nome dopo le preposizioni, infinito dopo «per / a / di», participio dopo l'ausiliare…
+- Il fumetto mostra il senso scelto e sotto «elsewhere also: …» con gli altri possibili.
+- Una regola nuova sposta migliaia di parole: prima di tenerla, confrontare l'analisi di tutte le
+  storie prima e dopo, e leggere le differenze.
 
 ## Immagini
 Le illustrazioni sono **foto libere di Wikimedia Commons con un tocco d'acquarello appena

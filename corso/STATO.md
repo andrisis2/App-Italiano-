@@ -92,8 +92,16 @@ sorgenti e `corso.json`.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
 
+## Regioni e parole
+- Le venti schede delle regioni (`corso/regioni.txt`) sono **complete**: storia, date, gente, tavola, parole, quiz.
+- Le parole delle storie che non sono nel corso stanno in `knowledge.json` → `lessico` / `verbi`: restano senza
+  traduzione solo una cinquantina di occorrenze su oltre centomila (dialetto, inglese, onomatopee).
+
 ## Illustrazioni provvisorie
-Giorni che usano l'immagine di un altro luogo, da sostituire quando si fanno quelle nuove con `tools/dipingi.py`:
+Giorni che usano l'immagine di un altro luogo (la targhetta sull'immagine dice quale), da sostituire quando si fanno
+quelle nuove con `tools/dipingi.py`. Per il Molise la candidata è `File:Termoli - veduta 01.jpg` (Luca Aless, CC BY-SA 4.0:
+il borgo sulle mura, davanti al mare); il 22/12/2026 Commons rifiutava di dare le foto, e la scheda della regione usa
+intanto il tartufo bianco.
 135 Carrara, 142 Gubbio, 143 Perugia, 144 Baci, 146 Trasimeno, 149 Spoleto, 151 Marmore, 152 Solomeo, 153 Città di
 Castello, 157 Recanati, 158 Rossini, 159 Montessori, 160 Fabriano, 162 Ancona, 163 Loreto, 164 Castelfidardo, 165
 Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta Pia, 193 Pasolini, 194 Testaccio,

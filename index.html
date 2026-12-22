@@ -2692,6 +2692,7 @@ function pesoForma(a, k, prev, next){
   if(pp) x += .5;
   if(n && DI_SOLITO_NOME.has(k)) x -= 4;
   if(n && k==='morti' && a.lemma==='morte') x += 1;
+  if(v && a.lemma==='correre' && /^corress/.test(k) && (prev===undefined || /^(si|mi|ti|ci|lo|la|li|le|gli|l'|,)$/i.test(normApo(prev)) || /^[A-ZÀ-Ý]/.test(next||''))) x += 6;      // «si corresse»: correggere
   // the word after
   if(next !== undefined){
     const q = normApo(next).toLowerCase(), qf = PAROLE_FUNZIONE[q], qc = qf ? qf[2]||'funz' : '';
@@ -2937,7 +2938,7 @@ const PAROLE_FUNZIONE = {
   'ore':['hours · o\'clock','plural of «ora»: alle ore dieci = at ten o\'clock','funz'], 'mezza':['half','«e mezza» = half past: le tre e mezza','funz'],
   'primo':['first','ordinal number','funz'], 'quinto':['fifth','ordinal number','funz'], 'sesto':['sixth','ordinal number','funz'], 'settimo':['seventh','ordinal number','funz'], 'ottavo':['eighth','ordinal number','funz'], 'nono':['ninth','ordinal number','funz'], 'decimo':['tenth','ordinal number','funz'],
   'frattempo':['meantime','«nel frattempo» = in the meantime','avv'], 'seppure':['even if, albeit','+ subjunctive (formal)','cong'], 'stante':['given','«ciò stante» = that being so (bureaucratic)','funz'], 'lungi':['far','«lungi da me» = far be it from me (literary)','avv'], 'dirotto':['heavily','«piovere a dirotto» = to pour down','avv'], 'erta':['alert','«stare all\'erta» = to be on the alert','funz'], 'tange':['affects','«non mi tange» = it doesn\'t bother me (literary)','funz'],
-  'eccolo':['here it is, here he is','ecco + lo','avv'], 'eccola':['here it is, here she is','ecco + la','avv'], 'eccoli':['here they are','ecco + li','avv'], 'eccole':['here they are (f.)','ecco + le','avv'], 'eccomi':['here I am','ecco + mi','avv'], 'eccoci':['here we are','ecco + ci','avv'],
+  'eccolo':['here it is, here he is','ecco + lo','avv'], 'eccola':['here it is, here she is','ecco + la','avv'], 'eccoli':['here they are','ecco + li','avv'], 'eccole':['here they are (f.)','ecco + le','avv'], 'eccomi':['here I am','ecco + mi','avv'], 'eccoci':['here we are','ecco + ci','avv'], 'eccone':['here is one, here are some','ecco + ne','avv'],
   'dimmi':['tell me','imperative «di\'» + «mi» (the m doubles)','funz'], 'dammi':['give me','imperative «da\'» + «mi»','funz'], 'fammi':['let me · make me','imperative «fa\'» + «mi»: fammi sapere = let me know','funz'], 'dillo':['say it','«di\'» + «lo»','funz'], 'fallo':['do it','«fa\'» + «lo»','funz'], 'stammi':['(you) stay … for me','«sta\'» + «mi»: stammi bene = take care','funz'],
   'cin':['cheers','«cin cin!» = cheers!','funz'], 'ciao':['hi, bye','','funz'], 'prego':['you\'re welcome · please','','funz'], 'scusi':['excuse me (formal)','imperative of «scusare», Lei form','funz'], 'scusa':['sorry, excuse me · excuse','informal imperative, or the noun «excuse»','funz'],
   'ice':['ice','English: «ice cream»','funz'], 'cream':['cream','English: «ice cream»','funz'], 'last':['last','English, used in Italian: «last minute»','funz'], 'minute':['minute','English: «last minute» = at the last minute','funz'], 'kipferl':['kipferl','Austrian crescent pastry, ancestor of the croissant','funz'],
@@ -3730,25 +3731,43 @@ function makeNounBlock(v){
   if(g && g!=='mf') wrap.appendChild($(`<p class="muted" style="text-align:left;margin:0;font-size:12.5px">${GENERE_EN[g]}${v.pl ? ' · irregular plural' : ''}${v.nota ? ' · ' + esc(v.nota) : ''}</p>`));
   return wrap;
 }
-// sentences of the app that contain a word
+// Sentences that contain a word in that very sense: forms and neighbours are analysed, so that «la corsa»
+// doesn't bring up «un corso di cucina». The stories already read in the course come first.
 function frasiConParola(it){
-  const w = normW(it);
-  if(!w) return [];
-  const radice = w.length>=6 ? w.slice(0, -2) : w.length>=4 ? w.slice(0, -1) : w;
-  const tutte = [
+  const w = normW(it), base = w.replace(/rsi$/, 're'), out = [], visti = new Set();
+  if(!w) return out;
+  let va;
+  if(/\s/.test(w)){                                      // an expression: the same words in a row
+    const re = new RegExp('(^|[^a-zà-ÿ])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-zà-ÿ])');
+    va = t => re.test(normW(t));
+  } else {
+    const suo = a => a.lemma===it || a.lemma===w || a.lemma===base, forme = new Set([w]);
+    indiceForme().forEach((an, k)=>{ if(an.some(suo)) forme.add(k); });
+    const sua = x => { const an = analizzaParola(x.tok, {prev:x.prev, next:x.next}).an; return an.length ? suo(an[0]) : normW(x.tok)===w; };
+    va = t => (String(t).match(RE_PAROLE)||[]).some(x=>forme.has(normW(x))) && paroleVicine(t).some(x=>x.parola && forme.has(normW(x.tok)) && sua(x));
+  }
+  const frase = (it, en)=>{                              // a line of dialogue may open a quotation and not close it
+    const intere = t => (t.match(/[«“]/g)||[]).length === (t.match(/[»”]/g)||[]).length;
+    return {it: intere(it) ? it : it.replace(/[«»]/g, ''), en: intere(en) ? en : en.replace(/[“”]/g, '')};
+  };
+  const letti = CORSO ? CORSO.giorni.filter(d=>{ const f = passiFattiG(d.g); return f.has('storia') || f.has('romanzo'); }).reverse()
+    .flatMap(d=>(d.storia||[]).map(r=>frase(nudo(r[0]), r[1]))) : [];
+  const altre = [
     ...(DB.frasi||[]).map(f=>({it:f.it, en:f.en})),
     ...(DB.dialoghi||[]).flatMap(d=>d.battute.map(b=>({it:b.it, en:b.en}))),
     ...(DB.anatomia||[]).map(f=>({it:f.it, en:f.en})),
     ...(DB.frasario||[]).map(f=>({it:f.it, en:f.en})),
+    ...(DB.letture||[]).flatMap(l=>l.frasi.map(f=>({it:f.it, en:f.en}))),
   ];
-  const esatte = [], simili = [];
-  tutte.forEach(f=>{
-    const ws = tokenizza(f.it).map(normW);
-    if(ws.includes(w)) esatte.push(f);
-    else if(radice.length>=4 && ws.some(x=>x.startsWith(radice))) simili.push(f);
-  });
-  const seen = new Set();
-  return [...esatte, ...simili].filter(f=>!seen.has(f.it) && seen.add(f.it)).slice(0, 6);
+  const prendi = (elenco, quante)=>{
+    for(const f of elenco){
+      if(out.length >= quante) return;
+      if(visti.has(f.it) || f.it.length > 180 || !va(f.it)) continue;
+      visti.add(f.it); out.push(f);
+    }
+  };
+  prendi(letti, 3); prendi(altre, 6); prendi(letti, 6);
+  return out;
 }
 
 // ---------- reusable buttons ----------
@@ -6369,7 +6388,10 @@ function popParola(el, parola, opts){
   const pw = Math.min(300, window.innerWidth - 24);
   pop.style.maxWidth = pw + 'px';
   pop.style.left = Math.max(12, Math.min(window.innerWidth - pw - 12, rc.left + window.scrollX + rc.width/2 - pw/2)) + 'px';
-  pop.style.top = (rc.bottom + window.scrollY + 8) + 'px';
+  // under the word; above it when there is no room left below
+  const alto = pop.offsetHeight, sopra = rc.top - alto - 8, resta = window.innerHeight - rc.bottom - 8 - alto;
+  pop.style.top = ((resta < 16 && sopra > 62 ? sopra : rc.bottom + 8) + window.scrollY) + 'px';
+  if(resta < 16 && sopra <= 62) window.scrollBy({top: 20 - resta, behavior:'smooth'});
   if(opts.speak !== false) speak(pc ? pc.it : parola);
   const fuori = ev=>{ if(!pop.contains(ev.target) && ev.target!==el) chiudi(); };
   setTimeout(()=>document.addEventListener('pointerdown', fuori, true), 0);

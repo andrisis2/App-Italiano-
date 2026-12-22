@@ -5265,7 +5265,11 @@
   {"id":"x3189","it":"nduja","en":"spicy spreadable salami from Calabria","pos":"noun","g":"f"},
   {"id":"x3190","it":"tirolese","en":"Tyrolean","pos":"adjective"},
   {"id":"x3191","it":"covare","en":"to brood, to hatch","pos":"verb"},
-  {"id":"x3192","it":"arbëresh","en":"the Albanian-speaking communities of southern Italy","pos":"other"}
+  {"id":"x3192","it":"arbëresh","en":"the Albanian-speaking communities of southern Italy","pos":"other"},
+  {"id":"x3193","it":"calcolare","en":"to calculate, to reckon","pos":"verb"},
+  {"id":"x3194","it":"lenzuoli","en":"sheets, one by one («le lenzuola» = the pair on a bed)","pos":"noun","g":"m","pl":"lenzuoli","np":true},
+  {"id":"x3195","it":"giobba","en":"job, in the Italian of the emigrants in America","pos":"noun","g":"f","pl":"giobbe"},
+  {"id":"x3196","it":"perchè","en":"«perché» with an open e, as they say it in Milan","pos":"other"}
  ],
  "verbi":[
   {"inf":"essere","en":"to be","gruppo":"irr","coniugazioni":{"indic.pres":["sono","sei","è","siamo","siete","sono"],"indic.imperf":["ero","eri","era","eravamo","eravate","erano"],"indic.futuro":["sarò","sarai","sarà","saremo","sarete","saranno"],"cong.pres":["sia","sia","sia","siamo","siate","siano"],"cong.imperf":["fossi","fossi","fosse","fossimo","foste","fossero"],"cond.pres":["sarei","saresti","sarebbe","saremmo","sareste","sarebbero"],"indic.passrem":["fui","fosti","fu","fummo","foste","furono"],"imperativo":["","sii","sia","siamo","siate","siano"]},"pp":"stato","aux":"essere"},
