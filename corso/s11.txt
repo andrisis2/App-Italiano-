@@ -1,0 +1,552 @@
+# Settimana 11 | Il Veneto di terraferma | Who said what | Veneto
+
+## 71 | Giulietta non abita qui | Dice che viene: il discorso indiretto al presente
+img: giulietta
+goal: Pass on what somebody is saying: dice che viene, mi chiede se ho tempo, mi dice di aspettare.
+breve: Main verb in the **present** → the tense doesn't move: *«Vengo» → Dice che **viene***.
+breve: Only the **people** change: *«Ti amo» → Dice che **mi** ama*.
+breve: Orders → ***di* + infinitive**: *«Aspettami» → Mi dice **di aspettarlo***. Yes/no questions → **se**.
+vedi: gym:g09, ref:r006, luogo:giulietta, lettura:l03
+parla: Se dovessi scrivere una lettera a Giulietta, che cosa le chiederesti?
+
+### Storia
+Il martedì tocca a me rispondere per Giulietta. = On Tuesdays it's my turn to answer on Juliet's behalf.
+Le lettere arrivano a migliaia, da tutto il mondo; sulla *busta* c'è scritto solo «Giulietta, Verona», e il *postino* sa dove portarle. = Letters arrive by the thousand, from all over the world; on the envelope it just says "Juliet, Verona", and the postman knows where to take them.
+Un ragazzo di Seul mi scrive che ama la sorella del suo migliore amico, e mi chiede se deve dirglielo. = A boy from Seoul writes to me that he loves his best friend's sister, and asks me whether he should tell her.
+Una signora di Leeds dice che suo marito non le parla da anni, e che lei gli risponde lo stesso. = A lady from Leeds says that her husband hasn't spoken to her for years, and that she answers him all the same.
+Una bambina mi dice di mangiare di più, perché nel film sono troppo magra. = A little girl tells me to eat more, because in the film I'm too thin.
+
+Fuori, nel cortile, i turisti fotografano il balcone. = Outside, in the courtyard, tourists take photos of the balcony.
+La guida spiega che è medievale, ed è quasi vero: la pietra sì, ma il balcone lo hanno montato negli anni Trenta. = The guide explains that it's medieval, and that's almost true: the stone is, but the balcony was put together in the 1930s.
+La storia, poi, è *inventata di sana pianta|inventare di sana pianta*: l'ha scritta un soldato vicentino, Luigi Da Porto, paralizzato da una ferita al collo. = As for the story, it's made up from scratch: it was written by a soldier from Vicenza, Luigi Da Porto, paralysed by a wound to his neck.
+Shakespeare l'ha presa in prestito, e a Verona non ha mai messo piede. = Shakespeare borrowed it, and never set foot in Verona.
+
+E allora perché rispondo? = So why do I answer?
+Perché ogni busta dice la stessa cosa: che qualcuno, *da qualche parte*, ha bisogno di *confidarsi*. = Because every envelope says the same thing: that someone, somewhere, needs to confide in somebody.
+Al ragazzo di Seul scrivo di *farsi coraggio*. = I write to the boy from Seoul to pluck up his courage.
+Alla signora di Leeds, invece, chiedo come si chiama. = As for the lady from Leeds, I ask her what her name is.
+? Che lavoro fa chi racconta, il martedì? {Risponde alle lettere per Giulietta | Fa la guida | Porta la posta}
+? Quando è stato montato il balcone? {Negli anni Trenta del Novecento | Nel Trecento | Ai tempi di Shakespeare}
+? Chi ha scritto per primo la storia? {Un soldato ferito | Shakespeare | Un monaco di Verona}
+
+### Lingua
+#### The easy half
+When the reporting verb is in the present (*dice, mi scrive, racconta, spiega*), Italian tenses **don't move**. You only move the camera: *io* becomes *lui/lei*, *tu* becomes *io*.
+
+| Direct | Reported |
+|---|---|
+| *«**Sono** stanca.»* | *Dice che **è** stanca.* |
+| *«**Ti** ho visto.»* | *Dice che **mi** ha visto.* |
+| *«Verr**ò** con i **miei** amici.»* | *Dice che verr**à** con i **suoi** amici.* |
+---
+#### Three doors
+1. **Statement → che**: *Dice **che** parte.*
+2. **Yes/no question → se**: *«Hai fame?» → Mi chiede **se** ho fame.* Other questions keep their word: *Mi chiede **dove** abito, **perché** rido, **che cosa** voglio.*
+3. **Order, advice, request → di + infinitive**: *«Vieni!» → Mi dice **di venire**. «Non toccare!» → Mi dice **di non toccare**.*
+
+> English drops *that* freely: *She says (that) she's tired*. Italian never drops **che**.
+
+#### Dire, raccontare, parlare
+*Dire **qualcosa a** qualcuno · raccontare **una storia** · parlare **di** qualcosa **con** qualcuno.* You can't *raccontare che ore sono*, and you can't *parlare una storia*.
+
+### Parole
+la busta = envelope; (plastic) bag [f]
+il postino = postman [m]
+inventare di sana pianta = to make something up from scratch [espr]
+da qualche parte = somewhere [avv; da nessuna parte, nowhere; dappertutto, everywhere]
+confidarsi = to confide [v; confidarsi con qualcuno]
+farsi coraggio = to pluck up courage [espr; coraggio!, chin up!]
+
+### Esercizi
+? «Ho sonno.» → Luca dice che ___ sonno. {ha | ho | aveva} = Luca says he's sleepy.
+? «Vuoi venire?» → Mi chiede ___ voglio andare con lui. {se | che | di} = He asks me whether I want to go with him.
+? «Non aprire!» → Mi dice ___ aprire. {di non | che non | non di} = She tells me not to open.
+? «Ti chiamo io.» → Anna dice che ___ chiama lei. {mi | ti | si} = Anna says she'll call me.
+> Riferisci: Marco: «I miei genitori sono a Verona». → Marco dice che i ___ genitori sono a Verona. → suoi = Marco says his parents are in Verona.
+> Riferisci: Mia madre: «Mangia di più!» → Mia madre mi dice ___ di più. → di mangiare = My mother tells me to eat more.
+> Riferisci: Il postino: «Dove abiti?» → Il postino mi chiede ___. → dove abito = The postman asks me where I live.
+! Dice è stanca e resta a casa. → Dice è > Dice che è = She says she's tired and is staying at home.
+~ Mi chiede se conosco qualcuno a Verona. = She asks me if I know anyone in Verona.
+@ Si è inventato tutto di sana pianta. → Com'è la storia? {Completamente falsa | Vera in parte | Copiata da un libro} = He made it all up from scratch.
+& da qualche parte = somewhere | da nessuna parte = nowhere | dappertutto = everywhere | altrove = elsewhere
+
+### Costruisci
+Dice che non ha tempo e che ti chiama domani. = He says he doesn't have time and that he'll call you tomorrow.
+Mi chiede sempre se sono felice. = She always asks me if I'm happy.
+Il medico mi dice di camminare di più. = The doctor tells me to walk more.
+Non sa se partire o restare. | Non sa se partire o rimanere. = He doesn't know whether to leave or stay.
+Devo averlo messo da qualche parte. = I must have put it somewhere.
+Coraggio, diglielo! | Fatti coraggio, diglielo! | Forza, diglielo! = Come on, be brave, tell her!
+
+## 72 | Il cielo blu di Giotto | Disse che sarebbe venuto: i tempi cambiano
+img: scrovegni
+goal: Report what was said in the past, moving every tense one step back.
+breve: *«**Sono** stanco» → Disse che **era** stanco* · *«**Ho finito**» → che **aveva finito***.
+breve: *«**Verrò**» → Disse che **sarebbe venuto*** (past conditional, always).
+breve: *«**Vieni**» → Mi disse **di venire***. Imperfect stays: *«**Ero** a casa» → che **era** a casa*.
+vedi: gym:g09, ref:r006, luogo:scrovegni
+parla: Qual è la frase più bella, o più brutta, che qualcuno ti ha mai detto? Riferiscila e racconta il contesto.
+
+### Storia
+Avevo dodici anni e *macinavo* i colori per maestro Giotto. = I was twelve and I ground the colours for Master Giotto.
+Un giorno entrò messer Enrico Scrovegni e disse che voleva una cappella come non se n'erano mai viste. = One day messer Enrico Scrovegni came in and said that he wanted a chapel the like of which had never been seen.
+Il maestro gli rispose che ci sarebbero voluti due anni, e tutto l'azzurro che si trovava a Venezia. = The master answered that it would take two years, and all the blue to be found in Venice.
+Messer Enrico *non fece una piega|non fare una piega*: disse che avrebbe pagato. = Messer Enrico didn't bat an eyelid: he said that he would pay.
+
+In paese raccontavano che suo padre era stato un *usuraio*, e che lui sperava di comprarsi il paradiso con quei muri. = In town they said that his father had been a moneylender, and that he hoped to buy himself Paradise with those walls.
+Io lo chiesi al maestro. = I asked the master.
+Mi disse di macinare. = He told me to grind.
+
+Per due anni dipinse. = For two years he painted.
+Le figure non erano come quelle delle altre chiese: avevano un peso, piangevano, *si voltavano* di spalle. = The figures weren't like those in other churches: they had weight, they wept, they turned their backs.
+Due vecchi si davano un *bacio*, davanti a una porta, e uno dei preti disse che era una vergogna; il maestro rispose che si amavano, e che non sapeva dipingerlo in un altro modo. = Two old people were giving each other a kiss, in front of a gate, and one of the priests said it was a disgrace; the master answered that they loved each other, and that he didn't know how to paint it any other way.
+Sopra la grotta di Betlemme mise una *stella cometa* con la coda di fuoco: diceva di averla vista davvero, nel cielo, qualche anno prima. = Above the cave of Bethlehem he put a comet with a fiery tail: he said he had really seen it, in the sky, a few years before.
+
+L'ultimo giorno finì il soffitto e scese dalla scala. = On the last day he finished the ceiling and came down the ladder.
+Alzai la testa. = I looked up.
+«Che cosa vedi?» mi *domandò|domandare*. = "What do you see?" he asked me.
+Risposi che vedevo la notte, e che non mi faceva più paura. = I answered that I saw the night, and that it no longer frightened me.
+Allora mi regalò il pennello. = Then he gave me his brush.
+? Che cosa raccontavano di Enrico Scrovegni? {Che voleva salvarsi l'anima | Che non pagava nessuno | Che era un pittore}
+? Che cosa avevano di nuovo le figure di Giotto? {Sembravano persone vere | Erano tutte d'oro | Erano piccolissime}
+? Da dove veniva l'idea della cometa? {Dal cielo: l'aveva vista | Da un altro quadro | Da un sogno del prete}
+
+### Lingua
+#### Everything takes one step back
+With a reporting verb in the past (*disse, ha detto, rispose, raccontava*), the tenses shift:
+
+| «Direct» | Disse che… |
+|---|---|
+| present: *«**Voglio** una cappella»* | imperfect: *…**voleva** una cappella* |
+| past: *«**Ho visto** una cometa»* | pluperfect: *…**aveva visto** una cometa* |
+| future: *«**Pagherò**»* | past conditional: *…**avrebbe pagato*** |
+| imperative: *«**Macina!**»* | infinitive: *…**di macinare*** |
+| imperfect: *«**Pioveva**»* | no change: *…**pioveva*** |
+| conditional: *«**Vorrei**…»* | past conditional: *…**avrebbe voluto*** |
+
+> The surprise for English speakers is the future: *He said he **would pay*** is ***avrebbe pagato***, a **past** conditional, even if he did pay in the end.
+---
+#### Two verbs, two auxiliaries
+*Disse che **sarebbe** tornato e che ci **avrebbe** scritto.* Each verb keeps its own.
+
+#### If it's still true
+In conversation, if what was said still holds, you can leave the present: *Mi ha detto che **abita** a Padova.* (He still does.) After a *passato remoto* this is rare.
+
+#### Same person
+*Disse **di averla** vista* = *Disse **che l'aveva** vista*. With the same subject you can choose; the infinitive is a little more elegant.
+
+### Parole
+macinare = to grind [v; caffè macinato]
+non fare una piega = not to bat an eyelid; to be faultless (of a reasoning) [espr; il ragionamento non fa una piega]
+l'usuraio = moneylender, loan shark [m; l'usura]
+voltarsi = to turn round [v; voltarsi indietro, to look back]
+il bacio = kiss [m; baciare]
+la stella cometa = comet, the star of Bethlehem [f]
+domandare = to ask (a question) [v; same as chiedere; domandare a qualcuno]
+
+### Esercizi
+? «Sono pronto.» → Disse che ___ pronto. {era | è | sarà} = He said he was ready.
+? «Ho perso il pennello.» → Disse che ___ il pennello. {aveva perso | perdeva | avrebbe perso} = He said he had lost his brush.
+? «Finirò presto.» → Rispose che ___ presto. {avrebbe finito | finirebbe stato | finisse} = He answered that he would finish soon.
+? «Aspettami qui!» → Le disse ___ lì. {di aspettarlo | che lo aspetta | aspettarlo} = He told her to wait for him there.
+> Riferisci: «Non ho paura.» → Disse che non ___ paura. → aveva = She said she wasn't afraid.
+> Riferisci: «Torneremo.» → Dissero che ___. → sarebbero tornati / sarebbero tornate = They said they would come back.
+> Riferisci: «Ho dormito male.» → Mi disse che ___ male. → aveva dormito = He told me he had slept badly.
+! Mi ha promesso che verrebbe, e non è venuto. → verrebbe > sarebbe venuto = He promised he'd come, and he didn't.
+~ Disse che non l'avrebbe mai dimenticata. = He said he would never forget her.
+@ Il tuo ragionamento non fa una piega. → Com'è il ragionamento? {Perfetto | Sbagliato | Troppo lungo} = Your reasoning is faultless.
+& «vengo» = disse che veniva | «verrò» = disse che sarebbe venuto | «sono venuto» = disse che era venuto | «vieni» = disse di venire
+
+### Costruisci
+Disse che non aveva fame. | Ha detto che non aveva fame. = He said he wasn't hungry.
+Mi hanno detto che eri partita. | Mi hanno detto che eri partito. = They told me you had left.
+Mi ha promesso che avrebbe smesso di fumare. | Mi ha promesso che avrebbe smesso di fumare! = He promised me that he would give up smoking.
+Ci dissero di non preoccuparci. | Ci hanno detto di non preoccuparci. = They told us not to worry.
+Ha risposto che non lo sapeva. | Rispose che non lo sapeva. = She answered that she didn't know.
+Sono partita senza voltarmi indietro. | Sono partito senza voltarmi indietro. = I left without looking back.
+
+## 73 | Galileo guarda Giove | Mi chiese se: le domande indirette
+img: scrovegni
+goal: Report questions and doubts, in speech and in careful Italian: mi chiese se avessi capito, non so chi sia.
+breve: Yes/no → **se**; the others keep **chi, che cosa, dove, quando, perché, quanto**.
+breve: Speech: indicative (*Mi chiese dove **abitavo***). Careful: subjunctive (*dove **abitassi***).
+breve: *Chiedersi, domandarsi, non sapere, non capire* work the same way.
+vedi: gym:g09, gym:g02, ref:r006
+parla: Quale domanda ti fanno sempre tutti e non sopporti più?
+
+### Storia
+Mi chiamo Marcantonio, faccio il *meccanico*, e per undici anni ho vissuto in casa di un professore. = My name is Marcantonio, I'm a mechanic by trade, and for eleven years I lived in a professor's house.
+A Padova Galileo guadagnava poco, e per *arrotondare* affittava camere e vendeva gli strumenti che costruivo io. = In Padua Galileo earned little, and to make ends meet he rented out rooms and sold the instruments I made.
+Mi chiedeva in continuazione perché le cose cadessero, e mentre rispondevo ne faceva cadere un'altra. = He was for ever asking me why things fell, and while I was answering he'd drop another one.
+
+Nel 1609 venne a sapere che in Olanda vendevano un tubo con due *lenti* per vedere lontano, e mi domandò se sapessimo farne uno migliore. = In 1609 he heard that in Holland they were selling a tube with two lenses for seeing far away, and he asked me whether we could make a better one.
+Ne facemmo decine. = We made dozens.
+Una notte di gennaio, nell'orto, *puntò* il *cannocchiale* su Giove e rimase zitto, cosa mai successa. = One January night, in the vegetable garden, he pointed the telescope at Jupiter and stayed silent, something that had never happened.
+Poi mi chiese quante stelle vedessi accanto al pianeta. = Then he asked me how many stars I saw beside the planet.
+Tre, dissi. = Three, I said.
+La notte dopo si erano spostate; qualche giorno più tardi erano quattro. = The next night they had moved; a few days later there were four.
+Girano intorno a Giove, mormorò, non intorno a noi. = They go round Jupiter, he murmured, not round us.
+Non capii subito che cosa volesse dire. = I didn't understand at once what he meant.
+
+Se ne andò a Firenze, dove pagavano meglio. = He went off to Florence, where they paid better.
+Nel 1633, a Roma, lo costrinsero a dire in ginocchio che si era sbagliato. = In 1633, in Rome, they forced him to say on his knees that he had been wrong.
+La gente mi chiede se sia vero che poi abbia battuto il piede dicendo: «*Eppure* si muove». = People ask me whether it's true that he then stamped his foot, saying: "And yet it moves."
+Non credo: non era scemo. = I don't think so: he wasn't stupid.
+Ma so che anni dopo ha scritto che a Padova aveva passato i diciotto anni migliori della sua vita, e questo *mi basta*. = But I know that years later he wrote that in Padua he had spent the best eighteen years of his life, and that's enough for me.
+? Come arrotondava lo stipendio Galileo? {Affittava camere e vendeva strumenti | Vendeva verdura | Riparava orologi}
+? Che cosa scoprì guardando Giove? {Che altri corpi gli girano intorno | Che era vicino alla Terra | Che era una stella}
+? «Eppure si muove»: che cosa ne pensa Marcantonio? {Che Galileo non l'abbia mai detto | Che sia una frase stupida | Che l'abbia detto a Padova}
+
+### Lingua
+#### Questions inside sentences
+A question can hide inside another sentence. No question mark, no change in word order:
+
+*«Dove abiti?»* → *Mi chiese **dove abitavo**.*
+
+English turns the words round (*where do you live → where I lived*): Italian simply doesn't have that problem. The verb can stay before its subject: *Mi chiese dove abitava **Marta**.*
+---
+#### Indicative or subjunctive?
+
+| Speech | Careful, written |
+|---|---|
+| *Mi ha chiesto dove **abitavo**.* | *Mi chiese dove **abitassi**.* |
+| *Non so chi **è**.* | *Non so chi **sia**.* |
+| *Non capisco che cosa **vuole**.* | *Non capisco che cosa **voglia**.* |
+
+Both are correct. The subjunctive underlines the *not knowing*, and in writing it makes a sentence breathe. After a past verb: *imperfetto* or *trapassato* (*mi chiese se **avessi visto**…*).
+
+> **Se** here means *whether*, so after it you may find a conditional or a future: *Mi chiedo se **verrà**. Non so se lo **farei**.* The famous rule «no conditional after *se*» is only about *if*.
+
+#### Whether to do it
+Same person, no conjugated verb: *Non so **che fare**. Mi chiedo **se partire**. Non sapevo **dove andare**.*
+
+### Parole
+il meccanico = mechanic [m]
+arrotondare = to round up; to top up one's income [v; arrotondare lo stipendio]
+la lente = lens [f; le lenti a contatto, contact lenses]
+puntare = to point, to aim; to bet [v; puntare il dito]
+il cannocchiale = telescope, spyglass [m]
+eppure = and yet [cong]
+bastare = to be enough [v; mi basta, that's enough for me; basta!, that's enough!]
+
+### Esercizi
+? Mi chiese se ___ già visto il mare. {avessi | avrei | ho} = He asked me whether I had ever seen the sea.
+? Non so ___ sia quella signora. {chi | che | quale} = I don't know who that lady is.
+? Mi domando perché non ___ ancora risposto. {abbia | avere | avesse avuto} = I wonder why he hasn't answered yet.
+? Non sapeva ___ ridere o piangere. {se | che | di} = She didn't know whether to laugh or cry.
+> Riferisci: «Che ore sono?» → Mi chiese che ore ___. → erano / fossero = He asked me what time it was.
+> Riferisci: «Hai capito?» → Mi chiese ___ capito. → se avevo / se avessi = She asked me whether I had understood.
+> Riferisci: «Perché ridi?» → Mi chiese ___. → perché ridevo / perché ridessi = He asked me why I was laughing.
+! Mi ha chiesto dove era la stazione? → stazione? > stazione. = He asked me where the station was. // An indirect question has no question mark.
+~ Mi chiedo che cosa stiano facendo adesso. = I wonder what they're doing now.
+@ Dà ripetizioni di matematica per arrotondare. → Perché lo fa? {Per guadagnare un po' di più | Per passione | Per non dimenticare} = He gives maths lessons to earn a bit extra.
+& chi = una persona | dove = un luogo | quando = un momento | perché = un motivo | quanto = una quantità
+
+### Costruisci
+Mi ha chiesto se ero sposata. | Mi ha chiesto se fossi sposata. | Mi ha chiesto se ero sposato. | Mi ha chiesto se fossi sposato. | Mi chiese se fossi sposata. | Mi chiese se fossi sposato. = He asked me whether I was married.
+Non capisco che cosa voglia da me. | Non capisco che cosa vuole da me. | Non capisco cosa vuole da me. | Non capisco cosa voglia da me. = I don't understand what he wants from me.
+Mi domando chi abbia inventato questa regola. | Mi chiedo chi abbia inventato questa regola. | Mi chiedo chi ha inventato questa regola. = I wonder who invented this rule.
+Non sapevo che cosa dire. | Non sapevo cosa dire. | Non sapevo che dire. = I didn't know what to say.
+Mi chiesero da dove venissi. | Mi hanno chiesto da dove venivo. | Mi chiesero da dove venivo. | Mi hanno chiesto da dove venissi. = They asked me where I came from.
+È stanchissimo, eppure non smette di lavorare. = He's exhausted, and yet he won't stop working.
+
+## 74 | Elena Cornaro, la prima laureata | Le ordinò di: riferire ordini e richieste
+img: scrovegni
+goal: Report orders, advice and permission: le ordinò di uscire, mi ha consigliato di aspettare, pretese che tacessi.
+breve: **Dire, chiedere, ordinare, consigliare, permettere, vietare a qualcuno di fare qualcosa.**
+breve: The person is **indirect**: ***Le** ordinò di…, **gli** consigliai di…*
+breve: **Volere, pretendere, esigere che** + subjunctive; **pregare, convincere, costringere** take a direct object.
+vedi: gym:g09, ref:r006
+parla: Qual è il consiglio migliore che ti abbiano mai dato? L'hai seguito?
+
+### Storia
+Quando Elena Lucrezia Cornaro aveva sette anni, un prete consigliò al padre di farle studiare il latino. = When Elena Lucrezia Cornaro was seven, a priest advised her father to have her study Latin.
+A venti ne sapeva sette, di lingue, ebraico compreso, e il padre, che nella vita aveva sposato una donna del popolo e voleva *farsi perdonare* dalla nobiltà, la mostrava agli ospiti come un gioiello. = At twenty she knew seven languages, Hebrew included, and her father, who had married a woman of the people and wanted to win back the nobility's favour, showed her off to guests like a jewel.
+Lui le proponeva mariti; lei gli chiedeva di lasciarla in pace. = He proposed husbands; she asked him to leave her in peace.
+
+Poi il padre pretese di più: chiese all'Università di Padova di darle la *laurea* in teologia. = Then the father demanded more: he asked the University of Padua to give her a degree in theology.
+Il vescovo Barbarigo *si infuriò|infuriarsi*. = Bishop Barbarigo was furious.
+Disse che una donna dottore era uno *sproposito*, e che li avrebbe resi ridicoli davanti al mondo. = He said that a woman doctor was an absurdity, and that it would make them the laughing stock of the world.
+Alla fine permise che si laureasse, ma in filosofia. = In the end he allowed her to graduate, but in philosophy.
+
+Il 25 giugno 1678 l'aula non bastò, e dovettero spostarsi in cattedrale. = On 25 June 1678 the hall wasn't big enough, and they had to move to the cathedral.
+C'era tutta Venezia. = All of Venice was there.
+Elena, che era timidissima, avrebbe voluto scappare. = Elena, who was extremely shy, would have liked to run away.
+Le dissero di *commentare* due pagine di Aristotele, scelte a caso, in latino. = They told her to comment on two pages of Aristotle, chosen at random, in Latin.
+Parlò per un'ora; i professori, invece di votare in segreto, si alzarono a gridare di sì. = She spoke for an hour; the professors, instead of voting in secret, stood up and shouted yes.
+Le misero in testa una corona d'*alloro*, e al dito un *anello*. = They put a laurel wreath on her head, and a ring on her finger.
+
+Subito dopo l'università vietò alle donne di riprovarci. = Immediately afterwards the university forbade women to try again.
+Per la seconda *laureata|la laureata* bisognò aspettare cinquantaquattro anni. = It took fifty-four years for the second woman graduate to come along.
+? Che cosa voleva il padre di Elena? {Che la figlia portasse prestigio alla famiglia | Che la figlia si sposasse con un vescovo | Che la figlia smettesse di studiare}
+? Che cosa ottenne il vescovo? {Che la laurea fosse in filosofia | Che la laurea fosse segreta | Che Elena partisse}
+? Che cosa fece l'università dopo? {Chiuse la porta alle altre donne | Diede un posto a Elena | Laureò altre dieci donne}
+
+### Lingua
+#### Someone tells someone to do something
+The commonest pattern in Italian:
+
+***dire* + a qualcuno + di + infinitive**
+
+| Verb | Example |
+|---|---|
+| *dire, ordinare* | ***Le** ordinò **di** uscire.* |
+| *chiedere* | ***Gli** ho chiesto **di** aiutarmi.* |
+| *consigliare, suggerire* | ***Mi** hanno consigliato **di** aspettare.* |
+| *permettere, vietare, proibire, impedire* | *Vietarono **alle donne di** entrare.* |
+| *promettere, proporre* | ***Ti** prometto **di** scrivere.* |
+
+> The person is **indirect** (*gli, le*), where English has a direct object: *I advised **her** to wait* → ***Le** ho consigliato di aspettare*.
+---
+#### The rebels
+Some take the person as a **direct** object, and often **a**:
+
+- ***La** pregai **di** restare. **L'**ho invitata **a** cena.*
+- ***Li** costrinsero **a** firmare. **L'**ho convinta **a** venire. **Mi** aiutò **a** capire.*
+
+#### With che + subjunctive
+When you order that something be done, without saying to whom:
+
+- *Il vescovo **permise che si laureasse**.*
+- ***Pretese che tutti tacessero**.*
+- *Ordinò **che si aprissero** le porte.*
+
+### Parole
+farsi perdonare = to win forgiveness, to make amends [v; perdonare, to forgive]
+la laurea = (university) degree [f; laurearsi in, to graduate in]
+infuriarsi = to fly into a rage [v]
+lo sproposito = blunder, absurdity; enormous amount [m; costa uno sproposito]
+commentare = to comment on [v; il commento]
+l'alloro = laurel, bay [m; dormire sugli allori, to rest on one's laurels]
+l'anello = ring [m]
+la laureata = (woman) graduate [f; il laureato]
+
+### Esercizi
+? Ho consigliato ___ di prendere il treno. {a mia sorella | mia sorella | di mia sorella} = I advised my sister to take the train.
+? Il medico ___ ha vietato di fumare, ma lui non ascolta. {gli | lo | si} = The doctor has forbidden him to smoke, but he won't listen.
+? La pregò ___ perdonarlo. {di | a | che} = He begged her to forgive him.
+? Pretese che tutti ___ in piedi. {restassero | restano | restare} = He demanded that everyone remain standing.
+> Riferisci: «Signora, si sieda.» → Disse alla signora di ___. → sedersi = He told the lady to sit down.
+> Riferisci: «Non toccate niente!» → Ci ordinò di non ___ niente. → toccare = He ordered us not to touch anything.
+> Mi hanno costretto ___ firmare. → a = They forced me to sign.
+! Le ho convinta a restare. → Le > L' = I convinced her to stay. // Convincere qualcuno: direct object.
+~ Gli ho chiesto di non dirlo a nessuno. = I asked him not to tell anyone.
+@ Quel vestito costa uno sproposito. → Quanto costa? {Troppo | Poco | Niente} = That dress costs a fortune.
+& ordinare = di uscire | invitare = a cena | costringere = a firmare | pretendere = che si faccia silenzio
+
+### Costruisci
+Le ho consigliato di parlarne con un avvocato. | Le consigliai di parlarne con un avvocato. = I advised her to talk to a lawyer about it.
+Mi ha chiesto di farle un favore. = She asked me to do her a favour.
+Ci hanno vietato di fotografare gli affreschi. = They forbade us to photograph the frescoes.
+Gli ho detto di smetterla. = I told him to stop it.
+Mia madre pretende che io la chiami ogni sera. | Mia madre pretende che la chiami ogni sera. = My mother expects me to call her every evening.
+Mi sono laureata in storia, ma faccio la fotografa. | Mi sono laureato in storia, ma faccio il fotografo. = I graduated in history, but I'm a photographer.
+
+## 75 | Palladio, l'architetto che inventò la Casa Bianca | Sostenere, ammettere, negare
+img: burano
+goal: Go beyond «dice che»: claim, admit, deny, insist, warn, with the right mood.
+breve: Neutral facts → indicative: *spiega che, aggiunge che, ricorda che, ammette che*.
+breve: Distance → often subjunctive: *sostiene che **sia**…, **nega che sia***.
+breve: Same person → **di**: *ammette **di** aver copiato, nega **di** averlo visto, sostiene **di** essere innocente*.
+vedi: gym:g09, gym:g13, ref:r006
+parla: Hai mai ammesso un errore davanti a tutti? E uno che non hai mai ammesso?
+
+### Storia
+La Casa Bianca, si dice, l'ha inventata un ragazzo che *spaccava* le pietre a Vicenza. = The White House, they say, was invented by a boy who used to split stones in Vicenza.
+Andrea, figlio di un *mugnaio* di Padova, faceva lo scalpellino nel cantiere di una villa, quando il padrone, il conte Trissino, si accorse che il ragazzo guardava le *colonne* in un modo strano. = Andrea, the son of a miller from Padua, was working as a stonecutter on the building site of a villa, when the owner, Count Trissino, noticed that the boy looked at columns in a strange way.
+Gli insegnò il latino, lo portò a Roma a misurare i templi e gli cambiò il nome: Palladio. = He taught him Latin, took him to Rome to measure the temples and changed his name: Palladio.
+
+I nobili veneziani volevano fattorie; lui gli costruì dei templi in mezzo al mais. = The Venetian nobles wanted farms; he built them temples in the middle of the maize fields.
+Sosteneva che una casa fosse come un corpo: le parti belle davanti, quelle brutte ma utili nascoste. = He maintained that a house was like a body: the beautiful parts in front, the ugly but useful ones hidden.
+Ammetteva però che molte colonne erano finte: *mattoni* e intonaco, perché il marmo costava troppo. = He admitted, though, that many of the columns were fake: brick and plaster, because marble cost too much.
+
+Nel 1570 mise tutto in un libro. = In 1570 he put everything into a book.
+Due secoli dopo un signore della Virginia, Thomas Jefferson, ripeteva agli amici che quel libro era la sua Bibbia. = Two centuries later a gentleman from Virginia, Thomas Jefferson, kept telling his friends that that book was his Bible.
+Riempì l'America di colonne, senza aver mai visto una villa di Palladio. = He filled America with columns, without ever having seen a villa by Palladio.
+Qualche storico nega che la Casa Bianca c'entri *direttamente*, e *fa notare* che il modello era un palazzo di Dublino. = Some historians deny that the White House has a direct connection, and point out that the model was a palace in Dublin.
+Vero. = True.
+Ma anche quel palazzo aveva letto il libro. = But that palace, too, had read the book.
+? Chi scoprì il talento di Andrea? {Un nobile per cui lavorava | Suo padre | Thomas Jefferson}
+? Perché molte colonne sono di mattoni? {Per risparmiare | Perché sono più resistenti | Per errore}
+? Che cosa sostengono alcuni storici? {Che il modello della Casa Bianca fosse a Dublino | Che Palladio non sia mai esistito | Che Jefferson odiasse le colonne}
+
+### Lingua
+#### Verbs with an attitude
+*Dire* is a grey coat. Try these:
+
+| Neutral | Strong | Slippery |
+|---|---|---|
+| *spiegare* explain | *sostenere* maintain | *ammettere* admit |
+| *aggiungere* add | *insistere* insist | *confessare* confess |
+| *ricordare* remind | *ribadire* reiterate | *negare* deny |
+| *far notare* point out | *garantire* guarantee | *lasciare intendere* imply |
+| *rispondere, ribattere* | *lamentarsi* complain | *fingere* pretend |
+---
+#### Which mood?
+The verb tells the listener **how far you trust the speaker**.
+
+- ***Spiega, ammette, ricorda che*** + **indicative**: you accept it as true.
+- ***Sostiene che*** + indicative or **subjunctive**: the subjunctive says «his words, not mine». *Sostiene che la villa **sia** sua.*
+- ***Nega che*** + **subjunctive**: *Nega che la villa **sia** sua.*
+
+#### Same person → di
+*Ammette **di** aver copiato. Nega **di** conoscerla. Sostiene **di** essere un conte. Si lamenta **di** non dormire.*
+
+> Without *di* you change the meaning: *Ammette che **ha** copiato* could be about somebody else!
+
+### Parole
+spaccare = to split, to break [v; un caldo da spaccare le pietre, boiling heat]
+il mugnaio = miller [m]
+la colonna = column [f; colonna sonora, soundtrack]
+il mattone = brick; a deadly boring book or film [m; che mattone!]
+direttamente = directly [avv]
+far notare = to point out [v; mi ha fatto notare che…]
+
+### Esercizi
+? Nega che la macchina ___ sua. {sia | è | sarà} = He denies that the car is his.
+? Ammette ___ sbagliato. {di aver | che abbia | a aver} = She admits she was wrong. // Same person → di.
+? Ti faccio notare che ___ in ritardo di un'ora. {sei | sia | fossi} = May I point out that you're an hour late.
+? Sostiene di non ___ mai visto quell'uomo. {aver | essere | avrebbe} = He claims he has never seen that man.
+> Con un verbo più preciso di «dire» (negare): Dice che non è stato lui. → Nega di ___ stato lui. → essere = He denies it was him.
+> Con «ammettere di»: Dice: «Ho copiato». → Ammette ___ copiato. → di aver / di avere = He admits he copied.
+> Si lamenta ___ non avere mai tempo. → di = She complains that she never has any time.
+! Nega di conosce quella donna. → conosce > conoscere = He denies knowing that woman.
+~ Mi ha fatto notare che avevo dimenticato la firma. = She pointed out to me that I had forgotten the signature.
+@ Quel film è un mattone. → Com'è? {Lungo e noioso | Emozionante | Rosso} = That film is deadly boring.
+& ammettere = una colpa | negare = un'accusa | mantenere = una promessa | sostenere = un'opinione
+
+### Costruisci
+Ammette di aver copiato, ma sostiene di essere pentito. = He admits he copied, but claims he's sorry.
+Nega che qualcuno l'abbia aiutata. | Nega che qualcuno l'abbia aiutato. = She denies that anyone helped her.
+Mi ha fatto notare che la porta era aperta. = He pointed out to me that the door was open.
+Si lamentano sempre di non essere ascoltati. | Si lamentano sempre di non essere ascoltate. = They're always complaining that they aren't listened to.
+Insiste che paghiamo noi. | Insiste perché paghiamo noi. | Insiste che si paghi noi. = He insists that we pay.
+Fa un caldo da spaccare le pietre. = It's boiling hot.
+
+## 76 | Vajont, 9 ottobre 1963 | Quel giorno, il giorno prima
+img: dolomiti
+goal: Shift today, tomorrow, here and this when you report a conversation from another time and place.
+breve: *oggi → **quel giorno*** · *ieri → **il giorno prima*** · *domani → **il giorno dopo***.
+breve: *adesso → **allora*** · *fra un'ora → **dopo un'ora*** · *un anno fa → **un anno prima***.
+breve: *qui → **lì*** · *questo → **quello*** · *venire → **andare***.
+vedi: gym:g09, ref:r006
+parla: Hai mai cercato di avvertire qualcuno che non voleva ascoltarti? Com'è finita?
+
+### Storia
+Nel 1959 una giornalista di Belluno, Tina Merlin, scrisse che quella *diga* non andava riempita: la montagna di fronte era malata. = In 1959 a journalist from Belluno, Tina Merlin, wrote that that dam should not be filled: the mountain opposite was sick.
+Lo dicevano i vecchi di Erto, che al monte avevano dato un nome *poco rassicurante*, Toc: un pezzo, qualcosa che si stacca. = The old folk of Erto said so; they had given the mountain a rather worrying name, Toc: a piece, something that comes away.
+La *denunciarono*, perché diffondeva «notizie false e tendenziose». = She was reported to the police for spreading "false and biased news".
+Al processo i contadini raccontarono che le case avevano *crepe* nuove ogni mattina, e il giudice la *assolse|assolvere*. = At the trial the farmers told how new cracks appeared in their houses every morning, and the judge acquitted her.
+I lavori continuarono. = The work went on.
+
+La diga era la più alta del mondo nel suo genere, e un *capolavoro*: è ancora in piedi. = The dam was the tallest of its kind in the world, and a masterpiece: it is still standing.
+La sera del 9 ottobre 1963, al bar di Longarone, guardavano una partita di coppa. = On the evening of 9 October 1963, in the bar in Longarone, they were watching a cup match.
+Il giorno prima un avviso aveva detto alla gente di Erto di stare lontana dal lago: sul Toc gli alberi si piegavano e la strada si apriva. = The day before, a notice had told the people of Erto to keep away from the lake: on the Toc the trees were tilting and the road was opening up.
+A Longarone, giù a valle, nessuno disse niente. = In Longarone, down in the valley, nobody said anything.
+
+Alle 22 e 39 un pezzo di montagna lungo due chilometri scivolò nel lago in meno di un minuto. = At 10.39 pm a piece of mountain two kilometres long slid into the lake in under a minute.
+L'*onda* superò la diga e cadde sulla valle. = The wave went over the dam and fell upon the valley.
+Morirono in 1917. = 1,917 people died.
+Pochi giorni dopo Tina Merlin scrisse che non si poteva soltanto piangere, che era tempo di imparare qualcosa. = A few days later Tina Merlin wrote that one couldn't only weep, that it was time to learn something.
+Per il suo libro trovò un editore solo vent'anni più tardi. = It was only twenty years later that she found a publisher for her book.
+? Che cosa aveva denunciato Tina Merlin? {Che la montagna era instabile | Che la diga era brutta | Che mancava l'acqua}
+? Che cosa crollò la notte del 9 ottobre? {Un fianco del monte Toc | La diga | Il bar di Longarone}
+? Che cosa scrisse la giornalista dopo il disastro? {Che bisognava imparare da quello che era successo | Che aveva sempre avuto ragione | Che la diga era un capolavoro}
+
+### Lingua
+#### Another day, another place
+Words like *oggi* and *qui* depend on **who is speaking, when and where**. If you report the words later, from somewhere else, they have to move:
+
+| «Then» | Reported later |
+|---|---|
+| *oggi, stasera* | *quel giorno, quella sera* |
+| *ieri* | *il giorno prima, il giorno precedente* |
+| *domani* | *il giorno dopo, l'indomani, il giorno seguente* |
+| *adesso, ora* | *allora, in quel momento* |
+| *fra due giorni* | *due giorni dopo, dopo due giorni* |
+| *un mese fa* | *un mese prima* |
+| *qui, qua* | *lì, là* |
+| *questo* | *quello* |
+---
+#### Come and go
+*«**Vengo** da te»* → *Disse che **sarebbe andato** da lei.* Seen from outside, *venire* becomes *andare*.
+
+#### All together
+*«**Domani verrò qui** con **mio** fratello»*
+→ *Disse che **il giorno dopo sarebbe andato lì** con **suo** fratello.*
+
+> Move only what needs moving. If you report it the same day in the same place, *oggi* is still *oggi*: *Stamattina mi ha detto che **viene qui** stasera.*
+
+### Parole
+la diga = dam, dyke [f]
+poco rassicurante = rather worrying, not very reassuring [espr; rassicurare, to reassure]
+denunciare = to report (to the police), to denounce [v; la denuncia]
+la crepa = crack [f]
+assolvere = to acquit, to absolve [v; past participle assolto; contrario: condannare]
+il capolavoro = masterpiece [m]
+l'onda = wave [f; andare in onda, to be broadcast]
+
+### Esercizi
+? «Parto domani.» → Disse che sarebbe partito ___. {il giorno dopo | domani | il giorno prima} = He said he would leave the next day.
+? «L'ho visto ieri.» → Disse di averlo visto ___. {il giorno prima | ieri | quel giorno} = She said she had seen him the day before.
+? «Abito qui da un anno.» → Disse che abitava ___ da un anno. {lì | qui | qua} = He said he had been living there for a year.
+? «Tornerò fra un mese.» → Disse che sarebbe tornato ___. {un mese dopo | fra un mese | un mese fa} = He said he would come back a month later.
+> Sposta nel passato: oggi → quel giorno = that day
+> Sposta nel passato: due anni fa → due anni prima = two years before
+> Riferisci anni dopo: «Oggi non mi sento bene.» → Disse che ___ non si sentiva bene. → quel giorno = She said that she wasn't feeling well that day.
+! Trent'anni dopo raccontò che ieri aveva piovuto. → ieri > il giorno prima = Thirty years later he told how it had rained the day before.
+~ Le disse che il giorno dopo l'avrebbe chiamata. = He told her he would call her the next day.
+@ Il programma va in onda alle nove. → Che cosa succede alle nove? {Lo trasmettono | Finisce | Lo registrano al mare} = The programme is broadcast at nine.
+& oggi = quel giorno | ieri = il giorno prima | domani = il giorno dopo | adesso = in quel momento
+
+### Costruisci
+Disse che sarebbe tornato il giorno dopo. | Ha detto che sarebbe tornato il giorno dopo. = He said he would come back the next day.
+Mi raccontò che quella notte non aveva dormito. | Mi ha raccontato che quella notte non aveva dormito. = She told me she hadn't slept that night.
+Scrisse che si erano conosciuti due anni prima. = He wrote that they had met two years earlier.
+Il giudice l'ha assolta, ma nessuno le ha chiesto scusa. = The judge acquitted her, but nobody apologised to her.
+C'erano delle crepe nel muro, ma nessuno ci fece caso. | C'erano crepe nel muro, ma nessuno ci fece caso. | C'erano delle crepe nel muro, ma nessuno ci ha fatto caso. = There were cracks in the wall, but nobody paid attention.
+Quel giorno capii che non mi avrebbero ascoltata. | Quel giorno capii che non mi avrebbero ascoltato. | Quel giorno ho capito che non mi avrebbero ascoltata. = That day I understood that they wouldn't listen to me.
+
+## 77 | Ripasso della settimana 11
+img: arena
+
+### Romanzo | 11 | Le lettere a Giulietta | Verona
+Mi vergogno a dirlo, ma scrissi a Giulietta. = I'm ashamed to say it, but I wrote to Juliet.
+Ero a Verona da tre giorni, non avevo più indirizzi, e nel cortile pioveva. = I had been in Verona for three days, I had no more addresses, and it was raining in the courtyard.
+Comprai una cartolina e ci scrissi: «Cara Giulietta, cerco un uomo che nel 1961 girava l'Italia con un registratore. Tu, che di storie finite male te ne intendi, dove cercheresti?». = I bought a postcard and wrote on it: "Dear Juliet, I'm looking for a man who in 1961 was travelling round Italy with a tape recorder. You know all about stories that end badly: where would you look?"
+La lasciai nella cassetta rossa e andai a mangiare il pandoro, che a febbraio costa la metà. = I dropped it into the red letterbox and went to eat pandoro, which is half price in February.
+
+Rispose dopo quattro giorni, a penna, con una calligrafia da professore. = The answer came after four days, in pen, in a schoolmaster's handwriting.
+«Cara Emma, il giovedì Giulietta sono io: ho ottantaquattro anni e una discreta barba.» = "Dear Emma, on Thursdays I am Juliet: I am eighty-four and have quite a beard."
+Scriveva che nel 1961 studiava a Padova, e che una sera, in una trattoria, aveva diviso il tavolo con un tecnico della radio che gli aveva chiesto se conoscesse un canto degli studenti. = He wrote that in 1961 he was studying in Padua, and that one evening, in a trattoria, he had shared a table with a radio technician who had asked him whether he knew any student songs.
+«Cantammo fino alle due. Poi il vino fece il suo lavoro, e lui mi confessò che avrebbe chiesto a una ragazza di sposarlo.» = "We sang until two. Then the wine did its job, and he confessed to me that he was going to ask a girl to marry him."
+
+Lessi la riga dopo tre volte. = I read the next line three times.
+«Gli domandai quando. Mi rispose che voleva farlo a Torino, sul fiume, l'ultimo giorno della mostra. Disse che lei però non lo sapeva ancora, e che glielo stava dicendo un po' alla volta.» = "I asked him when. He answered that he wanted to do it in Turin, by the river, on the last day of the exhibition. He said, however, that she didn't know it yet, and that he was telling her a little at a time."
+Un po' alla volta. = A little at a time.
+Tirai fuori le cartoline e le misi in fila sul tavolo della pensione, dalla prima all'ultima. = I took out the postcards and laid them in a row on the boarding-house table, from first to last.
+Diciannove frasi, e nessuna parlava d'amore. = Nineteen sentences, and not one of them spoke of love.
+O forse sì, e io non sapevo leggere. = Or perhaps they did, and I didn't know how to read.
+
+In fondo alla lettera c'era un P.S.: «Giulietta mi incarica di dirle che le storie finiscono male solo quando qualcuno non consegna una lettera». = At the bottom of the letter there was a P.S.: "Juliet asks me to tell you that stories only end badly when somebody fails to deliver a letter."
+? Chi risponde a Emma? {Un anziano ex studente di Padova | Una ragazza di nome Giulietta | Tommaso}
+? Che cosa aveva confessato Tommaso allo studente? {Che voleva chiedere a una ragazza di sposarlo | Che voleva lasciare la radio | Che non sapeva cantare}
+? Come glielo stava dicendo? {Un po' alla volta | Con una telefonata | Con un anello}
+? Che cosa dice, in fondo, Giulietta? {Che a volte tutto dipende da una lettera non consegnata | Che l'amore non esiste | Che bisogna smettere di cercare}
+
+### Costruisci
+Mi disse che avrebbe chiesto a una ragazza di sposarlo. = He told me he was going to ask a girl to marry him.
+Gli domandai se la conoscesse da molto. | Gli domandai se la conosceva da molto. | Gli ho chiesto se la conosceva da molto. = I asked him if he had known her long.
+Rispose che non glielo aveva ancora detto. | Ha risposto che non gliel'aveva ancora detto. | Rispose che non gliel'aveva ancora detto. = He answered that he hadn't told her yet.
+Sostiene di essere Giulietta, ma ha la barba. = He claims to be Juliet, but he has a beard.
+Mi ha fatto promettere di scrivergli. = He made me promise to write to him.
+Disse che il giorno dopo sarebbe partito per Trieste. = He said that he would leave for Trieste the next day.
+
+### Tocca a te | Una conversazione difficile
+it: Riferisci una conversazione difficile che hai avuto (con un capo, un amico, un genitore, un ex), oppure inventala. Chi ha detto che cosa? Che cosa hai risposto? Che cosa non hai detto?
+en: Report a difficult conversation you have had (with a boss, a friend, a parent, an ex), or invent one. Who said what? What did you answer? What did you not say?
+- At least four different reporting verbs (ammettere, sostenere, negare, far notare, confessare…)
+- One «mi disse che» + past conditional (sarebbe venuto…)
+- One indirect question (mi chiese se…, perché…)
+- One order or request with di + infinitive, and two time shifts (il giorno dopo, quella sera…)
+modello: Due anni fa il mio capo mi chiamò nel suo ufficio e mi chiese se avessi un minuto. Quando qualcuno te lo chiede così, il minuto è lungo. Mi disse che ero bravissima, e che proprio per questo mi avrebbero spostata in un'altra città. Gli feci notare che nessuno me l'aveva chiesto. Ammise che avrei dovuto saperlo prima, ma sostenne che era una grande occasione. Gli domandai quando sarei dovuta partire, e rispose che mi aspettavano lì il lunedì dopo. Era giovedì. Mi pregò di pensarci e di non dire niente ai colleghi. Quella sera ne parlai con mia madre, che mi disse solo di seguire lo stomaco. Il giorno dopo gli ho risposto di no. Non gli ho mai detto che avevo tremato tutto il tempo.
