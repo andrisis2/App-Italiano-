@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–41 (dal Piemonte alla Sicilia, giorni 1–287) | scritte, controllate, provate |
-| 42–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–42 (dal Piemonte alla Sicilia, giorni 1–294) | scritte, controllate, provate |
+| 43–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 41)
+## Fili del romanzo da tenere in mano (dopo l'episodio 42)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -56,6 +56,8 @@ tabella.
 - **Ep. 41 (Siracusa)**: **David** arriva: il suo italiano si è fermato a otto anni. Nell'Orecchio di Dionisio, al buio, fischia un pezzetto di canzone che si ferma di
   colpo, poi sussurra «Scusa», e la grotta lo ripete. A cena legge le cartoline; quel motivo lo fischiava Nora stendendo i panni e si fermava sempre allo stesso
   punto («Non lo so come finisce. Non me l'hanno mai detto»). Andrea scrive qualcosa sul quaderno e non dice che cosa (→ ep. 48).
+- **Ep. 42 (Palermo)**: **don Lillo**, puparo (83). Bobina n. **18**, nascosta dentro il pupo di Gano («A quello nessuno chiede mai niente»). In fondo al nastro la voce di T.:
+  «Adesso tocca a te»; David si alza: «Questa è della mamma». Don Lillo: «Le parole sono di chi le dice per ultimo», e gli fa rimettere in piedi Orlando.
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.

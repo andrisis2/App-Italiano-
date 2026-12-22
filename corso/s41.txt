@@ -352,9 +352,13 @@ Ma se un giorno leggerete dei versi, e vi sorprenderete a battere le dita sul ta
 ### Lingua
 #### Contare
 - Il verso italiano più usato ha undici sillabe: l'***endecasillabo***.
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Nel | mez | zo | del | cam | min | di | no | stra | vi | ta |
+| 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|
+| *Nel* | *mez* | *zo* | *del* | *cam* | *min* |
+
+| 7 | 8 | 9 | 10 | 11 | |
+|---|---|---|---|---|---|
+| *di* | *no* | *stra* | *vi* | *ta* | |
 - Se una parola finisce per vocale e la seguente comincia per vocale, si fondono: *per u·na sel·va‿o·scu·ra*. Si chiama ***sinalefe***.
 - L'ultimo accento cade sempre sulla decima: *vì-ta*.
 ---
