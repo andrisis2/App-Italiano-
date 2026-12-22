@@ -14,7 +14,7 @@ nella storia, opzioni ripetute, esercizi incompleti, accenti e apostrofi sbaglia
 hunspell (apt install hunspell hunspell-it hunspell-en-gb), l'ortografia di italiano e inglese.
 Senza hunspell il corso si costruisce lo stesso, solo senza quel controllo.
 """
-import datetime, json, os, re, shutil, subprocess, sys, unicodedata
+import datetime, functools, json, os, re, shutil, subprocess, sys, unicodedata
 from collections import OrderedDict, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -47,15 +47,15 @@ def radice(w):
     w = senza_accenti(w)
     w = re.sub(r'(arsi|ersi|irsi|rsi)$', lambda m: m.group(1)[:-2], w)
     return w[:max(3, len(w) - 3)] if len(w) > 5 else w[:3] if len(w) > 3 else w
+@functools.lru_cache(None)
+def radici(parola): return tuple(radice(g) for g in ([g for g in gettoni(parola) if g not in VUOTE] or gettoni(parola)))
+@functools.lru_cache(256)
+def inizi(testo):                                # tutti gli inizi di parola del testo: «t comincia con r» diventa «r in inizi»
+    return frozenset(t[:i] for t in map(senza_accenti, gettoni(testo)) for i in range(1, len(t) + 1))
 def contiene(parola, testo):
     """Vero se le parole piene di «parola» compaiono (in qualunque forma) nel testo."""
-    piene = [g for g in gettoni(parola) if g not in VUOTE] or gettoni(parola)
-    tt = [senza_accenti(t) for t in gettoni(testo)]
-    return all(any(t.startswith(radice(g)) for t in tt) for g in piene)
-def qualcuna(parola, testo):
-    piene = [g for g in gettoni(parola) if g not in VUOTE] or gettoni(parola)
-    tt = [senza_accenti(t) for t in gettoni(testo)]
-    return any(any(t.startswith(radice(g)) for t in tt) for g in piene)
+    return inizi(testo).issuperset(radici(parola))
+def qualcuna(parola, testo): return not inizi(testo).isdisjoint(radici(parola))
 
 # ---------- lettura ----------
 def taglia_nota(s):
@@ -186,7 +186,7 @@ def leggi_settimana(f):
             if r.strip(): avviso(f, n, 'riga fuori da un giorno')
             continue
         if sez is None:
-            m = re.match(r'(img|goal|breve|vedi|parla|reg)\s*:\s*(.*)', r)
+            m = re.match(r'(img|goal|breve|vedi|parla|reg|ok)\s*:\s*(.*)', r)
             if m: cur['campi'][m.group(1)].append(m.group(2).strip())
             elif r.strip(): avviso(f, n, f'campo non capito: {r[:50]}')
             continue
@@ -194,6 +194,7 @@ def leggi_settimana(f):
     return sett, [componi(f, sett, g) for g in giorni]
 
 SEGNI = '?>~@!&'
+OK_GIORNO = {}                                  # «ok:» parole ammesse solo quel giorno (dialetto, gergo, lingue straniere)
 def componi(f, sett, g):
     n = g['g']; c = g['campi']; s = g['sez']
     d = OrderedDict(g=n, s=sett['n'])
@@ -205,6 +206,7 @@ def componi(f, sett, g):
     for k in ('img', 'goal', 'parla', 'reg'):
         if c[k]: d[k] = c[k][0]
     if c['breve']: d['breve'] = c['breve']
+    if c['ok']: OK_GIORNO[n] = {x.lower() for x in re.split(r"[\s,']+", ' '.join(c['ok'])) if x}
     if c['vedi']: d['vedi'] = [x.strip() for x in ','.join(c['vedi']).split(',') if x.strip()]
     pieno = lambda x: [(i, r.strip()) for i, r in s[x]['righe'] if r.strip()] if x in s else []
     if 'storia' in s: d['storia'], d['domande'] = leggi_storia(f, s['storia']['righe'])
@@ -343,7 +345,7 @@ def controlla_testi(giorni, file_di, solo):
     dove_it, dove_en, nomi = {}, {}, {}
     for d in giorni:
         if solo and d['s'] != solo: continue
-        it, en = testi(d)
+        it, en = testi(d); suoi = OK_GIORNO.get(d['g'], ())
         for s in it:
             for rx, msg in ACCENTI:
                 m = re.search(rx, s)
@@ -351,10 +353,11 @@ def controlla_testi(giorni, file_di, solo):
             for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))):
                 pezzi = [p for p in tk.split("'") if p]
                 for i, p in enumerate(pezzi):
-                    if (i < len(pezzi) - 1 or tk.endswith("'")) and p.lower() in ELISE: continue
+                    if (i < len(pezzi) - 1 or tk.endswith("'")) and p.lower() in ELISE or p.lower() in suoi: continue
                     dove_it.setdefault(p, d['g'])
         for s in en:
-            for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))): dove_en.setdefault(tk.strip("'"), d['g'])
+            for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))):
+                if tk.strip("'").lower() not in suoi: dove_en.setdefault(tk.strip("'"), d['g'])
     for w in sorted(hunspell(list(dove_it), 'it_IT')):
         if w.lower() in ok: continue
         if w[0].isupper(): nomi[w] = dove_it[w]; continue

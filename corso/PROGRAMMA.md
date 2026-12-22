@@ -108,7 +108,7 @@ sono quelli della settimana.
 | 35 Il caffè sospeso | Napoli | Dicono che si fosse sposato con una cantante. |
 | 36 Pettegolezzi | Procida | Falso: era il testimone di nozze. Nel '63 partì per la Puglia. |
 | 37 I tamburelli | Salento | Uccio, tamburellista. Bobina n. 15. Emma balla. |
-| 38 Quello che Valli non diceva | Bari | Valli ascolta la voce di suo padre su un nastro e restituisce la n. 10. |
+| 38 Quello che Valli non diceva | Bari | Valli ascolta la voce di suo padre su un nastro: fu lui, nel febbraio '61, a lasciare aperta la finestra di via Asiago (ep. 28), e anni dopo a firmare l'ordine di cancellare. Valli restituisce la n. 10. |
 | 39 I Sassi respirano | Matera | La bambina di una fotografia del '61. Bobina n. 16. |
 | 40 La corrente | Scilla | Il pescatore di pescespada, bobina n. 17. David telefona: ha ascoltato il podcast, arriva. |
 | 41 Padre e figlia | Siracusa | David e il suo italiano arrugginito. |

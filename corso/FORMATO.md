@@ -29,6 +29,7 @@ breve: **Passato prossimo** = …  (2–3 righe: i punti chiave, tornano nel rie
 vedi: gym:g07, ref:r014, luogo:mole, dialogo:d01, lettura:l01, cultura:c01
 parla: Una domanda aperta in italiano, da discutere con Andrea
 reg: Lazio                      (solo se il giorno è in una regione diversa da quella della settimana)
+ok: nun er 'ndo magna           (solo se serve: parole fuori dizionario ammesse solo quel giorno: dialetto, gergo)
 
 ### Storia
 Frase in italiano con una *parola del giorno*. = English sentence.

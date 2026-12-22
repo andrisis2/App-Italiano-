@@ -2,10 +2,28 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–27 (moduli 1–6 e tre settimane di Roma, giorni 1–189) | scritte, controllate, provate |
-| 28–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–28 (moduli 1–7: dal Piemonte a Roma, giorni 1–196) | scritte, controllate, provate |
+| 29–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
+
+## Fili del romanzo da tenere in mano (dopo l'episodio 28)
+- Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
+  Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
+- Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
+- Ep. 26: assunto nel febbraio '61, dimissioni il 19 ottobre '61 «per gravi motivi di famiglia», nato ad Agnone il
+  3 maggio 1934. Ep. 28: i diciannove nastri «mancanti» erano nastri vecchi, già pronti per i rifiuti; Marisa gli
+  reggeva la scala; **la finestra era aperta** (il perché si scopre nell'ep. 38); l'ordine di cancellare il resto lo
+  firmò anni dopo il dottor Valli, padre di Riccardo.
+- Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
+- Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
+  47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
+
+## Illustrazioni provvisorie
+Giorni che usano l'immagine di un altro luogo, da sostituire quando si fanno quelle nuove con `tools/dipingi.py`:
+135 Carrara, 142 Gubbio, 143 Perugia, 144 Baci, 146 Trasimeno, 149 Spoleto, 151 Marmore, 152 Solomeo, 153 Città di
+Castello, 157 Recanati, 158 Rossini, 159 Montessori, 160 Fabriano, 162 Ancona, 163 Loreto, 164 Castelfidardo, 165
+Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta Pia, 193 Pasolini, 194 Testaccio.
