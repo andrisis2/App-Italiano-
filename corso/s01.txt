@@ -1,0 +1,510 @@
+# Settimana 1 | Torino, la prima capitale | Telling the past | Piemonte
+
+## 1 | Una città di portici e caffè | Passato prossimo o imperfetto?
+img: bicerin
+goal: Choose the right past tense without thinking twice, even when English gives you no clue.
+breve: **Passato prossimo** moves the story on: *sono entrata, ho ordinato, ho capito*.
+breve: **Imperfetto** paints what was already there: *pioveva, avevo freddo, la gente ballava*.
+breve: A stated duration or number closes the event, so **passato prossimo**: *ho camminato per un'ora*, *ci sono stato tre volte*.
+vedi: gym:g07, ref:r014, luogo:bicerin, lettura:l01
+parla: Com'era la città in cui sei cresciuto? È cambiata, da allora?
+
+### Storia
+La prima volta che sono arrivata a Torino *pioveva a dirotto*, e non avevo l'ombrello. = The first time I arrived in Turin it was pouring with rain, and I didn't have an umbrella.
+Ho camminato per un'ora e non mi sono bagnata: sopra la mia testa c'erano sempre i *portici*. = I walked for an hour and didn't get wet: over my head there were always arcades.
+In centro ce ne sono quasi diciotto chilometri, e quelli di via Po arrivano fino al fiume: secondo la leggenda, il re voleva passeggiare all'asciutto. = In the centre there are almost eighteen kilometres of them, and those in via Po go all the way to the river: according to legend, the king wanted to take his walks in the dry.
+
+La città è nata come *accampamento* romano, e il centro ha conservato la pianta *a scacchiera* di duemila anni fa. = The city began as a Roman camp, and the centre has kept the grid plan of two thousand years ago.
+Mentre aspettavo che *spiovesse*, sono entrata in un caffè storico: i tavolini di marmo e gli specchi erano ancora quelli dell'Ottocento. = While I was waiting for the rain to stop, I went into a historic café: the marble tables and the mirrors were still those of the nineteenth century.
+Ho ordinato un bicerin, caffè, cioccolata calda e crema di latte, *a strati*, in un bicchiere di vetro. = I ordered a bicerin: coffee, hot chocolate and cream, in layers, in a glass.
+Mentre prendevo il cucchiaino, la signora alla cassa *ha scosso la testa*: «Non si mescola, signorina.» = As I was picking up the teaspoon, the lady at the till shook her head: "You don't stir it, miss."
+In quel momento ho capito Torino: una città che non *alza* mai la voce, ma che sa esattamente quello che vuole. = At that moment I understood Turin: a city that never raises its voice, but knows exactly what it wants.
+? Perché la narratrice non si è bagnata? {Perché ha camminato sotto i portici | Perché aveva l'ombrello | Perché ha preso il tram}
+? Perché le strade del centro formano una scacchiera? {Perché la città è nata come accampamento romano | Perché l'ha voluto il re | Perché il centro è stato ricostruito nell'Ottocento}
+? Che cosa non bisogna fare con il bicerin? {Mescolarlo | Berlo caldo | Ordinarlo quando piove}
+
+### Lingua
+#### The photo and the film
+You know the basic rule. Here is the version that never fails.
+
+- **Imperfetto** is the film already running when you walk in: weather, age, moods, habits, descriptions. *Pioveva, avevo fame, la gente ballava.*
+- **Passato prossimo** is the thing that happens next. *Sono entrata, ho ordinato, ho capito.*
+
+Ask yourself which question the sentence answers: **«And then?»** means passato prossimo, **«What was it like?»** means imperfetto.
+
+> Say how long or how many times, and the event is closed: *Ho camminato **per un'ora**.* *Sono stato a Torino **tre volte**.* Never *camminavo per un'ora* for a finished walk.
+---
+#### Three traps for English speakers
+English «was» and «did» hide the difference. Italian doesn't.
+
+| English | Italian |
+|---|---|
+| I lived there for two years | *ci ho abitato due anni* |
+| I lived there as a child | *da piccolo ci abitavo* |
+| I was about to leave | *stavo per andarmene* |
+
+- **used to / would** for habits → imperfetto: *Ogni domenica andavamo al fiume.*
+- **Mentre** wants the imperfetto: *Mentre aspettavo, ho letto il giornale.*
+- Two finished actions in a row → two passati prossimi: *Sono uscita e ho preso il tram*, not *uscivo e ho preso*.
+
+### Parole
+piovere a dirotto = to pour with rain [espr]
+il portico = arcade, covered walkway [m]
+l'accampamento = camp, encampment [m]
+a scacchiera = in a grid pattern [espr; from la scacchiera, the chessboard]
+spiovere = to stop raining [v; past: è spiovuto or ha spiovuto]
+a strati = in layers [espr]
+scuotere la testa = to shake one's head [espr; past participle scosso]
+alzare la voce = to raise one's voice [espr]
+
+### Esercizi
+? Mentre ___ sotto i portici, ho incontrato un vecchio amico. {camminavo | ho camminato | avevo camminato} = While I was walking under the arcades, I met an old friend. // «Mentre» + an action in progress → imperfetto; the meeting interrupts it.
+? Ieri mattina ___ per tre ore, poi è uscito il sole. {ha piovuto | pioveva | aveva piovuto} = Yesterday morning it rained for three hours, then the sun came out. // «Per tre ore» closes the event → passato prossimo.
+? A Torino ___ tre volte, sempre d'inverno. {sono stata | ero | stavo} = I've been to Turin three times, always in winter. // A number of times → passato prossimo.
+> Da giovane mio nonno ___ (prendere) il caffè ogni mattina nello stesso bar. → prendeva = When he was young my grandfather had his coffee every morning in the same bar. // A habit → imperfetto.
+> Quando sono uscita dal caffè, ___ (piovere) ancora. → pioveva = When I left the café, it was still raining. // What was already going on when you came out.
+> Metti al passato: Entro, mi siedo e ordino un tè. → Sono entrato, mi sono seduto e ho ordinato un tè / Sono entrata, mi sono seduta e ho ordinato un tè = I went in, sat down and ordered a tea. // Three steps of a story → three passati prossimi.
+! Ieri andavo al mercato e poi ho mangiato con Paola. → andavo > sono andato / sono andata = Yesterday I went to the market and then I had lunch with Paola. // Two finished events in a row: both passato prossimo.
+~ Mentre aspettavo il tram ha cominciato a piovere. = While I was waiting for the tram it started to rain.
+@ Quando sono arrivata in piazza, la gente ballava sotto la pioggia. → Che cosa faceva la gente? {Ballava | Cercava un riparo | Vendeva ombrelli} = When I got to the square, people were dancing in the rain.
+& piovere a dirotto = to pour | piovigginare = to drizzle | spiovere = to stop raining | rasserenarsi = to clear up
+
+### Costruisci
+Mentre aspettavo che spiovesse, ho letto mezzo giornale. | Mentre aspettavo che smettesse di piovere, ho letto metà del giornale. = While I was waiting for the rain to stop, I read half the newspaper.
+Da studente abitavo vicino al fiume. | Quando ero studente abitavo vicino al fiume. | Da studentessa abitavo vicino al fiume. = As a student I used to live near the river. // «Da» + noun: da studente, da bambino, da giovane.
+Ho abitato a Torino tre anni e non ho mai visto la neve. | Ho abitato a Torino per tre anni e non ho mai visto la neve. = I lived in Turin for three years and never saw the snow.
+Pioveva a dirotto e nessuno voleva uscire. = It was pouring with rain and nobody wanted to go out.
+Ha scosso la testa e non ha detto niente. | Ha scosso la testa e non ha detto nulla. = She shook her head and said nothing.
+Stavo per ordinare un caffè quando è andata via la luce. | Stavo per ordinare un caffè quando è saltata la luce. = I was about to order a coffee when the lights went out.
+
+## 2 | I Savoia: da una valle alpina al trono | Essere o avere?
+img: venaria
+goal: Pick the right auxiliary, including the verbs that trip up advanced learners: durare, costare, bastare, succedere.
+breve: Movement, change, state and every reflexive verb → **essere**: *è partita, sono diventati, ci siamo fermati*.
+breve: Also with **essere**: *durare, costare, bastare, sembrare, succedere, piacere, mancare*. *Quanto è costato? È durata un'ora.*
+breve: With *dovere, potere, volere* follow the second verb: *ho dovuto lavorare*, *sono dovuto partire*.
+vedi: ref:r014, luogo:venaria
+parla: Il tuo paese ha ancora una famiglia reale? Che cosa ne pensi?
+
+### Storia
+Mille anni fa una famiglia di piccoli conti *è spuntata* da una valle delle Alpi: i Savoia. = A thousand years ago a family of minor counts popped up from a valley in the Alps: the Savoys.
+Non erano ricchi, ma controllavano i *valichi*, e chi voleva attraversare le montagne doveva pagare. = They weren't rich, but they controlled the passes, and anyone who wanted to cross the mountains had to pay.
+Secolo dopo secolo sono scesi verso la pianura, e nel 1563 il duca Emanuele Filiberto ha spostato la capitale da Chambéry a Torino. = Century after century they came down towards the plain, and in 1563 Duke Emanuele Filiberto moved the capital from Chambéry to Turin.
+I suoi successori *hanno fatto a gara* a costruire palazzi e castelli di caccia: una *corona* di residenze che oggi è patrimonio dell'umanità. = His successors competed with one another to build palaces and hunting lodges: a ring of residences that is now a World Heritage site.
+
+Nel 1713 sono finalmente diventati re, prima di Sicilia e poi di Sardegna, un'isola in cui per decenni nessuno di loro *ha messo piede*. = In 1713 they finally became kings, first of Sicily and then of Sardinia, an island where for decades none of them set foot.
+Nel 1861 è arrivato il *trono* più grande, quello d'Italia. = In 1861 came the biggest throne of all, that of Italy.
+È durato ottantacinque anni: nel giugno del 1946 gli italiani hanno scelto la repubblica e l'ultimo re, Umberto II, è dovuto partire per il Portogallo. = It lasted eighty-five years: in June 1946 the Italians chose the republic and the last king, Umberto II, had to leave for Portugal.
+Aveva regnato poco più di un mese: per questo è *passato alla storia* come «il re di maggio». = He had reigned for little more than a month: that is why he went down in history as "the May King".
+? Che cosa controllavano i Savoia, all'inizio? {I valichi delle Alpi | Il porto di Genova | Le miniere della Sardegna}
+? Perché Umberto II è chiamato «il re di maggio»? {Perché ha regnato poco più di un mese | Perché è nato a maggio | Perché amava la primavera}
+
+### Lingua
+#### The verbs that choose essere
+You already know the core: **movement** (*andare, partire, scendere*), **change** (*nascere, diventare, crescere*), **state** (*stare, restare*) and **all reflexives**.
+
+The group that catches advanced learners has no direct object and often answers «how much, how long, what happened»:
+
+- *Quanto **è costato** il biglietto?* — How much did the ticket cost?
+- *Il viaggio **è durato** sei ore.* — The journey took six hours.
+- *Che cosa **è successo**?* — What happened?
+- *Mi **sono bastati** dieci minuti.* — Ten minutes were enough for me.
+
+> With **essere** the participle agrees with the subject: *la guerra è durata*, *i soldi sono bastati*.
+---
+#### Two auxiliaries, two stories
+Some verbs change side. **With an object → avere. Without → essere.**
+
+| avere + object | essere, no object |
+|---|---|
+| *ho sceso le scale* | *sono sceso in cantina* |
+| *hanno cambiato casa* | *Torino è cambiata* |
+| *ho finito il libro* | *il film è finito* |
+
+#### Dovere, potere, volere
+They borrow the auxiliary of the verb that follows: *ho dovuto lavorare*, but *sono dovuto partire*. In conversation you will also hear *ho dovuto partire*, and nobody minds.
+With a reflexive, look where the pronoun sits: *mi **sono** dovuta alzare*, but *ho dovuto alzarmi*.
+
+### Parole
+spuntare = to pop up, to appear (from nowhere) [v; also of the sun, a tooth, a plant]
+il valico = mountain pass [m; plural i valichi]
+fare a gara a = to compete to, to outdo one another in [espr]
+la corona = crown; ring (of things around something) [f]
+mettere piede in = to set foot in [espr]
+il trono = throne [m; salire al trono, to come to the throne]
+passare alla storia = to go down in history [espr]
+
+### Esercizi
+? Il regno dei Savoia in Italia ___ ottantacinque anni. {è durato | ha durato | era durato} = The Savoy kingdom of Italy lasted eighty-five years. // Durare always takes essere.
+? Quanto ti ___ gli stivali? {sono costati | hanno costato | è costato} = How much did the boots cost you? // Costare → essere, and it agrees: gli stivali… sono costati.
+? Negli ultimi vent'anni Torino ___ molto. {è cambiata | ha cambiato | si cambia} = Turin has changed a lot in the last twenty years. // No object → essere. But: Torino ha cambiato volto.
+? Non ho più la macchina: ___ venderla. {ho dovuto | sono dovuto | sono dovuta} = I don't have the car any more: I had to sell it. // Vendere takes avere → ho dovuto.
+> ___ (dovere, io) partire all'alba, e ho dormito solo tre ore. → Sono dovuto / Sono dovuta / Ho dovuto = I had to leave at dawn, and I only slept three hours. // Partire takes essere; «ho dovuto partire» is common in speech.
+> Metti al passato: Che cosa succede? → Che cosa è successo? / Che è successo? / Cos'è successo? = What happened?
+> Metti al passato: Mi bastano cinque minuti. → Mi sono bastati cinque minuti = Five minutes were enough for me. // Bastare → essere, plural: i minuti sono bastati.
+! La riunione ha durato due ore. → ha durato > è durata = The meeting lasted two hours. // Durare → essere, and it agrees with «la riunione».
+~ Dopo la pioggia è spuntato il sole. = After the rain the sun came out.
+@ Non hanno mai messo piede in quell'isola. → Che cosa vuol dire la frase? {Non ci sono mai stati | Ci sono andati a piedi | Ci abitano da sempre} = They have never set foot on that island.
+
+### Costruisci
+Quanto è durato il viaggio? = How long did the journey take?
+Non è successo niente di grave. | Non è successo nulla di grave. = Nothing serious happened.
+Siamo dovuti scendere alla fermata sbagliata. | Siamo dovute scendere alla fermata sbagliata. | Abbiamo dovuto scendere alla fermata sbagliata. = We had to get off at the wrong stop.
+I tre fratelli hanno fatto a gara a chi arrivava primo. | I tre fratelli hanno fatto a gara a chi arrivava per primo. = The three brothers raced to see who would get there first.
+Non ho mai messo piede in un casinò. | Non ho mai messo piede in un casinò in vita mia. = I've never set foot in a casino.
+La casa è costata troppo e i soldi non sono bastati. = The house cost too much and the money wasn't enough.
+
+## 3 | Cavour, il tessitore | L'accordo del participio
+img: langhe
+goal: Make the past participle agree when it has to: l'ho vista, li ho comprati, ne ho mangiate due.
+breve: With **avere** the participle doesn't move: *ho scritto due lettere*.
+breve: But if **lo, la, li, le** (or **ne**) come before, it agrees: *le ho scritte*, *l'ho vista*, *ne ho scritte due*.
+breve: With *mi, ti, ci, vi* it is optional; after *che* it normally doesn't change: *le lettere che ho scritto*.
+vedi: gym:g04, ref:r003, luogo:langhe
+parla: Ti fideresti di un politico molto abile ma non del tutto sincero?
+
+### Storia
+L'Italia moderna l'ha voluta un uomo grasso, con gli occhiali, che parlava francese meglio dell'italiano: Camillo Benso, conte di Cavour. = Modern Italy was the work of a stout man with glasses who spoke French better than Italian: Camillo Benso, Count of Cavour.
+Le ferrovie inglesi le aveva studiate da vicino, e le ha portate in Piemonte. = He had studied England's railways at close quarters, and he brought them to Piedmont.
+Le sue terre le ha trasformate in un'azienda modello, con macchine e *concimi* moderni. = He turned his estates into a model farm, with modern machinery and fertilisers.
+
+Quando è diventato primo ministro, ha cominciato a *tessere* una *rete* di alleanze. = When he became prime minister, he began to weave a network of alliances.
+Ha mandato soldati in Crimea, in una guerra che non lo riguardava, solo per sedersi al tavolo della pace. = He sent soldiers to the Crimea, to a war that was no concern of his, just to get a seat at the peace table.
+A Parigi ha spedito anche la cugina, la bellissima contessa di Castiglione, con un'istruzione semplice: conquistare l'imperatore. = He also dispatched his cousin to Paris, the beautiful Countess of Castiglione, with a simple instruction: win over the emperor.
+Nell'estate del 1858 Napoleone III l'ha incontrato *in gran segreto* a Plombières, e in poche ore i due hanno *ridisegnato* l'Italia. = In the summer of 1858 Napoleon III met him in great secrecy at Plombières, and in a few hours the two of them redrew Italy.
+
+Nel marzo del 1861 il regno era nato, ma Cavour *se l'è goduto* poco: è morto in giugno, a cinquant'anni. = In March 1861 the kingdom was born, but Cavour had little time to enjoy it: he died in June, aged fifty.
+L'Italia l'aveva fatta, ma non l'aveva mai vista tutta: più a sud di Firenze non era mai andato. = He had made Italy, but he had never seen all of it: he had never been further south than Florence.
+? Perché Cavour ha mandato soldati in Crimea? {Per partecipare alle trattative di pace | Per difendere i confini del Piemonte | Per provare le nuove ferrovie}
+? Che cosa è successo a Plombières? {Un incontro segreto con Napoleone III | Una battaglia contro gli austriaci | La nascita del regno d'Italia}
+? Che cosa c'è di curioso, alla fine? {Cavour non ha mai visto il Sud d'Italia | Cavour non ha mai imparato il francese | Cavour non è mai stato a Parigi}
+
+### Lingua
+#### When the participle moves
+With **avere** the participle normally stays in -o: *Ho visto Anna. Ho comprato le mele.*
+
+It agrees when a **direct object pronoun comes before** the verb:
+
+| No pronoun | With a pronoun |
+|---|---|
+| *ho visto Anna* | *l'ho vist**a*** |
+| *ho comprato i libri* | *li ho comprat**i*** |
+| *ho scritto le lettere* | *le ho scritt**e*** |
+
+*Ne* counts too, when it means «of them»: *Quante lettere hai scritto? Ne ho scritt**e** tre.*
+
+> **Lo** and **la** lose their vowel before avere (*l'ho visto, l'ho vista*). **Li** and **le** never do: *le ho viste*, not *l'ho viste*.
+---
+#### When it doesn't
+- After **che** it normally stays in -o: *le lettere che ho scritto*. (*Che ho scritte* is old-fashioned.)
+- With **mi, ti, ci, vi** both are fine: *Marco ci ha visto* or *ci ha visti*.
+- With **gli, le** (to him, to her) never: they are not direct objects. *Le ho scritt**o** una lettera* — I wrote her a letter.
+
+#### A very Italian order
+In the story the object often comes first and is picked up by a pronoun: ***Le ferrovie le** ha portate in Piemonte.* The participle agrees, of course. You will meet this order again: Italians use it all the time.
+
+### Parole
+il concime = fertiliser [m]
+tessere = to weave [v]
+la rete = net; network [f]
+in gran segreto = in great secrecy [espr]
+ridisegnare = to redraw, to redesign [v]
+godersi = to enjoy (to the full) [v; me lo godo, me lo sono goduto]
+
+### Esercizi
+? Le chiavi? Le ho ___ sul tavolo. {lasciate | lasciato | lasciati} = The keys? I left them on the table. // «Le» comes first → the participle agrees: feminine plural.
+? Ho telefonato a Giulia e le ho ___ tutto. {raccontato | raccontata | raccontate} = I phoned Giulia and told her everything. // Here «le» means «to her»: no agreement.
+? Quante fette di torta hai mangiato? Ne ho ___ due. {mangiate | mangiato | mangiati} = How many slices of cake did you eat? I had two. // «Ne» → agreement with «fette».
+? I film che ho ___ quest'anno erano quasi tutti italiani. {visto | viste | vista} = The films I've seen this year were almost all Italian. // After «che» the participle normally doesn't change.
+> Rispondi con un pronome: Hai visto le mie sorelle? → Sì, le ho viste / Le ho viste = Have you seen my sisters? Yes, I've seen them.
+> Rispondi con un pronome: Hai chiuso la finestra? → Sì, l'ho chiusa / L'ho chiusa = Did you close the window? Yes, I closed it.
+> Rispondi con «ne»: Quante lettere ha scritto? (cento) → Ne ha scritte cento = How many letters did he write? He wrote a hundred.
+! Le fotografie l'ho messe nella scatola. → l'ho messe > le ho messe = I put the photographs in the box. // «Le» and «li» never take an apostrophe.
+~ Le alleanze le ha tessute con molta pazienza. = He wove the alliances with great patience.
+& tessere = una rete | firmare = un contratto | piantare = un albero | risolvere = un problema
+
+### Costruisci
+Le chiavi? Le ho cercate dappertutto. | Le chiavi? Le ho cercate ovunque. = The keys? I've looked for them everywhere.
+La torta l'ha fatta mia nonna. = My grandmother made the cake. // Put the cake first and pick it up with «la»: the natural way to say who did it.
+Di fotografie ne ho scattate trecento. | Ho scattato trecento fotografie. = I took three hundred photos.
+Si sono incontrati in gran segreto. | Si sono visti in gran segreto. = They met in great secrecy.
+Mi sono goduto ogni minuto delle vacanze. | Mi sono goduta ogni minuto delle vacanze. = I enjoyed every minute of the holidays.
+Li abbiamo conosciuti l'anno scorso, ma non li abbiamo più visti. = We met them last year, but we haven't seen them since.
+
+## 4 | 17 marzo 1861: nasce l'Italia | Il trapassato prossimo
+img: mole
+goal: Step back into «the past before the past» naturally: avevo già visto, non ci ero mai stato.
+breve: **Trapassato prossimo** = imperfetto of avere/essere + participle: *avevo mangiato*, *ero partita*.
+breve: It is what had **already** happened: *Quando sono arrivato, il treno era già partito.*
+breve: It loves *già, non ancora, mai, appena*: *Non ci ero mai stata.*
+vedi: gym:g07, ref:r014
+parla: Che cosa fa di un paese un paese: la lingua, la storia, le leggi, il cibo?
+
+### Storia
+Il 17 marzo 1861 il parlamento, *riunito* a Torino, ha approvato una legge brevissima: Vittorio Emanuele II diventava re d'Italia. = On 17 March 1861 parliament, assembled in Turin, passed a very short law: Vittorio Emanuele II became King of Italy.
+Due anni prima l'Italia era ancora divisa in sette stati, con monete, leggi e perfino misure diverse. = Two years earlier Italy had still been divided into seven states, with different currencies, laws and even measures.
+Poi tutto era successo *in fretta e furia*: una guerra contro l'Austria, i *plebisciti*, l'impresa di Garibaldi in Sicilia. = Then everything had happened in a mad rush: a war against Austria, the plebiscites, Garibaldi's expedition to Sicily.
+
+Molti deputati non si erano mai incontrati, e qualcuno non aveva mai visto Torino. = Many of the deputies had never met, and some had never seen Turin.
+*Mancavano all'appello* Venezia, ancora austriaca, e Roma, dove comandava il papa. = Missing from the roll call were Venice, still Austrian, and Rome, where the pope was in charge.
+*Il guaio* era un altro: quasi otto italiani su dieci non sapevano leggere, e la lingua di Dante la parlava solo una piccola minoranza. = The real trouble was something else: almost eight Italians out of ten couldn't read, and only a small minority spoke the language of Dante.
+In casa si parlava in dialetto, e un contadino siciliano e uno piemontese non *si sarebbero capiti*. = At home people spoke dialect, and a Sicilian farm worker and a Piedmontese one wouldn't have understood each other.
+«Abbiamo fatto l'Italia, ora dobbiamo fare gli italiani»: la frase più famosa di quegli anni forse non l'ha mai pronunciata nessuno *così com'è*, ma diceva la verità. = "We have made Italy, now we must make the Italians": perhaps nobody ever actually said the most famous line of those years in those exact words, but it told the truth.
+? Che cosa mancava ancora al nuovo regno? {Venezia e Roma | Torino e Milano | Firenze e Napoli}
+? Qual era il problema più grande? {Pochi sapevano leggere e parlare italiano | Il re non voleva regnare | Non c'era ancora un parlamento}
+? Che cosa dice il testo della frase famosa? {Forse nessuno l'ha detta esattamente così | L'ha scritta Dante | L'ha detta il re in parlamento}
+
+### Lingua
+#### One step further back
+The trapassato prossimo is built with the **imperfetto** of *avere* or *essere*: *avevo mangiato*, *ero partita*, *si erano incontrati*.
+
+Use it when your story is already in the past and you need to step back: *Quando sono arrivata alla stazione, il treno **era già partito**.*
+
+English often gets away with the simple past («before he left» / «I'd never seen it»). Italian prefers to show the order:
+
+- *Non **avevo** mai **visto** la neve.* — I had never seen snow (before then).
+- *Mi ha detto che **aveva perso** le chiavi.* — He told me he'd lost his keys.
+- *L'ho riconosciuta subito: l'**avevo vista** in televisione.*
+
+> After **dopo che** you normally need it: *Dopo che **avevamo cenato**, siamo usciti.* Even better, with the same subject: *dopo aver cenato*.
+---
+#### Già, ancora, mai, appena
+These words live **between** the auxiliary and the participle:
+
+| Position | Example |
+|---|---|
+| già | *era **già** partito* |
+| mai | *non l'avevo **mai** visto* |
+| appena | *ero **appena** uscita* |
+| ancora | *non aveva **ancora** risposto* |
+
+#### Politeness in the past
+A little trick: *Ero venuto a chiederti un favore* — I came to ask you a favour. One more step back sounds softer.
+
+### Parole
+riunire = to bring together, to assemble [v; la riunione, the meeting]
+in fretta e furia = in a mad rush [espr]
+il plebiscito = plebiscite, referendum [m]
+mancare all'appello = to be missing (from the roll call) [espr]
+il guaio = trouble, problem [m; plural i guai; che guaio!, what a mess!]
+capirsi = to understand each other [v; ci siamo capiti, we understand each other]
+così com'è = just as it is [espr]
+
+### Esercizi
+? Quando siamo arrivati al cinema, il film ___ da dieci minuti. {era cominciato | è cominciato | ha cominciato} = When we got to the cinema, the film had started ten minutes earlier. // First the film, then us → trapassato.
+? Non ___ mai prima di quel giorno. {l'avevo vista | l'ho vista | la vedevo} = I had never seen her before that day.
+? Era stanca perché ___ male. {aveva dormito | ha dormito | dormisse} = She was tired because she had slept badly.
+> Mi ha restituito il libro che gli ___ (prestare, io). → avevo prestato = He gave me back the book I had lent him.
+> Quando ho telefonato, loro ___ già (uscire). → erano già usciti / erano già uscite / erano usciti / erano uscite = When I phoned, they had already gone out.
+> Unisci le frasi con «quando»: Il treno è partito. Poi siamo arrivati in stazione. → Quando siamo arrivati in stazione, il treno era già partito / Quando siamo arrivati in stazione, il treno era partito = When we got to the station, the train had already left.
+! Ha detto che ha perso il treno il giorno prima. → ha perso > aveva perso = He said he had missed the train the day before. // «Il giorno prima»: a step back from «ha detto».
+~ Non ero mai stata così lontano da casa. = I had never been so far from home.
+@ Quando la polizia è arrivata, i ladri erano già scappati. → Chi c'era quando è arrivata la polizia? {Nessun ladro | Due ladri | I vicini di casa} = When the police arrived, the thieves had already run away.
+& in fretta e furia = in a mad rush | in un batter d'occhio = in the blink of an eye | con calma = taking one's time | all'ultimo momento = at the last minute
+
+### Costruisci
+Quando mi sono svegliato, erano già usciti tutti. | Quando mi sono svegliata, erano già usciti tutti. = When I woke up, everybody had already gone out.
+Non avevamo mai mangiato così bene. = We had never eaten so well.
+Siamo partiti in fretta e furia e abbiamo dimenticato i passaporti. | Siamo partiti in fretta e furia e ci siamo dimenticati i passaporti. = We left in a mad rush and forgot our passports.
+Il guaio è che nessuno mi aveva avvertito. | Il guaio è che non mi aveva avvertito nessuno. = The trouble is that nobody had warned me.
+Mi ha chiesto se avevo già parlato con il direttore. | Mi ha chiesto se avessi già parlato con il direttore. = He asked me if I had already spoken to the manager. // Both are right; the subjunctive is more formal.
+Ci siamo capiti subito, anche se non ci eravamo mai visti prima. = We understood each other straight away, even though we had never met before.
+
+## 5 | Una mummia sotto la Mole | Da, per, fa, tra: talking about time
+img: mole
+goal: Say how long, since when and how long ago without mixing up da, per, fa and tra.
+breve: Still going on → **present + da**: *Studio italiano da cinque anni.*
+breve: Finished → **passato prossimo + per** (or nothing): *Ho studiato (per) cinque anni.*
+breve: *Due anni **fa*** (ago) · ***tra/fra** due anni* (in two years' time) · ***in** due anni* (it took two years).
+vedi: ref:r007, gym:g06
+parla: Se potessi portare un solo oggetto del nostro tempo in un museo del futuro, quale sceglieresti?
+
+### Storia
+Da due secoli Torino custodisce un pezzo d'Egitto: è il museo più antico del mondo dedicato solo alla civiltà dei faraoni. = For two centuries Turin has been home to a piece of Egypt: it is the oldest museum in the world devoted solely to the civilisation of the pharaohs.
+Tutto è cominciato con Bernardino Drovetti, un piemontese che faceva il console di Francia in Egitto e che per anni aveva *fatto incetta* di statue e papiri. = It all began with Bernardino Drovetti, a man from Piedmont who was the French consul in Egypt and who for years had been snapping up statues and papyri.
+La Francia non ha voluto comprare la sua collezione; nel 1824 l'ha comprata il re Carlo Felice. = France didn't want to buy his collection; in 1824 King Carlo Felice bought it.
+
+Pochi mesi dopo è arrivato a Torino Champollion, che aveva appena *decifrato* i *geroglifici*. = A few months later Champollion arrived in Turin, fresh from deciphering the hieroglyphs.
+Pensava di fermarsi qualche settimana, ed è rimasto molti mesi: «La strada per Menfi e Tebe» diceva «passa da Torino». = He was planning to stay a few weeks, and he remained for many months: "The road to Memphis and Thebes," he used to say, "passes through Turin."
+Il tesoro più commovente è la tomba di Kha e di Merit, marito e moglie, trovata *intatta* nel 1906, dopo più di tremila anni di buio. = The most moving treasure is the tomb of Kha and Merit, husband and wife, found intact in 1906, after more than three thousand years of darkness.
+Dentro c'erano il pane, i vestiti *piegati*, la parrucca di lei, il gioco preferito di lui. = Inside there were bread, folded clothes, her wig, his favourite game.
+Sembrava una casa da cui i *padroni* erano usciti cinque minuti prima. = It looked like a home whose owners had gone out five minutes earlier.
+? Chi ha comprato la collezione Drovetti? {Il re Carlo Felice | Champollion | Il governo francese}
+? Perché Champollion è rimasto a Torino così a lungo? {Per studiare la collezione egizia | Per insegnare francese a corte | Per vendere i suoi papiri}
+? Perché la tomba di Kha e Merit colpisce i visitatori? {Perché sembra una casa appena lasciata | Perché è piena d'oro | Perché è vuota da secoli}
+
+### Lingua
+#### Is it still going on?
+This is the question English hides behind «have been doing». Italian answers with a simple present:
+
+- *Studio italiano **da** cinque anni.* — I've been studying Italian for five years (and I still am).
+- *Vivo qui **dal** 2019.* — I've lived here since 2019.
+- *Ho studiato il violino **per** cinque anni.* — I studied the violin for five years (then I stopped).
+
+In a story set in the past, the present becomes imperfetto: ***Aspettavo** da un'ora quando è arrivato.* — I had been waiting for an hour when he arrived.
+
+> *Ho studiato italiano da cinque anni* is the classic English mistake: **da** doesn't like a finished tense.
+---
+#### Fa, tra, in, entro
+
+| Italian | Meaning |
+|---|---|
+| *due anni **fa*** | two years ago |
+| ***tra** (or **fra**) due anni* | in two years' time |
+| ***in** due anni* | within two years: how long it took |
+| ***entro** venerdì* | by Friday |
+| *due anni **prima*** | two years earlier (in a story) |
+
+So *Finisco **tra** un'ora* means you will be done an hour from now; *Finisco **in** un'ora* means the job takes an hour.
+
+- *È **da** ieri **che** non mangio.* — I haven't eaten since yesterday.
+- *Sono anni che non lo vedo.* — I haven't seen him for years.
+
+### Parole
+fare incetta di = to stockpile, to snap up [espr]
+decifrare = to decipher [v]
+il geroglifico = hieroglyph [m; plural i geroglifici]
+intatto = intact, untouched [agg]
+piegare = to fold; to bend [v]
+il padrone = owner, master [m; il padrone di casa, the landlord or the host]
+
+### Esercizi
+? ___ italiano da sei anni e non mi sono ancora stancata. {Studio | Ho studiato | Studiavo} = I've been studying Italian for six years and I'm still not tired of it. // Still going on → present + da.
+? Il treno parte ___ dieci minuti: sbrigati! {tra | da | per} = The train leaves in ten minutes: hurry up!
+? Ho lavorato in banca ___ tre anni, poi ho cambiato vita. {per | da | fra} = I worked in a bank for three years, then I changed my life. // Finished → per.
+? Champollion ha decifrato i geroglifici ___ anni di studio. {dopo | da | tra} = Champollion deciphered the hieroglyphs after years of study.
+> Aspettavo ___ mezz'ora quando finalmente è arrivato l'autobus. → da = I had been waiting for half an hour when the bus finally came. // Imperfetto + da: it was still going on.
+> Devi consegnare la traduzione ___ venerdì. → entro = You must hand in the translation by Friday.
+> Rispondi: Da quanto tempo vivi qui? (due anni) → Vivo qui da due anni / Ci vivo da due anni / Da due anni = How long have you lived here? For two years.
+! Ho vissuto a Londra da dieci anni e ci sto benissimo. → Ho vissuto > Vivo / Abito = I've lived in London for ten years and I love it here. // It is still true → present + da.
+~ Sono anni che non torno in quel museo. = I haven't been back to that museum for years.
+@ Ho letto tutto il libro in due giorni. → Quanto tempo ci ha messo? {Due giorni | Meno di un'ora | Due settimane} = I read the whole book in two days.
+
+### Costruisci
+Studio italiano da quando avevo vent'anni. = I've been studying Italian since I was twenty.
+La conosco da una vita. | La conosco da sempre. = I've known her all my life. // Not «l'ho conosciuta», which means «I met her».
+Ho abitato in quella casa per dieci anni. | Ho abitato dieci anni in quella casa. | Ho vissuto in quella casa per dieci anni. = I lived in that house for ten years.
+Tra un mese comincio un nuovo lavoro. | Fra un mese comincio un nuovo lavoro. | Tra un mese inizio un nuovo lavoro. = I'm starting a new job in a month's time.
+Dormivo da due ore quando è suonato il telefono. | Dormivo da due ore quando ha squillato il telefono. = I had been asleep for two hours when the phone rang.
+Hanno trovato la tomba intatta più di un secolo fa. = They found the tomb intact more than a century ago.
+
+## 6 | La Mole e il cinema | Sapevo o ho saputo?
+img: mole
+goal: Hear the difference between «I knew» and «I found out», «I had to» and «I was supposed to».
+breve: *Sapevo* = I knew · *ho saputo* = I found out. *Conoscevo* = I knew (someone) · *ho conosciuto* = I met.
+breve: *Volevo, potevo, dovevo* leave the result open; *ho voluto, ho potuto, ho dovuto* say that it happened.
+breve: *Dovevo telefonarti* = I was supposed to call you (and maybe I didn't).
+vedi: gym:g07, ref:r014, luogo:mole
+parla: Racconta un progetto che è diventato molto più grande di quello che volevi.
+
+### Storia
+La comunità ebraica di Torino voleva una sinagoga; Alessandro Antonelli voleva toccare il cielo. = The Jewish community of Turin wanted a synagogue; Alessandro Antonelli wanted to touch the sky.
+Il progetto del 1862 prevedeva un edificio di quarantasette metri, ma a ogni *sopralluogo* la *cupola* era un po' più alta e il conto un po' più *salato*. = The 1862 design envisaged a building forty-seven metres tall, but at every site visit the dome was a little higher and the bill a little steeper.
+Dopo dieci anni la comunità non ha più potuto pagare, e ha ceduto l'opera al Comune in cambio di un terreno. = After ten years the community could no longer pay, and it handed the building over to the city in exchange for a plot of land.
+I torinesi, che la conoscevano bene perché la vedevano crescere da ogni finestra, la chiamavano semplicemente «la Mole», cioè «la massa». = The people of Turin, who knew it well because they could see it growing from every window, simply called it "la Mole", that is, "the bulk".
+
+Nel 1889 è arrivata la *guglia*: centosessantasette metri, l'edificio in *muratura* più alto del mondo. = In 1889 came the spire: a hundred and sixty-seven metres, the tallest masonry building in the world.
+Antonelli non ha potuto vederla finita: era morto l'anno prima, a novant'anni, dopo aver diretto il *cantiere* fino all'ultimo. = Antonelli didn't get to see it finished: he had died the year before, at ninety, after running the building site to the very end.
+Per decenni nessuno ha saputo che cosa farne. = For decades nobody knew what to do with it.
+La risposta è arrivata nel 2000, con il Museo del Cinema: del resto i primi grandi film italiani, come «Cabiria», del 1914, li avevano girati proprio qui, a Torino. = The answer came in 2000, with the Museum of Cinema: after all, the first great Italian films, such as "Cabiria" in 1914, had been shot right here, in Turin.
+? Perché la comunità ebraica ha ceduto la Mole al Comune? {Perché costava troppo | Perché era troppo piccola | Perché era crollata la cupola}
+? Quando è morto Antonelli? {Un anno prima della fine dei lavori | Nel 1862 | Il giorno dell'inaugurazione}
+? Perché il Museo del Cinema sta bene a Torino? {Perché qui sono nati i primi grandi film italiani | Perché Antonelli faceva l'attore | Perché la Mole era un cinema}
+
+### Lingua
+#### One verb, two meanings
+With a handful of verbs the tense changes the **meaning**, and English needs two different words.
+
+| Imperfetto | Passato prossimo |
+|---|---|
+| *sapevo* — I knew | *ho saputo* — I found out |
+| *conoscevo* — I knew (him) | *ho conosciuto* — I met (him) |
+| *avevo paura* — I was afraid | *ho avuto paura* — I got scared |
+
+- ***Sapevo** che era partito.* — I knew he had left.
+- ***Ho saputo** che è partito.* — I heard (someone told me) that he left.
+---
+#### Wanting is not doing
+With **volere, potere, dovere** the imperfetto stops at the door: it tells you the plan, not the result. The passato prossimo tells you that it happened (or that it didn't).
+
+- *Volevo chiamarti.* — I wanted to call you (did I? We don't know).
+- ***Ho voluto** chiamarti.* — I insisted on calling you, and I did.
+- *Dovevo finire alle sei.* — I was supposed to finish at six.
+- ***Ho dovuto** finire alle sei.* — I had to finish at six, and I did.
+- *Non **ho potuto** aprire la porta.* — I couldn't open the door: I tried and failed.
+
+> *Dovevi vederlo!* — You should have seen it! In speech the imperfetto often stands in for a conditional.
+
+### Parole
+il sopralluogo = site visit, inspection [m]
+la cupola = dome [f]
+salato = salty; steep (of a bill) [agg; un conto salato]
+la guglia = spire [f]
+la muratura = masonry, brickwork [f]
+il cantiere = building site; shipyard [m]
+
+### Esercizi
+? Non ___ che parlavi così bene il tedesco! {sapevo | ho saputo | avevo saputo} = I didn't know you spoke German so well! // A state of (not) knowing → imperfetto.
+? ___ la notizia da mia sorella, ieri sera. {Ho saputo | Sapevo | Conoscevo} = I heard the news from my sister, last night. // «Ho saputo» = I found out.
+? Ho ___ mia moglie in treno, tra Torino e Milano. {conosciuto | saputo | incontrata} = I met my wife on a train, between Turin and Milan. // Conoscere in the passato prossimo = to meet for the first time.
+? Scusa, ___ chiamarti ieri ma me ne sono dimenticato. {dovevo | ho dovuto | avevo dovuto} = Sorry, I was supposed to call you yesterday but I forgot. // The plan didn't happen → imperfetto.
+> L'ascensore era guasto e ___ (dovere, noi) salire a piedi. → siamo dovuti / siamo dovute / abbiamo dovuto = The lift was out of order and we had to walk up. // It really happened → passato prossimo.
+> Quando ho sentito quel rumore, ___ (avere) paura. → ho avuto = When I heard that noise, I got scared. // Fear begins → passato prossimo.
+> Hai visto una persona per la prima volta. Completa: Non la ___ (conoscere). → conoscevo = I didn't know her.
+! Ieri sapevo da Marco che ti sposi: congratulazioni! → sapevo > ho saputo = Yesterday I heard from Marco that you're getting married: congratulations! // «Found out» → ho saputo.
+~ Volevo chiamarti ma non ho potuto. = I wanted to call you but I couldn't.
+& la cupola = dome | la guglia = spire | la facciata = façade | il cortile = courtyard
+
+### Costruisci
+Sapevo che eri malata, ma non sapevo che eri in ospedale. | Sapevo che eri malato, ma non sapevo che eri in ospedale. = I knew you were ill, but I didn't know you were in hospital.
+Ho saputo che hai cambiato lavoro. = I heard you've changed jobs.
+Ci siamo conosciuti in un cantiere: lui era l'architetto, io portavo i mattoni. = We met on a building site: he was the architect, I was carrying the bricks.
+Dovevo finire ieri, ma non ho potuto. | Dovevo finire ieri, ma non ce l'ho fatta. = I was supposed to finish yesterday, but I couldn't.
+Il ristorante era ottimo, ma il conto è stato salato. | Il ristorante era ottimo, ma il conto era salato. = The restaurant was excellent, but the bill was steep.
+Non ha voluto dirmi perché piangeva. = She refused to tell me why she was crying. // «Non ha voluto» = she refused.
+
+## 7 | Ripasso della settimana 1
+img: mole
+
+### Romanzo | 1 | La scatola di latta | Torino
+La scatola era nell'armadio della nonna, dietro i maglioni: una scatola di latta, di quelle dei gianduiotti. = The box was in my grandmother's wardrobe, behind the jumpers: a tin box, the kind that gianduiotti chocolates come in.
+Dentro non c'erano cioccolatini, ma diciannove cartoline. = Inside there weren't any chocolates, but nineteen postcards.
+Erano tutte del 1961, tutte indirizzate alla signorina Nora Ferrero, corso Casale 56, Torino. = They were all from 1961, all addressed to Miss Nora Ferrero, corso Casale 56, Turin.
+Qualcuno le aveva numerate, una per ogni regione d'Italia, e le aveva firmate con una sola lettera: T. = Someone had numbered them, one for each region of Italy, and signed them with a single letter: T.
+
+Mia nonna era nata a Torino, ma da quando si era trasferita in Inghilterra non ci era mai tornata. = My grandmother was born in Turin, but since moving to England she had never been back.
+Quando le chiedevo perché, cambiava discorso: «È una storia lunga. Adesso tocca a te, Emma: raccontami la tua giornata. In italiano.» = When I asked her why, she would change the subject: "It's a long story. Now it's your turn, Emma: tell me about your day. In Italian."
+È morta a novembre, a ottantotto anni. = She died in November, at eighty-eight.
+Mi ha lasciato il suo italiano, i suoi maglioni e un messaggio vocale: l'aveva registrato il giorno prima, e io non ho mai avuto il coraggio di ascoltarlo. = She left me her Italian, her jumpers and a voice message: she had recorded it the day before, and I have never had the courage to listen to it.
+È buffo, perché io ascolto voci per mestiere: monto i suoni per una radio di Bristol. = It's funny, because I listen to voices for a living: I edit sound for a radio station in Bristol.
+
+Così a gennaio ho preso due settimane di ferie e sono venuta a Torino. = So in January I took two weeks' holiday and came to Turin.
+Sulla prima cartolina c'erano il Po e un ponte; dietro, una frase: «Tutto comincia qui, dove il fiume parla piano.» = On the first postcard there were the river Po and a bridge; on the back, a sentence: "Everything begins here, where the river speaks softly."
+Ieri sera ho camminato lungo il fiume finché non ho trovato il numero 56: una casa gialla, con i nomi mezzo cancellati sui campanelli. = Yesterday evening I walked along the river until I found number 56: a yellow house, with half-erased names on the doorbells.
+Al secondo piano, dietro una persiana, qualcuno fischiettava: poche note, sempre le stesse. = On the second floor, behind a shutter, someone was whistling: a few notes, always the same ones.
+Stavo per andarmene quando il portone si è aperto ed è uscito un uomo con un cane e un grosso mazzo di chiavi. = I was about to leave when the front door opened and a man came out with a dog and a big bunch of keys.
+«Cerca qualcuno?» = "Are you looking for someone?"
+Gli ho mostrato la cartolina. = I showed him the postcard.
+Lui ha letto il nome, poi ha guardato me, a lungo. = He read the name, then he looked at me, for a long time.
+«Nora» ha detto piano. «Allora è vero che aveva una nipote.» = "Nora," he said softly. "So it's true that she had a granddaughter."
+? Che cosa c'era nella scatola? {Diciannove cartoline del 1961 | Una collezione di cioccolatini | Le lettere d'amore del nonno}
+? Che cosa faceva la nonna quando Emma le chiedeva di Torino? {Cambiava discorso | Si metteva a piangere | Le mostrava la scatola}
+? Che cosa non ha ancora avuto il coraggio di fare Emma? {Ascoltare l'ultimo messaggio della nonna | Aprire la scatola | Tornare a Bristol}
+? Che cosa si sentiva dal secondo piano? {Qualcuno che fischiettava | Una radio accesa | Un cane che abbaiava}
+
+### Costruisci
+Quando ero piccola, mia nonna mi raccontava sempre la stessa storia. = When I was little, my grandmother always told me the same story.
+Non avevo mai aperto quella scatola. = I had never opened that box.
+Le cartoline le ho trovate dietro i maglioni. | Ho trovato le cartoline dietro i maglioni. = I found the postcards behind the jumpers.
+Cercavo quella casa da due ore quando ha cominciato a piovere. = I had been looking for that house for two hours when it started to rain.
+Stavo per andarmene quando qualcuno ha aperto il portone. = I was about to leave when somebody opened the front door.
+Ho saputo dal portinaio che la nonna aveva un'amica in quella casa. = I found out from the caretaker that my grandmother had a friend in that building.
+
+### Tocca a te | Primo giorno in città
+it: Sei appena arrivato in una città che non conosci. Scrivi un messaggio a un amico: racconta il viaggio, com'era il tempo, che cosa hai fatto e che cosa ti è successo di strano.
+en: You have just arrived in a city you don't know. Write a message to a friend: tell them about the journey, what the weather was like, what you did and what strange thing happened to you.
+- At least three verbs in the imperfetto for the setting (weather, people, how you felt)
+- At least four verbs in the passato prossimo for what happened
+- One trapassato prossimo (something that had already happened)
+- One expression of the week: piovere a dirotto, in fretta e furia, mettere piede…
+modello: Ciao Sara, finalmente sono a Torino! Il viaggio è durato nove ore, perché a Milano ho perso la coincidenza: quando sono arrivata al binario, il treno era già partito. Qui pioveva a dirotto e faceva un freddo cane, ma sotto i portici non mi sono bagnata nemmeno un po'. Stavo cercando l'albergo quando una signora anziana mi ha fermata e mi ha chiesto se ero la nipote di Carla. Io non conosco nessuna Carla! Ha insistito tanto che alla fine sono salita da lei a bere un caffè. Abbiamo parlato per due ore. Non avevo mai messo piede in questa città, e ho già un'amica.

@@ -1,0 +1,6 @@
+# Parole giuste che il dizionario (hunspell) non conosce: una per riga
+bicerin
+siedo
+siedi
+siede
+siedono
