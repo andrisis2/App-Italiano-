@@ -7734,7 +7734,7 @@ function dopoParola(card, p){
   card.appendChild(azioniParola(p));
 }
 // the whole sentence, without the hint in brackets: «Mio nonno ___ (prendere) il caffè» → «Mio nonno prendeva il caffè»
-const interaDi = e => /___/.test(e.q||'') ? e.q.replace(/___(\s*\([^()]*\))?/, ()=>Array.isArray(e.ok) ? e.ok[0] : e.ok).replace(/\s*\([^()]*\)\s*(?=[.!?…]?$)/, '') : '';
+const interaDi = e => /___/.test(e.q||'') ? e.q.split('→').pop().trim().replace(/___(\s*\([^()]*\))?/, ()=>Array.isArray(e.ok) ? e.ok[0] : e.ok).replace(/\s*\([^()]*\)\s*(?=[.!?…]?$)/, '') : '';
 const CORSO_RENDER = {
   // word: Italian → English
   pr(it, ctx){

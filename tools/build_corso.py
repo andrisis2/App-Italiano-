@@ -104,7 +104,7 @@ def esercizio(f, n, r):
     if not en: avviso(f, n, 'manca la traduzione')
     if segno == '>':
         if '→' not in corpo: avviso(f, n, 'manca →'); return None
-        q, a = [x.strip() for x in corpo.split('→', 1)]
+        q, a = [x.strip() for x in corpo.rsplit('→', 1)]   # nella consegna ci può essere un'altra →
         ok = [x.strip() for x in a.split(' / ') if x.strip()]
         if not ok: avviso(f, n, 'manca la risposta')
         if any('→' in x or '___' in x for x in ok): avviso(f, n, f'due → nella stessa riga: {a[:40]}')
