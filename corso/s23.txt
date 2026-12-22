@@ -1,0 +1,590 @@
+# Settimana 23 | Marche: il genio delle colline | Describing beautifully | Marche
+
+## 155 | Il duca di profilo | Si erge, si affaccia, si snoda: i verbi dei luoghi
+img: urbino
+goal: Describe a place without «c'è» and «è»: il castello si erge, la strada si snoda, i campi si stendono.
+breve: Up: ***si erge, svetta, domina*** · View: ***si affaccia su, dà su*** · Wide: ***si stende, si estende***.
+breve: Winding: ***si snoda, si arrampica, serpeggia*** · Position: ***sorge, si trova, è circondato da***.
+breve: Put the place first, the subject last: *Ai piedi del colle **si stende il paese***.
+vedi: luogo:urbino, gym:g06, ref:r007
+parla: Descrivi il posto in cui sei cresciuto senza mai usare «c'è», «ci sono» o «è bello».
+
+### Storia
+Sono il lato destro del duca Federico: quello che non avete mai visto. = I'm the right side of Duke Federico: the one you've never seen.
+Mi manca un occhio. = I'm missing an eye.
+L'ho perso contro una *lancia*, forse in un *torneo*, e da allora il duca si fa ritrarre solo *di profilo*, da sinistra. = I lost it to a lance, perhaps at a tournament, and since then the duke only has himself portrayed in profile, from the left.
+
+Da quella parte è perfetto. = From that side he's perfect.
+Nel quadro di Piero, dietro di lui, le colline *si stendono|stendersi* fino all'orizzonte, e una strada *si snoda|snodarsi* bianca fra i campi. = In Piero's painting, behind him, the hills stretch to the horizon, and a road winds, white, between the fields.
+Anche il suo palazzo ha un lato buono: due torri sottili *si ergono|ergersi* sulla valle, e in mezzo si affacciano i balconi. = His palace has a good side too: two slender towers rise above the valley, and between them the balconies look out.
+E poi i libri: la biblioteca più ammirata d'Italia, tutta copiata a mano. = And then the books: the most admired library in Italy, all copied by hand.
+Il principe perfetto, scrivevano. = The perfect prince, people wrote.
+
+Pochi anni fa uno studioso ha decifrato una lettera *in codice*. = A few years ago a scholar deciphered a letter in code.
+Dice che nell'aprile del 1478, mentre a Firenze qualcuno accoltellava i Medici in chiesa, fuori dalle mura aspettavano seicento soldati del duca. = It says that in April 1478, while somebody in Florence was stabbing the Medici in church, six hundred of the duke's soldiers were waiting outside the walls.
+
+Cinque secoli di ritratti, e nessuno vi aveva detto niente. = Five centuries of portraits, and nobody had told you a thing.
+Eppure bastava chiedere a me. = And yet you only had to ask me.
+? Chi parla? {La metà del viso che il duca nascondeva | Il pittore | Un soldato}
+? Perché il duca si fa ritrarre solo da sinistra? {Dall'altra parte gli manca un occhio | Gli piace di più la luce | È un'usanza dell'epoca per tutti}
+? Che cosa ha rivelato la lettera? {Che il duca era d'accordo con i congiurati | Che il duca era povero | Che il quadro è falso}
+
+### Lingua
+#### Let the landscape do something
+In good Italian places aren't just there: they climb, look out, stretch.
+
+| | |
+|---|---|
+| height | *Il castello **si erge** sulla roccia. Il campanile **svetta** sui tetti. La torre **domina** la valle.* |
+| view | *La casa **si affaccia sul** mare. La camera **dà sul** cortile.* |
+| width | *I campi **si stendono** / **si estendono** a perdita d'occhio.* |
+| curves | *La strada **si snoda** fra gli ulivi e **si arrampica** fino al paese.* |
+| position | *Urbino **sorge** su due colli. Il borgo **è circondato da** mura.* |
+| water | *Il fiume **scorre**, **attraversa** la città, **bagna** le mura.* |
+---
+#### Turn the sentence round
+Place first, verb, subject last: that's how guidebooks and novels do it.
+
+- *Ai piedi della collina **si stende** il paese.*
+- *Sulla destra **si apre** una piazza.* · *Dietro la chiesa **sorgono** tre torri.*
+
+#### Watch the prepositions
+
+- *affacciarsi **su***, *dare **su*** · but *dominare **la** valle*, no preposition needed
+- *circondato **da***, *ricoperto **di***, *ricco **di***
+
+> *A perdita d'occhio* = as far as the eye can see. Worth learning just for the pleasure.
+
+### Parole
+la lancia = lance, spear [f; spezzare una lancia in favore di, to stick up for]
+il torneo = tournament [m; un torneo di tennis]
+di profilo = in profile [espr; il profilo; di fronte; di spalle]
+stendersi = to stretch out; to lie down [v; steso]
+snodarsi = to wind (of a road, a river) [v]
+ergersi = to rise, to tower [v; si erge; literary]
+in codice = in code [espr; il codice fiscale, tax code]
+
+### Esercizi
+? Il castello ___ in cima alla roccia. {si erge | si snoda | scorre} = The castle towers on top of the rock.
+? La strada ___ fra gli ulivi. {si snoda | si erge | sorge} = The road winds among the olive trees.
+? Le finestre ___ sul cortile. {danno | fanno | stanno} = The windows overlook the courtyard.
+? Il borgo è circondato ___ mura antiche. {da | di | con} = The village is surrounded by ancient walls.
+? Il fiume ___ la città da nord a sud. {attraversa | si affaccia | si trova} = The river crosses the city from north to south.
+> Un verbo più bello di «è»: Urbino è su due colli. → Urbino ___ su due colli. → sorge / si trova = Urbino stands on two hills.
+> Un verbo più bello di «vanno»: I campi vanno fino al mare. → I campi si ___ fino al mare. → stendono / estendono = The fields stretch to the sea.
+> Completa l'espressione: Campi di grano a perdita d'___. → occhio = Wheat fields as far as the eye can see.
+! Ai piedi della torre sorge tre case. → sorge > sorgono = At the foot of the tower stand three houses.
+~ Ai piedi del colle si stende il paese. = At the foot of the hill lies the village.
+@ La nostra camera dava su un muro. → Era una bella vista? {No, per niente | Sì, si vedeva il mare | Sì, si vedeva la torre} = Our room looked out on to a wall.
+& la strada = si snoda | la torre = si erge | il fiume = scorre | il campo = si stende
+
+### Costruisci
+Il paese si affaccia su un lago. = The village overlooks a lake.
+La strada si snoda fra le vigne e si arrampica fino al castello. | La strada si snoda tra le vigne e si arrampica fino al castello. = The road winds through the vineyards and climbs up to the castle.
+Dietro la chiesa si apre una piccola piazza. | Dietro la chiesa si apre una piazzetta. = Behind the church a small square opens up.
+Il palazzo domina tutta la valle. = The palace dominates the whole valley.
+Preferisce farsi fotografare di profilo. = She prefers to be photographed in profile.
+Le colline si stendono a perdita d'occhio. | Le colline si estendono a perdita d'occhio. = The hills stretch as far as the eye can see.
+
+## 156 | Raffaello, morto di Venerdì Santo | Raccontare un quadro
+img: urbino
+goal: Talk about a painting for three minutes: in primo piano, sullo sfondo, la luce cade su…
+breve: ***In primo piano · sullo sfondo · al centro · in alto a destra · in basso a sinistra***.
+breve: *Il quadro **raffigura** / **ritrae** una donna **seduta**, vista **di tre quarti**.*
+breve: *È un olio **su tela** · **risale al** 1507 · è **opera di** Raffaello.*
+vedi: luogo:urbino, lettura:l06, gym:g14
+parla: Scegli una fotografia sul tuo telefono e descrivila a qualcuno che non può vederla.
+
+### Storia
+Mi chiamano la *Muta|muto*, e da cinque secoli sto zitta per educazione. = They call me the Mute, and for five centuries I've kept quiet out of politeness.
+Il mio vero nome non lo sa più nessuno. = Nobody knows my real name any more.
+
+*In primo piano* ci sono le mie mani, una sull'altra, con tre anelli. = In the foreground are my hands, one on top of the other, with three rings.
+*Sullo sfondo* non c'è niente: buio. = In the background there's nothing: darkness.
+La luce viene da sinistra, si ferma sulla *fronte* e scende fino alla *collana*. = The light comes from the left, settles on my forehead and moves down to my necklace.
+Non sorrido: era il 1507, stavo seduta da ore, e lui continuava a *ritoccare* le dita. = I'm not smiling: it was 1507, I'd been sitting for hours, and he kept touching up the fingers.
+Era gentile, però. = He was kind, though.
+Tredici anni dopo morì, a trentasette anni, di *Venerdì Santo*, e accanto al letto misero il suo ultimo quadro. = Thirteen years later he died, aged thirty-seven, on a Good Friday, and beside his bed they placed his last painting.
+
+Una notte di febbraio del 1975 qualcuno è entrato nel palazzo di Urbino e mi ha portata via, insieme a due quadri di Piero. = One February night in 1975 somebody got into the palace in Urbino and took me away, together with two paintings by Piero.
+Sono rimasta al buio più di un anno. = I spent over a year in the dark.
+Poi i carabinieri mi hanno ritrovata, in Svizzera. = Then the carabinieri found me, in Switzerland.
+
+Mi hanno chiesto chi fosse stato, chi avesse pagato, chi avesse aperto la porta. = They asked me who had done it, who had paid, who had opened the door.
+Io lo so. = I know.
+Ma sono la Muta. = But I'm the Mute.
+? Che cosa c'è sullo sfondo del quadro? {Solo il buio | Una collina | Il palazzo di Urbino}
+? Che cosa successe nel 1975? {Il quadro fu rubato | Il quadro fu bruciato | Il quadro fu venduto}
+? Che cosa fa sorridere nel finale? {Conosce i ladri, ma si chiama la Muta | Non ha visto niente | Accusa i carabinieri}
+
+### Lingua
+#### Where things are
+
+| | |
+|---|---|
+| ***in primo piano*** | in the foreground |
+| ***in secondo piano*** | in the middle ground |
+| ***sullo sfondo*** | in the background |
+| ***al centro, ai lati, in alto, in basso*** | in the centre, at the sides, top, bottom |
+| ***nell'angolo in basso a sinistra*** | in the bottom left-hand corner |
+---
+#### What you see
+
+- *Il quadro **raffigura, rappresenta, ritrae**…* · *Si **vede**, si **intravede**, si **riconosce**…*
+- People: ***seduto, in piedi, sdraiato, appoggiato a**; di fronte, **di tre quarti**, di spalle*
+- *con **lo sguardo** rivolto verso…* · *con le mani **giunte***
+
+#### What it does to you
+
+- *La luce **cade su**, **mette in risalto**…* · *I colori **sono caldi, freddi, spenti, accesi**.*
+- ***Colpisce** lo sguardo.* = What strikes you is the gaze. · ***Dà un senso di** pace.*
+
+> A caption in five words: ***Olio su tavola**, 1507, **Galleria Nazionale delle Marche***. Oil on panel: *tavola*; on canvas: *tela*.
+
+### Parole
+muto = mute; silent [agg; il cinema muto]
+in primo piano = in the foreground; close-up [espr; mettere in primo piano]
+sullo sfondo = in the background [espr; lo sfondo del telefono, wallpaper]
+la fronte = forehead [f; but il fronte, the war front]
+la collana = necklace; book series [f; il collo]
+ritoccare = to touch up; to retouch [v; il ritocco]
+il Venerdì Santo = Good Friday [m]
+
+### Esercizi
+? Il quadro ___ una donna seduta. {ritrae | tratta | ritira} = The painting portrays a seated woman.
+? ___ sfondo si vede un castello. {Sullo | Nello | Allo} = In the background you can see a castle.
+? È un olio ___ tela. {su | in | di} = It's an oil on canvas.
+? La statua ___ al Quattrocento. {risale | sale | ritorna} = The statue dates back to the fifteenth century.
+? Si è fatta male alla ___: ha battuto contro la porta. {fronte | fronda | frontiera} = She hurt her forehead: she bumped into the door.
+> Il contrario di «in alto a destra»: in ___ a sinistra. → basso = Bottom left.
+> Una sola parola: Un film senza voci è un film ___. → muto = A film without voices is a silent film.
+> Con «colpire»: Ti restano in mente i suoi occhi. → Di lei ___ gli occhi. → colpiscono = What strikes you about her is her eyes.
+! In primo piano si vede due bambini. → si vede > si vedono = In the foreground you can see two children.
+~ La luce mette in risalto le mani. = The light brings out the hands.
+@ È venuta mossa: la ritocco un po'. → Di che cosa parla? {Di una fotografia | Di una torta | Di una lettera} = It's come out blurred: I'll touch it up a bit.
+& la fronte = sopra gli occhi | la collana = intorno al collo | l'anello = al dito | lo sfondo = dietro a tutto
+
+### Costruisci
+In primo piano si vede una donna seduta. | In primo piano c'è una donna seduta. = In the foreground you can see a seated woman.
+Sullo sfondo si intravede il mare. = In the background you can just make out the sea.
+Il quadro è stato rubato e ritrovato un anno dopo. = The painting was stolen and found a year later.
+Mi colpisce soprattutto la luce. | Quello che mi colpisce di più è la luce. | Mi colpisce di più la luce. = What strikes me most is the light.
+Era seduta di profilo, con una collana di perle. = She was sitting in profile, with a pearl necklace.
+Chi ha ritoccato questa foto? = Who retouched this photo?
+
+## 157 | La siepe di Leopardi | Leggere una poesia: L'infinito
+img: urbino
+goal: Read the most famous fifteen lines in Italian, and understand every one of them.
+breve: Order: look for the verb: *l'orizzonte **il guardo esclude*** = esclude lo sguardo.
+breve: Poets drop final vowels: ***cor, pensier, suon, naufragar*** = cuore, pensiero, suono, naufragare.
+breve: *Ermo* = solitario · *mirare* = guardare · *fingersi* = immaginare · *mi sovviene* = mi viene in mente.
+vedi: ref:r010, cultura:c16
+parla: Leggi «L'infinito» ad alta voce due volte. Poi raccontalo con parole tue: dov'è seduto? Che cosa non vede? Che cosa immagina?
+
+### Storia
+La lettera per nostro padre ce l'ho ancora io. = I still have the letter for our father.
+Dovevo consegnarla quando Giacomo fosse stato lontano. = I was supposed to deliver it once Giacomo was far away.
+Era il luglio del 1819: lui aveva ventun anni, la schiena *curva* per sette anni di studio *disperato*, e Recanati *gli stava stretta|stare stretto*. = It was July 1819: he was twenty-one, his back was bent from seven years of desperate study, and Recanati was too small for him.
+Aveva chiesto un passaporto di nascosto. = He had applied for a passport in secret.
+Nostro padre *lo venne a sapere|venire a sapere*, e il passaporto finì in mano sua. = Our father found out, and the passport ended up in his hands.
+Giacomo restò. = Giacomo stayed.
+
+Dietro casa nostra c'è una collina, e sulla collina una *siepe* che nasconde mezzo orizzonte. = Behind our house there's a hill, and on the hill a hedge that hides half the horizon.
+Chiunque altro si sarebbe lamentato. = Anyone else would have complained.
+Mio fratello si sedeva lì davanti, e siccome non vedeva niente, immaginava tutto: spazi senza fine, silenzi, secoli. = My brother would sit in front of it, and since he couldn't see anything, he imagined everything: endless spaces, silences, centuries.
+In quei mesi ne fece quindici *versi|il verso*. = In those months he made fifteen lines of verse out of it.
+Cominciano con «sempre» e finiscono con «mare». = They begin with "always" and end with "sea".
+Oggi li sa a memoria mezza Italia. = Today half of Italy knows them by heart.
+
+La lettera, invece, è rimasta nel mio *cassetto*. = The letter, on the other hand, stayed in my drawer.
+Diceva che voleva essere piuttosto infelice che piccolo. = It said that he would rather be unhappy than small.
+Forse avrei dovuto dargliela. = Perhaps I should have given it to him.
+In fondo una siepe davanti agli occhi ce l'aveva anche nostro padre. = After all, our father had a hedge in front of his eyes too.
+? Chi racconta? {Il fratello di Giacomo | Il padre | Il postino}
+? Perché Giacomo non partì? {Il padre scoprì il piano | Si ammalò | Cambiò idea da solo}
+? A che cosa gli serviva la siepe? {A immaginare quello che non vedeva | A nascondersi dal padre | A riposare all'ombra}
+
+### Lingua
+#### «L'infinito», 1819
+
+| Giacomo Leopardi | Oggi diremmo |
+|---|---|
+| *Sempre caro mi fu quest'**ermo** colle,* | Mi è sempre stato caro questo colle **solitario** |
+| *e questa siepe, che da tanta parte* | e questa siepe, che per un bel pezzo |
+| *dell'ultimo orizzonte il **guardo** esclude.* | toglie allo **sguardo** l'orizzonte lontano. |
+| *Ma sedendo e **mirando**, interminati* | Ma stando seduto a **guardare**, spazi |
+| *spazi di là da quella, e sovrumani* | senza fine oltre la siepe, e silenzi |
+| *silenzi, e profondissima quïete* | sovrumani, e una calma profondissima |
+| *io nel pensier **mi fingo**; ove per poco* | **immagino** nella mente; e lì quasi |
+| *il **cor** non si **spaura**. […]* | il **cuore** si **spaventa**. |
+---
+| Giacomo Leopardi | Oggi diremmo |
+|---|---|
+| *[…] E come il vento* | E appena sento il vento |
+| *odo **stormir** tra queste piante, io quello* | **muovere le foglie** di queste piante, quel |
+| *infinito silenzio a questa voce* | silenzio infinito con questa voce |
+| *vo comparando: e **mi sovvien** l'eterno,* | lo confronto: e **mi viene in mente** l'eterno, |
+| *e le morte stagioni, e la presente* | e i tempi passati, e quello presente |
+| *e viva, e il suon di lei. Così tra questa* | e vivo, e il suo rumore. Così in questa |
+| *immensità **s'annega** il pensier mio:* | immensità **affonda** il mio pensiero: |
+| *e il **naufragar** m'è dolce in questo mare.* | e **fare naufragio** in questo mare mi è dolce. |
+---
+#### Four keys to any Italian poem
+
+1. **Find the verb.** The object often comes first: *il guardo **esclude*** = it shuts out the gaze.
+2. **Put the vowels back**: *cor(e), pensier(o), suon(o), naufragar(e)*.
+3. **Don't stop at the end of the line.** Stop at the full stop: *interminati / spazi* go together.
+4. **Look for the little words**: here everything turns on ***questo*** (near me) and ***quello*** (far away).
+
+> The last line, more or less: *and sinking is sweet to me in this sea*. Learn it: it's the best answer to "How was your holiday?"
+
+### Parole
+curvo = bent, curved [agg; la curva]
+disperato = desperate [agg; la disperazione]
+stare stretto = to be tight; to be too small for someone (figurative) [espr; questa città mi sta stretta]
+venire a sapere = to find out, to hear [espr; sono venuta a sapere che…]
+la siepe = hedge [f]
+il verso = line of poetry; animal call; direction [m; il verso del gatto]
+il cassetto = drawer [m; un sogno nel cassetto, a secret dream]
+
+### Esercizi
+? «Ermo colle» oggi si direbbe: {collina solitaria | collina verde | collina altissima} = lonely hill
+? «Mi sovviene» vuol dire: {mi viene in mente | mi manca | mi serve} = it comes to my mind
+? «Il cor non si spaura» oggi si direbbe: {il cuore non si spaventa | il corpo non si stanca | il coro non canta} = the heart does not take fright
+? Che cosa «esclude» la siepe? {La vista dell'orizzonte | Il rumore del vento | Il padre} = What does the hedge shut out?
+? Come ___ a sapere del passaporto? {è venuto | ha venuto | è andato} = How did he find out about the passport?
+> Completa il verso: E il naufragar m'è ___ in questo mare. → dolce = And sinking is sweet to me in this sea.
+> Rimetti la vocale: «il pensier» è il ___. → pensiero = thought
+> Con «venire a sapere»: Abbiamo scoperto che partiva. → Siamo ___ che partiva. → venuti a sapere / venute a sapere = We found out he was leaving.
+! Questa giacca mi sta stretto. → stretto > stretta = This jacket is tight on me.
+~ Ho sempre avuto un sogno nel cassetto. = I've always had a secret dream.
+@ Che verso fa il gatto? → Che cosa devi fare? {Miao | Recitare una poesia | Girare a destra} = What noise does a cat make?
+& mirare = guardare | fingersi = immaginare | ermo = solitario | annegare = morire nell'acqua
+
+### Costruisci
+Il paese gli stava stretto. | Il paese gli stava troppo stretto. = The village was too small for him.
+Sono venuto a saperlo solo ieri. | Sono venuta a saperlo solo ieri. | L'ho saputo solo ieri. | L'ho scoperto solo ieri. = I only found out yesterday.
+Mi è sempre piaciuto sedermi davanti a questa siepe. = I've always liked sitting in front of this hedge.
+Ha imparato questi versi a memoria. | Ha imparato a memoria questi versi. = She learnt these lines by heart.
+La lettera rimase in un cassetto per anni. | La lettera è rimasta in un cassetto per anni. | La lettera è rimasta per anni in un cassetto. | La lettera rimase per anni in un cassetto. = The letter stayed in a drawer for years.
+Preferisco essere infelice piuttosto che annoiarmi. | Preferisco essere infelice che annoiarmi. = I'd rather be unhappy than bored.
+
+## 158 | Rossini, il fiasco e il filetto | Come un…: le similitudini
+img: urbino
+goal: Compare like an Italian: pieno come un uovo, sano come un pesce, testardo come un mulo.
+breve: Set similes: ***sordo come una campana · furbo come una volpe · bianco come un lenzuolo***.
+breve: ***Come se*** + imperfect subjunctive: *Mi guardava **come se fossi** un fantasma*.
+breve: Softer: ***una specie di… · sembra… · pare… · ha un non so che di…***
+vedi: gym:g02, ref:r001, luogo:tartufo
+parla: Descrivi tre persone che conosci con tre paragoni inventati da te. Vietato usare quelli già pronti!
+
+### Storia
+Passavo di lì per caso. = I just happened to be passing.
+Roma, 20 febbraio 1816: il Teatro Argentina era *pieno come un uovo* e rumoroso come un mercato. = Rome, 20 February 1816: the Teatro Argentina was packed to the rafters and as noisy as a market.
+Fischiavano ancora prima di cominciare: quella storia l'aveva già musicata il vecchio Paisiello, e a Roma Paisiello era come il papa. = They were whistling before it had even begun: old Paisiello had already set that story to music, and in Rome Paisiello was like the pope.
+Rossini, ventitré anni, aveva un vestito color nocciola, e ridevano anche di quello. = Rossini, twenty-three, was wearing a hazel-coloured suit, and they laughed at that too.
+
+Al tenore si ruppero le corde della chitarra. = The tenor's guitar strings broke.
+Don Basilio inciampò, cadde *lungo disteso* e cantò la sua aria col naso che *sanguinava|sanguinare*. = Don Basilio tripped, fell flat on his face and sang his aria with his nose bleeding.
+Fu allora che entrai io, silenziosa come un'ombra. = That was when I came in, silent as a shadow.
+Figaro mi cacciava di qua, Bartolo di là; io correvo come una matta, e il pubblico *miagolava|miagolare*. = Figaro was shooing me one way, Bartolo the other; I was running like mad, and the audience was meowing.
+Un successo così non l'ho avuto mai più. = I never had a success like it again.
+
+La sera dopo Rossini restò chiuso in camera, bianco come un *lenzuolo*. = The next evening Rossini stayed shut up in his room, white as a sheet.
+Si racconta che sentì arrivare una folla con le *torce|la torcia*, e che si nascose, come se volessero bruciargli la casa. = The story goes that he heard a crowd coming with torches, and hid, as if they wanted to burn his house down.
+Volevano portarlo *in trionfo*. = They wanted to carry him in triumph.
+
+A trentasette anni smise di scrivere opere e si dedicò al *filetto* con i tartufi. = At thirty-seven he stopped writing operas and devoted himself to fillet steak with truffles.
+In largo Argentina, invece, ci siamo ancora noi: un centinaio, e il biglietto non l'abbiamo mai pagato. = In Largo Argentina, on the other hand, we're still here: about a hundred of us, and we've never paid for a ticket.
+? Chi racconta? {Una gatta | Una cantante | Una spettatrice}
+? Perché il pubblico fischiava? {Preferiva l'opera di un altro musicista | Faceva troppo caldo | L'opera era troppo breve}
+? Che cosa volevano quelli con le torce? {Festeggiare Rossini | Bruciare il teatro | Cercare la gatta}
+
+### Lingua
+#### A small zoo of similes
+
+| | |
+|---|---|
+| ***sano come un pesce*** | fit as a fiddle |
+| ***sordo come una campana*** | deaf as a post |
+| ***testardo come un mulo · furbo come una volpe*** | stubborn as a mule · sly as a fox |
+| ***solo come un cane · muto come un pesce*** | all alone · silent as the grave |
+| ***pieno come un uovo · rosso come un peperone*** | packed · red as a beetroot |
+| ***dormire come un sasso · piangere come una fontana*** | sleep like a log · cry one's eyes out |
+| ***entrarci come i cavoli a merenda*** | to be totally out of place |
+---
+#### As if
+***Come se*** + imperfect subjunctive (now) or pluperfect (before):
+
+- *Mi guardava **come se fossi** matta.*
+- *Parla **come se avesse visto** un fantasma.*
+
+#### Not quite a comparison
+
+- ***una specie di / una sorta di***: *È **una specie di** torta salata.*
+- ***a mo' di*** = by way of: *Usava la sciarpa **a mo' di** cuscino.*
+- ***un non so che di***: *Ha **un non so che di** triste.* = There's something sad about her.
+
+> The ready-made ones make you sound Italian. The ones you invent make you sound like yourself.
+
+### Parole
+pieno come un uovo = packed to the rafters [espr; l'uovo, pl. le uova]
+lungo disteso = flat out, full length [espr; cadere lungo disteso]
+sanguinare = to bleed [v; il sangue]
+miagolare = to meow [v; il gatto miagola]
+il lenzuolo = sheet [m; pl. le lenzuola (a pair, on the bed)]
+la torcia = torch [f; pl. le torce; la torcia elettrica]
+in trionfo = in triumph [espr; portare in trionfo; trionfare]
+il filetto = fillet, tenderloin [m]
+
+### Esercizi
+? Mio nonno a novant'anni è sano come ___. {un pesce | un leone | un sasso} = My grandfather, at ninety, is as fit as a fiddle.
+? Ha dormito come ___ fino a mezzogiorno. {un sasso | un pesce | un mulo} = He slept like a log until noon.
+? È diventata rossa come ___. {un peperone | un uovo | un cavolo} = She went as red as a beetroot.
+? Mi parla come se ___ sua madre. {fossi | sono | sarei} = She talks to me as if I were her mother.
+? È una ___ di frittata, ma più alta. {specie | spezia | sorte} = It's a kind of omelette, but thicker.
+> Completa: testardo come un ___. → mulo = as stubborn as a mule
+> Completa: Non ci sente: è sordo come una ___. → campana = He can't hear: he's as deaf as a post.
+> Con «come se»: Non ha visto un fantasma, ma ha quella faccia. → Ha la faccia come se ___ un fantasma. → avesse visto = He looks as if he'd seen a ghost.
+! Spende come se è ricco. → è ricco > fosse ricco = He spends as if he were rich.
+~ È caduto lungo disteso davanti a tutti. = He fell flat on his face in front of everybody.
+@ Le tue scarpe con quel vestito ci stanno come i cavoli a merenda. → Che cosa pensa? {Che stanno malissimo | Che sono perfette | Che sono sporche} = Your shoes go with that dress like chalk and cheese.
+& il gatto = miagola | la ferita = sanguina | il lenzuolo = sta sul letto | la torcia = fa luce
+
+### Costruisci
+Il teatro era pieno come un uovo. = The theatre was packed to the rafters.
+Mi guardò come se fossi un fantasma. | Mi ha guardato come se fossi un fantasma. | Mi ha guardata come se fossi un fantasma. = He looked at me as if I were a ghost.
+Piangeva come una fontana, ma era felice. = She was crying her eyes out, but she was happy.
+Si comporta come se non fosse successo niente. = He's behaving as if nothing had happened.
+È bianco come un lenzuolo: si sente male? = He's as white as a sheet: is he feeling ill?
+Lo portarono in trionfo per tutta la città. | L'hanno portato in trionfo per tutta la città. | Lo hanno portato in trionfo per tutta la città. = They carried him in triumph through the whole city.
+
+## 159 | Maria Montessori e i bambini di San Lorenzo | Risultare, rivelarsi, apparire: oltre «essere»
+img: piazza
+goal: Replace «essere» with something sharper: si è rivelato falso, risulta che…, è rimasta sola.
+breve: ***Rivelarsi, dimostrarsi*** = turn out to be · ***risultare*** = prove (after a check): *Il numero **risulta** occupato*.
+breve: ***Apparire, sembrare, parere*** = seem · ***rimanere, restare*** + adjective = be left, become.
+breve: They all agree: *Le accuse si sono rivelat**e** fals**e***.
+vedi: gym:g08, ref:r005
+parla: Racconta qualcuno che all'inizio ti sembrava in un modo e poi si è rivelato in un altro.
+
+### Storia
+Avevo tre anni, e nessuno mi ha mai più vista così concentrata. = I was three, and nobody has ever seen me so absorbed since.
+Roma, quartiere San Lorenzo, 1907: i grandi lavoravano tutto il giorno, e noi, una cinquantina, rovinavamo i muri delle scale. = Rome, the San Lorenzo district, 1907: the grown-ups worked all day, and we, about fifty of us, ruined the walls of the stairways.
+Per salvare i muri ci diedero una stanza; a *badare a* noi venne una dottoressa ben vestita, Maria Montessori. = To save the walls they gave us a room; a well-dressed woman doctor came to look after us, Maria Montessori.
+
+Agli occhi di tutti apparivamo selvaggi. = In everyone's eyes we appeared wild.
+Lei portò delle *bambole|la bambola* e dei pezzi di legno: le bambole risultarono noiose, i legni si rivelarono meravigliosi. = She brought some dolls and some pieces of wood: the dolls proved boring, the wood turned out to be marvellous.
+Io infilavo dieci *cilindri|il cilindro* nei loro buchi, li tiravo fuori e ricominciavo. = I would fit ten cylinders into their holes, pull them out and start again.
+La dottoressa fece cantare gli altri, mi *sollevò|sollevare* con tutta la sedia: niente. = The doctor made the others sing, lifted me up, chair and all: nothing.
+Lo feci più di quaranta volte; poi sorrisi, come chi si sveglia. = I did it more than forty times; then I smiled, like someone waking up.
+
+Dopo qualche mese leggevamo, *apparecchiavamo|apparecchiare*, *ci soffiavamo il naso|soffiarsi il naso* da soli. = After a few months we were reading, laying the table, blowing our own noses.
+Venne gente da mezzo mondo a vedere se era vero, e risultò vero. = People came from half the world to see if it was true, and it proved to be true.
+Lei sembrava sicura di tutto. = She seemed sure of everything.
+Solo molto più tardi si seppe che aveva un figlio, *affidato|affidare* a una famiglia di campagna, e che in pubblico lo chiamava nipote. = Only much later did it become known that she had a son, left in the care of a family in the country, and that in public she called him her nephew.
+Certe mattine, mentre ci guardava, pareva che contasse anche lei. = Some mornings, as she watched us, it seemed that she was counting too.
+? Perché aprirono quella stanza? {Per proteggere i muri dai bambini | Per insegnare a leggere | Per vendere giocattoli}
+? Che cosa si rivelò più interessante delle bambole? {I pezzi di legno | I libri | Le canzoni}
+? Che cosa tenne nascosto la dottoressa? {Di avere un figlio | Di non essere medico | Di non amare i bambini}
+
+### Lingua
+#### Better than «è»
+
+| | | |
+|---|---|---|
+| ***rivelarsi, dimostrarsi*** | turn out, after all | *Il piano **si è rivelato** un disastro.* |
+| ***risultare*** | prove, on checking | *Il conto **risulta** chiuso.* |
+| ***apparire, sembrare, parere*** | look, seem | *Il problema **appare** semplice.* |
+| ***restare, rimanere*** | be left, end up | *È **rimasta** sola. Sono **rimasto** male.* |
+| ***diventare, farsi*** | become | *Si è **fatto** tardi. Si è **fatto** furbo.* |
+| ***costituire, rappresentare*** | be (formal) | *Ciò **costituisce** un problema.* |
+---
+#### Details that count
+
+- The adjective agrees with the subject: *Le voci si sono dimostrat**e** ver**e**.*
+- ***Non mi risulta*** = not as far as I know. The politest *no* in Italy.
+- ***Risulta che*** + indicative: *Risulta che **ha** pagato.* · ***Pare che*** + subjunctive: *Pare che **abbia** pagato.*
+
+#### Rimanere, a small treasure
+
+*rimanere **male*** (to be hurt) · *rimanere **a bocca aperta*** · *rimanere **incinta*** · *rimanere **senza** benzina* · *rimanere **sorpreso***
+
+> *Apparire* is irregular: *appaio, appaiono; è apparso; apparve*.
+
+### Parole
+badare a = to look after, to mind [espr; bada!, watch out!; la badante, carer]
+la bambola = doll [f]
+il cilindro = cylinder; top hat [m]
+sollevare = to lift, to raise [v; sollevato, relieved]
+apparecchiare = to lay the table [v; il contrario: sparecchiare]
+soffiarsi il naso = to blow one's nose [espr; soffiare]
+affidare = to entrust [v; affidabile, reliable]
+
+### Esercizi
+? L'idea si è ___ geniale. {rivelata | rivelato | risultata} = The idea turned out to be brilliant.
+? La notizia si è ___ falsa. {dimostrata | dimostrato | apparsa} = The news proved to be false.
+? È partita di fretta e sono ___ male. {rimasto | diventato | risultato} = She left in a hurry and I was hurt.
+? Lei è sposato? — Non mi ___. {risulta | rivela | appare} = Are you married? — Not as far as I know.
+? Si è ___ tardi: andiamo? {fatto | rimasto | apparso} = It's got late: shall we go?
+> Con «rivelarsi»: Alla fine la storia era vera. → La storia si è ___ vera. → rivelata / dimostrata = The story turned out to be true.
+> Con «rimanere»: Non abbiamo più benzina. → Siamo ___ senza benzina. → rimasti / rimaste = We've run out of petrol.
+> Più formale di «è»: Il fumo è un pericolo. → Il fumo ___ un pericolo. → costituisce / rappresenta = Smoke constitutes a danger.
+! I risultati si sono rivelato sbagliati. → rivelato > rivelati = The results turned out to be wrong.
+~ Siamo rimasti tutti a bocca aperta. = We were all left open-mouthed.
+@ Bada a tua sorella finché non torno. → Che cosa deve fare? {Restare con la sorella | Telefonare alla sorella | Litigare con la sorella} = Look after your sister till I get back.
+& apparecchiare = prima di mangiare | soffiarsi il naso = quando si è raffreddati | sollevare = tirare su | affidare = lasciare a qualcuno di fiducia
+
+### Costruisci
+Il viaggio si è rivelato più lungo del previsto. = The journey turned out to be longer than expected.
+Ci sono rimasto male. | Ci sono rimasta male. = I was hurt by it.
+Le sue parole si sono dimostrate vere. | Le sue parole si sono rivelate vere. = Her words proved to be true.
+Tu apparecchi e io cucino. | Tu apparecchia, io cucino. | Tu apparecchi, io cucino. = You lay the table and I'll cook.
+Le ho affidato le chiavi di casa. | Ho affidato a lei le chiavi di casa. | Le ho affidato le chiavi di casa mia. = I've entrusted my house keys to her.
+Questo numero risulta inesistente. = This number does not exist, according to our records.
+
+## 160 | Fabriano, la carta e il segno d'acqua | Liscio, ruvido, opaco: le parole della materia
+img: urbino
+goal: Say how things feel, look and age: spesso, opaco, ingiallito, sgualcito, appiccicoso.
+breve: Touch: ***liscio/ruvido · spesso/sottile · morbido/rigido · appiccicoso***.
+breve: Sight: ***opaco/lucido · trasparente · sbiadito · ingiallito***.
+breve: *È **di** legno, **di** lana* · *Al **tatto** è morbido* · colours in **-astro, -iccio, -ognolo**: *giall**astro***.
+vedi: gym:g06, ref:r007
+parla: Chiudi gli occhi, prendi un oggetto e descrivilo solo con le mani: com'è? Di che cos'è fatto? Quanto pesa?
+
+### Storia
+«Chiudi gli occhi e tocca» disse il cartaio. = "Close your eyes and touch," said the papermaker.
+«È ruvida, *spessa|spesso*, un po' pelosa.» = "It's rough, thick, a bit furry."
+«Carta da disegno. E questa?» = "Drawing paper. And this?"
+«Liscia. Quasi fredda.» = "Smooth. Almost cold."
+
+Settecento anni fa, mi spiegò, a Fabriano ebbero tre idee: pestare gli stracci con martelli mossi dal fiume, bagnare i fogli nella *gelatina*, così l'inchiostro non *si allargava|allargarsi*, e nascondere un segno dentro la carta. = Seven hundred years ago, he explained, they had three ideas in Fabriano: pounding rags with hammers driven by the river, dipping the sheets in gelatine, so that the ink didn't spread, and hiding a mark inside the paper.
+«Guarda *controluce*.» = "Hold it up to the light."
+Nel foglio, un attimo prima *opaco*, apparve una croce: la *filigrana*. = In the sheet, opaque a moment before, a cross appeared: the watermark.
+
+Allora tirai fuori la lettera. = So I took out the letter.
+Il nonno l'aveva scritta alla nonna dal fronte, nel novembre del 1917; era arrivata con sei anni di ritardo, colpa della guerra, diceva lui. = Grandad had written it to Grandma from the front, in November 1917; it had arrived six years late, the war's fault, he used to say.
+Carta sottile, *ingiallita|ingiallito*, morbida come una stoffa. = Thin paper, yellowed, soft as cloth.
+Il cartaio la alzò verso la finestra, e restò zitto. = The papermaker held it up to the window, and fell silent.
+Nella filigrana c'era un anno: 1923. = In the watermark there was a year: 1923.
+
+Dal fronte, dunque, non aveva scritto: non ne aveva avuto la forza, o il coraggio. = So he hadn't written from the front: he hadn't had the strength, or the courage.
+L'aveva scritta dopo, a casa, mentre lei dormiva. = He had written it afterwards, at home, while she slept.
+
+«Allora?» chiese la nonna, la sera. = "Well?" asked Grandma that evening.
+«È *autentica|autentico*» dissi. = "It's genuine," I said.
+Ed era vero. = And it was true.
+? Che cos'è la filigrana? {Un segno che si vede controluce | Una macchia d'inchiostro | Una firma}
+? Che cosa scopre il nipote? {Che la lettera è stata scritta dopo la guerra | Che il nonno è morto al fronte | Che la nonna sapeva tutto}
+? Perché dice che la lettera è autentica? {L'amore era vero, anche se la data no | Non ha capito | Il cartaio si è sbagliato}
+
+### Lingua
+#### Five fingers and two eyes
+
+| Touch | |
+|---|---|
+| ***liscio*** smooth | ***ruvido*** rough |
+| ***morbido*** soft | ***duro, rigido*** hard, stiff |
+| ***spesso*** thick | ***sottile*** thin |
+| ***asciutto*** dry | ***umido*** damp · ***bagnato*** wet |
+| ***appiccicoso*** sticky | ***scivoloso*** slippery |
+
+| Sight | |
+|---|---|
+| ***lucido*** shiny | ***opaco*** matt, opaque |
+| ***acceso*** bright | ***sbiadito, spento*** faded, dull |
+---
+#### How things grow old
+*la carta **ingiallisce*** · *la stoffa **sbiadisce** e **si consuma*** · *il ferro **arrugginisce*** · *la camicia è **stropicciata*** (creased) · *il libro è **sgualcito***
+
+#### Almost a colour
+
+- **-astro**: *biancastro, verdastro, giallastro* (whitish, and not in a nice way)
+- **-iccio**: *rossiccio* (reddish: hair, fox) · **-ognolo**: *giallognolo* (sickly yellow)
+
+#### Made of
+*una borsa **di** pelle* · *Di che cos'è fatto? — È **di** legno / **in** legno.* · ***al tatto** è morbido, **alla vista** sembra duro.*
+
+> *Spesso* is thick for a wall or a sheet of paper; a thick soup is *denso*, a thick fog is *fitta*, and a thick jumper is *pesante*.
+
+### Parole
+spesso = thick [agg; il muro è spesso un metro; also adverb: often]
+la gelatina = gelatine; jelly [f]
+allargarsi = to widen, to spread [v; largo]
+controluce = against the light [avv; una foto in controluce]
+opaco = opaque, matt [agg; pl. opachi]
+la filigrana = watermark; filigree [f]
+ingiallito = yellowed [agg; ingiallire; giallo]
+autentico = genuine, authentic [agg; una copia autenticata]
+
+### Esercizi
+? Questa parete è ___ quasi un metro. {spessa | densa | fitta} = This wall is almost a metre thick.
+? Il pavimento bagnato è ___: attenzione! {scivoloso | appiccicoso | ruvido} = The wet floor is slippery: watch out!
+? Ho le mani ___ di marmellata. {appiccicose | opache | sbiadite} = My hands are sticky with jam.
+? Una borsa ___ pelle dura vent'anni. {di | da | con} = A leather bag lasts twenty years.
+? Aveva i capelli ___ come una volpe. {rossicci | giallognoli | verdastri} = He had reddish hair like a fox.
+> Il contrario: Il foglio non è opaco, è ___: ci si vede attraverso. → trasparente = The sheet isn't opaque, it's transparent: you can see through it.
+> Il contrario: La superficie non è liscia, è ___. → ruvida = The surface isn't smooth, it's rough.
+> Una parola sola: Le vecchie foto sono diventate un po' gialle. → Le vecchie foto sono ___. → ingiallite = The old photos have yellowed.
+! Una zuppa spessa e molto calda. → spessa > densa = A thick, very hot soup.
+~ Al tatto sembra seta, ma è carta. = It feels like silk, but it's paper.
+@ La camicia è tutta stropicciata. → Che cosa le serve? {Il ferro da stiro | Un ago | Una lavanderia chiusa} = The shirt is all creased.
+& il ferro = arrugginisce | la carta = ingiallisce | la stoffa = sbiadisce | il latte = va a male
+
+### Costruisci
+Guardala controluce: si vede un segno. | Guardalo controluce: si vede un segno. = Hold it up to the light: you can see a mark.
+Le pagine sono ingiallite, ma si leggono ancora. | Le pagine sono ingiallite ma si leggono ancora. = The pages have yellowed, but you can still read them.
+I muri sono così spessi che d'estate fa fresco. = The walls are so thick that it's cool in summer.
+La macchia si allargava piano sulla tovaglia. | La macchia si allargava lentamente sulla tovaglia. = The stain was slowly spreading over the tablecloth.
+Di che cosa è fatto questo tavolo? | Di che cos'è fatto questo tavolo? = What is this table made of?
+La firma è autentica, la data no. | La firma è autentica, ma la data no. = The signature is genuine, the date isn't.
+
+## 161 | Ripasso della settimana 23
+img: conero
+
+### Romanzo | 23 | Oltre la siepe | Recanati
+«Non mi dica com'è fatta» disse Dina. «Parli.» = "Don't tell me what you look like," said Dina. "Speak."
+Aveva ottantotto anni e gli occhi chiari, fermi. = She was eighty-eight, with pale, still eyes.
+Non aveva mai visto niente: per tutta la vita aveva accordato fisarmoniche, a orecchio. = She had never seen a thing: all her life she had tuned accordions, by ear.
+Dissi il mio nome, e che venivo da Bristol. = I told her my name, and that I came from Bristol.
+«Voce sottile, un po' ruvida in superficie. Sotto è morbida» disse. «Lei è stanca. E da qualche settimana è felice.» = "A thin voice, a little rough on the surface. Soft underneath," she said. "You're tired. And for some weeks now you've been happy."
+Andrea si mise a guardare una sedia con grande interesse. = Andrea began to look at a chair with great interest.
+
+«E la voce di Tommaso?» chiesi. = "And Tommaso's voice?" I asked.
+«Scura, spessa, come il legno dei mobili antichi. Ma quando parlava di lei diventava liscia.» = "Dark, thick, like the wood of old furniture. But when he spoke of her it went smooth."
+«Di lei chi?» = "Of her who?"
+«E chi lo sa. Diceva solo: lei.» = "Who knows. All he ever said was: her."
+
+Ci portò sulla collina, senza bastone, come se la strada fosse sua. = She took us up the hill, without a stick, as if the road belonged to her.
+Davanti alla siepe si fermò. = In front of the hedge she stopped.
+«Gli avevo detto che il mare non riuscivo a immaginarlo. Allora mi portò qui, mi mise le cuffie e disse: tre passi, e ascolta.» = "I'd told him that I couldn't manage to imagine the sea. So he brought me here, put the headphones on me and said: three steps, and listen."
+Fece tre passi. = She took three steps.
+Li facemmo anche noi. = So did we.
+Da lassù il mare era una striscia sottile, troppo lontana per sentirla. = From up there the sea was a thin strip, too far away to hear.
+«L'aveva registrato la mattina, per me» disse Dina. «Voi dite che è blu. Per me è uno che dorme.» = "He had recorded it that morning, for me," said Dina. "You people say it's blue. To me it's someone sleeping."
+
+La bobina numero undici stava dentro una vecchia fisarmonica, come un cuore. = Reel number eleven was inside an old accordion, like a heart.
+La ascoltammo la sera: il mare, e in fondo cinque note fischiate. = We listened to it that evening: the sea, and at the end five whistled notes.
+Dina inclinò la testa. = Dina tilted her head.
+«Queste note non finiscono» disse. «Chi le fischia sta andando da qualche parte.» = "These notes don't end," she said. "Whoever's whistling them is on their way somewhere."
+? Come descrive Dina le persone? {Dalla voce, come se la toccasse | Dal profumo | Dai passi}
+? Che cosa le regalò Tommaso? {Il rumore del mare | Una fotografia del mare | Una fisarmonica}
+? Che cosa sente Dina nella voce di Emma? {Che è stanca e felice | Che è inglese e triste | Che mente}
+? Che cosa dice delle note fischiate? {Che sono un pezzo di qualcosa di più lungo | Che sono stonate | Che le ha scritte lei}
+
+### Costruisci
+La sua voce è ruvida, ma piacevole. = Her voice is rough, but pleasant.
+Cammina come se conoscesse ogni pietra. = She walks as if she knew every stone.
+Dalla collina si intravede una striscia di mare. = From the hill you can just make out a strip of sea.
+Il mare che aveva immaginato si rivelò diverso. | Il mare che aveva immaginato si è rivelato diverso. = The sea she had imagined turned out to be different.
+Sullo sfondo si sente una fisarmonica. = In the background you can hear an accordion.
+Oltre la siepe la strada si snoda verso il porto. | Al di là della siepe la strada si snoda verso il porto. = Beyond the hedge the road winds towards the harbour.
+
+### Tocca a te | Descrivere un quadro o un paesaggio
+it: Scegli un quadro, una fotografia o il panorama dalla tua finestra e descrivilo a chi non può vederlo. Parti da quello che si vede, arriva a quello che non si vede.
+en: Choose a painting, a photograph or the view from your window and describe it to someone who can't see it. Start from what you can see, end with what you can't.
+- Positions: in primo piano, sullo sfondo, a sinistra…
+- Three landscape verbs instead of «c'è»: si affaccia, si snoda, si stende…
+- Three words of touch or light: liscio, opaco, ingiallito…
+- One «come se» and one simile of your own
+modello: Il quadro più importante della mia vita non vale niente. L'ha dipinto uno sconosciuto ed è appeso nella cucina di mia nonna, fra il calendario e il frigorifero. In primo piano c'è un tavolo di legno spesso, con sopra una brocca e tre pere: due sono gialle e lisce, la terza ha una macchia scura, come un livido. A sinistra una finestra dà su una collina; una strada si snoda fra i cipressi e sparisce dietro una siepe. Sullo sfondo il cielo è opaco, color cenere. Non si vede nessuno, ma la sedia è spostata, come se qualcuno si fosse appena alzato. Da bambino passavo ore a chiedermi chi fosse. Un giorno l'ho domandato a mia nonna. «Il pittore» ha detto. «Aveva fame.» Ho guardato meglio: sul tavolo, accanto alla brocca, c'erano due torsoli. Da allora quel quadro mi sembra il più sincero del mondo.
