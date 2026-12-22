@@ -107,6 +107,7 @@ def esercizio(f, n, r):
         q, a = [x.strip() for x in corpo.split('→', 1)]
         ok = [x.strip() for x in a.split(' / ') if x.strip()]
         if not ok: avviso(f, n, 'manca la risposta')
+        if any('→' in x or '___' in x for x in ok): avviso(f, n, f'due → nella stessa riga: {a[:40]}')
         if q.count('___') > 1: avviso(f, n, 'più di uno spazio ___')
         e = OrderedDict(t='w', id='ce' + hash36(q + '|' + (ok[0] if ok else '')), q=q, ok=ok)
     elif segno == '~':

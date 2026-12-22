@@ -1,0 +1,548 @@
+# Settimana 7 | Laghi e città d'arte | First subjunctives | Lombardia
+
+## 43 | Volta e la pila | Penso che sia: il congiuntivo presente
+img: lago
+goal: Say what you think, hope and fear with the right verb form: penso che sia, spero che venga.
+breve: Opinion, hope, fear, doubt + **che** + a new subject → **congiuntivo**: *Penso che **abbia** ragione*.
+breve: *-are → **-i*** (*parli, parli, parli, parliamo, parliate, parlino*) · *-ere, -ire → **-a*** (*scriva, finisca… scrivano*).
+breve: Learn by heart: *sia, abbia, vada, faccia, dica, venga, possa, voglia, debba, sappia, dia, stia*.
+vedi: gym:g01, ref:r001, luogo:lagocomo
+parla: Che cosa speri che inventino nei prossimi vent'anni? E che cosa temi che inventino?
+
+### Storia
+Un'intervista impossibile. = An impossible interview.
+«Professor Volta, è vero che da piccolo non parlava?» = "Professor Volta, is it true that you didn't speak as a child?"
+«Fino a quattro anni, nemmeno una parola. In casa mi credevano *scemo*.» = "Until I was four, not a single word. At home they thought I was simple."
+«E la *pila*, come nasce?» = "And the battery, how does it come about?"
+«Con una *rana*. Il collega Galvani tocca la *zampa* di una rana morta con due metalli, e la zampa si muove. Lui pensa che l'elettricità sia nella rana. Io penso che venga dai metalli.» = "With a frog. My colleague Galvani touches the leg of a dead frog with two metals, and the leg moves. He thinks the electricity is in the frog. I think it comes from the metals."
+«Avete litigato?» = "Did you quarrel?"
+«Per anni, con molta *educazione*. Credo che Galvani sia un uomo onesto; *temo* solo che si sbagli.» = "For years, very politely. I believe that Galvani is an honest man; I'm only afraid he's mistaken."
+
+«E così, per dargli torto…» = "And so, to prove him wrong…"
+«Un disco di zinco, uno di rame, un *panno* bagnato nell'acqua salata; poi di nuovo zinco, rame, panno, uno sopra l'altro. Una pila, appunto. Nel 1801 l'ho mostrata a Napoleone, e mi pare che si sia divertito.» = "A disc of zinc, one of copper, a cloth soaked in salt water; then zinc, copper, cloth again, one on top of the other. A pile, in fact. In 1801 I showed it to Napoleon, and I think he enjoyed himself."
+«Lo sa che oggi quasi tutti hanno una pila in tasca?» = "Do you know that today almost everyone has a battery in their pocket?"
+«In tasca? Spero che non si bagnino i pantaloni.» = "In their pocket? I hope they don't get their trousers wet."
+«E che il volt porta il Suo nome?» = "And that the volt bears your name?"
+«Sono commosso. Ma ho l'impressione che manchi una lettera.» = "I'm touched. But I have the impression there's a letter missing."
+? Su che cosa non erano d'accordo Volta e Galvani? {Da dove veniva l'elettricità | Chi doveva parlare con Napoleone | Quante rane usare}
+? Perché si chiama «pila»? {Perché i dischi stanno uno sopra l'altro | Perché è il cognome dell'inventore | Perché contiene acqua}
+? Che cosa «manca», secondo Volta, nella parola volt? {La lettera A | Il suo titolo di professore | Il nome di Galvani}
+
+### Lingua
+#### Not facts: opinions
+The indicative states: *Volta **ha** ragione.* The subjunctive says that the sentence passes through somebody's head or heart: *Penso che Volta **abbia** ragione.*
+
+You need it after **che** when there is a new subject and the first verb expresses:
+
+- **opinion**: *penso, credo, mi pare, mi sembra, ho l'impressione che…*
+- **hope and wishes**: *spero, voglio, preferisco che…*
+- **fear and doubt**: *temo, ho paura, dubito che…*
+
+> English hides it completely («I hope he **comes**»), so train your ear: after *spero che* you want to hear *ven**ga***, not *vie**ne***.
+---
+#### The forms
+The vowel swaps: *-are* verbs take **-i**, the others take **-a**. *Io, tu, lui* are always identical, so add the pronoun when it isn't clear: *Pensa che **io** sia pigro.*
+
+| parlare | scrivere | finire | sentire |
+|---|---|---|---|
+| *parl**i** ×3* | *scriv**a** ×3* | *finisc**a** ×3* | *sent**a** ×3* |
+| *parl**iamo*** | *scriv**iamo*** | *fin**iamo*** | *sent**iamo*** |
+| *parl**iate*** | *scriv**iate*** | *fin**iate*** | *sent**iate*** |
+| *parl**ino*** | *scriv**ano*** | *finisc**ano*** | *sent**ano*** |
+
+Irregular verbs start from **io**: *vengo → **venga**, faccio → **faccia**, dico → **dica**, esco → **esca**, posso → **possa***. Six to learn by heart: ***sia, abbia, dia, stia, sappia, vada***.
+---
+#### Secondo me is easier
+***Secondo me, per me, forse, probabilmente*** take the **indicative**: *Secondo me **ha** ragione.* Perfect when you can't remember the subjunctive!
+
+### Parole
+scemo = silly, stupid [agg; fare lo scemo, to fool around]
+la pila = battery; pile, stack [f; una pila di piatti]
+la rana = frog [f]
+la zampa = paw, (animal's) leg [f]
+l'educazione = good manners, upbringing [f; «education» is l'istruzione]
+temere = to fear, to be afraid [v]
+il panno = cloth [m; mettersi nei panni di qualcuno, to put oneself in someone's shoes]
+
+### Esercizi
+? Spero che tu ___ bene in Italia. {ti trovi | ti trovassi | trovarti} = I hope you're happy in Italy.
+? Mi sembra che Anna ___ stanca. {sia | essere | siano} = Anna seems tired to me.
+? Secondo me Paolo ___ ragione. {ha | abbia | avendo} = In my opinion Paolo is right. // Secondo me → indicative.
+? Ho paura che i ragazzi ___ l'ultimo treno. {perdano | perdono | perdino} = I'm afraid the kids will miss the last train. // Perdere → perda, perdano.
+> Penso che loro ___ (sapere) già tutto. → sappiano = I think they already know everything.
+> Trasforma con «credo che»: Marta va al lavoro in bicicletta. → Credo che Marta vada al lavoro in bicicletta = I think Marta goes to work by bike.
+> Trasforma con «spero che»: Non piove. → Spero che non piova = I hope it doesn't rain.
+! Dubito che questo treno arriva in orario. → arriva > arrivi = I doubt this train will arrive on time.
+~ Temo che la pila sia scarica. = I'm afraid the battery is flat.
+@ Mettiti nei suoi panni! → Che cosa ti chiede? {Di immaginare di essere lui | Di prestargli un vestito | Di lavargli i vestiti} = Put yourself in his shoes!
+& io vengo = che io venga | io faccio = che io faccia | io esco = che io esca | io posso = che io possa
+
+### Costruisci
+Penso che tu abbia ragione. | Credo che tu abbia ragione. = I think you're right.
+Speriamo che non faccia troppo freddo. = Let's hope it isn't too cold.
+Mi pare che lui non capisca la domanda. | Mi sembra che lui non capisca la domanda. = It seems to me that he doesn't understand the question.
+Temo che le pile siano finite. | Ho paura che le pile siano finite. = I'm afraid we're out of batteries.
+Vuole che io le dica la verità. | Vuole che le dica la verità. = She wants me to tell her the truth.
+È una questione di educazione, non di soldi. = It's a matter of good manners, not of money.
+
+## 44 | Manzoni sciacqua i panni in Arno | Penso di o penso che?
+img: lago
+goal: Choose instantly between «penso di essere» and «penso che sia».
+breve: **Same** person → *di* + infinitive: *Penso **di avere** ragione* (I think I'm right).
+breve: **Different** person → *che* + subjunctive: *Penso **che tu abbia** ragione*.
+breve: *Volere, preferire, potere* drop the *di*: *Voglio partire* / *Voglio **che tu parta***. Short answers: *Penso **di sì**, credo **di no***.
+vedi: gym:g01, ref:r001
+parla: Qual è il libro che ti hanno costretto a leggere a scuola? L'hai odiato o alla fine ti è piaciuto?
+
+### Storia
+«Nonna, credo che Manzoni mi odi.» = "Gran, I think Manzoni hates me."
+«Credo di no. Non ti conosce.» = "I don't think so. He doesn't know you."
+«Settecento pagine! Penso che questo libro sia una *tortura*.» = "Seven hundred pages! I think this book is torture."
+«Penso di sapere perché: lo leggi per il *voto*. Siediti, e ti racconto una cosa.» = "I think I know why: you're reading it for the mark. Sit down, and I'll tell you something."
+
+I promessi sposi, comincia la nonna, uscì nel 1827, e fu un successo enorme. = The Betrothed, Gran begins, came out in 1827, and was a huge success.
+Tutti erano contenti tranne uno, l'autore. = Everyone was happy except one person, the author.
+A casa Manzoni parlava milanese e francese, e pensava di aver scritto un libro in una lingua che non esisteva. = At home Manzoni spoke Milanese and French, and he thought he had written a book in a language that didn't exist.
+Così caricò in carrozza tutta la famiglia, compresa la mamma, e andò a Firenze a sentire come parlava la gente. = So he loaded his whole family into the carriages, his mother included, and went to Florence to hear how people spoke.
+Diceva che aveva settantuno lenzuola da *sciacquare* nell'Arno: erano i fogli del romanzo. = He used to say that he had seventy-one sheets to rinse in the Arno: they were the sheets of the novel.
+Cambiò le parole, una per una, e ci mise altri tredici anni. = He changed the words, one by one, and it took him another thirteen years.
+
+«Tredici anni per la stessa *trama*?» = "Thirteen years for the same plot?"
+«Per *farsi capire* da tutti. Metà dell'italiano che parli l'hanno messo in ordine lui e le lavandaie di Firenze.» = "To make himself understood by everyone. Half the Italian you speak was put in order by him and the washerwomen of Florence."
+«Spero di finirlo prima di Natale, allora.» = "I hope to finish it by Christmas, then."
+«E io spero che tu arrivi alla *monaca* di Monza: da lì in poi non dormirai più.» = "And I hope you get to the nun of Monza: from there on you won't sleep any more."
+? Che cosa non piaceva a Manzoni del suo libro? {La lingua | La trama | Il titolo}
+? Che cosa erano le «lenzuola» da sciacquare? {I fogli del romanzo | I vestiti della famiglia | Le lettere dei lettori}
+? Che cosa spera la nonna? {Che il nipote continui a leggere | Che il nipote prenda un bel voto | Che il nipote vada a Monza}
+
+### Lingua
+#### One person or two?
+English uses the same structure for both: *I think **I'm** right, I think **you're** right*. Italian counts heads.
+
+| Same person | Two people |
+|---|---|
+| *Penso **di avere** ragione.* | *Penso **che tu abbia** ragione.* |
+| *Spero **di vederti**.* | *Spero **che lui ti veda**.* |
+| *Ha paura **di cadere**.* | *Ha paura **che io cada**.* |
+| *Voglio **uscire**.* | *Voglio **che tu esca**.* |
+
+> *Penso che **io** ho ragione* is the mistake to avoid. If the two subjects are the same, there is no *che* at all.
+---
+#### With or without di
+- with **di**: *penso, credo, spero, temo, dubito, ho paura, sono contento, mi sembra, ho deciso, ho bisogno*
+- **without**: *voglio, preferisco, posso, devo, desidero, mi piace*
+
+For something that already happened, use the **past infinitive**: *Penso **di aver capito**. Credo **di essermi perso**.*
+
+#### Yes, I think so
+| Italian | English |
+|---|---|
+| ***Penso di sì.*** / *Credo di sì.* | I think so. |
+| ***Penso di no.*** | I don't think so. |
+| ***Spero di sì!*** | I hope so! |
+
+Not *penso così*, which would mean «that's my way of thinking».
+
+### Parole
+la tortura = torture [f]
+il voto = mark, grade; vote; vow [m]
+sciacquare = to rinse [v]
+la trama = plot (of a story) [f]
+farsi capire = to make oneself understood [v; mi faccio capire]
+la monaca = nun (in a closed order) [f; more common today: la suora]
+
+### Esercizi
+? Penso ___ capito il problema. {di aver | che ho | che io abbia} = I think I've understood the problem.
+? Vuoi ___ ti accompagni alla stazione? {che | di | a} = Do you want me to take you to the station?
+? Arriva anche Luca? — Spero ___! {di sì | così | che sì} = Is Luca coming too? — I hope so!
+? Ho paura ___ sbagliato strada. {di aver | che | che ho} = I'm afraid I've taken the wrong road.
+> Unisci: Credo una cosa: tu sei stanco. → Credo che tu sia stanco / Credo che sia stanco = I think you're tired.
+> Unisci: Credo una cosa: io sono stanco. → Credo di essere stanco = I think I'm tired.
+> Marta spera ___ (trovare) un lavoro a Lecco. (lei stessa) → di trovare = Marta hopes to find a job in Lecco.
+! Voglio che vengo con voi. → che vengo > venire = I want to come with you.
+~ Non credo che lui abbia letto il libro. = I don't think he has read the book.
+@ Pensa di partire domani, ma sua madre non vuole che parta. → Chi non vuole? {La madre | Lui | Nessuno} = He's thinking of leaving tomorrow, but his mother doesn't want him to go.
+& credo di sì = I think so | spero di no = I hope not | direi di sì = I'd say so | temo di no = I'm afraid not
+
+### Costruisci
+Penso di aver lasciato le chiavi in ufficio. | Credo di aver lasciato le chiavi in ufficio. = I think I left my keys at the office.
+Non voglio che tu pensi male di lui. = I don't want you to think badly of him.
+Spero di rivederti presto. = I hope to see you again soon.
+Credo che la trama sia un po' complicata. | Penso che la trama sia un po' complicata. = I think the plot is a bit complicated.
+Verranno anche loro? — Penso di no. | Vengono anche loro? — Penso di no. | Vengono anche loro? — Credo di no. = Are they coming too? — I don't think so.
+In italiano riesco a farmi capire, ma ho ancora paura di sbagliare. = I can make myself understood in Italian, but I'm still afraid of making mistakes.
+
+## 45 | Bergamo, Arlecchino e le mura | È ora che, bisogna che, mi dispiace che
+img: bergamo
+goal: Use the subjunctive after impersonal expressions and feelings: bisogna che, è meglio che, sono felice che.
+breve: *Bisogna, è ora, è meglio, è strano, è possibile, può darsi* + **che** + subjunctive.
+breve: Feelings about somebody else: *mi dispiace, sono contento, mi stupisce **che** tu **dica** questo*.
+breve: No particular person → infinitive: *Bisogna **partire**. È ora **di** partire.*
+vedi: gym:g01, ref:r001, luogo:bergamo, cultura:c13
+parla: Secondo te che cosa bisogna che cambi, nel posto dove vivi?
+
+### Storia
+Alle dieci di sera, a Bergamo Alta, il Campanone suona cento *colpi*. = At ten o'clock at night, in Bergamo's Upper Town, the big bell strikes a hundred times.
+Una volta voleva dire: «È ora che torniate a casa, si chiudono le porte.» = Once it meant: "It's time for you all to go home, the gates are closing."
+Oggi non si chiude più niente, ma nessuno vuole che la campana smetta. = Today nothing closes any more, but nobody wants the bell to stop.
+Le porte sono quelle delle mura che i veneziani costruirono nel Cinquecento: buttarono giù centinaia di case e perfino la cattedrale, e poi nessuno le attaccò mai. = The gates are those of the walls the Venetians built in the sixteenth century: they pulled down hundreds of houses and even the cathedral, and then nobody ever attacked them.
+«Può darsi che siano le mura più inutili d'Italia» dice la guida «ma è meglio che un muro resti inutile.» = "They may well be the most useless walls in Italy," says the guide, "but it's better for a wall to stay useless."
+
+Dalle valli qui sopra la gente povera scendeva a Venezia a portare sacchi. = From the valleys up here poor people used to go down to Venice to carry sacks.
+Da loro è nato Arlecchino, il *servo* con il vestito a *toppe*: ha sempre fame, *combina guai*, e bisogna che qualcuno lo bastoni perché il pubblico rida. = From them came Harlequin, the servant with the patched costume: he's always hungry, gets into trouble, and somebody has to beat him so that the audience will laugh.
+
+Nel marzo del 2020 una fotografia di Bergamo *ha fatto il giro del mondo*: una fila di camion militari, di notte, pieni di *bare*. = In March 2020 a photograph of Bergamo went round the world: a line of army lorries, at night, full of coffins.
+Allora sui balconi è apparsa una scritta in dialetto: «Mòla mia», non *mollare*. = Then a message in dialect appeared on the balconies: "Mòla mia", don't give up.
+È strano che la frase più famosa della città sia così corta. = It's strange that the city's most famous phrase should be so short.
+O forse no: qui le parole costano, bisogna che bastino. = Or maybe not: words are expensive here, they have to be enough.
+? Che cosa annunciavano una volta i cento colpi? {Che le porte si chiudevano | Che era scoppiato un incendio | Che cominciava lo spettacolo}
+? Che cosa c'è di curioso nelle mura? {Non hanno mai visto un attacco | Sono di legno | Le costruì Arlecchino}
+? Che cosa vuol dire «Mòla mia»? {Non arrenderti | Vai via | Il muro è mio}
+
+### Lingua
+#### It is… that
+After **è + adjective + che** you are commenting on a fact, not stating it. So the subjunctive follows:
+
+- *È **strano che** non **risponda**.* — It's odd that he isn't answering.
+- *È **possibile / probabile / impossibile che** **piova**.*
+- *È **meglio che** tu **vada**.* — You'd better go.
+- *È **ora che** **torniate** a casa.* — It's time you went home.
+- *Può **darsi che** **abbia** ragione.* — He may be right.
+
+> But if you are certain, there is no filter: *È **vero che** / è **chiaro che** / è **sicuro che** Marco **parte**.* Indicative.
+---
+#### Bisogna
+
+| Everybody, in general | Somebody in particular |
+|---|---|
+| *Bisogna **partire** presto.* | *Bisogna **che tu parta** presto.* |
+| *È meglio **aspettare**.* | *È meglio **che aspettiate**.* |
+| *È ora **di andare**.* | *È ora **che andiamo**.* |
+
+*Bisogna* has no other persons: you can't say *io bisogno*. (That is *ho bisogno di*.)
+
+#### Feelings
+*Mi dispiace, mi fa piacere, sono contento, mi stupisce, mi dà fastidio, è un peccato* + **che** + subjunctive:
+
+- *Mi dispiace **che tu stia** male.*
+- *È un peccato **che non possiate** restare.*
+
+### Parole
+il colpo = stroke, blow, shot [m; colpo di fortuna, stroke of luck; colpo di fulmine, love at first sight]
+la toppa = patch; keyhole [f]
+il servo = servant [m]
+combinare guai = to get into mischief, to make trouble [espr; che hai combinato?, what have you done?]
+fare il giro del mondo = to go round the world [espr]
+la bara = coffin [f]
+mollare = to give up; to let go; to dump (a partner) [v]
+
+### Esercizi
+? Bisogna che voi ___ più attenzione. {facciate | fate | faceste} = You need to pay more attention.
+? È vero che a Bergamo ___ due città, una alta e una bassa. {ci sono | ci siano | ci fossero} = It's true that in Bergamo there are two towns, an upper and a lower one. // È vero che → indicative.
+? Mi dispiace che tua madre non ___ venire. {possa | può | potere} = I'm sorry your mother can't come.
+? È meglio ___ un ombrello: il cielo è nero. {prendere | che prendere | di prendere} = Better take an umbrella: the sky is black.
+> Trasforma con «può darsi che»: Forse hanno ragione. → Può darsi che abbiano ragione = They may be right.
+> Trasforma con «bisogna che»: Dovete uscire subito. → Bisogna che usciate subito / Bisogna che voi usciate subito = You must go out at once.
+> È ora che i bambini ___ (andare) a letto. → vadano = It's time for the children to go to bed.
+! Sono contento che stai meglio. → stai > stia = I'm glad you're better. // Very common in casual speech, but the subjunctive is the careful form.
+~ È strano che nessuno sappia la risposta. = It's strange that nobody knows the answer.
+@ Fra loro è stato un colpo di fulmine. → Che cosa è successo? {Si sono innamorati subito | Hanno litigato | Si sono fatti male} = It was love at first sight between them.
+& colpo di fulmine = love at first sight | colpo di sole = sunstroke | colpo di stato = coup d'état | colpo di testa = impulsive act
+
+### Costruisci
+È ora che tu impari a cucinare. = It's time you learned to cook.
+Mi dispiace che non possiate restare a cena. | Mi dispiace che non possiate rimanere a cena. = I'm sorry you can't stay for dinner.
+Bisogna che qualcuno glielo dica. = Somebody has to tell him.
+Può darsi che nevichi stanotte. | Può darsi che stanotte nevichi. = It may snow tonight.
+È un peccato che combini sempre guai. | Peccato che combini sempre guai. = It's a pity he's always getting into trouble.
+Non mollare proprio adesso! = Don't give up right now!
+
+## 46 | Il segreto di Stradivari | Che sia stato: il congiuntivo passato
+img: duomomi
+goal: Express opinions and doubts about something that has already happened: credo che abbia detto, è strano che siano partiti.
+breve: **Abbia / sia + participle**: *Penso che **abbia capito**. È strano che **siano partiti**.*
+breve: Present subjunctive = at the same time or later; past subjunctive = **before**.
+breve: Same person → past infinitive: *Penso di **aver capito**.*
+vedi: gym:g01, ref:r001
+parla: C'è qualcosa che le macchine non sapranno mai fare bene come le mani? Che cosa?
+
+### Storia
+Nel gennaio del 2019 il sindaco di Cremona chiese alla città di fare silenzio. = In January 2019 the mayor of Cremona asked the city to be silent.
+Per cinque settimane chiusero le strade intorno al museo, spensero i condizionatori e pregarono i baristi di trattare bene le tazzine. = For five weeks they closed the streets around the museum, turned off the air conditioning and begged the barmen to be gentle with the coffee cups.
+Dentro, decine di microfoni registravano, nota per nota, i violini di tre secoli fa, nel timore che un giorno diventino troppo *fragili* per suonare. = Inside, dozens of microphones were recording, note by note, violins three centuries old, for fear that one day they'll become too fragile to be played.
+
+Antonio Stradivari costruì più di mille strumenti, e non smise di lavorare nemmeno dopo i novant'anni. = Antonio Stradivari made more than a thousand instruments, and didn't stop working even after ninety.
+Perché suonano così? = Why do they sound like that?
+C'è chi pensa che il segreto sia stato la *vernice*. = Some think the secret was the varnish.
+C'è chi crede che il legno sia cresciuto più *compatto*, perché in quel periodo in Europa faceva freddissimo. = Some believe that the wood grew denser, because in that period it was bitterly cold in Europe.
+Altri dicono che si sia portato tutto nella tomba. = Others say he took it all with him to the grave.
+*Può darsi* che non ci sia mai stato nessun segreto: in una prova *alla cieca*, con gli occhiali scuri, molti grandi violinisti hanno preferito uno strumento nuovo. = It may be that there never was any secret: in a blind test, wearing dark goggles, many great violinists preferred a new instrument.
+
+I *liutai* di Cremona, che nelle loro *botteghe* continuano a scolpire il legno a mano, quando glielo racconti sorridono. = The violin makers of Cremona, who go on carving wood by hand in their workshops, smile when you tell them.
+«Mi pare che abbia avuto un solo segreto» dice uno di loro. «Non aveva fretta.» = "It seems to me he had just one secret," says one of them. "He wasn't in a hurry."
+? Perché Cremona dovette fare silenzio? {Per registrare il suono degli strumenti | Per un funerale | Per un concerto di campane}
+? Che cosa ha mostrato la prova alla cieca? {Che spesso gli strumenti nuovi piacciono di più | Che gli Stradivari sono falsi | Che i violinisti non sentono bene}
+? Qual è il segreto, secondo il liutaio? {La pazienza | Il freddo | Una vernice speciale}
+
+### Lingua
+#### Before or now?
+The subjunctive has a past tense too, built with *abbia* or *sia* and the participle. Choose by asking **when** the second action happens compared with the first:
+
+| Same time or later | Before |
+|---|---|
+| *Credo che **parta** oggi.* | *Credo che **sia partito** ieri.* |
+| *Spero che **capisca**.* | *Spero che **abbia capito**.* |
+| *È strano che non **risponda**.* | *È strano che non **abbia risposto**.* |
+
+> The auxiliary is the usual one: *hanno mangiato → che **abbiano** mangiato*; *si è perso → che **si sia** perso*; and the participle agrees: *che le ragazze **siano** arrivat**e***.
+---
+#### One person again
+Same subject → **di** + past infinitive: *Penso **di aver** sbagliato. È contenta **di essere** venuta. Mi dispiace **di averti** svegliato.*
+
+#### I wonder, they say
+- *Dicono che…* with something you don't vouch for → subjunctive: *Dicono che **si sia portato** il segreto nella tomba.*
+- *Non so se / mi chiedo se* → both moods live here: *Non so se **è** arrivato* (speech), *se **sia** arrivato* (careful).
+- *Non è che…?* — softening a question: ***Non è che** hai visto le mie chiavi?* — You haven't seen my keys, have you?
+
+### Parole
+fragile = fragile, breakable [agg]
+la vernice = varnish, paint [f; vernice fresca, wet paint]
+compatto = dense, compact [agg]
+può darsi = maybe, it may be [espr; può darsi che + subjunctive]
+alla cieca = blindly, in the dark [avv; una prova alla cieca, a blind test]
+il liutaio = violin maker, lute maker [m]
+la bottega = workshop; (small) shop [f]
+
+### Esercizi
+? È strano che Marta non ___ ancora arrivata. {sia | è | abbia} = It's strange that Marta hasn't arrived yet.
+? Penso che ieri loro ___ fino a tardi. {abbiano lavorato | lavorino | lavoravano} = I think they worked late yesterday. // Yesterday: before → past subjunctive.
+? Spero che domani il liutaio ___ in bottega. {sia | sia stato | è stato} = I hope the violin maker is in his workshop tomorrow. // Later → present subjunctive.
+? Mi dispiace ___ svegliato. {di averti | che ti ho | che ti abbia} = I'm sorry I woke you. // Same person → di + past infinitive.
+> Trasforma con «credo che»: Hanno perso la partita. → Credo che abbiano perso la partita = I think they lost the match.
+> Trasforma con «può darsi che»: Forse è uscita. → Può darsi che sia uscita = She may have gone out.
+> È un peccato che voi non ___ (vedere) la mostra. → abbiate visto / abbiate veduto = It's a pity you didn't see the exhibition.
+! Non credo che è stata lei a dirlo. → è > sia = I don't think it was her who said it.
+~ Pare che si sia portato il segreto nella tomba. = It seems he took the secret to his grave.
+@ Ha comprato la casa alla cieca. → Che cosa ha fatto? {L'ha comprata senza vederla | L'ha comprata di notte | L'ha comprata per un cieco} = She bought the house without seeing it.
+& il liutaio = violini | il fabbro = ferro | il falegname = mobili | il sarto = vestiti
+
+### Costruisci
+Credo che abbiano già mangiato. | Penso che abbiano già mangiato. = I think they've already eaten.
+È strano che nessuno se ne sia accorto. = It's odd that nobody noticed.
+Sono contento che tu sia venuto. | Sono contenta che tu sia venuta. | Sono contenta che tu sia venuto. | Sono contento che tu sia venuta. = I'm glad you came.
+Può darsi che il treno sia partito in anticipo. = The train may have left early.
+Ho paura di aver perso il portafoglio. | Temo di aver perso il portafoglio. = I'm afraid I've lost my wallet.
+Non è che hai visto i miei occhiali? | Non è che per caso hai visto i miei occhiali? = You haven't seen my glasses, have you?
+
+## 47 | La camera degli sposi | Benché, affinché, purché, prima che
+img: duomomi
+goal: Use the little words that switch on the subjunctive all by themselves: benché, purché, senza che, a meno che.
+breve: *Benché, sebbene, nonostante* (although) · *affinché, perché* (so that) · *purché, a patto che* (provided that).
+breve: *Prima che* (before) · *senza che* (without) · *a meno che non* (unless).
+breve: *Anche se* (even though) wants the **indicative**: *Anche se **è** tardi, resto*.
+vedi: gym:g10, gym:g01, ref:r008
+parla: Hai mai visto un'opera d'arte dal vivo che ti ha fatto dimenticare l'ora? Raccontala.
+
+### Storia
+Nel castello di Mantova c'è una stanza in cui si entra in pochi e per pochi minuti, affinché il *respiro* della gente non rovini i muri. = In the castle in Mantua there is a room which only a few people enter at a time, for a few minutes, so that people's breath doesn't damage the walls.
+Andrea Mantegna ci lavorò nove anni, e la finì nel 1474. = Andrea Mantegna worked on it for nine years, and finished it in 1474.
+Su una parete c'è la famiglia del *marchese* Ludovico Gonzaga: lui, in vestaglia, ha una lettera in mano; sotto la sedia dorme Rubino, il cane. = On one wall is the family of the Marquis Ludovico Gonzaga: he, in his dressing gown, has a letter in his hand; under the chair sleeps Rubino, the dog.
+Benché sia dipinta d'oro, è una famiglia vera: nasi grossi, facce stanche, una bambina con una mela. = Although painted in gold, it's a real family: big noses, tired faces, a little girl with an apple.
+
+Poi, prima che la guida ti chiami, alzi gli occhi. = Then, before the guide calls you, you look up.
+Nel soffitto c'è un buco, e dal buco ti guardano donne che ridono, angioletti, un *pavone*. = In the ceiling there is a hole, and from the hole laughing women, little angels and a peacock are looking down at you.
+È tutto *finto*, naturalmente; ma un vaso enorme è appoggiato a un bastone, e una ragazza ci tiene sopra la mano: basta che lo sposti, e il vaso ti cade in testa. = It's all fake, of course; but an enormous tub is resting on a pole, and a girl has her hand on it: she only has to move it, and the tub will fall on your head.
+
+Qualche anno dopo arrivò in questo palazzo Isabella d'Este, sposa a quindici anni. = A few years later Isabella d'Este came to this palace, a bride at fifteen.
+Collezionava quadri, profumi e pettegolezzi, e voleva *a tutti i costi* un *ritratto* di Leonardo. = She collected paintings, perfumes and gossip, and she wanted a portrait by Leonardo at all costs.
+Lui sorrise, le fece un disegno, promise il quadro e sparì senza che lei potesse fermarlo. = He smiled, did a drawing of her, promised the painting and vanished before she could stop him.
+*Era fatto così|essere fatto così*. = That's just how he was.
+? Perché si resta così poco nella stanza? {Perché il respiro rovina i dipinti | Perché il biglietto costa troppo | Perché il castello chiude presto}
+? Che cosa c'è di speciale nel soffitto? {Un'apertura dipinta che sembra vera | Un vero giardino | Un ritratto di Leonardo}
+? Isabella ebbe il quadro che voleva? {No, soltanto un disegno | Sì, dopo nove anni | Sì, ma non le piacque}
+
+### Lingua
+#### Words that call the subjunctive
+These conjunctions don't need a verb of opinion. They switch the subjunctive on by themselves.
+
+| Idea | Italian | English |
+|---|---|---|
+| in spite of | ***benché, sebbene, nonostante*** | although |
+| purpose | ***affinché, perché*** | so that |
+| condition | ***purché, a patto che*** | provided that |
+| exception | ***a meno che non*** | unless |
+| time | ***prima che*** | before |
+| exclusion | ***senza che*** | without |
+
+- *Esco, **purché** tu **venga** con me.*
+- ***A meno che non** **piova**, andiamo a piedi.* (the *non* is not a real negative)
+- *Se n'è andato **senza che** nessuno lo **vedesse**.*
+
+> **Perché** has two lives: *because* + indicative (*Lo dico perché **è** vero*), *so that* + subjunctive (*Lo dico perché tu **lo sappia***).
+---
+#### Anche se
+In conversation people often avoid *benché* with **anche se** + **indicative**: *Anche se **è** stanca, viene.* Same meaning, no subjunctive.
+
+#### Same person? Infinitive
+| Two subjects | One subject |
+|---|---|
+| *prima che lui **parta*** | *prima **di partire*** |
+| *senza che lui lo **sappia*** | *senza **saperlo*** |
+| *affinché lui **capisca*** | *per **capire*** |
+
+### Parole
+il respiro = breath [m; trattenere il respiro, to hold one's breath]
+il marchese = marquis [m; f. la marchesa]
+il pavone = peacock [m]
+finto = fake, pretend [agg; fare finta di, to pretend to]
+a tutti i costi = at all costs [espr]
+il ritratto = portrait [m]
+essere fatto così = to be like that (by nature) [espr; sono fatto così, that's the way I am]
+
+### Esercizi
+? ___ sia tardi, i bambini giocano ancora. {Benché | Anche se | Perché} = Although it's late, the children are still playing. // «Sia» → benché. «Anche se» would want «è».
+? Ti presto la macchina, ___ tu la riporti stasera. {purché | affinché | prima che} = I'll lend you the car, provided you bring it back tonight.
+? Entra piano, ___ nessuno ti senta. {senza che | senza | prima di} = Go in quietly, without anyone hearing you.
+? Chiudi la finestra prima che ___ a piovere. {cominci | comincia | cominciare} = Close the window before it starts raining.
+> Trasforma con «benché»: Anche se è ricco, si lamenta sempre. → Benché sia ricco, si lamenta sempre / Benché sia ricco si lamenta sempre = Although he's rich, he's always complaining.
+> Parla più piano perché i bambini ___ (potere) dormire. → possano = Speak more quietly so that the children can sleep.
+> Fa' finta ___ niente! → di = Pretend nothing's happened!
+! Prima che esco, spengo le luci. → Prima che esco > Prima di uscire = Before I go out, I turn off the lights. // Same person → prima di.
+~ Vuole a tutti i costi che tu venga. = He wants you to come at all costs.
+@ Verrò, a meno che non ci sia sciopero. → Quando non verrà? {Se c'è sciopero | Se non c'è sciopero | In nessun caso} = I'll come, unless there's a strike.
+& benché = although | purché = provided that | affinché = so that | a meno che non = unless
+
+### Costruisci
+Benché sia famoso, è rimasto una persona semplice. | Sebbene sia famoso, è rimasto una persona semplice. | Nonostante sia famoso, è rimasto una persona semplice. = Although he's famous, he has remained a down-to-earth person.
+Te lo dico, purché tu non lo racconti a nessuno. | Te lo dico, a patto che tu non lo racconti a nessuno. = I'll tell you, provided you don't tell anyone.
+Andiamo via prima che sia troppo tardi. | Andiamocene prima che sia troppo tardi. = Let's leave before it's too late.
+Fa finta di dormire. = He's pretending to be asleep.
+Non posso uscire senza che il cane abbai. = I can't go out without the dog barking.
+Non prendertela, sono fatto così. | Non prendertela, sono fatta così. | Non te la prendere, sono fatto così. = Don't take it personally, that's just the way I am.
+
+## 48 | Solferino, dove nacque la Croce Rossa | Indicativo o congiuntivo?
+img: garda
+goal: Decide between indicative and subjunctive with one question: am I stating it, or filtering it?
+breve: Certainty → **indicativo**: *so che è, sono sicuro che, è vero che, secondo me, forse*.
+breve: Filter (opinion, wish, doubt, feeling, judgement) → **congiuntivo**.
+breve: *Non* can flip it: *So che **è** qui* → *Non credo che **sia** qui*. *Che + noun first* → subjunctive: ***Che sia** difficile, lo so.*
+vedi: gym:g01, ref:r001
+parla: Hai mai visto uno sconosciuto fare qualcosa di grande senza dirlo a nessuno?
+
+### Storia
+Il 24 giugno 1859 un uomo d'affari svizzero, vestito di bianco, viaggiava verso il lago di Garda: cercava Napoleone III, per parlargli di certi *mulini* in Algeria. = On 24 June 1859 a Swiss businessman, dressed in white, was travelling towards Lake Garda: he was looking for Napoleon III, to talk to him about some mills in Algeria.
+Trovò una battaglia. = He found a battle.
+Più di duecentomila uomini si erano ammazzati dall'alba alla sera sulle colline di Solferino, e adesso migliaia di *feriti* riempivano le chiese di Castiglione, senza medici e senza acqua. = More than two hundred thousand men had been killing each other from dawn till dusk on the hills of Solferino, and now thousands of wounded filled the churches of Castiglione, with no doctors and no water.
+
+Henry Dunant non sapeva niente di medicina. = Henry Dunant knew nothing about medicine.
+Si tolse la giacca. = He took off his jacket.
+Intorno a lui le donne del paese *fasciavano* francesi, austriaci e italiani, senza guardare la divisa, e ripetevano: «Tutti fratelli». = Around him the women of the town were bandaging French, Austrians and Italians, without looking at their uniforms, and kept saying: "All brothers."
+Tornato a casa, scrisse un libro con una domanda semplice: è possibile che, in tempo di pace, nessuno prepari *squadre* di *volontari* per aiutare i feriti, di qualunque paese siano? = Back home, he wrote a book with a simple question: is it possible that, in peacetime, nobody trains teams of volunteers to help the wounded, whatever country they are from?
+Così, nel 1863, nacque la Croce Rossa. = And so, in 1863, the Red Cross was born.
+
+Quanto ai mulini, fallirono, e lui con loro. = As for the mills, they went bust, and he with them.
+Molti credevano che Dunant fosse morto; un giornalista lo trovò, vecchio e povero, in un *ospizio* di montagna. = Many people believed that Dunant was dead; a journalist found him, old and poor, in a hospice in the mountains.
+Nel 1901 gli diedero il primo Nobel per la pace. = In 1901 they gave him the first Nobel Peace Prize.
+Si dice che non abbia speso per sé nemmeno un franco. = They say he didn't spend a single franc of it on himself.
+? Perché Dunant era da quelle parti? {Per affari | Per combattere | In vacanza}
+? Che cosa lo colpì nelle donne di Castiglione? {Curavano tutti, senza distinzioni | Sapevano parlare francese | Chiedevano di essere pagate}
+? Come passò la vecchiaia? {Povero, in un ospizio | Ricco, in Algeria | A Solferino}
+
+### Lingua
+#### The filter test
+Before the second verb, ask: *am I **stating** this as a fact, or am I **filtering** it* through an opinion, a wish, an emotion, a judgement?
+
+| Stating → indicative | Filtering → subjunctive |
+|---|---|
+| *So che **è** partito.* | *Credo che **sia** partito.* |
+| *È vero che **costa** molto.* | *È strano che **costi** tanto.* |
+| *Ha detto che **viene**.* | *Vuole che tu **venga**.* |
+| *Secondo me **ha** ragione.* | *Mi pare che **abbia** ragione.* |
+| *Sono sicura che **piove**.* | *Ho paura che **piova**.* |
+---
+#### Five borderline cases
+- **Non + stating verb** opens a doubt: *Non dico che **sia** facile. Non è che non **voglia**…*
+- **Il fatto che** → usually subjunctive: *Il fatto che **sia** ricco non c'entra.*
+- **Che…** at the start → subjunctive, even if it's true: *Che **sia** bravo, lo sanno tutti.*
+- **Forse, probabilmente, magari (= maybe)** → indicative: *Forse **ha** ragione.*
+- **Capisco che** → both: *Capisco che **sei** stanco* (I see it), *Capisco che tu **sia** stanco* (I sympathise).
+
+> And in casual speech? You will hear *Credo che **è** giusto* every day. People will understand you, but in an exam, at work and in writing the subjunctive makes you sound educated. When in doubt: *secondo me* + indicative.
+
+### Parole
+il mulino = mill [m; mulino a vento; combattere contro i mulini a vento]
+il ferito = wounded person, casualty [m; ferire, to wound]
+fasciare = to bandage, to wrap [v; la fascia, band, bandage]
+la squadra = team, squad [f]
+il volontario = volunteer [m]
+l'ospizio = hospice, old people's home (dated) [m; today: casa di riposo]
+
+### Esercizi
+? So che Marta ___ a Castiglione, ma non credo che sia in casa. {vive | viva | vivesse} = I know that Marta lives in Castiglione, but I don't think she's at home.
+? Non dico che ___ colpa tua, però potevi avvisare. {sia | è | sarebbe} = I'm not saying it's your fault, but you could have let us know.
+? Forse ___ meglio aspettare. {è | sia | fosse} = Maybe it's better to wait. // Forse → indicative.
+? Che ___ difficile, lo sapevamo tutti. {fosse | è | era stato} = That it was difficult, we all knew. // «Che…» first → subjunctive.
+> Il fatto che lui ___ (essere) il capo non cambia niente. → sia = The fact that he's the boss doesn't change anything.
+> Sono sicuro che loro ___ (arrivare) domani. → arrivano / arriveranno = I'm sure they're arriving tomorrow.
+> Trasforma con «mi sembra che»: Secondo me la squadra è pronta. → Mi sembra che la squadra sia pronta = I think the team is ready.
+! È chiaro che non vogliano aiutarci. → vogliano > vogliono = It's clear that they don't want to help us. // Certainty → indicative.
+~ Capisco che tu sia arrabbiato, ma ascoltami. = I understand that you're angry, but listen to me.
+@ Non è che non voglia venire: è che non può. → Perché non viene? {È impossibilitato | Non ne ha voglia | Si è offeso} = It's not that he doesn't want to come: it's that he can't.
+& so che = indicativo | temo che = congiuntivo | anche se = indicativo, sempre | benché = congiuntivo, sempre
+
+### Costruisci
+So che è difficile, ma non credo che sia impossibile. = I know it's difficult, but I don't think it's impossible.
+Non dico che tu abbia torto, dico che non mi hai ascoltato. | Non dico che tu abbia torto, dico che non mi hai ascoltata. = I'm not saying you're wrong, I'm saying you didn't listen to me.
+Il fatto che non risponda mi preoccupa. = The fact that he isn't answering worries me.
+Secondo me la squadra migliore ha perso. = In my opinion the best team lost.
+Che sia bravo non c'è dubbio. | Che sia bravo, non c'è dubbio. | Non c'è dubbio che sia bravo. = There's no doubt that he's good.
+Sono sicura che verranno, ma temo che arrivino tardi. | Sono sicuro che verranno, ma temo che arrivino tardi. = I'm sure they'll come, but I'm afraid they'll arrive late.
+
+## 49 | Ripasso della settimana 7
+img: garda
+
+### Romanzo | 7 | Il liutaio | Cremona
+A Cremona mi mandò Ines: «C'è un liutaio, il maestro Guido. Il tuo Tommaso andava da lui a farsi accordare le orecchie.» = It was Ines who sent me to Cremona: "There's a violin maker, Maestro Guido. Your Tommaso used to go to him to have his ears tuned."
+La bottega era piena di violini senza corde, appesi come prosciutti. = The workshop was full of violins without strings, hung up like hams.
+Il maestro, ottantotto anni, stava levigando un pezzo di legno e non alzò la testa. = The maestro, eighty-eight, was smoothing a piece of wood and didn't look up.
+«Ha un registratore in quella borsa?» = "Have you got a recorder in that bag?"
+«Sì. Come fa a saperlo?» = "Yes. How do you know?"
+«L'ho sentito ronzare. Credo che la batteria sia quasi scarica.» = "I heard it humming. I think the battery's almost flat."
+Aveva ragione. = He was right.
+
+«Tommaso… Può darsi che io sia vecchio, ma quel ragazzo me lo ricordo bene» disse poi. = "Tommaso… I may be old, but I remember that boy well," he said then.
+«Si sedeva lì e voleva che io battessi sul legno: abete, acero, abete. A occhi chiusi indovinava quale albero era cresciuto più in alto.» = "He'd sit there and want me to tap on the wood: spruce, maple, spruce. With his eyes closed he could guess which tree had grown higher up."
+«È possibile?» = "Is that possible?"
+«Per lui sì. Suo padre, diceva, faceva le campane, e chi nasce sotto una campana o diventa sordo o diventa così.» = "For him it was. His father, he said, made bells, and if you're born under a bell you either go deaf or turn out like that."
+
+Aprì un cassetto pieno di ponticelli e mi porse una fotografia. = He opened a drawer full of violin bridges and handed me a photograph.
+Per mesi avevo cercato una faccia. = For months I had been looking for a face.
+Eccola: un ragazzo alto, con i baffi, che rideva con tutta la bocca, le cuffie intorno al collo come una sciarpa. = There it was: a tall boy with a moustache, laughing with his whole mouth, his headphones round his neck like a scarf.
+Mi dispiacque che la nonna non fosse lì a guardarlo con me; o forse l'aveva guardato già abbastanza. = I was sorry that my grandmother wasn't there to look at him with me; or perhaps she had looked at him enough already.
+Girai la foto. = I turned the photo over.
+Dietro, con la solita scrittura sottile: «A Guido, che mi ha insegnato ad ascoltare il legno. T. Sabelli, 1961.» = On the back, in the usual fine hand: "To Guido, who taught me to listen to wood. T. Sabelli, 1961."
+
+Sabelli. = Sabelli.
+Finalmente un nome intero. = A whole name at last.
+«Non so se sia vivo» disse il maestro, e finalmente mi guardò. «Ma se è vivo, sta ascoltando.» = "I don't know whether he's alive," said the maestro, and at last he looked at me. "But if he is alive, he's listening."
+? Che cosa sapeva fare Tommaso a occhi chiusi? {Riconoscere il legno dal suono | Suonare il violino | Costruire campane}
+? Che mestiere faceva il padre di Tommaso? {Faceva campane | Faceva violini | Faceva fotografie}
+? Che cosa scopre Emma dalla fotografia? {La faccia e il cognome di Tommaso | L'indirizzo di Tommaso | Il nome di sua moglie}
+? Che cosa pensa il maestro di Tommaso, alla fine? {Che, se è vivo, ascolta ancora | Che è sicuramente morto | Che è diventato sordo}
+
+### Costruisci
+Credo che la batteria sia scarica. | Penso che la batteria sia scarica. = I think the battery is flat.
+Può darsi che sia ancora vivo. = He may still be alive.
+Mi dispiace che tu non l'abbia conosciuta. = I'm sorry you never met her.
+Penso di averlo già visto da qualche parte. | Credo di averlo già visto da qualche parte. = I think I've already seen him somewhere.
+Ha girato la foto prima che io potessi leggere il nome. | Ha girato la foto prima che potessi leggere il nome. = He turned the photo over before I could read the name.
+Benché sia vecchio, ha un orecchio finissimo. | Sebbene sia vecchio, ha un orecchio finissimo. = Although he's old, he has an extremely fine ear.
+
+### Tocca a te | Una tradizione da salvare o da buttare?
+it: Scegli una tradizione del tuo paese (una festa, una cerimonia, un piatto, un'abitudine) e di' che cosa ne pensi: ha ancora senso? Che cosa speri che resti e che cosa sarebbe ora che cambiasse?
+en: Choose a tradition from your country (a festival, a ceremony, a dish, a habit) and say what you think of it: does it still make sense? What do you hope will stay, and what is it time to change?
+- At least five subjunctives after different expressions (penso che, spero che, è ora che, mi dispiace che…)
+- One «penso di» or «spero di» + infinitive
+- One of these: benché, purché, a meno che non, prima che
+- An honest opinion with «secondo me» + indicative
+modello: Ogni 5 novembre, in Inghilterra, si accendono fuochi e si brucia un pupazzo che si chiama Guy. Da bambina pensavo che fosse una festa bellissima; oggi credo che pochi sappiano perché la facciamo. Nel 1605 un gruppo di cattolici cercò di far saltare in aria il parlamento, e da allora festeggiamo il fatto che non ci siano riusciti. Mi dispiace che gli animali si spaventino, e secondo me è ora che si usino fuochi più silenziosi. Però spero che la tradizione non sparisca, purché si racconti anche la storia vera. È una delle poche sere in cui i vicini si parlano. Penso di andarci anche quest'anno, a meno che non piova: ma siamo in Inghilterra, quindi può darsi che piova.
