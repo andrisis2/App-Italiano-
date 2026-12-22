@@ -1,7 +1,7 @@
 # Settimana 48 | Le lingue d'Italia | Learning and teaching, recognising accents, classifying, new words, «tu» and «Lei», words with no translation | L'Italia delle lingue
 
 ## 330 | Non è mai troppo tardi | Imparare, apprendere, insegnare
-img: mole
+img: espresso
 goal: Raccontare come si impara una cosa, chi te l'ha insegnata e quanto ti è costata.
 breve: ***imparare a** leggere · **insegnare a** qualcuno **a** leggere*
 breve: ***apprendere**: imparare, in giacca e cravatta · **ho appreso la notizia**: l'ho saputa*
