@@ -1,0 +1,552 @@
+# Settimana 45 | Sardegna di pietra | Language or dialect, one thing with a hundred names, reading a law, a character in depth, the personal letter, saying a lot with a little | Sardegna
+
+## 309 | Settemila torri | Lingua o dialetto?
+img: barumini
+goal: Parlare di lingue, dialetti e accenti senza confonderli.
+breve: ***il dialetto**: un'altra grammatica · **l'italiano regionale**: italiano, con parole di casa · **la cadenza**: solo la musica*
+breve: *Lo **capisco**, ma non lo **parlo**.* / ***Si sente che** sei sarda.*
+breve: ***Da noi** si dice… · Come si dice **da voi**?*
+vedi: luogo:barumini, lettura:l14
+ok: ajò domo janna mannu manna domus ianua magnus est sa
+parla: Che lingua parlavano i tuoi nonni? C'è una parola di casa tua che in italiano non esiste? Spiegala.
+
+### Storia
+Sono un cartello, a un bivio in provincia di Nuoro. Ho due righe: sopra l'italiano, sotto il sardo. I turisti provano a leggere quella di sotto e la *storpiano|storpiare*, ma con affetto. Ho anche tre buchi: qualcuno, di notte, mi ha preso per un cinghiale. = I'm a road sign, at a fork in the province of Nuoro. I have two lines: Italian on top, Sardinian underneath. Tourists try to read the bottom one and mangle it, but affectionately. I also have three holes: one night somebody took me for a wild boar.
+
+La mia freccia indica un *nuraghe*: una torre di pietra, senza un filo di cemento. Nell'isola ce ne sono circa settemila, e le più vecchie hanno quasi mille anni più di Roma. A che cosa servissero, gli studiosi lo discutono ancora: fortezze, case di *capi|il capo*, *templi|il tempio*? Un pastore che passa di qui ogni mattina ha la sua teoria: «A farci litigare». = My arrow points to a nuraghe: a stone tower, without a scrap of cement. There are about seven thousand of them on the island, and the oldest are almost a thousand years older than Rome. What they were for, scholars are still debating: fortresses, chiefs' houses, temples? A shepherd who comes by every morning has a theory of his own: "To give us something to argue about."
+
+Ieri si è fermata una macchina. Il nipote ha letto la riga di sopra, la nonna quella di sotto. = Yesterday a car stopped. The grandson read the top line, his grandmother the bottom one.
+«È dialetto, nonna?» = "Is it dialect, Grandma?"
+«È la lingua in cui ti ho insegnato a camminare. L'italiano l'ho imparato a scuola, a sei anni.» = "It's the language I taught you to walk in. Italian I learned at school, when I was six."
+«E allora l'italiano che cos'è?» = "So what's Italian, then?"
+«Un *cugino*. Quello che ha fatto carriera.» = "A cousin. The one who got on in life."
+Hanno girato a destra, discutendo tutti e due con la stessa *cadenza*. = They turned right, both of them arguing with the same lilt.
+? Perché il cartello ha due righe? {Dice la stessa cosa in due lingue | Una riga è per chi va a piedi | La prima riga è sbagliata}
+? Che cosa si sa dei nuraghi? {Più o meno quanti sono, ma non bene a che cosa servissero | A che cosa servivano, ma non quanti sono | Che li hanno costruiti i Romani}
+? Che cosa vuol dire la nonna con «un cugino»? {Sardo e italiano sono parenti, ma uno ha avuto più fortuna | Un parente le ha insegnato l'italiano | L'italiano è figlio del sardo}
+
+### Lingua
+#### Non è italiano storpiato
+Il sardo, il napoletano e il veneto non sono «italiano sbagliato». Vengono dal latino, come l'italiano: non figli, ma cugini.
+| latino | sardo | italiano |
+|---|---|---|
+| domus | sa domo | la casa |
+| ianua | sa janna | la porta |
+| magnus | mannu | grande |
+- Allora perché li chiamiamo *dialetti*? Non per la grammatica. Dice una battuta famosa: una lingua è un dialetto con un esercito e una marina.
+- Una legge del 1999 protegge in Italia dodici lingue di minoranza. Il sardo è una di quelle.
+---
+#### Tre cose da non confondere
+| | |
+|---|---|
+| **il dialetto** (o la lingua locale) | un'altra grammatica: *Sa domo est manna* |
+| **l'italiano regionale** | italiano, con parole e ordine di casa: *Mangiando sto* |
+| **l'accento, la cadenza** | solo la musica |
+- Un sardo può dire, in italiano: *Partendo sei?* Vuol dire: *Stai partendo?*
+- E se vuole che ti sbrighi: ***Ajò!*** Cioè: *andiamo!*
+---
+#### Per parlarne
+- *Il sardo lo **capisco**, ma non lo **parlo**.*
+- *Con i nonni parlo **sardo**. In casa si parlava **in dialetto**.*
+- *Ogni tanto mi **scappa** una parola in dialetto.*
+- *Dall'accento **si sente che** è di Napoli.*
+- *Mi hanno **storpiato** il cognome un'altra volta.*
+
+> *Parla solo il dialetto*: di solito è un rimprovero. *Parla anche il dialetto*: è un complimento. In tutti e due i casi, quella persona sa una lingua.
+
+### Parole
+il nuraghe = nuraghe, ancient stone tower of Sardinia [m; plurale i nuraghi]
+storpiare = to mangle, to get (a word) wrong [v; storpiare un cognome]
+il capo = chief, boss [m; il capo ufficio]
+il tempio = temple [m; plurale i templi]
+il cugino = cousin [m; la cugina]
+la cadenza = lilt, regional intonation [f; una cadenza veneta]
+
+### Esercizi
+? Parla un italiano perfetto, ma dalla ___ si sente che è veneto. {cadenza | scadenza | carenza} = He speaks perfect Italian, but you can tell from his lilt that he's from the Veneto.
+? «Mangiando sto.» Che cos'è? {Italiano, con l'ordine delle parole sardo | Latino | Sardo} = "Eating I am." What is it?
+? Il sardo e l'italiano si somigliano perché ___. {vengono tutti e due dal latino | l'uno è figlio dell'altro | hanno la stessa grammatica} = Sardinian and Italian are alike because they both come from Latin.
+? ___ si dice «ajò» per «andiamo». {Da noi | A noi | Di noi} = Where I come from, people say "ajò" for "let's go".
+? Ogni tanto mi ___ una parola in dialetto. {scappa | cade | corre} = Every so often a word of dialect slips out.
+> Il sardo lo capisco, ma non lo ___. → parlo = I understand Sardinian, but I don't speak it.
+> Il plurale: un tempio, due ___. → templi = one temple, two temples
+> Non si sa a che cosa ___ (servire) quelle torri. → servissero / servivano = Nobody knows what those towers were for.
+! In casa di mia madre si parlava a dialetto. → a > in = At my mother's house they used to speak in dialect.
+~ Mi hanno storpiato il cognome un'altra volta. = They've mangled my surname again.
+@ Mia nonna il sardo lo parla, io lo capisco, mio figlio lo studia. → Chi dei tre lo usa ogni giorno? {La nonna | Chi parla | Il figlio} = My grandmother speaks Sardinian, I understand it, my son studies it.
+& il dialetto = Un'altra grammatica | l'accento = Soltanto i suoni | l'italiano regionale = Italiano con parole di casa | la lingua ufficiale = Quella dei documenti
+
+### Costruisci
+Lo capisco, ma non lo parlo. | Lo capisco ma non lo parlo. = I understand it, but I don't speak it.
+Si sente che sei sarda. | Si sente che sei sardo. | Si capisce che sei sarda. | Si capisce che sei sardo. = You can tell you're Sardinian.
+Hanno storpiato il mio cognome. | Mi hanno storpiato il cognome. = They mangled my surname.
+Da voi come si dice? | Come si dice da voi? = How do you say it where you come from? (to several people)
+Nessuno sa a che cosa servissero quelle torri. | Nessuno sa a cosa servissero quelle torri. | Non si sa a che cosa servissero quelle torri. = Nobody knows what those towers were for.
+Con i nonni parlo sardo, con gli amici italiano. | Con i nonni parlo sardo e con gli amici italiano. | Con i miei nonni parlo sardo, con i miei amici italiano. = With my grandparents I speak Sardinian, with my friends Italian.
+
+## 310 | I giganti di Mont'e Prama | Gruccia, stampella, ometto: una cosa, cento nomi
+img: goloritze
+goal: Riconoscere le parole che cambiano da una città all'altra, e cavarsela quando non le sai.
+breve: ***la gruccia** = la stampella = l'ometto · **l'anguria** = il cocomero*
+breve: ***marinare** la scuola: bigiare (Milano), fare sega (Roma), fare filone (Napoli)*
+breve: ***Vorrai dire** la stampella! · **Da noi si chiama** ometto.*
+vedi: luogo:barumini, ref:r007
+ok: Cabras Lapo Efisio Mont'e Prama mo filone bigiare bigiamo bigia
+parla: Nella tua lingua, quale cosa cambia nome da una città all'altra? Racconta un malinteso, vero o possibile.
+
+### Storia
+Cabras, marzo 1974. Due contadini *arano|arare* un campo e, come ogni anno, l'aratro porta su delle pietre. Questa volta una delle pietre è una testa. = Cabras, March 1974. Two farmers are ploughing a field and, as it does every year, the plough turns up some stones. This time one of the stones is a head.
+
+È il primo dei *giganti|il gigante*: *pugili|il pugile*, *arcieri|l'arciere* e guerrieri di pietra, alti più di due metri, con quasi tremila anni sulle spalle. Ma sono a pezzi, e per trent'anni restano quasi tutti in un *deposito*. = It's the first of the giants: stone boxers, archers and warriors, over two metres tall, almost three thousand years old. But they're in pieces, and for thirty years nearly all of them stay in a storeroom.
+
+Il restauro comincia nel 2007, vicino a Sassari: 5178 pezzi e restauratori di mezza Italia. Il primo litigio, però, è per una giacca. = The restoration begins in 2007, near Sassari: 5,178 pieces, and restorers from half of Italy. The first quarrel, though, is over a jacket.
+«Mi passi la *gruccia*?» chiede Lapo, di Firenze. = "Could you pass me the gruccia?" asks Lapo, from Florence.
+«La *stampella*, vorrai dire.» Sara è romana. = "You mean the stampella." Sara is Roman.
+«Perché, ti sei rotto una gamba? Quello è un *ometto*!» Giulia viene da Milano. = "Why, have you broken your leg? That's an ometto!" Giulia is from Milan.
+«Quel coso lì» taglia corto Efisio, che è di Cabras. = "That thing there," says Efisio, who's from Cabras, cutting it short.
+
+La giacca finisce su una sedia. Poi Sara solleva da una cassa un pezzo tondo, con due cerchi al posto dell'occhio, e nessuno parla più. = The jacket ends up on a chair. Then Sara lifts a round piece out of a crate, with two circles in place of an eye, and nobody says another word.
+Quello, come si chiamasse, non lo sa proprio nessuno. = As for him, nobody has the faintest idea what he was called.
+
+(I pezzi sono veri. La giacca no.) = (The pieces are real. The jacket isn't.)
+? Che cosa trovano i due contadini? {La testa di una statua | Un aratro antico | Una giacca}
+? Perché Giulia parla di una gamba rotta? {Una stampella serve anche per camminare | Lapo è caduto | La statua ha perso una gamba}
+? Perché alla fine stanno tutti zitti? {Il gigante non ha un nome, in nessuna lingua | Hanno finito il lavoro | Sono arrabbiati}
+
+### Lingua
+#### Stessa cosa, altro nome
+| la cosa | i suoi nomi |
+|---|---|
+| per appendere la giacca | *la gruccia* (Toscana) · *la stampella* (Roma) · *l'ometto* (Milano) |
+| il frutto verde fuori e rosso dentro | *l'anguria* (Nord) · *il cocomero* (Centro) |
+| quelli delle scarpe | *i lacci* · *le stringhe* (Nord) |
+| non andare a scuola, di nascosto | *marinare* · *bigiare* (Milano) · *fare sega* (Roma) · *fare filone* (Napoli) |
+| in questo momento | *adesso* (Nord) · *ora* (Toscana) · *mo* (da Roma in giù) |
+
+> Nessuno di questi nomi è sbagliato. Sbagliato è credere che il tuo sia l'unico.
+---
+#### Quando l'altro non capisce
+- *La gruccia? **Vorrai dire** la stampella!* Il futuro corregge sorridendo.
+- ***Da noi si chiama** ometto.* · *Voi **come lo chiamate**?*
+- *Quel **coso** per appendere le giacche.* · *Quell'**aggeggio** che…*
+- *Intendi **quella cosa che serve a**…?*
+---
+#### Stesso nome, altra cosa
+- *una **stampella***: a Roma, per la giacca; dappertutto, per chi si è rotto una gamba.
+- *una **brioche***: a Milano, il cornetto; in Sicilia, il pane dolce della granita.
+- *i **cornetti***: a Roma si mangiano a colazione; in Lombardia possono essere fagiolini.
+
+> Nel dubbio, leggi l'etichetta: nei negozi di solito trovi *gruccia*, *anguria* e *lacci*.
+
+### Parole
+arare = to plough [v; l'aratro]
+il gigante = giant [m; anche aggettivo: un televisore gigante]
+il pugile = boxer [m; il pugno, il pugilato]
+l'arciere = archer [m; l'arco]
+il deposito = storeroom, warehouse [m; anche i soldi in banca]
+la gruccia = coat hanger [f; Toscana; anche per chi zoppica]
+la stampella = coat hanger; crutch [f; per la giacca, a Roma]
+l'ometto = coat hanger (literally: little man) [m; Milano]
+
+### Esercizi
+? A Milano chiedi un ometto. Che cosa ti danno? {Qualcosa per appendere la giacca | Un caffè corto | Un paio di lacci} = In Milan you ask for an "ometto". What do they give you?
+? Roma, luglio. Sul banco c'è scritto «cocomeri». Che cosa vendono? {Angurie | Cetrioli | Zucchine} = Rome, July. The sign on the stall says "cocomeri". What are they selling?
+? «Oggi si bigia!» Che cosa propone? {Di non andare a scuola | Di pranzare fuori | Di studiare insieme} = "Let's bunk off today!" What is she suggesting?
+? L'anguria? ___ dire il cocomero! {Vorrai | Dovrai | Saprai} = The "anguria"? You mean the "cocomero"!
+? A Milano, in un ristorante, i cornetti con le patate sono ___. {fagiolini | dolci | panini} = In a restaurant in Milan, "cornetti" with potatoes are green beans.
+> Dov'è quel ___ per aprire le bottiglie? → coso / cavatappi = Where's that thing for opening bottles?
+> Il plurale: l'arciere e il pugile, gli arcieri e i ___. → pugili = the archer and the boxer, the archers and the boxers
+> I due contadini ___ (arare, imperfetto) lo stesso campo da anni. → aravano = The two farmers had been ploughing the same field for years.
+! Appendi le giacche alle grucci, per favore. → grucci > grucce = Hang the jackets on the hangers, please.
+~ Nessuno di questi nomi è sbagliato. = None of these names is wrong.
+@ Ho messo la giacca sulla stampella, non sulla sedia: contenta? → Che cosa ha fatto? {L'ha appesa | L'ha rotta | L'ha prestata} = I've put the jacket on the hanger, not on the chair: happy now?
+& la gruccia = la stampella | l'anguria = il cocomero | i lacci = le stringhe | il papà = il babbo | marinare = bigiare
+
+### Costruisci
+Da noi si chiama ometto. | Da noi lo chiamiamo ometto. | Da noi lo chiamano ometto. = Where I come from it's called an «ometto».
+Vorrai dire la stampella! | Vuoi dire la stampella! | Intendi la stampella! = You mean the «stampella»!
+Dov'è quel coso per aprire le bottiglie? | Dov'è quell'aggeggio per aprire le bottiglie? | Quel coso per aprire le bottiglie dov'è? = Where's that thing for opening bottles?
+Come si chiamasse, non lo sa nessuno. | Nessuno sa come si chiamasse. | Non si sa come si chiamasse. = Nobody knows what his name was.
+Le statue rimasero per trent'anni in un deposito. | Le statue sono rimaste per trent'anni in un deposito. | Le statue sono rimaste in un deposito per trent'anni. | Le statue restarono in un deposito per trent'anni. = The statues stayed in a storeroom for thirty years.
+Non litigate per una giacca. | Non litigate per una giacca! = Don't quarrel over a jacket. (to several people)
+
+## 311 | Eleonora, la giudicessa | Leggere una legge
+img: costasmeralda
+goal: Leggere un articolo di legge e tradurlo in italiano.
+breve: ***ha diritto di** = può · **è tenuto a** = deve · **è vietato** = non si può*
+breve: ***salvo** = tranne · **qualora** = se · **entro** due giorni = non più tardi*
+breve: Quattro domande: **di chi parla? che cosa può? che cosa deve? e se no?**
+vedi: gym:g13, ref:r013
+ok: Oristano
+parla: Inventa una legge per casa tua, con le parole dei codici: chi ha diritto di fare che cosa, chi è tenuto a farne un'altra, e che cosa succede se no.
+
+### Storia
+Oristano, primavera del 1392. Avevo preparato la penna, l'inchiostro e il mio latino migliore. La *giudicessa* scosse la testa: in sardo. = Oristano, spring 1392. I had got ready my pen, my ink and my best Latin. The lady judge, our ruler, shook her head: in Sardinian.
+
+Feci notare, con rispetto, che in sardo l'avrebbero capita tutti. Mi guardò come si guarda uno che ha risposto giusto per sbaglio. = I pointed out, respectfully, that in Sardinian everybody would understand it. She looked at me the way you look at someone who has got the answer right by mistake.
+
+*Dettò|dettare* per giorni, camminando. Le figlie ereditano quanto i figli. I *nidi|il nido* dei falchi non si toccano. Chi fa danni nel campo *altrui*, paga. = She dictated for days, walking up and down. Daughters inherit as much as sons. Falcons' nests are not to be touched. Whoever does damage in another's field pays.
+
+Poi dettò una *norma* che mi fece alzare la penna. Se un uomo prende una ragazza con la forza, non rimedia sposandola. La sposa soltanto se a lei sta bene, e la multa la paga lo stesso. = Then she dictated a rule that made me lift my pen. If a man takes a girl by force, he does not put it right by marrying her. He marries her only if she is willing, and he pays the fine all the same.
+Rilessi ad alta voce: se a lei sta bene. Non l'avevo mai trovato, in una legge, qualcuno che chiedesse a lei. = I read it back aloud: if she is willing. I had never come across that in a law: somebody asking her.
+
+La leggemmo in piazza. Una vecchia che non sapeva scrivere annuiva a ogni riga. = We read it out in the square. An old woman who couldn't write nodded at every line.
+
+(Lo scrivano è inventato. La legge no: restò *in vigore* fino al 1827.) = (The scribe is invented. The law isn't: it remained in force until 1827.)
+? Perché la giudicessa vuole la legge in sardo? {Perché la capiscano tutti | Perché non sa il latino | Perché il sardo è più breve}
+? Che cosa sorprende lo scrivano? {La legge vuole sapere che cosa ne pensa la ragazza | La multa è bassa | I falchi valgono più degli uomini}
+? Che cosa si capisce dal gesto della vecchia? {Che la legge parla anche a lei | Che ha sonno | Che conosce il latino}
+
+### Lingua
+#### Le parole dei codici
+| | |
+|---|---|
+| ***ha diritto di*** | può, e nessuno glielo può impedire |
+| ***è tenuto a*** | deve |
+| ***è vietato** + infinito* | non si può |
+| ***salvo** · **salvo che*** | tranne · tranne se |
+| ***qualora** + congiuntivo* | se, nel caso che |
+| ***entro** due giorni* | non più tardi di due giorni |
+- ***Chiunque*** apre molti articoli. Di solito vuole il congiuntivo (*chiunque **sia** stato*), ma nei codici trovi l'indicativo: *Chiunque distrugge… è punito…* Lì non è un'ipotesi: è una regola.
+---
+#### Una legge vera: le api scappate
+Codice civile, articolo 924:
+
+> Il proprietario di sciami di api ha diritto di inseguirli sul fondo altrui, ma deve indennità per il danno cagionato al fondo; se non li ha inseguiti entro due giorni o ha cessato durante due giorni di inseguirli, può prenderli e ritenerli il proprietario del fondo.
+
+| il codice | noi |
+|---|---|
+| il fondo altrui | il campo di un altro |
+| deve indennità | deve pagare |
+| cagionato | causato |
+| ha cessato di | ha smesso di |
+| ritenerli | tenerseli |
+---
+#### Smontarla con quattro domande
+1. **Di chi parla?** Di chi ha perso le api, e del vicino.
+2. **Che cosa può?** Correre dietro alle api, anche nel campo del vicino.
+3. **Che cosa deve?** Pagare, se rompe qualcosa.
+4. **E se no?** Dopo due giorni, le api sono del vicino.
+
+> Se una legge non la capisce chi la deve rispettare, il difetto non è di chi legge. Eleonora l'aveva capito nel Trecento.
+
+### Parole
+la giudicessa = woman ruler of a medieval Sardinian kingdom [f; oggi, in tribunale, la giudice]
+dettare = to dictate [v; il dettato]
+il nido = nest [m; anche la scuola dei più piccoli, l'asilo nido]
+altrui = of others, other people's [agg; non cambia mai: le cose altrui]
+la norma = rule, provision [f; di norma, usually]
+in vigore = in force [espr; entrare in vigore]
+
+### Esercizi
+? «Il fondo altrui»: di chi è il campo? {Di un altro | Di tutti | Dello Stato} = "Another's land": whose field is it?
+? Chi rompe ___ pagare. {è tenuto a | ha diritto di | è vietato} = Whoever breaks something is required to pay.
+? Una legge nuova ___ in vigore. {entra | sale | arriva} = A new law comes into force.
+? L'ingresso è gratuito, ___ il lunedì. {salvo | qualora | entro} = Admission is free, except on Mondays.
+? «Il proprietario del fondo può ritenerli.» Che cosa può fare con le api? {Tenersele | Crederci | Venderle solo in Sardegna} = "The owner of the land may retain them." What can he do with the bees?
+> In italiano di tutti i giorni: *ha cessato di piovere* → ha ___ di piovere. → smesso = it has stopped raining
+> Il modulo va consegnato ___ venerdì, non più tardi. → entro = The form must be handed in by Friday, no later.
+> ___ sia stato, pagherà i danni. → Chiunque = Whoever it was will pay for the damage.
+! Non si aprono le lettere altruie. → altruie > altrui = You don't open other people's letters.
+~ Le figlie ereditano quanto i figli. = Daughters inherit as much as sons.
+@ Qualora l'articolo non fosse di Suo gradimento, ha diritto al rimborso entro trenta giorni. → Che cosa puoi fare se la giacca non ti piace? {Farti ridare i soldi entro un mese | Tenerla e non pagarla | Niente} = Should the item not be to your liking, you are entitled to a refund within thirty days.
+& è tenuto a = deve | ha diritto di = può | è vietato = non si può | qualora = se | salvo = tranne
+
+### Costruisci
+La legge è ancora in vigore. | Quella legge è ancora in vigore. = The law is still in force.
+Non toccare le cose altrui. | Non toccare le cose degli altri. = Don't touch other people's things. (to a friend)
+Voleva che la legge la capissero tutti. | Voleva che tutti capissero la legge. = She wanted everybody to understand the law.
+Chi rompe è tenuto a pagare. | Chiunque rompa è tenuto a pagare. | Chi rompe deve pagare. = Whoever breaks something is required to pay.
+Se ti scappano le api, puoi inseguirle nel campo del vicino. | Se le tue api scappano, puoi inseguirle nel campo del vicino. = If your bees get away, you can chase them into your neighbour's field. (to a friend)
+Mi fece alzare la penna. | Mi ha fatto alzare la penna. = It made me lift my pen.
+
+## 312 | Grazia Deledda, un Nobel dalla quarta elementare | Un carattere in profondità
+img: carasau
+goal: Descrivere un carattere oltre il primo aggettivo.
+breve: ***Sotto l'aria** mite **c'è** una volontà di ferro.*
+breve: ***Non è che sia** fredda: **è che** non si fida subito.*
+breve: ***È il tipo che** torna indietro a controllare il gas.*
+vedi: ref:r001, gym:g14
+ok: Stoccolma
+parla: Descrivi una persona che tutti capiscono male. Che cosa vedono gli altri? Che cosa vedi tu?
+
+### Storia
+Sono la *cornacchia* di casa Deledda, e da ieri qui non si vive più. = I'm the crow of the Deledda household, and since yesterday life here has been impossible.
+
+È arrivata la notizia: il Nobel. Lei ha detto «Già?», e si è rimessa a scrivere. Quattro pagine al giorno, tutti i pomeriggi. = The news came: the Nobel. She said, "Already?", and went back to her writing. Four pages a day, every afternoon.
+
+Stamattina la casa era piena di giornalisti. Cercavano un personaggio e hanno trovato una signora piccola, che parla poco. Timida, hanno scritto. Non hanno capito niente. Io ci vivo insieme. = This morning the house was full of journalists. They were looking for a character and they found a small lady who doesn't say much. Shy, they wrote. They haven't understood a thing. I live with her.
+
+È *mite*, questo sì. Ma a Nuoro, per le bambine, la scuola finiva in quarta elementare, e i libri se li è cercati da sola. Da ragazza ha pubblicato un racconto; il paese ci è rimasto male, e lei ne ha scritto un altro. A Nuoro dicevano testarda, a Stoccolma dicono *tenace*: è la stessa parola con il vestito buono. = She's gentle, yes. But in Nuoro, for girls, school stopped after four years, and she went and found the books for herself. As a girl she published a story; the town took it badly, and she wrote another one. In Nuoro they said stubborn, in Stockholm they say tenacious: it's the same word in its Sunday best.
+
+Sotto quell'aria *schiva|schivo* c'è una *volontà* di ferro. E sotto il ferro c'è una che divide il pane con una cornacchia. = Beneath that retiring manner there's a will of iron. And beneath the iron there's a woman who shares her bread with a crow.
+
+A mezzogiorno non ne potevo più: sono volata via dalla finestra. Lei ha accompagnato tutti alla porta. Se ero *stufa|stufo* io, ha detto, lo era anche lei. = At noon I couldn't take any more: I flew out of the window. She showed everyone to the door. If I'd had enough, she said, so had she.
+Sono tornata. Quattro pagine, anche oggi. = I came back. Four pages, today as well.
+
+(La cornacchia è esistita davvero. I suoi pensieri li abbiamo immaginati.) = (The crow really existed. We've imagined her thoughts.)
+? Che cosa hanno visto i giornalisti? {Soltanto una donna timida | Una donna superba | Una casa vuota}
+? Che cosa cambia tra «testarda» e «tenace»? {Il punto di vista di chi parla | Il carattere della scrittrice | Niente}
+? Perché lei manda via tutti? {La cornacchia non sopportava più la confusione | Ha finito il pane | Deve partire per Nuoro}
+
+### Lingua
+#### Un aggettivo, e il suo confine
+- *È **mite**, ma non debole.* · *È **schiva**, non superba.* Un aggettivo da solo è un'etichetta: digli dove si ferma.
+- ***Non è che sia** fredda: **è che** non si fida subito.* Dopo *non è che*, congiuntivo.
+- *Chi le vuole bene dice **tenace**, chi ci litiga dice **testarda**.*
+---
+#### Sotto, dietro, dentro
+- ***Sotto l'aria** distratta **c'è** una memoria da elefante.*
+- ***Dietro** tutte quelle battute **si nasconde** un gran timido.*
+- ***Tanto** è silenzioso in ufficio, **quanto** è allegro a casa.*
+- ***A parole** è un leone. **Nei fatti**, manda avanti la sorella.*
+---
+#### Un carattere si vede da quello che fa
+- *Non alza la voce. Non cambia idea.* Due abitudini valgono dieci aggettivi.
+- ***È il tipo che** torna indietro a controllare il gas.*
+- *È **una di quelle persone che ringraziano** anche il semaforo.* Il verbo va al plurale: a ringraziare sono *quelle persone*.
+- *una donna **di poche parole** · un uomo **tutto d'un pezzo** · uno che **non dà confidenza***
+
+> Prova del nove: togli tutti gli aggettivi. Se la persona si vede ancora, il ritratto è riuscito.
+
+### Parole
+la cornacchia = crow [f; anche chi ha una brutta voce]
+mite = gentle, mild [agg; anche il clima: un inverno mite]
+tenace = tenacious, persistent [agg; la tenacia]
+schivo = retiring, shy of company [agg; schivare un colpo]
+la volontà = will, willpower [f; una volontà di ferro]
+stufo = fed up, sick and tired [agg; stufo di aspettare]
+
+### Esercizi
+? Non è ___ sia fredda: è che non si fida subito. {che | perché | se} = It's not that she's cold: it's that she doesn't trust people straight away.
+? Sotto l'aria mite c'è una volontà di ___. {ferro | cartone | zucchero} = Beneath the gentle manner there's a will of iron.
+? Quale frase fa vedere un carattere, senza aggettivi? {Torna indietro due volte a controllare il gas. | È molto ansioso. | È un tipo particolare.} = Which sentence shows a character, without adjectives?
+? «Non dà confidenza.» Com'è? {Tiene le distanze | Racconta tutto a tutti | È molto distratto} = "He keeps himself to himself." What is he like?
+? Un inverno ___, quasi senza neve. {mite | schivo | tenace} = A mild winter, almost without snow.
+> Non è che ___ (essere) pigro: è che dorme male. → sia = It's not that he's lazy: it's that he sleeps badly.
+> Sono ___ di aspettare: me ne vado. → stufo / stufa / stanco / stanca = I'm fed up with waiting: I'm off.
+> È un uomo tutto d'un ___: non cambia idea per comodità. → pezzo = He's a man of principle: he doesn't change his mind for convenience.
+! È una di quelle persone che ringrazia sempre tutti. → ringrazia > ringraziano = She's one of those people who always thank everyone.
+~ Tanto è silenzioso in ufficio, quanto è allegro a casa. = He's as silent at the office as he is cheerful at home.
+@ È di poche parole, ma quelle poche te le ricordi. → Com'è questa persona? {Parla poco e dice cose che restano | Dimentica le parole | Parla troppo} = He's a man of few words, but you remember those few.
+& mite = Non alza mai la voce | schivo = Evita le feste | tenace = Non molla | schietto = Dice quello che pensa
+
+### Costruisci
+Non alza mai la voce, ma non cambia idea. | Non alza mai la voce ma non cambia idea. = She never raises her voice, but she doesn't change her mind.
+Non è che sia antipatico: è che è timido. | Non è che sia antipatico, è che è timido. | Non è che sia antipatico, è solo timido. = It's not that he's unfriendly: it's that he's shy.
+Sotto l'aria mite c'è una volontà di ferro. | Sotto quell'aria mite c'è una volontà di ferro. | Dietro l'aria mite c'è una volontà di ferro. = Beneath the gentle manner there's a will of iron.
+È il tipo che torna indietro a controllare il gas. | È uno che torna indietro a controllare il gas. | È il tipo che torna indietro per controllare il gas. = He's the type who goes back to check the gas.
+Sono stufa di aspettare. | Sono stufo di aspettare. | Mi sono stufata di aspettare. | Mi sono stufato di aspettare. = I'm fed up with waiting.
+I libri se li è cercati da sola. | Si è cercata i libri da sola. = She went and found the books for herself.
+
+## 313 | Gramsci scrive a casa | La lettera personale
+img: goloritze
+goal: Scrivere una lettera a qualcuno che ti manca, senza frasi fatte.
+breve: *Cara Nives, **ti scrivo dal treno**…* Comincia da dove sei.
+breve: ***Ti ricordi quando**… · **Qui si parla spesso di te**.*
+breve: *Un caro saluto → Un abbraccio → **Ti abbraccio forte** → Un bacio*
+vedi: cultura:c04, ref:r013
+ok: Turi Delio Nives
+parla: Qual è l'ultima lettera di carta che hai ricevuto, o spedito? Che cosa c'era in quella lettera che un messaggio non può dire?
+
+### Storia
+Carcere di Turi. Faccio il *censore*: apro le lettere dei *detenuti|il detenuto*, cerco i messaggi segreti, metto il timbro e *spedisco|spedire*. = Turi prison. I'm the censor: I open the prisoners' letters, look for secret messages, stamp them and send them off.
+
+Di Gramsci mi hanno detto: un capo, stia attento. Leggo tutto due volte. = About Gramsci I've been told: a leader, be careful. I read everything twice.
+
+Dicembre 1930, alla madre: «Sono invecchiato di quattro anni, ho molti capelli bianchi, ho perduto i denti, non rido più *di gusto* come una volta». Cerco il *codice*. Quattro anni, molti capelli… Niente. = December 1930, to his mother: "I have aged four years, I have a lot of white hair, I have lost my teeth, I no longer laugh heartily as I once did." I look for the code. Four years, lots of hair… Nothing.
+
+Febbraio 1932, al figlio Delio, che ha sette anni e non lo vede da quando ne aveva due. Gli racconta di una notte di luna, in Sardegna: nascosto in un *cespuglio*, ha visto i ricci raccogliere le mele. Due grossi, tre piccoli, in fila indiana. = February 1932, to his son Delio, who is seven and hasn't seen him since he was two. He tells him about a moonlit night in Sardinia: hidden in a bush, he watched the hedgehogs gathering apples. Two big ones, three little ones, in single file.
+
+Ah. Chi sono i ricci? Perché cinque? E le mele, che cosa sono le mele? = Aha. Who are the hedgehogs? Why five? And the apples: what are the apples?
+Ci ho perso un pomeriggio. I ricci erano ricci. = It cost me an afternoon. The hedgehogs were hedgehogs.
+
+Ho messo il timbro. Quella sera mio figlio non voleva dormire, e gli ho raccontato di cinque ricci sotto la luna. = I stamped it. That evening my son didn't want to go to sleep, so I told him about five hedgehogs under the moon.
+«E poi?» = "And then?"
+«Domani» ho detto. Il giorno dopo, per la prima volta, aspettavo la posta. = "Tomorrow," I said. The next day, for the first time, I was waiting for the post.
+
+(Il censore è inventato. Le lettere no.) = (The censor is invented. The letters aren't.)
+? Che cosa cerca il censore nelle lettere? {Messaggi nascosti | Errori di grammatica | Soldi}
+? Che cosa scopre sui ricci? {Che sono proprio ricci | Che sono cinque prigionieri | Che sono soldati}
+? Che cosa è cambiato, alla fine? {Le lettere interessano anche a lui | Ha perso il lavoro | Suo figlio impara a scrivere}
+
+### Lingua
+#### Cominciare
+- *Cara Nives,* poi si va a capo, e si riparte **con la minuscola**: *ti scrivo dal treno…*
+- Non cominciare da *Come stai? Io bene*. Comincia da dove sei: ***Ti scrivo dalla cucina**, con il gatto sui piedi.*
+- È passato tanto tempo? ***Scusa il silenzio.** È stato un anno pieno.* Una riga basta.
+---
+#### Stare vicino da lontano
+- ***Ti ricordi quando** ci nascondevamo dietro i cespugli?*
+- *Ieri ho visto un ombrello giallo, e **ho pensato a te**.*
+- ***Qui si parla spesso di te.***
+- ***Raccontami di** tua figlia. **Dimmi la verità**: suoni ancora?*
+- ***Salutami** tuo fratello. · Da' un bacio ai bambini **da parte mia**.*
+---
+#### Chiudere: quanto siete vicini?
+| | |
+|---|---|
+| *Cordiali saluti* | un ufficio (mai un'amica!) |
+| *Un caro saluto* | un collega, una vicina |
+| *Un abbraccio* | un'amica |
+| *Ti abbraccio forte* | un'amica che ti manca |
+| *Un bacio* · *Tua Marta* | la famiglia, chi ami |
+
+> Una lettera non deve dire cose importanti. Deve dire: adesso, qui, penso a te. Gramsci, dal carcere, parlava di ricci.
+
+### Parole
+il censore = censor [m; la censura]
+il detenuto = prisoner, inmate [m; la detenuta]
+di gusto = heartily [espr; ridere di gusto, mangiare di gusto]
+il codice = code [m; anche il libro delle leggi]
+spedire = to send, to post [v; la spedizione]
+il cespuglio = bush, shrub [m]
+
+### Esercizi
+? Quale inizio porta subito l'altro accanto a te? {Ti scrivo dalla cucina, con il gatto sui piedi. | Ti scrivo per comunicarti quanto segue. | Come stai? Io bene.} = Which opening brings the other person right next to you?
+? Dopo «Cara Nives,» si va a capo e si ricomincia ___. {con la minuscola | con la maiuscola | con un punto} = After "Cara Nives," you start a new line with a small letter.
+? Come chiudi una lettera a un'amica che ti manca? {Ti abbraccio forte | Distinti saluti | In attesa di un riscontro} = How do you close a letter to a friend you miss?
+? «Salutami tuo fratello.» Che cosa chiede chi scrive? {Di portare al fratello i suoi saluti | Di andare a trovarlo | Di non parlare col fratello} = "Say hello to your brother for me." What is the writer asking?
+? Abbiamo riso di ___ per tutta la cena. {gusto | sapore | piacere} = We laughed heartily all through dinner.
+> ___ il silenzio: è stato un anno pieno. → Scusa / Scusami / Perdona / Perdonami = Sorry for the silence: it's been a busy year.
+> Ti ___ quando rubavamo le ciliegie? → ricordi = Do you remember when we used to steal cherries?
+> Da' un bacio ai bambini da ___ mia. → parte = Give the children a kiss from me.
+! Rispondi presto, non vedo l'ora a leggerti. → a > di = Write back soon, I can't wait to hear from you.
+~ Ho visto un ombrello giallo e ho pensato a te. = I saw a yellow umbrella and thought of you.
+@ Dimmi la verità: ti sei stufata di me o hai perso la penna? → Che cosa vuole dire, scherzando? {Che l'amica non scrive da molto | Che le serve una penna | Che è arrabbiata davvero} = Tell me the truth: are you fed up with me, or have you lost your pen?
+& Un caro saluto = A un collega | Un abbraccio = A un'amica | Cordiali saluti = A un ufficio | Un bacio = Alla mamma
+
+### Costruisci
+Scusa il silenzio. | Scusami per il silenzio. | Scusa per il silenzio. = Sorry for the silence. (to a friend)
+Ti ricordi quando ci nascondevamo nei cespugli? | Ti ricordi quando ci nascondevamo tra i cespugli? | Ti ricordi di quando ci nascondevamo nei cespugli? = Do you remember when we used to hide in the bushes?
+Qui si parla spesso di te. | Qui parliamo spesso di te. = We often talk about you here.
+Salutami tuo fratello. | Saluta tuo fratello da parte mia. | Porta i miei saluti a tuo fratello. = Say hello to your brother for me.
+Non ridevo così di gusto da anni. | Erano anni che non ridevo così di gusto. | Da anni non ridevo così di gusto. = I hadn't laughed so heartily for years.
+Gli raccontò di cinque ricci sotto la luna. | Gli ha raccontato di cinque ricci sotto la luna. = He told him about five hedgehogs under the moon.
+
+## 314 | I muri di Orgosolo | Slogan: dire molto con poco
+img: seadas
+goal: Tagliare una frase finché resta solo quello che conta.
+breve: *Pecore **sì**, cannoni **no**. · **Meno** parole, **più** fatti!*
+breve: ***Giù le mani da**… · **Mai più**… · **Basta**! · **Tutti a** casa!*
+breve: Prima si scrive la frase intera, poi si taglia quello che l'altro sa già.
+vedi: gym:g10, ref:r008
+ok: Orgosolo Pratobello murales
+parla: Hai un muro bianco e otto parole. Che cosa ci scrivi, e perché proprio lì?
+
+### Storia
+La notte prima di Pratobello la passammo in cucina, con un lenzuolo, un pennello e troppe parole. = We spent the night before Pratobello in the kitchen, with a sheet, a paintbrush and too many words.
+
+Era il giugno del 1969. Un avviso sui muri di Orgosolo diceva ai pastori di portare via le pecore: per due mesi il *pascolo* serviva all'esercito, per sparare. = It was June 1969. A notice on the walls of Orgosolo told the shepherds to take their sheep away: for two months the army needed the pasture, for target practice.
+
+Lo *striscione* toccava a noi. Mio zio, che aveva studiato, cominciò: «I pastori di Orgosolo, riuniti in *assemblea*, chiedono *rispettosamente* che…». = The banner was our job. My uncle, who'd had an education, began: "The shepherds of Orgosolo, gathered in assembly, respectfully request that…"
+«Zio, il lenzuolo è finito» dissi io. = "Uncle, we've run out of sheet," I said.
+La nonna posò il caffè. «Pecore sì, *cannoni|il cannone* no.» = Grandma put the coffee down. "Sheep, yes. Cannon, no."
+Quattro parole. Avanzava mezzo lenzuolo. = Four words. There was half a sheet left over.
+
+Il giorno dopo eravamo migliaia, a piedi e sui camion. *Occupammo|occupare* il pascolo senza un pugno e senza un sasso, e dopo qualche giorno l'esercito se ne andò. = The next day there were thousands of us, on foot and in lorries. We occupied the pasture without a punch and without a stone, and after a few days the army left.
+
+Sei anni più tardi un professore toscano mise in mano ai suoi alunni un pennello, e davanti a loro un muro. Da allora il paese non ha più smesso. I *murales|il murale* parlano di guerra, di lavoro, di pane: Orgosolo si legge camminando. = Six years later a teacher from Tuscany put a brush in his pupils' hands, and a wall in front of them. The village hasn't stopped since. The murals speak of war, of work, of bread: you read Orgosolo as you walk.
+Il lenzuolo, invece, tornò sul letto. = The sheet, on the other hand, went back on the bed.
+
+(La famiglia è inventata. Il pascolo, il professore e i muri no.) = (The family is invented. The pasture, the teacher and the walls aren't.)
+? Perché la frase dello zio non va bene? {È troppo lunga per il lenzuolo | È troppo dura | È scritta in sardo}
+? Come finì la protesta? {I soldati lasciarono il pascolo | I pastori vendettero le pecore | Ci fu una battaglia}
+? Che cosa fecero gli alunni nel 1975? {Cominciarono a dipingere i muri del paese | Occuparono la scuola | Partirono per la Toscana}
+
+### Lingua
+#### Perché funziona
+- **Il contrasto**: *Pecore **sì**, cannoni **no**. · **Meno** parole, **più** fatti!*
+- **La lista di tre**: *Pane, pace, lavoro!*
+- **La rima**, o quasi: *Meno cemento, più vento!*
+- **Le parole di tutti**: niente *rispettosamente*.
+---
+#### Che cosa si taglia
+| prima | dopo |
+|---|---|
+| Chiediamo che nessuno chiuda il parco | ***Giù le mani dal** parco!* |
+| Non vogliamo che succeda un'altra volta | ***Mai più!*** |
+| Pensiamo che dobbiate dimettervi | ***Tutti a casa!*** |
+| Siamo favorevoli a una scuola per tutti | ***Sì alla** scuola di tutti!* |
+| Vorremmo che la smetteste | ***Basta!*** |
+- Se ne vanno il verbo, gli articoli e le buone maniere.
+---
+#### Scriverne uno
+1. Scrivi la frase intera, con tutte le ragioni.
+2. Taglia quello che l'altro sa già.
+3. Dilla camminando. Se ti manca il fiato, è ancora lunga.
+
+> Uno slogan non spiega: indica. Per spiegare c'è l'assemblea.
+
+### Parole
+il pascolo = pasture [m; portare le pecore al pascolo]
+lo striscione = banner [m; appendere uno striscione]
+l'assemblea = assembly, meeting [f; l'assemblea di condominio]
+rispettosamente = respectfully [avv; rispettoso]
+il cannone = cannon [m; plurale i cannoni]
+occupare = to occupy, to take up [v; occupare un posto, una scuola]
+il murale = mural [m; al plurale si dice i murales]
+
+### Esercizi
+? Quale funziona meglio su un muro? {Meno auto, più aria! | Chiediamo una riduzione del traffico. | Sarebbe meglio usare di meno la macchina.} = Which one works best on a wall?
+? ___ le mani dal parco! {Giù | Su | Fuori} = Hands off the park!
+? «Tutti a casa!» gridato sotto un ministero vuol dire: {Dimettetevi! | Buonanotte! | Fa freddo!} = "Everybody go home!" shouted outside a ministry means:
+? Che cosa non troverai quasi mai in uno slogan? {rispettosamente | basta | no} = What will you hardly ever find in a slogan?
+? «Scusi, è ___ questo posto?» «No, si sieda.» {occupato | striscione | pascolo} = "Excuse me, is this seat taken?" "No, have a seat."
+> Meno parole, ___ fatti! → più = Fewer words, more action!
+> Non vogliamo altre guerre: ___ più guerre! → mai = We don't want any more wars: never again!
+> I pastori ___ (occupare, passato remoto) il pascolo. → occuparono = The shepherds occupied the pasture.
+! Hanno vinto senza nessuno pugno e senza un sasso. → nessuno > nessun = They won without a single punch and without a stone.
+~ Avanzava ancora mezzo lenzuolo. = There was still half a sheet left over.
+@ L'assemblea è durata quattro ore, lo striscione cinque minuti. → Che cosa è stato più veloce? {Scrivere la frase | Discutere | Trovare il lenzuolo} = The meeting took four hours, the banner five minutes.
+& Basta! = Smettetela | Giù le mani! = Non toccate | Tutti a casa! = Andatevene | Mai più! = Non deve succedere di nuovo
+
+### Costruisci
+Meno parole, più fatti! | Meno parole e più fatti! = Fewer words, more action!
+Giù le mani dalla nostra scuola! = Hands off our school!
+Lo striscione toccava a noi. | Toccava a noi fare lo striscione. = The banner was our job.
+Occuparono il pascolo senza tirare un sasso. | Hanno occupato il pascolo senza tirare un sasso. = They occupied the pasture without throwing a stone.
+Dopo qualche giorno i soldati se ne andarono. | Dopo qualche giorno i soldati se ne sono andati. = After a few days the soldiers left.
+Il paese si legge camminando. | Il paese lo si legge camminando. = You read the village as you walk. (use «si»)
+
+## 315 | Ripasso della settimana 45
+img: barumini
+ok: rivolesse
+
+### Romanzo | 45 | Radio Barbagia Libera | Nuoro
+La radio, a Nuoro, adesso è un garage. Sulla saracinesca, sotto la vernice, si legge ancora RADIO BARBAGIA LIBERA. Gavino ci aspettava lì davanti: settantacinque anni, le mani in tasca, come se ci fossimo dati appuntamento nel 1976. = The radio station, in Nuoro, is a garage now. On the shutter, under the paint, you can still read RADIO BARBAGIA LIBERA. Gavino was waiting for us outside: seventy-five years old, hands in his pockets, as if we had arranged to meet in 1976.
+«Il messaggio era mio» disse. «Non l'ho firmato. Alla radio non si firma: si parla.» = "The message was mine," he said. "I didn't sign it. On the radio you don't sign: you speak."
+
+La prima volta lo aveva visto a dieci anni, nel bar di suo padre. Ottobre 1961. Un uomo alto chiese il telefono, una linea per il Molise. Ascoltò. Posò la cornetta piano, come se scottasse. Poi mise una scatola sul banco. «Tienila tu» gli disse, e uscì senza bere il caffè. = The first time he'd seen him he was ten, in his father's bar. October 1961. A tall man asked for the telephone, a line to Molise. He listened. He put the receiver down slowly, as if it were burning hot. Then he set a box on the counter. "You keep it," he told him, and went out without drinking his coffee.
+
+Quindici anni dopo, Gavino e tre amici aprirono una radio con un'antenna storta. Si presentò lo stesso uomo, con i capelli grigi. «Credevo che rivolesse la scatola. Mi chiese se ci serviva un tecnico.» = Fifteen years later, Gavino and three friends opened a radio station with a crooked aerial. The same man turned up, with grey hair. "I thought he wanted the box back. He asked me if we needed a technician."
+
+Restò ventitré anni. Ogni notte, alle undici, leggeva le lettere degli ascoltatori. Poi diceva: «Buonanotte a chi c'è e a chi non c'è», e fischiava. Si fermava sempre lì. = He stayed for twenty-three years. Every night, at eleven, he read the listeners' letters. Then he said, "Goodnight to those who are here and to those who aren't," and whistled. He always stopped there.
+«Una volta gli chiesi perché. Rispose che il finale lo sapeva. Lo teneva da parte.» = "Once I asked him why. He answered that he knew the ending. He was keeping it for later."
+Mio padre si era seduto su una cassa. = My father had sat down on a crate.
+
+Nel '99 spensero tutto. «Prese la valigia e partì. Dove, l'avrò scritto da qualche parte.» = In '99 they switched everything off. "He took his suitcase and left. Where to, I must have written it down somewhere."
+
+Poi Gavino aprì la scatola. La bobina diciannove era come nuova, e la voce di Tommaso, giovane, vicinissima: «Questa l'ho lasciata vuota. Resta solo una voce da registrare, e la conosci». = Then Gavino opened the box. Reel nineteen was as good as new, and Tommaso's voice, young, right up close: "I've left this one empty. There's only one voice left to record, and you know it."
+Ventisei minuti di silenzio. Nessuno di noi si alzò. In fondo, tre note. = Twenty-six minutes of silence. Not one of us got up. At the end, three notes.
+? Perché il messaggio non era firmato? {Gavino è abituato alla radio | Gavino aveva paura | Fiona l'aveva tagliato}
+? Che cosa successe nel bar, nell'ottobre del 1961? {Tommaso ricevette una brutta notizia al telefono | Tommaso litigò con il padre di Gavino | Tommaso comprò una radio}
+? Perché Tommaso non finiva mai la canzone? {Teneva da parte il finale | L'aveva dimenticato | Non aveva più fiato}
+? Che cosa c'è nella bobina diciannove? {Quasi soltanto silenzio | La voce di Nora | Ventisei canzoni sarde}
+
+### Costruisci
+Il finale lo sapeva: lo teneva da parte. | Il finale lo sapeva, lo teneva da parte. | Sapeva il finale e lo teneva da parte. = He knew the ending: he was keeping it for later.
+Posò la cornetta piano, come se scottasse. | Posò piano la cornetta, come se scottasse. | Ha posato piano la cornetta, come se scottasse. = He put the receiver down slowly, as if it were burning hot.
+Buonanotte a chi c'è e a chi non c'è. = Goodnight to those who are here and to those who aren't.
+Credevo che rivolesse la scatola. | Pensavo che rivolesse la scatola. = I thought he wanted the box back.
+L'avrò scritto da qualche parte. | Devo averlo scritto da qualche parte. = I must have written it down somewhere.
+Non è che sia triste: è che aspetta. | Non è che sia triste, è che aspetta. | Non è che sia triste: è che sta aspettando. = It's not that he's sad: it's that he's waiting.
+
+### Tocca a te | Lettera a una persona lontana
+it: Scrivi a qualcuno che non vedi da tanto: un'amica, un maestro, un fratello, o te stesso fra dieci anni. Da 130 a 200 parole.
+en: Write to someone you haven't seen for a long time: a friend, a teacher, a brother, or yourself in ten years' time. From 130 to 200 words.
+- Un inizio che dice dove sei adesso, non «come stai».
+- Un «Ti ricordi quando…» con un particolare preciso.
+- Una cosa che non gli hai (o non le hai) mai detto.
+- Una chiusura adatta a quanto siete vicini.
+modello: Cara Nives, ti scrivo dal treno per Bologna, con un bambino che disegna sul finestrino accanto a me. Scusa il silenzio: sono otto anni, lo so, e non ho nemmeno una buona ragione. Ieri, in un cassetto, ho trovato il tuo guanto rosso. Ti ricordi quando aspettavamo l'autobus delle sei e ce ne mettevamo uno per ciascuna, così avevamo sempre una mano fredda e una calda? Non te l'ho mai detto, ma quell'inverno volevo lasciare la scuola. Non l'ho lasciata perché alle sei, alla fermata, c'eri tu. Non è che volessi tenermelo per me: è che non sapevo da dove cominciare. Qui va abbastanza bene. Ho un lavoro, un gatto schivo e una cadenza che non se ne va. Raccontami di te. Dimmi la verità: canti ancora mentre cucini? Da' un bacio a tua madre da parte mia. Il guanto te lo riporto io, se mi dici dove. Ti abbraccio forte, Carla. P.S. Se hai ancora l'altro, non buttarlo via.
