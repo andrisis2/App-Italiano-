@@ -1,0 +1,583 @@
+# Settimana 29 | Lazio segreto | Clauses that work hard: until, without, as if, unless, rather than | Lazio
+
+## 197 | Il conclave più lungo | Finché, finché non, man mano che
+img: sistina
+goal: Dire quanto dura un'attesa, quando finisce e che cosa cambia nel frattempo.
+breve: ***Finché*** = per tutto il tempo che: *Finché c'è pane, non hanno fretta.*
+breve: ***Finché non*** = fino al momento in cui: *Di qui non uscite **finché non** c'è un papa.*
+breve: ***Man mano che*** = le due cose crescono insieme: *Man mano che salgo, fa più freddo.*
+vedi: ref:r008, gym:g10, luogo:sistina
+ok: cum
+parla: Racconta l'attesa più lunga della tua vita: in ospedale, in aeroporto, davanti a un telefono.
+
+### Storia
+Faccio tetti da trent'anni. *Disfatti|disfare*, uno solo. = I've been making roofs for thirty years. Unmaking them: just the one.
+
+Viterbo, 1270. Il papa è morto da un anno e mezzo, e i cardinali non riescono a *mettersi d'accordo*. = Viterbo, 1270. The pope has been dead for a year and a half, and the cardinals can't agree.
+Man mano che passano i mesi, in città i sorrisi diminuiscono. = As the months go by, there are fewer and fewer smiles in town.
+A giugno li chiudono a chiave nel palazzo. «Di lì non esce nessuno, finché non c'è un papa.» = In June they lock them inside the palace. "Nobody's leaving until there's a pope."
+Finché hanno da mangiare, però, quelli discutono. Allora li mettono *a pane e acqua*. = As long as they have food, though, they just go on arguing. So they're put on bread and water.
+
+Un mattino il capitano mi *manda a chiamare|mandare a chiamare*. «Quanto ci metti a togliere un tetto?» = One morning the captain sends for me. "How long would it take you to remove a roof?"
+Pare che l'idea l'abbia data proprio un cardinale, per scherzo: così lo Spirito Santo trova la strada. = Apparently the idea came from a cardinal himself, as a joke: that way the Holy Spirit can find its way in.
+Man mano che levo le *tegole|la tegola*, vedo spuntare le teste. = As I take off the tiles, I see heads appearing.
+Uno mi guarda da sotto. «Piove» dice. = One of them looks up at me. "It's raining," he says.
+«Eh» dico io. = "Mm," I say.
+
+L'8 giugno scrivono una lettera e, in fondo, il luogo: Viterbo, nel palazzo senza tetto. = On the eighth of June they write a letter and, at the bottom, the place: Viterbo, in the palace with no roof.
+In trent'anni, è la mia unica recensione. = In thirty years, it's the only review I've had.
+
+Hanno scelto dopo altri quindici mesi, e uno che non c'era nemmeno: stava in Terra Santa. = They chose after another fifteen months, and someone who wasn't even there: he was in the Holy Land.
+Da allora si fa così: chiusi «cum clave», con la chiave. *Conclave|il conclave*. = That's how it's been done ever since: shut in "cum clave", with a key. Conclave.
+? Perché tolgono il tetto? {Per costringere i cardinali a decidere | Per ripararlo | Per far entrare la luce}
+? Che cosa succede quando i cardinali hanno da mangiare? {Continuano a discutere | Eleggono il papa | Se ne vanno}
+? Dov'era il nuovo papa? {Lontano, in Terra Santa | Nel palazzo di Viterbo | Sul tetto}
+
+### Lingua
+#### Finché e finché non
+
+| | |
+|---|---|
+| ***Finché** c'è pane, discutono.* | per tutto il tempo che c'è pane |
+| *Discutono **finché non** finisce il pane.* | fino al momento in cui finisce |
+
+Il *non* di ***finché non*** non nega niente: è il traguardo. Attento allo scambio: *finché vivrò* (per tutta la vita) e ~~finché non vivrò~~, che non vuol dire nulla.
+
+Davanti a un nome: ***fino a** domani, **fino alle** otto*. Se invece è una scadenza: ***entro** le otto*, cioè non più tardi.
+---
+#### Quale tempo dopo *finché non*?
+
+| | |
+|---|---|
+| sempre, adesso | *Non esco finché non **smette**.* |
+| domani | *Non uscirò finché non **smetterà**.* · *…finché non **avrà smesso**.* |
+| ieri | *Non sono uscito finché non **ha smesso**.* |
+| nei libri | *Non uscì finché non **smise**.* |
+| se aspetti e non sai | *Restiamo qui finché non **abbiano deciso**.* (più formale) |
+---
+#### Man mano che
+Due cose vanno avanti insieme, un passo alla volta:
+- ***Man mano che** ci avviciniamo, il rumore cresce.* (o ***via via che***)
+- Da solo, alla fine: *Gli invitati arrivavano **man mano**.*
+- Quasi la stessa idea: ***Più** aspetti, **più** diventa difficile.*
+
+> Il grado massimo dell'attesa: *Aspetta e spera.* Si dice quando ormai non spera più nessuno.
+
+### Parole
+disfare = to undo, to take apart [v; disfare la valigia]
+mettersi d'accordo = to reach an agreement, to agree [espr; essere d'accordo]
+a pane e acqua = on bread and water [espr]
+mandare a chiamare = to send for (someone) [espr]
+la tegola = roof tile; nasty surprise [f; che tegola!]
+il conclave = conclave [m; dal latino cum clave]
+
+### Esercizi
+? ___ piove, restiamo qui. {Finché | Fino a | Finché non} = As long as it's raining, we'll stay here.
+? Non firmo niente ___ ho letto tutto. {finché non | finché | man mano che} = I'm not signing anything until I've read it all.
+? ___ salivamo, l'aria diventava più fredda. {Man mano che | Finché non | Entro} = As we climbed, the air got colder.
+? Devo consegnare il lavoro ___ venerdì. {entro | finché | man mano} = I have to hand in the work by Friday. // Scadenza → entro
+? Ti aspetto ___ otto, non un minuto di più. {fino alle | finché le | man mano le} = I'll wait for you until eight, not a minute longer.
+> Futuro: Non partirò finché non ___ (arrivare) tua sorella. → arriverà / sarà arrivata / arriva = I won't leave until your sister arrives.
+> Passato remoto: Bussò finché non ___ (aprire, loro) la porta. → aprirono = He knocked until they opened the door.
+> Una parola sola: Più ti conosco, ___ mi piaci. → più = The more I know you, the more I like you.
+! Finché non vivrò, mi ricorderò di quella notte. → Finché non > Finché = As long as I live, I'll remember that night.
+~ Man mano che passavano i mesi, la città perdeva la pazienza. = As the months went by, the town lost its patience.
+@ Di qui non esce nessuno finché non avete deciso. → Quando potranno uscire? {Dopo aver deciso | Prima di decidere | Quando vogliono} = Nobody leaves this room until you've decided.
+& finché = per tutto il tempo che | finché non = fino al momento in cui | man mano che = un passo alla volta, insieme a | entro = non più tardi di
+
+### Costruisci
+Finché c'è vita c'è speranza. | Finché c'è vita, c'è speranza. = Where there's life, there's hope. // un proverbio
+Non me ne vado finché non mi rispondi. | Io non me ne vado finché non mi rispondi. | Non me ne vado finché non mi risponde. = I'm not leaving until you answer me.
+Man mano che leggevo, capivo meglio. | Man mano che leggevo capivo meglio. | Capivo meglio man mano che leggevo. | Via via che leggevo, capivo meglio. = As I read on, I understood better.
+Non riescono a mettersi d'accordo sul nome. | Non riescono a mettersi d'accordo su un nome. = They can't agree on the name.
+Hanno tolto il tetto per farli decidere. | Tolsero il tetto per farli decidere. = They took the roof off to make them decide.
+Resterò finché avrai bisogno di me. | Resto finché hai bisogno di me. | Rimarrò finché avrai bisogno di me. | Rimango finché hai bisogno di me. = I'll stay as long as you need me.
+
+## 198 | La villa di un imperatore inquieto | Dopo che ebbe finito: il trapassato remoto
+img: tivoli
+goal: Riconoscere il tempo più raro dell'italiano e, per una volta, usarlo.
+breve: ***Ebbi, ebbe, ebbero*** (o ***fui, fu, furono***) + participio: *dopo che **ebbe cenato**, uscì*.
+breve: Vive solo dopo ***dopo che, quando, (non) appena, finché non***, accanto a un passato remoto.
+breve: Nella vita di tutti i giorni: ***dopo aver cenato** è uscito* · ***una volta arrivati**, abbiamo mangiato*.
+vedi: gym:g12, ref:r010, luogo:tivoli
+parla: Se potessi rifare in giardino i luoghi che hai amato di più, che cosa ci metteresti?
+
+### Storia
+Quando ebbe visto tutto il suo impero, l'imperatore se ne costruì uno piccolo. = When he had seen the whole of his empire, the emperor built himself a small one.
+
+Si chiamava Adriano, portava la barba alla greca, ed era un uomo *inquieto*. = His name was Hadrian; he wore a beard in the Greek fashion, and he was a restless man.
+Non appena ebbe ordinato un muro in Britannia, ripartì per la Spagna. = No sooner had he ordered a wall in Britain than he set off again for Spain.
+Vicino a Tivoli volle tutto quello che aveva amato: un portico di Atene, un canale d'Egitto, un'isola. = Near Tivoli he wanted everything he had loved: a portico from Athens, a canal from Egypt, an island.
+L'isola era rotonda, in mezzo all'acqua, con due ponti di legno *girevoli|girevole*. Dopo che li ebbe tirati a sé, il padrone del mondo fu finalmente solo. = The island was round, in the middle of the water, with two swinging wooden bridges. Once he had pulled them in, the master of the world was finally alone.
+
+Da giovane disegnava edifici, e il grande architetto Apollodoro gli aveva detto di tornare alle sue *zucche|la zucca*. = As a young man he used to design buildings, and the great architect Apollodorus had told him to go back to his pumpkins.
+Si racconta che, quando fu diventato imperatore, Adriano se ne ricordò. Per Apollodoro fu un peccato. = The story goes that, once he had become emperor, Hadrian remembered this. For Apollodorus, it was a pity.
+
+Amò un ragazzo, Antinoo, che *annegò|annegare* nel Nilo. Dopo che l'ebbe *pianto|piangere qualcuno*, ne fece un dio, una città e centinaia di statue. = He loved a boy, Antinous, who drowned in the Nile. After he had mourned him, he turned him into a god, a city and hundreds of statues.
+
+Prima di morire, dicono, scrisse cinque versi alla propria *anima*, come a un'ospite sulla porta: piccola, *vagabonda|vagabondo*, dove andrai adesso? = Before dying, they say, he wrote five lines to his own soul, as if to a guest at the door: little one, wanderer, where will you go now?
+I ponti non ci sono più. L'isola, finalmente, è rimasta sola. = The bridges are gone. The island, at last, has been left alone.
+? Che cosa costruì Adriano vicino a Tivoli? {Una villa piena dei luoghi che aveva amato | Una copia di Roma | Un muro contro i barbari}
+? A che cosa servivano i ponti girevoli? {A restare solo | A pescare | A fermare un esercito}
+? A chi sono dedicati gli ultimi versi? {Alla sua anima | Ad Antinoo | Ad Apollodoro}
+
+### Lingua
+#### Come si fa
+
+| con *avere* | con *essere* |
+|---|---|
+| *ebbi, avesti, **ebbe** finito* | *fui, fosti, **fu** partito/a* |
+| *avemmo, aveste, **ebbero** finito* | *fummo, foste, **furono** partiti/e* |
+
+È un tempo che non esce mai da solo. Vuole una parola di tempo prima e un passato remoto accanto:
+- ***Quando ebbe finito**, si alzò.*
+- ***Non appena furono usciti**, cominciò a piovere.*
+- *Non si mosse **finché non ebbe letto** l'ultima riga.*
+---
+#### Perché non il trapassato prossimo?
+
+| | |
+|---|---|
+| *Quando arrivai, **aveva** già **mangiato**.* | la scena era già così |
+| *Appena **ebbe mangiato**, uscì.* | un fatto, e subito dopo un altro |
+| *Quando **aveva mangiato**, usciva sempre.* | un'abitudine |
+---
+#### E nella vita di tutti i giorni?
+
+| Nei libri | Fuori dai libri |
+|---|---|
+| *Dopo che **ebbe cenato**, uscì.* | *Dopo **aver cenato** è uscito.* |
+| *Quando **furono arrivati**…* | ***Una volta arrivati**…* · ***Appena arrivati**…* |
+| *Quando **ebbe letto** la lettera…* | ***Letta** la lettera…* |
+
+> Se lo dici al bar, si voltano tutti. Se lo incontri in un romanzo, adesso sai salutarlo.
+
+### Parole
+inquieto = restless, uneasy [agg; una notte inquieta]
+girevole = revolving, swinging [agg; la porta girevole]
+la zucca = pumpkin; (joking) head [f; non hai sale in zucca]
+annegare = to drown [v; come affogare]
+piangere qualcuno = to mourn someone [espr]
+l'anima = soul [f; l'anima gemella]
+vagabondo = wandering, roaming [agg; il vagabondo = tramp]
+
+### Esercizi
+? Dopo che ___ la lettera, la bruciò. {ebbe letto | fu letto | avrà letto} = After he had read the letter, he burned it.
+? Non appena i bambini ___ usciti, la casa si addormentò. {furono | ebbero | saranno} = As soon as the children had gone out, the house fell asleep.
+? Quando ebbe finito di parlare, ___. {si sedette | si siede | si sedeva sempre} = When he had finished speaking, he sat down.
+? Dove incontri il trapassato remoto? {In un romanzo storico | In un messaggio vocale | In una ricetta} = Where do you come across this tense?
+? «Una volta arrivati, cenarono» vuol dire: {Quando furono arrivati | Se fossero arrivati | Arrivarono una volta sola} = Once they'd arrived, they had dinner.
+> Trapassato remoto: Appena ___ (finire, lui) il lavoro, ripartì. → ebbe finito = As soon as he had finished the job, he set off again.
+> Trapassato remoto: Dopo che ___ (partire, loro), trovammo le chiavi. → furono partiti / furono partite = After they had left, we found the keys.
+> Come lo diresti a cena: Dopo che ebbe mangiato, uscì. → Dopo ___ mangiato, è uscito. → aver / avere = After eating, he went out.
+! Dopo che ebbe arrivato, chiese un bicchiere d'acqua. → ebbe arrivato > fu arrivato = After he had arrived, he asked for a glass of water.
+~ Quando ebbe visto tutto il mondo, tornò a casa. = When he had seen the whole world, he went home.
+@ Dopo che l'ebbe pianto, gli costruì una città. → Che cosa fece per prima cosa? {Pianse | Costruì | Partì} = After he had mourned him, he built him a city.
+& finire = ebbe finito | partire = fu partito | vedere = ebbe visto | tornare = fu tornato
+
+### Costruisci
+Quando ebbe finito di leggere, spense la luce. | Dopo che ebbe finito di leggere, spense la luce. | Appena ebbe finito di leggere, spense la luce. = When he had finished reading, he turned off the light. (novel)
+Non appena furono usciti, cominciò a piovere. | Appena furono usciti, cominciò a piovere. | Non appena furono usciti, iniziò a piovere. | Appena furono usciti, iniziò a piovere. = As soon as they had gone out, it started to rain. (novel)
+Dopo aver cenato siamo andati a letto. | Dopo aver cenato, siamo andati a letto. | Dopo cena siamo andati a letto. = After having dinner we went to bed.
+Una volta arrivati, abbiamo mangiato qualcosa. | Appena arrivati, abbiamo mangiato qualcosa. | Una volta arrivate, abbiamo mangiato qualcosa. = Once we'd arrived, we had something to eat.
+Vorrei un'isola tutta per me. | Vorrei avere un'isola tutta per me. = I'd like an island all to myself.
+Si rifugiava lì per restare solo. | Si rifugiava lì per stare solo. | Si rifugiava lì per stare da solo. | Si rifugiava lì per restare da solo. = He used to hide away there to be alone.
+
+## 199 | La palude e le città nuove | Senza che, come se, nel modo in cui
+img: polenta
+goal: Raccontare non solo che cosa succede, ma in che modo.
+breve: ***Senza che*** + congiuntivo (due persone) · ***senza*** + infinito (una persona sola).
+breve: ***Come se*** + congiuntivo imperfetto o trapassato: *si vantava **come se** l'**avesse fatto** lui*.
+breve: ***Il modo in cui*** + indicativo: *Mi piace **il modo in cui** parli.*
+vedi: gym:g02, ref:r001, cultura:c10
+parla: Nella tua famiglia qualcuno ha lasciato il suo paese per un altro? Racconta come.
+
+### Storia
+Per duemila anni questa palude è stata mia. = For two thousand years this marsh was mine.
+Sono una zanzara. Portavo la malaria, e mi rispettavano tutti. = I'm a mosquito. I carried malaria, and everyone respected me.
+Mi hanno fatto guerra i Romani, i papi, perfino Leonardo da Vinci, con un bel disegno. Arrivavano, misuravano, sudavano. = The Romans waged war on me, and the popes, and even Leonardo da Vinci, with a lovely drawing. They came, they measured, they sweated.
+Io li *pungevo|pungere* *a uno a uno*, senza che se ne accorgessero. = I bit them one by one, without their noticing.
+
+Negli anni Trenta ne vennero migliaia, con le pale. La chiamavano *bonifica|la bonifica*. = In the Thirties they came in their thousands, with shovels. They called it land reclamation.
+Molti si ammalarono, senza che il cinema del regime lo mostrasse. = Many fell ill, without the regime's newsreels ever showing it.
+Il cinema mostrava un signore *a torso nudo* che *trebbiava|trebbiare* il grano, come se l'avesse seminato lui. = What the newsreels showed was a bare-chested gentleman threshing the wheat, as if he had sown it himself.
+
+Nacquero cinque città. Poi arrivarono i treni, pieni di veneti, friulani e ferraresi: famiglie con dieci figli e una pentola per la polenta. = Five towns were born. Then came the trains, full of people from Veneto, Friuli and Ferrara: families with ten children and a pot for polenta.
+A ognuna un *podere* e una stalla. La gente dei monti li guardava come se venissero dalla luna. = Each got a small farm and a cowshed. The people from the hills looked at them as if they came from the moon.
+
+Durante la guerra i tedeschi *allagarono|allagare* i campi, e per un po' tornai a casa. = During the war the Germans flooded the fields, and for a while I came home.
+Poi venne una polvere bianca, e capii che era finita. = Then came a white powder, and I knew it was over.
+
+Oggi, d'estate, i ragazzi di Latina dicono: «Che *seccatura*, le zanzare!» = Today, in summer, the youngsters of Latina say, "What a nuisance, mosquitoes!"
+Seccatura. Dal modo in cui lo dicono, si vede che non ci hanno mai conosciute. = A nuisance. You can tell, from the way they say it, that they never knew us.
+? Chi racconta la storia? {Una zanzara | Una contadina veneta | Un papa}
+? Che cosa nascondeva il cinema del regime? {Che molti si ammalavano | Che la palude era grande | Che il grano era poco}
+? Da dove venivano le famiglie dei poderi? {Dal Nord-Est | Dalla luna | Dai monti vicini}
+
+### Lingua
+#### Senza e senza che
+
+| | |
+|---|---|
+| una persona sola | *È uscito **senza salutare**.* |
+| due persone | *È uscito **senza che** lo **salutassimo**.* |
+
+Dopo *senza*, niente *qualcosa* e niente *qualcuno*: *senza dire **niente**, senza vedere **nessuno**.*
+E ***non senza*** vuol dire *con*: *Ce l'ha fatta, **non senza** fatica.*
+---
+#### Come se
+- Adesso, nello stesso momento → imperfetto: *Mi guarda come se **fossi** trasparente.*
+- Prima → trapassato: *Racconta la guerra come se l'**avesse fatta**.*
+- Più elegante: *Parlava piano, **quasi** avesse paura.*
+- Più ironico: *Vuole un tavolo tutto per sé: **neanche fosse** il papa!*
+---
+#### Il modo in cui, in modo che, in modo da
+
+| | | |
+|---|---|---|
+| ***nel modo in cui*** + indicativo | com'è fatta una cosa | *Fallo **nel modo in cui** l'ho fatto io.* |
+| ***in modo che*** + congiuntivo | lo scopo, due persone | *Scrivi grande, **in modo che** tutti **leggano**.* |
+| ***in modo da*** + infinito | lo scopo, una persona | *Parto presto, **in modo da arrivare** prima.* |
+
+E poi: ***a modo mio*** · ***in qualche modo*** · ***in ogni modo*** (comunque).
+
+> ~~Il modo che parli~~: non si dice. *Il modo **in cui** parli*, oppure *come parli*.
+
+### Parole
+pungere = to sting, to bite (insect), to prick [v; mi ha punto una vespa]
+a uno a uno = one by one [espr]
+la bonifica = land reclamation, draining [f; bonificare una palude]
+a torso nudo = bare-chested [espr]
+trebbiare = to thresh [v; la trebbiatrice]
+il podere = small farm, holding [m; un pezzo di terra con la casa]
+allagare = to flood [v; il bagno si è allagato]
+la seccatura = nuisance, bother [f; seccare qualcuno]
+
+### Esercizi
+? È entrato ___ nessuno lo vedesse. {senza che | senza | come se} = He came in without anyone seeing him.
+? È uscita senza ___ una parola. {dire | che dica | dicendo} = She went out without saying a word.
+? Parla di Tokyo come se ci ___. {avesse vissuto | ha vissuto | vivrà} = He talks about Tokyo as if he had lived there.
+? Mi piace il modo ___ ridi. {in cui | che | di cui} = I like the way you laugh.
+? Parto alle cinque, ___ evitare il traffico. {in modo da | in modo che | nel modo in cui} = I'm leaving at five, so as to avoid the traffic.
+> Congiuntivo: Si comporta come se la casa ___ (essere) sua. → fosse = He behaves as if the house were his.
+> Congiuntivo: Hanno deciso tutto senza che noi ___ (sapere) niente. → sapessimo = They decided everything without our knowing anything.
+> Una persona sola: Se n'è andato e non ha pagato. → Se n'è andato senza ___. → pagare / aver pagato = He left without paying.
+! Cucina nel modo che cucinava sua madre. → nel modo che > nel modo in cui / come = She cooks the way her mother used to.
+~ Vuole un tavolo tutto per sé, neanche fosse il papa. = He wants a table all to himself, you'd think he was the pope.
+@ È partito senza che i suoi lo sapessero. → Chi non sapeva niente? {La famiglia | Lui | La polizia} = He left without his family knowing.
+& a modo mio = come piace a me | in ogni modo = comunque | in modo che = affinché | in qualche modo = non so come, ma ci riesco
+
+### Costruisci
+Mi hanno fotografato senza che me ne accorgessi. | Mi hanno fotografata senza che me ne accorgessi. | Mi hanno fatto una foto senza che me ne accorgessi. = They took a photo of me without my noticing.
+Mi tratta come se fossi un bambino. | Mi tratta come se fossi una bambina. = He treats me as if I were a child.
+Non mi piace il modo in cui mi guarda. | Non mi piace come mi guarda. = I don't like the way he looks at me.
+Sono partiti senza sapere dove andavano. | Sono partiti senza sapere dove sarebbero andati. | Partirono senza sapere dove andavano. | Sono partiti senza sapere dove stavano andando. = They left without knowing where they were going.
+Ho messo un cartello in modo che tutti lo vedano. | Ho messo un cartello in modo che lo vedano tutti. | Ho messo un cartello affinché tutti lo vedano. | Ho messo un cartello perché tutti lo vedano. = I've put up a sign so that everyone can see it.
+In qualche modo ce la faremo. | Ce la faremo in qualche modo. | In qualche modo ci riusciremo. = We'll manage somehow.
+
+## 200 | Montecassino: dov'era, com'era | Tranne che, a meno che, che io sappia
+img: sacra
+goal: Mettere un limite a quello che dici: le eccezioni, le condizioni, i «per quanto ne so».
+breve: ***Tranne, salvo, a parte*** = tutti meno uno: *tutti **tranne te***.
+breve: ***A meno che non*** + congiuntivo: *Ci sarò, **a meno che non** nevichi.*
+breve: ***Che io sappia*** = per quanto ne so. Se sbagli, eri stato prudente.
+vedi: gym:g01, ref:r001, luogo:sacra
+parla: Un edificio del tuo Paese viene distrutto: lo rifaresti com'era, o completamente nuovo?
+
+### Storia
+Nel 1948 mi diedero un lavoro strano: rifare un'abbazia di millequattrocento anni. Non più bella, non più grande. Uguale. = In 1948 they gave me a strange job: rebuilding a fourteen-hundred-year-old abbey. Not more beautiful, not bigger. The same.
+Facevo il *capomastro*. Lassù non era rimasta *pietra su pietra*, tranne un pezzo di muro. = I was a master builder. Up there not one stone was left standing on another, except for a piece of wall.
+
+Che io sappia, l'avevano già distrutta tre volte: i Longobardi, i Saraceni, il terremoto. = As far as I know, it had already been destroyed three times: by the Lombards, by the Saracens, by the earthquake.
+La quarta fu il 15 febbraio 1944. La *bombardarono|bombardare* perché credevano che dentro ci fossero i tedeschi. = The fourth was on 15 February 1944. They bombed it because they thought there were Germans inside.
+Non c'era nessuno, a parte qualche monaco e centinaia di sfollati. Erano saliti a rifugiarsi lì: la casa di un santo, pensavano, non la tocca nessuno. = There was nobody, apart from a few monks and hundreds of evacuees. They had gone up to take refuge there: a saint's house, they thought, nobody will touch.
+
+I libri si erano salvati: li avevano portati a Roma in autunno, su decine di camion. = The books had been saved: they'd been taken to Rome in the autumn, on dozens of lorries.
+Tra loro c'era una *pergamena* del 960, per una lite su un campo: una delle prime frasi scritte in italiano. = Among them was a parchment from the year 960, about a dispute over a field: one of the first sentences ever written in Italian.
+
+Un monaco controllava tutto, con le vecchie fotografie in mano. = A monk checked everything, with the old photographs in his hand.
+«Questa colonna del *chiostro* pende» gli dissi. «La faccio dritta?» = "This column in the cloister leans," I told him. "Shall I make it straight?"
+«A meno che non penda la fotografia» rispose «la faccia storta.» = "Unless it's the photograph that's leaning," he replied, "make it crooked."
+
+Il *motto* della casa è un albero: tagliato, *ricresce|ricrescere*. = The motto of the house is a tree: cut it down, it grows back.
+Abbiamo rifatto tutto com'era, tranne gli ulivi. Quelli li ho piantati io. = We rebuilt everything as it was, except for the olive trees. Those I planted myself.
+? Perché bombardarono l'abbazia? {Credevano che ci fossero i tedeschi | Volevano i libri | Fu un errore del pilota}
+? Che cosa si era salvato? {La biblioteca | Il chiostro | Gli ulivi}
+? Come vuole la colonna, il monaco? {Come nella fotografia | Più bella | Più dritta}
+
+### Lingua
+#### Tutti, meno uno
+
+| | |
+|---|---|
+| ***tranne, salvo, eccetto*** | *Sono venuti tutti, **tranne** Marco.* |
+| ***a parte*** | ***A parte** il prezzo, è perfetto.* |
+| ***se non*** (dopo una negazione) | *Non c'è nessuno, **se non** lui.* |
+
+- Con i pronomi: *tutti **tranne me**, **tranne te*** (mai ~~tranne io~~).
+- La preposizione resta: *L'ho detto a tutti, **tranne che a** Marco.*
+- Con un verbo: *So fare tutto, **tranne che stirare**.*
+---
+#### A meno che non
+- + **congiuntivo**: *Vengo, **a meno che non piova**.* Il *non* si può anche togliere: il significato è lo stesso.
+- ***a meno di*** + nome o infinito: ***a meno di** un miracolo*.
+- ***salvo imprevisti*** = se non succede niente di strano. Sta bene in fondo a ogni invito.
+---
+#### Che io sappia
+
+| | |
+|---|---|
+| ***che io sappia*** | formula fissa, con il congiuntivo |
+| ***che io ricordi*** | *Non è mai venuto, **che io ricordi**.* |
+| ***per quanto ne so*** | con l'indicativo |
+| ***a quanto pare*** | così sembra, così dicono |
+| ***quanto a me*** | per quel che riguarda me |
+
+> *Che io sappia* costa tre parole e salva molte amicizie. Mettila davanti a ogni notizia che non hai controllato.
+
+### Parole
+il capomastro = master builder, site foreman [m]
+pietra su pietra = stone upon stone [espr; non restò pietra su pietra]
+bombardare = to bomb [v; il bombardamento]
+la pergamena = parchment [f]
+il chiostro = cloister [m]
+il motto = motto [m]
+ricrescere = to grow back [v; i capelli ricrescono]
+
+### Esercizi
+? C'erano tutti tranne ___. {te | tu | tuo} = Everyone was there except you.
+? Ci vediamo al parco, a meno che non ___. {piova | piove | pioverà} = See you in the park, unless it rains.
+? ___ io sappia, il museo è chiuso il lunedì. {Che | Come | Quanto} = As far as I know, the museum is closed on Mondays.
+? L'ho raccontato a tutti, tranne ___ Luca. {che a | di | con} = I've told everyone except Luca.
+? Nessuno può aiutarti, ___ tu stesso. {se non | a meno | senza} = Nobody can help you but yourself.
+> Una parola: A meno ___ un miracolo, perderemo il treno. → di = Barring a miracle, we'll miss the train.
+> Congiuntivo: Partiamo domani, a meno che tu non ___ (avere) altri programmi. → abbia = We're leaving tomorrow, unless you have other plans.
+> Indicativo: Per quanto ne ___ (sapere, io), vive ancora lì. → so = As far as I know, he still lives there.
+! Che io so, non si è mai sposato. → so > sappia = As far as I know, he never got married.
+~ Hanno salvato tutto tranne il tetto. = They saved everything except the roof.
+@ Viene tutta la famiglia, a parte il nonno. → Chi non viene? {Il nonno | Tutta la famiglia | Nessuno} = The whole family is coming, apart from Grandad.
+& tranne = eccetto | salvo imprevisti = se va tutto bene | a quanto pare = così dicono | quanto a me = per quel che mi riguarda
+
+### Costruisci
+Che io sappia, non è mai stato in Italia. | Per quanto ne so, non è mai stato in Italia. = As far as I know, he's never been to Italy.
+Ho capito tutto tranne l'ultima frase. | Ho capito tutto, tranne l'ultima frase. | Ho capito tutto a parte l'ultima frase. = I understood everything except the last sentence.
+Verrò domenica, a meno che non nevichi. | Vengo domenica, a meno che non nevichi. | Verrò domenica, a meno che nevichi. = I'll come on Sunday, unless it snows.
+A parte il freddo, è stata una bella giornata. | Tranne il freddo, è stata una bella giornata. = Apart from the cold, it was a lovely day.
+I capelli ricrescono, gli amici no. = Hair grows back, friends don't.
+A quanto pare l'hanno ricostruita com'era. | A quanto pare, l'hanno ricostruita com'era. = Apparently they rebuilt it just as it was.
+
+## 201 | L'isola dove nacque l'Europa | Anziché, piuttosto che, più di quanto
+img: procida
+goal: Scegliere, preferire, confrontare con quello che ti aspettavi.
+breve: ***Invece di, anziché, piuttosto che*** + infinito: *Rido **anziché piangere**.*
+breve: ***Più di quanto*** + congiuntivo: *È più furbo **di quanto pensassi**.*
+breve: *Tè **o** caffè*, non «tè piuttosto che caffè», se vuoi dire *oppure*.
+vedi: ref:r008, gym:g10, luogo:elba
+parla: Quale idea, secondo te, varrebbe la pena di nascondere dentro un pollo?
+
+### Storia
+Il mio lavoro era semplice: guardare nelle borse. = My job was simple: looking in bags.
+
+Ventotene, estate del 1941. Un'isola lunga meno di tre chilometri e ottocento *confinati|il confinato*: gente che, anziché applaudire il Duce, aveva preferito pensare. = Ventotene, summer 1941. An island less than three kilometres long and eight hundred political exiles: people who, instead of applauding the Duce, had preferred to think.
+Potevano passeggiare, leggere, coltivare pomodori. Andarsene, no. = They could go for walks, read, grow tomatoes. Leave, no.
+Certe mogli invece *andavano e venivano|andare e venire* con il *piroscafo*, e io *frugavo|frugare*. = Some of the wives, on the other hand, came and went on the steamer, and I rummaged.
+Cercavo giornali, soldi, lettere. Ne trovavo meno di quanto sperasse il mio capo. = I was looking for newspapers, money, letters. I found less than my boss hoped.
+
+Una era tedesca, giovane, con gli occhi chiari e un pollo arrosto nel cestino. «Per il viaggio» disse. = One of them was German, young, with pale eyes and a roast chicken in her basket. "For the journey," she said.
+Guardai il pollo più di quanto guardassi lei. = I looked at the chicken more than I looked at her.
+«Buon appetito, signora.» = "Enjoy your meal, madam."
+
+L'ho saputo anni dopo. Due di quei signori avevano scritto un libretto: diceva che i Paesi d'Europa, piuttosto che *farsi a pezzi|fare a pezzi* ogni vent'anni, dovevano unirsi. = I found out years later. Two of those gentlemen had written a booklet: it said that the countries of Europe, rather than tearing each other to pieces every twenty years, should unite.
+L'avevano copiato su *cartine|la cartina* da sigarette. E le cartine, così si racconta, stavano nel pollo. = They'd copied it out on cigarette papers. And the papers, so the story goes, were in the chicken.
+
+L'Europa mi è passata *sotto il naso*, con le patate. = Europe passed right under my nose, with potatoes.
+Se quel giorno avessi avuto più fame, la storia sarebbe diversa. = If I'd been hungrier that day, history would be different.
+? Che cosa non potevano fare i confinati? {Lasciare l'isola | Leggere | Coltivare un orto}
+? Che cosa c'era, si racconta, dentro il pollo? {Un testo scritto su cartine da sigarette | Dei soldi | Una lettera d'amore}
+? Che cosa proponeva il libretto? {Unire i Paesi d'Europa | Fuggire dall'isola | Uccidere il Duce}
+
+### Lingua
+#### Al posto di
+
+| | |
+|---|---|
+| ***invece di*** | va bene sempre: ***Invece di** lamentarti, aiutami.* |
+| ***anziché*** | un po' più elegante: *di lana **anziché** di cotone* |
+| ***piuttosto che*** | una scelta di carattere: ***Piuttosto che** chiedere scusa, cambia città.* |
+| ***al posto di*** + persona | ***Al posto tuo** accetterei.* |
+---
+#### Preferire
+
+| | |
+|---|---|
+| nome **a** nome | *Preferisco il mare **alla** montagna.* |
+| verbo **che** verbo | *Preferisco sbagliare **che** tacere.* (o ***piuttosto che** tacere*) |
+| un'altra persona | *Preferirei **che** tu **restassi**.* |
+---
+#### Più di quanto
+- *È più furbo **di quanto pensassi**.* A voce: *di quello che pensavo.*
+- *Costa meno **di quanto sembri**.* · *Mangia più **di quanto dovrebbe**.*
+- Un *non* di troppo, elegante e vuoto: *più di quanto **non** pensassi*. Vuol dire la stessa cosa.
+
+> Alla radio sentirai *puoi pagare in contanti piuttosto che con la carta*, per dire **oppure**. È di moda, e fa arrabbiare mezza Italia: ***piuttosto che*** vuol dire **invece di**.
+
+### Parole
+il confinato = person sent into internal exile [m; il confino]
+andare e venire = to come and go [espr]
+il piroscafo = steamer, steamship [m]
+frugare = to rummage, to search through [v; frugare nelle tasche]
+fare a pezzi = to tear to pieces [espr; cadere a pezzi]
+la cartina = cigarette paper; map [f; la cartina stradale]
+sotto il naso = right under one's nose [espr]
+
+### Esercizi
+? ___ prendere l'autobus, vado a piedi. {Anziché | Più di quanto | Tranne} = Instead of taking the bus, I walk.
+? Preferisco il tè ___ caffè. {al | del | che} = I prefer tea to coffee.
+? È più difficile di quanto ___. {pensassi | pensare | penserò} = It's harder than I thought.
+? Piuttosto che chiedere la strada, ___. {si perde | la chiede a tutti | la domanda a un vigile} = He'd rather get lost than ask the way.
+? Per chi ci tiene, «vino piuttosto che acqua» vuol dire: {Vino invece di acqua | Vino o acqua, è uguale | Vino con un po' d'acqua} = Wine rather than water
+> Congiuntivo: Preferirei che tu ___ (restare) a cena. → restassi = I'd rather you stayed for dinner.
+> Congiuntivo: Ne sa più di quanto ___ (ammettere). → ammetta = He knows more than he admits.
+> Una parola sola: Al ___ tuo, accetterei subito. → posto = If I were you, I'd accept straight away.
+! Preferisco stare a casa di uscire. → di uscire > che uscire / piuttosto che uscire = I'd rather stay at home than go out.
+~ Anziché scappare, si misero a scrivere. = Instead of running away, they started writing.
+@ La casa è meno vecchia di quanto sembri. → Com'è la casa? {Sembra vecchia, ma lo è meno | È vecchissima | Sembra nuova, ma è vecchia} = The house is less old than it looks.
+& anziché = invece di | oppure = o | al posto tuo = se fossi in te | piuttosto caro = abbastanza caro
+
+### Costruisci
+È stato più divertente di quanto pensassi. | È stato più divertente di quanto credessi. | È stato più divertente di quello che pensavo. = It was more fun than I thought.
+Invece di lamentarti, dammi una mano. | Anziché lamentarti, dammi una mano. | Invece di lamentarti, aiutami. | Anziché lamentarti, aiutami. = Instead of complaining, give me a hand.
+Preferisco sbagliare che stare zitto. | Preferisco sbagliare che stare zitta. | Preferisco sbagliare piuttosto che stare zitto. | Preferisco sbagliare piuttosto che stare zitta. = I'd rather make a mistake than keep quiet.
+Preferirei che non lo dicessi a nessuno. | Preferirei che tu non lo dicessi a nessuno. = I'd rather you didn't tell anyone.
+È successo tutto sotto il mio naso. | È successo tutto sotto i miei occhi. = It all happened right under my nose.
+Piuttosto che vendere la casa, la regalerei. | La casa, piuttosto che venderla, la regalerei. | Piuttosto che vendere la casa la regalerei. = I'd give the house away rather than sell it.
+
+## 202 | Civita, la città che muore | Sia… sia, né… né, tanto… quanto
+img: civita
+goal: Mettere le cose in coppia: tutte e due, nessuna delle due, una quanto l'altra.
+breve: ***Sia… sia*** (o *sia… che*) = tutti e due · ***né… né*** = nessuno dei due · ***o… o*** = uno solo.
+breve: Se *né* viene dopo il verbo, serve ***non***: *Non ho **né** fame **né** sete.*
+breve: ***Tanto… quanto*** = alla pari · ***non solo… ma anche*** = la seconda sorprende.
+vedi: ref:r008, luogo:civita, lettura:l15
+parla: Scrivi (a voce) il necrologio di qualcosa che non esiste più: un negozio, un gioco, un'abitudine.
+
+### Storia
+1695. Dopo una lunga frana e un breve terremoto, *si è spenta|spegnersi* serenamente Civita, di anni duemilacinquecento. = 1695. After a long landslide and a short earthquake, Civita has passed away peacefully, aged two thousand five hundred.
+Ne danno il triste annuncio sia il vescovo sia il governatore, che hanno già traslocato nel paese accanto. = The sad news is announced by both the bishop and the governor, who have already moved to the village next door.
+Si prega di non mandare né fiori né muratori. = No flowers, please, and no bricklayers.
+
+1944. Fatto saltare il ponte dai tedeschi in ritirata, è mancata all'affetto dei suoi cari Civita, sola sulla sua *rupe*. = 1944. Her bridge having been blown up by the retreating Germans, Civita has been taken from her loved ones, alone on her crag.
+*Condoglianze|le condoglianze* ai gatti. = Condolences to the cats.
+
+1965. Il giornale si scusa con i lettori. La defunta ha un ponte nuovo. = 1965. The paper apologises to its readers. The deceased has a new bridge.
+Uno scrittore l'aveva chiamata «la città che muore». Il nome le è piaciuto tanto da tenerselo. = A writer had called her "the dying town". She liked the name so much that she kept it.
+
+2019. In un anno un milione di persone è venuto a vederla morire. *A pagamento*. = 2019. In a single year a million people came to watch her die. For a fee.
+Tanto malata quanto furba, la vecchia signora ringrazia. = As crafty as she is ill, the old lady sends her thanks.
+
+Oggi. Abitanti: una decina. La rupe perde un pezzo a ogni inverno. = Today. Inhabitants: about ten. The crag loses a piece every winter.
+Riceviamo e pubblichiamo: «Non sono né viva né morta: sono *in equilibrio*. = We have received the following, which we print: "I am neither alive nor dead: I am balanced.
+Il *funerale* è *rimandato|rimandare*. Di nuovo. Civita.» = The funeral is postponed. Again. Civita."
+? Perché il vescovo e il governatore se ne vanno? {Per il terremoto e le frane | Per la guerra | Per colpa dei turisti}
+? Che cosa è successo nel 1965? {Hanno costruito un ponte nuovo | È morto uno scrittore | È crollato il ponte}
+? Come si sente Civita, oggi? {In bilico, ma viva | Morta | Giovane}
+
+### Lingua
+#### Le coppie
+
+| | | |
+|---|---|---|
+| ***sia… sia*** | tutti e due | *Parla **sia** inglese **sia** francese.* (o *sia… **che***) |
+| ***né… né*** | nessuno dei due | *Non parla **né** inglese **né** francese.* |
+| ***o… o*** | uno solo | ***O** resti **o** vai.* |
+| ***tanto… quanto*** | alla pari | *È **tanto** bella **quanto** fragile.* |
+| ***non solo… ma anche*** | la seconda sorprende | *È **non solo** gratis, **ma anche** buono.* |
+---
+#### Il *non* di *né… né*
+- *Né* dopo il verbo → serve *non*: ***Non** ho visto **né** Anna **né** Luca.*
+- *Né* prima del verbo → niente *non*: ***Né** Anna **né** Luca **sono venuti**.* (di solito al plurale)
+- Due cose, e nessuna va bene: ***Non** mi piace **né** l'uno **né** l'altro.*
+---
+#### Cinque coppie da portarsi via
+- ***né carne né pesce***: una cosa senza carattere
+- ***né più né meno***: esattamente
+- ***o la va o la spacca***: si rischia tutto
+- ***sia come sia***: comunque stiano le cose
+- ***tanto vale*** + infinito: *È tardi: **tanto vale** restare a dormire.*
+
+> *Sia* da solo è il congiuntivo di *essere*. In coppia non è più un verbo: è un gancio.
+
+### Parole
+spegnersi = to go out; to pass away [v; il fuoco si è spento]
+la rupe = cliff, crag [f]
+le condoglianze = condolences [fp; fare le condoglianze a]
+a pagamento = for a fee [espr; il contrario di gratis]
+in equilibrio = balanced [espr; perdere l'equilibrio]
+il funerale = funeral [m]
+rimandare = to postpone; to send back [v; rimandare a domani]
+
+### Esercizi
+? Non mi piace ___ il tè né il caffè. {né | sia | o} = I don't like either tea or coffee.
+? È un libro ___ lungo quanto bello. {tanto | sia | né} = It's a book as long as it is beautiful.
+? Vengono sia Marta ___ suo fratello. {che | né | quanto} = Both Marta and her brother are coming.
+? ___ è arrivato tardi, ma si è anche lamentato. {Non solo | Sia | Tanto} = Not only did he arrive late, he also complained.
+? Siamo già in ritardo: ___ vale prendere un taxi. {tanto | quanto | sia} = We're already late: we might as well take a taxi.
+> Una parola: Né Luca ___ Anna sono venuti. → né = Neither Luca nor Anna came.
+> Una parola: È un romanzo senza carattere: né carne né ___. → pesce = It's a novel with no character: neither fish nor fowl.
+> Una parola: Ci provo: o la va o la ___. → spacca = I'll give it a go: it's make or break.
+! Non mangio sia carne sia pesce. → sia carne sia pesce > né carne né pesce = I don't eat either meat or fish.
+~ Né il terremoto né la pioggia l'hanno convinta a morire. = Neither the earthquake nor the rain has persuaded it to die.
+@ Per entrare serve o il passaporto o la patente. → Quanti documenti servono? {Uno | Due | Nessuno} = To get in you need either a passport or a driving licence.
+& sia… sia = tutti e due | né… né = nessuno dei due | o… o = uno solo | tanto… quanto = alla pari
+
+### Costruisci
+Non ho né tempo né voglia. | Non ho né il tempo né la voglia. = I have neither the time nor the inclination.
+Parla sia italiano sia tedesco. | Parla sia l'italiano sia il tedesco. | Parla sia italiano che tedesco. | Parla sia l'italiano che il tedesco. = She speaks both Italian and German.
+È tanto simpatico quanto pigro. = He's as likeable as he is lazy.
+O mi aiuti o te ne vai. | O mi aiuti, o te ne vai. | O mi aiuta o se ne va. = Either you help me or you leave.
+Non solo è gratis, ma è anche buono. | Non solo è gratis: è anche buono. | È non solo gratis, ma anche buono. = Not only is it free, it's also good.
+Tanto vale dire la verità. = We might as well tell the truth.
+
+## 203 | Ripasso della settimana 29
+img: procida
+
+### Romanzo | 29 | L'isola | Ventotene
+La sera del venti settembre, a Ventotene, si lanciano nel cielo palloni di carta con una fiamma dentro. = On the evening of the twentieth of September, on Ventotene, they send paper balloons up into the sky with a flame inside.
+«È la festa di santa Candida» ci disse una donna sul porto. «Candida sono anch'io.» = "It's the feast of St Candida," a woman told us at the harbour. "I'm Candida too."
+Aveva novantatré anni. Suo padre era stato il fornaio dei confinati. = She was ninety-three. Her father had been the exiles' baker.
+«Avevano sempre fame e leggevano sempre. Uno mi insegnò a contare in tedesco. Diceva: una lingua è una barca, la puoi costruire anche in prigione.» = "They were always hungry and always reading. One of them taught me to count in German. He used to say: a language is a boat, you can build it even in prison."
+
+Si ricordava anche di Tommaso. «Registrò il mare, un'ora intera. Gli dissi: ma è solo mare! E lui: no, signora, è quello che sentivano loro ogni notte, al posto di casa.» = She remembered Tommaso too. "He recorded the sea, for a whole hour. I said to him: but it's only sea! And he said: no, signora, it's what they used to hear every night, instead of home."
+Era sull'altro lato della bobina dodici. L'ascoltammo sul molo. Man mano che il mare cresceva, si sentiva una voce. = It was on the other side of reel twelve. We listened to it on the quay. As the sea swelled, a voice could be heard.
+«Chi parte si porti via le parole. Pesano poco e non pagano dogana.» = "Whoever leaves should take their words with them. They weigh little and pay no duty."
+
+Pensai alla nonna. Parlava un italiano strano, pieno di cose che oggi non dice più nessuno: «mangiadischi», «che cannonata!». Credevo che fosse un italiano vecchio. = I thought of Grandma. She spoke a strange Italian, full of things nobody says any more: "mangiadischi" for a record player, "che cannonata!" for "terrific". I'd thought it was an old Italian.
+Non era vecchio. Era l'italiano del giorno in cui era partita, fermo ad aspettare, come un'isola. = It wasn't old. It was the Italian of the day she left, standing still, waiting, like an island.
+Quel nastro non l'aveva mai ascoltato, eppure aveva fatto proprio così: si era portata via le parole e, finché ebbe voce, le diede a me. = She had never heard that tape, and yet she had done exactly that: she had taken her words with her and, as long as she had a voice, she gave them to me.
+
+Candida mi mise in mano un pallone. «Scrivici un nome.» = Candida put a balloon in my hands. "Write a name on it."
+Lo guardammo salire finché non diventò una stella qualunque. = We watched it rise until it became just another star.
+«E adesso?» chiesi. = "And now?" I asked.
+«L'Abruzzo» disse Andrea. «L'Aquila.» = "Abruzzo," said Andrea. "L'Aquila."
+Né lui né io dicemmo la data a cui stavamo pensando. = Neither he nor I said the date we were thinking of.
+? Che cosa registrò Tommaso sull'isola? {Il mare che sentivano i confinati | La festa di santa Candida | Una lezione di tedesco}
+? Perché l'italiano della nonna sembrava strano? {Era rimasto al giorno della partenza | Era pieno di parole inglesi | Era un dialetto}
+? Che cosa, secondo Tommaso, «non paga dogana»? {Le parole | I nastri | I palloni di carta}
+? A che cosa pensano alla fine, senza dirlo? {A una data che riguarda L'Aquila | Al compleanno della nonna | Al ritorno a Bristol}
+
+### Costruisci
+Finché ebbe voce, mi parlò in italiano. | Finché ha avuto voce, mi ha parlato in italiano. | Finché ebbe voce mi parlò in italiano. = As long as she had a voice, she spoke to me in Italian.
+Né lui né io dicemmo quella data. | Né io né lui dicemmo quella data. | Né lui né io abbiamo detto quella data. | Né io né lui abbiamo detto quella data. = Neither he nor I said that date.
+Il mare è più rumoroso di quanto ricordassi. | Il mare è più rumoroso di come lo ricordavo. | Il mare è più rumoroso di quanto mi ricordassi. = The sea is noisier than I remembered.
+Anziché dormire, ascoltammo il mare. | Invece di dormire, ascoltammo il mare. | Anziché dormire, abbiamo ascoltato il mare. | Invece di dormire, abbiamo ascoltato il mare. = Instead of sleeping, we listened to the sea.
+Parlava come se fosse partita ieri. = She spoke as if she had left yesterday.
+Che io sappia, nessuno è mai scappato da lì. | Per quanto ne so, nessuno è mai scappato da lì. | Che io sappia, da lì non è mai scappato nessuno. = As far as I know, nobody has ever escaped from there.
+
+### Tocca a te | Diario di un esiliato
+it: Ti hanno mandato a vivere, contro la tua volontà, in un posto piccolo e lontano. Scrivi una pagina di diario: dove sei, che cosa fai tutto il giorno, che cosa ti manca, che cosa hai scoperto.
+en: You've been sent, against your will, to live in a small, faraway place. Write a page of your diary: where you are, what you do all day, what you miss, what you've discovered.
+- Un luogo preciso, con un suono e un odore
+- La giornata, man mano che passa: finché…, finché non…
+- Una cosa che ti manca (né… né…) e una più bella di quanto pensassi
+- Un finale che guardi verso il mare, o verso casa
+modello: Giorno 112. L'isola è lunga quanto una sigaretta e si gira in un'ora, sempre nello stesso senso: chi la gira al contrario passa per rivoluzionario. Finché c'è luce, leggo; poi ascolto. Man mano che scende il buio, i rumori si danno il cambio: prima i gabbiani, poi le catene delle barche, poi soltanto il mare, che ripete la stessa parola tutta la notte senza che nessuno la capisca. Si mangiano lenticchie sia a pranzo sia a cena. Non mi mancano né la mia poltrona né il caffè buono: mi manca essere interrotto. A casa c'era sempre qualcuno che apriva la porta senza bussare, e io mi arrabbiavo. Oggi darei un anno di vita per una porta che si apre. Però ho scoperto una cosa. Il mio vicino di letto è un calzolaio: lui mi insegna il tedesco, io gli insegno a scrivere, e impara più in fretta di quanto impari io. Ieri ha scritto da solo la sua prima lettera alla moglie, e me l'ha fatta leggere. C'erano nove errori. Non gliene ho corretto nemmeno uno.
