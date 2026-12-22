@@ -1,0 +1,532 @@
+# Settimana 43 | Fuoco, mare, zucchero | Metaphor and personification, the rhythm of a sentence, authors' adjectives, family sagas, the reportage, the language of recipes | Sicilia
+
+## 295 | 'A muntagna | Metafora e personificazione
+img: etna
+goal: Far vivere una cosa dandole i verbi di una persona.
+breve: Similitudine: *è **come** una vecchia zia* · Metafora: *è **una vecchia zia***
+breve: Personificazione: *la montagna **brontola**, **si offende**, **ci ripensa***
+breve: Metafore che dormono: *la **bocca** del vulcano, il **collo** della bottiglia*
+vedi: luogo:etna, ref:r008
+ok: 'A muntagna Concetta
+parla: Il tuo telefono, la tua macchina o il tuo frigorifero ha un brutto carattere. Descrivilo come una persona di famiglia.
+
+### Storia
+«Nome?» = "Name?"
+«Concetta Leotta. Vigna e pistacchi.» = "Concetta Leotta. Vines and pistachios."
+«Causa del *danno|il danno*?» = "Cause of the damage?"
+«'A muntagna.» = "The mountain."
+«Devo scrivere qualcosa di più preciso.» = "I have to write something more precise."
+«Stanotte ha *starnutito|starnutire*. Prima ha *brontolato|brontolare* per tre giorni, che è il suo modo di avvisare. Poi si è accesa una sigaretta e, verso le due… mi guardi la vigna.» = "Last night she sneezed. First she grumbled for three days, which is her way of giving notice. Then she lit a cigarette and, at around two… well, look at my vineyard."
+
+Il *perito* dell'assicurazione veniva da Milano. Scrisse: «Emissione di cenere vulcanica». = The insurance assessor was from Milan. He wrote: "Emission of volcanic ash."
+«È arrabbiata con qualcuno?» chiese, per scherzo. = "Is she angry with someone?" he asked, as a joke.
+«No. Quando è arrabbiata, ce ne accorgiamo. Nel 1669 è scesa fino a Catania, a piedi. Ci ha messo più di un mese.» = "No. When she's angry, we notice. In 1669 she came all the way down to Catania, on foot. It took her more than a month."
+
+«E voi continuate ad abitarci?» = "And you go on living here?"
+La signora prese una manciata di terra nera e gliela mise in mano. = The lady took a handful of black earth and put it in his hand.
+«Questa era *lava|la lava*. Adesso è vino. Una terra così *fertile*, al Nord, ve la sognate. Con i *parenti|il parente* si fa così: si litiga, poi si mangia insieme.» = "This was lava. Now it's wine. Soil as fertile as this, up North, you can only dream of. That's how it goes with relatives: you quarrel, then you eat together."
+
+Alle cinque, dalla cima, uscì un anello di fumo perfetto, rosa. Il perito lo guardò salire. Poi, nello spazio per le note, scrisse: «La montagna si scusa». = At five o'clock a perfect ring of smoke came out of the summit, pink. The assessor watched it rise. Then, in the space for notes, he wrote: "The mountain apologises."
+? Che cosa vuol dire «ha starnutito»? {Ha buttato fuori cenere | Faceva freddo | Il perito era raffreddato}
+? Perché la gente non se ne va? {La lava rende ricca la terra | Il vulcano è spento | Lo vieta la legge}
+? Come cambia il perito? {Comincia a parlare come la signora | Si arrabbia | Torna a Milano di corsa}
+
+### Lingua
+#### Tre gradini
+| | |
+|---|---|
+| similitudine | *La montagna **è come** una vecchia zia.* |
+| metafora | *La montagna **è una vecchia zia**.* |
+| personificazione | *La montagna **ha brontolato** tre giorni, poi **ci ha ripensato**.* |
+---
+#### Come si fa vivere una cosa
+1. Scegli un carattere: permaloso, pigro, generoso.
+2. Dalle **i verbi** di una persona: *si offende, sospira, non ne vuole sapere, fa pace*.
+3. Resta fedele. Se la montagna è una zia, tre righe dopo non può essere un leone.
+- *La stampante, oggi, **non ne vuole sapere**.*
+---
+#### Metafore che dormono
+Le usiamo ogni giorno senza vederle:
+- *le **gambe** del tavolo · il **collo** della bottiglia · il **cuore** della città*
+- e un vulcano ne è pieno: *la **bocca**, il **fianco**, la **lingua** di lava, **ai piedi** del monte*
+
+> Una metafora sveglia fa vedere. Una che dorme fa dormire anche chi legge: *un mare di problemi*, *il tunnel della crisi*.
+
+### Parole
+il danno = damage, harm [m; danneggiare; il risarcimento, compensation]
+starnutire = to sneeze [v; starnutisco; lo starnuto]
+brontolare = to grumble; to rumble [v; un brontolone]
+il perito = (insurance) assessor, expert [m; la perizia]
+la lava = lava [f]
+fertile = fertile [agg]
+il parente = relative [m; not «parent»: that's genitore]
+
+### Esercizi
+? «La stampante, oggi, non ne vuole sapere.» Che figura è? {Una personificazione | Una similitudine | Una rima} = "The printer is having none of it today." What figure of speech is it?
+? Quale frase è una similitudine? {Dorme come un sasso. | È un vulcano di idee. | Il vento bussa alla porta.} = Which sentence is a simile?
+? La lava è scesa lungo il ___ del vulcano. {fianco | gomito | collo} = The lava came down the side of the volcano.
+? «Il frigorifero…» Quale verbo NON lo rende una persona? {pesa ottanta chili | si lamenta | sospira} = "The fridge…" Which verb does NOT turn it into a person?
+? È sempre pieno di idee: è un ___ di idee. {vulcano | danno | perito} = He's always full of ideas: he's a volcano of ideas.
+> Il verbo (passato prossimo): Stanotte la montagna ___ (brontolare). → ha brontolato = Last night the mountain grumbled.
+> Una parola: Il paese si trova ai ___ del monte. → piedi = The village lies at the foot of the mountain.
+> Il verbo (passato prossimo): Voleva piovere, poi il cielo ci ___ (ripensare). → ha ripensato = It was going to rain, then the sky thought better of it.
+! I miei parenti mi hanno cresciuto in campagna: mia madre faceva la sarta e mio padre il fabbro. → parenti > genitori = My parents raised me in the country: my mother was a seamstress and my father a blacksmith.
+~ Con i parenti si litiga, poi si mangia insieme. = With relatives you quarrel, then you eat together.
+@ Stamattina il caffè mi ha salvato la vita. → Che cosa vuol dire? {Ne avevo un gran bisogno | Ero in ospedale | Era freddo} = Coffee saved my life this morning.
+& la bocca = Da lì esce la lava | il fianco = Lì la lava scende | i piedi = La parte più bassa del monte | la lingua = La lava che avanza
+
+### Costruisci
+Stanotte la montagna ha brontolato. | Questa notte la montagna ha brontolato. | La montagna stanotte ha brontolato. = The mountain grumbled last night.
+Oggi la stampante non ne vuole sapere. | La stampante oggi non ne vuole sapere. | Oggi la stampante non ne vuol sapere. = The printer is having none of it today.
+Questa terra era lava, adesso è vino. | Questa terra era lava: adesso è vino. | Questa terra era lava, ora è vino. = This earth was lava, now it's wine.
+Quando è arrabbiata, ce ne accorgiamo. | Quando è arrabbiata ce ne accorgiamo. | Quando si arrabbia, ce ne accorgiamo. = When she's angry, we notice.
+L'assicurazione non ha pagato il danno. | L'assicurazione non ha pagato i danni. | Il danno non l'ha pagato l'assicurazione. = The insurance company didn't pay for the damage.
+Il cielo ci ha ripensato: non piove più. | Il cielo ci ha ripensato, non piove più. | Il cielo ha cambiato idea: non piove più. = The sky has thought better of it: it isn't raining any more.
+
+## 296 | Sette isole di vento | Il ritmo della frase
+img: stromboli
+goal: Sentire la musica di una frase, e cambiarla quando serve.
+breve: Tre pezzi brevi corrono: *Aprì, guardò, sparì.*
+breve: Una *e* dopo l'altra rallenta: *e pioveva, **e** pioveva, **e** non smetteva*
+breve: L'ultima parola è quella che resta: mettici la più forte
+vedi: luogo:stromboli, ref:r010
+ok: Bergman Magnani
+parla: Racconta un viaggio in barca, in treno o in autobus due volte: prima di corsa, poi lentissimo.
+
+### Storia
+Portavo la posta con una barca a motore, nell'estate del 1949. Sette isole, un sacco, un motore che tossiva. = I carried the post in a motorboat, in the summer of 1949. Seven islands, one sack, one engine that coughed.
+
+A Stromboli, dove non c'era la luce, giravano un film con Ingrid Bergman. A Vulcano, cinquanta chilometri più a sud, ne giravano un altro con Anna Magnani. Stessa estate, stesso fumo, quasi la stessa storia. Solo che il regista di Stromboli, fino a un anno prima, era stato il fidanzato della Magnani. = On Stromboli, where there was no electricity, they were shooting a film with Ingrid Bergman. On Vulcano, fifty kilometres further south, they were shooting another one with Anna Magnani. Same summer, same smoke, almost the same story. Except that the director on Stromboli had, until a year before, been Magnani's man.
+
+Io andavo e venivo. Lettere, *pacchi|il pacco*, giornali. E domande. = I came and went. Letters, parcels, newspapers. And questions.
+«Che dicono, di là?» mi chiedevano le sarte di Stromboli. = "What are they saying, over there?" the seamstresses on Stromboli would ask me.
+«Che dicono, di là?» mi chiedevano le sarte di Vulcano. = "What are they saying, over there?" the seamstresses on Vulcano would ask me.
+E io, che ero prudente: «C'è vento». = And I, being a careful man: "It's windy."
+
+E c'era davvero. Vento di mattina, vento di sera, vento nelle tende, nelle lettere, nelle voci; un vento che partiva da un'isola come un *sospiro|il sospiro* e arrivava sull'altra come uno schiaffo. = And so it was. Wind in the morning, wind in the evening, wind in the curtains, in the letters, in the voices; a wind that left one island as a sigh and landed on the other as a slap.
+
+Finì a febbraio, a Roma. Quando «Vulcano» uscì, si racconta che durante la *prima|la prima* *si fulminò|fulminarsi* la *lampadina* del *proiettore*. Quella sera stessa arrivò la notizia: la Bergman aveva avuto un bambino. = It ended in February, in Rome. When "Vulcano" came out, the story goes that during the premiere the projector's bulb blew. That very evening the news arrived: Bergman had had a baby.
+I giornalisti corsero via. In sala restò il vento. = The journalists rushed off. All that was left in the cinema was the wind.
+
+(Il postino è inventato. I due film, no.) = (The postman is invented. The two films aren't.)
+? Perché i due film sono rivali? {Per una storia d'amore finita | Per una lite fra pescatori | Per il prezzo della barca}
+? Perché il postino risponde «C'è vento»? {Non vuole mettere zizzania | Non ha sentito la domanda | Ha paura del mare}
+? Che cosa rovina la serata di «Vulcano»? {Una lampadina e una notizia | Un'eruzione | Lo sciopero dei postini}
+
+### Lingua
+#### Corre, culla, colpisce
+| | |
+|---|---|
+| **corre** | *Aprì, guardò, sparì.* (senza *e*) |
+| **rallenta** | *E pioveva, e pioveva, e non smetteva più.* |
+| **culla** | *Vento di mattina, vento di sera, vento nelle voci.* |
+| **colpisce** | *Lettere, pacchi, giornali. **E domande**.* |
+---
+#### La regola del tre
+Due cose sembrano poche, quattro sembrano una lista. Tre fanno una frase: *Sette isole, un sacco, un motore che tossiva.*
+- Se l'ultima è un po' più lunga, la frase atterra bene.
+- Se l'ultima è diversa, fa sorridere: *Aveva una villa, due barche e nessun amico.*
+---
+#### Il posto d'onore è in fondo
+- *Una lettera per lei era nel sacco.* → *Nel sacco c'era una lettera **per lei**.*
+- *Tutti sapevano, tranne il marito.* L'ultima parola fa il lavoro più grosso.
+
+> Il ritmo si controlla con le orecchie. Leggi ad alta voce: dove ti manca il fiato, manca un punto.
+
+### Parole
+il pacco = parcel, packet [m]
+il sospiro = sigh [m; tirare un sospiro di sollievo, to heave a sigh of relief]
+la prima = premiere, opening night [f]
+fulminarsi = to blow (of a light bulb) [v; il fulmine, lightning]
+la lampadina = light bulb [f]
+il proiettore = projector [m; proiettare]
+
+### Esercizi
+? Quale frase corre di più? {Prese, pagò, uscì. | Prese il pacco e poi pagò e poi uscì. | Dopo aver preso il pacco, pagò con calma e uscì.} = Which sentence runs fastest?
+? «E camminava, e camminava, e non arrivava mai.» Che effetto fanno le «e»? {Allungano la strada | Fanno correre | Fanno una domanda} = "And he walked, and he walked, and never got there." What does repeating "and" do?
+? «Una valigia, un cappello, ___.» Quale finale atterra meglio? {nessun indirizzo | un indirizzo che però in quel momento non ricordava più | eccetera} = "One suitcase, one hat, no address." Which ending lands best?
+? «Aveva una villa, due barche e nessun amico.» Dove sta la sorpresa? {Nel terzo pezzo | Nel primo | Nella virgola} = "He had a villa, two boats and no friends." Where is the surprise?
+? Quando l'ho saputo, ho tirato un ___ di sollievo. {sospiro | schiaffo | pacco} = When I heard, I heaved a sigh of relief.
+> Una parola: Si è fulminata la ___ del bagno: non ci vedo. → lampadina = The bathroom bulb has blown: I can't see.
+> Una parola: Alla ___ del film c'erano tutti gli attori. → prima = All the actors were at the film's premiere.
+> Il verbo (loro, imperfetto): Quell'estate ___ (girare) un film. → giravano = They were shooting a film that summer.
+! Quell'estate faceva sempre ventoso. → ventoso > vento = It was always windy that summer.
+~ Sette isole, un sacco, un motore che tossiva. = Seven islands, one sack, one engine that coughed.
+@ Che aria tira, in ufficio? → Che cosa si chiede? {Che umore c'è | Se la finestra è aperta | Che ore sono} = What's the mood like at the office?
+& corre = Aprì, guardò, sparì. | rallenta = E pioveva, e pioveva… | culla = Vento di mattina, vento di sera… | sorprende = Due barche e nessun amico.
+
+### Costruisci
+Stessa estate, stesso fumo, stessa storia. = Same summer, same smoke, same story.
+Aveva una villa, due barche e nessun amico. | Aveva una villa, due barche e nessuna amica. = He had a villa, two boats and no friends.
+Prese il cappello, uscì e non tornò più. | Prese il cappello, uscì, non tornò più. | Ha preso il cappello, è uscito e non è più tornato. | Prese il cappello, uscì e non tornò mai più. = He took his hat, went out and never came back.
+Nel sacco c'era una lettera per lei. | Dentro il sacco c'era una lettera per lei. = In the sack there was a letter for her.
+Si è fulminata la lampadina della cucina. | La lampadina della cucina si è fulminata. | Si è bruciata la lampadina della cucina. = The kitchen bulb has blown.
+Che aria tira in ufficio? | Che aria tira, in ufficio? = What's the mood like at the office?
+
+## 297 | Noto, la città ricostruita | Aggettivi d'autore
+img: noto
+goal: Scegliere un aggettivo solo, ma quello giusto.
+breve: Un aggettivo da persona a una cosa: *un giallo **timido**, una pietra **paziente***
+breve: Colore + nome non cambia mai: *le pareti **giallo miele**, due sciarpe **verde bottiglia***
+breve: In pensione: *suggestivo, incontaminato, mozzafiato*
+vedi: luogo:noto, gym:g06
+parla: Descrivi il colore della tua città alle sei di sera, senza dire «bello» e senza usare un colore da solo.
+
+### Storia
+«Vorrei un giallo» disse il signore. = "I'd like a yellow," said the gentleman.
+«Ne abbiamo quarantadue» disse la commessa. = "We have forty-two," said the shop assistant.
+«Quello di Noto.» = "The one in Noto."
+
+Lei aprì il *campionario*. «Limone?» = She opened the colour chart. "Lemon?"
+«Per carità.» = "Heaven forbid."
+«Oro?» = "Gold?"
+«Troppo ricco.» = "Too rich."
+«Miele?» = "Honey?"
+Lui ci pensò. «Un miele che *non si vanta|vantarsi*.» = He thought about it. "A honey that doesn't boast."
+
+Fuori, a Torino, cadeva una pioggia distratta. La commessa chiuse il campionario. = Outside, in Turin, an absent-minded rain was falling. The shop assistant closed the chart.
+«Me la racconti.» = "Tell me about it."
+
+«L'undici gennaio del 1693 la terra tremò, e della città vecchia non rimase niente. La rifecero otto chilometri più in là, tutta insieme, come si apparecchia una tavola. La pietra è *tenera|tenero* come il pane: poi l'aria la indurisce e il sole la cuoce. Sotto i *balconi|il balcone* ci hanno messo leoni, sirene, cavalli con le ali. Una città allegra e *sfacciata|sfacciato*, dopo tutto quel dolore. E la sera, verso le sei, la strada diventa… ecco. Quel giallo lì.» = "On the eleventh of January 1693 the earth shook, and there was nothing left of the old town. They rebuilt it eight kilometres away, all in one go, the way you lay a table. The stone is as soft as bread: then the air hardens it and the sun bakes it. Under the balconies they put lions, mermaids, horses with wings. A cheerful, cheeky town, after all that grief. And in the evening, around six, the street turns… there. That yellow."
+
+La commessa sparì nel retro. Tornò con un *barattolo* senza etichetta, ci mise dentro un dito e gli sporcò la mano. = The shop assistant vanished into the back. She returned with a tin with no label, dipped a finger in it and smeared his hand.
+Lui la guardò a lungo, quella mano. «Come si chiama?» = He looked at that hand for a long time. "What's it called?"
+«Fino a stamattina, Beige 18.» = "Until this morning, Beige 18."
+? Perché il signore rifiuta «oro»? {È un colore troppo ricco | Costa troppo | Non gli piace il giallo}
+? Che cosa racconta della città vecchia? {Un terremoto la distrusse | Era più allegra | Era tutta di pane}
+? Perché alla fine il nome «Beige 18» fa sorridere? {È freddo, e ormai il colore ha una storia | È sbagliato | È il nome della commessa}
+
+### Lingua
+#### Aggettivi in prestito
+L'aggettivo che sorprende arriva da un altro mondo, di solito da quello delle persone:
+- *un giallo **timido** · una pietra **paziente** · una pioggia **distratta** · una città **sfacciata***
+- Due che litigano valgono più di due che si danno ragione: *una piazza **solenne e allegra**.*
+---
+#### Colori con il cognome
+| | |
+|---|---|
+| giallo **miele**, giallo **limone** | rosso **mattone**, rosso **fuoco** |
+| verde **bottiglia**, verde **acqua** | blu **notte**, grigio **perla** |
+- Non cambiano mai: *le pareti **giallo miele***, *due sciarpe **verde bottiglia***.
+- Da soli non cambiano nemmeno ***blu, rosa, viola, beige***: *occhi blu*, *muri rosa*.
+---
+#### Aggettivi in pensione
+*Una cornice **suggestiva**, un borgo **incantato**, una natura **incontaminata**, un tramonto **mozzafiato**, sapori **autentici**.* Vanno in vacanza insieme ogni estate, e nessuno li ascolta più.
+
+> Prova del nove: se l'aggettivo va bene per qualunque città, non va bene per la tua.
+
+### Parole
+il campionario = colour chart, sample book [m; il campione, sample (and champion)]
+vantarsi = to boast [v; di qualcosa]
+tenero = soft, tender [agg]
+il balcone = balcony [m]
+sfacciato = cheeky, brazen [agg]
+il barattolo = tin, jar [m]
+
+### Esercizi
+? Quale aggettivo è «in pensione»? {una natura incontaminata | una pioggia distratta | un giallo timido} = Which adjective is "retired"?
+? Ho dipinto le pareti di un ___. {giallo miele | gialla miele | giallo mieli} = I painted the walls a honey yellow.
+? «Una pietra paziente»: da quale mondo arriva l'aggettivo? {Da quello delle persone | Da quello della cucina | Da quello della geometria} = "A patient stone": which world does the adjective come from?
+? «Una piazza solenne e allegra.» Perché funziona? {I due aggettivi si contraddicono | Dicono la stessa cosa | Sono molto lunghi} = "A solemn, cheerful square." Why does it work?
+? Non ___ mai dei suoi voti: li abbiamo scoperti per caso. {si vanta | si fulmina | si scusa} = She never boasts about her marks: we found out by chance.
+> Al plurale: una sciarpa verde bottiglia → due sciarpe ___ → verde bottiglia = two bottle-green scarves
+> Una parola: Mi serve un ___ di vernice bianca, quello piccolo di metallo. → barattolo = I need a tin of white paint, the small metal one.
+> Una parola: La carne è ___: si taglia con la forchetta. → tenera = The meat is tender: you can cut it with a fork.
+! Aveva gli occhi blui come la notte. → blui > blu = His eyes were as blue as the night.
+~ È un miele che non si vanta. = It's a honey that doesn't boast.
+@ Il tramonto era… corretto. → Che cosa pensa chi parla? {Non si è emozionato | È il più bello della sua vita | Pioveva} = The sunset was… correct.
+& giallo = miele | verde = bottiglia | rosso = mattone | blu = notte
+
+### Costruisci
+È una città gentile che non si vanta. | È una città gentile, che non si vanta. | È una città gentile e non si vanta. = It's a kind town that doesn't boast.
+Di sera la strada diventa di un giallo timido. | La sera la strada diventa di un giallo timido. | Di sera la via diventa di un giallo timido. | La sera la via diventa di un giallo timido. = In the evening the street turns a shy yellow.
+Cadeva una pioggia distratta. | Scendeva una pioggia distratta. | Veniva giù una pioggia distratta. = An absent-minded rain was falling.
+Ho comprato due maglioni verde bottiglia. | Ho preso due maglioni verde bottiglia. = I bought two bottle-green jumpers.
+Sotto i balconi ci sono leoni e sirene. | Ci sono leoni e sirene sotto i balconi. = Under the balconies there are lions and mermaids.
+Un aggettivo solo, ma quello giusto. | Un solo aggettivo, ma quello giusto. = Just one adjective, but the right one.
+
+## 298 | I leoni di Favignana | Ascesa e caduta: la saga
+img: lampedusa
+goal: Raccontare come una famiglia sale, brilla e cade.
+breve: Salire: ***farsi un nome, venire dal nulla*** · Cadere: ***perdere colpi, andare in rovina***
+breve: ***dalle stelle alle stalle***
+breve: Uno sguardo avanti dal passato: *Avevano tutto. **Avrebbero perso** tutto.*
+vedi: ref:r002, gym:g09
+ok: Franca
+parla: La storia di un negozio, di una squadra o di un cantante: dal nulla alla cima, e poi giù. Usa almeno un «sarebbe» o un «avrebbe».
+
+### Storia
+Signore e signori, buonasera. Questa sera va all'*asta* una famiglia. = Ladies and gentlemen, good evening. Tonight a family goes up for auction.
+
+Primo lotto: una bottega di spezie. Palermo, 1799. Il *capostipite* è un calabrese, Paolo Florio, e vende il chinino, buono per la *febbre*. Come insegna, un leone che beve. Chi offre? Solo dieci? Peccato: viene tutto da qui. = First lot: a spice shop. Palermo, 1799. The founder of the family is a Calabrian, Paolo Florio, and he sells quinine, good for fevers. For a sign, a lion drinking. Any bids? Only ten? Pity: everything comes from here.
+
+Secondo lotto: il marsala, il tabacco, le navi. L'*erede*, Vincenzo, si fa un nome in tutto il Mediterraneo. = Second lot: marsala, tobacco, ships. The heir, Vincenzo, makes a name for himself all over the Mediterranean.
+
+Terzo lotto: un'isola. Nel 1874 Ignazio, il nipote, compra Favignana con tutto il mare che ha intorno. Ci costruisce una fabbrica: *tonno* sott'olio, in *scatolette|la scatoletta*. = Third lot: an island. In 1874 Ignazio, the grandson, buys Favignana with all the sea around it. He builds a factory there: tuna in oil, in tins.
+
+Quarto lotto: due fili di *perle|la perla*. Sono di donna Franca, la moglie del quarto Florio. Alla loro tavola si siedono re e imperatori. Siamo in cima, signori: ammirate il panorama. = Fourth lot: two strings of pearls. They belong to Donna Franca, the wife of the fourth Florio. Kings and emperors sit at their table. We're at the top, ladies and gentlemen: admire the view.
+
+Quinto lotto: i debiti. Nessuno alza la mano? = Fifth lot: the debts. Nobody's raising a hand?
+Avevano avuto novantanove navi. Sarebbero morti, lui e lei, senza più niente. = They had once had ninety-nine ships. They would die, he and she, with nothing left.
+
+Ultimo lotto: il leone. No, signori, il leone non è in vendita. Beve ancora, sulle etichette. = Last lot: the lion. No, ladies and gentlemen, the lion isn't for sale. It's still drinking, on the labels.
+? Come comincia la fortuna dei Florio? {Con una bottega di spezie | Con un'isola | Con un filo di perle}
+? In quale lotto la famiglia è al massimo? {Nel quarto | Nel primo | Nel quinto}
+? Che cosa resta, alla fine? {Il leone sulle etichette | Le novantanove navi | Le perle}
+
+### Lingua
+#### Su e giù
+| salire | in cima | scendere |
+|---|---|---|
+| **venire dal nulla** | **essere all'apice** | **perdere colpi** |
+| **farsi un nome** | **nuotare nell'oro** | **indebitarsi** |
+| **ingrandirsi** | | **andare in rovina** |
+- In quattro parole: ***dalle stelle alle stalle***. (Il contrario si dice meno: capita di rado.)
+---
+#### Il futuro visto dal passato
+Chi racconta una saga sa già come finisce, e ogni tanto ce lo sussurra:
+- *Avevano novantanove navi. **Sarebbero morti** senza più niente.*
+- *Nessuno immaginava che un giorno **avrebbero perso** tutto.*
+- *Era un bambino magro. Trent'anni dopo **avrebbe comprato** mezza città.*
+Sempre il condizionale **passato**, mai *~~nessuno immaginava che perderebbero~~*.
+---
+#### I giunti della saga
+***di padre in figlio** · **da una generazione all'altra** · **da allora in poi** · **col passare degli anni***
+
+> Si dice che il nonno costruisca, il padre conservi e il nipote spenda. Di solito lo dice il nonno.
+
+### Parole
+l'asta = auction; pole [f; andare all'asta]
+il capostipite = founder of a family [m]
+la febbre = fever, temperature [f; avere la febbre]
+l'erede = heir [mf; ereditare]
+il tonno = tuna [m]
+la scatoletta = (small) tin [f; una scatoletta di tonno]
+la perla = pearl [f]
+
+### Esercizi
+? Aveva tre ville, ora dorme da un amico: dalle stelle ___. {alle stalle | alle stelle | alle strade} = He had three villas, now he sleeps at a friend's: from riches to rags.
+? Nessuno immaginava che un giorno ___ tutto. {avrebbero perso | perderebbero | perderanno} = Nobody imagined that one day they would lose everything.
+? Chi è il capostipite di una famiglia? {Il primo | L'ultimo | Il più ricco} = Who is the founder of a family?
+? L'attore non è più quello di una volta: ___. {perde colpi | nuota nell'oro | si fa un nome} = The actor isn't what he used to be: he's losing his touch.
+? In quella casa la ricetta passa di padre in ___. {figlio | nonno | nipoti} = In that family the recipe is handed down from father to son.
+> Il verbo: Era un ragazzo povero. Trent'anni dopo ___ (comprare) mezza città. → avrebbe comprato = He was a poor boy. Thirty years later he would buy half the town.
+> Una parola: Ha trentanove di ___: chiama il medico. → febbre = He's got a temperature of thirty-nine: call the doctor.
+> Una parola: È venuto dal ___: non aveva una lira. → nulla / niente = He came from nothing: he didn't have a penny.
+! Tutti pensavano che la banca fallirebbe. → fallirebbe > sarebbe fallita = Everybody thought the bank would fail.
+~ Questa sera va all'asta una famiglia. = Tonight a family goes up for auction.
+@ Quelli lì nuotano nell'oro. → Come sono? {Ricchissimi | Bagnati | Bravi in piscina} = Those people are rolling in money.
+& farsi un nome = Diventare famosi | all'apice = Nel punto più alto | perdere colpi = Non essere più bravi come prima | indebitarsi = Dover restituire dei soldi
+
+### Costruisci
+Venne dal nulla e si fece un nome. | È venuto dal nulla e si è fatto un nome. | Veniva dal nulla e si fece un nome. = He came from nothing and made a name for himself.
+Nessuno immaginava che avrebbero perso tutto. | Nessuno si immaginava che avrebbero perso tutto. | Nessuno immaginava che loro avrebbero perso tutto. = Nobody imagined they would lose everything.
+Dieci anni dopo sarebbe tornato ricco. | Dieci anni dopo sarebbe ritornato ricco. | Sarebbe tornato ricco dieci anni dopo. = Ten years later he would come back rich. (storytelling)
+Il segreto passa di padre in figlio. | Il segreto si tramanda di padre in figlio. = The secret is handed down from father to son.
+Il quadro è andato all'asta. | Il quadro è stato messo all'asta. | Hanno messo il quadro all'asta. = The painting went up for auction.
+Il leone non è in vendita. = The lion isn't for sale.
+
+## 299 | I bambini delle zolfare | Denunciare: il reportage
+img: tempio
+goal: Denunciare con i fatti, e dire sempre chi è stato.
+breve: Una persona, un numero, una data. L'indignazione la mette chi legge.
+breve: Nasconde: *Sono stati commessi errori.* · Dice: ***Il direttore ha sbagliato.***
+breve: ***fare luce su, insabbiare, sfruttare, puntare il dito contro***
+vedi: gym:g08, ref:r005
+ok: lire
+parla: Racconta un'ingiustizia che hai visto: una persona, un numero, un fatto. Nessun aggettivo.
+
+### Storia
+Angelo pesa ventidue chili. Il sacco che porta in spalla ne pesa venticinque. = Angelo weighs twenty-two kilos. The sack he carries on his shoulders weighs twenty-five.
+
+Ha nove anni. È sceso prima dell'alba, con una *lanterna* a olio, per una scala tagliata nella roccia. I gradini non li hanno fatti per lui: gli arrivano al ginocchio. In fondo prende il minerale, lo carica, risale. Poi ricomincia, fino a sera. Laggiù fa così caldo che si lavora nudi, e l'aria sa di uova marce. È lo *zolfo*. = He's nine. He went down before dawn, with an oil lantern, by a staircase cut into the rock. The steps weren't made for him: they come up to his knees. At the bottom he picks up the ore, loads it, climbs back up. Then he starts again, until evening. It's so hot down there that people work naked, and the air smells of rotten eggs. It's the sulphur.
+
+Suo padre ha ricevuto centocinquanta lire. Lo chiamano «soccorso morto»: è un *anticipo* sul lavoro del figlio. Finché il debito non è pagato, Angelo appartiene all'uomo che scava. Con la paga di un bambino ci vorranno anni. In paese nessuno dice *sfruttare*, nessuno dice *schiavitù|la schiavitù*. Dicono «aiuto». = His father received a hundred and fifty lire. They call it "soccorso morto", dead relief: it's an advance on his son's work. Until the debt is paid, Angelo belongs to the man who digs. On a child's pay it will take years. In the village nobody says exploit, nobody says slavery. They say "help".
+
+Dal 1886 la legge vieta la miniera prima dei dieci anni. Quando qualcuno viene a controllare, Angelo ne ha dieci. = Since 1886 the law has banned the mine for children under ten. When somebody comes to check, Angelo is ten.
+
+Con il suo zolfo si fanno i *fiammiferi|il fiammifero*. Li accendono a Londra, a Parigi, a Milano, e dura un attimo. = His sulphur goes into matches. They strike them in London, in Paris, in Milan, and it lasts a moment.
+
+(Angelo è inventato. Il sacco, il debito e la legge sono veri.) = (Angelo is invented. The sack, the debt and the law are real.)
+? Perché Angelo non può andarsene? {La famiglia deve restituire dei soldi | Gli piace la miniera | Ha perso la lanterna}
+? «Quando qualcuno viene a controllare, Angelo ne ha dieci.» Che cosa succede? {Mentono sulla sua età | È il suo compleanno | La legge cambia}
+? Perché il testo finisce con i fiammiferi? {Ci mette dentro la storia: li accendiamo noi | Per spiegare la chimica | Per fare un po' di pubblicità}
+
+### Lingua
+#### Come si denuncia senza gridare
+1. **Una persona**, non una folla: *Angelo pesa ventidue chili.*
+2. **Un numero** che si può controllare.
+3. **La parola degli altri**, così com'è: *Dicono «aiuto».*
+4. **Chi legge**, dentro la scena: *li accendono a Londra, a Milano.*
+5. *Vergognoso* e *inaccettabile* restano nella penna: li deve pensare chi legge.
+---
+#### Chi è stato? Frasi che nascondono
+| nasconde | dice |
+|---|---|
+| *Sono stati commessi degli errori.* | ***Il direttore** ha sbagliato.* |
+| *Si è verificato un crollo.* | ***L'impresa** non ha controllato i pilastri.* |
+| *C'è stato un ritardo nei soccorsi.* | ***Nessuno** ha chiamato fino alle tre.* |
+- Il passivo senza *da*, il *si* e i nomi astratti fanno sparire il colpevole. Davanti a una frase così, chiedi: **chi?**
+---
+#### Parole da reportage
+- ***sfruttare** qualcuno* · ***documentare** un abuso* · ***fare luce su** un caso*
+- ***insabbiare** un'inchiesta*: coprirla di sabbia, perché nessuno la trovi
+
+> Un reportage non dice al lettore che cosa provare. Gli toglie le scuse per non provarlo.
+
+### Parole
+la lanterna = lantern [f]
+lo zolfo = sulphur [m; la zolfara, sulphur mine]
+l'anticipo = advance (payment) [m; in anticipo, early]
+sfruttare = to exploit; to make the most of [v; lo sfruttamento]
+la schiavitù = slavery [f]
+il fiammifero = match (for lighting) [m]
+
+### Esercizi
+? Quale frase dice chi è stato? {La fabbrica ha avvelenato il fiume. | Il fiume è stato avvelenato. | Si è verificato un avvelenamento.} = Which sentence says who did it?
+? «Sono stati commessi degli errori.» Che cosa manca? {Chi li ha commessi | Il verbo | Il plurale} = "Mistakes were made." What's missing?
+? Dopo dieci anni un giudice ha fatto ___ sul caso. {luce | finta | fuoco} = Ten years later a judge shed light on the case.
+? L'inchiesta è stata ___: i documenti sono spariti. {insabbiata | asciugata | annaffiata} = The investigation was covered up: the documents have vanished.
+? Il treno era in ___: siamo arrivati prima del previsto. {anticipo | ritardo | fondo} = The train was early: we arrived sooner than expected.
+> Il verbo (passato prossimo): Il padrone ___ (sfruttare) i bambini per anni. → ha sfruttato = The owner exploited the children for years.
+> Di' chi è stato: *Le lettere non sono state lette.* (il ministro) → Il ministro non ___ le lettere. → ha letto = The letters weren't read. The minister didn't read the letters.
+> Una parola: Hai un ___? Devo accendere la candela. → fiammifero = Have you got a match? I need to light the candle.
+! La legge vieta ai bambini a lavorare. → a lavorare > di lavorare = The law forbids children to work.
+~ In paese nessuno dice schiavitù: dicono aiuto. = In the village nobody says slavery: they say help.
+@ L'ispettore ha chiuso un occhio. → Che cosa ha fatto? {Ha finto di non vedere | Si è addormentato | Ha scoperto tutto} = The inspector turned a blind eye.
+& documentare = Raccogliere le prove | insabbiare = Nascondere un'inchiesta | sfruttare = Guadagnare sul lavoro degli altri | fare luce = Cercare la verità
+
+### Costruisci
+Sono stati commessi degli errori. Da chi? | Sono stati commessi errori. Da chi? | Sono stati fatti degli errori. Da chi? = Mistakes were made. By whom?
+Finché il debito non sarà pagato, non sarà libero. | Finché il debito non è pagato, non sarà libero. | Finché non sarà pagato il debito, non sarà libero. = Until the debt is paid, he won't be free.
+Chi compra queste scarpe non sa chi le ha fatte. | Chi compra queste scarpe non sa chi le abbia fatte. | Chi compra queste scarpe non sa chi le fa. = Whoever buys these shoes doesn't know who made them.
+Il sacco pesava più di lui. | Il sacco era più pesante di lui. = The sack weighed more than he did.
+Nessuno la chiamava schiavitù. = Nobody called it slavery.
+Il ministro ha chiuso un occhio. | La ministra ha chiuso un occhio. = The minister turned a blind eye.
+
+## 300 | Frutti di pasta di mandorle | Si prende, prendete, prendere: la lingua delle ricette
+img: cassata
+goal: Leggere, scrivere e raccontare una ricetta in quattro modi.
+breve: ***Si prendono** le mandorle, **si tritano**.* (il verbo va d'accordo con le mandorle)
+breve: ***Prendete**… · **Prendi**… · **Prendere**…*
+breve: *q.b. = **quanto basta** · **a occhio** · **a piacere** · **un filo** d'olio, **una noce** di burro*
+vedi: luogo:cassata, gym:g08, lettura:l09
+parla: Detta la ricetta di un piatto che sai fare. Poi ripetila come farebbe tua nonna: senza una sola quantità.
+
+### Storia
+La *ruota* era un armadietto di legno che girava dentro il muro del *convento*. Tu ci mettevi i soldi, la monaca ci metteva i dolci. Lei, non la vedevi mai. = The ruota was a little wooden cupboard that turned inside the convent wall. You put the money in, the nun put the sweets in. Her, you never saw.
+
+«Buongiorno, madre. Sono un *pasticciere*. Vorrei la ricetta della vostra frutta di mandorle.» = "Good morning, Mother. I'm a pastry chef. I'd like the recipe for your almond fruit."
+Silenzio. Poi un sospiro. = Silence. Then a sigh.
+«Si prendono le mandorle.» = "One takes the almonds."
+«Quante?» = "How many?"
+«*Quanto basta*. Si tritano, e si aggiunge lo zucchero.» = "As many as you need. One grinds them, and adds the sugar."
+«Quanto?» = "How much?"
+«Quello che ci vuole. Poi *si impasta|impastare*, finché è pronto.» = "As much as it takes. Then one kneads, until it's ready."
+«E come si capisce quando è pronto?» = "And how does one tell when it's ready?"
+«Si capisce.» = "One can tell."
+
+In compenso, gli raccontò tutto di quel re. Doveva venire in visita, ma era inverno e l'orto era nudo. Allora le monache fecero arance, pesche e *fichi|il fico* di mandorla, e li appesero ai rami con un filo. Il re ne staccò uno, lo morse e si guardò intorno. = By way of compensation, she told him all about that king. He was due to visit, but it was winter and the garden was bare. So the nuns made oranges, peaches and figs out of almonds, and hung them on the branches with thread. The king picked one, bit into it and looked around.
+«E poi?» = "And then?"
+«E poi niente. Sono novecento anni che ce la chiedono.» = "And then nothing. People have been asking us for it for nine hundred years."
+
+La ruota girò. Dentro c'era un fico perfetto, con una goccia di zucchero sulla pelle. = The ruota turned. Inside there was a perfect fig, with a drop of sugar on its skin.
+La ricetta era tutta lì. Bastava non mangiarla. = The whole recipe was there. All he had to do was not eat it.
+? Perché il pasticciere non impara la ricetta? {La monaca risponde senza dire niente | Non parla italiano | La ruota si rompe}
+? Che cosa succede nella storia del re? {Le monache appendono ai rami frutti finti | Il re porta le arance | L'orto fiorisce d'inverno}
+? Perché «bastava non mangiarla»? {Studiando il dolce poteva capire come era fatto | Il fico era vero | Era avvelenato}
+
+### Lingua
+#### Quattro modi di dare ordini a una mandorla
+| chi parla | come |
+|---|---|
+| la monaca, il ricettario | ***Si prendono** le mandorle, **si tritano*** |
+| la scatola, il sito | ***Prendere** le mandorle, **tritarle*** |
+| l'amica, il video | ***Prendi** le mandorle, **tritale*** |
+| i vecchi libri di cucina | ***Prendete** le mandorle, **tritatele*** |
+- Con il *si* il verbo va d'accordo: *si aggiunge **lo zucchero***, ma *si aggiungono **le uova***.
+- Scegline uno e non cambiarlo a metà: la torta non se ne accorge, il lettore sì.
+---
+#### Misure senza numeri
+- ***q.b.***, *quanto basta*: tutta la filosofia della cucina italiana in tre lettere
+- ***a occhio**, **a piacere***
+- ***un filo** d'olio, **una noce** di burro, **un pizzico** di sale, **uno spicchio** d'aglio*
+---
+#### Finché, fino a
+- *Mescolate **finché** la crema **non** è liscia. / **fino a ottenere** una crema liscia.*
+- *Lasciate **riposare** un'ora. Cuocete **a fuoco lento**.*
+
+> Del re la leggenda non dice il nome: per qualcuno era un papa. Per le monache era un cliente. Oggi è il giorno 300: dolce obbligatorio, dose q.b.
+
+### Parole
+la ruota = wheel; revolving hatch (in a convent) [f]
+il convento = convent, monastery [m]
+il pasticciere = pastry chef [m; la pasticciera; la pasticceria]
+quanto basta = as much as needed, to taste [espr; in recipes: q.b.]
+impastare = to knead, to mix [v; l'impasto]
+il fico = fig; fig tree [m; plurale fichi]
+
+### Esercizi
+? Si ___ le uova una alla volta. {aggiungono | aggiunge | aggiungete} = You add the eggs one at a time.
+? Che cosa si legge, di solito, su una scatola? {Conservare in un luogo asciutto | Conserva, amico mio | Conserveremmo volentieri} = What do you usually read on a box?
+? «Sale q.b.» Quanto sale? {Quanto serve | Quattro grammi | Niente} = "Salt to taste." How much salt?
+? Aggiungi una ___ di burro. {noce | goccia | manica} = Add a knob of butter.
+? Mia nonna non pesava niente: faceva tutto a ___. {occhio | orecchio | mano libera} = My grandmother never weighed anything: she did it all by eye.
+> Il verbo (voi): ___ (prendere) le mandorle e tritatele. → Prendete = Take the almonds and grind them.
+> Il verbo con «si»: Le mele ___ (tagliare) a fette. → si tagliano = The apples are cut into slices.
+> Una parola: Un ___ d'olio, e il piatto è pronto. → filo = A drizzle of oil, and the dish is ready.
+! Si aggiunge le uova e si mescola. → aggiunge > aggiungono = You add the eggs and stir.
+~ Poi si impasta, finché è pronto. = Then you knead, until it's ready.
+@ «Quanto zucchero?» «Quello che ci vuole.» → Che informazione dà? {Nessuna | Duecento grammi | Una tazza} = "How much sugar?" "As much as it takes."
+& un filo = d'olio | una noce = di burro | un pizzico = di sale | uno spicchio = d'aglio
+
+### Costruisci
+Quanto sale? Quanto basta. = How much salt? As much as you need.
+Si prendono le mandorle e si tritano. | Si prendono le mandorle, poi si tritano. = You take the almonds and grind them. (use «si»)
+Come si capisce quando è pronto? | Come si capisce quand'è pronto? | Da cosa si capisce quando è pronto? = How can you tell when it's ready?
+Mia nonna faceva tutto a occhio. | Mia nonna faceva tutto quanto a occhio. = My grandmother did everything by eye.
+Mescolate finché la crema non è liscia. | Mescolate finché la crema è liscia. | Mescolate fino a ottenere una crema liscia. = Stir until the cream is smooth. (to several people)
+Bastava non mangiarlo. | Bastava che non lo mangiasse. = All he had to do was not eat it. (il fico)
+
+## 301 | Ripasso della settimana 43
+img: scaladeiturchi
+
+### Romanzo | 43 | Il Cretto | Gibellina
+Da lontano sembrava neve. Da vicino era cemento: onde bianche, alte quasi quanto me, tagliate da corridoi stretti, su tutta la collina. = From a distance it looked like snow. Up close it was concrete: white waves, almost as tall as me, cut by narrow corridors, over the whole hillside.
+
+«Il paese è qui sotto» disse Nina. «Quello che ne restava. Un artista l'ha coperto così, come si copre uno che dorme.» = "The village is under here," said Nina. "What was left of it. An artist covered it like this, the way you cover someone who's asleep."
+I corridoi erano le strade. Lei le prendeva senza guardare: la scuola, il forno, la zia Peppina. Salutava, perfino. = The corridors were the streets. She took them without looking: the school, the baker's, Aunt Peppina's. She even said hello.
+
+Quando era venuto il terremoto, nel gennaio del '68, aveva nove anni. A marzo, nelle baracche, si era presentato un signore con i baffi e un registratore. = When the earthquake came, in January '68, she was nine. In March, at the huts, a gentleman had turned up with a moustache and a tape recorder.
+«Tutti ci chiedevano che cosa avevamo perso. Lui no. Lui ci chiese che rumore faceva la nostra strada.» = "Everyone asked us what we had lost. Not him. He asked us what noise our street used to make."
+«E voi?» = "And you?"
+«E noi l'abbiamo fatto.» = "We made it."
+
+Il nastro non aveva numero: non era uno dei diciannove. Andrea appoggiò la macchina in mezzo a quella che era stata la strada di Nina. Una donna disse: «Questa è la mia porta», e fece la porta, con la bocca: un cigolio. Un uomo era il forno. Due bambini erano le galline. Qualcuno, in fondo, era la campana. = The tape had no number: it wasn't one of the nineteen. Andrea set the machine down in the middle of what had been Nina's street. A woman said: "This is my door," and did the door, with her mouth: a creak. A man was the bakery. Two children were the hens. Somebody, at the back, was the bell.
+
+Per quattro minuti la strada tornò a casa. Poi il nastro finì, e il bianco si richiuse. = For four minutes the street came home. Then the tape ended, and the white closed over again.
+Mio padre teneva una mano sul cemento, come si fa con chi ha la febbre. = My father was resting a hand on the concrete, the way you do with someone who has a fever.
+
+«In tasca aveva una cartolina» disse Nina. «Già scritta, senza francobollo. Io ero curiosa. Perché non la spedisci? E lui: questa non si spedisce. Questa si consegna.» = "He had a postcard in his pocket," said Nina. "Already written, no stamp. I was curious. Why don't you post it? And he said: this one you don't post. This one you deliver."
+Contai, anche se lo sapevo a memoria. Nella scatola di latta le cartoline erano diciannove. = I counted, although I knew it by heart. In the tin box there were nineteen postcards.
+? Che cosa sono i corridoi bianchi? {Le vecchie strade del paese | Un gioco per bambini | Le mura di un castello}
+? In che cosa la domanda di Tommaso è diversa? {Chiede i suoni, non le perdite | Chiede dei soldi | Chiede chi è il colpevole}
+? Che cosa c'è sul nastro? {La gente che imita la propria strada | Il rumore del terremoto | Una canzone d'amore}
+? Che cosa scopre Emma? {Che esiste una ventesima cartolina | Che Nina ha la bobina diciannove | Che suo padre ha la febbre}
+
+### Costruisci
+L'hanno coperto come si copre uno che dorme. | Lo hanno coperto come si copre uno che dorme. | L'hanno coperto come si copre qualcuno che dorme. = They covered it the way you cover someone who's asleep.
+Da lontano sembrava neve, da vicino era cemento. | Da lontano sembrava neve; da vicino era cemento. | Da lontano sembrava neve. Da vicino era cemento. = From a distance it looked like snow, up close it was concrete.
+Che rumore faceva la vostra strada? | La vostra strada che rumore faceva? = What noise did your street make? (to several people)
+La porta sospirava, la finestra non ne voleva sapere. | La porta sospirava; la finestra non ne voleva sapere. = The door was sighing, the window was having none of it.
+Nessuno immaginava che sarebbe tornato. | Nessuno si immaginava che sarebbe tornato. | Nessuno immaginava che lui sarebbe tornato. = Nobody imagined he would come back.
+Questa non si spedisce: si consegna. | Questa non si spedisce, si consegna. | Questa cartolina non si spedisce: si consegna. = This one you don't post: you deliver it. (la cartolina)
+
+### Tocca a te | Una ricetta che racconta una storia
+it: Scrivi una ricetta che racconta una persona: chi la faceva, quando, perché. Gli ingredienti possono anche essere impossibili. Da 120 a 190 parole.
+en: Write a recipe that tells the story of a person: who made it, when, why. The ingredients can even be impossible. From 120 to 190 words.
+- Una sola forma dall'inizio alla fine: «si prende», «prendere» o «prendete».
+- Almeno due misure senza numeri (quanto basta, a occhio, un filo).
+- Almeno una personificazione.
+- Una frase che non parla di cibo, ma parla di quella persona.
+modello: Minestra di mio nonno Attilio, per due persone che hanno litigato. Si prende la pentola più grande, quella che fa rumore quando si tira fuori, così l'altro capisce che si cucina. Si tagliano due patate, una carota e la cipolla. Con la cipolla si può piangere quanto basta: è l'unico momento in cui nessuno fa domande. Si aggiungono i fagioli, un filo d'olio e l'acqua, a occhio. Poi si abbassa il fuoco e si aspetta. Mio nonno aspettava in piedi, di spalle, e la minestra brontolava al posto suo. Quando il profumo arriva in camera da letto, si apparecchia per due senza dire niente. Non si chiama nessuno: si fa cadere un cucchiaio. A questo punto, di solito, la porta si apre. Il sale va dimenticato apposta. Così la nonna assaggiava, alzava gli occhi e diceva: «Manca il sale». Erano le prime parole in due giorni. «Manca sempre qualcosa» rispondeva lui, e glielo passava. Si serve calda e si mangia fino in fondo. Il giorno dopo è ancora più buona.

@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–42 (dal Piemonte alla Sicilia, giorni 1–294) | scritte, controllate, provate |
-| 43–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–43 (dal Piemonte alla Sicilia, giorni 1–301) | scritte, controllate, provate |
+| 44–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 42)
+## Fili del romanzo da tenere in mano (dopo l'episodio 43)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -58,6 +58,8 @@ tabella.
   punto («Non lo so come finisce. Non me l'hanno mai detto»). Andrea scrive qualcosa sul quaderno e non dice che cosa (→ ep. 48).
 - **Ep. 42 (Palermo)**: **don Lillo**, puparo (83). Bobina n. **18**, nascosta dentro il pupo di Gano («A quello nessuno chiede mai niente»). In fondo al nastro la voce di T.:
   «Adesso tocca a te»; David si alza: «Questa è della mamma». Don Lillo: «Le parole sono di chi le dice per ultimo», e gli fa rimettere in piedi Orlando.
+- **Ep. 43 (Gibellina)**: **Nina** (9 anni nel '68, oggi 67). Nel marzo del '68 T. chiese ai superstiti nelle baracche «che rumore faceva la vostra strada», e loro lo rifecero con la bocca:
+  un nastro **senza numero** (non è uno dei diciannove). Aveva in tasca una **ventesima cartolina**, già scritta e senza francobollo: «Questa non si spedisce. Questa si consegna.» (torna nell'ep. 52).
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
@@ -76,4 +78,4 @@ Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta P
 261 Cerignola/Di Vittorio, 263 il porto di Bari, 264 la grotta di Monte Sant'Angelo, 265 Taranto, 266 Bari,
 268 Aliano (calanchi), 269 il Vulture, 270 Venosa, 271 Craco, 272 Tricarico,
 274 Sibari, 275 Riace, 276 Stilo, 277 lo Stretto / Reggio, 278 Locri, 280 Scilla,
-281 Siracusa, 285 la corte di Federico II (Palermo).
+281 Siracusa, 285 la corte di Federico II (Palermo), 288 Aci Trezza, 289 Pirandello, 290 il Gattopardo, 291 Sciascia, 293 i pupi, 298 Favignana, 299 le zolfare, 301 il Cretto di Gibellina.
