@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–31 (fino all'Abruzzo, giorni 1–217) | scritte, controllate, provate |
-| 32–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–32 (moduli 1–8: dal Piemonte al Molise, giorni 1–224) | scritte, controllate, provate |
+| 33–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 31)
+## Fili del romanzo da tenere in mano (dopo l'episodio 32)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -24,6 +24,11 @@ tabella.
   Ettore, orologiaio, ha dato la bobina 13. Ep. 31 (Scanno): era **settembre** '61; T. andò a piedi fino ad Agnone con i pastori,
   tre giorni, facendo risentire alle pecore i loro campanacci. Manca il Molise perché nel '61 non era una regione, ed è la sua.
   Poi ripartì e finì il giro (cartoline 14–19); il padre morì a ottobre, mentre era in Sardegna: da qui le dimissioni del 19.
+- **Ep. 32 (Agnone)**: Filomena dà a Emma la **lettera di T. a Nora** (timbro 20 ottobre 1961, corso Casale 56), tornata indietro
+  **mai aperta**, con scritto di traverso «Partita» **in rossetto rosso** (Adele: Emma lo capisce, pensa al tovagliolo piegato
+  dell'ep. 2; Nora partì solo nel '62). «Non è mia, e non è tua. Portala.» Emma NON la apre: si apre con T. nell'ep. 52.
+  **T. è vivo**: ogni notte di Natale il telefono di Filomena squilla e qualcuno fischia, anche l'anno scorso. Da usare nell'ep. 51:
+  quest'anno a Natale il telefono non squilla, e così lo cercano in ospedale.
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
@@ -34,4 +39,4 @@ Giorni che usano l'immagine di un altro luogo, da sostituire quando si fanno que
 Castello, 157 Recanati, 158 Rossini, 159 Montessori, 160 Fabriano, 162 Ancona, 163 Loreto, 164 Castelfidardo, 165
 Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta Pia, 193 Pasolini, 194 Testaccio,
 199 Agro Pontino, 200 Montecassino, 201 e 203 Ventotene, 205 Collemaggio, 206 Sulmona, 207 D'Annunzio, 208 e 210 L'Aquila,
-209 l'orso, 211 Fontamara (Marsica), 212 Fucino, 213 trabocchi, 214 Marcinelle, 217 Scanno.
+209 l'orso, 211 Fontamara (Marsica), 212 Fucino, 213 trabocchi, 214 Marcinelle, 217 Scanno, 218–219 e 221–224 Molise (223 Civita va bene).

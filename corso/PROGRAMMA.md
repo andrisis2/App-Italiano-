@@ -102,7 +102,7 @@ sono quelli della settimana.
 | 29 L'isola | Ventotene | T. registrò il mare degli esiliati. Emma sull'esilio, la lingua, la nonna. |
 | 30 Novantanove rintocchi | L'Aquila | La bobina n. 13 salvata dai vigili del fuoco nel 2009. |
 | 31 La regione che manca | Scanno | Contando le cartoline: manca il Molise. Perché? |
-| 32 La lettera | Agnone | Filomena; il padre morto nell'ottobre '61; la lettera tornata indietro, mai aperta. «Andò a Torino lo stesso. Tornò e non parlò più di lei.» |
+| 32 La lettera | Agnone | Filomena; il padre morto nell'ottobre '61; la lettera tornata indietro, mai aperta, con «Partita» scritto **in rossetto**. «Andò a Torino lo stesso. Tornò e non parlò più di lei.» Tommaso è vivo: ogni Natale fischia al telefono della sorella. |
 | 33 Chi tace sta cantando | Napoli | Don Ciro, contastorie: T. dopo il '61 lavorò qui. Bobina n. 14, bruciacchiata. |
 | 34 Sotto la cenere | Ercolano | Andrea «legge» il nastro bruciato. |
 | 35 Il caffè sospeso | Napoli | Dicono che si fosse sposato con una cantante. |
@@ -121,7 +121,7 @@ sono quelli della settimana.
 | 48 Montaggio | Firenze | Con Andrea unisce le note: è la melodia della nonna, mancano le ultime. L'agenda di Gavino: «Torino, corso Casale 56». |
 | 49 La casa sul fiume | Torino | T. abita dove abitava lei. Ma la casa è chiusa. |
 | 50 La confessione di Adele | Torino | Adele racconta. |
-| 51 La monorotaia | Torino | Ogni giorno va alla vecchia stazione della monorotaia; ora è in ospedale? Natale. |
+| 51 La monorotaia | Torino | Ogni giorno va alla vecchia stazione della monorotaia. La notte di Natale il telefono di Filomena non squilla: lo cercano in ospedale. |
 | 52 Adesso tocca a te | Torino, 31 dicembre | Tommaso, la ventesima cartolina, la bobina vuota. Ascoltano insieme il messaggio di Nora. |
 
 ---
