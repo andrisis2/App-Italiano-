@@ -1,0 +1,559 @@
+# Settimana 15 | Ferrara, Ravenna e il Po | The right word | Emilia-Romagna
+
+## 99 | Ferrara, la prima città moderna | L'arrivo, la partenza: il nome al posto del verbo
+img: piazza
+goal: Swap a whole clause for a noun, the way Italian newspapers and good writers do.
+breve: *Dopo che Marta è partita* → ***Dopo la partenza** di Marta*. *Quando apre il museo* → ***All'apertura** del museo*.
+breve: Many have no suffix: *l'arrivo, il ritorno, l'aumento, il calo, il crollo, l'acquisto, la vendita*.
+breve: Headlines love them: ***Aumento** dei prezzi, **rinvio** della partita*.
+vedi: gym:g11, ref:r008
+parla: Se dovessi raddoppiare la tua città, che cosa ci metteresti nella parte nuova?
+
+### Storia
+Ferrara, 1492. = Ferrara, 1492.
+RADDOPPIO DELLA CITTÀ, IL DUCA CONFERMA. = CITY TO DOUBLE IN SIZE, DUKE CONFIRMS.
+Dal nostro *inviato*. = From our correspondent.
+L'annuncio di Ercole d'Este ha provocato l'entusiasmo dei nobili e la rabbia dei contadini, preoccupati per la perdita degli *orti*. = Ercole d'Este's announcement has provoked the enthusiasm of the nobles and the anger of the peasants, worried about the loss of their vegetable gardens.
+Con la costruzione delle nuove mura e l'apertura di strade larghe e *dritte*, Ferrara diventerà grande più del doppio. = With the building of new walls and the opening of wide, straight streets, Ferrara will more than double in size.
+«Prima le strade, poi le case» spiega l'architetto, Biagio Rossetti. = "First the streets, then the houses," explains the architect, Biagio Rossetti.
+In Europa, finora, si era sempre fatto il contrario. = In Europe, until now, it had always been done the other way round.
+
+Ferrara, 1598. = Ferrara, 1598.
+PARTENZA DELL'ULTIMO DUCA. = LAST DUKE LEAVES.
+Dopo la morte di Alfonso, senza figli, la città passa al papa. = After the death of Alfonso, who had no children, the city passes to the Pope.
+La corte ha caricato sui carri quadri, libri e cani. = The court has loaded paintings, books and dogs on to the carts.
+Nelle strade nuove, larghe e vuote, cresce già l'*erba*. = In the new streets, wide and empty, grass is already growing.
+
+Ferrara, oggi. = Ferrara, today.
+RITORNO DELLA BICICLETTA? NON SE N'ERA MAI ANDATA. = RETURN OF THE BICYCLE? IT HAD NEVER GONE AWAY.
+Le strade dritte del duca sono perfette per *pedalare*. = The duke's straight streets are perfect for cycling.
+Per la *scomparsa* di una bicicletta, invece, inutile telefonare al giornale: succede tutti i giorni. = As for the disappearance of a bicycle, however, it's no use phoning the paper: it happens every day.
+? Che cosa c'era di moderno nel progetto di Rossetti? {Prima si tracciavano le strade, poi si costruiva | Si usava il cemento | Non c'erano mura}
+? Perché nel 1598 la corte partì? {Il duca morì senza figli e la città andò al papa | Ci fu un terremoto | Perse una guerra}
+? Che cosa succede ogni giorno a Ferrara? {Rubano qualche bicicletta | Aprono una strada | Arriva un duca}
+
+### Lingua
+#### From clause to noun
+
+| Clause | Noun |
+|---|---|
+| *Dopo che il duca **partì**…* | *Dopo **la partenza** del duca…* |
+| *Prima che il negozio **apra**…* | *Prima **dell'apertura** del negozio…* |
+| *Quando **sono tornata**…* | *Al mio **ritorno**…* |
+| *Poiché i prezzi **sono aumentati**…* | *Per **l'aumento** dei prezzi…* |
+
+No subjunctive, no tenses: that's why newspapers love them. Too many of them, though, and your prose turns to stone. One per sentence is plenty.
+---
+#### The ones to know
+
+- up and down: ***l'aumento, la crescita, il calo, il crollo***
+- business: ***l'acquisto, la vendita, il pagamento, la spesa***
+- life: ***la nascita, il matrimonio, la scomparsa*** (a gentle word for *la morte*)
+- plans: ***l'inizio, il rinvio, la fine, la riuscita***
+
+> *Al mio arrivo, al suo ritorno, alla partenza*: **a** + noun = *when*.
+> *La **riuscita*** = success, how something turns out. Not an exit!
+
+### Parole
+l'inviato = (special) correspondent [m; l'inviata; from inviare, to send]
+l'orto = vegetable garden [m; the flower garden is il giardino]
+dritto = straight [agg; vada sempre dritto, go straight on]
+l'erba = grass [f; le erbe, herbs]
+pedalare = to pedal, to cycle [v; il pedale]
+la scomparsa = disappearance; passing, death [f; scomparire]
+
+### Esercizi
+? Dopo la ___ dei figli la casa sembrava enorme. {partenza | partita | partizione} = After the children left, the house seemed enormous. // La partita is a match.
+? L'___ dei prezzi preoccupa le famiglie. {aumento | aumentazione | aumentata} = The rise in prices is worrying families.
+? Al mio ___ ho trovato la porta aperta. {ritorno | ritornamento | ritornata} = On my return I found the door open.
+? È stato annunciato il ___ della partita per neve. {rinvio | rinviamento | rinviato} = The postponement of the match because of snow has been announced.
+> Con un nome: Prima che il film cominci, spegni il telefono. → Prima dell'___ del film, spegni il telefono. → inizio = Before the film starts, turn off your phone.
+> Con un nome: Quando sono arrivata pioveva. → Al mio ___ pioveva. → arrivo = When I arrived it was raining.
+> Con un nome: Hanno venduto la casa: è stato un errore. → La ___ della casa è stata un errore. → vendita = Selling the house was a mistake.
+! Dopo la crescenza dell'azienda hanno assunto cento persone. → crescenza > crescita = After the company's growth they took on a hundred people.
+~ Alla chiusura del museo restarono soltanto i custodi. = When the museum closed only the attendants were left.
+@ Vada sempre dritto fino al semaforo. → Che cosa devo fare? {Non girare | Girare subito | Tornare indietro} = Go straight on as far as the traffic lights.
+& arrivare = l'arrivo | crescere = la crescita | vendere = la vendita | nascere = la nascita
+
+### Costruisci
+Dopo l'arrivo degli ospiti nessuno trovava più il gatto. | Dopo l'arrivo degli ospiti il gatto non si trovava più. = After the guests' arrival nobody could find the cat any more.
+Il rinvio della riunione mi ha salvato la giornata. = The postponement of the meeting saved my day.
+Con l'apertura del nuovo ponte ci mettiamo dieci minuti. | Con l'apertura del nuovo ponte ci vogliono dieci minuti. = With the opening of the new bridge it takes us ten minutes.
+La nonna ha un orto piccolo ma pieno di sorprese. = Grandma has a small vegetable garden, but it's full of surprises.
+Mi hanno rubato la bicicletta: vado a piedi. = My bike's been stolen: I'm going on foot.
+Al nostro ritorno l'erba era alta un metro. = When we got back the grass was a metre high.
+
+## 100 | Lucrezia Borgia, la leggenda nera | Prendere una decisione, dare un'occhiata
+img: piazza
+goal: Pick the right verb for the noun: fare, dare, prendere, mettere — never a word-for-word guess.
+breve: **Prendere** *una decisione, sonno, in giro* · **Fare** *una domanda, paura, finta, bella figura*.
+breve: **Dare** *un'occhiata, fastidio, retta, la colpa* · **Mettere** *in ordine, alla prova, da parte*.
+breve: English often differs: *to **have** a look* = ***dare** un'occhiata*; *to **take** a photo* = ***fare** una foto*.
+vedi: gym:g08, ref:r007
+parla: Quale personaggio storico, secondo te, ha una cattiva fama che non merita? Difendilo in tribunale.
+
+### Storia
+«*Imputata*, si alzi. Nome?» = "Defendant, please rise. Name?"
+«Lucrezia Borgia, duchessa di Ferrara.» = "Lucrezia Borgia, Duchess of Ferrara."
+«È accusata di aver avvelenato mezza Italia.» = "You are accused of having poisoned half of Italy."
+«Posso fare una domanda? Chi, esattamente?» = "May I ask a question? Who, exactly?"
+Il giudice diede un'occhiata alle carte. = The judge had a look at the papers.
+«Qui… non c'è scritto.» = "It… doesn't say here."
+
+L'avvocato prese la parola. = Counsel took the floor.
+«Signori, suo padre, il papa, prendeva le decisioni; lei prendeva i mariti. A tredici anni il primo. Quando non serviva più, gli fecero firmare che era *impotente*. Il secondo lo fece uccidere suo fratello. Nessuno le chiese mai un parere.» = "Gentlemen, her father, the Pope, made the decisions; she took the husbands. The first at thirteen. When he was no longer useful, they made him sign that he was impotent. The second was killed by order of her brother. Nobody ever asked her opinion."
+
+«E il *veleno*?» = "And the poison?"
+«Il veleno lo ha messo Victor Hugo, tre secoli dopo, in una commedia; Donizetti ci ha messo la musica.» = "The poison was put in by Victor Hugo, three centuries later, in a play; Donizetti added the music."
+«E a Ferrara che cosa faceva?» = "And what did she do in Ferrara?"
+«Governava, quando il duca era in guerra. *Prosciugava|prosciugare* paludi, aiutava i poveri, scriveva lettere a un poeta. Pare che Lord Byron le abbia rubato un capello biondo da una *vetrinetta*: è questo, credetemi, l'unico delitto della storia.» = "She governed, when the duke was at war. She drained marshes, helped the poor, wrote letters to a poet. It seems Lord Byron stole one of her blonde hairs from a display case: that, believe me, is the only crime in this story."
+
+Il giudice si mise gli occhiali. = The judge put on his glasses.
+«Assolta. Ma la *calunnia* resterà.» = "Acquitted. But the slander will stick."
+«Lo so» disse lei. «Ci ho *fatto il callo*.» = "I know," she said. "I've got used to it."
+? Chi ha creato la fama di avvelenatrice? {La letteratura e l'opera | I documenti del tempo | Suo marito}
+? Che cosa faceva davvero a Ferrara? {Governava e aiutava i poveri | Preparava veleni | Cantava}
+? Che cosa rubò Byron? {Un capello | Un anello | Una lettera}
+
+### Lingua
+#### The verb you didn't expect
+You already know the nouns. What gives a foreigner away is the verb next to them.
+
+| Verb | Goes with |
+|---|---|
+| **fare** | *una domanda, una foto, un giro, una pausa, paura, colpo, finta di, bella / brutta figura* |
+| **dare** | *un'occhiata, un esame, fastidio, una mano, ragione, torto, la colpa* |
+| **prendere** | *una decisione, sonno, freddo, in giro, la parola, un impegno* |
+| **mettere** | *in ordine, da parte, alla prova, fretta, in dubbio, piede* |
+| **avere** | *ragione, torto, fretta, sonno, voglia, intenzione* |
+| **tenere** | *una lezione, un discorso, la testa alta, conto di* |
+---
+#### English traps
+
+- *to make a decision* → ***prendere** una decisione*
+- *to ask a question* → ***fare** una domanda* (✗ *chiedere una domanda*)
+- *to have a shower, a break* → ***fare** una doccia, una pausa*
+- *to give a lecture* → ***tenere** una lezione*
+- *to pay attention* → ***fare** attenzione* (or *prestare attenzione*)
+- *to take an exam* → ***dare** un esame*
+
+> *Prendere in giro* = to tease. *Fare un giro* = to go for a stroll. *Giro* is the same; the verb changes everything.
+
+### Parole
+l'imputata = defendant, accused (woman) [f; l'imputato]
+impotente = powerless; impotent [agg; l'impotenza]
+il veleno = poison [m; avvelenare; velenoso, poisonous]
+prosciugare = to drain, to dry up [v]
+la vetrinetta = display case, glass cabinet [f; la vetrina]
+la calunnia = slander [f; calunniare]
+fare il callo a = to get used to (something unpleasant) [espr; ci ho fatto il callo; il callo, callus, corn]
+
+### Esercizi
+? Posso ___ una domanda? {fare | chiedere | dire} = May I ask a question?
+? Abbiamo ___ una decisione difficile. {preso | fatto | dato} = We have made a difficult decision.
+? ___ un'occhiata a questa lettera, per favore. {Dai | Prendi | Fai} = Have a look at this letter, please.
+? Domani mia figlia ___ l'esame di storia. {dà | prende | tiene} = Tomorrow my daughter is taking her history exam.
+? Il professore ha ___ una lezione su Donizetti. {tenuto | dato via | preso} = The professor gave a lecture on Donizetti.
+> Il verbo giusto: Mio fratello mi ___ sempre in giro per il mio accento. → prende = My brother's always teasing me about my accent.
+> Il verbo giusto: Non riesco a ___ sonno. → prendere = I can't get to sleep.
+> Il verbo giusto: Se la musica ti ___ fastidio, abbasso. → dà = If the music's bothering you, I'll turn it down.
+! Ho fatto una brutta decisione. → Ho fatto > Ho preso = I made a bad decision.
+~ Ogni mese metto da parte un po' di soldi. = Every month I put aside a bit of money.
+@ Ormai ci ho fatto il callo. → Che cosa vuol dire? {Non mi dà più fastidio, ci sono abituato | Mi fanno male i piedi | Ho deciso} = I've got used to it by now.
+& fare = una foto | dare = una mano | prendere = una decisione | mettere = in ordine
+
+### Costruisci
+Prima di prendere una decisione, dai un'occhiata al contratto. | Prima di prendere una decisione, dia un'occhiata al contratto. = Before making a decision, have a look at the contract.
+Facciamo una pausa: non riesco più a stare attento. | Facciamo una pausa: non riesco più a stare attenta. = Let's take a break: I can't concentrate any more.
+Non prenderlo in giro, è molto sensibile. | Non lo prendere in giro, è molto sensibile. = Don't tease him, he's very sensitive.
+Ha fatto finta di non vedermi. = She pretended not to see me.
+Hai fatto una bellissima figura alla riunione. | Alla riunione hai fatto una bellissima figura. = You made a very good impression at the meeting.
+Il veleno più forte è la calunnia. = The strongest poison is slander.
+
+## 101 | Il giardino dei Finzi-Contini | Pioggia battente, buio pesto: nome + aggettivo
+img: piazza
+goal: Learn the adjectives that come as a pair with their noun: nebbia fitta, buio pesto, errore madornale.
+breve: Intensity isn't always *molto*: ***pioggia battente**, **sole cocente**, **freddo cane**, **fame da lupi***.
+breve: ***nebbia fitta**, **buio pesto**, **silenzio di tomba**, **sonno profondo***.
+breve: ***errore madornale**, **bugia spudorata**, **vecchia amicizia**, **ricordo vago***.
+vedi: ref:r008
+parla: C'è un libro o un film che ti ha fatto capire un pezzo di storia meglio della scuola? Quale, e perché?
+
+### Storia
+Ogni autunno qualche turista arriva a Ferrara con un libro in mano, nella *nebbia fitta*, e chiede dov'è il giardino. = Every autumn some tourist or other arrives in Ferrara with a book in hand, in the thick fog, and asks where the garden is.
+Non c'è. = There isn't one.
+O meglio, c'è a pagina ottanta. = Or rather, there is, on page eighty.
+
+Giorgio Bassani amava il tennis, Ferrara e la letteratura. = Giorgio Bassani loved tennis, Ferrara and literature.
+Nell'autunno del 1938 le leggi *razziali* gli tolsero quasi tutto: gli ebrei italiani furono *espulsi|espellere* dalle scuole, dagli uffici, dai circoli, dalle biblioteche. = In the autumn of 1938 the racial laws took nearly everything from him: Italian Jews were expelled from schools, offices, clubs, libraries.
+Lui, che stava per laurearsi, insegnò ai ragazzi cacciati dalle aule, in una scuola fatta in casa. = He, who was just about to graduate, taught the children who had been thrown out of their classrooms, in a home-made school.
+
+Vent'anni dopo scrisse un romanzo. = Twenty years later he wrote a novel.
+C'è una famiglia ricca e un po' *altezzosa*, una ragazza bionda che si chiama Micòl, e un grande cancello che si apre proprio quando tutti gli altri si chiudono: chi non può più entrare al circolo va a giocare da loro. = There's a rich and rather haughty family, a blonde girl called Micòl, and a big gate that opens just when all the others are closing: those who are no longer allowed into the club go and play at theirs.
+È un autunno di *sole splendente*, e nessuno vuole vedere il buio. = It's an autumn of brilliant sunshine, and nobody wants to see the dark.
+
+Una famiglia così esisteva davvero, ma con un giardino molto più piccolo. = There really was such a family, but with a much smaller garden.
+Dal *lager* non tornarono. = They did not come back from the camp.
+Perciò, quando un turista *insiste*, i ferraresi non ridono. = So when a tourist insists, the people of Ferrara don't laugh.
+Indicano un muro, un ramo, e dicono: «Di là». = They point to a wall, a branch, and say: "Over there."
+? Perché i turisti non trovano il giardino? {Esiste solo nel romanzo | È chiuso d'autunno | C'è troppa nebbia}
+? Che cosa fece Bassani dopo il 1938? {Insegnò agli studenti ebrei espulsi | Vinse un torneo di tennis | Lasciò l'Italia}
+? Perché i ferraresi non ridono? {Dietro il romanzo c'è una tragedia vera | Non amano i turisti | Non hanno letto il libro}
+
+### Lingua
+#### Words that travel in pairs
+Nobody says *molta pioggia forte*. Every noun has its favourite companion:
+
+| Weather | Dark & silence | People & feelings |
+|---|---|---|
+| ***pioggia battente*** | ***buio pesto*** | ***amore cieco*** |
+| ***sole cocente / splendente*** | ***nebbia fitta*** | ***odio profondo*** |
+| ***vento gelido*** | ***silenzio assoluto / di tomba*** | ***vecchia amicizia*** |
+| ***freddo pungente, freddo cane*** | ***notte fonda*** | ***fame da lupi*** |
+---
+#### Mistakes, lies, memories
+
+- ***un errore madornale / grossolano*** = a colossal mistake
+- ***una bugia spudorata*** = a barefaced lie
+- ***un ricordo vago / nitido*** = a vague / sharp memory
+- ***una differenza netta*** = a clear-cut difference
+- ***una vittoria schiacciante*** = a crushing victory
+- ***un successo strepitoso*** = a resounding success
+
+> **Before or after?** *Un **vecchio** amico* = of many years' standing; *un amico **vecchio*** = elderly. *Un **grand**'uomo* = a great man; *un uomo **grande*** = a big one. *Un **povero** ragazzo* = poor thing; *un ragazzo **povero*** = without money.
+
+### Parole
+fitto = thick, dense [agg; nebbia fitta, bosco fitto]
+razziale = racial [agg; le leggi razziali]
+espellere = to expel, to send off (in sport) [v; past participle espulso; passato remoto espulse]
+altezzoso = haughty [agg]
+splendente = shining, brilliant [agg; splendere]
+il lager = concentration camp [m; German word, invariable]
+insistere = to insist [v; past participle insistito; se insisti…]
+
+### Esercizi
+? Non vedevo le mie mani: era buio ___. {pesto | battente | cocente} = I couldn't see my hands: it was pitch dark.
+? Hanno viaggiato sotto una pioggia ___. {battente | fitta di | pesta} = They travelled in driving rain.
+? Hai fatto un errore ___! {madornale | strepitoso | cieco} = You've made a colossal mistake!
+? Marta è una ___: ci conosciamo da trent'anni. {vecchia amica | amica vecchia | amica anziana} = Marta is an old friend: we've known each other for thirty years.
+? Ho un ricordo ___ di quella casa: avevo tre anni. {vago | battente | netto} = I have a vague memory of that house: I was three.
+> L'aggettivo giusto: È una bugia ___! (senza vergogna) → spudorata = It's a barefaced lie!
+> Completa: Non mangio da ieri: ho una fame da ___. → lupi / lupo = I haven't eaten since yesterday: I'm starving.
+! Napoleone non era un grand'uomo: era alto un metro e sessantotto. → grand'uomo > uomo grande = Napoleon wasn't a big man: he was one metre sixty-eight tall.
+~ In sala c'era un silenzio di tomba. = In the hall there was deathly silence.
+@ Povero ragazzo! → Che cosa vuol dire? {Mi fa pena | Non ha soldi | È giovane} = Poor lad!
+& la nebbia = fitta | il buio = pesto | la vittoria = schiacciante | il sonno = profondo
+
+### Costruisci
+Siamo usciti con un freddo cane e una fame da lupi. = We went out in the freezing cold, absolutely starving.
+A notte fonda qualcuno bussò alla porta. | Nel cuore della notte qualcuno bussò alla porta. = In the dead of night somebody knocked at the door.
+È stato un errore madornale vendere quella casa. | Vendere quella casa è stato un errore madornale. = Selling that house was a colossal mistake.
+Il film ha avuto un successo strepitoso. = The film was a resounding success.
+Non insistere: non ne ho voglia. | Non insistere: non mi va. = Don't insist: I don't feel like it.
+Con questa nebbia fitta non si vede il cancello. = In this thick fog you can't see the gate.
+
+## 102 | Ravenna, capitale di mosaico | Sussurrare, borbottare: oltre «dire» e «fare»
+img: ravenna
+goal: Replace dire and fare with verbs that show how: sussurrare, ribattere, dipingere, scattare.
+breve: *dire* → **sussurrare, borbottare, esclamare, ribattere, sostenere, confessare, aggiungere**.
+breve: *fare* → **scattare** *una foto*, **commettere** *un errore*, **svolgere** *un lavoro*, **praticare** *uno sport*.
+breve: In dialogue the verb goes **before** the subject: *«Taci!» **ribatté lei***.
+vedi: gym:g09, ref:r006, luogo:ravenna
+parla: Scegli un quadro o una statua famosa e fagli dire quello che pensa dei visitatori.
+
+### Storia
+Di notte, quando il custode chiude, in San Vitale si ricomincia. = At night, when the attendant locks up, in San Vitale it all starts again.
+
+«Mi stai pestando un piede» *borbotta* Giustiniano. = "You're treading on my foot," mutters Justinian.
+«Sono millecinquecento anni che me lo ripeti» *ribatte* il vescovo Massimiano. «E comunque sono l'unico con il nome scritto sopra la testa.» = "You've been telling me that for fifteen hundred years," retorts Bishop Maximian. "And in any case I'm the only one with my name written above my head."
+Dal muro di fronte si sente *tintinnare* una corona. = From the wall opposite comes the tinkling of a crown.
+«Uomini» *sussurra* Teodora alle sue dame. = "Men," whispers Theodora to her ladies.
+
+Nessuno dei due imperatori, in realtà, ha mai messo piede a Ravenna. = Neither of the two rulers, in fact, ever set foot in Ravenna.
+Comandavano da Costantinopoli, e la città, che era già stata capitale dell'Impero romano e poi del re goto Teodorico, li appese al muro, in migliaia di *tessere*. = They ruled from Constantinople, and the city, which had already been the capital of the Roman Empire and then of the Gothic king Theodoric, hung them on the wall, in thousands of tiles.
+
+«Ammettilo» insiste lui. «Prima di sposarmi recitavi nel circo.» = "Admit it," he insists. "Before you married me you used to act in the circus."
+«E mio padre dava da mangiare agli *orsi*» aggiunge lei, senza *vergognarsi*. «Tu invece hai paura del buio.» = "And my father fed the bears," she adds, without feeling ashamed. "You, on the other hand, are afraid of the dark."
+Silenzio. = Silence.
+Poi la luna entra dalla finestra, le tessere si accendono una a una, e tutti, perfino le guardie, esclamano piano: «Oh!» = Then the moon comes in through the window, the tiles light up one by one, and everyone, even the guards, softly exclaims: "Oh!"
+
+Ogni notte lo stesso stupore. = Every night the same wonder.
+A questo, *confessa* il vescovo, non ci si abitua. = That, confesses the bishop, is something you never get used to.
+? Perché il vescovo si sente superiore? {Solo lui ha il nome scritto | È il più alto | È il più vecchio}
+? Che cosa faceva Teodora prima di sposarsi? {Recitava nel circo | Faceva mosaici | Era una guardia}
+? Che cosa succede quando entra la luna? {I mosaici brillano e tutti si stupiscono | Arriva il custode | Litigano di nuovo}
+
+### Lingua
+#### How did they say it?
+
+| Voice | Attitude |
+|---|---|
+| ***sussurrare, bisbigliare*** (whisper) | ***ribattere, replicare*** (retort, reply) |
+| ***borbottare, brontolare*** (mutter, grumble) | ***sostenere, affermare*** (claim, state) |
+| ***gridare, urlare*** (shout) | ***confessare, ammettere*** (confess, admit) |
+| ***balbettare*** (stammer) | ***aggiungere, precisare*** (add, specify) |
+
+In a story the verb jumps before its subject: *«Vieni» **sussurrò Teodora**.*
+---
+#### Beyond «fare»
+
+| Instead of | say |
+|---|---|
+| *fare una foto* | ***scattare** una foto* |
+| *fare un errore* | ***commettere** un errore* |
+| *fare un lavoro* | ***svolgere** un lavoro* |
+| *fare uno sport* | ***praticare** uno sport* |
+| *fare un quadro, una casa* | ***dipingere** un quadro, **costruire** una casa* |
+| *fare una legge* | ***approvare** una legge* |
+
+> Don't overdo it. A good page has more *disse* than anything else: it's invisible. The others are pepper.
+
+### Parole
+borbottare = to mutter; to rumble (of the stomach) [v]
+ribattere = to retort [v; ribattere colpo su colpo]
+tintinnare = to tinkle, to clink [v]
+sussurrare = to whisper [v; il sussurro]
+la tessera = tile (of a mosaic); membership card [f; la tessera della biblioteca]
+l'orso = bear [m; è un orso, he's unsociable]
+vergognarsi = to be ashamed, to be shy [v; vergogna!, shame on you!; vergognarsi di]
+confessare = to confess [v; la confessione]
+
+### Esercizi
+? «Ho paura» ___ la bambina, a bassissima voce. {sussurrò | urlò | ribatté} = "I'm scared," whispered the little girl.
+? «Che meraviglia!» ___ tutti insieme. {esclamarono | borbottarono | balbettarono} = "How wonderful!" they all exclaimed together.
+? L'architetto ha ___ un errore gravissimo. {commesso | svolto | scattato} = The architect made a very serious mistake.
+? Da vent'anni ___ la professione di medico. {svolge | scatta | commette} = She has been practising as a doctor for twenty years.
+> Un verbo più preciso: Mi ha fatto una foto bellissima. → Mi ha ___ una foto bellissima. → scattato = He took a lovely photo of me.
+> Un verbo più preciso: Che sport fai? → Che sport ___? → pratichi = What sport do you play?
+> Un verbo più preciso: «Non è vero, sei tu che hai torto!» disse Marco. → … ___ Marco. → ribatté = …retorted Marco.
+! «Buonanotte» lei sussurrò spegnendo la luce. → lei sussurrò > sussurrò lei / sussurrò = "Goodnight," she whispered, turning off the light.
+~ Mi vergogno di aver detto una bugia. = I'm ashamed of having told a lie.
+@ Mi borbotta lo stomaco. → Che cosa ha? {Ha fame | È arrabbiato | Ha paura} = My stomach's rumbling.
+& scattare = una foto | commettere = un errore | praticare = uno sport | dipingere = un quadro
+
+### Costruisci
+«Non dirlo a nessuno» mi sussurrò all'orecchio. | «Non lo dire a nessuno» mi sussurrò all'orecchio. = "Don't tell anyone," she whispered in my ear.
+Il nonno brontola sempre, ma poi ci aiuta. = Grandpa is always grumbling, but then he helps us.
+Ho dimenticato la tessera della biblioteca. | Ho lasciato a casa la tessera della biblioteca. = I've forgotten my library card.
+Confesso che non ho mai letto quel romanzo. | Confesso di non aver mai letto quel romanzo. = I confess that I've never read that novel.
+Hanno commesso un errore e non si vergognano. = They made a mistake and they aren't ashamed.
+Si sentivano tintinnare i bicchieri nella stanza accanto. = You could hear glasses clinking in the next room.
+
+## 103 | Il delta del Po | Una faccenda squisita: oltre «cosa», «bello» e «buono»
+img: valdorcia
+goal: Retire cosa, bello and buono: choose words that say which thing, how beautiful, how good.
+breve: *cosa* → **faccenda, arnese, argomento, aspetto, roba, oggetto**.
+breve: *bello* → **incantevole, splendido, accogliente, commovente** · *brutto* → **orrendo, squallido**.
+breve: *buono* → **squisito, gustoso, gentile, valido, in gamba**.
+vedi: ref:r008, luogo:pesto
+parla: Descrivi un paesaggio della tua infanzia senza usare le parole «bello», «brutto», «cosa».
+
+### Storia
+Tema: Una cosa bella che ho visto. = Essay title: A nice thing I have seen.
+Di Nicolò, seconda media, Comacchio. = By Nicolò, second year of middle school, Comacchio.
+
+La cosa più bella che ho visto è una cosa che ha mio nonno, fatta di *canne*. = The nicest thing I've ever seen is a thing my grandpa has, made of reeds.
+(Quale cosa? Bella come?) = (What thing? Nice in what way?)
+È un *arnese* incantevole, a forma di freccia, che chiude il canale fra la *palude* e il mare. = It's an enchanting device, shaped like an arrow, that closes the canal between the marsh and the sea.
+Serve per le *anguille*. = It's for eels.
+(Meglio!) = (Better!)
+
+Le anguille sono una *faccenda* misteriosa. = Eels are a mysterious business.
+Nascono dall'altra parte dell'oceano, arrivano da noi sottili come fili, e stanno dieci anni nell'acqua ferma, a ingrassare. = They're born on the other side of the ocean, arrive here as thin as threads, and stay for ten years in the still water, getting fat.
+Poi, in una notte di novembre, con il vento, la pioggia battente e il buio pesto, sentono una cosa. = Then, one November night, in the wind, the driving rain and the pitch dark, they feel a thing.
+(Un richiamo?) = (A call?)
+Un *richiamo*, e partono tutte insieme, per seimila chilometri, senza mangiare. = A call, and they all set off together, for six thousand kilometres, without eating.
+Nessuno le ha mai viste arrivare. = Nobody has ever seen them arrive.
+
+La nonna le cucina alla griglia: sono buone. = Grandma grills them: they're nice.
+(Solo buone?) = (Only nice?)
+Sono squisite. = They're delicious.
+Ma adesso ce ne sono poche, e mio nonno, quell'arnese, lo ha aperto. = But now there are few of them, and my grandpa has opened that device.
+«Vai, bella mia» ha detto alla più grossa. = "Off you go, my beauty," he said to the biggest one.
+(Nicolò, questa volta «bella» va benissimo.) = (Nicolò, this time "beauty" is just right.)
+? Che cosa fa l'insegnante? {Chiede parole più precise | Cancella tutto | Racconta una storia}
+? Perché le anguille sono misteriose? {Nessuno le ha mai viste riprodursi | Mangiano di notte | Cambiano colore}
+? Che cosa ha fatto il nonno? {Ha lasciato passare le anguille | Ha venduto l'arnese | Ha pescato la più grossa}
+
+### Lingua
+#### Una cosa… which one?
+*Cosa* is always right and never precise. What do you mean?
+
+| You mean | Say |
+|---|---|
+| an affair, a story | ***la faccenda**, **la questione*** |
+| a tool | ***l'arnese**, **l'attrezzo**, **l'aggeggio*** (contraption) |
+| a side of a problem | ***l'aspetto**, **il punto*** |
+| a topic | ***l'argomento*** |
+| stuff | ***la roba*** |
+| a detail | ***il particolare*** |
+---
+#### Bello… how?
+
+- a view: ***incantevole**, **mozzafiato*** · a film: ***commovente**, **avvincente*** · a house: ***accogliente*** · a face: ***affascinante*** · a day: ***splendida***
+
+#### Buono… for what?
+
+- food: ***squisito**, **gustoso**, **saporito*** · an idea: ***valida**, **geniale*** · a person: ***generoso**, **gentile*** · a doctor: ***in gamba***, ***esperto***
+
+> *Brutto*, too, deserves better: ***squallido*** (dreary), ***orrendo***, ***sgradevole***. But a *brutta figura* stays a *brutta figura*.
+
+### Parole
+la canna = reed; (fishing) rod; crossbar (of a bicycle) [f; povero in canna, dirt poor]
+l'arnese = tool, device, contraption [m]
+la palude = marsh, swamp [f]
+l'anguilla = eel [f]
+la faccenda = business, matter [f; le faccende di casa, housework]
+il richiamo = call; appeal; booster (of a vaccine) [m; richiamare, to call back]
+
+### Esercizi
+? La torta era ___: ne ho mangiate tre fette. {squisita | valida | esperta} = The cake was delicious: I ate three slices.
+? A che cosa serve questo strano ___? {arnese | argomento | aspetto} = What's this strange contraption for?
+? Dal terrazzo si gode una vista ___. {mozzafiato | saporita | in gamba} = There's a breathtaking view from the terrace.
+? È una casa piccola ma ___. {accogliente | gustosa | avvincente} = It's a small but welcoming house.
+? Il film era così ___ che piangevano tutti. {commovente | squallido | squisito} = The film was so moving that everybody was crying.
+> Al posto di «cosa»: Di che cosa parla la conferenza? → Qual è l'___ della conferenza? → argomento = What's the talk about?
+> Al posto di «cosa»: È una cosa complicata, ne parliamo domani. → È una ___ complicata, ne parliamo domani. → faccenda / questione = It's a complicated matter, let's talk about it tomorrow.
+! È un medico gustoso, mi fido di lui. → gustoso > in gamba / bravo / esperto = He's a good doctor, I trust him.
+~ Non mi piace la piega che ha preso questa faccenda. = I don't like the turn this business has taken.
+@ Il sabato mattina faccio le faccende. → Che cosa fa? {Le pulizie di casa | Gli affari | La spesa} = On Saturday mornings I do the housework.
+& il film = avvincente | il piatto = squisito | la casa = accogliente | la vista = mozzafiato
+
+### Costruisci
+È una faccenda delicata: parliamone a quattr'occhi. = It's a delicate matter: let's talk about it in private.
+Che cos'è quell'arnese? — Un aggeggio per snocciolare le ciliegie. = What's that thing? — A contraption for stoning cherries.
+Ci hanno offerto una cena squisita in una casa accogliente. = They gave us a delicious dinner in a welcoming home.
+Un particolare non mi convince. | C'è un particolare che non mi convince. = There's one detail that doesn't convince me.
+Il paesaggio era incantevole, l'albergo squallido. | Il paesaggio era incantevole, l'albergo era squallido. = The landscape was enchanting, the hotel dreary.
+Nelle paludi del delta sono tornati i fenicotteri. | I fenicotteri sono tornati nelle paludi del delta. = Flamingos have come back to the marshes of the delta.
+
+## 104 | Don Camillo e Peppone | Testardo, permaloso, alla mano: il carattere
+img: piazza
+goal: Describe a character with precision, faults included: permaloso, pignolo, spiritoso, alla mano.
+breve: Faults: **testardo, permaloso, pignolo, lunatico, scontroso, invidioso**.
+breve: Virtues: **alla mano, spiritoso, disponibile, leale, generoso**.
+breve: **Avere un debole per** = to have a soft spot for · **avere un cuore d'oro, la testa dura**.
+vedi: ref:r008, dialogo:d14
+parla: Hai mai avuto un «nemico» che in fondo stimavi? Raccontami la vostra guerra.
+
+### Storia
+Nella piazza di Brescello, sul Po, ci sono due statue. = In the square in Brescello, on the Po, there are two statues.
+Una sta davanti alla chiesa, l'altra davanti al municipio, e si salutano da lontano: don Camillo e Peppone. = One stands outside the church, the other outside the town hall, and they greet each other from a distance: Don Camillo and Peppone.
+
+Il primo è un prete grande e grosso, *manesco*, che discute con il crocifisso e perde sempre. = The first is a big, burly priest, quick with his fists, who argues with the crucifix and always loses.
+Il secondo è il sindaco comunista: baffi, *fazzoletto* rosso, *permaloso* come un gatto. = The second is the Communist mayor: moustache, red neckerchief, touchy as a cat.
+Sono testardi tutti e due, e si fanno i dispetti dal 1946: campane contro altoparlanti, processioni contro comizi. = They're both stubborn, and they've been playing tricks on each other since 1946: church bells against loudspeakers, processions against rallies.
+Ma quando il fiume *straripa*, o a un bambino serve un dottore, li trovi nella stessa barca, a remare e a litigare. = But when the river floods, or a child needs a doctor, you'll find them in the same boat, rowing and quarrelling.
+
+Li aveva inventati Giovannino Guareschi, un giornalista *spiritoso*, con i baffi di Peppone e la fede di don Camillo. = They were invented by Giovannino Guareschi, a witty journalist with Peppone's moustache and Don Camillo's faith.
+Era tornato dal lager che pesava quaranta chili, con una frase in tasca: «Non muoio neanche se mi ammazzano». = He had come back from the camp weighing forty kilos, with a sentence in his pocket: "I won't die even if they kill me."
+Nel 1954 finì in prigione per aver offeso un uomo potente, e non volle chiedere la *grazia*. = In 1954 he ended up in prison for having offended a powerful man, and refused to ask for a pardon.
+
+E chi dei due aveva ragione? In *pianura* la ragione è come il Po: ogni tanto *cambia letto|cambiare letto*. = And which of the two was right? On the plain, being right is like the Po: every now and then it changes its bed.
+? Che rapporto hanno i due protagonisti? {Litigano, ma si stimano | Si odiano davvero | Non si conoscono}
+? Quando collaborano? {Quando c'è un'emergenza | Durante le elezioni | Mai}
+? Che cosa sappiamo di Guareschi? {Era stato prigioniero in un lager | Era un prete | Era sindaco di Brescello}
+
+### Lingua
+#### Faults with a dictionary
+
+| Word | Who is it? |
+|---|---|
+| ***testardo*** | never changes his mind |
+| ***permaloso*** | takes offence at everything |
+| ***pignolo*** | a nit-picker |
+| ***lunatico*** | moody: *lunatic* is *pazzo*! |
+| ***scontroso*** | surly, bites if you say good morning |
+| ***invadente*** | intrusive |
+| ***presuntuoso*** | thinks a lot of himself |
+---
+#### …and virtues
+
+- ***alla mano*** = down-to-earth · ***spiritoso*** = witty · ***disponibile*** = helpful, ready to lend a hand
+- ***leale*** = loyal, fair · ***affidabile*** = reliable · ***riservato*** = reserved
+
+#### False friends
+*Educato* = well-mannered (*educated* = *istruito*) · *sensibile* = sensitive · *simpatico* = likeable · *geniale* = brilliant (*genial* = *cordiale*)
+
+#### Expressions
+*Ha **un cuore d'oro** · è **un pezzo di pane*** (kind as can be) *· è **una testa dura** · ha **un debole per** i dolci · è **uno che si fa in quattro*** (bends over backwards) · ***non ha peli sulla lingua*** (calls a spade a spade)
+
+### Parole
+manesco = quick with one's fists [agg]
+il fazzoletto = handkerchief; neckerchief [m]
+permaloso = touchy, easily offended [agg]
+straripare = to overflow, to burst its banks [v]
+spiritoso = witty, funny [agg; spiritual is spirituale]
+la grazia = pardon; grace [f; chiedere la grazia; grazie!]
+la pianura = plain [f; la pianura Padana, the Po valley]
+cambiare letto = to change bed (of a river, or of a person) [espr; il letto del fiume, riverbed]
+
+### Esercizi
+? Non si può scherzare con lui: è ___. {permaloso | spiritoso | alla mano} = You can't joke with him: he's touchy.
+? Controlla ogni virgola: è un po' ___. {pignola | lunatica | disponibile} = She checks every comma: she's a bit of a nit-picker.
+? Il nuovo capo è uno ___: pranza con tutti. {alla mano | alle mani | in mano} = The new boss is down-to-earth: he has lunch with everyone.
+? È una persona ___: dice «grazie» e «per favore». {educata | istruita | presuntuosa} = She's a well-mannered person: she says "thank you" and "please".
+? Mia zia ha un ___ per il cioccolato. {debole | forte | cuore} = My aunt has a weakness for chocolate.
+> Chi si offende per tutto è ___. → permaloso = Someone who takes offence at everything is touchy.
+> Oggi ride, domani non ti saluta: è ___. → lunatico / lunatica = He laughs today, tomorrow he won't say hello: he's moody.
+! Mio cugino è un lunatico: vive in manicomio. → lunatico > pazzo / matto = My cousin is a lunatic: he lives in an asylum.
+~ Si fa in quattro per i suoi amici. = He bends over backwards for his friends.
+@ Non ha peli sulla lingua. → Com'è? {Dice quello che pensa | È senza barba | Parla poco} = He doesn't mince his words.
+& il pignolo = controlla tutto | il testardo = non cambia idea | l'invadente = entra senza bussare | lo spiritoso = fa ridere
+
+### Costruisci
+Mio padre è testardo, ma ha un cuore d'oro. | Mio padre è testardo ma ha un cuore d'oro. = My father is stubborn, but he has a heart of gold.
+Non essere così permalosa: stavo scherzando! | Non essere così permaloso: stavo scherzando! = Don't be so touchy: I was joking!
+È una professoressa severa ma alla mano. | È una professoressa severa, ma alla mano. = She's a strict but down-to-earth teacher.
+Ho un debole per i film in bianco e nero. = I have a soft spot for black-and-white films.
+Quando il fiume è straripato, si sono fatti tutti in quattro. | Quando il fiume straripò, si fecero tutti in quattro. = When the river burst its banks, everybody bent over backwards.
+Il mio vicino è scontroso, però è affidabile. | Il mio vicino è scontroso, ma è affidabile. = My neighbour is surly, but he's reliable.
+
+## 105 | Ripasso della settimana 15
+img: ravenna
+
+### Romanzo | 15 | La bicicletta | Ferrara
+Dopo la telefonata di mio padre avevo preso una decisione: non avrei chiesto più niente a nessuno per tre giorni. = After my father's phone call I had made a decision: I wouldn't ask anybody anything for three days.
+Durò tre ore. = It lasted three hours.
+
+A Ferrara, in una nebbia fitta come il latte, entrai in un vecchio cinema per scaldarmi. = In Ferrara, in a fog as thick as milk, I went into an old cinema to get warm.
+Dava un film degli anni Sessanta, e in sala eravamo in due: io e un signore che muoveva le labbra insieme agli attori. = It was showing a film from the sixties, and there were two of us in the auditorium: me and an elderly man who was moving his lips along with the actors.
+«Ho fatto il proiezionista per quarant'anni» mi sussurrò. «Li so tutti a memoria.» = "I was the projectionist for forty years," he whispered to me. "I know them all by heart."
+Si chiamava Ivano. = His name was Ivano.
+
+Gli mostrai la fotografia di Guido, solo per educazione. = I showed him Guido's photograph, just to be polite.
+Non diede un'occhiata: la fissò. = He didn't glance at it: he stared.
+«Quello col registratore! Agosto del Sessantuno. Mi chiese di registrare il rumore del proiettore. Un tipo alla mano, spiritoso… E la ragazza, poi!» = "The one with the recorder! August of sixty-one. He asked me if he could record the noise of the projector. A down-to-earth type, funny… And as for the girl!"
+Sentii un silenzio di tomba, dentro. = I felt a deathly silence inside me.
+«Quale ragazza?» = "What girl?"
+«Quella in bicicletta. Lui pedalava, lei stava seduta sulla canna e rideva, con un vestito a pois. Aveva un accento di Torino.» = "The one on the bicycle. He was pedalling, she was sitting on the crossbar, laughing, in a polka-dot dress. She had a Turin accent."
+
+In una scatola di biscotti, fra i biglietti strappati, conservava una foto. = In a biscuit tin, among the torn tickets, he kept a photo.
+Due ragazzi in bicicletta, un po' mossi, felici da fare rabbia. = Two young people on a bicycle, slightly blurred, infuriatingly happy.
+Lui aveva i baffi. = He had a moustache.
+Lei era la nonna. = She was Grandma.
+Non lo aveva aspettato a Torino, dunque, leggendo cartoline: era partita con lui. = So she hadn't waited for him in Turin, reading postcards: she had gone away with him.
+«Dove andavano?» balbettai. = "Where were they going?" I stammered.
+Ivano girò la foto. = Ivano turned the photo over.
+Dietro, una scritta a matita: «Ultima tappa prima del mare. Rimini, Grand Hotel». = On the back, in pencil: "Last stop before the sea. Rimini, Grand Hotel."
+? Quanto dura la decisione di Emma? {Poche ore | Tre giorni | Una settimana}
+? Che cosa aveva registrato Tommaso a Ferrara? {Il rumore del proiettore | Una canzone | La voce degli attori}
+? Che cosa scopre Emma nella foto? {Che Nora aveva viaggiato con Tommaso | Che Tommaso era sposato | Che Ivano conosceva Adele}
+? Dove andrà adesso Emma? {A Rimini | A Torino | A Bristol}
+
+### Costruisci
+Al mio arrivo il cinema era vuoto. | Quando sono arrivata il cinema era vuoto. | Quando sono arrivato il cinema era vuoto. = When I arrived, the cinema was empty.
+Dai un'occhiata a questa foto: chi è la ragazza? | Dia un'occhiata a questa foto: chi è la ragazza? = Have a look at this photo: who's the girl?
+Camminavamo nella nebbia fitta, in un silenzio di tomba. = We were walking in thick fog, in deathly silence.
+«Non lo sapevo» ribatté lei. = "I didn't know that," she retorted.
+È una faccenda delicata, e lui è permaloso. = It's a delicate matter, and he's touchy.
+Era un tipo alla mano, con un debole per il cinema. = He was a down-to-earth type, with a weakness for the cinema.
+
+### Tocca a te | Una persona che ammiri
+it: Descrivi una persona che ammiri, famosa o sconosciuta. Non dire che è «bella» e «buona»: fammela vedere in azione, con i suoi pregi e i suoi difetti.
+en: Describe a person you admire, famous or unknown. Don't say they are "bella" and "buona": show them to me in action, with their good qualities and their faults.
+- Three adjectives of character, at least one of them a fault
+- A small scene that proves what you say, with a line of dialogue (not introduced by «dire»)
+- Three collocations with fare, dare, prendere, mettere
+- No «cosa», no «bello», no «buono»
+modello: La persona che ammiro di più non ha mai preso un aereo. È la mia maestra delle elementari, la signora Bruna: testarda, pignola, e con un debole scandaloso per i ragazzi che nessuno voleva in squadra. Un giorno, durante un temporale, andò via la luce, e nel buio pesto qualcuno cominciò a piangere. Lei non accese la candela. «Chiudete gli occhi» sussurrò, «così il buio lo decidiamo noi.» Poi ci fece indovinare i rumori, uno per uno, finché tornò la luce, e a noi dispiacque. Quando sbagliavamo non ci metteva fretta, ma non ci dava nemmeno ragione per farci contenti. Una volta commise lei un errore madornale, alla lavagna: ci chiese scusa, e segnò il proprio nome fra gli assenti. È andata in pensione, coltiva un orto disordinatissimo, e se la vado a trovare mi corregge ancora i congiuntivi. Io faccio finta di sbagliarli.
