@@ -1,0 +1,595 @@
+# Settimana 17 | Firenze medievale | The infinitive | Toscana
+
+## 113 | Guelfi e ghibellini | Il dire e il fare: l'infinito come nome
+img: palazzovecchio
+goal: Use the infinitive as a noun, with or without the article: vivere è un mestiere, al sorgere del sole.
+breve: English *-ing* as subject → Italian **infinitive**: ***Viaggiare** stanca* (✗ *viaggiando*).
+breve: With **il**: *il **tacere**, il **vivere** in pace*. With **al, col, nel**: ***al calare** del sole, **col passare** degli anni*.
+breve: Signs and advice: ***Non toccare**, **spingere**, **vietato fumare***.
+vedi: gym:g11, ref:r011, luogo:palazzovecchio
+parla: Racconta una lite cominciata per una sciocchezza e diventata una guerra: in famiglia, fra vicini, fra tifosi.
+
+### Storia
+Firenze, 1215. = Florence, 1215.
+Cominciò tutto a un *banchetto*, con un piatto rubato e un *pugnale*. = It all began at a banquet, with a stolen plate and a dagger.
+Per *rimediare*, il giovane Buondelmonte promise di sposare una ragazza degli Amidei: sposarsi, a quei tempi, era un modo di chiedere scusa. = To make amends, young Buondelmonte promised to marry a girl from the Amidei family: getting married, in those days, was a way of saying sorry.
+
+Ma un giorno, nel passare sotto una finestra, si sentì chiamare. = But one day, as he was passing under a window, he heard someone calling him.
+Una signora dei Donati gli mostrò sua figlia. = A lady of the Donati family showed him her daughter.
+Vederla e cambiare idea fu *tutt'uno*. = Seeing her and changing his mind were one and the same thing.
+
+Gli Amidei si riunirono. = The Amidei held a meeting.
+*Offendere* una famiglia era una cosa seria; ma che fare? = Insulting a family was a serious matter; but what was to be done?
+Discutere non serviva a niente, finché uno di loro, Mosca, disse quattro parole: «Cosa fatta capo ha». = Arguing was getting them nowhere, until one of them, Mosca, said four words: "Cosa fatta capo ha", what's done is done.
+La mattina di Pasqua, al suonare delle campane, lo sposo attraversò il Ponte Vecchio su un cavallo bianco. = On Easter morning, as the bells were ringing, the bridegroom crossed the Ponte Vecchio on a white horse.
+Lo aspettavano in fondo. = They were waiting for him at the far end.
+
+Da quel giorno, dicono i cronisti, la città *si schierò|schierarsi*: guelfi con il papa, ghibellini con l'imperatore. = From that day on, say the chroniclers, the city took sides: Guelphs with the Pope, Ghibellines with the Emperor.
+Col passare degli anni ci si riconobbe perfino dai muri: merli quadrati gli uni, a coda di *rondine* gli altri. = As the years went by you could even tell them apart by their walls: square battlements for one side, swallow-tailed for the other.
+
+In realtà sarebbero bastati i soldi e l'*invidia*. = In fact money and envy would have been enough.
+Ma dare la colpa a una finestra è molto più romantico. = But blaming a window is much more romantic.
+? Perché Buondelmonte doveva sposare la ragazza degli Amidei? {Per fare pace dopo una lite | Per amore | Per diventare ricco}
+? Che cosa intendeva Mosca? {Che bisognava agire e basta | Che bisognava perdonare | Che bisognava pensarci bene}
+? Il narratore crede alla storia della finestra? {Non del tutto: c'erano altri motivi | Sì, completamente | No, è inventata da lui}
+
+### Lingua
+#### -ing? Infinitive!
+When English uses *-ing* as a noun, Italian uses the **infinitive**:
+
+| English | Italian |
+|---|---|
+| *Travelling is expensive.* | ***Viaggiare** costa.* |
+| *I hate waiting.* | *Odio **aspettare**.* |
+| *Seeing is believing.* | ***Vedere** per credere.* |
+
+✗ *Viaggiando costa* means *by travelling, he costs*: nonsense.
+---
+#### With an article
+Put **il** in front and it becomes a real (masculine) noun, a little more elegant:
+
+- ***Il tacere** è d'argento… · **Un continuo andare e venire***
+- Some have moved in for good: ***il dovere, il piacere, il potere, il sapere, l'essere***.
+
+#### With al, col, nel
+
+- ***al calare** del sole* = at sunset · ***al sorgere** della luna*
+- ***col passare** del tempo* = as time goes by
+- ***nel vederlo**, scoppiò a piangere* = on seeing him
+
+#### On signs
+***Tirare. Spingere. Non calpestare l'erba. Vietato fumare.***
+
+> *Tra **il dire** e **il fare** c'è di mezzo il mare.* Easier said than done!
+
+### Parole
+il banchetto = banquet; (market) stall [m]
+il pugnale = dagger [m; pugnalare, to stab]
+rimediare = to make amends, to put things right [v; c'è rimedio a tutto]
+tutt'uno = one and the same thing [pron; essere tutt'uno con]
+offendere = to offend, to insult [v; past participle offeso; l'offesa]
+schierarsi = to take sides, to line up [v; la schiera]
+la rondine = swallow [f; una rondine non fa primavera]
+l'invidia = envy [f; invidiare; invidioso]
+
+### Esercizi
+? ___ fa bene alla salute. {Camminare | Camminando | Camminato} = Walking is good for you.
+? ___ del sole tornammo a casa. {Al calare | A calando | Del calare} = At sunset we went home.
+? Con ___ del tempo si impara la pazienza. {il passare | passando | il passando} = As time goes by one learns patience.
+? Odio ___ in fila. {stare | stando | lo stando} = I hate standing in queues.
+? Sulla porta c'è scritto: «___». {Spingere | Spingendo | Spinto} = On the door it says: "Push".
+> Trasforma in un infinito: Se si fuma, ci si ammala. → ___ fa male. → Fumare = Smoking is bad for you.
+> Con «nel»: Quando lesse la lettera, sorrise. → ___ la lettera, sorrise. → Nel leggere = On reading the letter, she smiled.
+! Imparando una lingua richiede tempo. → Imparando > Imparare = Learning a language takes time.
+~ Tra il dire e il fare c'è di mezzo il mare. = Easier said than done.
+@ Una rondine non fa primavera. → Che cosa vuol dire? {Un solo segno non basta | È arrivata la primavera | Le rondini sono rare} = One swallow doesn't make a summer.
+& il sapere = la conoscenza | il dovere = l'obbligo | il piacere = la gioia | il potere = il comando
+
+### Costruisci
+Leggere ad alta voce aiuta la memoria. | Leggere a voce alta aiuta la memoria. = Reading aloud helps your memory.
+Al sorgere del sole erano già in cammino. | Al sorgere del sole erano già per strada. = At sunrise they were already on their way.
+Offendersi per così poco non ha senso. | Non ha senso offendersi per così poco. = Taking offence over so little makes no sense.
+Nel vederla arrivare, il cane impazzì di gioia. | Nel vederla arrivare il cane è impazzito di gioia. = On seeing her arrive, the dog went mad with joy.
+Con il passare degli anni sono diventata più paziente. | Col passare degli anni sono diventata più paziente. | Con il passare degli anni sono diventato più paziente. | Col passare degli anni sono diventato più paziente. = As the years went by I became more patient.
+Non è facile rimediare a un errore così. | Non è facile rimediare a un errore simile. = Putting right a mistake like that isn't easy.
+
+## 114 | Dante in esilio | Dopo aver letto: l'infinito passato
+img: pontevecchio
+goal: Say what happened before: dopo aver letto, grazie per essere venuta, si vergogna di averlo detto.
+breve: **Avere / essere** (infinitive) + participle: ***dopo aver mangiato**, **dopo essere usciti***.
+breve: Same rules as the passato prossimo: *dopo essere arrivat**a*** · pronouns go on the auxiliary: *dopo aver**lo** letto*.
+breve: ***Grazie per** avermi chiamato · **Mi dispiace di** aver fatto tardi · **Mi pento di** averlo detto*.
+vedi: gym:g11, ref:r011, cultura:c16
+parla: Scrivi (a voce) una lettera di scuse in ritardo: a una persona, a una città, a un oggetto perduto.
+
+### Storia
+A Dante Alighieri, Ravenna. = To Dante Alighieri, Ravenna.
+Caro Dante, scusa il ritardo. = Dear Dante, sorry for the delay.
+Dopo averci pensato per settecento anni, ti scrivo. = After thinking about it for seven hundred years, I'm writing to you.
+
+Mi vergogno di averti *cacciato|cacciare*. = I'm ashamed of having thrown you out.
+Nel 1302 ti accusai di aver rubato, e ti condannai al *rogo* senza nemmeno averti ascoltato. = In 1302 I accused you of having stolen, and I condemned you to be burned at the stake without even having listened to you.
+Per fortuna eri lontano. = Luckily you were far away.
+Dopo aver perso la casa e gli amici, imparasti quanto è salato il pane degli altri. = After losing your home and your friends, you learned how salty other people's bread is.
+Grazie per non avermi *risparmiata|risparmiare*: dopo averti letto, ho riconosciuto mezza città all'Inferno. = Thank you for not sparing me: after reading you, I recognised half the city in Hell.
+
+Quando moristi *mi pentii|pentirsi*, e un papa mi diede il permesso di riportarti a casa. = When you died I was sorry, and a pope gave me permission to bring you home.
+I miei uomini, dopo aver aperto la tomba, non trovarono le *ossa|l'osso*: i frati di Ravenna, dopo aver fatto un buco nel muro, ti avevano nascosto. = My men, having opened the tomb, didn't find the bones: the friars of Ravenna, after making a hole in the wall, had hidden you.
+Avevano ragione loro. = They were right.
+
+Nel 2008 il Comune ti ha perdonato, con diciannove voti contro cinque. = In 2008 the city council forgave you, by nineteen votes to five.
+Perdonato! = Forgave you!
+Ogni anno ti mando l'olio per la *lampada*: è buono, viene dalle mie colline. = Every year I send you the oil for the lamp: it's good, it comes from my hills.
+In Santa Croce c'è una tomba bellissima con il tuo nome sopra. = In Santa Croce there's a beautiful tomb with your name on it.
+È vuota. = It's empty.
+La tengo pronta. = I'm keeping it ready.
+Tua, Firenze. = Yours, Florence.
+? Di che cosa si vergogna Firenze? {Di aver cacciato Dante | Di aver perso le sue ossa | Di non aver letto l'Inferno}
+? Perché la tomba di Ravenna fu trovata vuota? {I frati avevano nascosto le ossa | Le aveva rubate il papa | Dante era altrove}
+? Che cosa c'è di ironico nel perdono del 2008? {Era Firenze a dover chiedere scusa | Dante era ancora vivo | Nessuno lo votò}
+
+### Lingua
+#### After doing, for having done
+The **past infinitive** says: *this came first*.
+
+| Auxiliary avere | Auxiliary essere |
+|---|---|
+| *dopo **aver mangiato*** | *dopo **essere arrivati*** |
+| *senza **aver capito*** | *senza **essersi salutati*** |
+
+- *Avere* often loses its *-e*: ***aver** letto*.
+- With *essere* the participle agrees: *dopo **essere uscita**, Marta…*
+- Pronouns hang on the auxiliary: *dopo **averlo** letto, per **avermi** aiutata, dopo **essersi** vestito*.
+---
+#### Where you need it
+
+- **dopo**: always the past infinitive: ✗ *dopo mangiare* (except as a set phrase, *il dopocena*)
+- **grazie per**: *grazie **per aver** aspettato*
+- feelings about the past: ***mi dispiace di, mi pento di, mi vergogno di, sono felice di** + aver…*
+- accusations: *è accusato **di aver** rubato*
+
+> Only if the **subject is the same**. Two people? Then a clause: ***Dopo che Marta è uscita**, ho telefonato.*
+
+But *prima di* takes the simple infinitive: ***prima di** uscire*.
+
+### Parole
+cacciare = to drive out, to throw out; to hunt [v; andare a caccia]
+il rogo = stake, (funeral) pyre; blaze [m; mettere al rogo]
+risparmiare = to spare; to save (money, time) [v; i risparmi, savings]
+pentirsi = to regret, to repent [v; pentirsi di; sono pentito]
+l'osso = bone [m; plural le ossa (human), gli ossi (for the dog)]
+la lampada = lamp [f; la lampadina, light bulb]
+
+### Esercizi
+? Dopo ___ la lettera, rimase in silenzio. {aver letto | leggere | avendo leggere} = After reading the letter, he remained silent.
+? Grazie per ___ ad aprirmi. {essere venuta | venendo | aver venuta} = Thank you for coming to let me in.
+? È accusato di ___ i gioielli. {aver rubato | rubato | avendo rubato} = He's accused of having stolen the jewels.
+? Prima di ___ , spegni la luce. {uscire | essere uscito | aver uscito} = Before going out, turn off the light.
+? Se ne andarono senza ___. {essersi salutati | aversi salutati | salutandosi} = They left without saying goodbye to each other.
+> Con «dopo»: Ho finito il lavoro e poi sono uscita. → Dopo ___ il lavoro, sono uscita. → aver finito / avere finito = After finishing my work I went out.
+> Con «dopo»: Siamo arrivati e poi abbiamo telefonato. → Dopo ___, abbiamo telefonato. → essere arrivati = After arriving we phoned.
+> Con un pronome: Ho letto il libro e l'ho regalato. → Dopo ___ letto, l'ho regalato. → averlo = After reading it I gave it away.
+! Dopo mangiando siamo andati al mare. → mangiando > aver mangiato / avere mangiato = After eating we went to the seaside.
+~ Mi pento di non averti ascoltata. = I regret not having listened to you.
+@ Grazie per avermi aspettata! → Chi parla? {Una donna arrivata in ritardo | Un uomo che aspetta | Un cameriere} = Thanks for waiting for me!
+& mi vergogno = di aver mentito | grazie = per avermi aiutato | è uscita = senza aver mangiato | è accusato = di aver rubato
+
+### Costruisci
+Dopo aver visitato Santa Croce, abbiamo cercato un'osteria. | Dopo aver visitato Santa Croce abbiamo cercato una trattoria. = After visiting Santa Croce we looked for an inn.
+Mi dispiace di averti svegliata. | Mi dispiace di averti svegliato. = I'm sorry I woke you up.
+Grazie per essere rimasto con me. | Grazie per essere rimasta con me. | Grazie di essere rimasto con me. | Grazie di essere rimasta con me. = Thank you for staying with me.
+Se n'è andata senza aver detto una parola. | Se n'è andata senza dire una parola. = She left without having said a word.
+Non mi pento di aver cambiato lavoro. = I don't regret having changed jobs.
+Dopo essersi seduta, spense la lampada. = After sitting down, she turned off the lamp.
+
+## 115 | Perché parliamo fiorentino | A dire il vero, a giudicare da: preposizione + infinito
+img: palazzovecchio
+goal: Hang an infinitive on any preposition, and collect the set phrases that open a sentence.
+breve: Preposition + verb = **infinitive**: *senza **dire**, invece di **ridere**, oltre a **cantare**, fino a **morire***.
+breve: Openers: ***a dire il vero, a pensarci bene, a giudicare da, per così dire, tanto per cambiare***.
+breve: ***A** + infinitive = if: **a sentire lui**, è un genio · **A saperlo**, non venivo*.
+vedi: gym:g11, ref:r011
+parla: Inventa una parola italiana che manca: dimmi com'è fatta, che cosa vuol dire e usala in tre frasi.
+
+### Storia
+A dire il vero, all'inizio era uno scherzo. = To tell the truth, it was a joke at first.
+Firenze, 1580 circa: una *brigata* di amici si trovava per mangiare, per bere e per prendere in giro i professori. = Florence, around 1580: a merry band of friends used to meet to eat, to drink and to make fun of the professors.
+Poi arrivò Leonardo Salviati, uno serio, e invece di ridere cominciò a *setacciare*. = Then Leonardo Salviati arrived, a serious type, and instead of laughing he began to sift.
+Setacciava la lingua come si fa con la *farina*: di qua il fiore, di là la *crusca*. = He sifted the language as you do with flour: the fine flour on this side, the bran on that.
+Così si chiamò l'accademia, e ognuno prese un *soprannome* da fornaio: l'Infarinato, l'Inferigno. = That's what the academy was called, and each of them took a baker's nickname: the Floured One, the Branny One.
+
+A forza di setacciare, nel 1612 pubblicarono un *vocabolario*. = By dint of sifting, in 1612 they published a dictionary.
+A giudicare dagli esempi, la lingua migliore era quella dei morti: Dante, Petrarca, Boccaccio, tutti toscani, tutti del Trecento. = Judging by the examples, the best language was that of the dead: Dante, Petrarch, Boccaccio, all Tuscans, all from the fourteenth century.
+Ecco perché un milanese e un siciliano, per capirsi, parlano ancora un fiorentino antico. = That's why a Milanese and a Sicilian, to understand each other, still speak an old Florentine.
+
+Nel 2016 un bambino di otto anni scrisse che un fiore era «petaloso», cioè pieno di *petali|il petalo*. = In 2016 an eight-year-old boy wrote that a flower was "petaloso", that is, full of petals.
+La maestra, prima di correggere, spedì la parola alla Crusca. = The teacher, before correcting it, sent the word to the Crusca.
+Gli risposero che era bella e ben fatta, ma che per entrare nel vocabolario non basta piacere: bisogna essere usati. = They answered him that it was lovely and well made, but that to get into the dictionary it isn't enough to be liked: you have to be used.
+? Com'era nata l'accademia della Crusca? {Come un gruppo di amici che scherzavano | Come una scuola di fornai | Per ordine del papa}
+? Quale italiano scelse il vocabolario? {Quello dei grandi toscani del Trecento | Quello parlato a Milano | Un misto di dialetti}
+? Che cosa rispose la Crusca al bambino? {La parola è ben fatta, ma deve essere usata | È un errore grave | È già nel vocabolario}
+
+### Lingua
+#### Any preposition will do
+After a preposition English wants *-ing*; Italian wants the **infinitive**, always:
+
+| | |
+|---|---|
+| ***senza** salutare* | without saying goodbye |
+| ***invece di** ridere* | instead of laughing |
+| ***oltre a** cucinare* | besides cooking |
+| ***a forza di** insistere* | by dint of insisting |
+| ***fino a** perdere la voce* | until he lost his voice |
+| ***a meno di** correre* | unless we run |
+---
+#### Openers that sound native
+
+- ***a dire il vero*** to tell the truth
+- ***a pensarci bene / a ben vedere*** when you think about it
+- ***a giudicare da*** judging by
+- ***a quanto pare*** apparently
+- ***per così dire*** so to speak
+- ***tanto per cambiare*** for a change (ironic: *as usual!*)
+- ***per farla breve*** to cut a long story short
+
+#### A + infinitive = if
+
+- ***A sentire** lui, è tutta colpa mia.* If you listen to him…
+- ***A guardarla** bene, assomiglia a sua madre.*
+- ***Ad averlo saputo**!* If only I'd known!
+
+### Parole
+la brigata = merry band, company; brigade [f; poca brigata, vita beata: few friends, happy life]
+setacciare = to sift; to comb, to search thoroughly [v; il setaccio, sieve]
+la farina = flour [f; non è farina del tuo sacco: this isn't your own work]
+la crusca = bran [f; l'Accademia della Crusca]
+il soprannome = nickname [m]
+il vocabolario = dictionary; vocabulary [m]
+il petalo = petal [m]
+
+### Esercizi
+? Se n'è andato senza ___. {salutare | salutando | salutato} = He left without saying goodbye.
+? Oltre a ___, sa anche dipingere. {cantare | cantando | il cantando} = Besides singing, she can also paint.
+? ___ lui, è il miglior cuoco di Firenze. {A sentire | Sentire | Da sentire} = If you listen to him, he's the best cook in Florence.
+? Piove, ___! {tanto per cambiare | per così dire | a giudicare} = It's raining, for a change!
+? ___ dalla faccia, l'esame è andato male. {A giudicare | Giudicare | Per giudicare} = Judging by his face, the exam went badly.
+> Completa: Invece di ___ (lamentarsi, tu), aiutami! → lamentarti = Instead of complaining, help me!
+> Completa: A ___ bene, hai ragione tu. (pensare + ci) → pensarci = When I think about it, you're right.
+> Per abbreviare: Per ___ breve, abbiamo perso il treno. (fare + la) → farla = To cut a long story short, we missed the train.
+! Ha imparato l'italiano senza andando mai in Italia. → andando > andare = He learned Italian without ever going to Italy.
+~ A dire il vero non ho capito una parola. = To tell the truth, I didn't understand a word.
+@ Questo tema non è farina del tuo sacco. → Che cosa pensa la professoressa? {Che l'ha scritto un altro | Che è troppo corto | Che parla di pane} = This essay isn't your own work.
+& a dire il vero = sinceramente | a quanto pare = sembra che | tanto per cambiare = come al solito | per farla breve = in poche parole
+
+### Costruisci
+A forza di ripeterlo, ci ha creduto anche lui. | A forza di ripeterlo ci ha creduto anche lui. | A forza di ripeterlo, ci ha creduto perfino lui. = By dint of repeating it, he came to believe it himself.
+A quanto pare non ha intenzione di venire. | A quanto pare, non verrà. = Apparently he doesn't intend to come.
+Oltre a essere caro, è anche scomodo. | Oltre ad essere caro, è anche scomodo. = Besides being expensive, it's also uncomfortable.
+A pensarci bene, quel soprannome gli sta a pennello. | A pensarci bene quel soprannome gli sta a pennello. = When you think about it, that nickname suits him perfectly.
+Per così dire, la farina era sua, ma il pane l'ha fatto lei. | Per così dire, la farina era sua ma il pane l'ha fatto lei. = So to speak, the flour was his, but she made the bread.
+Prima di cercare la parola nel vocabolario, prova a indovinare. = Before looking the word up in the dictionary, try to guess.
+
+## 116 | Banchieri, fiorini e bancarotta | Far fare: il causativo
+img: pontevecchio
+goal: Have things done and make people do them: ho fatto riparare la bici, mi ha fatto ridere.
+breve: **Fare + infinitive**, always side by side: ***Faccio riparare** la bici* = I'm having the bike repaired.
+breve: Pronouns before **fare**: ***La** faccio riparare · **Mi** fai ridere* (on *fallo, facendolo*).
+breve: Two people → the doer takes **a**: *Faccio leggere la lettera **a Marta** → **Gliela** faccio leggere*.
+vedi: gym:g11, ref:r011, luogo:pontevecchio
+parla: Che cosa fai fare agli altri e che cosa vuoi fare solo tu? A casa, in cucina, al lavoro…
+
+### Storia
+Dalla *filiale* di Londra alla casa Bardi, Firenze. = From the London branch to the house of Bardi, Florence.
+Signori, re Edoardo è gentilissimo. = Gentlemen, King Edward is most kind.
+Ci ha fatto servire del vino e ci ha fatto vedere i suoi cavalli. = He had us served wine and showed us his horses.
+Poi si è fatto prestare altri trentamila fiorini. = Then he got us to lend him another thirty thousand florins.
+Dice che, vinta la guerra, farà pagare tutto alla Francia. = He says that once the war is won he'll make France pay for everything.
+
+Signori, la guerra va benissimo: il re si è fatto fare un'armatura nuova. = Gentlemen, the war is going splendidly: the king has had a new suit of armour made.
+Gli ho fatto notare la *scadenza*. = I pointed out the due date to him.
+Mi ha fatto accompagnare alla porta. = He had me shown to the door.
+
+Signori, il *debito* ormai vale un *regno*. = Gentlemen, the debt is by now worth a kingdom.
+Ho chiesto almeno gli *interessi*. = I asked for the interest at least.
+Mi ha fatto aspettare sei ore, e poi mi ha fatto dire che un re non paga: ringrazia. = He kept me waiting six hours, and then sent word that a king doesn't pay: he says thank you.
+
+Firenze, 1345. = Florence, 1345.
+La notizia fece il giro della città, e tutti corsero a farsi restituire i soldi. = The news went round the city, and everyone ran to get their money back.
+Il fiorino, con il *giglio* da una parte e san Giovanni dall'altra, era il dollaro del Medioevo; ma in *cassa* non ce n'era più uno. = The florin, with the lily on one side and St John on the other, was the dollar of the Middle Ages; but there wasn't a single one left in the till.
+I Bardi fallirono, e con loro mezza Europa. = The Bardi went under, and half of Europe with them.
+A chi falliva, si dice, facevano spaccare il banco, il tavolo da lavoro: banco rotto, *bancarotta*. = Those who failed, it's said, had their bench, their work table, smashed: banco rotto, bankrupt.
+
+Gli inglesi hanno preso anche la parola. = The English took the word as well.
+? Che rapporto aveva Edoardo III con i Bardi? {Prendeva soldi e non li restituiva | Era il loro banchiere | Era loro parente}
+? Che cosa successe quando si seppe del debito? {Tutti corsero a riprendersi i soldi | Il re pagò | La banca aprì a Parigi}
+? Qual è la battuta finale? {Gli inglesi hanno «preso» anche la parola | Gli inglesi hanno pagato | La parola è inglese}
+
+### Lingua
+#### To make, to have, to get, to let
+English has four ways; Italian has one: **fare** + infinitive.
+
+| English | Italian |
+|---|---|
+| *I'm **having** the car washed.* | ***Faccio lavare** la macchina.* |
+| *She **made** me cry.* | *Mi **ha fatto piangere**.* |
+| *He **got** his son to pay.* | ***Ha fatto pagare** suo figlio.* |
+| ***Show** me the photo.* | ***Fammi vedere** la foto.* |
+
+The two verbs hold hands: nothing comes between them. *Ho **fatto riparare** la bici* (✗ *ho fatto la bici riparare*).
+---
+#### Where the pronouns go
+Before **fare**, or attached to *fallo, facendolo, farlo*:
+
+*Faccio riparare la bici. → **La** faccio riparare. → **L'**ho fatt**a** riparare. → Falla riparare!*
+
+#### Two people
+One thing and one person: the person takes **a**: *Faccio provare il vino **a Luca** → **Gli** faccio provare il vino → **Glielo** faccio provare.*
+
+#### Farsi + infinitive
+***Mi sono fatta tagliare** i capelli* = I had my hair cut. ***Si è fatto prestare** cento euro* = he got somebody to lend him a hundred euros.
+
+> *Fammi sapere* = let me know · *far finta* · *far vedere* · *far entrare* = let in. You use the causative all day long.
+
+### Parole
+la filiale = branch (of a bank, a company) [f]
+la scadenza = deadline, due date; expiry date [f; scadere; il latte è scaduto]
+il debito = debt [m; essere in debito con; il contrario: il credito]
+il regno = kingdom, reign [m; il Regno Unito]
+gli interessi = interest (on money); interests [mp; l'interesse]
+il giglio = lily [m; il giglio di Firenze]
+la cassa = till, cash desk; crate [f; pagare alla cassa; il cassiere]
+la bancarotta = bankruptcy [f; fare bancarotta]
+
+### Esercizi
+? Domani ___ la lavatrice. {faccio riparare | faccio riparata | ho fatto riparando} = Tomorrow I'm having the washing machine repaired.
+? Quel comico mi fa ___. {ridere | ridendo | riso} = That comedian makes me laugh.
+? La giacca è sporca: ___ lavare. {la faccio | faccio la | le faccio} = The jacket's dirty: I'm having it cleaned.
+? Mi sono ___ i capelli. {fatta tagliare | tagliata fare | fatto tagliati} = I had my hair cut.
+? Faccio assaggiare il dolce ___ nonna. {alla | la | dalla} = I'm letting grandma taste the dessert.
+> Con «fare»: Un amico mi ha prestato la bici: io l'ho chiesto. → Mi sono fatto ___ la bici da un amico. → prestare = I got a friend to lend me his bike.
+> Con due pronomi: Faccio vedere le foto a Marta. → ___ faccio vedere. → Gliele = I'm showing them to her.
+> Con «sapere»: Quando decidi, dimmelo. → Quando decidi, ___ sapere. → fammi / fammelo = When you decide, let me know.
+! Ho fatto il meccanico controllare i freni. → il meccanico controllare > controllare al meccanico = I had the mechanic check the brakes.
+~ Non farmi aspettare un'altra ora sotto la pioggia! = Don't keep me waiting for another hour in the rain!
+@ Mi sono fatto prestare dei soldi. → Che cosa è successo? {Ho chiesto soldi a qualcuno | Ho dato soldi a qualcuno | Ho perso soldi} = I borrowed some money.
+& il debito = si paga | la scadenza = si rispetta | la cassa = si apre | il giglio = si coglie
+
+### Costruisci
+Fammi vedere come si fa. | Fammi vedere come fai. = Show me how it's done.
+Il film ci ha fatto piangere tutti. | Il film ci ha fatti piangere tutti. = The film made us all cry.
+Devo farmi tagliare i capelli prima del matrimonio. | Mi devo far tagliare i capelli prima del matrimonio. | Mi devo fare tagliare i capelli prima del matrimonio. = I must have my hair cut before the wedding.
+Falla entrare, fuori fa freddo. | Falla entrare: fuori fa freddo. = Let her in, it's cold outside.
+Ci hanno fatto pagare il doppio. = They made us pay double.
+Mi sono fatta spiegare tutto dal direttore della filiale. | Mi sono fatto spiegare tutto dal direttore della filiale. = I got the branch manager to explain everything to me.
+
+## 117 | Dieci ragazzi contro la peste | Lasciar correre, cavarsela, farsi capire
+img: valdorcia
+goal: Let things happen: lasciare + infinitive, lasciarsi convincere, lasciar perdere, farsi aiutare.
+breve: **Lasciare + infinitive** = let: ***Lasciami** dormire · **Lascialo** parlare · **lascia stare*** (leave it).
+breve: **Lasciarsi / farsi + infinitive**: ***si è lasciata convincere*** (gave in) · ***si è fatto capire*** (managed).
+breve: Fixed: ***lasciar perdere**, **lasciar correre**, **lasciar detto*** · with **che** + subjunctive: *lascia **che dica***.
+vedi: gym:g11, ref:r011
+parla: Racconta una bugia che ti ha salvato, o una battuta detta al momento giusto.
+
+### Storia
+Firenze, 1348. = Florence, 1348.
+Per strada si moriva come mosche. = People were dying like flies in the streets.
+Sette ragazze e tre ragazzi si fecero aprire una villa in collina, e si lasciarono la *peste* alle spalle: ogni giorno una *novella* a testa, per dieci giorni. = Seven young women and three young men had a villa in the hills opened up for them, and left the plague behind them: one tale each every day, for ten days.
+Eccone una. = Here is one.
+
+Currado, un nobile, manda in cucina una *gru* e la fa *arrostire*. = Currado, a nobleman, sends a crane to the kitchen and has it roasted.
+Chichibio, il cuoco, è veneziano e innamorato: Brunetta sente il profumo, vuole una *coscia*, e lui si lascia convincere. = Chichibio, the cook, is Venetian and in love: Brunetta smells the aroma, wants a leg, and he lets himself be persuaded.
+A tavola Currado fa chiamare il cuoco. = At table Currado sends for the cook.
+«Dov'è l'altra coscia?» = "Where's the other leg?"
+«Signore, le gru ne hanno una sola.» = "Sir, cranes have only one."
+
+Davanti agli ospiti Currado *lascia correre*. = In front of his guests Currado lets it pass.
+Ma all'alba lo fa salire a cavallo e lo porta al fiume. = But at dawn he makes him get on a horse and takes him to the river.
+Le gru dormono, tutte su una gamba. = The cranes are asleep, all on one leg.
+«Vede?» *balbetta* Chichibio. = "You see?" stammers Chichibio.
+«Oh, oh!» grida Currado. = "Oi, oi!" shouts Currado.
+Le gru tirano giù l'altra gamba e volano via. = The cranes put down their other leg and fly away.
+«E allora, ladro?» = "Well then, thief?"
+«Signore» dice il cuoco, morto di paura «a quella di ieri sera non ha gridato "oh, oh"!» = "Sir," says the cook, scared to death, "you didn't shout 'oi, oi' at last night's one!"
+
+Currado *scoppiò* a ridere, e Chichibio *se la cavò|cavarsela*. = Currado burst out laughing, and Chichibio got away with it.
+Fuori dalla villa c'era la morte. = Outside the villa there was death.
+Dentro, nessuno voleva che le storie finissero. = Inside, nobody wanted the stories to end.
+? Perché i dieci ragazzi lasciarono la città? {Per sfuggire alla peste | Per cacciare le gru | Per sposarsi}
+? Che cosa sostiene Chichibio? {Che le gru hanno una gamba sola | Che la coscia l'ha rubata il gatto | Che la gru era piccola}
+? Perché Currado lo perdona? {La sua risposta lo fa ridere | È troppo stanco | Brunetta lo prega}
+
+### Lingua
+#### Lasciare: to let
+Same machinery as *fare*:
+
+- ***Lasciami** parlare! · **Lasciala** dormire. · Non **mi ha lasciato** entrare.*
+
+| Fare + inf. | Lasciare + inf. |
+|---|---|
+| *Lo **faccio** parlare* = I make him talk | *Lo **lascio** parlare* = I let him talk |
+
+Also: ***lascia che** + subjunctive*: *Lascia **che dica** quello che vuole.*
+---
+#### Fixed teams
+
+- ***lasciar perdere*** = forget it, drop it
+- ***lasciar correre*** = to let it pass, turn a blind eye
+- ***lascia stare!*** = leave it alone / never mind
+- ***lasciarsi andare*** = to let oneself go
+
+#### Me, on the receiving end
+
+- ***lasciarsi** + inf.*: I give in: *Si è **lasciata convincere**.*
+- ***farsi** + inf.*: I bring it about: *Si è **fatto capire** a gesti. **Fatti aiutare**!*
+
+> **Cavarsela** = to manage, to get by, to get away with it: *Come va con l'italiano? — **Me la cavo**.* The modest answer of someone who speaks it very well.
+
+### Parole
+la peste = plague [f; also a little rascal: quel bambino è una peste]
+la novella = tale, short story [f; the longer one is il romanzo]
+la gru = crane (the bird and the machine) [f; invariable]
+arrostire = to roast [v; l'arrosto; le patate arrosto]
+la coscia = thigh; leg (of a bird) [f; plural le cosce]
+lasciar correre = to let it pass, to turn a blind eye [espr]
+balbettare = to stammer [v]
+scoppiare = to burst, to break out [v; scoppiare a ridere, a piangere; è scoppiata la guerra]
+cavarsela = to manage, to get by; to get away with it [v; me la cavo, te la cavi]
+
+### Esercizi
+? ___ dormire, è stanca morta. {Lasciala | Falla | Lasci la} = Let her sleep, she's dead tired.
+? Non ti lasciare ___ da lui! {ingannare | ingannando | ingannato} = Don't let yourself be fooled by him!
+? Come va con il pianoforte? — ___. {Me la cavo | Mi cavo | Ce lo cavo} = How are you getting on with the piano? — I get by.
+? Lascia che ___ quello che vogliono. {dicano | dicono | dire} = Let them say what they like.
+? Non parlo cinese, ma ___ a gesti. {mi faccio capire | mi lascio capire | mi capisco} = I don't speak Chinese, but I make myself understood with gestures.
+> Con «lasciare»: Non mi ha permesso di finire la frase. → Non mi ha lasciato ___ la frase. → finire = He didn't let me finish my sentence.
+> Con «farsi»: Chiedi a qualcuno di aiutarti! → Fatti ___! → aiutare = Get someone to help you!
+> Al passato, con «scoppiare»: Al funerale il bambino ___ a ridere. → scoppiò / è scoppiato = At the funeral the little boy burst out laughing.
+! Lascia lo parlare! → Lascia lo > Lascialo = Let him speak!
+~ Per questa volta lasciamo correre. = We'll let it pass this time.
+@ Lascia perdere! → Che cosa devo fare? {Non pensarci più | Perdere apposta | Aspettare} = Forget it!
+& lasciar perdere = rinunciare | cavarsela = riuscire a uscirne | scoppiare = esplodere | balbettare = parlare a fatica
+
+### Costruisci
+Lasciami finire, poi parli tu. | Lasciami finire, poi parlerai tu. = Let me finish, then you can talk.
+Alla fine si è lasciata convincere. = In the end she let herself be persuaded.
+Me la cavo in cucina, ma l'arrosto lo brucio sempre. | In cucina me la cavo, ma l'arrosto lo brucio sempre. = I get by in the kitchen, but I always burn the roast.
+Siamo scoppiati a ridere tutti insieme. | Siamo scoppiate a ridere tutte insieme. | Scoppiammo a ridere tutti insieme. = We all burst out laughing together.
+Lascia che ti dia un consiglio. = Let me give you a piece of advice.
+Quel bambino è una peste, ma si fa perdonare. = That child is a little rascal, but he gets away with it.
+
+## 118 | Il ponte che i tedeschi non fecero saltare | L'ho visto passare: verbi di percezione
+img: pontevecchio
+goal: Report what you saw and heard as it happened: l'ho vista uscire, li ho sentiti litigare.
+breve: **Vedere / sentire / guardare / ascoltare + infinitive**: *Ho visto **passare** il treno*.
+breve: Pronoun in front: ***L'ho vista** uscire · **Li ho sentiti** litigare*.
+breve: ***Ho sentito dire** che…* = I've heard that · ***ho sentito parlare** di…* = I've heard of.
+vedi: gym:g11, ref:r011, luogo:pontevecchio
+parla: Chiudi gli occhi e torna in un giorno importante: che cosa vedi succedere? Che cosa senti?
+
+### Storia
+Era la notte fra il 3 e il 4 agosto 1944, e avevo nove anni. = It was the night between 3 and 4 August 1944, and I was nine years old.
+Nel pomeriggio avevo visto i soldati tedeschi portare delle casse nelle cantine; mia madre li aveva sentiti ridere, e ci fece scappare a Palazzo Pitti, con migliaia di altri. = In the afternoon I had seen the German soldiers carrying crates into the cellars; my mother had heard them laughing, and she made us flee to Palazzo Pitti, with thousands of others.
+
+Li sentimmo saltare uno dopo l'altro. = We heard them blow up one after another.
+Un *boato*, poi i vetri, poi il silenzio. = A roar, then the glass, then silence.
+Sentivo la nonna contare i ponti: tre, quattro, cinque. = I could hear Grandma counting the bridges: three, four, five.
+
+All'alba vidi mio padre piangere per la prima volta. = At dawn I saw my father cry for the first time.
+Tutte le case intorno erano saltate, ma lui, il Ponte Vecchio, era lì, in mezzo al *fumo*, come l'ultimo *dente*. = All the houses around it had been blown up, but there it was, the Ponte Vecchio, in the middle of the smoke, like the last tooth.
+Perché? = Why?
+C'è chi dice che piacesse a Hitler e chi ringrazia il console tedesco. = Some say Hitler liked it, and some thank the German consul.
+Gli *orafi* raccontano un'altra storia: un *garzone*, che tutti credevano scemo, aveva visto i soldati stendere i fili, e li tagliò. = The goldsmiths tell another story: a shop boy, whom everyone thought simple, had seen the soldiers laying the wires, and he cut them.
+
+Una volta su quel ponte c'erano i *macellai*. = Once there were butchers on that bridge.
+Il granduca, che ci passava sopra nel suo *corridoio* privato, li mandò via per la puzza: voleva vedere *luccicare* l'oro. = The Grand Duke, who used to pass over it in his private corridor, sent them away because of the stink: he wanted to see gold glitter.
+Io non lo guardo per l'oro. = I don't look at it for the gold.
+Lo guardo stare in piedi. = I look at it standing there.
+? Dove si rifugiò la famiglia? {A Palazzo Pitti | In una cantina | In campagna}
+? Che cosa fece il garzone, secondo gli orafi? {Tagliò i fili delle mine | Chiamò il console | Rubò l'oro}
+? Perché i macellai furono mandati via? {Il granduca non sopportava la puzza | Non pagavano | Volevano l'oro}
+
+### Lingua
+#### See + do
+With verbs of perception, the action you catch goes in the **infinitive**:
+
+| | |
+|---|---|
+| *Ho visto Marta **uscire**.* | I saw Marta leave / leaving. |
+| *Sento **suonare** il telefono.* | I can hear the phone ringing. |
+| *Ti guardo **dormire**.* | I watch you sleeping. |
+
+With a pronoun, the participle agrees: ***L'**ho vist**a** uscire. **Li** ho sentit**i** litigare.*
+
+English distinguishes *I saw him cross* / *crossing*. Italian can too, with **mentre** or **che**: *L'ho visto **mentre attraversava** · L'ho visto **che attraversava***.
+---
+#### Hearsay
+
+- ***Ho sentito dire che*** si sposano. = I've heard they're getting married.
+- *Hai mai **sentito parlare di** lui?* = Have you ever heard of him?
+- *Non ne **ho mai sentito parlare**.*
+- ***Non si vede l'ora*** has nothing to do with it: *Non vedo l'ora **di** partire* = I can't wait to leave.
+
+> *Si sente che…* = you can tell (by ear): ***Si sente che** sei toscana!* *Si vede che…* = you can tell, evidently: ***Si vede che** aveva fretta.*
+
+### Parole
+il boato = roar, boom [m; il boato della folla]
+il fumo = smoke [m; fumare; andare in fumo, to go up in smoke]
+il dente = tooth [m; mal di denti; al dente]
+l'orafo = goldsmith [m; anche l'orefice]
+il garzone = shop boy, errand boy [m]
+il macellaio = butcher [m; la macelleria]
+il corridoio = corridor [m; posto corridoio, aisle seat]
+luccicare = to glitter, to sparkle [v; non è tutto oro quello che luccica]
+
+### Esercizi
+? Ho visto un bambino ___ il ponte da solo. {attraversare | attraversato | ad attraversare} = I saw a child crossing the bridge alone.
+? Anna? L'ho ___ uscire un'ora fa. {vista | visto | vedendo} = Anna? I saw her leave an hour ago.
+? Ho sentito ___ che chiudono la strada. {dire | dicendo | detto} = I've heard they're closing the road.
+? Non ho mai ___ di quel pittore. {sentito parlare | sentito dire | parlato sentire} = I've never heard of that painter.
+? Quel progetto è andato in ___. {fumo | fuoco | nebbia} = That project went up in smoke.
+> Con un pronome: Ho sentito litigare i vicini. → ___ ho sentiti litigare. → Li = I heard them arguing.
+> Unisci: Marta cantava. Io la ascoltavo. → Ascoltavo ___ Marta. → cantare = I was listening to Marta singing.
+> Unisci: Il treno partiva. L'ho visto. → Ho visto ___ il treno. → partire = I saw the train leaving.
+! Ho sentito che suonare il campanello. → che suonare > suonare = I heard the doorbell ring.
+~ Non è tutto oro quello che luccica. = All that glitters is not gold.
+@ Si vede che sei stanca. → Che cosa vuol dire? {È evidente | Non si nota | Me l'hanno detto} = You can tell you're tired.
+& sentire = un rumore | vedere = un'ombra | annusare = un profumo | assaggiare = un sapore
+
+### Costruisci
+L'ho sentita piangere tutta la notte. | L'ho sentito piangere tutta la notte. = I heard her crying all night.
+Non ti ho sentito arrivare. | Non ti ho sentita arrivare. = I didn't hear you come in.
+Mi piace guardare la gente passare. | Mi piace guardar passare la gente. | Mi piace guardare passare la gente. = I like watching people go by.
+Hai mai sentito parlare di questo orafo? = Have you ever heard of this goldsmith?
+Dalla finestra si vedeva luccicare il fiume. | Dalla finestra si vedeva il fiume luccicare. = From the window you could see the river glittering.
+Ho sentito dire che riapriranno il corridoio. | Ho sentito dire che riaprono il corridoio. = I've heard they're going to reopen the corridor.
+
+## 119 | Ripasso della settimana 17
+img: pontevecchio
+
+### Romanzo | 17 | Andrea | Firenze
+Immaginavo un laboratorio pieno di luci blu. = I was imagining a laboratory full of blue lights.
+Era una bottega di San Frediano, fra un barbiere e un corniciaio, con una sedia che perdeva la paglia. = It was a workshop in San Frediano, between a barber's and a framer's, with a chair that was losing its straw.
+«La signora della bora!» disse una voce. = "The lady of the bora!" said a voice.
+Riccioli neri, occhiali tondi, le mani di chi tocca le cose con rispetto. = Black curls, round glasses, the hands of someone who touches things with respect.
+«Andrea. La mattina insegno italiano agli stranieri, il pomeriggio guarisco nastri. Non saprei dire chi sia più fragile.» = "Andrea. In the mornings I teach Italian to foreigners, in the afternoons I heal tapes. I couldn't tell you which are the more fragile."
+
+Dopo avermi fatto sedere, allineò le otto bobine sul tavolo, come un medico. = After making me sit down, he lined up the eight reels on the table, like a doctor.
+La numero sei, quella dell'alluvione, la annusò a lungo. = Number six, the one from the flood, he sniffed for a long time.
+«Questa va lasciata in pace. Ci vorranno mesi. Ma la uno sta benissimo. Vuole sentirla adesso?» = "This one must be left in peace. It'll take months. But number one is in fine shape. Would you like to hear it now?"
+Avevo attraversato l'Italia per sentirmi fare quella domanda. = I had crossed Italy to hear someone ask me that question.
+«Sì» dissi, senza riuscire a guardarlo. = "Yes," I said, without managing to look at him.
+
+La bobina cominciò a girare. = The reel began to turn.
+Un fruscio, un colpo di tosse, il rumore lontano di un tram. = A rustle, a cough, the distant sound of a tram.
+Poi una voce giovane, calda, a due centimetri dal microfono. = Then a young voice, warm, two centimetres from the microphone.
+«Adesso tocca a te.» = "Now it's your turn."
+
+Sentii la stanza girare con il nastro. = I felt the room turning with the tape.
+Me l'aveva detto mille volte, la nonna, per farmi parlare italiano: con quel tono, con quella pausa prima di «tocca». = Grandma had said it to me a thousand times, to make me speak Italian: in that tone, with that pause before "tocca".
+Non era una frase sua. = It wasn't her own phrase.
+Era una frase di lui, e lei l'aveva tenuta in bocca per cinquant'anni. = It was his, and she had kept it in her mouth for fifty years.
+Andrea spense il registratore senza chiedere niente. = Andrea switched off the recorder without asking anything.
+Mi lasciò piangere, poi mise la moka sul fuoco. = He let me cry, then he put the moka pot on the stove.
+«Domani» disse. «Le voci non scappano. Hanno aspettato te.» = "Tomorrow," he said. "Voices don't run away. They've been waiting for you."
+? Che lavoro fa Andrea? {Insegna italiano e restaura nastri | È barbiere | È medico}
+? Che cosa bisogna fare con la bobina numero sei? {Avere pazienza | Buttarla via | Ascoltarla subito}
+? Perché Emma piange? {La frase della nonna era di Tommaso | Il nastro è rovinato | Andrea è scortese}
+? Che cosa fa Andrea quando lei piange? {Tace e prepara il caffè | Le fa molte domande | Alza il volume}
+
+### Costruisci
+Dopo aver ascoltato il nastro, non riuscii a parlare. | Dopo aver ascoltato il nastro non sono riuscita a parlare. | Dopo aver ascoltato il nastro non sono riuscito a parlare. = After listening to the tape, I couldn't speak.
+Mi ha fatto sedere e mi ha lasciata piangere. | Mi ha fatto sedere e mi ha lasciato piangere. | Mi fece sedere e mi lasciò piangere. = He made me sit down and let me cry.
+Ho sentito cantare una donna in un cortile. | Ho sentito una donna cantare in un cortile. = I heard a woman singing in a courtyard.
+Aspettare è la parte più difficile. = Waiting is the hardest part.
+Grazie per avermi fatto compagnia. | Grazie di avermi fatto compagnia. = Thank you for keeping me company.
+A dire il vero, non pensavo di cavarmela così bene. | A dire il vero non pensavo di cavarmela così bene. = To tell the truth, I didn't think I'd manage so well.
+
+### Tocca a te | Una cosa che rifaresti (o non rifaresti)
+it: Racconta una decisione del tuo passato: un trasloco, un viaggio, un sì, un no. La rifaresti? Di che cosa ti penti e di che cosa vai fiero?
+en: Write about a decision from your past: a move, a journey, a yes, a no. Would you do it again? What do you regret and what are you proud of?
+- Two past infinitives after dopo or senza, and one after mi pento di, sono felice di or grazie per
+- One infinitive as a subject (Partire è…)
+- One fare + infinitive and one lasciare + infinitive
+- One verb of perception (vidi mia madre piangere…)
+modello: A ventidue anni ho lasciato l'università a un esame dalla laurea. Dopo aver studiato per mesi, la mattina dell'orale sono salita sul treno sbagliato, senza essermi accorta di niente, almeno così ho raccontato a tutti. A dire il vero me n'ero accorta benissimo. Partire è stato facile; telefonare a casa, no. Sentii mio padre respirare, poi posare il telefono piano piano, come se si potesse rompere. Mia madre mi fece promettere una cosa sola: di mangiare. Ho lavorato in una libreria, ho imparato a riparare le biciclette, mi sono fatta prestare soldi che ho restituito in tre anni. Lo rifarei? Non mi pento di essere salita su quel treno. Mi pento di non aver detto la verità, e di aver lasciato credere a mio padre che fosse colpa sua. L'anno scorso ho dato l'ultimo esame. Lui era in prima fila. L'ho visto applaudire prima ancora che aprissi bocca.
