@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–50 (moduli 1–12 e metà del 13, giorni 1–350) | scritte, controllate, provate |
-| 51–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–51 (moduli 1–12 e tre settimane del 13, giorni 1–357) | scritte, controllate, provate |
+| 52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 50)
+## Fili del romanzo da tenere in mano (dopo l'episodio 51)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -81,6 +81,9 @@ tabella.
 - **Ep. 50 (Torino, notte del 23)**: Adele, innamorata di T., prese la busta di Agnone dal postino (Nora era a letto con la febbre), ci scrisse «Partita» col rossetto e la rimandò indietro senza aprirla. Nora
   aspettò alla **stazione della monorotaia** fino all'ultima sera; T. arrivò due settimane dopo e Adele gli disse che era già in Inghilterra (era di sopra, stendeva i panni). Il rossetto lo porta «per non
   dimenticarselo». David: «se lei avesse consegnato quella lettera… non sarei nemmeno nato». T. va ogni giorno «dove l'ha aspettato lei» (→ ep. 51).
+- **Ep. 51 (Torino, 23–25 dicembre)**: alla vecchia stazione della monorotaia (oggi casa per le famiglie dei bambini malati) T. andava ogni giorno alle quattro («Una volta sono arrivato tardi»); sulla panchina
+  solo il suo thermos. La notte di Natale il telefono di Filomena **non squilla**. Andrea richiama gli ospedali chiedendo «avete qualcuno che fischia?»: **letto dodici**, trovato il 23 a una fermata
+  dell'autobus, senza documenti; non dice una parola, fischia sempre le stesse note «poi si ferma e ci guarda, come se toccasse a noi». David si è già messo le scarpe (→ ep. 52).
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.

@@ -1,0 +1,547 @@
+# Settimana 51 | Dagli anni di piombo a oggi | The subjunctive, live commentary, hypotheses, money, introducing people, trends and the future | L'Italia dal 1978 a oggi
+
+## 351 | Cinquantacinque giorni | Ripasso magistrale: il congiuntivo
+img: sanpietro
+goal: Ripasso magistrale: sentire quando una frase vuole il congiuntivo, e che cosa cambia se non lo usi.
+breve: *Spero **che venga*** (un'altra persona) · *Spero **di venire*** (io)
+breve: *Cerco un medico che **parla** russo* (lo conosco) · *che **parli** russo* (uno qualsiasi)
+breve: *secondo me, so che, forse, dopo che, anche se* → indicativo
+vedi: ref:r001, gym:g01, gym:g02
+parla: C'è una notizia che ricordi con precisione: dov'eri, con chi, che cosa speravi che succedesse?
+
+### Storia
+Roma, 16 marzo 1978, terza ora. La radio lo ripete dalle nove: le Brigate Rosse hanno rapito Aldo Moro, l'uomo più importante del primo *partito* italiano, e hanno ucciso i cinque uomini della scorta. = Rome, 16 March 1978, third period. The radio has been repeating it since nine: the Red Brigades have kidnapped Aldo Moro, the most important man in Italy's biggest party, and have killed the five men of his escort.
+Il professor Lenzi non fa l'appello. Scrive sulla *lavagna*: «Speriamo che…». = Mr Lenzi doesn't call the register. He writes on the blackboard: "Let's hope that…".
+«Continuate voi» dice. = "You go on," he says.
+
+Speriamo che sia vivo. Speriamo che lo *liberino|liberare*. Speriamo che mio padre, che fa il poliziotto, stasera torni a casa. = Let's hope he's alive. Let's hope they free him. Let's hope my father, who's a policeman, comes home tonight.
+
+Per cinquantacinque giorni la lezione comincia così, con una frase a metà. = For fifty-five days the lesson begins like this, with half a sentence.
+«C'è chi vorrebbe che lo Stato *trattasse|trattare*…» «C'è chi teme che, cedendo una volta, si ceda sempre…» = "There are those who'd like the State to negotiate…" "There are those who fear that, if you give in once, you'll always give in…"
+In classe si litiga, ma al congiuntivo. = In class we quarrel, but in the subjunctive.
+
+Il *telegiornale* legge le lettere che Moro scrive dalla prigione. Molti dubitano che siano parole sue. = The TV news reads out the letters Moro writes from his prison. Many people doubt that they're his own words.
+«Sono le parole di un *ostaggio*» dice il professore. «Al suo posto, che cosa vorreste che facessero gli altri?» = "They're the words of a hostage," says the teacher. "In his place, what would you want the others to do?"
+
+Il 9 maggio lo trovano in una Renault rossa, in una strada del centro. = On 9 May they find him in a red Renault, in a street in the city centre.
+Il giorno dopo il professore prende il gesso e scrive una frase intera, all'indicativo. Due parole. Nessuno la copia. = The next day the teacher picks up the chalk and writes a whole sentence, in the indicative. Two words. Nobody copies it down.
+
+(Il professor Lenzi è inventato. I cinquantacinque giorni no.) = (Mr Lenzi is invented. The fifty-five days aren't.)
+? Che cosa fa la classe ogni mattina? {Completa una frase di speranza o di paura | Ascolta una lettera di Moro | Ripassa la storia dei partiti}
+? Su che cosa litigano i ragazzi? {Se lo Stato debba trattare | Se Moro sia davvero famoso | Se il professore sia giusto}
+? Che cosa scrive il professore l'ultimo giorno? {Che Moro è morto | Che Moro è libero | Che la scuola è chiusa}
+
+### Lingua
+#### Due modi di vedere le cose
+L'**indicativo** dice: è così. Il **congiuntivo** dice: lo spero, lo temo, non ne sono sicuro.
+| | |
+|---|---|
+| volere, sperare | *Vorrei che tu **restassi**.* |
+| paura, emozione | *Temo che **sia** tardi.* |
+| dubbio, opinione | *Non credo che **abbiano** ragione.* |
+| certe parole | *prima che, senza che, benché, purché* |
+| chiunque, qualunque | *Chiunque **sia**, non apro.* |
+---
+#### Dove non serve
+- Stessa persona → ***di*** + infinito: *Spero **di** arrivare in tempo.*
+- *Secondo me, forse, so che, dopo che, anche se* → indicativo: *Anche se **è** tardi, vengo.*
+---
+#### Cambia il modo, cambia il senso
+- *Cerco un medico che **parla** russo.* Lo conosco, ma non lo trovo più.
+- *Cerco un medico che **parli** russo.* Ne va bene uno qualsiasi.
+- *Capisco che **sei** stanco.* Lo vedo.
+- *Capisco che tu **sia** stanco.* Al posto tuo lo sarei anch'io.
+- *Che **sia** difficile, lo sanno tutti.* Se la frase viene prima, vuole il congiuntivo.
+
+> Finché si spera, si usa il congiuntivo. L'indicativo è di chi sa già com'è andata.
+
+### Parole
+il partito = (political) party [m; iscriversi a un partito]
+la lavagna = blackboard [f; scrivere alla lavagna]
+liberare = to free, to release [v; liberare un prigioniero]
+trattare = to negotiate; to treat [v; trattare con qualcuno · trattare male]
+il telegiornale = TV news [m; l'ha detto il telegiornale]
+l'ostaggio = hostage [m; prendere in ostaggio]
+
+### Esercizi
+? Speriamo che lo ___ presto. {liberino | liberassero | liberare} = Let's hope they free him soon.
+? C'è chi vorrebbe che il governo ___ con loro. {trattasse | tratterà | tratta} = There are those who'd like the government to negotiate with them.
+? Cerco qualcuno che ___ il russo: qui non lo conosce nessuno. {sappia | sa | saprà} = I'm looking for someone who knows Russian: nobody here does. // non so se questa persona esiste
+? Secondo me ___ ragione tutti e due. {hanno | abbiano | avessero} = In my opinion they're both right.
+? Che ___ una giornata difficile, lo avevamo capito subito. {fosse | sarà | essere} = That it was going to be a hard day, we'd realised straight away.
+> Non dico che ___ (essere) facile: dico che è possibile. → sia = I'm not saying it's easy: I'm saying it's possible.
+> Stessa persona, due parole: Spero ___ (finire) prima del telegiornale. → di finire = I hope I'll finish before the TV news.
+> Mi alzai senza che nessuno se ne ___ (accorgere). → accorgesse = I got up without anyone noticing.
+! Sebbene il partito era diviso, la riunione finì presto. → era > fosse = Although the party was divided, the meeting ended early. // *sebbene* vuole il congiuntivo, come *benché*
+~ Non è giusto che paghi sempre lui. = It isn't fair that he always pays.
+@ Avrei preferito che me lo dicessi tu, non il telegiornale. → Come l'ha saputo? {Dalla televisione | Dalla persona con cui parla | Da una lettera} = I'd have preferred you to tell me, not the TV news.
+& Spero di = arrivare in tempo | Vorrei che = tu restassi | Secondo me = è già partito | Prima che = sia troppo tardi
+
+### Costruisci
+Speriamo che lo liberino presto. | Speriamo che venga liberato presto. | Speriamo che lo liberino in fretta. = Let's hope they free him soon.
+Non dico che sia facile: dico che è possibile. | Non sto dicendo che sia facile: sto dicendo che è possibile. | Non dico che è facile: dico che è possibile. = I'm not saying it's easy: I'm saying it's possible.
+Vorrei che me lo dicessi tu. | Vorrei che fossi tu a dirmelo. = I'd like you to be the one who tells me. (to a friend)
+Molti dubitano che siano parole sue. | In molti dubitano che siano parole sue. | Molti dubitano che quelle parole siano sue. = Many people doubt that they're his words.
+Che cosa vorresti che facessero gli altri? | Cosa vorresti che facessero gli altri? | Che vorresti che facessero gli altri? = What would you want the others to do? (to a friend)
+Cerco qualcuno che sappia guidare un camion. | Sto cercando qualcuno che sappia guidare un camion. | Cerco una persona che sappia guidare un camion. = I'm looking for someone who can drive a lorry. (anyone will do)
+
+## 352 | Campioni del mondo | La telecronaca: parlare in diretta
+img: plebiscito
+goal: Raccontare le cose mentre succedono: frasi corte, verbi al presente, la notizia in fondo.
+breve: *Attenzione… · **Ecco, ci siamo**! · **Niente da fare**. · **A voi** studio.*
+breve: La notizia va in fondo: *Ha segnato **Rossi**! · Arriva **il treno**!*
+breve: Non lo vedi, te lo riferiscono: ***Mi dicono che** lo studio è vuoto.*
+vedi: cultura:c08, luogo:plebiscito
+parla: Guarda fuori dalla finestra e fai la telecronaca di un minuto di strada.
+
+### Storia
+«Linea a Napoli.» = "Over to Naples."
+«Grazie, studio. In *collegamento* da piazza del Plebiscito. È l'11 luglio 1982, la finale è cominciata da poco e qui, confermo, non c'è nessuno. = "Thank you, studio. We're live from piazza del Plebiscito. It's 11 July 1982, the final has just started and here, I can confirm, there's nobody.
+Passa un cane. Si ferma. Guarda a destra… e torna indietro anche lui. = A dog goes by. It stops. It looks right… and turns back too.
+
+La partita non la vedo. Vedo però, al terzo piano, un signore in canottiera davanti al televisore. Vi faccio la telecronaca della sua faccia. = I can't see the match. But I can see, on the third floor, a gentleman in a vest in front of the television. I'll give you a commentary on his face.
+
+Attenzione, si alza! *Rigore* per noi. Mani giunte, occhi chiusi… Fuori! Niente da fare. Adesso insulta l'*arbitro*, che non c'entra niente. = Look out, he's getting up! Penalty to us. Hands together, eyes closed… Wide! No luck. Now he's insulting the referee, who has nothing to do with it.
+
+Secondo tempo. È uscito sul balcone: non ce la fa a guardare. = Second half. He's come out onto the balcony: he can't bear to watch.
+Boato! *Urla|urlare* tutto il palazzo: ha *segnato|segnare* Rossi! Dodici minuti, ed eccone un altro: Tardelli! E poi Altobelli! Uno lo fanno anche i tedeschi, ma non se ne accorge nessuno. = A roar! The whole building is shouting: Rossi has scored! Twelve minutes, and here's another: Tardelli! And then Altobelli! The Germans get one too, but nobody notices.
+
+Ecco, ci siamo. Silenzio. Poi, da mille finestre, la stessa voce, tre volte: *campioni|il campione* del mondo. = Here we go. Silence. Then, from a thousand windows, the same voice, three times: champions of the world.
+E la piazza, signori, la piazza si riempie: *clacson*, bandiere, gente in pigiama. È tornato anche il cane. = And the square, ladies and gentlemen, the square is filling up: car horns, flags, people in pyjamas. Even the dog is back.
+
+A voi studio. Studio?… Mi dicono che lo studio è vuoto. Sono scesi in strada tutti.» = Back to you in the studio. Studio?… They tell me the studio is empty. They've all gone down into the street."
+
+(Il cronista e il signore in canottiera sono inventati. Il risultato, tre a uno, no.) = (The reporter and the gentleman in the vest are invented. The result, three–one, isn't.)
+? Come fa il cronista a sapere che cosa succede nella partita? {Guarda un uomo che la guarda | La vede in televisione | Gliela raccontano dallo studio}
+? Com'è la piazza all'inizio della partita? {Deserta | Piena di tifosi | Chiusa per lavori}
+? Perché alla fine nessuno gli risponde? {Sono andati tutti a festeggiare | È caduta la linea | Si sono addormentati}
+
+### Lingua
+#### Il presente che corre
+Chi racconta in diretta non ha tempo. Usa il presente, e a volte nemmeno quello:
+- *Passa un cane. Si ferma. Guarda a destra.*
+- *Mani giunte, occhi chiusi… Fuori!* Senza verbo.
+- *Ha segnato!* Passato prossimo: è successo un secondo fa.
+---
+#### Le parole della diretta
+| | |
+|---|---|
+| *Attenzione…* | sta per succedere qualcosa |
+| *Ecco, ci siamo.* | è il momento |
+| *Eccone un altro!* | succede di nuovo |
+| *Niente da fare.* | non è riuscito |
+| *Mi dicono che…* | non lo vedo, me lo riferiscono |
+| *A voi studio.* | adesso parlate voi |
+---
+#### La notizia in fondo
+In italiano quello che conta arriva per ultimo, anche il soggetto:
+- *Ha segnato **Rossi**!* (Chi è stato?)
+- *Rossi ha **segnato**!* (Che cos'ha fatto Rossi?)
+- *E la piazza, signori, **la piazza** si riempie.* Si ripete per prendere fiato, e per far aspettare.
+
+> Funziona anche al telefono: «Non ci crederai. Sta salendo le scale. Ha in mano dei fiori. Suona… a quella di fronte.»
+
+### Parole
+il collegamento = live link, connection [m; siamo in collegamento con Napoli]
+il rigore = penalty; strictness [m; sbagliare un rigore]
+l'arbitro = referee [m; l'arbitro ha fischiato]
+urlare = to shout, to scream [v; non urlare, ti sento]
+segnare = to score; to mark [v; segnare un gol]
+il campione = champion; sample [m; campione del mondo]
+il clacson = car horn [m; suonare il clacson]
+
+### Esercizi
+? «___, ci siamo: sta entrando in stazione.» {Ecco | Ancora | Anzi} = "Here we go: it's coming into the station."
+? «Attenzione, sta ___ succedere qualcosa.» {per | a | da} = "Look out, something's about to happen."
+? «Niente da fare!» grida il cronista. Che cos'è successo? {Non ce l'hanno fatta | Hanno vinto | La partita non è cominciata} = "No luck!" shouts the reporter. What's happened?
+? Il cronista ha finito e lascia la parola ai colleghi. Che cosa dice? {A voi studio | Linea a me | Ecco, ci siamo} = The reporter has finished and hands over to his colleagues. What does he say?
+? L'Italia ha sbagliato un ___, ma ha vinto lo stesso. {rigore | arbitro | clacson} = Italy missed a penalty, but won all the same.
+> La notizia in fondo: «Rossi ha segnato!» diventa «Ha ___!» → segnato Rossi = "Rossi has scored!"
+> Non c'è bisogno di ___: ti sento benissimo. → urlare / gridare = There's no need to shout: I can hear you perfectly.
+> Le chiavi le ho prese. Gli occhiali no… ah, ___ qui! → eccoli = I've got my keys. My glasses, no… ah, here they are!
+! Sto guardo la piazza: non c'è ancora nessuno. → Sto guardo > Sto guardando / Guardo = I'm looking at the square: there's nobody yet.
+~ Passa un cane, si ferma e torna indietro. = A dog goes by, stops and turns back.
+@ Scusa, qui non ti sento: stanno suonando tutti il clacson. → Perché non sente? {C'è troppo rumore | Sta dormendo | Ha il telefono rotto} = Sorry, I can't hear you: they're all honking their horns.
+& Attenzione! = sta per succedere qualcosa | Ci siamo! = è il momento | Niente da fare! = non è riuscito | Eccone un altro! = succede di nuovo
+
+### Costruisci
+Ha segnato Rossi! | Rossi ha segnato! = Rossi has scored!
+Passa un cane, si ferma, guarda a destra e torna indietro. | Passa un cane: si ferma, guarda a destra e torna indietro. = A dog goes by, stops, looks right and turns back.
+Attenzione, sta per succedere qualcosa. | Attenzione, qualcosa sta per succedere. = Look out, something's about to happen.
+Non ce la fa a guardare. | Non riesce a guardare. = He can't bear to watch.
+Mi dicono che lo studio è vuoto. | Mi dicono che lo studio sia vuoto. = They tell me the studio is empty.
+Urlano tutti: non sento niente. | Stanno urlando tutti: non sento niente. | Tutti urlano: non sento niente. | Urlano tutti: non sento nulla. = Everyone's shouting: I can't hear a thing.
+
+## 353 | Mani pulite | Ripasso magistrale: le ipotesi
+img: duomomi
+goal: Ripasso magistrale: tutte le ipotesi, quelle con il «se» e quelle che lo nascondono.
+breve: *Se **paghi**, ne **vorrà** ancora · Se **pagassi**, ne **vorrebbe** ancora · Se **avessi pagato**, ne **avrebbe voluti** ancora*
+breve: Senza «se»: ***A saperlo**… · **Fossi in te**… · **Pagando**… · **sennò**…*
+breve: Nella domanda indiretta il futuro va bene: *Non so se **verrà**.*
+vedi: gym:g03, ref:r002
+parla: Racconta un bivio della tua vita. Che cosa sarebbe successo se avessi preso l'altra strada?
+
+### Storia
+Uno. Sei un *imprenditore*: la tua piccola impresa di pulizie ha vinto un *appalto* in una casa di riposo di Milano. Il presidente vuole il dieci per cento per sé. Se paghi, vai al due. Se non paghi, vai al tre. = One. You're a businessman: your little cleaning firm has won a contract at an old people's home in Milan. The chairman wants ten per cent for himself. If you pay, go to two. If you don't pay, go to three.
+
+Due. Hai pagato. Se pensavi che fosse finita, ti sbagliavi: l'anno prossimo ne vorrà ancora. Torna all'uno. = Two. You've paid. If you thought it was over, you were wrong: next year he'll want more. Go back to one.
+
+Tre. Se non paghi, perdi il lavoro, e lo perdono anche i tuoi operai. A meno che tu non trovi qualcuno a cui raccontarlo. = Three. If you don't pay, you lose the work, and so do your workers. Unless you find someone to tell.
+
+Quattro. Racconti tutto ai *carabinieri|il carabiniere*. Se adesso ti tirassi indietro, lo capirebbero. = Four. You tell the carabinieri everything. If you backed out now, they'd understand.
+
+Cinque. È il 17 febbraio 1992. Hai sette milioni di lire in una *valigetta* e un microfono nascosto. Il presidente mette i soldi in un cassetto, ed entrano i carabinieri. = Five. It's 17 February 1992. You've got seven million lire in a briefcase and a hidden microphone. The chairman puts the money in a drawer, and in come the carabinieri.
+
+Sei. Lui corre in bagno: ha con sé un'altra *tangente*, trentasette milioni, e prova a farla sparire nello *scarico*. Non ci sta. = Six. He runs to the bathroom: he has another bribe with him, thirty-seven million, and he tries to make it disappear down the drain. It won't fit.
+
+Sette. In prigione il presidente parla, e dopo di lui in tanti. In meno di tre anni spariscono partiti che governavano da decenni. = Seven. In prison the chairman talks, and after him so do a great many others. In less than three years parties that had governed for decades disappear.
+Se quel giorno avessi pagato, forse l'avrebbe fermato qualcun altro. O forse non se ne sarebbe accorto nessuno. = If you had paid that day, perhaps somebody else would have stopped him. Or perhaps nobody would have noticed.
+
+(Quel «tu» è esistito: si chiamava Luca Magni. L'inchiesta si chiamò «Mani pulite».) = (That "you" really existed: his name was Luca Magni. The investigation was called "Clean Hands".)
+? Che cosa succede a chi paga? {Dovrà pagare ancora | Viene arrestato subito | Perde i suoi operai}
+? Perché il presidente corre in bagno? {Per far sparire altri soldi | Per scappare dalla finestra | Perché si sente male}
+? Chi è, nella realtà, il «tu» di questo gioco? {Un imprenditore che ha denunciato | Un carabiniere | Il presidente della casa di riposo}
+
+### Lingua
+#### Quattro gradini
+| | |
+|---|---|
+| può succedere | *Se **paghi**, ne **vorrà** ancora.* |
+| lo immagino e basta | *Se **dicessi** di no, **capirebbero**.* |
+| è tardi per cambiarlo | *Se **avessi pagato**, nessuno **avrebbe saputo** niente.* |
+| ieri la causa, oggi l'effetto | *Se **avessi pagato**, oggi **starei** ancora pagando.* |
+
+Su nessun gradino c'è il condizionale dopo *se*: ~~se avrei~~.
+---
+#### I «se» nascosti
+- ***A saperlo**, non venivo. · **Fossi in te**, ci andrei.*
+- ***Pagando**, non risolvi niente.* (= se paghi)
+- ***Paga, e** l'anno prossimo ne vorrà ancora.* (= se paghi) Sembra un ordine: è un avvertimento.
+- *Sbrigati, **sennò** perdiamo il treno.* (= se non ti sbrighi)
+---
+#### I «se» che non sono ipotesi
+- Una domanda indiretta: *Non so **se verrà**. Mi chiedo **se verrebbe** volentieri.* Qui futuro e condizionale vanno bene.
+- Un contrasto: ***Se** lei è ordinata, lui è il caos.*
+- Almeno: ***Se non altro**, hai detto la verità.*
+
+> Quando sei davanti a un bivio dici «se vado». Vent'anni dopo dici «se fossi andato».
+
+### Parole
+l'imprenditore = entrepreneur, businessman [m; una giovane imprenditrice]
+l'appalto = contract (won by tender) [m; vincere un appalto]
+il carabiniere = carabiniere, military police officer [m; chiamare i carabinieri]
+la valigetta = briefcase [f; una valigetta di pelle]
+la tangente = bribe, kickback [f; chiedere una tangente]
+lo scarico = drain; waste pipe [m; lo scarico del lavandino]
+
+### Esercizi
+? Se ___ di no, nessuno ti avrebbe dato torto. {avessi detto | avresti detto | dirai} = If you'd said no, nobody would have blamed you.
+? Mi chiedo se ___ anche domani. {verrà | fosse venuto | venire} = I wonder whether he'll come tomorrow too.
+? «Paga, e l'anno prossimo ne vorrà ancora.» Che cosa vuol dire? {Se paghi, ne vorrà ancora | Devi pagare subito | L'anno prossimo pagherà lui} = "Pay, and next year he'll want more." What does it mean?
+? Se quella mattina ___ il treno, oggi non saremmo sposati. {avessi preso | avrei preso | ho preso} = If I'd caught the train that morning, we wouldn't be married today.
+? ___ in te, lo racconterei ai carabinieri. {Fossi | Sarei | Stessi} = If I were you, I'd tell the carabinieri.
+> Il gerundio: ___ (passare) dall'autostrada, arriveremmo prima. → passando = If we took the motorway, we'd get there sooner.
+> Sbrigati, ___ perdiamo il treno. → sennò / altrimenti / se no = Hurry up, otherwise we'll miss the train.
+> Se l'imprenditore non ___ (parlare), nessuno avrebbe saputo niente. → avesse parlato = If the businessman hadn't talked, nobody would have known anything.
+! Se avrei vinto l'appalto, adesso avrei tre operai in più. → Se avrei > Se avessi = If I'd won the contract, I'd have three more workers now.
+~ Se te la senti, ci andiamo insieme. = If you feel up to it, we'll go together.
+@ A saperlo, avrei portato meno bagagli. → Quanti bagagli ha portato? {Troppi | Pochi | Nessuno} = If I'd known, I'd have brought less luggage.
+& sennò = altrimenti | a saperlo = se l'avessi saputo | fossi in te = al posto tuo | se non altro = almeno
+
+### Costruisci
+Se paghi, ne vorrà ancora. | Se lo paghi, ne vorrà ancora. | Paga, e ne vorrà ancora. = If you pay, he'll want more. (to a friend)
+Se ti tirassi indietro, lo capirebbero. | Se tu ti tirassi indietro, lo capirebbero. | Se ti tirassi indietro, capirebbero. = If you backed out, they'd understand. (to a friend)
+Se avessi pagato, non se ne sarebbe accorto nessuno. | Se avessi pagato, nessuno se ne sarebbe accorto. | Se tu avessi pagato, non se ne sarebbe accorto nessuno. | Se tu avessi pagato, nessuno se ne sarebbe accorto. = If you'd paid, nobody would have noticed. (to a friend)
+Non so se verrà. | Non so se lui verrà. = I don't know whether he'll come.
+Sbrigati, sennò perdiamo il treno. | Sbrigati, altrimenti perdiamo il treno. | Sbrigati, se no perdiamo il treno. | Sbrigati, sennò perderemo il treno. | Sbrigati, altrimenti perderemo il treno. = Hurry up, otherwise we'll miss the train. (to a friend)
+Se non altro, hai detto la verità. | Almeno hai detto la verità. = If nothing else, you told the truth. (to a friend)
+
+## 354 | Dalla lira all'euro | Spiccioli, mutui, bollette: i soldi
+img: moka
+goal: Parlare di soldi senza imbarazzo: pagare, dividere, farsi prestare, lamentarsi dei prezzi.
+breve: il **resto** torna indietro · gli **spiccioli** pesano in tasca · la **bolletta** arriva a casa
+breve: ***Quanto le devo?** · **Tenga il resto.** · **Offro io.** · **Facciamo alla romana?***
+breve: *Dieci **euro**, venti **centesimi**: la parola «euro» non cambia mai.*
+vedi: dialogo:d05, gym:g05
+ok: exes
+parla: C'è una cosa che una volta costava poco e adesso no? Racconta che cos'era e chi te la comprava.
+
+### Storia
+Sono una *calcolatrice* con un solo pensiero: 1936,27. Tante lire, un euro. = I'm a calculator with only one thought: 1936.27. That many lire, one euro.
+Nonna Elda mi portava al mercato in tasca, fra le caramelle e gli *spiccioli*. = Grandma Elda used to take me to the market in her pocket, among the sweets and the small change.
+«Due euro e mezzo un'insalata? Quasi cinquemila lire!» diceva al *fruttivendolo*, e mi tirava fuori come un poliziotto tira fuori il tesserino. = "Two and a half euros for a lettuce? Nearly five thousand lire!" she'd say to the greengrocer, and she'd pull me out the way a policeman pulls out his badge.
+
+Passava tutto da me: la *bolletta* della luce, il gelato della domenica, la *rata* del *mutuo* di suo figlio, che in euro sembrava piccola e piccola non era. = Everything went through me: the electricity bill, the Sunday ice cream, the payment on her son's mortgage, which looked small in euros, and small it wasn't.
+
+Per due mesi le due monete hanno vissuto insieme, come due ex nella stessa casa: pagavi con *banconote|la banconota* vecchie e ti davano il resto nuovo. Il primo marzo del 2002 la lira se n'è andata. = For two months the two currencies lived together, like two exes in the same house: you paid with old banknotes and got new change. On the first of March 2002 the lira moved out.
+
+Io sono finita in un cassetto. Ma ieri l'ho sentita: «Sei euro una fetta di torta? Dodicimila lire!» Fa ancora il conto, a mente: raddoppia, così fa prima. = I ended up in a drawer. But yesterday I heard her: "Six euros for a slice of cake? Twelve thousand lire!" She still does the sum, in her head: she doubles it, it's quicker that way.
+
+Vorrei spiegarle che in venticinque anni sarebbero saliti anche i prezzi in lire. Ma sono una calcolatrice: conosco i numeri, non la nostalgia. E poi, per quella fetta di torta, sei euro sono davvero troppi. = I'd like to explain to her that in twenty-five years prices in lire would have gone up too. But I'm a calculator: I know numbers, not nostalgia. And besides, for that slice of cake, six euros really is too much.
+? Che cosa sa fare questa calcolatrice? {Trasformare gli euro in lire | Pagare le bollette | Riconoscere le monete false}
+? Come fa i conti la nonna, oggi? {Moltiplica per due, a mente | Con la calcolatrice | Li fa fare al fruttivendolo}
+? Che cosa dimentica la nonna, secondo la calcolatrice? {Che sarebbero aumentati anche i prezzi in lire | Che la torta è molto piccola | Che le lire non valgono più}
+
+### Lingua
+#### Parole da portafoglio
+| | |
+|---|---|
+| il **resto** | i soldi che ti tornano indietro |
+| gli **spiccioli** | le monete, i soldi piccoli |
+| **in contanti** o **con la carta** | *Paga in contanti o con la carta?* |
+| la **bolletta** | luce, gas, acqua |
+| il **mutuo** | i soldi della banca per la casa |
+| **a rate** | un po' al mese |
+
+*Euro* non cambia mai: *un euro, dieci **euro***. I centesimi sì.
+---
+#### Alla cassa e a tavola
+- *Quanto **viene**?* (una cosa) · *Quanto **le devo**?* (tutto)
+- *Tenga il resto.* · *Mi può cambiare cinquanta euro?*
+- ***Offro io.** · **Facciamo alla romana**?* Alla romana ognuno paga una parte uguale, anche chi ha preso solo l'insalata.
+- *Mi presti venti euro?* · ***Me li faccio prestare** da Carla.*
+---
+#### La lira è morta, i modi di dire no
+- *Non **ho una lira**. · Non **vale una lira**.*
+- ***arrivare a fine mese*** : far bastare lo stipendio
+- ***tirare la cinghia*** : spendere meno, per forza
+- ***sbarcare il lunario*** : vivere con poco, un giorno alla volta
+
+> Chi aveva un milione di lire in banca, il 1º gennaio 2002 si svegliò con 516 euro e 46 centesimi. Era lo stesso. Non sembrava.
+
+### Parole
+la calcolatrice = calculator [f; fare i conti con la calcolatrice]
+gli spiccioli = small change, loose coins [mp; non ho spiccioli]
+il fruttivendolo = greengrocer [m; dal fruttivendolo]
+la bolletta = (utility) bill [f; la bolletta della luce]
+la rata = instalment [f; comprare a rate]
+il mutuo = mortgage [m; chiedere un mutuo]
+la banconota = banknote [f; una banconota da cinquanta]
+
+### Esercizi
+? «Sono quattordici e cinquanta.» «Ecco quindici euro. ___ il resto.» {Tenga | Tiene | Tenere} = "That's fourteen fifty." "Here's fifteen euros. Keep the change."
+? Siamo in cinque e paghiamo tutti uguale: facciamo ___. {alla romana | alla milanese | alla carlona} = There are five of us and we all pay the same: let's split it equally. // *alla milanese* è la cotoletta
+? Il caffè al banco costa un euro e venti ___. {centesimi | euri | spiccioli} = A coffee at the counter costs one euro twenty.
+? Con quello stipendio facciamo fatica ad arrivare a fine ___. {mese | strada | pagina} = On that salary we have trouble getting to the end of the month.
+? L'italiano è rimasto alle vecchie monete: «Non ho una ___!» {lira | rata | cifra} = Italian has stuck with the old money: "I haven't got a penny!"
+> È arrivata la ___ della luce: centoventi euro. → bolletta = The electricity bill has arrived: a hundred and twenty euros.
+> Per comprare casa hanno chiesto un ___ di venticinque anni. → mutuo = To buy a house they took out a twenty-five-year mortgage.
+> Due parole: il divano non lo paghiamo tutto insieme, lo paghiamo ___. → a rate = We're not paying for the sofa all at once, we're paying in instalments.
+! Mi ho fatto prestare cento euro da mia sorella. → Mi ho > Mi sono = I got my sister to lend me a hundred euros. // con *mi, ti, si* l'ausiliare è *essere*
+~ Quanto le devo per le due fette di torta? = How much do I owe you for the two slices of cake?
+@ Lascia stare, stavolta offro io. La prossima volta tocca a te. → Chi paga, oggi? {Chi sta parlando | L'altra persona | Metà per uno} = Leave it, this time it's on me. Next time it's your turn.
+& il resto = i soldi che ti tornano | gli spiccioli = le monete | la bolletta = luce, gas e acqua | il mutuo = i soldi per la casa | la rata = un po' ogni mese
+
+### Costruisci
+Tenga il resto. | Tenga pure il resto. = Keep the change. (formal)
+Facciamo alla romana? | Paghiamo alla romana? | Dividiamo alla romana? = Shall we split the bill equally? (use «romana»)
+Quanto le devo? = How much do I owe you? (formal)
+Me li ha prestati mia sorella. | Me li sono fatti prestare da mia sorella. = My sister lent them to me. (the twenty euros)
+La rata del mutuo è aumentata di cinquanta euro. | La rata del mutuo è salita di cinquanta euro. | La rata del mutuo è cresciuta di cinquanta euro. = The mortgage payment has gone up by fifty euros.
+Fa ancora il conto in lire. | Fa ancora i conti in lire. | Conta ancora in lire. = She still does her sums in lire.
+
+## 355 | Donne che hanno cambiato l'Italia | Presentare una persona
+img: ribollita
+goal: Presentare una persona in un minuto, così bene che chi ascolta vorrebbe averla conosciuta.
+breve: Prima il dettaglio, poi la data: *Il suo primo laboratorio era in camera da letto.*
+breve: *È stata **la prima a** dirigere… · **A lei si deve**… · **Si è battuta per**…*
+breve: *È **nota per** i suoi studi · **ha lasciato il segno** · **Figlia di** un ferroviere, …*
+vedi: ref:r011, gym:g12
+parla: Presenta una persona che inviteresti a cena, viva o no, famosa o no. Comincia da un dettaglio.
+
+### Storia
+Se potessi invitare a cena chi voglio, stasera saremmo in cinque. Ho cucinato senza carne: fra poco capirete perché. = If I could invite anyone I like to dinner, there'd be five of us tonight. I've cooked without meat: you'll soon see why.
+Mentre cercano il loro *segnaposto*, ve le presento. = While they look for their place cards, let me introduce them.
+
+Nilde Iotti, figlia di un *ferroviere* di Reggio Emilia. A ventisei anni era fra le ventuno donne elette a scrivere la Costituzione. È stata la prima donna a presiedere la Camera, e ci è rimasta quasi tredici anni. = Nilde Iotti, the daughter of a railwayman from Reggio Emilia. At twenty-six she was one of the twenty-one women elected to write the Constitution. She was the first woman to preside over the Chamber of Deputies, and she stayed there for nearly thirteen years.
+
+Tina Anselmi, che a diciassette anni portava messaggi ai partigiani in bicicletta. Prima donna *ministro*, firmò la legge sulla *parità* nel lavoro. Se oggi in ospedale nessuno vi chiede quanto avete in banca, lo dovete anche a lei. = Tina Anselmi, who at seventeen was carrying messages to the partisans by bicycle. The first woman minister, she put her name to the law on equality at work. If nobody in hospital today asks you how much you've got in the bank, you owe it to her too.
+
+Rita Levi-Montalcini, torinese. Quando le leggi razziali le tolsero l'università, si fece un *laboratorio* in camera da letto, con qualche uovo di gallina. Nel 1986 le diedero il Nobel. = Rita Levi-Montalcini, from Turin. When the racial laws took the university away from her, she set up a laboratory in her bedroom, with a few hens' eggs. In 1986 they gave her the Nobel Prize.
+
+E Margherita Hack, *astronoma*, vegetariana da sempre: ecco spiegato il menù. Per ventitré anni ha diretto l'osservatorio di Trieste, e ha raccontato le *stelle|la stella* a mezza Italia come si racconta una ricetta. = And Margherita Hack, astronomer, a lifelong vegetarian: that explains the menu. For twenty-three years she ran the Trieste observatory, and she told half of Italy about the stars the way you'd tell someone a recipe.
+
+Si siedono. Io servo la minestra e non dico più niente. = They sit down. I serve the soup and say no more.
+C'è ancora un posto libero. Tu chi inviteresti? = There's still one free place. Who would you invite?
+? Perché a tavola non c'è carne? {Una delle invitate non la mangia | Costa troppo | Non piace a chi cucina}
+? Che cosa fece Rita Levi-Montalcini quando perse l'università? {Continuò gli studi in casa | Smise di studiare | Diventò ministro}
+? Che cosa si deve anche a Tina Anselmi? {La cura uguale per tutti | L'osservatorio di Trieste | Il voto alle donne}
+
+### Lingua
+#### Prima il dettaglio, poi la data
+| | |
+|---|---|
+| Così non ascolta nessuno | *È nata a Torino nel 1909. Si è laureata nel 1936.* |
+| Così ascoltano tutti | *Il suo primo laboratorio era in camera da letto.* |
+
+Un dettaglio vero vale dieci date. Le date arrivano dopo, quando qualcuno le vuole sapere.
+---
+#### Le formule che servono
+- *È stata **la prima** donna **a** dirigere l'osservatorio.* La prima **a** + infinito.
+- ***A lei si deve** la legge del '77. · **A lei dobbiamo** le cure per tutti.*
+- ***Si è battuta per** la parità.*
+- *È **nota per** i suoi studi. · È un **punto di riferimento** per i giovani.*
+- ***Ha lasciato il segno.** · **Di lei si racconta che**…*
+---
+#### Tante cose in poche righe
+- ***Figlia di** un ferroviere, studiò grazie alle borse di studio.*
+- ***Nata** a Firenze, visse a Trieste.*
+- ***Appena ventenne**, partì da sola.*
+
+Così il verbo resta uno, e la frase cammina. A voce, invece: ***Le presento** la dottoressa Neri. — Molto piacere. — Piacere mio.*
+
+> Una persona non è l'elenco di quello che ha fatto. È quello che mancherebbe, se non ci fosse stata.
+
+### Parole
+il segnaposto = place card [m; i segnaposto degli sposi]
+il ferroviere = railwayman, railway worker [m; figlia di ferrovieri]
+il ministro = minister [m; il ministro del Lavoro]
+la parità = equality; tie [f; la parità fra uomini e donne]
+il laboratorio = laboratory; workshop [m; un laboratorio di chimica]
+l'astronoma = astronomer (woman) [f; al maschile: l'astronomo]
+la stella = star [f; le stelle cadenti]
+
+### Esercizi
+? È stata la prima donna ___ dirigere quell'osservatorio. {a | di | per} = She was the first woman to run that observatory.
+? È nota ___ i suoi studi sulle stelle. {per | di | da} = She's known for her studies of the stars.
+? Si è ___ tutta la vita per i diritti delle donne. {battuta | sbattuta | abbattuta} = She fought all her life for women's rights.
+? A lei si ___ la legge sulla parità nel lavoro. {deve | dà | vuole} = We owe the law on equality at work to her.
+? «Le presento la dottoressa Neri.» «___.» {Molto piacere | Di niente | Altrettanto a lei} = "May I introduce Dr Neri?" "How do you do."
+> ___ (nascere) in un paese di montagna, vide il mare a trent'anni e non lo lasciò più. → nata = Born in a mountain village, she saw the sea at thirty and never left it again.
+> Per i giovani scienziati è un punto di ___. → riferimento = For young scientists she's a role model.
+> Ha lasciato il ___ in tutti quelli che ha incontrato. → segno = She left her mark on everyone she met.
+! Fu la prima donna di presiedere la Camera. → di presiedere > a presiedere = She was the first woman to preside over the Chamber.
+~ Di lei si racconta che non prendesse mai l'ascensore. = They say of her that she never took the lift.
+@ Figlia di un ferroviere, a ventisei anni scriveva la Costituzione. → Che lavoro faceva suo padre? {Lavorava per le ferrovie | Scriveva leggi | Era un ministro} = The daughter of a railwayman, at twenty-six she was writing the Constitution.
+& l'astronoma = studia le stelle | il ferroviere = lavora sui treni | il ministro = sta al governo | il chimico = sta in laboratorio
+
+### Costruisci
+È stata la prima donna a dirigere un osservatorio. | Fu la prima donna a dirigere un osservatorio. | È stata la prima a dirigere un osservatorio. = She was the first woman to run an observatory.
+Le presento la dottoressa Neri. | Posso presentarle la dottoressa Neri? = May I introduce Dr Neri? (formal; a woman)
+Figlia di un ferroviere, diventò ministro. | Figlia di un ferroviere, divenne ministro. | Figlia di un ferroviere, è diventata ministro. | Figlia di un ferroviere, è diventata ministra. | Figlia di un ferroviere, diventò ministra. = The daughter of a railwayman, she became a minister.
+Lo dobbiamo anche a lei. = We owe it to her, too.
+Si è battuta tutta la vita per la parità. | Si è battuta per la parità tutta la vita. | Si batté tutta la vita per la parità. | Si batté per la parità tutta la vita. = She fought for equality all her life.
+Se potessi invitare a cena chi voglio, inviterei lei. | Se potessi invitare a cena chiunque, inviterei lei. | Se potessi invitare chiunque a cena, inviterei lei. = If I could invite anyone I like to dinner, I'd invite her.
+
+## 356 | L'Italia di oggi | Parlare di tendenze e di futuro
+img: civita
+goal: Dire dove sta andando un paese, una città, una famiglia, senza fare il mago.
+breve: *tendere **a** · rischiare **di** · essere **in calo**, **in aumento***
+breve: ***entro** il 2030* (non dopo) · ***fra** dieci anni* (in quel momento) · ***di questo passo*** (se continua così)
+breve: *Fra vent'anni **avremo imparato**: a quel punto sarà già fatto.*
+vedi: lettura:l15, lettura:l13
+parla: Come sarà la tua città fra vent'anni? Fai due previsioni: una che ti piace e una che ti preoccupa.
+
+### Storia
+*Oroscopo* dell'Italia. Nata il 2 giugno 1946, segno dei Gemelli. (Chi scrive non guarda i *pianeti|il pianeta*: guarda i dati dell'Istat.) = Italy's horoscope. Born 2 June 1946, sign: Gemini. (The writer doesn't look at the planets, but at the national statistics.)
+
+Amore. Nel 2024 hai avuto 370.000 bambini: mai così pochi da quando sei unita. I matrimoni sono in calo, gli affitti no. Di questo passo avrai sempre più nonni e sempre meno nipoti. = Love. In 2024 you had 370,000 babies: never so few since you were united. Marriages are falling, rents aren't. At this rate you'll have more and more grandparents and fewer and fewer grandchildren.
+
+Salute. Ottima. I tuoi *centenari|il centenario* sono più di 23.000, e otto su dieci sono donne. Continuerai a *invecchiare*: fra vent'anni, si spera, avrai imparato a mettere più panchine. = Health. Excellent. You have more than 23,000 centenarians, and eight out of ten are women. You'll go on ageing: in twenty years' time, we hope, you'll have learned to put in more benches.
+
+Casa. I paesi di montagna tendono a *svuotarsi*. Entro l'anno qualche sindaco metterà di nuovo in vendita case a un euro: prima di innamorarti, guarda il tetto. = Home. Mountain villages tend to empty. By the end of the year some mayor will be putting one-euro houses up for sale again: before you fall in love, look at the roof.
+
+Viaggi. In un anno sono partiti in 191.000 e sono arrivati in 435.000. In certi paesi, se la scuola è ancora aperta, è grazie ai figli di chi è arrivato. = Travel. In one year 191,000 people left and 435,000 arrived. In some villages, if the school is still open, it's thanks to the children of those who arrived.
+
+*Previsione* generale. Cambierai. L'hai sempre fatto, lamentandoti. Numero fortunato: 370.001. = General forecast. You'll change. You always have, complaining all the way. Lucky number: 370,001.
+? Su che cosa si basa questo oroscopo? {Sui numeri veri del paese | Sui pianeti | Sui sogni di un sindaco}
+? Che cosa tiene aperte certe scuole di montagna? {I bambini delle famiglie arrivate da fuori | Le case a un euro | I centenari}
+? Perché il numero fortunato è 370.001? {Vorrebbe dire un bambino in più | È il numero dei paesi vuoti | È il prezzo di una casa}
+
+### Lingua
+#### Dove stiamo andando
+| | |
+|---|---|
+| ***sempre più**, **sempre meno*** | *Siamo **sempre più** vecchi.* |
+| ***tendere a*** | *I paesi **tendono a** svuotarsi.* |
+| ***in aumento**, **in calo*** | *I matrimoni sono **in calo**.* |
+| ***rischiare di*** | *La scuola **rischia di** chiudere.* |
+| ***di questo passo*** | se le cose continuano così |
+| ***a lungo andare*** | con il passare degli anni |
+---
+#### Quale futuro
+- *Fra dieci anni **saremo** di meno.* Succederà.
+- *Fra dieci anni **avremo imparato**.* A quel punto sarà già fatto.
+- *Si prevede che i prezzi **aumentino** · che i prezzi **aumenteranno**.* Dopo *si prevede che* vanno bene tutti e due.
+- ***entro** il 2030* (non dopo) · ***fra** dieci anni* (in quel momento) · ***da qui al** 2050* (tutto il tempo in mezzo)
+---
+#### Prevedere senza fare il mago
+- ***Con ogni probabilità** la linea chiuderà. · **Salvo sorprese**, si vota a giugno.*
+- ***Se continua così**… · **È difficile dire se**…*
+- ***Staremo a vedere.*** Chiude la discussione, e nessuno ha torto.
+
+> Nel 1964, in Italia, nacquero più di un milione di bambini. Sessant'anni dopo, 370.000.
+
+### Parole
+l'oroscopo = horoscope [m; leggere l'oroscopo]
+il pianeta = planet [m; plurale: i pianeti]
+il centenario = centenarian; centenary [m; una nonna centenaria]
+invecchiare = to age, to get old [v; il vino buono invecchia bene]
+svuotarsi = to empty [v; la piazza si svuota]
+la previsione = forecast, prediction [f; le previsioni del tempo]
+
+### Esercizi
+? I paesi di montagna tendono ___ svuotarsi. {a | di | per} = Mountain villages tend to empty.
+? Il Comune vuole riaprire la scuola ___ il 2030, non un giorno dopo. {entro | fra | durante} = The council wants to reopen the school by 2030, not a day later.
+? ___ dieci anni saremo tutti più vecchi. {Fra | Fa | Dai} = In ten years' time we'll all be older.
+? «Di questo passo chiude anche il bar.» Che cosa vuol dire? {Se continua così, chiude anche il bar | Il bar è a due passi | Il bar ha già chiuso} = "At this rate the bar will close too." What does it mean?
+? Fra vent'anni ___ a vivere con i robot. {avremo imparato | avessimo imparato | imparando} = In twenty years' time we'll have learned to live with robots.
+> I matrimoni sono in ___: ogni anno ce ne sono di meno. → calo / diminuzione = Marriages are falling: there are fewer every year.
+> Ha compiuto cent'anni ieri: è la terza ___ del paese. → centenaria = She turned a hundred yesterday: she's the village's third centenarian.
+> Chi vincerà? ___ a vedere: magari ci sbagliamo tutti. → staremo = Who'll win? We'll see: maybe we're all wrong.
+! Si prevede che la popolazione diminuisse ancora. → diminuisse > diminuisca / diminuirà = The population is expected to fall further.
+~ A lungo andare ci si abitua a tutto. = In the long run you get used to everything.
+@ Stando alle previsioni, domenica il tempo dovrebbe migliorare. → Domenica, forse, che tempo farà? {Migliore | Peggiore | Uguale} = According to the forecast, the weather should improve on Sunday.
+& sempre meno = in calo | sempre più = in aumento | entro l'anno = non dopo dicembre | a lungo andare = con il tempo
+
+### Costruisci
+I paesi di montagna tendono a svuotarsi. = Mountain villages tend to empty.
+Di questo passo la scuola chiuderà fra dieci anni. | Di questo passo, fra dieci anni la scuola chiuderà. | Di questo passo la scuola chiuderà tra dieci anni. | Di questo passo, tra dieci anni la scuola chiuderà. = At this rate, the school will close in ten years' time.
+Siamo sempre più vecchi e sempre meno pazienti. | Siamo sempre più vecchie e sempre meno pazienti. = We're getting older and older, and less and less patient.
+Fra vent'anni avremo imparato. | Tra vent'anni avremo imparato. | Fra venti anni avremo imparato. = In twenty years' time we'll have learned.
+Si prevede che i prezzi aumentino ancora. | Si prevede che i prezzi aumenteranno ancora. | Si prevede che i prezzi salgano ancora. | Si prevede che i prezzi saliranno ancora. = Prices are expected to go up again.
+È difficile dire se cambierà qualcosa. | È difficile dire se qualcosa cambierà. = It's hard to say whether anything will change.
+
+## 357 | Ripasso della settimana 51
+img: mole
+
+### Romanzo | 51 | La monorotaia | Torino
+Della monorotaia resta un pezzo di ponte sopra un laghetto: non viene da nessuna parte e non ci va. La stazione, invece, c'è ancora. Adesso è una casa per le famiglie dei bambini malati. Alle finestre c'erano stelle di carta. = All that's left of the monorail is a piece of bridge over a little lake: it comes from nowhere and goes nowhere. The station, though, is still there. Now it's a home for the families of sick children. There were paper stars in the windows.
+
+Davanti c'era una panchina. Sulla panchina, un thermos ancora caldo. = In front of it there was a bench. On the bench, a flask, still warm.
+
+«È del signor Tommaso» disse la ragazza che ci aprì la porta. «Viene tutti i pomeriggi alle quattro. Una volta gli ho chiesto chi aspettasse. "Nessuno" mi ha detto. "Una volta sono arrivato tardi."» = "It's Mr Tommaso's," said the girl who opened the door to us. "He comes every afternoon at four. I once asked him who he was waiting for. 'Nobody,' he told me. 'I arrived too late once.'"
+Quella sera nessuno l'aveva visto andare via. = That evening nobody had seen him leave.
+
+La vigilia Salvatore telefonò a tutti gli ospedali: nessun Sabelli. La notte di Natale chiamai Filomena, ad Agnone. = On Christmas Eve Salvatore phoned all the hospitals: no Sabelli. On Christmas night I called Filomena, in Agnone.
+«Non ha squillato» disse. Non era mai successo. = "It hasn't rung," she said. It had never happened before.
+
+Eravamo in cucina da Adele, che piegava e ripiegava lo stesso tovagliolo. Andrea guardava la lista dei numeri. = We were in Adele's kitchen; she kept folding and unfolding the same napkin. Andrea was looking at the list of numbers.
+«Noi cerchiamo un nome» disse a un certo punto. «Ma se lui non parla, un nome non ce l'ha.» = "We're looking for a name," he said at a certain point. "But if he isn't talking, he hasn't got a name."
+Prese il telefono e ricominciò dal primo. «Buon Natale. Scusi la domanda: avete qualcuno che fischia?» = He picked up the phone and started again from the first. "Merry Christmas. Excuse the question: do you have anyone who whistles?"
+
+Cinque riattaccarono. Uno rise. Alle due di notte rispose un'infermiera, che non rise e non riattaccò. Rimase zitta un momento. = Five hung up. One laughed. At two in the morning a nurse answered, who didn't laugh and didn't hang up. She was silent for a moment.
+«Letto dodici» disse. «L'hanno trovato il ventitré a una fermata dell'autobus. Non ha documenti, non dice una parola. Però fischia. Sempre le stesse note. Poi si ferma e ci guarda, come se toccasse a noi.» = "Bed twelve," she said. "They found him on the twenty-third at a bus stop. He has no papers, he doesn't say a word. But he whistles. Always the same notes. Then he stops and looks at us, as if it were our turn."
+
+Mio padre si era già messo le scarpe. = My father had already put his shoes on.
+? Che cosa resta della monorotaia? {Un pezzo di ponte e una stazione | Un treno fermo | Soltanto le fotografie}
+? Perché Tommaso andava lì ogni pomeriggio? {Perché una volta era arrivato tardi | Perché ci lavorava | Per incontrare Adele}
+? Che cosa succede ad Agnone la notte di Natale? {Il telefono resta muto | Tommaso telefona e parla | Filomena parte per Torino}
+? Come fa Andrea a trovarlo? {Chiede di un uomo che fischia | Ripete il nome e il cognome | Fa il giro degli ospedali}
+
+### Costruisci
+Una volta sono arrivato tardi. | Sono arrivato tardi, una volta. = I arrived late once. (a man)
+Gli ho chiesto chi aspettasse. | Gli ho chiesto chi stesse aspettando. | Gli ho chiesto chi aspettava. | Gli chiesi chi aspettasse. = I asked him who he was waiting for.
+Non era mai successo. | Non era mai successo prima. | Non era mai accaduto. = It had never happened before.
+Avete qualcuno che fischia? | C'è qualcuno che fischia, da voi? = Do you have anyone who whistles? (to a hospital)
+Se non parla, un nome non ce l'ha. | Se lui non parla, un nome non ce l'ha. | Se non parla, non ha un nome. | Se non parla, non ce l'ha un nome. = If he isn't talking, he hasn't got a name.
+Si ferma e ci guarda, come se toccasse a noi. | Si ferma e ci guarda come se fosse il nostro turno. = He stops and looks at us, as if it were our turn.
+
+### Tocca a te | Due minuti per una persona
+it: Una radio italiana ti dà due minuti per presentare una persona che ha cambiato il tuo paese e che in Italia conoscono in pochi. Scrivi il testo. Da 150 a 210 parole.
+en: An Italian radio station gives you two minutes to introduce a person who changed your country and whom few people in Italy know. Write the script. From 150 to 210 words.
+- Comincia da un dettaglio, non dalla data di nascita.
+- C'è almeno una formula di oggi: è stato uno dei primi a…, a lei si deve…, è nota per…
+- C'è un'ipotesi: senza di lui…, se le avessero creduto…
+- Finisce con qualcosa che si vede ancora.
+modello: Nel settembre del 1854, a Londra, un medico fece togliere la maniglia a una pompa dell'acqua. Può sembrare poco. In quei giorni, però, intorno a quella pompa si moriva di colera a centinaia, e tutti davano la colpa all'aria cattiva. Lui no. Si chiamava John Snow, era figlio di un operaio di York, e aveva fatto una cosa semplicissima: era andato di porta in porta a chiedere dove prendessero l'acqua, e aveva segnato i morti su una mappa. I puntini neri stavano quasi tutti lì, intorno alla pompa di Broad Street. È stato uno dei primi a capire che una malattia si segue come un ladro: dalle tracce. A lui si deve un'idea che oggi ci sembra ovvia, cioè che prima di curare bisogna contare. Se gli avessero creduto subito, si sarebbero salvate molte più persone. Invece morì a quarantacinque anni, prima che gli altri medici gli dessero ragione. Oggi in quella strada c'è una pompa senza maniglia e, a pochi passi, un pub che porta il suo nome. Peccato che lui l'alcol quasi non lo toccasse. E l'acqua la voleva purissima.

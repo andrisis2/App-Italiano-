@@ -8247,8 +8247,26 @@ function fineDiPasso(g, passo, stage, ok, tot, info){
 
 // ---------- lesson text (light markdown) ----------
 // **bold**, *Italian words* (tap to hear them), ~~wrong~~, lists, tables, «> » boxes, «#### » subtitles
+// **grassetto**, *italiano da toccare*, ~~sbagliato~~. I segni si aprono e si chiudono con una pila,
+// così «***a saperlo**, venivo*» resta un solo pezzo di italiano con il grassetto dentro.
 function mdInline(s){
-  return esc(s).replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, '$1<i class="it-tap" lang="it">$2</i>');
+  const APRE = {b:'<b>', i:'<i class="it-tap" lang="it">'}, CHIUDE = {b:'</b>', i:'</i>'};
+  const pila = [];
+  const apri = t => { pila.push(t); return APRE[t]; };
+  const chiudi = t => {
+    let out = '', dopo = [];
+    while(pila.length){ const x = pila.pop(); out += CHIUDE[x]; if(x === t) break; dopo.unshift(x); }
+    return out + dopo.map(apri).join('');
+  };
+  const segno = t => pila.includes(t) ? chiudi(t) : apri(t);
+  const html = esc(s).replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/\*{1,3}/g, m => {
+    if(m === '**') return segno('b');
+    if(m === '*') return segno('i');
+    if(pila.length === 2) return chiudi(pila[1]) + chiudi(pila[0]);
+    if(pila.length === 1) return segno(pila[0]) + apri(pila.includes('b') ? 'i' : 'b');
+    return apri('i') + apri('b');
+  });
+  return html + [...pila].reverse().map(t => CHIUDE[t]).join('');
 }
 function mdTabella(rows){
   const celle = r => r.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c=>c.trim());
