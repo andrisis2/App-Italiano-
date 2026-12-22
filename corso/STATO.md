@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–36 (dal Piemonte alla Campania, giorni 1–252: moduli 1–9) | scritte, controllate, provate |
-| 37–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–37 (dal Piemonte alla Puglia, giorni 1–259) | scritte, controllate, provate |
+| 38–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 36)
+## Fili del romanzo da tenere in mano (dopo l'episodio 37)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -41,6 +41,9 @@ tabella.
   dopo aver fischiato le sei note di Assisi: 63 anni dopo, scotta. Si parte per Procida con il traghetto delle tre.
 - **Ep. 36 (Procida)**: Carmela (84) ride: lo sposo era un altro, **Tommaso era il testimone** e piangeva («Il mio doveva essere a Torino»). La donna che canta
   nei sei secondi è lei. A settembre del '63 T. partì per la Puglia: «Chiedetelo a **Uccio**, giù nel Salento. Se è vivo, sta suonando.»
+- **Ep. 37 (Salento)**: Uccio (80, allora 17) curò Tommaso con il tamburello nel settembre del '63: «Fammi guarire.» «Dove ti ha morso?» T. si toccò la
+  tasca della giacca. Bobina n. **15** («Da ascoltare in piedi»). Emma balla, ride e piange; la mano di Andrea resta nella sua. Telefona **Valli** da Bari: «Ho
+  ascoltato la numero dieci. Venga, per favore.»
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
@@ -55,4 +58,4 @@ Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta P
 227 piazza Mercato, 228 San Carlo, 229–230 Spaccanapoli o un vicolo,
 235 Ercolano, 236 Pozzuoli (Serapeo), 237 Duomo di Napoli,
 239–242 (teatro San Carlo, un vicolo, una maschera di Pulcinella), 244 lo stadio, 245 una tazzina di caffè,
-250 un rione di Napoli, 251 l'Irpinia.
+250 un rione di Napoli, 251 l'Irpinia, 256 Galatina/il Salento, 257 Otranto, 258 Bari (San Nicola).
