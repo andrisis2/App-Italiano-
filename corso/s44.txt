@@ -1,0 +1,512 @@
+# Settimana 44 | La Sicilia che dice no | Two versions of one story, the words of the mafia and against it, how to refuse, the gender of words, giving testimony, changing register | Sicilia
+
+## 302 | Bronte, l'altra faccia dei Mille | Due versioni della stessa storia
+img: etna
+goal: Accorgersi da che parte sta chi racconta, anche quando dice la verità.
+breve: Tre domande: **da dove comincia? chi fa che cosa? che cosa manca?**
+breve: *Era povero, **ma violento**.* / *Era violento, **ma povero**.* Vince quello che viene dopo il *ma*.
+breve: ***Per correttezza, va detto che**… · **Resta il fatto che**…*
+vedi: ref:r008, gym:g10
+ok: Bixio
+parla: Racconta una lite due volte: come la racconteresti tu, e come la racconterebbe l'altro. Senza bugie, in nessuna delle due.
+
+### Storia
+Ho sul tavolo due libri di storia. Uno era di mio nonno, l'altro di mia madre. Raccontano gli stessi otto giorni, e sembrano due paesi diversi. = I have two history books on my table. One was my grandfather's, the other my mother's. They tell the story of the same eight days, and they might be two different countries.
+
+Il libro del nonno comincia il 2 agosto 1860. «A Bronte, ai piedi dell'Etna, una folla inferocita si getta sui signori del paese. Sedici morti, case in fiamme. Il generale Bixio, mandato da Garibaldi, riporta l'ordine. I colpevoli sono puniti.» = Grandfather's book begins on 2 August 1860. "At Bronte, at the foot of Etna, an enraged mob falls upon the gentlemen of the town. Sixteen dead, houses in flames. General Bixio, sent by Garibaldi, restores order. The guilty are punished."
+
+Il libro di mia madre comincia due mesi prima. «Il 2 giugno un decreto di Garibaldi promette la terra ai *contadini|il contadino*. A Bronte gran parte della terra è degli eredi di Nelson, l'ammiraglio inglese. Passa giugno, passa luglio: niente. Il 2 agosto scoppia la rivolta: sedici morti. Bixio fa un processo di tre giorni e *fucila|fucilare* cinque uomini. Uno, l'avvocato Lombardo, secondo i testimoni aveva cercato di fermare la violenza.» = My mother's book begins two months earlier. "On 2 June a decree by Garibaldi promises land to the peasants. At Bronte much of the land belongs to the heirs of Nelson, the English admiral. June goes by, July goes by: nothing. On 2 August revolt breaks out: sixteen dead. Bixio holds a three-day trial and has five men shot. One of them, the lawyer Lombardo, had tried to stop the violence, according to witnesses."
+
+Nessuna delle due *versioni|la versione* mente. La prima, però, *omette|omettere* una promessa. = Neither version lies. But the first one leaves out a promise.
+
+La professoressa ce le fece leggere una dopo l'altra e chiese soltanto: «Secondo voi, questo *episodio* comincia ad agosto o a giugno?» = Our teacher had us read them one after the other and asked just one thing: "In your view, does this episode begin in August or in June?"
+Suonò la *campanella*. Restammo seduti. = The bell rang. We stayed in our seats.
+
+(I due libri sono inventati. I fatti no.) = (The two books are invented. The facts aren't.)
+? Che cosa manca nel libro del nonno? {Il decreto che prometteva la terra | Il numero dei morti | Il nome di Bixio}
+? Perché la data d'inizio è importante? {Cambia il motivo della rivolta | Cambia il numero dei morti | Serve per l'esame}
+? Che effetto fa la domanda della professoressa? {Nessuno ha voglia di alzarsi | Tutti ridono | La classe si annoia}
+
+### Lingua
+#### Tre domande a chi racconta
+1. **Da dove comincia?** Se la storia parte dal primo pugno, il colpevole è chi lo dà. Se parte un'ora prima, forse no.
+2. **Chi fa che cosa?** *Una folla inferocita* o *i contadini*? *Riporta l'ordine* o *fucila cinque uomini*?
+3. **Che cosa manca?** Una data, un nome, un perché. Chi **omette** non mente: tace.
+---
+#### Il peso del «ma»
+| | |
+|---|---|
+| *Era povero, **ma violento**.* | e noi pensiamo: violento |
+| *Era violento, **ma povero**.* | e noi pensiamo: povero |
+- *Il libro è bello **ma lungo**. Il libro è lungo **ma bello**.* Quale regaleresti?
+---
+#### Rimettere dentro quello che manca
+- ***Per correttezza, va detto che** nessuno li aveva avvisati.*
+- ***C'è da dire che** aspettavano da due mesi.*
+- ***Resta il fatto che** sedici persone sono morte.*
+
+> Due versioni non fanno una bugia e una verità. Di solito fanno due mezze verità, e il lavoro comincia lì.
+
+### Parole
+il contadino = farmer, peasant [m; la contadina]
+fucilare = to execute by firing squad [v; il fucile]
+la versione = version [f; anche la traduzione dal latino, a scuola]
+omettere = to leave out, to omit [v; omesso; l'omissione]
+l'episodio = episode, event [m]
+la campanella = (school) bell [f]
+
+### Esercizi
+? Da che cosa si capisce subito da che parte sta chi racconta? {Da dove fa cominciare la storia | Dal numero delle pagine | Dalla copertina} = What tells you at once whose side the storyteller is on?
+? «Era simpatico, ma disonesto.» Che cosa ci resta in testa? {Che era disonesto | Che era simpatico | Che era solo} = "He was likeable but dishonest." What sticks in our minds?
+? Quale parola è la più neutra? {gli abitanti | la folla inferocita | quei poveri eroi} = Which expression is the most neutral?
+? «Il generale riportò l'ordine.» Che cosa non dice la frase? {In che modo | Chi fu | Che cosa riportò} = "The general restored order." What doesn't the sentence say?
+? Il racconto ___ un dettaglio: la promessa. {omette | promette | ammette} = The account leaves out one detail: the promise.
+> Rovescia l'effetto: *Il libro è bello ma lungo.* → Il libro è lungo ma ___. → bello = The book is long but beautiful.
+> Una parola: Per ___, va detto che nessuno ci aveva avvisati. → correttezza / onestà / giustizia = In fairness, it should be said that nobody had warned us.
+> Il participio: Il giornale ha ___ (omettere) la notizia più importante. → omesso = The paper left out the most important piece of news.
+! Nessuno delle due versioni è falsa. → Nessuno > Nessuna = Neither of the two versions is false.
+~ Suonò la campanella, ma restammo seduti. = The bell rang, but we stayed in our seats.
+@ Resta il fatto che nessuno ha chiesto scusa. → Che cosa fa chi parla? {Ricorda la cosa che conta di più | Chiede scusa | Cambia idea} = The fact remains that nobody apologised.
+& una folla = Nessuno ha un nome | i contadini = Si dice che lavoro fanno | i rivoltosi = Si dice che cosa hanno fatto | le vittime = Si dice che cosa hanno subito
+
+### Costruisci
+Tutti e due i libri raccontano gli stessi otto giorni. | Entrambi i libri raccontano gli stessi otto giorni. | I due libri raccontano gli stessi otto giorni. = Both books tell the story of the same eight days.
+La prima versione omette una promessa. | Nella prima versione manca una promessa. = The first version leaves out a promise.
+È un film lungo, ma bello. | È un film lungo ma bello. | Il film è lungo, ma bello. = It's a long film, but a beautiful one.
+Per correttezza, va detto che avevano aspettato due mesi. | Per correttezza va detto che avevano aspettato due mesi. | Per correttezza, bisogna dire che avevano aspettato due mesi. = In fairness, it should be said that they had waited two months.
+Dipende da dove si comincia a raccontare. | Dipende da dove cominci a raccontare. | Dipende da dove si inizia a raccontare. = It depends where you start telling the story.
+Resta il fatto che nessuno ha mantenuto la promessa. | Resta il fatto che la promessa non l'ha mantenuta nessuno. = The fact remains that nobody kept the promise.
+
+## 303 | Falcone e Borsellino | Omertà, pizzo, pentito
+img: monreale
+goal: Capire le parole della mafia, e quelle di chi la combatte.
+breve: ***omertà**: il silenzio di chi sa · **pizzo**: i soldi pagati per paura · **pentito**: il mafioso che parla*
+breve: ***scorta, latitante, mandante, bene confiscato***
+breve: ***presentare il conto** · **un conto ancora aperto***
+vedi: ref:r010, gym:g12
+ok: Asinara Falcone Borsellino Kalsa
+parla: C'è una persona, famosa o no, a cui lasceresti un biglietto su un albero? Che cosa ci scriveresti?
+
+### Storia
+Estate 1985. A Palermo la mafia ha appena ucciso due poliziotti, e tutti sanno chi sono i prossimi: due *magistrati|il magistrato*, Giovanni Falcone e Paolo Borsellino. Li portano via con le famiglie e li nascondono su un'isola, l'Asinara, dentro un carcere. Loro si siedono e scrivono: ottomila pagine, quattrocentosettantacinque accusati. È il primo grande processo alla mafia. = Summer 1985. In Palermo the mafia has just killed two policemen, and everybody knows who's next: two magistrates, Giovanni Falcone and Paolo Borsellino. They're taken away with their families and hidden on an island, Asinara, inside a prison. They sit down and write: eight thousand pages, four hundred and seventy-five defendants. It's the first great trial of the mafia.
+
+Quando tornarono, lo Stato presentò il *conto*. Non per modo di dire: proprio il conto. Un rimborso per le spese del soggiorno. = When they came back, the State presented the bill. Not in a manner of speaking: an actual bill. A reimbursement for the cost of their stay.
+
+Nel conto c'erano le stanze e i pasti. Mancava qualche voce: la *scorta* davanti alla porta, i figli che chiedevano quando si tornava a casa. E un campetto della Kalsa, dove quei due, da ragazzi, si erano conosciuti giocando a pallone. = The bill listed the rooms and the meals. A few items were missing: the bodyguards at the door, the children asking when they'd be going home. And a little football pitch in the Kalsa, where those two, as boys, had met playing football.
+
+Il processo finì con diciannove *ergastoli|l'ergastolo*. I due capi più potenti erano ancora *latitanti|il latitante*, ma qualcuno aveva parlato, molti avevano ascoltato: l'*omertà*, per una volta, aveva perso. = The trial ended with nineteen life sentences. The two most powerful bosses were still on the run, but someone had talked, many had listened: for once the code of silence had lost.
+
+Li uccisero nel 1992, a cinquantasette giorni l'uno dall'altro. = They were killed in 1992, fifty-seven days apart.
+
+Davanti alla casa di Falcone c'è un albero. La gente ci attacca biglietti, disegni, lettere. È l'unico conto ancora aperto, e lo paghiamo noi, un foglio alla volta. = Outside Falcone's house there's a tree. People pin notes, drawings and letters to it. It's the only account still open, and we're the ones paying it, one sheet of paper at a time.
+? Perché i due magistrati vanno all'Asinara? {Per essere al sicuro mentre preparano il processo | In vacanza | Per arrestare un latitante}
+? Che cosa mancava nel conto? {Quello che avevano rischiato e perso | Il prezzo delle stanze | Il numero dei pasti}
+? Perché l'omertà «aveva perso»? {Qualcuno aveva parlato | Il processo era finito male | Nessuno sapeva niente}
+
+### Lingua
+#### Le parole di chi comanda
+- ***l'omertà***: chi sa, tace
+- ***il pizzo***: i soldi che il negoziante paga per non avere guai
+- ***la cosca***, ***il clan***; il ***mandante*** ordina, l'***esecutore*** spara
+- ***il latitante***: ricercato, e introvabile. Di solito è a casa sua.
+---
+#### Le parole di chi dice no
+- ***il pentito***, per i giudici *collaboratore di giustizia*: un mafioso che parla
+- ***la scorta***; *vivere **sotto scorta***
+- ***il bene confiscato***: la villa del boss che diventa una scuola
+---
+#### Parole da maneggiare con cura
+*Uomo d'onore*, *padrino*, *famiglia*: sono i nomi che la mafia si è scelta da sola. Chi li ripete le fa un favore.
+- In compenso si può usare *mafioso* per descrivere **un modo di fare**: *una frase mafiosa* è una minaccia detta con il sorriso.
+
+> *Fare i conti con qualcosa*, *un conto in sospeso*, *a conti fatti*: l'italiano fa filosofia con la calcolatrice.
+
+### Parole
+il magistrato = magistrate (judge or prosecutor) [m; la magistratura]
+il conto = bill; account [m; presentare il conto; fare i conti con]
+la scorta = escort, bodyguards; stock [f; vivere sotto scorta; fare scorta di]
+l'ergastolo = life sentence [m; condannato all'ergastolo]
+l'omertà = conspiracy of silence [f; from the mafia's world]
+il latitante = fugitive (from justice) [m; la latitanza]
+
+### Esercizi
+? Chi paga il pizzo? {Il negoziante | Il giudice | Il latitante} = Who pays protection money?
+? Tutti hanno visto, nessuno parla: è ___. {omertà | una scorta | un ergastolo} = Everybody saw, nobody's talking: it's omertà.
+? Chi ha ordinato il delitto è il ___. {mandante | testimone | magistrato} = The person who ordered the crime is the "mandante".
+? La polizia lo cerca da vent'anni: è un ___. {latitante | pentito | mandante} = The police have been looking for him for twenty years: he's a fugitive.
+? «Bella macchina. Sarebbe un peccato se si rovinasse…» Che frase è? {Una frase mafiosa | Un complimento | Un consiglio del meccanico} = "Nice car. It would be a shame if something happened to it…" What kind of sentence is that?
+> Una parola: Il magistrato viaggiava sempre con la ___: due macchine e cinque agenti. → scorta = The magistrate always travelled with bodyguards: two cars and five officers.
+> Una parola: Cameriere, il ___, per favore! → conto = Waiter, the bill, please!
+> Il verbo (passato remoto, loro): Li ___ (uccidere) a cinquantasette giorni l'uno dall'altro. → uccisero = They were killed fifty-seven days apart.
+! Il pentito ha deciso di collaborare ai giudici. → ai giudici > con i giudici = The mafioso decided to cooperate with the judges.
+~ È l'unico conto ancora aperto. = It's the only account still open.
+@ Dopo anni di feste, il fegato gli ha presentato il conto. → Che cosa vuol dire? {Ora ne paga le conseguenze | Ha ricevuto una fattura | È diventato ricco} = After years of partying, his liver has sent him the bill.
+& omertà = Il silenzio di chi sa | pizzo = I soldi pagati per paura | pentito = Il mafioso che parla | scorta = Gli agenti che proteggono
+
+### Costruisci
+Quando tornarono, lo Stato presentò il conto. | Quando sono tornati, lo Stato ha presentato il conto. | Al loro ritorno, lo Stato presentò il conto. = When they came back, the State presented the bill.
+Vive sotto scorta da dieci anni. | Sono dieci anni che vive sotto scorta. | È sotto scorta da dieci anni. = He has been living under police protection for ten years.
+In questa strada nessuno paga più il pizzo. | In questa strada il pizzo non lo paga più nessuno. | In questa via nessuno paga più il pizzo. = In this street nobody pays protection money any more.
+Da ragazzi giocavano a pallone insieme. | Da ragazzi giocavano insieme a pallone. | Da ragazzi giocavano a calcio insieme. = As boys they used to play football together.
+Tutti sapevano, nessuno parlava. | Lo sapevano tutti, nessuno parlava. | Tutti sapevano e nessuno parlava. = Everybody knew, nobody talked.
+La villa del boss è diventata una scuola. | La villa del boss è diventata scuola. = The boss's villa has become a school.
+
+## 304 | Cento passi | Rifiutare: dal «mi spiace» al «no» secco
+img: taormina
+goal: Dire di no in tutti i modi, dal più morbido al più duro.
+breve: Morbido: ***Mi piacerebbe, ma…** · **Magari un'altra volta***
+breve: Netto: ***Preferirei di no** · **Su questo non cedo***
+breve: Secco: ***Scordatelo!** · **Neanche morto!** · **No.***
+vedi: cultura:c04, gym:g13
+ok: Cinisi Impastato Badalamenti Tano Aut Peppino Felicia Moro
+parla: Ti invitano a una cena a cui non vuoi andare. Rifiuta tre volte, ogni volta in modo più deciso.
+
+### Storia
+Cinisi, vicino all'aeroporto di Palermo. Fra la casa degli Impastato e quella del *boss* Badalamenti ci sono cento *passi|il passo*. Contiamoli. = Cinisi, near Palermo airport. Between the Impastato family's house and that of the boss Badalamenti there are a hundred steps. Let's count them.
+
+Passo uno. Peppino nasce qui, nel 1948. Il padre ha amici potenti, lo zio comanda in paese. Sarebbe comodo *stare zitto*. = Step one. Peppino is born here, in 1948. His father has powerful friends, his uncle runs the town. It would be convenient to keep quiet.
+
+Passo venti. A diciassette anni scrive su un giornale quello che in casa non si può dire. Il padre lo caccia. = Step twenty. At seventeen he writes in a paper what can't be said at home. His father throws him out.
+
+Passo sessanta. Apre una radio, Radio Aut, e al microfono *prende in giro|prendere in giro* i mafiosi. Tano Badalamenti diventa «Tano Seduto». Il paese ascolta a finestre chiuse, e ride. = Step sixty. He opens a radio station, Radio Aut, and at the microphone he makes fun of the mafiosi. Tano Badalamenti becomes "Tano Seduto", Sitting Tano. The town listens with its windows closed, and laughs.
+
+Passo novantanove. Notte fra l'8 e il 9 maggio 1978. Lo uccidono e lo lasciano sui binari, con l'*esplosivo*: deve sembrare un terrorista. La mattina dopo, a Roma, trovano il corpo di Aldo Moro. Di Peppino non parla quasi nessuno. = Step ninety-nine. The night between 8 and 9 May 1978. They kill him and leave him on the railway line, with explosives: he has to look like a terrorist. The next morning, in Rome, Aldo Moro's body is found. Hardly anyone talks about Peppino.
+
+Passo cento. La madre, Felicia, dice di no. No al silenzio, no alla *vendetta*, no ai parenti che consigliano l'uno e l'altra. Vuole un processo. = Step one hundred. His mother, Felicia, says no. No to silence, no to revenge, no to the relatives who recommend one or the other. She wants a trial.
+Badalamenti fu condannato nel 2002. = Badalamenti was convicted in 2002.
+Cento passi si fanno in un minuto. Lei ci mise ventiquattro anni, e arrivò. = A hundred steps take a minute. It took her twenty-four years, and she got there.
+? Perché per Peppino «sarebbe comodo stare zitto»? {La sua famiglia ha amici mafiosi | È timido | Non ha una radio}
+? Con quale arma combatte alla radio? {La risata | Il silenzio | L'esplosivo}
+? A che cosa dice di no Felicia? {Al silenzio e alla vendetta | Al processo | Alla radio}
+
+### Lingua
+#### Tre gradini
+| morbido | netto | secco |
+|---|---|---|
+| *Mi piacerebbe, ma…* | *No, grazie.* | *Ho detto di no.* |
+| *Purtroppo non riesco.* | *Preferirei di no.* | *Scordatelo!* |
+| *Magari un'altra volta.* | *Su questo non cedo.* | *Neanche morto!* |
+---
+#### Un no che non rompe niente
+1. **Ringrazia**: *Che gentile.*
+2. **Di' no subito**, non alla fine: *Sabato non posso.*
+3. **Una ragione sola.** Tre ragioni sembrano scuse.
+4. Se ti va, **offri altro**: *Domenica, invece?*
+---
+#### I no travestiti
+In Italia il «no» spesso esce di casa con un cappello:
+- ***Vediamo…** · **Ti faccio sapere.** · **Sarebbe bello, eh.***
+- E i verbi: ***rifiutarsi di** firmare · **declinare** un invito · **opporsi a** una decisione · **tirarsi indietro** (all'ultimo momento)*
+
+> «No» è una frase completa. Tutto il resto è arredamento.
+
+### Parole
+il boss = (mafia) boss [m]
+il passo = step, pace [m; fare due passi]
+stare zitto = to keep quiet [espr; stai zitto!, shut up!]
+prendere in giro = to make fun of, to tease [espr; prendere in giro qualcuno]
+l'esplosivo = explosive [m]
+la vendetta = revenge [f; vendicarsi]
+
+### Esercizi
+? Quale rifiuto è il più gentile? {Mi piacerebbe, ma quella sera non riesco. | Non se ne parla. | Ho detto di no.} = Which refusal is the kindest?
+? Che cosa vuol dire, spesso, un «Vediamo…» detto guardando l'orologio? {No | Sì, subito | Che ore sono?} = What does a "We'll see…" often mean, said while looking at one's watch?
+? Quante ragioni conviene dare? {Una | Cinque | Dieci, in ordine} = How many reasons is it best to give?
+? All'ultimo momento si è tirata ___. {indietro | avanti | addosso} = At the last moment she backed out.
+? Ha ___ l'invito con un biglietto gentile. {declinato | inclinato | confinato} = He declined the invitation with a kind note.
+> Una parola: Mi ___, ma domenica lavoro. → piacerebbe = I'd love to, but I'm working on Sunday.
+> Il participio: Si è ___ (rifiutare, lei) di firmare. → rifiutata = She refused to sign.
+> Una parola: Smettila di prendermi in ___! → giro = Stop making fun of me!
+! Il testimone si è rifiutato a parlare. → a parlare > di parlare = The witness refused to talk.
+~ Ti ringrazio, ma preferirei di no. = Thank you, but I'd rather not.
+@ Bella idea! Ti faccio sapere. → Che cosa è probabile? {Che non venga | Che venga di sicuro | Che abbia già prenotato} = Nice idea! I'll let you know.
+& Magari un'altra volta. = Morbido | Preferirei di no. = Netto | Neanche morto! = Secco | Vediamo… = Travestito
+
+### Costruisci
+Mi piacerebbe, ma sabato non riesco. | Mi piacerebbe ma sabato non riesco. | Mi piacerebbe, ma sabato non posso. | Mi piacerebbe, ma sabato non ce la faccio. = I'd love to, but I can't make it on Saturday.
+Ho detto di no, e non cambio idea. | Ho detto di no e non cambio idea. = I said no, and I'm not changing my mind.
+Si è rifiutata di chiedere scusa. | Ha rifiutato di chiedere scusa. | Lei si è rifiutata di chiedere scusa. = She refused to apologise.
+Alla radio prendeva in giro il boss. | Prendeva in giro il boss alla radio. = He used to make fun of the boss on the radio.
+Non mi tiro indietro proprio adesso. | Non mi tiro indietro proprio ora. | Proprio adesso non mi tiro indietro. = I'm not backing out right now.
+Sarebbe stato più comodo stare zitti. | Sarebbe stato più comodo stare zitto. | Stare zitti sarebbe stato più comodo. | Sarebbe stato più comodo tacere. = It would have been more convenient to keep quiet.
+
+## 305 | Il no di Franca Viola | Ministra, avvocata: il genere delle parole
+img: tempio
+goal: Nominare le donne al femminile, e sentire quando una parola pesa.
+breve: *ministr**a**, avvocat**a**, senat**rice**, ingegn**era*** · *la **presidente**, la **giudice***
+breve: Un *maestro* dirige un'orchestra; una *maestra*, spesso, trenta bambini.
+breve: ***signora***, sempre; ***signorina***, meglio di no
+vedi: gym:g08, cultura:c10
+ok: Alcamo Quirinale ingegnera ingegnere
+parla: Quali parole si usavano per le donne, quando i tuoi genitori erano giovani, che oggi non useresti più?
+
+### Storia
+A diciassette anni, ad Alcamo, la chiamavano Franca, la figlia di Bernardo Viola. = At seventeen, in Alcamo, they called her Franca, Bernardo Viola's daughter.
+
+Poi il suo *ex* fidanzato, nipote di un boss, la rapì con dodici amici e la violentò. Era il 26 dicembre 1965. Da quel giorno per il paese ebbe un nome solo: «disonorata». = Then her ex-fiancé, a boss's nephew, kidnapped her with twelve friends and raped her. It was 26 December 1965. From that day on, the town had only one name for her: "dishonoured".
+
+Una cura c'era, e stava nella legge. Se lui la *sposava|sposare*, il *reato* spariva. Si chiamava «matrimonio *riparatore*», come se si trattasse di un *tubo*. = There was a cure, and it was in the law. If he married her, the crime disappeared. It was called a "matrimonio riparatore", a repairing marriage, as if they were talking about a pipe.
+Lei disse no. Prima di lei non l'aveva fatto nessuna. = She said no. No woman before her had done so.
+
+Lui ebbe undici anni di carcere. I giornali cominciarono a chiamarla «la ragazza che ha detto no». Un amico d'infanzia la chiamava Franca, come sempre, e nel 1968 la sposò. = He got eleven years in prison. The newspapers began to call her "the girl who said no". A childhood friend called her Franca, as he always had, and in 1968 he married her.
+
+Quella legge fu cancellata solo nel 1981. = That law was struck off only in 1981.
+
+L'8 marzo 2014 Franca Viola è salita al Quirinale, e il presidente della Repubblica le ha dato un *titolo*: «Grande Ufficiale». Al maschile. = On 8 March 2014 Franca Viola went up to the Quirinal Palace, and the President of the Republic gave her a title: "Grande Ufficiale". In the masculine.
+Per una donna così, la parola non l'avevano ancora trovata. = For a woman like that, they still hadn't found the word.
+? Che cosa prevedeva la legge? {Con il matrimonio il reato spariva | Il fidanzato doveva pagare | La ragazza andava in carcere}
+? Perché il testo parla di «un tubo»? {La parola «riparatore» tratta la ragazza come una cosa rotta | Il fidanzato era idraulico | In casa c'era una perdita d'acqua}
+? Che cosa nota il testo nel titolo del 2014? {È una parola maschile | È in siciliano | È troppo lungo}
+
+### Lingua
+#### Al femminile, senza paura
+| | |
+|---|---|
+| -o → **-a** | *ministra, avvocata, sindaca, chirurga, architetta* |
+| -tore → **-trice** | *senatrice, direttrice, ambasciatrice* |
+| -iere → **-iera** | *infermiera, ingegnera, consigliera* |
+| cambia solo l'articolo | ***la** presidente, **la** giudice, **la** giornalista, **la** collega* |
+- *Dottoressa*, *professoressa* e *studentessa* restano così. *Avvocatessa* e *presidentessa* oggi suonano un po' ironiche.
+- Dopo, tutto va d'accordo: *l'avvocat**a** è arrivat**a***.
+---
+#### Coppie che non sono coppie
+| lui | lei |
+|---|---|
+| **un maestro**: magari dirige un'orchestra | **una maestra**: insegna a leggere |
+| **un governatore**: guida una regione | **una governante**: tiene in ordine una casa |
+| **uno scapolo**: lo invidiano | **una zitella**: la compatiscono |
+---
+#### E tutti insieme?
+- La grammatica usa il maschile plurale per tutti: *Cari colleghi*.
+- Chi vuole nominare anche le donne scrive: ***Care colleghe e cari colleghi***, oppure sceglie una parola larga: ***le persone**, **chi** lavora qui, il **personale***.
+
+> *Signora o signorina?* Fino a ieri si chiedeva alle donne se erano sposate prima ancora del nome. A un uomo, mai. Oggi si dice *signora*, e basta.
+
+### Parole
+l'ex = ex (partner) [mf; il mio ex, la mia ex]
+sposare = to marry [v; sposare qualcuno; sposarsi con qualcuno]
+il reato = crime, offence [m; commettere un reato]
+riparatore = repairing, making amends [agg; riparatrice; riparare]
+il tubo = pipe, tube [m]
+il titolo = title; headline [m]
+
+### Esercizi
+? Qual è il femminile di «il giudice»? {la giudice | la giudicessa | la giudica} = What's the feminine of "il giudice"?
+? Qual è il femminile di «il direttore»? {la direttrice | la direttora | la direttoressa} = What's the feminine of "il direttore"?
+? Di che cosa si occupa, di solito, una governante? {Di una casa | Di una regione | Di una nave} = What does a "governante" usually look after?
+? Quale formula nomina tutti? {Care colleghe e cari colleghi | Cari signori uomini | Care signorine} = Which formula names everyone?
+? «Matrimonio riparatore»: che idea della donna c'è, in quella parola? {Una cosa rotta da aggiustare | Una persona libera | Una regina} = "Repairing marriage": what idea of a woman is there in that word?
+> Al femminile: il sindaco → la ___ → sindaca = the mayor (a woman)
+> Al femminile: un architetto famoso → un'___ famosa → architetta = a famous architect (a woman)
+> Il verbo (imperfetto): Se lui la ___ (sposare), il reato spariva. → sposava = If he married her, the crime disappeared.
+! L'avvocata è arrivato con dieci minuti di ritardo. → arrivato > arrivata = The lawyer arrived ten minutes late.
+~ Prima di lei non l'aveva fatto nessuna. = No woman before her had done so.
+@ Care tutte, cari tutti, benvenuti. → A chi parla? {A donne e uomini | Solo agli uomini | A una persona sola} = Dear all, welcome.
+& ministro = ministra | senatore = senatrice | infermiere = infermiera | il collega = la collega
+
+### Costruisci
+Fu la prima donna a dire no. | È stata la prima donna a dire no. | Fu la prima donna a dire di no. | È stata la prima donna a dire di no. = She was the first woman to say no.
+La ministra è stata intervistata da una giornalista. | La ministra è stata intervistata da un giornalista. | La ministra l'ha intervistata una giornalista. = The minister (a woman) was interviewed by a journalist.
+Se la sposava, il reato spariva. | Se lui la sposava, il reato spariva. = If he married her, the crime disappeared.
+L'ingegnera ha controllato il ponte. | L'ingegnera ha controllato il ponte da sola. = The engineer (a woman) checked the bridge.
+Quella legge fu cancellata solo nel 1981. | Quella legge è stata cancellata solo nel 1981. | Quella legge venne cancellata solo nel 1981. = That law was struck off only in 1981.
+La mia ex si è risposata. | La mia ex si è sposata di nuovo. = My ex-wife has remarried.
+
+## 306 | La porta d'Europa | Testimoniare
+img: lampedusa
+goal: Raccontare un fatto grave separando quello che hai visto da quello che hai pensato.
+breve: ***Ho visto** · **Ho sentito dire** · **Mi è parso di** · **Non saprei dire se***
+breve: *Credevo che **fossero** gabbiani.* (congiuntivo: era un'idea)
+breve: Ora, luogo, posizione. E in disordine, se è arrivato in disordine.
+vedi: luogo:lampedusa, gym:g02
+parla: Racconta un fatto che hai visto con i tuoi occhi. Di' anche quello che non ricordi.
+
+### Storia
+Sull'isola di Lampedusa c'è una porta senza casa. È di ceramica, alta cinque metri, in faccia all'Africa. La chiamano Porta d'Europa. Quando devo ricordare, vado lì. = On the island of Lampedusa there's a door without a house. It's made of ceramic, five metres tall, facing Africa. They call it the Gateway to Europe. When I have to remember, I go there.
+
+Erano le sei e mezza del mattino, il 3 ottobre 2013. Eravamo in tre, in barca, per pescare. Ho sentito delle *grida|il grido*, lontane. Ho detto: sono *gabbiani|il gabbiano*. = It was half past six in the morning, 3 October 2013. There were three of us in the boat, going fishing. I heard cries, far off. I said: it's seagulls.
+Non erano gabbiani. = It wasn't seagulls.
+
+Quello che ho visto dopo, posso dirlo solo in disordine. L'acqua piena di teste. Il gasolio: le mani scivolavano, non riuscivo ad *afferrarle|afferrare*. Un ragazzo che indicava un altro ragazzo, per dire: prima lui. = What I saw next I can only tell in no particular order. The water full of heads. The diesel: their hands kept slipping, I couldn't get hold of them. One boy pointing at another boy, to say: him first.
+
+Quanti ne abbiamo tirati su, *di preciso*, non lo so. A un certo punto la barca non ne teneva più. = How many we pulled up, exactly, I don't know. At a certain point the boat couldn't hold any more.
+
+Mi chiedono che cosa ho provato. Non saprei. So che ore erano. So che il mare era calmo. So che eravamo a mezzo *miglio* da una delle spiagge più belle del mondo. = People ask me what I felt. I couldn't say. I know what time it was. I know the sea was calm. I know we were half a mile from one of the most beautiful beaches in the world.
+
+I morti furono trecentosessantotto, i *superstiti|il superstite* centocinquantacinque. Questi numeri li ho letti. Le mani, le ho viste. = There were three hundred and sixty-eight dead, a hundred and fifty-five survivors. Those numbers I've read. The hands, I saw.
+
+La porta, qui, non ha muri intorno. Non si può chiudere. = The door, here, has no walls around it. It can't be closed.
+
+(Chi parla è inventato. I numeri sono veri, e i gabbiani pure: lo raccontarono i primi che arrivarono.) = (The speaker is invented. The numbers are real, and so are the seagulls: the first people to arrive told of them.)
+? Che cosa pensa il testimone quando sente le grida? {Che siano uccelli | Che sia una festa | Che siano pescatori}
+? Perché racconta «in disordine»? {Così gli sono rimaste le immagini | Non vuole farsi capire | Ha perso gli appunti}
+? Che differenza fa fra i numeri e le mani? {I numeri li ha letti, le mani le ha viste | I numeri sono falsi | Le mani non esistevano}
+
+### Lingua
+#### Quattro cassetti
+| | |
+|---|---|
+| ho visto | ***Ho visto** un ragazzo **indicare** un altro.* |
+| mi hanno detto | ***Ho sentito dire** che il motore era fermo.* |
+| ho pensato | ***Credevo che fossero** gabbiani. **Mi è parso di** sentire un grido.* |
+| non so | ***Non saprei dire se** fosse già giorno.* |
+- Un buon testimone non li mescola mai.
+---
+#### Prudenza e precisione
+- ***Se ricordo bene**, erano le sei e mezza.*
+- ***Per quanto ne so**, nessuno aveva chiamato.*
+- *Di preciso non lo so* vale più di un numero inventato.
+---
+#### Come si racconta una cosa grave
+1. **Ora, luogo, posizione**: dov'eri tu.
+2. **Le cose, non le emozioni.** *Le mani scivolavano.* L'emozione la porta chi ascolta.
+3. **Il disordine**, se è vero. La memoria non arriva in ordine alfabetico.
+
+> *Testimone* è anche il bastoncino che i corridori si passano nella staffetta. Chi racconta corre un pezzo, poi lo dà a un altro.
+
+### Parole
+il grido = cry, shout [m; plurale le grida; gridare]
+il gabbiano = seagull [m]
+afferrare = to grab, to get hold of; to grasp [v]
+di preciso = exactly, precisely [espr; di preciso non lo so]
+il miglio = mile [m; plurale le miglia]
+il superstite = survivor [mf]
+
+### Esercizi
+? Chi parla da buon testimone? {«Erano le sette, ho visto due uomini.» | «Erano sicuramente due ladri.» | «Il colpevole è lui, si vede.»} = Who's speaking like a good witness?
+? Credevo che ___ gabbiani. {fossero | sono | sarebbero} = I thought they were seagulls.
+? «Ho sentito dire che era ferma da ore.» Chi l'ha visto? {Qualcun altro | Chi parla | Di sicuro nessuno} = "I've heard it had been stuck for hours." Who saw it?
+? «Mi è parso di sentire un grido.» Quanto è sicuro? {Non del tutto | Completamente | Sta mentendo} = "I thought I heard a cry." How sure is the speaker?
+? Se ricordo ___, pioveva. {bene | buono | giusto} = If I remember rightly, it was raining.
+> Il verbo: Ho visto un ragazzo ___ (indicare) la riva. → indicare = I saw a boy point to the shore.
+> Una parola: Per quanto ne ___, nessuno aveva chiamato. → so = As far as I know, nobody had called.
+> Al plurale: un grido, due ___ → grida = one cry, two cries
+! Credevo che erano gabbiani. → erano > fossero = I thought they were seagulls.
+~ Quanti erano, di preciso, non lo so. = How many there were, exactly, I don't know.
+@ Non saprei dire se avesse la barba. → Che cosa ammette il testimone? {Di non ricordare | Di avere la barba | Di aver mentito} = I couldn't say whether he had a beard.
+& Ho visto = Con i miei occhi | Ho sentito dire = Me l'ha raccontato qualcuno | Mi è parso = Non ne sono sicuro | Non ricordo = Quel pezzo mi manca
+
+### Costruisci
+Credevo che fossero gabbiani. | Credevo fossero gabbiani. | Pensavo che fossero gabbiani. | Pensavo fossero gabbiani. = I thought they were seagulls.
+Per quanto ne so, nessuno ha chiamato. | Per quel che ne so, nessuno ha chiamato. | Che io sappia, nessuno ha chiamato. | Per quanto ne so, non ha chiamato nessuno. = As far as I know, nobody called.
+Mi è parso di sentire un grido. | Mi è sembrato di sentire un grido. | Mi parve di sentire un grido. = I thought I heard a cry.
+Se ricordo bene, erano le sei e mezza. | Se ricordo bene erano le sei e mezza. | Se mi ricordo bene, erano le sei e mezza. = If I remember rightly, it was half past six.
+Quello che ho visto non lo dimentico. | Quello che ho visto non lo dimenticherò. | Non dimentico quello che ho visto. | Non dimenticherò quello che ho visto. = I won't forget what I saw.
+Una porta senza muri non si può chiudere. | Non si può chiudere una porta senza muri. = You can't close a door without walls.
+
+## 307 | Palermo, mille volti | Una storia, tre voci: cambiare registro
+img: arancino
+goal: Prendere un fatto e tradurlo dall'italiano all'italiano.
+breve: Verbale: *l'animale **si allontanava**… **veniva rinvenuto**…*
+breve: A voce: *mi giro un attimo e quello… **se l'è svignata**!*
+breve: In un tema: *voleva vedere il mare, però è andato dalla parte sbagliata*
+vedi: luogo:arancino, gym:g13, dialogo:d05
+ok: Totò Ballarò Dacca Amina
+parla: Hai rotto un vaso in casa di amici. Racconta il fatto tre volte: al padrone di casa, alla tua migliore amica, all'assicurazione.
+
+### Storia
+Dal verbale dei vigili. «Alle ore 10.40, al mercato di Ballarò, un *esemplare|l'esemplare* di polpo del peso di circa due chili si allontanava dal banco del pesce. Alle ore 10.55 veniva *rinvenuto|rinvenire* nello zaino di una cittadina straniera, la quale dichiarava di non conoscerlo.» = From the municipal police report. "At 10.40 a.m., at Ballarò market, one octopus weighing approximately two kilos left the fish stall. At 10.55 a.m. it was found in the backpack of a foreign citizen, who declared that she did not know it."
+
+Dal telefono del pescivendolo. «Totò, non puoi capire. Il polpo! Mi giro un attimo per dare il *resto* a una signora e quello, ciao, *se l'è svignata|svignarsela*! Camminava, Totò, te lo giuro! In mezzo alle *arance|l'arancia*, tranquillo, come uno che va in ufficio!» = From the fishmonger's phone. "Totò, you have no idea. The octopus! I turn round for a second to give a lady her change and he, bye-bye, he's off! He was walking, Totò, I swear! In among the oranges, calm as you like, like someone going to the office!"
+
+Da un *tema* di Amina, nove anni. «La persona più *coraggiosa|coraggioso* che conosco è un polpo. Voleva vedere il mare, però è andato dalla parte sbagliata. Mio padre, che vende le arance e viene da Dacca, dice che può capitare. Il polpo gli è passato vicino e lui non ha detto niente a nessuno. Poi una signora lo ha portato fuori dal mercato senza saperlo. Secondo me lo sapeva.» = From an essay by Amina, aged nine. "The bravest person I know is an octopus. He wanted to see the sea, but he went the wrong way. My father, who sells the oranges and comes from Dhaka, says it can happen. The octopus went right by him and he didn't say anything to anyone. Then a lady carried him out of the market without knowing it. I think she knew."
+? Che cosa non dice il verbale, ma dice il tema? {Qualcuno ha visto tutto e ha taciuto | Il peso del polpo | L'ora precisa}
+? Come racconta il pescivendolo? {Con stupore, come se parlasse di un uomo | Con frasi lunghe e fredde | In inglese}
+? Perché il padre di Amina non dice niente? {Forse capisce chi va via da casa e sbaglia strada | Non ha visto il polpo | Ha paura dei vigili}
+
+### Lingua
+#### Lo stesso fatto, tre vestiti
+| verbale | a voce | tema |
+|---|---|---|
+| *un esemplare di polpo* | *quello!* | *il polpo* |
+| *si allontanava* | *se l'è svignata* | *è andato via* |
+| *veniva rinvenuto* | *è saltato fuori* | *l'hanno trovato* |
+| *una cittadina straniera* | *una, una turista* | *una signora* |
+---
+#### Che cosa cambia davvero
+1. **I verbi.** Il verbale ama l'imperfetto (*dichiarava*) e il passivo; la voce usa il presente: *mi giro e quello…*
+2. **Le giunture.** *La quale* da una parte; dall'altra *e, poi, però*.
+3. **Chi c'è dentro.** Nel verbale nessuno prova niente. Al telefono si giura. In un tema si vuole bene a tutti.
+---
+#### Tradurre dall'italiano all'italiano
+Prima di scrivere, tre domande: **a chi** lo racconto? **perché** glielo racconto? **che cosa** gli importa?
+- All'assicurazione importa il danno. All'amica, la tua faccia in quel momento.
+
+> Un registro sbagliato fa ridere più di un errore. *«Amore, si comunica che la cena è pronta.»*
+
+### Parole
+l'esemplare = specimen, copy (of a book) [m]
+rinvenire = to find; to come round (after fainting) [v; rinvenuto; formal]
+il resto = change (money); rest, remainder [m; tenga il resto!]
+svignarsela = to slip away, to scarper [v; se l'è svignata; colloquial]
+l'arancia = orange (fruit) [f; plurale arance]
+il tema = school essay; theme [m; plurale i temi]
+coraggioso = brave [agg; il coraggio]
+
+### Esercizi
+? Dove si legge «veniva rinvenuto»? {In un verbale | In un messaggio a un'amica | In una fiaba} = Where would you read "veniva rinvenuto"?
+? «Se l'è svignata.» Come diventa in un verbale? {si allontanava | è volato via | ha detto ciao} = "He scarpered." How would a police report put it?
+? Quale frase ha il registro più basso? {Se l'è filata. | Se n'è andato. | Si è allontanato.} = Which sentence has the lowest register?
+? «Amore, si comunica che la cena è pronta.» Perché fa ridere? {Il registro è sbagliato | La cena non è pronta | C'è un errore di grammatica} = "Darling, notice is hereby given that dinner is ready." Why is it funny?
+? Tenga pure il ___! {resto | tema | rimborso} = Keep the change!
+> In italiano di tutti i giorni: *Il portafoglio è stato rinvenuto.* → Hanno ___ il portafoglio. → trovato / ritrovato = They've found the wallet.
+> Una parola: Mi giro un attimo e il gatto se l'è ___. → svignata / filata = I turn round for a second and the cat's gone.
+> Al plurale: un'arancia, due ___ → arance = one orange, two oranges
+! La signora dichiarava di non conoscere lo. → conoscere lo > conoscerlo = The lady declared that she did not know him.
+~ Camminava tranquillo, come uno che va in ufficio. = He was walking calmly, like someone going to the office.
+@ Mi giro un attimo e quello… ciao! → Che cosa è successo? {È sparito | Ha salutato | È appena arrivato} = I turn round for a second and he… bye-bye!
+& verbale = Un esemplare di polpo si allontanava | messaggio vocale = Il polpo se l'è svignata! | tema = Il polpo voleva vedere il mare | titolo di giornale = Ballarò, polpo in fuga
+
+### Costruisci
+Mi giro un attimo e quello se la svigna. | Mi giro un attimo e lui se la svigna. | Mi giro un attimo, e quello se la svigna. = I turn round for a second and he slips away.
+Voleva vedere il mare, però ha sbagliato strada. | Voleva vedere il mare, ma ha sbagliato strada. | Voleva vedere il mare, però è andato dalla parte sbagliata. = He wanted to see the sea, but he went the wrong way.
+L'hanno trovato in uno zaino. | È stato trovato in uno zaino. | L'hanno ritrovato in uno zaino. = He was found in a backpack.
+È la persona più coraggiosa che conosca. | È la persona più coraggiosa che conosco. | È la persona più coraggiosa che io conosca. = He's the bravest person I know.
+La signora dichiara di non conoscerlo. | La signora dichiara che non lo conosce. = The lady declares that she doesn't know him.
+Può tenere il resto. | Tenga pure il resto. | Tenga il resto. = You can keep the change. (formal)
+
+## 308 | Ripasso della settimana 44
+img: monreale
+
+### Romanzo | 44 | Conosco quella voce | Palermo
+«Trecentomila» disse Fiona al telefono. «Vi ascoltano in trecentomila. Non ringraziarmi: ringrazia il tè.» = "Three hundred thousand," said Fiona on the phone. "Three hundred thousand people are listening to you. Don't thank me: thank the tea."
+
+La posta scoppiava. Un idraulico di Treviso era sicuro che Tommaso fosse suo zio. Una signora di Boston ci offriva la bobina diciannove «originale» per cinquemila dollari. Un bambino aveva mandato un vocale in cui fischiava, malissimo, per due minuti. Andrea divideva i messaggi in tre gruppi: veri, falsi e belli. = The inbox was bursting. A plumber from Treviso was sure that Tommaso was his uncle. A lady in Boston was offering us the "original" reel nineteen for five thousand dollars. A little boy had sent a voice message in which he whistled, very badly, for two minutes. Andrea was sorting the messages into three groups: true, false and beautiful.
+
+«Fiona vorrebbe la tua voce» dissi a mio padre. «Due minuti, in italiano.» = "Fiona would like your voice," I said to my father. "Two minutes, in Italian."
+«Ti ringrazio, ma preferirei di no.» = "Thank you, but I'd rather not."
+«Uno.» = "One."
+«Magari un'altra volta.» = "Another time, perhaps."
+«Papà.» = "Dad."
+«No.» = "No."
+Il suo italiano faceva progressi. = His Italian was making progress.
+
+Quella notte mi svegliò una voce. Era in cucina, al buio, e teneva il microfono di Andrea come si tiene un uovo. = That night a voice woke me. He was in the kitchen, in the dark, holding Andrea's microphone the way you hold an egg.
+«Mi chiamo David. Mia madre si chiamava Nora. Vi dico quello che ho visto. Il lunedì stendeva i panni e fischiava una canzone, e si fermava sempre nello stesso punto. Io ero piccolo. Credevo che fosse stanca. Non gliel'ho mai chiesto. Se qualcuno lo sa, per favore, me lo dica.» = "My name is David. My mother's name was Nora. I'll tell you what I saw. On Mondays she hung out the washing and whistled a song, and she always stopped at the same point. I was little. I thought she was tired. I never asked her. If anyone knows, please tell me."
+Un minuto preciso. Spense, e rimase lì seduto. = Exactly one minute. He switched it off, and went on sitting there.
+
+La risposta arrivò all'alba. Nessun saluto, nessuna firma. Tre righe: = The answer came at dawn. No greeting, no signature. Three lines:
+«Conosco quella voce. = "I know that voice.
+Aveva una radio, in Barbagia. = He had a radio station, in Barbagia.
+Si fermava anche lui.» = He used to stop, too."
+? Come sono i rifiuti di David? {Sempre più corti | Sempre più gentili | Sempre più lunghi}
+? Che cosa racconta David al microfono? {Un'abitudine di sua madre | La fine del viaggio | Il suo lavoro}
+? Come divide i messaggi Andrea? {Veri, falsi e belli | Lunghi e brevi | Italiani e stranieri}
+? Che cosa scopre chi legge l'ultima riga? {Anche Tommaso interrompeva la canzone | Tommaso è morto | Nora viveva in Sardegna}
+
+### Costruisci
+Vi dico quello che ho visto. | Vi racconto quello che ho visto. | Vi dico ciò che ho visto. = I'll tell you what I saw. (to several people)
+Si fermava sempre nello stesso punto. | Si fermava sempre allo stesso punto. = She always stopped at the same point.
+Era sicuro che Tommaso fosse suo zio. | L'idraulico era sicuro che Tommaso fosse suo zio. = He was sure that Tommaso was his uncle.
+Se qualcuno lo sa, me lo dica. | Se qualcuno lo sa, per favore, me lo dica. | Se qualcuno lo sa me lo dica. = If anyone knows, please tell me.
+Nessuno dei messaggi era firmato. | Nessun messaggio era firmato. = None of the messages was signed.
+Per correttezza, va detto che fischiava malissimo. | Per correttezza va detto che fischiava malissimo. | Per correttezza, bisogna dire che fischiava malissimo. = In fairness, it should be said that he whistled very badly.
+
+### Tocca a te | Una testimonianza
+it: Racconta una cosa che hai visto davvero, anche piccola: una lite in treno, un gesto, un temporale. Tu eri lì. Da 130 a 200 parole.
+en: Tell about something you really saw, even something small: a quarrel on a train, a gesture, a storm. You were there. From 130 to 200 words.
+- L'ora, il luogo, e dov'eri tu.
+- Una cosa vista, una sentita e una soltanto pensata, dette per quello che sono.
+- Almeno un «credevo che» o un «mi è parso», con il verbo giusto.
+- Una cosa che non ricordi, detta chiaramente.
+modello: Erano le otto e dieci, un martedì di novembre, alla fermata del 15 in via Po. Io stavo sulla panchina, a due metri. Un signore anziano, con il cappello in mano, teneva per mano una bambina con lo zaino. Credevo che fosse il nonno. A un certo punto la bambina gli ha chiesto: «Lei come si chiama?» e ho capito che non si conoscevano. Lui le ha risposto, ma il nome non l'ho sentito: passava un camion. Mi è parso che cominciasse per A. Poi lei ha detto: «Adesso può lasciarmi, so attraversare». Lui non l'ha lasciata. Quando è arrivata la madre, di corsa, la bambina le ha spiegato: «Si era perso, e l'ho aiutato io». La madre ha guardato il signore. Il signore ha guardato il cappello. Chi dei due si fosse perso davvero, non saprei dirlo. So che il 15 è passato, che nessuno di noi è salito, e che lui le ha lasciato la mano piano, un dito alla volta.
