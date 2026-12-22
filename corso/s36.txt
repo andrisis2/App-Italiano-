@@ -1,0 +1,531 @@
+# Settimana 36 | Costa, templi, reggia | Gestures, gossip, sheer size, animal idioms, book reviews, asking for help | Campania
+
+## 246 | Amalfi e la bussola | I gesti, a parole
+img: amalfi
+goal: Raccontare un gesto a chi non lo vede.
+breve: ***fare cenno di** sì* · ***allargare le braccia*** · ***strizzare l'occhio***
+breve: Con il corpo niente possessivo: *si gratta **la** testa*, *alza **gli** occhi*
+breve: ***con** un cenno* · ***a** gesti* · ***in** punta di piedi*
+vedi: cultura:c03, luogo:amalfi, lettura:l10
+parla: Racconta una discussione che hai visto da lontano, senza sentire le parole. Che cosa dicevano le mani?
+
+### Storia
+L'autobus è fermo in piazza, ad Amalfi. = The bus is waiting in the square, in Amalfi.
+
+Davanti al finestrino c'è la statua di Flavio Gioia, «inventore della *bussola*». Ai suoi piedi discutono un signore con il cappello e una signora con un libro. Il vetro è chiuso. Non sento niente, e capisco tutto. = In front of my window is the statue of Flavio Gioia, "inventor of the compass". At its feet a gentleman with a hat and a lady with a book are arguing. The window's shut. I can't hear a thing, and I understand everything.
+
+Lui *punta il dito|puntare il dito* verso la statua e si mette una mano sul cuore. Lei scuote la testa. Lui *allarga le braccia|allargare le braccia*: come, no? Lei apre il libro e disegna nell'aria una virgola. Lui *si gratta|grattarsi* la nuca. Lei sposta la virgola, prima a destra, poi a sinistra. Allora lui unisce le dita e le *agita|agitare* sotto il naso di lei: ma che cosa sta dicendo? = He points at the statue and puts a hand on his heart. She shakes her head. He throws his arms wide: what do you mean, no? She opens the book and draws a comma in the air. He scratches the back of his head. She moves the comma, first to the right, then to the left. Then he bunches his fingers together and shakes them under her nose: what on earth are you saying?
+
+Lei sale sull'autobus e si siede accanto a me. «Quel Flavio» mi dice «non è mai esistito. Un testo latino diceva: "La bussola fu inventata ad Amalfi, lo racconta Flavio". Flavio era uno storico. Qualcuno ha capito: "ad Amalfi, da Flavio". È nato da una virgola che non c'era.» = She gets on the bus and sits down next to me. "That Flavio," she tells me, "never existed. A Latin text said: 'The compass was invented in Amalfi, so Flavio tells us.' Flavio was a historian. Someone read it as: 'in Amalfi, by Flavio'. He was born from a comma that wasn't there."
+«E la bussola?» «Ce l'avevano già i cinesi.» = "And the compass?" "The Chinese already had it."
+«E quel signore?» «Dice che per una virgola non si butta giù una statua.» = "And that gentleman?" "He says you don't pull down a statue over a comma."
+
+L'autobus riparte. Dal marciapiede lui *fa cenno di sì|fare cenno di sì* alla statua, poi *strizza l'occhio|strizzare l'occhio* a noi. = The bus sets off again. From the pavement he nods to the statue, then winks at us.
+? Perché chi racconta non sente niente? {Il finestrino è chiuso | I due parlano in latino | L'autobus fa troppo rumore}
+? Com'è nato Flavio Gioia, secondo la signora? {Da una frase capita male | Da una famiglia di marinai | Da un viaggio in Cina}
+? Che cosa pensa il signore con il cappello? {La statua può restare dov'è | La statua va buttata giù | La statua somiglia a lui}
+
+### Lingua
+#### Dalla mano alla frase
+| a parole | vuol dire |
+|---|---|
+| **fare cenno di sì**, **annuire** | va bene |
+| **scuotere la testa** | no |
+| **alzare le spalle** | non lo so, non m'importa |
+| **allargare le braccia** | non posso farci niente |
+| **strizzare l'occhio** | è uno scherzo tra noi |
+| **alzare gli occhi al cielo** | che pazienza ci vuole |
+---
+#### Di chi è la testa?
+Con il corpo l'italiano non usa il possessivo: bastano l'articolo e un pronome.
+- *Si gratta **la** testa.* (~~gratta la sua testa~~)
+- ***Gli** stringe **la** mano.* · ***Le** mise una mano **sulla** spalla.*
+---
+#### Con, a, in
+- ***con** un cenno*, ***con** la coda dell'occhio*
+- ***a** gesti*, ***a** bocca aperta*, ***a** braccia aperte*, ***a** testa alta*
+- ***in** punta di piedi*, ***in** ginocchio*
+
+> *Perdere la bussola* vuol dire non sapere più dove si va. Succede anche da fermi.
+
+### Parole
+la bussola = compass [f; perdere la bussola, to lose one's bearings]
+puntare il dito = to point one's finger [espr; contro qualcuno, anche per accusare]
+allargare le braccia = to spread one's arms, to throw up one's hands [espr]
+grattarsi = to scratch oneself [v; grattarsi la testa]
+agitare = to shake, to wave [v; agitarsi, to get worked up]
+fare cenno di sì = to nod [espr; fare cenno di no; fare cenno di aspettare]
+strizzare l'occhio = to wink [espr; a qualcuno; anche fare l'occhiolino]
+
+### Esercizi
+? Non dice una parola, ma ___ di sì con la testa. {fa cenno | fa finta | fa fatica} = She doesn't say a word, but nods.
+? Si gratta ___ testa e non risponde. {la | sua | alla} = He scratches his head and doesn't answer.
+? Il meccanico allarga le braccia. Che cosa vuol dire? {«Non posso farci niente» | «È pronta!» | «Costa poco»} = The mechanic throws up his hands. What does it mean?
+? Mi ha salutato ___ un cenno della mano. {con | a | di} = He greeted me with a wave of the hand.
+? Non sapeva la lingua e si spiegava ___ gesti. {a | di | da} = She didn't know the language and explained herself with gestures.
+> Una parola: Scherzava: mi ha strizzato l'___. → occhio = He was joking: he winked at me.
+> Una preposizione: Davanti a quel panorama è rimasta ___ bocca aperta. → a = That view left her open-mouthed.
+> Preposizione e articolo: Gli mise una mano ___ spalla. → sulla = She put a hand on his shoulder.
+! Scuote la sua testa e se ne va. → la sua testa > la testa = He shakes his head and leaves.
+~ Lui allarga le braccia e lei alza gli occhi al cielo. = He throws up his hands and she rolls her eyes.
+@ In quel quartiere le strade sono tutte uguali: ho perso la bussola. → Che cosa è successo a chi parla? {Si è perso | Gli è caduto qualcosa | Ha comprato una mappa} = In that neighbourhood the streets all look the same: I lost my bearings.
+& fare cenno di sì = Va bene | scuotere la testa = No | alzare le spalle = Non m'importa | strizzare l'occhio = È uno scherzo tra noi
+
+### Costruisci
+Mi ha fatto cenno di aspettare. | Mi fece cenno di aspettare. = He gestured to me to wait.
+Ha scosso la testa senza dire una parola. | Scosse la testa senza dire una parola. = She shook her head without saying a word.
+Mi ha strizzato l'occhio, quindi era uno scherzo. | Mi ha strizzato l'occhio: era uno scherzo. | Mi ha fatto l'occhiolino, quindi era uno scherzo. = He winked at me, so it was a joke.
+Quando dice una bugia si gratta sempre il naso. | Quando dice una bugia, si gratta sempre il naso. | Si gratta sempre il naso quando dice una bugia. = When he tells a lie he always scratches his nose.
+Per una virgola non si butta giù una statua. | Non si butta giù una statua per una virgola. = You don't pull down a statue over a comma.
+Il meccanico ha allargato le braccia: non c'era più niente da fare. | Il meccanico allargò le braccia: non c'era più niente da fare. | Il meccanico ha allargato le braccia: non c'era più nulla da fare. = The mechanic threw up his hands: there was nothing more to be done.
+
+## 247 | Tiberio a Capri | Si mormora che: il pettegolezzo
+img: capri
+goal: Far girare una voce senza metterci la firma. E fermarla.
+breve: ***Si mormora che***, ***corre voce che***, ***pare che*** + congiuntivo
+breve: ***A quanto pare*** + indicativo: *A quanto pare **se ne va**.*
+breve: ***Resti tra noi.*** · ***Non l'hai saputo da me.*** · ***Sono solo voci.***
+vedi: luogo:capri, gym:g09, ref:r006
+parla: Racconta un pettegolezzo innocuo su un personaggio famoso, o su un gatto del quartiere. Cita almeno due «fonti».
+
+### Storia
+Capri, anno 37. Al banco del pesce. = Capri, AD 37. At the fish stall.
+
+— *Hai sentito l'ultima?* = — Have you heard the latest?
+— No. Racconta! = — No. Go on!
+— L'imperatore non esce più dalla villa. *Si mormora che* parli con le stelle. = — The emperor never leaves the villa any more. Rumour has it he talks to the stars.
+— Quello è il suo astrologo. = — That's his astrologer.
+— Sarà. Ma *corre voce che* butti la gente giù dalla rupe. = — Maybe. But word has it he throws people off the cliff.
+— E chi l'ha visto? = — And who's seen him do it?
+— Uno che c'era. E la storia del pescatore, la sai? Pare che un poveretto si sia arrampicato fin lassù per regalargli una triglia enorme. Tiberio, che ha paura di tutti, gli ha fatto *strofinare* il pesce sulla faccia. = — Someone who was there. And the story of the fisherman, do you know that one? Apparently some poor man climbed all the way up there to give him an enormous mullet. Tiberius, who's afraid of everyone, had the fish rubbed in his face.
+— Per Giove! E lui? = — By Jove! And him?
+— Lui, con un filo di voce: «Meno male che non gli ho portato l'*aragosta*». = — Him, in a tiny voice: "It's a good job I didn't bring him the lobster."
+— E Tiberio? = — And Tiberius?
+— Ha mandato a prendere l'aragosta. = — He sent for the lobster.
+— Senti, ma tu queste cose da chi le sai? = — Listen, who tells you all these things?
+— Da mio *cognato*. = — My brother-in-law.
+— E tuo cognato? = — And your brother-in-law?
+— Dal barbiere. = — The barber.
+— E il barbiere? = — And the barber?
+— Da uno che vende il pesce al porto. Un tipo con un *neo* sul naso. = — A man who sells fish at the harbour. A fellow with a mole on his nose.
+— Ma sono io! = — But that's me!
+— Davvero? Allora è tutto vero! = — Really? Then it's all true!
+
+Un'ottantina d'anni dopo, uno scrittore di Roma, Svetonio, mise tutto in un libro. A quei tempi, a Capri, non c'era nemmeno lui. = Some eighty years later a writer in Rome, Suetonius, put it all in a book. Back in those days he hadn't been on Capri either.
+? Da chi vengono, alla fine, le notizie del cliente? {Dal pescivendolo stesso | Dall'astrologo | Da Svetonio}
+? Che cosa riceve il pescatore in cambio del regalo? {Una punizione | Una ricompensa | Un'altra triglia}
+? Che cosa ci fa capire l'ultima frase? {Anche Svetonio riferiva voci | Svetonio era un pescatore | Tiberio non è mai esistito}
+
+### Lingua
+#### Mettere in giro una voce
+| formula | dopo |
+|---|---|
+| **si mormora che**, **corre voce che**, **pare che** | congiuntivo: *pare che **sia** ricco* |
+| **a quanto pare**, **a sentire lui** | indicativo: *a quanto pare **è** ricco* |
+| **sarà** | non ti credo: *— È ricco! — **Sarà**.* |
+---
+#### Le fonti
+- ***Me l'ha detto** uno che **c'era**.*
+- *L'ho saputo **da fonte sicura**.*
+- ***Resti tra noi**: si lasciano.*
+- ***Non l'hai saputo da me.***
+---
+#### Fermare una voce
+- ***E chi te l'ha detto?*** · ***Tu l'hai visto?***
+- ***Sono solo voci.*** · *Lascia parlare **le malelingue**.*
+- ***Non metto in giro pettegolezzi***: *li ascolto e basta.*
+
+> C'è chi fa derivare *pettegolo* da *peto*: rumore, aria e poco altro.
+
+### Parole
+hai sentito l'ultima? = have you heard the latest? [espr; anche la sai l'ultima?]
+si mormora che = rumour has it that [espr; + congiuntivo]
+corre voce che = word has it that [espr; + congiuntivo]
+strofinare = to rub [v]
+l'aragosta = lobster [f]
+il cognato = brother-in-law [m; la cognata]
+il neo = mole, beauty spot [m; anche un piccolo difetto]
+
+### Esercizi
+? Si mormora che i due ___ in segreto da anni. {si vedano | si vedono | vedersi} = Rumour has it that the two have been seeing each other in secret for years.
+? A quanto pare ___ casa: sotto c'è il camion. {cambiano | cambino | cambiare} = Apparently they're moving house: there's a lorry downstairs.
+? «Non l'hai saputo da me.» Che cosa chiede chi parla? {Di non dire chi l'ha raccontato | Di dimenticare tutto | Di scriverlo} = "You didn't hear it from me." What is the speaker asking?
+? Quale domanda ferma un pettegolezzo? {«E tu l'hai visto?» | «Davvero? E poi?» | «Posso raccontarlo?»} = Which question stops a piece of gossip?
+? — È diventato ricchissimo! — ___. (non ci credo molto) {Sarà | Sia | Sarebbe} = — He's become filthy rich! — If you say so.
+> Una parola: Resti ___ noi: il capo se ne va. → tra / fra = Keep it between us: the boss is leaving.
+> Una preposizione: L'ho saputo ___ fonte sicura. → da = I have it on good authority.
+> Il verbo (congiuntivo): Corre voce che la villa ___ (essere) in vendita. → sia = Word has it that the villa is for sale.
+! Pare che il pescatore ha avuto un'idea pessima. → ha avuto > abbia avuto = Apparently the fisherman had a terrible idea.
+~ Me l'ha detto uno che c'era. = Someone who was there told me.
+@ Sono solo voci, non ci credere. → Che cosa pensa chi parla? {Che non sia vero | Che cantino bene | Che tutti lo sappiano} = They're only rumours, don't believe them.
+& corre voce che = Si dice in giro | resti tra noi = Non raccontarlo | da fonte sicura = Me l'ha detto chi lo sa | le malelingue = Quelli che parlano male degli altri
+
+### Costruisci
+Hai sentito l'ultima? Si sposano! | La sai l'ultima? Si sposano! | Hai sentito l'ultima? Si sposano. = Have you heard the latest? They're getting married! (to a friend)
+Corre voce che la villa sia in vendita. | Si mormora che la villa sia in vendita. | Pare che la villa sia in vendita. = Word has it that the villa is for sale.
+L'ho saputo da fonte sicura, ma resti tra noi. | Lo so da fonte sicura, ma resti tra noi. = I have it on good authority, but keep it between us.
+Non l'hai saputo da me. | Non te l'ho detto io. = You didn't hear it from me. (to a friend)
+E chi te l'ha detto? | Chi te l'ha detto? | E a te chi l'ha detto? = And who told you that? (to a friend)
+Sono solo voci: nessuno ha visto niente. | Sono solo voci, nessuno ha visto niente. | Sono solo voci: nessuno ha visto nulla. = They're only rumours: nobody saw anything.
+
+## 248 | Milleduecento stanze | Descrivere la grandezza
+img: reggia
+goal: Far sentire quanto è grande una cosa, senza dire soltanto «molto grande».
+breve: Misura: *lungo **247 metri*** · *una stanza **di** sei metri **per** quattro*
+breve: Paragone: *alto **come** un palazzo di dodici piani* · *grande **quanto** un quartiere*
+breve: Effetto: ***ci si perde*** · ***non finisce più*** · ***ci starebbero** due campi di calcio*
+vedi: luogo:reggia, gym:g08, ref:r002
+parla: Descrivi il posto più grande in cui sei stato. Usa un numero, un paragone e un effetto.
+
+### Storia
+*Giocavamo a nascondino|giocare a nascondino*. Era il 1845, nostro padre accendeva le candele del re. Mia sorella contò fino a cento, io scelsi una stanza. Non mi ha ancora trovato. = We were playing hide-and-seek. It was 1845, and our father lit the king's candles. My sister counted to a hundred, I chose a room. She still hasn't found me.
+
+Non è colpa sua. Le stanze sono milleduecento, le finestre millesettecentoquarantadue. Il palazzo è più lungo di due campi di calcio. Il parco è *sterminato*: tre chilometri di *viali|il viale* e fontane, e in fondo una cascata che da qui pare un filo bianco. A piedi, si arriva per cena. = It's not her fault. There are twelve hundred rooms, and one thousand seven hundred and forty-two windows. The palace is longer than two football pitches. The park is endless: three kilometres of avenues and fountains, and at the far end a waterfall that from here looks like a white thread. If you walk, you'll be there by dinnertime.
+
+Re Carlo voleva una reggia *smisurata|smisurato*, da far sentire gli altri piccoli come formiche. Posò la prima pietra nel 1752, poi andò a fare il re in Spagna. Qui non ha dormito nemmeno una notte. = King Carlo wanted a palace beyond all measure, one that would make other people feel as small as ants. He laid the first stone in 1752, then went off to be king in Spain. He never slept here, not even for one night.
+
+Io sì, e ho visto di tutto. Nel 1945 i generali tedeschi che firmavano la resa. Una regina venuta dallo spazio, con un lampadario in testa: giravano un film. In una sala c'è un quadro *immenso* con due parole sole: «Fate presto». Non so che cosa sia successo, ma lì davanti passo in punta di piedi. = I have, though, and I've seen all sorts. In 1945, the German generals signing the surrender. A queen from outer space with a chandelier on her head: they were shooting a film. In one of the rooms there's a huge picture with just two words: "Hurry up". I don't know what happened, but I tiptoe past that one.
+
+Ogni sera il custode chiude le porte a una a una. Davanti alla mia si ferma. «C'è nessuno?» Io *trattengo il fiato|trattenere il fiato*. = Every evening the caretaker shuts the doors one by one. In front of mine he stops. "Anybody there?" I hold my breath.
+Vinco da quasi due secoli. Comincio ad annoiarmi. = I've been winning for almost two centuries. I'm starting to get bored.
+? Chi racconta questa storia? {Un bambino nascosto dal 1845 | Il custode | Re Carlo}
+? Quante notti ha dormito nella reggia re Carlo? {Nessuna | Una sola | Milleduecento}
+? Perché chi racconta comincia ad annoiarsi? {Nessuno lo trova | Il parco è chiuso | Non gli piacciono i film}
+
+### Lingua
+#### Tre modi di dire «grande»
+| | |
+|---|---|
+| **la misura** | *lungo **247 metri***, *una stanza **di** sei metri **per** quattro* |
+| **il paragone** | *alto **come** un palazzo di dodici piani*, *grande **quanto** un quartiere* |
+| **l'effetto** | ***ci si perde***, ***non finisce più***, *a piedi si arriva **per cena*** |
+
+L'effetto è quello che si ricorda.
+---
+#### Aggettivi, dal grande in su
+- ***ampio***: una stanza, un gesto · ***vasto***: un territorio, una cultura
+- ***sterminato***: una pianura, un elenco · ***smisurato***: un orgoglio, un appetito
+- ***immenso***, ***enorme***, ***gigantesco***: quasi tutto
+- Sono già al massimo: ~~molto immenso~~, ~~un po' enorme~~.
+- C'è anche ***-one***: *una port**a** → un port**one**, una scal**a** → uno scal**one**.*
+---
+#### Ci sta o non ci sta?
+***Starci*** = entrarci, avere posto.
+- *In macchina **ci stiamo** in cinque.* · *Qui dentro **ci starebbero** due campi di calcio.*
+- *Nella valigia le scarpe **non ci stanno**.*
+
+> Il contrario di una reggia, nella lingua degli annunci: *grazioso monolocale*. Nella lingua degli amici: ***un buco***.
+
+### Parole
+giocare a nascondino = to play hide-and-seek [espr]
+sterminato = endless, boundless [agg]
+il viale = avenue, tree-lined path [m]
+smisurato = immense, beyond measure [agg]
+immenso = immense, huge [agg]
+trattenere il fiato = to hold one's breath [espr]
+
+### Esercizi
+? Da qui al mare c'è una pianura ___. {sterminata | affamata | scorrevole} = From here to the sea there's an endless plain.
+? In questa sala ci ___ duecento persone. {starebbero | starebbe | stare} = You could fit two hundred people in this room.
+? Quale frase fa sentire quanto è grande il parco? {«A piedi si arriva per cena.» | «È molto grande.» | «È un parco.»} = Which sentence makes you feel how big the park is?
+? Una stanza di quattro metri ___ tre. {per | a | su} = A room four metres by three.
+? «Vivo in un buco, ma in centro.» Com'è la casa? {Piccolissima | Sotto terra | Grandissima} = "I live in a shoebox, but it's central." What's the flat like?
+> Una parola: Il portone è alto ___ un palazzo di tre piani. → come / quanto = The main door is as tall as a three-storey building.
+> Con «-one»: una scala enorme, in una reggia, è uno ___. → scalone = A huge staircase, in a palace, is a grand staircase.
+> Una parola: Le scarpe non ___ stanno, nella valigia. → ci = The shoes won't fit in the suitcase.
+! È un palazzo molto immenso. → molto immenso > immenso / enorme = It's an immense building.
+~ Il custode chiude le porte a una a una. = The caretaker shuts the doors one by one.
+@ Quel corridoio non finisce più. → Com'è il corridoio? {Lunghissimo | Rotto | Appena cominciato} = That corridor goes on forever.
+& milleduecento = Le stanze | millesettecentoquarantadue = Le finestre | tre chilometri = Il parco | zero = Le notti di re Carlo
+
+### Costruisci
+Qui dentro ci starebbero due campi di calcio. | Qui dentro ci starebbero due campi da calcio. | Ci starebbero due campi di calcio, qui dentro. = You could fit two football pitches in here.
+Il parco è così grande che ci si perde. | Il parco è talmente grande che ci si perde. | Il parco è tanto grande che ci si perde. = The park is so big that you get lost in it.
+Re Carlo non ci dormì mai nemmeno una notte. | Re Carlo non ci ha mai dormito nemmeno una notte. | Re Carlo non ci dormì nemmeno una notte. | Re Carlo non ci ha dormito nemmeno una notte. | Re Carlo non ci dormì neanche una notte. = King Carlo never slept there, not even for one night.
+È una stanza di sei metri per quattro. | La stanza è di sei metri per quattro. = It's a room six metres by four.
+Trattenni il fiato, e il custode passò oltre. | Trattenni il fiato e il custode passò oltre. | Ho trattenuto il fiato, e il custode è passato oltre. | Ho trattenuto il fiato e il custode è passato oltre. = I held my breath, and the caretaker walked on. (novel)
+Da qui la cascata sembra un filo bianco. | Da qui la cascata pare un filo bianco. | La cascata da qui sembra un filo bianco. = From here the waterfall looks like a white thread.
+
+## 249 | Il tuffatore di Paestum | In bocca al lupo: idiomi con gli animali
+img: paestum
+goal: Usare lo zoo dell'italiano senza farsi mordere.
+breve: ***In bocca al lupo!*** — ***Crepi!***, o anche ***Grazie!***
+breve: ***dormire come un ghiro*** · ***avere la pelle d'oca*** · ***essere in quattro gatti***
+breve: ***tagliare la testa al toro*** = decidere una volta per tutte · ***qui gatta ci cova*** = c'è sotto qualcosa
+vedi: luogo:paestum, dialogo:d02, cultura:c18
+parla: Stai per fare una cosa che ti fa paura (un tuffo, un discorso, un trasloco). Che animale ti senti? Perché?
+
+### Storia
+Sono in aria da duemilacinquecento anni. = I've been in mid-air for two thousand five hundred years.
+
+Qualcuno mi dipinse verso il 480 avanti Cristo, sul coperchio di una tomba, dalla parte di dentro. Il mio pubblico era una persona sola, e teneva gli occhi chiusi. Per secoli, al buio, *dormimmo come ghiri|dormire come un ghiro* tutti e due. = Someone painted me around 480 BC, on the lid of a tomb, on the inside. My audience was one single person, and they had their eyes closed. For centuries, in the dark, we both slept like logs.
+
+Poi, nel 1968, un archeologo ha alzato il coperchio. Che luce! Adesso sto in un museo, e tutti mi danno consigli. «*In bocca al lupo|in bocca al lupo*!» grida un signore. «Buttati, *coniglio|il coniglio*!» ride un ragazzo. Una bambina mi guarda da vicino, con la *pelle d'oca|la pelle d'oca*. «Non ha paura dell'acqua» dice alla madre. «Ha paura di arrivare.» = Then, in 1968, an archaeologist lifted the lid. What a light! Now I'm in a museum, and everybody gives me advice. "Good luck!" shouts a gentleman. "Jump, you chicken!" laughs a boy. A little girl looks at me close up, with goose bumps. "He's not scared of the water," she tells her mother. "He's scared of getting there."
+
+I professori litigano. Per alcuni il *tuffo* è la morte, e il mare l'aldilà. Per altri è solo un tuffo, un giorno d'estate. «*Tagliamo la testa al toro|tagliare la testa al toro*» ha proposto uno, stanco. «Chiediamolo a lui.» Hanno aspettato un po', in silenzio. = The professors quarrel. For some the dive is death, and the sea is the afterlife. For others it's just a dive, one summer's day. "Let's settle this once and for all," suggested one of them, wearily. "Let's ask him." They waited a while, in silence.
+
+Non rispondo mai, e non per timidezza. Non *ho grilli per la testa|avere grilli per la testa*, io. Da venticinque secoli mi chiedo una cosa sola: se l'acqua è fredda. = I never answer, and it isn't shyness. I don't have big ideas in my head. For twenty-five centuries I've been wondering just one thing: whether the water's cold.
+? Chi era il primo «pubblico» del tuffatore? {Un morto | Un archeologo | Una bambina}
+? Su che cosa litigano i professori? {Sul significato del tuffo | Sul prezzo del museo | Sulla temperatura dell'acqua}
+? A che cosa pensa il tuffatore? {A una cosa molto semplice | Alla vita eterna | A come risalire}
+
+### Lingua
+#### Lo zoo di tutti i giorni
+| | |
+|---|---|
+| **dormire come un ghiro** | dormire profondamente |
+| **essere un coniglio** | avere paura di tutto |
+| **avere la pelle d'oca** | avere i brividi, anche dall'emozione |
+| **andare a passo di lumaca** | andare lentissimi |
+| **essere in quattro gatti** | essere pochissimi |
+| **piangere lacrime di coccodrillo** | pentirsi per finta |
+---
+#### Risolvere e sospettare
+- ***tagliare la testa al toro***: ***Per tagliare la testa al toro**, lanciamo una moneta.*
+- ***prendere il toro per le corna***: affrontare il problema
+- ***prendere due piccioni con una fava***: ottenere due cose in un colpo solo
+- ***qui gatta ci cova***: *Mi ha offerto la cena: **qui gatta ci cova**.*
+---
+#### In bocca al lupo!
+Si dice prima di un esame, di un viaggio, di un debutto. La risposta di sempre è ***Crepi!*** (il lupo). Oggi molti, per simpatia verso il lupo, rispondono ***Grazie!***
+
+> Gli inglesi uccidono due uccelli con una pietra. Gli italiani li invitano a cena: due piccioni, una fava.
+
+### Parole
+dormire come un ghiro = to sleep like a log [espr]
+in bocca al lupo = good luck!, break a leg! [espr; si risponde «Crepi!» o «Grazie!»]
+il coniglio = rabbit; (fig.) chicken, coward [m]
+la pelle d'oca = goose bumps [f; avere, far venire la pelle d'oca]
+il tuffo = dive [m; tuffarsi]
+tagliare la testa al toro = to settle the matter once and for all [espr]
+avere grilli per la testa = to have fanciful ideas [espr]
+
+### Esercizi
+? Il temporale non l'ha svegliata: ha dormito ___. {come un ghiro | come una lumaca | come un toro} = The storm didn't wake her: she slept like a log.
+? Al concerto eravamo in ___: il cantante ci ha salutati uno per uno. {quattro gatti | due piccioni | tre conigli} = There was hardly anyone at the concert: the singer said hello to us one by one.
+? Per ___, chiediamolo a chi c'era. {tagliare la testa al toro | dormire come un ghiro | piangere lacrime di coccodrillo} = To settle it once and for all, let's ask someone who was there.
+? Il venditore ha fretta e non mi mostra la cantina: ___. {qui gatta ci cova | in bocca al lupo | che pelle d'oca} = The seller's in a hurry and won't show me the cellar: there's something fishy here.
+? «Ho i piccioni e la fava»: che cosa è riuscito a fare? {Due cose in una volta | Una zuppa | Una figuraccia} = "I've got the pigeons and the bean": what has he managed to do?
+> Una parola: Quando canta mi viene la pelle d'___. → oca = When she sings I get goose bumps.
+> Una parola: Basta aspettare: prendiamo il toro per le ___. → corna = Enough waiting: let's take the bull by the horns.
+> Una parola: Il traffico andava a passo di ___. → lumaca = The traffic was moving at a snail's pace.
+! Piange lacrime di cavallo: non è affatto pentito. → di cavallo > di coccodrillo = He's crying crocodile tears: he isn't sorry at all.
+~ Il tuffatore è in aria da duemilacinquecento anni. = The diver has been in mid-air for two thousand five hundred years.
+@ Studia, e non farti venire grilli per la testa! → Che cosa vuole chi parla? {Che il figlio stia con i piedi per terra | Che il figlio si lavi i capelli | Che il figlio lasci gli insetti in giardino} = Study, and don't go getting any fancy ideas!
+& avere la pelle d'oca = Avere i brividi | essere in quattro gatti = Essere pochissimi | qui gatta ci cova = C'è sotto qualcosa | prendere il toro per le corna = Affrontare il problema
+
+### Costruisci
+In bocca al lupo per l'esame! | In bocca al lupo per il tuo esame! | In bocca al lupo per l'esame. = Good luck with the exam! (to a friend)
+Ho dormito come un ghiro fino a mezzogiorno. = I slept like a log until midday.
+Eravamo quattro gatti, ma ci siamo divertiti. | Eravamo in quattro gatti, ma ci siamo divertiti. | Eravamo quattro gatti ma ci siamo divertiti. = There were hardly any of us, but we had fun.
+Qui gatta ci cova: è troppo gentile. | Qui gatta ci cova, è troppo gentile. | È troppo gentile: qui gatta ci cova. = There's something fishy here: he's too nice.
+Per tagliare la testa al toro, abbiamo lanciato una moneta. | Per tagliare la testa al toro abbiamo lanciato una moneta. | Per tagliare la testa al toro, lanciammo una moneta. = To settle the matter once and for all, we tossed a coin.
+Non ha paura dell'acqua: ha paura di arrivare. | Non ha paura dell'acqua, ha paura di arrivare. = He's not scared of the water: he's scared of getting there.
+
+## 250 | Il mistero di Elena Ferrante | Recensire un libro
+img: vesuvio
+goal: Scrivere una recensione onesta: che cosa c'è, com'è scritto, a chi piacerà.
+breve: *È **ambientato a**…, **racconta**…, **al centro c'è**…*
+breve: ***avvincente**, **scorrevole**, **toccante*** · ***lento**, **prolisso**, **deludente***
+breve: ***Lo consiglio a chi**…* · ***Mi aspettavo di più.*** · ***L'ho letto d'un fiato.***
+vedi: gym:g14, ref:r012, luogo:vesuvio
+ok: rione
+parla: Racconta in un minuto un libro che hai abbandonato a metà. A che pagina l'hai chiuso, e perché?
+
+### Storia
+L'AMICA GENIALE, di Elena Ferrante. Opinioni dei lettori. = MY BRILLIANT FRIEND, by Elena Ferrante. Readers' opinions.
+
+Cinque stelle. Giuliana, infermiera. «È *ambientato* in un rione di Napoli, negli anni Cinquanta. Al centro ci sono due bambine: Lenù, che studia, e Lila, che capisce. L'ho letto *d'un fiato*. Lunedì ho chiamato l'ospedale e ho detto che avevo la febbre. La febbre era il secondo volume.» = Five stars. Giuliana, nurse. "It's set in a neighbourhood of Naples, in the fifties. At the centre there are two little girls: Lenù, who studies, and Lila, who understands. I read it in one go. On Monday I rang the hospital and said I had a temperature. The temperature was volume two."
+
+Due stelle. Carlo, ingegnere. «Troppi personaggi. Ho dovuto fare uno schema. Finale *deludente*: non finisce, bisogna comprare gli altri tre. Lo schema, invece, è venuto *avvincente*.» = Two stars. Carlo, engineer. "Too many characters. I had to draw a chart. Disappointing ending: it doesn't end, you have to buy the other three. The chart, on the other hand, turned out gripping."
+
+Quattro stelle. Il marito di Giuliana. «Non l'ho letto. Me l'hanno raccontato a colazione, a pranzo e a cena. Molto *scorrevole*.» = Four stars. Giuliana's husband. "I haven't read it. It was told to me over breakfast, lunch and dinner. Very easy to follow."
+
+Una stella. Piera, in pensione. «Libro splendido. Volevo una firma, ma l'autrice non si presenta mai. Elena Ferrante è uno *pseudonimo|lo pseudonimo*: scrive dal 1992, e nessuno sa chi sia. Hanno frugato perfino nei suoi conti e nelle sue virgole. Che vergogna! Quando una storia è viva, al lettore non servono i documenti di chi l'ha scritta. Le stelle che mancano sono per loro.» = One star. Piera, retired. "A wonderful book. I wanted an autograph, but the author never turns up. Elena Ferrante is a pseudonym: she's been writing since 1992 and nobody knows who she is. People have even gone through her accounts and her commas. Shame on them! When a story is alive, the reader doesn't need to see the writer's papers. The missing stars are for them."
+
+Una stella. Lila. «Non è andata così.» = One star. Lila. "That's not how it went."
+? Perché Giuliana non è andata a lavorare? {Voleva leggere il secondo volume | Aveva davvero la febbre | Doveva fare uno schema}
+? Perché Piera, che ama il libro, dà una stella sola? {È arrabbiata con chi cerca l'autrice | Il finale non le è piaciuto | Non l'ha ancora letto}
+? Perché fa sorridere l'ultima opinione? {La scrive un personaggio del libro | È troppo lunga | La scrive l'autrice}
+
+### Lingua
+#### Lo scheletro di una recensione
+1. **Che cos'è**: *È un romanzo **ambientato a** Napoli, **negli** anni Cinquanta.*
+2. **Di che cosa parla**: ***Al centro c'è** un'amicizia.* Il finale, mai.
+3. **Com'è scritto**: *La scrittura è **scorrevole**.*
+4. **Che effetto fa**: *Mi ha **tenuta sveglia**.*
+5. **A chi lo consigli**: ***Lo consiglio a chi** ama le saghe familiari.*
+---
+#### Aggettivi precisi
+| dice | vuol dire |
+|---|---|
+| **avvincente** | non riesci a chiuderlo |
+| **scorrevole** | si legge senza fatica |
+| **toccante** | commuove |
+| **prolisso** | usa troppe parole |
+| **deludente** | prometteva di più |
+| **un mattone** | lungo, pesante, eterno |
+---
+#### Severi, ma con garbo
+- *Il finale **non mi ha convinto**.* · ***Mi aspettavo di più.***
+- *Non è un capolavoro, **però** fa compagnia.*
+- *Bello **ma** lento* non è *lento **ma** bello*: l'ultima parola vince.
+
+> *D'un fiato* si leggono i libri e si bevono i bicchieri d'acqua. *A pezzi e bocconi* si legge il resto.
+
+### Parole
+ambientato = set (in a place or time) [agg; ambientato a Napoli]
+d'un fiato = in one go [espr; leggere, bere d'un fiato]
+deludente = disappointing [agg; deludere, la delusione]
+avvincente = gripping [agg]
+scorrevole = flowing, easy to read [agg]
+lo pseudonimo = pseudonym, pen name [m]
+
+### Esercizi
+? Un libro che non riesci a chiudere è ___. {avvincente | prolisso | deludente} = A book you can't put down is gripping.
+? «Bello ma lento.» Che cosa resta in mente a chi legge? {Che è lento | Che è bello | Niente} = "Good but slow." What sticks in the reader's mind?
+? Quale frase non va in una recensione? {«Alla fine l'assassino è il nonno.» | «Lo consiglio a chi ama i gialli.» | «La scrittura è asciutta.»} = Which sentence doesn't belong in a review?
+? «È un mattone.» Com'è il libro? {Lungo e noioso | Rosso | Ben costruito} = "It's heavy going." What's the book like?
+? Il film è bello, ma il libro mi ha fatto piangere: è davvero ___. {toccante | prolisso | ambientato} = The film is good, but the book made me cry: it's really moving.
+> Una preposizione: Lo consiglio ___ chi ha pazienza. → a = I recommend it to anyone with patience.
+> Una parola: L'ho letto tutto d'un ___. → fiato = I read it all in one go.
+> Il participio: Mi aspettavo di più: sono rimasta ___ (deludere). → delusa = I expected more: I was disappointed.
+! È un romanzo ambientato di Palermo. → ambientato di > ambientato a = It's a novel set in Palermo.
+~ Nessuno sa chi si nasconda dietro quello pseudonimo. = Nobody knows who is hiding behind that pseudonym.
+@ Non è un capolavoro, però fa compagnia. → È una recensione… {tiepida | furiosa | entusiasta} = It's no masterpiece, but it's good company.
+& scorrevole = Si legge senza fatica | toccante = Commuove | prolisso = Usa troppe parole | avvincente = Non riesci a chiuderlo
+
+### Costruisci
+L'ho letto d'un fiato in due giorni. | L'ho letto d'un fiato, in due giorni. | L'ho letto tutto d'un fiato in due giorni. = I raced through it in two days. (say: in one breath)
+È un romanzo ambientato a Napoli negli anni Cinquanta. | Il romanzo è ambientato a Napoli negli anni Cinquanta. = It's a novel set in Naples in the fifties.
+Lo consiglio a chi ama le storie di amicizia. | Lo consiglio a chi ama le storie d'amicizia. = I recommend it to anyone who loves stories about friendship.
+Il finale non mi ha convinto, ma la scrittura è splendida. | Il finale non mi ha convinta, ma la scrittura è splendida. = The ending didn't convince me, but the writing is wonderful.
+Mi aspettavo di più da questo libro. | Da questo libro mi aspettavo di più. = I expected more from this book.
+Quando una storia è viva, il lettore non chiede i documenti. | Quando una storia è viva il lettore non chiede i documenti. = When a story is alive, the reader doesn't ask for papers.
+
+## 251 | «Fate presto» | Chiedere e offrire aiuto
+img: piazza
+goal: Chiedere aiuto senza vergogna e offrirlo senza imbarazzo.
+breve: ***Ho bisogno di** coperte.* · ***Mi servono** coperte.* · ***Mancano** le coperte.*
+breve: ***Di che cosa** hai bisogno?* · ***Posso dare una mano?*** · ***Ci penso io.***
+breve: ***Le dispiacerebbe** aiutarmi?* · ***Grazie, ce la faccio.***
+vedi: gym:g13, dialogo:d11, ref:r013
+parla: Qualcuno ti ha aiutato senza che glielo chiedessi. Racconta che cosa è successo e che cosa gli hai detto.
+
+### Storia
+Domenica 23 novembre 1980, ore 19.34. La terra trema per un minuto e mezzo. Il telefono è morto. Ho una radio, la *batteria* di un camion e un paese che non c'è più. = Sunday 23 November 1980, 7.34 p.m. The earth shakes for a minute and a half. The phone is dead. I have a radio, a lorry battery and a village that no longer exists.
+
+19.50. «Qualcuno mi sente? Qui un paese dell'Irpinia. Abbiamo bisogno di tutto.» = 7.50 p.m. "Can anybody hear me? This is a village in Irpinia. We need everything."
+20.10. «Ti sento, sono a Bari. Che cosa vi serve prima?» «Medici. Pale. *Coperte|la coperta*.» «*Avverto|avvertire* chi posso. Non spegnere.» = 8.10 p.m. "I can hear you, I'm in Bari. What do you need first?" "Doctors. Shovels. Blankets." "I'll alert whoever I can. Don't switch off."
+23.00. C'è la *nebbia*. Nessuno è ancora arrivato. Scaviamo con le mani. = 11 p.m. It's foggy. Nobody has got here yet. We're digging with our hands.
+
+Lunedì. Una voce da Torino: «Siamo in venti, abbiamo un camion. Possiamo *dare una mano*?» «Portate guanti» dico. «E *fate presto|fare presto*.» = Monday. A voice from Turin: "There are twenty of us, we've got a lorry. Can we lend a hand?" "Bring gloves," I say. "And hurry."
+
+Martedì. Il presidente Pertini scende da un elicottero e cammina tra le macerie. = Tuesday. President Pertini steps down from a helicopter and walks among the rubble.
+Mercoledì. Un giornale di Napoli stampa due parole enormi in prima pagina: FATE PRESTO. La sera, in televisione, il presidente dice a tutti che gli aiuti sono arrivati tardi. = Wednesday. A Naples newspaper prints two huge words on its front page: HURRY UP. In the evening, on television, the president tells everyone that help came too late.
+
+I morti furono quasi tremila. Da quella vergogna nacque, poco per volta, la protezione civile di oggi. = Almost three thousand people died. Out of that shame, little by little, today's civil protection service was born.
+
+La radio è ancora in salotto. Ogni 23 novembre, alle 19.34, la accendo. = The radio is still in my living room. Every 23 November, at 7.34 p.m., I switch it on.
+«Qualcuno mi sente?» = "Can anybody hear me?"
+«Ti sento» risponde Bari. = "I can hear you," answers Bari.
+? Perché chi racconta usa la radio? {Il telefono non funziona più | È il suo lavoro | Vuole ascoltare le notizie}
+? Che cosa dice il presidente in televisione? {Che i soccorsi sono stati troppo lenti | Che va tutto bene | Che servono camion}
+? Che cosa fa Bari, ancora oggi? {Risponde | Manda coperte | Spegne la radio}
+
+### Lingua
+#### Chiedere
+| quando | come |
+|---|---|
+| **è urgente** | *Aiuto! · Presto! · Chiamate un'ambulanza!* |
+| **tra amici** | *Mi **dai una mano**? · **Mi faresti** un favore?* |
+| **con garbo** | ***Le dispiacerebbe** aiutarmi? · **Potrei chiederle** una cortesia?* |
+
+*Servire* e *mancare* si accordano con la cosa: ***serve** una pala, **servono** coperte, **manca** l'acqua, **mancano** i guanti*.
+---
+#### Offrire
+- ***Di che cosa** hai bisogno?* · ***Posso dare una mano?***
+- ***Ci penso io**, tu riposati.* · ***Conta su di me.***
+- *Se ti serve qualcosa, **non esitare a** chiamarmi.*
+---
+#### Rispondere
+- Accettare: *Mi salvi la vita!* · *Non so come ringraziarti.*
+- Rifiutare: *Grazie, **ce la faccio** da solo.* · *Sei gentile, ma **siamo a posto**.*
+- Chiudere: ***Figurati**, è il minimo.*
+
+> In un'emergenza vera, in Italia si chiama il **112**. La prima cosa da dire non è chi sei: è **dove** sei.
+
+### Parole
+la batteria = battery; drum kit [f]
+la coperta = blanket [f]
+avvertire = to warn, to let (someone) know [v]
+la nebbia = fog [f]
+dare una mano = to lend a hand [espr; a qualcuno]
+fare presto = to be quick, to hurry [espr; fate presto!]
+
+### Esercizi
+? ___ coperte e guanti: chi li può portare? {Servono | Serve | Servire} = We need blankets and gloves: who can bring them?
+? Quale richiesta è la più cortese? {«Le dispiacerebbe spostare la valigia?» | «Sposti la valigia, su!» | «La valigia!»} = Which request is the most polite?
+? Mi ___ una mano a spostare il divano? {dai | fai | metti} = Will you give me a hand moving the sofa?
+? «Grazie, ce la faccio.» Vuole aiuto? {No | Sì | Ha cambiato idea} = "Thanks, I can manage." Do they want help?
+? Chiami il 112. Qual è la prima cosa da dire? {Dove sei | Come ti chiami | Che lavoro fai} = You call 112. What's the first thing to say?
+> Una preposizione: Abbiamo bisogno ___ un medico. → di = We need a doctor.
+> Una parola: Fate ___: sta per piovere! → presto = Hurry up: it's about to rain!
+> Il verbo (presente): Non ___ (mancare) i volontari: manca l'acqua. → mancano = There's no shortage of volunteers: it's water that's short.
+! Mancano l'acqua da tre giorni. → Mancano > Manca = There's been no water for three days.
+~ Se ti serve qualcosa, non esitare a chiamarmi. = If you need anything, don't hesitate to call me.
+@ Ci penso io, tu riposati. → Che cosa offre chi parla? {Di fare tutto | Di riflettere | Di dormire un po'} = I'll see to it, you have a rest.
+& chiedere = Mi daresti una mano? | offrire = Ci penso io | accettare = Mi salvi la vita! | rifiutare = Grazie, ce la faccio da solo
+
+### Costruisci
+Di che cosa avete bisogno? | Di cosa avete bisogno? | Che cosa vi serve? | Cosa vi serve? = What do you need? (to several people)
+Servono coperte, acqua e guanti. | Ci servono coperte, acqua e guanti. | Abbiamo bisogno di coperte, acqua e guanti. = We need blankets, water and gloves.
+Fate presto: manca l'acqua da tre giorni! | Fate presto: manca l'acqua da tre giorni. | Fate presto, manca l'acqua da tre giorni! = Hurry: there's been no water for three days! (to several people)
+Se hai bisogno di una mano, conta su di me. | Se ti serve una mano, conta su di me. | Se hai bisogno di aiuto, conta su di me. = If you need a hand, count on me. (to a friend)
+Le dispiacerebbe darmi una mano con questa valigia? | Le dispiacerebbe aiutarmi con questa valigia? | Le dispiace darmi una mano con questa valigia? = Would you mind giving me a hand with this suitcase? (formal)
+Grazie, sei gentile, ma ce la faccio da sola. | Grazie, sei gentile, ma ce la faccio da solo. | Grazie, sei gentile ma ce la faccio da sola. | Grazie, sei gentile ma ce la faccio da solo. = Thanks, that's kind of you, but I can manage on my own. (to a friend)
+
+## 252 | Ripasso della settimana 36
+img: procida
+
+### Romanzo | 36 | Pettegolezzi | Procida
+Vista dal traghetto, Procida era una fila di case rosa e gialle in piedi sull'acqua. = Seen from the ferry, Procida was a row of pink and yellow houses standing on the water.
+
+Al porticciolo chiesi di Carmela, la cantante, e in dieci minuti ricevetti quattro matrimoni diversi. = At the little harbour I asked about Carmela, the singer, and in ten minutes I was given four different weddings.
+«Pioveva a dirotto» disse il primo. «C'era un sole che spaccava le pietre» disse il secondo. «Si mormora che lei fosse vedova» aggiunse una signora. «Corre voce che lui sia scappato prima della torta» concluse un'altra. = "It was pouring down," said the first. "The sun was splitting the stones," said the second. "Rumour has it she was a widow," added a lady. "Word has it he ran off before the cake," concluded another.
+
+Carmela ci aprì con una padella in mano. Aveva ottantaquattro anni e una voce che arrivava al continente. = Carmela opened the door to us with a frying pan in her hand. She was eighty-four, with a voice that carried to the mainland.
+«Sposata con Tommaso? Io?» Rise finché non dovette sedersi. Poi staccò una fotografia dal muro. «Ecco mio marito.» Era un uomo piccolo, con due orecchie enormi. Accanto a lui, alto, con i baffi e le cuffie al collo, c'era Tommaso. «E questo è il testimone.» = "Married to Tommaso? Me?" She laughed until she had to sit down. Then she took a photograph off the wall. "Here's my husband." He was a small man with two enormous ears. Next to him, tall, with his moustache and his headphones round his neck, was Tommaso. "And this is the best man."
+
+«Ma il prete dice il suo nome» disse Andrea. = "But the priest says his name," said Andrea.
+«E certo! Lo chiama a firmare. Firmò con una mano, e con l'altra teneva il microfono.» = "Of course he does! He's calling him to sign. He signed with one hand, and held the microphone with the other."
+«E la donna che canta?» = "And the woman singing?"
+«Sono io. Al mio matrimonio, sissignore. Il prete non me l'ha mai perdonato.» = "That's me. At my own wedding, yes sir. The priest never forgave me."
+
+Risi anch'io, per la prima volta da giorni. «Però sull'isola tutti dicono…» = I laughed too, for the first time in days. "But everyone on the island says…"
+«La gente vide un uomo che piangeva a un matrimonio, e decise che era lo sposo.» Carmela smise di ridere. «Gli chiesi che cosa avesse. Mi rispose soltanto: "Il mio doveva essere a Torino".» = "People saw a man crying at a wedding, and decided he was the groom." Carmela stopped laughing. "I asked him what was wrong. All he said was: 'Mine was supposed to be in Turin.'"
+
+Posò la padella e guardò il mare. «A settembre prese il registratore e partì per la Puglia. Diceva che là i tamburelli guariscono.» = She put down the pan and looked at the sea. "In September he took his tape recorder and left for Puglia. He used to say that down there the tambourines can heal you."
+«E guarì?» = "And was he healed?"
+Carmela allargò le braccia. «Chiedetelo a Uccio, giù nel Salento. Se è vivo, sta suonando.» = Carmela threw up her hands. "Ask Uccio, down in Salento. If he's alive, he's playing."
+? Che cosa raccontano gli abitanti dell'isola? {Ognuno una versione diversa | Tutti la stessa storia | Niente di niente}
+? Chi era Tommaso, a quel matrimonio? {Il testimone | Lo sposo | Il prete}
+? Perché la gente si sbagliò? {Lo vide piangere | Lo sentì cantare | Lo vide scappare}
+? Dove andò Tommaso alla fine dell'estate? {In Puglia | A Torino | In Inghilterra}
+
+### Costruisci
+Corre voce che si sia sposato, ma non è vero. | Si mormora che si sia sposato, ma non è vero. = Word has it that he got married, but it isn't true.
+Allargò le braccia e non disse niente. | Allargò le braccia e non disse nulla. = She threw up her hands and said nothing. (novel)
+Firmò con una mano e con l'altra teneva il microfono. | Firmò con una mano, e con l'altra teneva il microfono. | Firmava con una mano e con l'altra teneva il microfono. = He signed with one hand and held the microphone with the other. (novel)
+Il romanzo è scorrevole, ma il finale è deludente. | È un romanzo scorrevole, ma il finale è deludente. = The novel is easy to read, but the ending is disappointing.
+Se vi serve una mano, contate su di noi. | Se avete bisogno di una mano, contate su di noi. = If you need a hand, count on us. (to several people)
+Per tagliare la testa al toro, andammo a chiederlo a lei. | Per tagliare la testa al toro andammo a chiederlo a lei. | Per tagliare la testa al toro, siamo andati a chiederlo a lei. | Per tagliare la testa al toro siamo andati a chiederlo a lei. = To settle the matter once and for all, we went and asked her.
+
+### Tocca a te | Recensione di un libro
+it: Scrivi la recensione di un libro che hai letto: bello, brutto o abbandonato a metà. Da 110 a 170 parole.
+en: Write a review of a book you've read: good, bad or abandoned halfway. From 110 to 170 words.
+- Di' dove e quando è ambientato e di che cosa parla, senza svelare il finale.
+- Descrivi la scrittura con almeno due aggettivi precisi.
+- Trova un pregio e un difetto.
+- Chiudi con un consiglio: «Lo consiglio a chi…», «Lo sconsiglio a chi…»
+modello: «L'isola di Arturo» di Elsa Morante è ambientato a Procida, poco prima della Seconda guerra mondiale. Arturo cresce quasi da solo, in una casa enorme, con un cane e una montagna di libri. La madre è morta quando è nato lui; il padre parte sempre, e non dice mai dove va. Un giorno torna con una sposa poco più grande di Arturo, e sull'isola non c'è più posto per un re bambino. Il resto lo lascio a voi. La scrittura è ricca, a tratti prolissa: certe frasi sono lunghe come un'estate senza scuola. All'inizio mi aspettavo più avventura, e ho sbuffato un paio di volte. Poi non sono più riuscita a smettere: l'ultima parte l'ho letta d'un fiato, in piedi, in cucina, mentre la pasta scuoceva. Lo consiglio a chi ricorda bene che cosa vuol dire avere quattordici anni. Lo sconsiglio a chi ha fretta, o la pentola sul fuoco.

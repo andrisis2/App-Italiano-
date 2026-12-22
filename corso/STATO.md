@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–35 (dal Piemonte a Napoli, giorni 1–245) | scritte, controllate, provate |
-| 36–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–36 (dal Piemonte alla Campania, giorni 1–252: moduli 1–9) | scritte, controllate, provate |
+| 37–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 35)
+## Fili del romanzo da tenere in mano (dopo l'episodio 36)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -39,6 +39,8 @@ tabella.
 - **Ep. 35 (Napoli)**: don Vincenzo, barista (nel '62 aveva dodici anni). Tutti dicono che Tommaso sposò **Carmela, la cantante, a Procida nell'estate del '63**.
   Ogni mattina pagava un caffè e un **sospeso** «per una signorina»; l'ultimo, scritto su un quaderno («per una che sa fischiare»), lo beve Emma
   dopo aver fischiato le sei note di Assisi: 63 anni dopo, scotta. Si parte per Procida con il traghetto delle tre.
+- **Ep. 36 (Procida)**: Carmela (84) ride: lo sposo era un altro, **Tommaso era il testimone** e piangeva («Il mio doveva essere a Torino»). La donna che canta
+  nei sei secondi è lei. A settembre del '63 T. partì per la Puglia: «Chiedetelo a **Uccio**, giù nel Salento. Se è vivo, sta suonando.»
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
@@ -52,4 +54,5 @@ Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta P
 209 l'orso, 211 Fontamara (Marsica), 212 Fucino, 213 trabocchi, 214 Marcinelle, 217 Scanno, 218–219 e 221–224 Molise (223 Civita va bene), 225 Castel dell'Ovo, 226 università,
 227 piazza Mercato, 228 San Carlo, 229–230 Spaccanapoli o un vicolo,
 235 Ercolano, 236 Pozzuoli (Serapeo), 237 Duomo di Napoli,
-239–242 (teatro San Carlo, un vicolo, una maschera di Pulcinella), 244 lo stadio, 245 una tazzina di caffè.
+239–242 (teatro San Carlo, un vicolo, una maschera di Pulcinella), 244 lo stadio, 245 una tazzina di caffè,
+250 un rione di Napoli, 251 l'Irpinia.
