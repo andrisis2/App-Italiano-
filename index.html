@@ -8246,9 +8246,9 @@ function fineDiPasso(g, passo, stage, ok, tot, info){
 }
 
 // ---------- lesson text (light markdown) ----------
-// **bold**, *Italian words* (tap to hear them), lists, tables, «> » boxes, «#### » subtitles
+// **bold**, *Italian words* (tap to hear them), ~~wrong~~, lists, tables, «> » boxes, «#### » subtitles
 function mdInline(s){
-  return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, '$1<i class="it-tap" lang="it">$2</i>');
+  return esc(s).replace(/~~(.+?)~~/g, '<s>$1</s>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, '$1<i class="it-tap" lang="it">$2</i>');
 }
 function mdTabella(rows){
   const celle = r => r.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c=>c.trim());
