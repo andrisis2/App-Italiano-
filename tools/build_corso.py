@@ -323,8 +323,15 @@ def testi(d):
     for p in d.get('parole', []): it.append(p['it']); en.append(p['en'])
     for t in d.get('costruisci', []): it += [t['it'], *t.get('alt', [])]; en.append(t['en'])
     if d.get('tocca'): it += [d['tocca']['it'], d['tocca']['modello']]; en += [d['tocca']['en'], *d['tocca']['check']]
-    if d.get('lit'): it.append(re.sub(r'[|*#>]', ' ', d.get('lezione', '')))
+    if d.get('lit'): it += [senza_markdown(r) for r in (d.get('lezione', '') + '\n' + testo_breve(d)).split('\n')]
     return it, en
+def senza_markdown(r):
+    """una riga di lezione senza segni: «dim**mi**» torna una parola sola, le frasi ~~sbagliate~~ si saltano"""
+    r = re.sub(r'~~.*?~~', ' ', r).replace('*', '')
+    return re.sub(r' {2,}', ' ', re.sub(r'[|#>]', ' ', r)).strip()
+def testo_breve(d):
+    b = d.get('breve', '')
+    return b if isinstance(b, str) else '\n'.join(b)
 
 ACCENTI = [(r"\bperchè\b|\bpoichè\b|\bfinchè\b|\bbenchè\b|\banzichè\b|\bnè\b|\bsè\b(?!\sstess)|\baffinchè\b|\bcosicchè\b", 'accento: é, non è'), (r"\bE'", "È, non E'"), (r"\bpò\b", "po'"), (r"qual'è", 'qual è'), (r"\bun'(altro|amico|uomo|anno|italiano)\b", 'un senza apostrofo'), (r"[‘’]", "apostrofo dritto"), (r"[“”]", 'virgolette «»'), (r"\bpiu\b|\bgia\b|\bcosi\b|\bcitta\b|\bcioe\b|\bpuo\b", 'manca un accento'), (r"  +", 'due spazi')]
 # i pezzi di parola delle lezioni («-zione», «ri-») non sono parole da cercare nel dizionario
