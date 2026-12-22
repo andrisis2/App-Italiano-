@@ -1,0 +1,576 @@
+# Settimana 22 | Umbria segreta | The subjunctive like a native | Umbria
+
+## 148 | Il pozzo di San Patrizio | Che venga! Fosse vero! Il congiuntivo da solo
+img: orvieto
+goal: Use the subjunctive with no «che» phrase before it: wishes, orders, regrets, doubts.
+breve: Order for someone else: ***Che entri*** il prossimo! · Blessing: ***Che siate*** felici! · ***Viva*** gli sposi!
+breve: Unlikely wish: ***(Magari) fosse** vero!* · Regret: ***Magari l'avessi** saputo!*
+breve: Doubt: ***Che sia** lui?* = could it be him? · ***Magari!*** alone = I wish!
+vedi: gym:g01, gym:g02, ref:r001, luogo:orvieto
+parla: Hai davanti un pozzo dei desideri e tre monete. Magari potessi…, fosse…, avessi…: esprimi tre desideri.
+
+### Storia
+Il papa ha paura della sete. = The pope is afraid of thirst.
+È scappato da Roma, si è chiuso a Orvieto e vuole un *pozzo*: se lo *assediano|assediare*, che almeno non manchi l'acqua! = He has fled from Rome, shut himself up in Orvieto and wants a well: if they lay siege to him, at least let there be water!
+E allora che si scavi. = So let them dig.
+Cinquantaquattro metri dentro il *tufo*, e intorno due *scale a chiocciola|la scala a chiocciola*: una per scendere, una per salire. = Fifty-four metres into the tuff, and round it two spiral staircases: one for going down, one for going up.
+Così noi muli non *ci scontriamo|scontrarsi* mai. = That way we mules never run into each other.
+Bravo, l'architetto. Che Dio lo perdoni. = Well done, the architect. May God forgive him.
+
+Perché io la vedo, capite? = Because I can see her, you understand?
+Ci sono settantadue finestre, e da ogni finestra vedo lei, dall'altra parte: una mula grigia, con gli occhi come due *castagne|la castagna*. = There are seventy-two windows, and from every window I see her, on the other side: a grey mule, with eyes like two chestnuts.
+Io scendo e lei sale. = I'm going down and she's going up.
+Si fermasse, una volta! = If only she'd stop, just once!
+In fondo c'è un ponticello, largo quanto un mulo: magari la trovassi lì. = At the bottom there's a little bridge, as wide as a mule: if only I could find her there.
+Ma quando in fondo arrivo io, lei è già in cima. = But by the time I get to the bottom, she's already at the top.
+
+Duecentoquarantotto gradini, con l'acqua sulla schiena. = Two hundred and forty-eight steps, with water on my back.
+Che il papa beva, e che gli faccia bene! = May the pope drink, and may it do him good!
+
+Dicono che un giorno la gente scenderà quaggiù per divertimento, e che butterà monete nell'acqua per *esprimere un desiderio*. = They say that one day people will come down here for fun, and throw coins into the water to make a wish.
+Ne avessi una! = If only I had one!
+? Chi racconta? {Un mulo | L'architetto | Una guida turistica}
+? Perché i due muli non si incontrano mai? {Le scale per scendere e per salire sono separate | Lavorano in giorni diversi | Lei è più lenta}
+? Che cosa farebbe con una moneta? {Chiederebbe di incontrarla | Comprerebbe da mangiare | La darebbe al papa}
+
+### Lingua
+#### No «che» phrase in sight
+The subjunctive can stand on its own feet. Which tense? It depends how likely it is.
+
+| What you mean | | |
+|---|---|---|
+| order for a third person | present | *Che **entri** il prossimo! Che nessuno **si muova**!* |
+| wish, blessing | present | *Che Dio vi **benedica**! **Viva** gli sposi!* |
+| a dream, unlikely | imperfect | *(Magari) **fosse** vero! **Avessi** vent'anni!* |
+| too late now | pluperfect | *Magari **l'avessi saputo**!* |
+| could it be…? | present or past | *Che **sia** lui? Che **abbia perso** il treno?* |
+---
+#### Frozen forms you'll hear every day
+
+- ***Magari!*** = I wish! · *Hai vinto? — **Magari!***
+- ***Sia chiaro*** = let's be clear · ***Così sia*** = so be it, amen
+- ***Costi quel che costi*** = whatever it costs · ***Vada come vada*** = come what may
+- ***Non sia mai!*** = heaven forbid! · ***Dio ce ne scampi!***
+- ***Non l'avessi mai detto!*** = I should never have said it!
+
+> *Magari* has two lives: *Magari **vengo*** = maybe I'll come. *Magari **venisse**!* = if only he'd come!
+
+### Parole
+il pozzo = well [m; il pozzo di San Patrizio, a bottomless pit (of money)]
+assediare = to besiege [v; l'assedio]
+il tufo = tuff, a soft volcanic rock [m]
+la scala a chiocciola = spiral staircase [f; la chiocciola, snail; also @]
+scontrarsi = to collide, to clash [v; lo scontro]
+la castagna = chestnut [f; prendere in castagna, to catch red-handed]
+esprimere un desiderio = to make a wish [espr; esprimere, espresso]
+
+### Esercizi
+? Suonano alla porta. Che ___ il postino? {sia | è | fosse stato} = Someone's at the door. Could it be the postman?
+? ___ vent'anni di meno! {Avessi | Abbia | Avrei} = If only I were twenty years younger!
+? Hanno fame? E allora che ___! {mangino | mangiano | mangerebbero} = They're hungry? Then let them eat!
+? Che nessuno ___ niente! {tocchi | tocca | toccherà} = Nobody touch anything!
+? Hai vinto alla lotteria? — ___! {Magari | Viva | Sia} = Did you win the lottery? — I wish!
+> Un augurio per due sposi: voi, essere felici → Che ___ felici! → siate = May you be happy!
+> Un rimpianto: Non ho studiato il francese. → Magari l'___ studiato! → avessi = If only I'd studied French!
+> Un sogno: Purtroppo non è vero. → Magari ___ vero! → fosse = If only it were true!
+! Che Dio ti benedice! → benedice > benedica = God bless you!
+~ Costi quel che costi, ci andiamo. = Whatever it costs, we're going.
+@ Non l'avessi mai detto! → Che cosa prova? {Si è pentito | È orgoglioso | Non si ricorda} = I should never have said it!
+& così sia = amen | magari! = lo vorrei tanto | sia chiaro = che non ci siano dubbi | non sia mai! = per carità, no
+
+### Costruisci
+Magari potessi restare qui un mese! | Potessi restare qui un mese! | Se solo potessi restare qui un mese! = If only I could stay here for a month!
+Che abbia perso il treno? = Could she have missed the train?
+Che nessuno lo svegli! = Nobody wake him up!
+Viva gli sposi, e che siano felici! = Long live the newlyweds, and may they be happy!
+Ho espresso un desiderio, ma non te lo dico. | Ho espresso un desiderio ma non te lo dico. = I've made a wish, but I'm not telling you what it is.
+Non gliel'avessi mai chiesto! | Non glielo avessi mai chiesto! = I should never have asked her!
+
+## 149 | Due mondi a Spoleto | Non è che, il fatto che, che sia vero…
+img: assisi
+goal: Explain yourself with nuance: non è che non voglia, è che non posso; che sia vero, lo sanno tutti.
+breve: ***Non è che*** + subjunctive, ***è che*** + indicative: *Non è che non mi **piaccia**, è che **è** caro*.
+breve: ***Il fatto che*** + subjunctive: *Il fatto che tu **sia** qui mi basta*.
+breve: *Che…* moved to the front takes the subjunctive: ***Che sia** bravo, lo sanno tutti*.
+vedi: gym:g01, ref:r001
+parla: Difenditi da un'accusa: non è che sia pigro…, non è che non abbia voglia…, è che…
+
+### Storia
+Non è che non la volessi, l'americana. = It's not that I didn't want her, the American girl.
+È che in bagno ci stava un'ora. = It's just that she spent an hour in the bathroom.
+
+Estate 1958: un maestro di musica che viveva in America aveva scelto Spoleto per il suo festival, e la città si riempì di cantanti e di ballerini. = Summer 1958: a composer who lived in America had chosen Spoleto for his festival, and the town filled up with singers and dancers.
+Gli alberghi non bastavano, e io facevo l'*affittacamere*. = There weren't enough hotels, and I let rooms.
+Mi toccò Nancy: *ballerina*, ventun anni, *magra come un chiodo|magro come un chiodo*. = I got Nancy: a dancer, twenty-one, thin as a rake.
+
+Che i ballerini mangiassero poco, lo sapevo. = I knew that dancers didn't eat much.
+Che una cristiana potesse vivere di yogurt, questo no. = That a human being could live on yoghurt, that I didn't know.
+La prima sera disse «no, grazie» ai miei strangozzi. = On the first evening she said "no, thank you" to my strangozzi.
+Il fatto che non capisse l'italiano non mi fermò: mi sedetti davanti a lei e aspettai. = The fact that she didn't understand Italian didn't stop me: I sat down in front of her and waited.
+La terza sera chiese il *bis*. = On the third evening she asked for a second helping.
+
+L'ultima domenica mi regalò un biglietto. = On the last Sunday she gave me a ticket.
+Che il teatro fosse roba da signori, me l'avevano insegnato da piccola. = That the theatre was for the gentry was something I'd been taught as a little girl.
+Mi misi il *vestito della festa* e mi sedetti *in punta di* sedia. = I put on my Sunday dress and sat on the edge of my chair.
+Poi entrò lei, la mia Nancy, e saltò. = Then in she came, my Nancy, and she jumped.
+Non è che abbia capito tutto. = I'm not saying I understood it all.
+Ma lassù restò un attimo più del necessario, e mi venne da piangere. = But she stayed up there a second longer than necessary, and I felt like crying.
+
+«E pensare» dissi alla signora accanto «che è *merito* dei miei strangozzi.» = "And to think," I said to the lady next to me, "that it's all thanks to my strangozzi."
+? Perché la padrona di casa si lamenta di Nancy? {Occupa il bagno troppo a lungo | Non paga | Fa rumore la notte}
+? Perché la signora non era mai andata a teatro? {Credeva che non fosse posto per lei | Non le piaceva la musica | Non c'erano spettacoli}
+? Che cosa rivendica alla fine? {Che la ballerina salta così grazie alla sua cucina | Che ha pagato lei il biglietto | Che ballava anche lei}
+
+### Lingua
+#### Two halves, two moods
+
+*Non è che* + **subjunctive** (the reason you reject), *è che* + **indicative** (the real one):
+
+*Non è che non ti **creda**: è che **voglio** vedere le prove.* = It's not that I don't believe you: I just want to see the evidence.
+
+But as a polite question *non è che…?* takes the indicative: ***Non è che hai** una penna?* = You wouldn't have a pen, would you?
+---
+#### Clauses at the front
+
+| Normal order | Fronted |
+|---|---|
+| *Lo sanno tutti che **è** bravo.* | *Che **sia** bravo, lo sanno tutti.* |
+| *Me l'avevano detto che **era** ricca.* | *Che **fosse** ricca, me l'avevano detto.* |
+
+Same facts, different order: at the front, Italian switches to the subjunctive.
+
+#### More triggers without a verb of thinking
+
+- ***Il fatto che** tu **sia** qui mi basta.*
+- ***È ora che** ce ne **andiamo**.* · ***Basta che** tu me lo **dica**.*
+- ***Non vedo l'ora che** **arrivi** l'estate!* = I can't wait for summer to come!
+
+> *Un cristiano* in popular speech is simply a human being: *Non è un'ora da cristiani!* = It's an ungodly hour!
+
+### Parole
+l'affittacamere = person who lets rooms [mf; invariabile; affittare]
+la ballerina = dancer [f; il ballerino; il ballo]
+magro come un chiodo = thin as a rake [espr; il chiodo, nail]
+il bis = second helping; encore [m; fare il bis; bis!]
+il vestito della festa = Sunday best [m]
+in punta di = on the tip of, on the edge of [espr; in punta di piedi, on tiptoe]
+il merito = merit, credit [m; è merito tuo; per merito di]
+
+### Esercizi
+? Non è che non mi ___, è che è caro. {piaccia | piace | piacerà} = It's not that I don't like it, it's that it's expensive.
+? Il fatto che ___ in ritardo anche oggi non mi stupisce. {sia | sarebbe | fosse stato} = The fact that he's late again today doesn't surprise me.
+? Che Nancy ___ brava, lo sapevano tutti. {fosse | era | sarebbe} = Everybody knew that Nancy was good.
+? Lo sanno tutti che ___ ragione tu. {hai | abbia | avessi} = Everybody knows you're right.
+? Non vedo l'ora che ___ l'estate! {arrivi | arriva | arrivava} = I can't wait for summer to come!
+> Con «non è che»: Non sono arrabbiata, sono stanca. → Non è che ___ arrabbiata: sono stanca. → sia / io sia = It's not that I'm angry: I'm tired.
+> Metti «che» all'inizio: Tutti sanno che beve. → Che ___, lo sanno tutti. → beva = That he drinks, everybody knows.
+> Con «è ora che»: Dobbiamo andare. → È ora che ___. → andiamo / ce ne andiamo = It's time we went.
+! Non è che non voglio venire, è che ho la febbre. → non voglio > non voglia = It's not that I don't want to come, it's that I've got a temperature.
+~ Basta che tu me lo dica. = You only have to tell me.
+@ Non è che hai visto i miei occhiali? → Che cosa sta facendo? {Chiede aiuto con gentilezza | Accusa qualcuno | Racconta un sogno} = You haven't seen my glasses, have you?
+& magro come un chiodo = magrissimo | chiedere il bis = volerne ancora | in punta di piedi = senza far rumore | il vestito della festa = quello più elegante
+
+### Costruisci
+Non è che non ti creda, è che voglio vederlo. | Non è che non ti creda: voglio vederlo. = It's not that I don't believe you, it's that I want to see it.
+Il fatto che tu sia venuto mi fa piacere. | Il fatto che tu sia venuta mi fa piacere. | Mi fa piacere che tu sia venuto. | Mi fa piacere che tu sia venuta. = I'm pleased that you came.
+Che fosse una ballerina, l'avevo capito subito. | Avevo capito subito che era una ballerina. | L'avevo capito subito che era una ballerina. = I'd realised straight away that she was a dancer.
+Non vedo l'ora che cominci lo spettacolo. | Non vedo l'ora che lo spettacolo cominci. = I can't wait for the show to start.
+Se ho imparato a cucinare è merito tuo. | È merito tuo se ho imparato a cucinare. = If I've learnt to cook, it's thanks to you.
+È uscita in punta di piedi per non svegliarci. | Uscì in punta di piedi per non svegliarci. | Se n'è andata in punta di piedi per non svegliarci. = She left on tiptoe so as not to wake us.
+
+## 150 | La fioritura di Castelluccio | Meglio di quanto pensassi: comparativi con una frase intera
+img: castelluccio
+goal: Compare with a whole sentence: è più difficile di quanto pensassi, costa meno di quel che credi.
+breve: ***Più / meno / meglio … di quanto*** + subjunctive: *È meglio **di quanto pensassi***.
+breve: ***di quel che / di come*** + indicative (easier): *È più bello **di come lo raccontano***.
+breve: Short cuts: ***più del previsto*** · ***più del solito*** · ***meno del necessario***.
+vedi: gym:g02, ref:r001, luogo:castelluccio
+parla: Che cosa si è rivelato più bello, più difficile o più caro di quanto pensassi? Racconta tre sorprese.
+
+### Storia
+Vengono da mezzo mondo a fotografare le mie *erbacce|l'erbaccia*. = They come from half the world to photograph my weeds.
+Io coltivo *lenticchie|la lenticchia*. = I grow lentils.
+Sono piccole, verdi e modeste: danno più lavoro di quanto si creda, e quando fioriscono non se ne accorge nessuno. = They're small, green and modest: they're more work than people think, and when they flower nobody notices.
+In mezzo, però, spuntano *papaveri|il papavero*, camomille e *fiordalisi|il fiordaliso*, e all'inizio di luglio l'*altopiano* diventa rosso, giallo, blu. = In among them, though, poppies, camomile and cornflowers come up, and in early July the plateau turns red, yellow, blue.
+È più bello di come lo raccontano, e lo dico io, che dovrei *strapparli|strappare*. = It's more beautiful than they say, and that's coming from me, who ought to be pulling them up.
+
+Il 30 ottobre 2016 il paese è venuto giù in meno tempo di quanto ce ne metta io ad allacciarmi le scarpe. = On 30 October 2016 the village came down in less time than it takes me to tie my shoelaces.
+A primavera bisognava *seminare*, ma la strada non c'era più. = In spring we had to sow, but the road was gone.
+Ci dissero di avere pazienza. = They told us to be patient.
+Ne abbiamo avuta meno di quanta ne volessero: due notti al freddo, a Norcia, accanto ai *trattori|il trattore*. = We had less of it than they wanted: two nights in the cold, in Norcia, beside our tractors.
+Il 3 aprile siamo saliti in fila, una trentina, con le bandiere. = On 3 April we drove up in line, about thirty of us, with flags.
+
+Quell'estate i fiori sono stati più belli di quanto ci meritassimo. = That summer the flowers were more beautiful than we deserved.
+Il paese non c'era più, ma loro sì. = The village was gone, but they were there.
+Da allora le erbacce le strappo meno di prima. = Since then I've pulled up fewer weeds than before.
+Qualcuna, lo confesso, la saluto. = Some of them, I confess, I say hello to.
+? Che cosa vengono a fotografare i turisti? {I fiori che crescono fra le lenticchie | Le lenticchie | I trattori}
+? Perché nel 2017 era difficile seminare? {La strada era distrutta | Mancavano i semi | Pioveva troppo}
+? Che cosa è cambiato nel contadino? {Guarda i fiori con altri occhi | Ha smesso di coltivare | Vende fotografie}
+
+### Lingua
+#### Longer than I thought
+When the second half of the comparison is a **sentence**, *than* isn't *di* or *che*, but:
+
+| | + | |
+|---|---|---|
+| ***di quanto*** | subjunctive (elegant) | *È più lungo **di quanto pensassi**.* |
+| ***di quel che, di quello che*** | indicative | *Costa meno **di quel che credi**.* |
+| ***di come*** | indicative | *È peggio **di come me l'avevano descritto**.* |
+
+A little *non* may sneak in, with no negative meaning: *È più furbo di quanto **non** sembri.*
+---
+#### The short cuts
+
+- ***più del previsto*** = more than expected · ***prima del previsto***
+- ***più del solito*** = more than usual · ***come al solito***
+- ***più del necessario*** · ***più del dovuto***
+
+#### The more, the more
+***Più** lo guardo, **più** mi piace. **Meno** ne parli, **meglio** è.* No article, no conjunction.
+
+> *Quanto* agrees if it stands for a noun: *Ho più libri di quant**i** ne possa leggere.*
+
+### Parole
+l'erbaccia = weed [f; pl. le erbacce; l'erba]
+la lenticchia = lentil [f; a Capodanno portano soldi]
+il papavero = poppy [m]
+il fiordaliso = cornflower [m; blu fiordaliso]
+l'altopiano = plateau [m; pl. gli altopiani]
+strappare = to pull out; to tear [v; uno strappo]
+seminare = to sow [v; il seme; seminare il panico]
+il trattore = tractor [m]
+
+### Esercizi
+? È più difficile ___ pensassi. {di quanto | che | di che} = It's harder than I thought.
+? Costa meno di quel che ___. {credi | credessi mai | credere} = It costs less than you think.
+? È arrivato prima ___ previsto. {del | che il | di quanto} = He arrived earlier than expected.
+? È stato meglio di quanto ___. {sperassi | spero | speravo stato} = It went better than I'd hoped.
+? ___ lo conosco, più mi piace. {Più | Il più | Quanto} = The more I get to know him, the more I like him.
+> Una sola frase: Pensavo fosse meno lontano. → È più lontano di quanto ___. → pensassi = It's further than I thought.
+> Più breve: Ha lavorato più di quanto fosse necessario. → Ha lavorato più del ___. → necessario / dovuto = He worked more than necessary.
+> Più breve: Hai dormito più di quanto dormi di solito. → Hai dormito più del ___. → solito = You slept more than usual.
+! È più furbo che sembra. → che sembra > di quanto sembri / di quel che sembra / di quanto non sembri = He's smarter than he looks.
+~ Meno ne parliamo, meglio è. = The less we talk about it, the better.
+@ La cena è costata più del previsto. → Che cosa vuol dire? {Pensavano di spendere meno | Hanno speso poco | Non hanno pagato} = Dinner cost more than expected.
+& il trattore = lavora i campi | il papavero = è rosso | il fiordaliso = è blu | la lenticchia = si mangia a Capodanno
+
+### Costruisci
+È molto più grande di quanto immaginassi. | È molto più grande di quanto mi immaginassi. | È molto più grande di come lo immaginavo. | È molto più grande di come la immaginavo. = It's much bigger than I imagined.
+Parla italiano meglio di quanto creda. | Parla l'italiano meglio di quanto creda. = She speaks Italian better than she thinks.
+Il viaggio è durato meno del previsto. = The journey took less time than expected.
+Più strappo erbacce, più ne crescono. = The more weeds I pull up, the more of them grow.
+Abbiamo seminato più di quanto potessimo raccogliere. = We sowed more than we could harvest.
+È peggio di come me l'avevano raccontato. | È peggio di quanto mi avessero raccontato. | È peggio di come me l'avevano raccontata. = It's worse than they'd told me.
+
+## 151 | La cascata inventata dai Romani | Congiuntivo o condizionale? La scelta che tradisce tutti
+img: castelluccio
+goal: Choose without hesitating: se avessi, verrei; vorrei che tu venissi; non so se verrebbe.
+breve: Condition → **subjunctive** (*se **potessi***). Result → **conditional** (***verrei***). Never *se* + *-rei* for a condition.
+breve: ***Vorrei che*** + **imperfect** subjunctive: *Vorrei che tu **fossi** qui*.
+breve: *Se* = whether → conditional is fine: *Mi chiedo **se sarebbe** possibile*.
+vedi: gym:g03, gym:g02, ref:r002
+parla: Se potessi accendere e spegnere qualcosa nel mondo con un bottone, che cosa sceglieresti? Quando lo faresti?
+
+### Storia
+«E lei che lavoro fa?» = "And what do you do for a living?"
+«Apro la *cascata*.» = "I turn on the waterfall."
+Di solito, a questo punto, la gente ride. = At this point people usually laugh.
+Ma se io non aprissi l'acqua, a Marmore voi vedreste una parete di *roccia* bagnata, e vorreste indietro i soldi del biglietto. = But if I didn't turn on the water, at Marmore you'd see a wall of wet rock, and you'd want your ticket money back.
+Per il resto del giorno il fiume lavora: passa nelle *turbine|la turbina* e fa la corrente. = For the rest of the day the river works: it goes through the turbines and makes electricity.
+
+Del resto, qui, di naturale c'è poco. = After all, there isn't much here that's natural.
+Se nel 271 avanti Cristo un console non avesse fatto scavare un canale, lassù ci sarebbe una palude e quaggiù non ci sarebbe niente. = If in 271 BC a consul hadn't had a canal dug, up there there'd be a marsh and down here there'd be nothing.
+A Rieti furono felicissimi. = In Rieti they were delighted.
+A Terni meno: quando pioveva, l'acqua di Rieti finiva in casa loro. = In Terni less so: when it rained, Rieti's water ended up in their homes.
+Andarono in *tribunale*, e quelli di Rieti presero l'avvocato più caro: Cicerone. = They went to court, and the people of Rieti hired the most expensive lawyer: Cicero.
+Mi chiedo ancora chi avrebbe dovuto vincere. = I still wonder who should have won.
+
+Terni è anche la città di San Valentino. = Terni is also Saint Valentine's city.
+A febbraio i *fidanzati|il fidanzato* vengono qui a farsi una *promessa*, poi salgono da me, si mettono sotto gli *spruzzi|lo spruzzo* e si baciano. = In February engaged couples come here to make each other a promise, then they come up to me, stand under the spray and kiss.
+Io guardo l'orologio. = I look at my watch.
+L'orario è l'orario; ma se dipendesse da me, un quarto d'ora in più glielo darei. = The timetable's the timetable; but if it were up to me, I'd give them an extra quarter of an hour.
+? Perché la cascata non è sempre aperta? {L'acqua serve a produrre energia | È troppo pericolosa | Mancano i turisti}
+? Perché Terni e Rieti litigarono? {Il canale salvava una città e allagava l'altra | Per i soldi dei biglietti | Per San Valentino}
+? Che cosa vorrebbe fare il guardiano? {Lasciare più tempo agli innamorati | Chiudere prima | Cambiare lavoro}
+
+### Lingua
+#### The golden rule
+
+| Condition (after *se*) | Result |
+|---|---|
+| **subjunctive** | **conditional** |
+| *Se **avessi** tempo,* | *ti **aiuterei**.* |
+| *Se l'**avessi saputo**,* | *non **sarei venuto**.* |
+
+Italians themselves say *se avrei*, and other Italians never forgive them.
+---
+#### Wanting
+
+*Voglio che tu **venga**.* → *Vor**rei** che tu **venissi**.* After a conditional of wishing (*vorrei, mi piacerebbe, preferirei*), always the **imperfect** subjunctive.
+
+#### But «se» isn't always a condition
+When *se* = **whether**, the conditional is perfectly correct:
+
+- *Non so **se verrebbe**.* = I don't know if she'd come.
+- *Mi chiedo **se sarebbe** possibile cambiare camera.*
+
+#### The conditional of gossip
+*Il ministro **sarebbe** malato.* = The minister is reportedly ill. Journalists use it for unconfirmed news: *secondo i giornali, avrebb**e rubato** un milione*.
+
+> *Penso che **sia** giusto* (it is) · *Penso che **sarebbe** giusto* (it would be, if…). Both right, different meanings.
+
+### Parole
+la cascata = waterfall [f; cascare, to fall (informal)]
+la roccia = rock [f; una roccia: a rock-solid person]
+la turbina = turbine [f]
+il tribunale = court (of law) [m; portare in tribunale]
+il fidanzato = boyfriend, fiancé [m; la fidanzata; fidanzarsi]
+la promessa = promise [f; mantenere una promessa; ogni promessa è debito]
+lo spruzzo = splash, spray [m; pl. gli spruzzi; spruzzare]
+
+### Esercizi
+? Se ___ più tempo, leggerei di più. {avessi | avrei | abbia} = If I had more time, I'd read more.
+? Vorrei che tu mi ___ la verità. {dicessi | dica | diresti} = I'd like you to tell me the truth.
+? Mi chiedo se ___ possibile cambiare camera. {sarebbe | fosse stato | sia stata} = I wonder if it would be possible to change rooms.
+? Secondo i giornali, il ladro ___ in Svizzera. {sarebbe | fosse | sia} = According to the papers, the thief is reportedly in Switzerland.
+? Se me l'___ detto prima, ti avrei aiutato. {avessi | avresti | abbia} = If you'd told me sooner, I'd have helped you.
+> Più gentile: Voglio che tu venga con me. → Vorrei che tu ___ con me. → venissi = I'd like you to come with me.
+> Un'ipotesi: Non piove, quindi usciamo. → Se piovesse, non ___. → usciremmo = If it were raining, we wouldn't go out.
+> Una notizia non sicura: L'attrice è incinta. → Secondo una rivista, l'attrice ___ incinta. → sarebbe = According to a magazine, the actress is said to be pregnant.
+! Se avrei i soldi, comprerei questa casa. → avrei i soldi > avessi i soldi = If I had the money, I'd buy this house.
+~ Ti sarei grata se mi rispondessi. = I'd be grateful if you'd answer me.
+@ Penso che sarebbe meglio partire subito. → È già deciso? {No, è un consiglio | Sì, sono già partiti | Sì, ma domani} = I think it would be better to leave straight away.
+& il tribunale = giudici e avvocati | la cascata = acqua che cade | la promessa = si mantiene | lo spruzzo = bagna un po'
+
+### Costruisci
+Se dipendesse da me, partiremmo subito. | Se dipendesse da me partiremmo subito. = If it were up to me, we'd leave right away.
+Vorrei che mantenessi la tua promessa. | Vorrei che tu mantenessi la tua promessa. = I'd like you to keep your promise.
+Non so se accetterebbe un'offerta del genere. | Non so se accetterebbe un'offerta simile. = I don't know if he'd accept an offer like that.
+Se non avessero litigato, sarebbero ancora fidanzati. = If they hadn't quarrelled, they'd still be engaged.
+Preferirei che non dicessi niente a nessuno. | Preferirei che tu non dicessi niente a nessuno. = I'd rather you didn't say anything to anyone.
+Secondo i testimoni, l'auto sarebbe finita contro la roccia. | Secondo i testimoni, la macchina sarebbe finita contro la roccia. = According to witnesses, the car is thought to have hit the rock.
+
+## 152 | Il re del cashmere e il borgo | Una casa che ha, una casa che abbia
+img: orvieto
+goal: Describe what exists and what you're only looking for: ho una casa che ha…, cerco una casa che abbia…
+breve: It exists → indicative: *Ho una camera che **dà** sul mare*. You're looking for it → subjunctive: *Cerco una camera che **dia** sul mare*.
+breve: After ***nessuno, niente, l'unico, il primo, il più…*** → subjunctive: *È il più bello che **abbia** mai visto*.
+breve: ***Chiunque, qualunque cosa, dovunque*** + subjunctive.
+vedi: gym:g14, gym:g01, ref:r012
+parla: Descrivi il lavoro dei tuoi sogni: vorrei un lavoro che…, un capo che…, dei colleghi che…
+
+### Storia
+C'era una volta un ragazzo che vedeva il padre tornare dalla fabbrica con gli occhi lucidi. = Once upon a time there was a boy who used to see his father come home from the factory with tears in his eyes.
+Non era la fatica: erano le parole dei capi. = It wasn't the hard work: it was what the bosses said.
+Il ragazzo si mise in testa di trovare un lavoro che non *umiliasse|umiliare* nessuno. = The boy got it into his head to find a job that humiliated no one.
+
+Si chiamava Brunello Cucinelli, e nel 1978 cominciò da un *maglione*: voleva un *cachemire* che avesse colori allegri. = His name was Brunello Cucinelli, and in 1978 he started with a sweater: he wanted cashmere that came in cheerful colours.
+Poi gli servì una fabbrica che somigliasse a una casa, e trovò un *borgo*: Solomeo, un castello umbro con quattrocento abitanti. = Then he needed a factory that would feel like a home, and he found a village: Solomeo, an Umbrian castle with four hundred inhabitants.
+Riparò le mura, le case, la chiesa. = He repaired the walls, the houses, the church.
+Cercava anche persone che sapessero *rammendare* a mano: non ne trovava più, e aprì una scuola. = He was also looking for people who could mend by hand: he couldn't find any more, so he opened a school.
+Dopo la scuola, o prima, venne un teatro, con le colonne. = After the school, or before it, came a theatre, with columns.
+
+C'è chi la chiama *utopia*. = Some people call it a utopia.
+C'è chi fa notare che un maglione di Solomeo costa quanto lo stipendio di chi lo guarda in vetrina. = Others point out that a sweater from Solomeo costs as much as the wages of the person looking at it in the shop window.
+E c'è chi, da quelle parti, cerca ancora una casa che costi poco: auguri. = And there are people still looking for a house in those parts that doesn't cost much: good luck.
+
+Resta il fatto che non conosco altri paesi così piccoli che abbiano un teatro così grande. = The fact remains that I don't know any other village so small that has a theatre so big.
+Una *favola* che vada bene a tutti, invece, non l'ha ancora scritta nessuno. = A fairy tale that suits everybody, on the other hand, is something no one's written yet.
+? Che cosa cercava il ragazzo? {Un lavoro che rispettasse le persone | Un lavoro vicino a casa | Un lavoro senza capi}
+? Perché aprì una scuola? {Non trovava più artigiani | Glielo chiese il comune | Voleva insegnare lui stesso}
+? Com'è il tono di chi racconta? {Ammirato, ma con un po' d'ironia | Arrabbiato | Pubblicitario}
+
+### Lingua
+#### Real or wished for?
+
+| It exists, I know it | I'm looking for it, does it exist? |
+|---|---|
+| *Ho **un** collega che **parla** russo.* | *Cerco **un** collega che **parli** russo.* |
+| *C'è un treno che **arriva** alle sei.* | *C'è un treno che **arrivi** prima delle sei?* |
+
+In the past: *Volev**a** un cachemire che **avesse** colori allegri.*
+---
+#### Superlatives and only-ones
+
+- *È **il film più bello** che **abbia** mai visto.*
+- *Sei **l'unica** che mi **capisca**.* · *È stato **il primo** che **abbia** risposto.*
+
+#### Nobody and nothing
+
+- ***Non** conosco **nessuno** che **sappia** farlo.* · ***Non** c'è **niente** che mi **piaccia**.*
+
+#### Whoever, whatever, wherever
+
+- ***Chiunque** **venga** è il benvenuto.* · ***Qualunque cosa** **succeda**, chiamami.* · ***Dovunque** tu **vada**…*
+
+> With superlatives you'll hear the indicative too (*il più bello che ho visto*): fine at the bar, less so in an essay.
+
+### Parole
+umiliare = to humiliate [v; l'umiliazione]
+il maglione = sweater, jumper [m; la maglia]
+il cachemire = cashmere [m; si scrive anche cashmere, si dice «càscmir»]
+il borgo = (old) village [m; pl. i borghi]
+rammendare = to mend, to darn [v; il rammendo]
+l'utopia = utopia, pipe dream [f]
+la favola = fairy tale, fable [f; una vacanza da favola]
+
+### Esercizi
+? Cerco una casa che ___ un giardino. {abbia | ha | avrebbe} = I'm looking for a house with a garden.
+? Ho un'amica che ___ a Solomeo. {lavora | lavori | lavorasse} = I've got a friend who works in Solomeo.
+? È il libro più triste che ___ mai letto. {abbia | ho avuto | avrei} = It's the saddest book I've ever read.
+? Non c'è nessuno che mi ___. {ascolti | ascolta | ascolterebbe} = There's nobody who listens to me.
+? ___ cosa succeda, resta calma. {Qualunque | Chiunque | Dovunque} = Whatever happens, stay calm.
+> Esiste o lo cerchi? Voglio un gatto che non (graffiare) ___ i mobili. → graffi = I want a cat that doesn't scratch the furniture.
+> Al passato: Cerco un lavoro che mi piaccia. → Cercavo un lavoro che mi ___. → piacesse = I was looking for a job I'd like.
+> Con «chiunque»: Ogni persona che viene è benvenuta. → Chiunque ___ è il benvenuto. → venga = Whoever comes is welcome.
+! Conosci qualcuno che sappia l'arabo? — Sì, ho un amico che lo sappia. → lo sappia > lo sa = Do you know anyone who knows Arabic? — Yes, I've got a friend who does.
+~ Sei l'unica che mi capisca. = You're the only one who understands me.
+@ Cerchiamo una segretaria che parli tedesco. → Ce l'hanno già? {No, la stanno cercando | Sì, si chiama Anna | Sì, ma è in ferie} = We're looking for a secretary who speaks German.
+& rammendare = riparare un buco nella stoffa | umiliare = far sentire piccolo qualcuno | il borgo = un piccolo paese antico | l'utopia = un sogno impossibile
+
+### Costruisci
+Cerco qualcuno che sappia rammendare un maglione. = I'm looking for someone who knows how to mend a sweater.
+È il borgo più bello che abbia mai visto. | È il borgo più bello che io abbia mai visto. = It's the most beautiful village I've ever seen.
+Non c'è niente che mi faccia paura. = There's nothing that scares me.
+Vorrei una camera che dia sul cortile. | Vorrei una camera che desse sul cortile. = I'd like a room overlooking the courtyard.
+Chiunque te l'abbia detto ha mentito. | Chiunque te lo abbia detto ha mentito. | Chiunque te l'abbia detto, ha mentito. = Whoever told you that was lying.
+Dovunque andiamo, piove. = Wherever we go, it rains.
+
+## 153 | Burri: dai sacchi alle crepe | Credevo che sarebbe venuto: la concordanza avanzata
+img: piazza
+goal: Line up the tenses when the main verb is past: credevo che fosse, fosse stato, sarebbe stato.
+breve: *Credevo che…* before → ***fosse già partito*** · same time → ***fosse** stanco* · after → ***sarebbe venuto***.
+breve: *I thought he **would come*** = *che **sarebbe venuto***: the **past** conditional, always.
+breve: In speech the future in the past often becomes an imperfect: *Ha detto che **veniva***.
+vedi: gym:g02, gym:g09, ref:r001, ref:r006
+parla: Che cosa credevi, a dieci anni, che saresti diventato? E che cosa pensavi del mondo dei grandi?
+
+### Storia
+Ero un sacco. = I was a sack.
+Di *iuta*, americano, con quattro parole stampate addosso: credevo che avrei portato farina per tutta la vita e che poi mi avrebbero bruciato. = Made of jute, American, with a few words printed on me: I thought I would carry flour all my life and that then they'd burn me.
+
+Un giorno mi prese in mano un medico. = One day a doctor picked me up.
+Un medico che non voleva più farlo: era stato *prigioniero* in Texas, e là, per non impazzire, si era messo a dipingere. = A doctor who no longer wanted to be one: he'd been a prisoner in Texas, and there, so as not to go mad, he'd started painting.
+Pensavo che mi avrebbe buttato via: ero pieno di *buchi|il buco*. = I thought he'd throw me away: I was full of holes.
+Invece prese ago e filo e mi *cucì|cucire*, piano, come si cuce una ferita. = Instead he took a needle and thread and sewed me up, slowly, the way you sew up a wound.
+Poi mi mise in *cornice*. = Then he put me in a frame.
+
+Nel 1959 ero in un museo di Roma, e un senatore chiese al governo quanto fosse costata quella «vecchia, sporca e *sdrucita|sdrucito* tela da *imballaggio*». = In 1959 I was in a museum in Rome, and a senator asked the government how much that "old, dirty and torn packing cloth" had cost.
+I visitatori dicevano che l'avrebbe saputo fare anche il loro bambino. = Visitors used to say their child could have done it too.
+Nessuno immaginava che un giorno un mio fratello, a Londra, sarebbe stato venduto per nove milioni di sterline. = Nobody imagined that one day a brother of mine would be sold in London for nine million pounds.
+
+L'altra mattina è venuta una classe. = The other morning a school class came.
+Mi aspettavo le solite risate. = I was expecting the usual laughter.
+Una bambina si è avvicinata più del permesso e ha chiesto: «Si è fatto male?» = A little girl came closer than allowed and asked: "Has it hurt itself?"
+È la prima che abbia capito. = She's the first one who's understood.
+? Chi racconta? {Un sacco diventato un'opera d'arte | Un medico | Il senatore}
+? Perché Burri si mise a dipingere? {Era prigioniero e doveva resistere | Voleva diventare ricco | Glielo ordinarono}
+? Perché la domanda della bambina è quella giusta? {Vede una ferita e non uno straccio | Conosce il prezzo | Vuole toccare il quadro}
+
+### Lingua
+#### When the main verb is past
+
+| *Credevo, pensavo, speravo che…* | | |
+|---|---|---|
+| **before** | pluperfect subj. | *…**fosse** già **partita**.* |
+| **same time** | imperfect subj. | *…**fosse** stanca.* |
+| **after** | past conditional | *…**sarebbe venuta**.* |
+
+It's the **future seen from the past** that surprises English speakers: *I thought she **would come*** is never *verrebbe*, always ***sarebbe venuta***, whether she came or not.
+---
+#### It's the same after «dire»
+
+- *Dice che **verrà**.* → *Ha detto che **sarebbe venuto**.*
+- Spoken: *Ha detto che **veniva** alle otto.* The imperfect does the job.
+
+#### When the main verb is present
+
+*Credo che…* **before**: *sia partita* · **same time**: *sia stanca* · **after**: *verrà* or *venga*.
+
+> *Speravo che **venissi*** (I was hoping you'd come, now) · *Speravo che **saresti venuto*** (at some later moment). Native speakers feel the difference, and so will you.
+
+### Parole
+la iuta = jute, sackcloth [f; si scrive anche juta]
+il prigioniero = prisoner [m; la prigione]
+il buco = hole [m; pl. i buchi]
+cucire = to sew [v; cucio, cuci; la cucitura; la macchina da cucire]
+la cornice = frame [f; incorniciare]
+sdrucito = threadbare, torn [agg]
+l'imballaggio = packing, packaging [m; imballare]
+
+### Esercizi
+? Credevo che ___ ieri, e invece arriva domani. {sarebbe arrivato | arriverebbe | arriverà} = I thought he'd arrive yesterday, but he's arriving tomorrow.
+? Pensavo che ___ già partiti. {fossero | sarebbero | siano} = I thought they had already left.
+? Ha promesso che mi ___. {avrebbe scritto | scriverebbe | scrivesse} = She promised she would write to me.
+? Non sapevo che ___ sposata. {fossi | sei | saresti} = I didn't know you were married.
+? Credo che domani ___. {pioverà | piovesse | sarebbe piovuto} = I think it'll rain tomorrow.
+> Al passato: Penso che verrà. → Pensavo che ___. → sarebbe venuto / sarebbe venuta = I thought he would come.
+> Al passato: Dice che mi aiuterà. → Ha detto che mi ___. → avrebbe aiutato / avrebbe aiutata / aiutava = She said she'd help me.
+> Al passato: Spero che non sia successo niente. → Speravo che non ___ niente. → fosse successo = I was hoping nothing had happened.
+! Ero sicuro che verrebbe. → verrebbe > sarebbe venuto / sarebbe venuta = I was sure she'd come.
+~ Non immaginavo che sarebbe stato così difficile. = I didn't imagine it would be so hard.
+@ Pensavo che fossi già partito. → È partito? {No, è ancora lì | Sì, ieri | Sì, stamattina presto} = I thought you'd already left.
+& cucire = con l'ago e il filo | la cornice = intorno al quadro | il buco = nel calzino | l'imballaggio = si butta quando arriva il pacco
+
+### Costruisci
+Sapevo che non saresti venuto. | Sapevo che non saresti venuta. = I knew you wouldn't come.
+Credevo che fosse un sacco, non un quadro. = I thought it was a sack, not a painting.
+Aveva giurato che non l'avrebbe più fatto. | Aveva giurato che non lo avrebbe più fatto. = He'd sworn he wouldn't do it again.
+Non immaginavo che sapessi cucire. | Non immaginavo che tu sapessi cucire. = I had no idea you could sew.
+Speravo che qualcuno mi avrebbe aiutato. | Speravo che qualcuno mi avrebbe aiutata. | Speravo che qualcuno mi aiutasse. = I was hoping someone would help me.
+Mi avevano detto che i prigionieri erano già stati liberati. | Mi avevano detto che i prigionieri erano stati già liberati. = I'd been told the prisoners had already been freed.
+
+## 154 | Ripasso della settimana 22
+img: castelluccio
+
+### Romanzo | 22 | La casa sul crinale | Norcia
+«Abbiamo tre minuti» le avevano detto i vigili del fuoco. «Che cosa vuole che prendiamo?» = "We've got three minutes," the firefighters had told her. "What do you want us to get?"
+La casa di Rosella era l'ultima sul crinale, sopra Norcia, spaccata in due come una mela. = Rosella's house was the last one on the ridge, above Norcia, split in two like an apple.
+Non aveva chiesto i gioielli, e neanche le fotografie. = She hadn't asked for her jewels, or for the photographs.
+Aveva chiesto la segreteria telefonica. = She had asked for the answering machine.
+
+Adesso viveva in una casetta di legno, più calda di quanto sembrasse. = Now she lived in a little wooden house, warmer than it looked.
+Premette un tasto, e una voce d'uomo disse: «Non siamo in casa. Lasciate un messaggio, e che sia breve!» = She pressed a button, and a man's voice said: "We're not at home. Leave a message, and make it short!"
+Era suo marito, morto da dodici anni. = It was her husband, dead for twelve years.
+«Me l'ha riparata Andrea. Non è che la ascolti tutti i giorni» disse Rosella. «Ma il fatto che sia lì mi fa dormire.» = "Andrea repaired it for me. It's not that I listen to it every day," said Rosella. "But the fact that it's there lets me sleep."
+
+In macchina non parlai per dieci chilometri. = In the car I didn't speak for ten kilometres.
+«Mi avevi promesso che non avresti insistito» dissi poi. = "You'd promised me you wouldn't push," I said then.
+«Non ho detto niente!» = "I didn't say a thing!"
+«Mi ci hai portata. È peggio.» = "You took me there. That's worse."
+«Credevo che ti avrebbe fatto bene.» = "I thought it would do you good."
+«Se avessi voluto un medico, l'avrei chiamato io.» = "If I'd wanted a doctor, I'd have called one."
+
+Fermò la macchina in mezzo all'altopiano, e scendemmo a litigare all'aperto, fra i papaveri, con le mani e con la voce. = He stopped the car in the middle of the plateau, and we got out to quarrel in the open air, among the poppies, with our hands and our voices.
+Era la prima volta che litigavo in italiano, e stavo vincendo. = It was the first time I'd ever quarrelled in Italian, and I was winning.
+Se ne accorse anche lui, perché a un certo punto si mise a ridere. = He noticed too, because at a certain point he burst out laughing.
+«Sei furiosa, e non hai sbagliato un congiuntivo.» = "You're furious, and you haven't got a single subjunctive wrong."
+«E tu chiedimi scusa.» = "And you, say you're sorry."
+«Scusa. Decidi tu quando. Magari mai.» = "I'm sorry. You decide when. Maybe never."
+
+Quella notte, da sola, guardai per la prima volta quanto durava il messaggio della nonna. = That night, alone, I looked for the first time at how long Grandma's message was.
+Un minuto e venti. = One minute twenty.
+Non lo ascoltai. = I didn't listen to it.
+Ma non spensi neanche il telefono. = But I didn't switch off the phone either.
+? Che cosa ha voluto salvare Rosella? {La voce del marito | I gioielli | Le fotografie}
+? Perché Emma si arrabbia con Andrea? {Ha cercato di convincerla senza dirglielo | Ha riparato male la segreteria | Guidava troppo veloce}
+? Che cosa fa ridere Andrea? {Emma litiga in un italiano perfetto | Emma cade fra i fiori | Emma parla inglese}
+? Che cosa scopre Emma quella notte? {La durata del messaggio | Chi ha chiamato | Che il messaggio è sparito}
+
+### Costruisci
+Non credevo che avremmo litigato. | Non pensavo che avremmo litigato. = I didn't think we would quarrel.
+Il messaggio è più breve di quanto pensassi. | Il messaggio è più corto di quanto pensassi. = The message is shorter than I thought.
+Se fossi in te, lo ascolterei. | Se fossi in te lo ascolterei. | Io al tuo posto lo ascolterei. | Al tuo posto lo ascolterei. = If I were you, I'd listen to it.
+Non è che non ti capisca. | Non è che io non ti capisca. = It's not that I don't understand you.
+Magari avessi salvato la sua voce! = If only I'd saved her voice!
+Cercava qualcosa che valesse più dei gioielli. = She was looking for something worth more than jewels.
+
+### Tocca a te | Un brindisi, un augurio
+it: Alzati, prendi il bicchiere e fai un brindisi: per due sposi, per un amico che compie quarant'anni, per qualcuno che parte. Che faccia ridere, che commuova un po', e che sia breve.
+en: Stand up, take your glass and propose a toast: for newlyweds, for a friend turning forty, for someone who's leaving. Make it funny, a little moving, and short.
+- Three wishes with a subjunctive on its own: che siate…, che la casa sia…, viva…
+- One «credevo che» + sarebbe/avrebbe
+- One «non è che» or «il fatto che»
+- One comparison with «di quanto»
+modello: Un momento di silenzio, per favore: che si spenga la musica, e che qualcuno svegli lo zio Carlo! Cara Giulia, caro Marco, quando vi ho presentati credevo che vi sareste annoiati a morte. Lei cercava un uomo che sapesse ballare; lui sapeva a malapena camminare. Il fatto che stasera siamo tutti qui dimostra che d'amore non capisco niente. Non è che voglia darvi consigli: sono divorziato, e perfino il cane ha scelto lei. Vi auguro solo tre cose. Che la casa sia piccola e la tavola grande. Che litighiate spesso, ma mai prima di dormire. E che fra quarant'anni, quando uno dei due dirà «ti ricordi?», l'altro si ricordi ancora, magari meglio di quanto vorreste. Viva gli sposi! E adesso che si beva, finalmente.
