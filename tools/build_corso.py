@@ -327,6 +327,8 @@ def testi(d):
     return it, en
 
 ACCENTI = [(r"\bperchè\b|\bpoichè\b|\bfinchè\b|\bbenchè\b|\banzichè\b|\bnè\b|\bsè\b(?!\sstess)|\baffinchè\b|\bcosicchè\b", 'accento: é, non è'), (r"\bE'", "È, non E'"), (r"\bpò\b", "po'"), (r"qual'è", 'qual è'), (r"\bun'(altro|amico|uomo|anno|italiano)\b", 'un senza apostrofo'), (r"[‘’]", "apostrofo dritto"), (r"[“”]", 'virgolette «»'), (r"\bpiu\b|\bgia\b|\bcosi\b|\bcitta\b|\bcioe\b|\bpuo\b", 'manca un accento'), (r"  +", 'due spazi')]
+# i pezzi di parola delle lezioni («-zione», «ri-») non sono parole da cercare nel dizionario
+AFFISSI = re.compile(r"(?<![\w-])\**-[^\W\d_]+|\b[^\W\d_]+-(?!\w)")
 def controlla_testi(giorni, file_di, solo):
     ok = set()
     fn = os.path.join(SRC, 'parole_ok.txt')
@@ -339,13 +341,13 @@ def controlla_testi(giorni, file_di, solo):
             for rx, msg in ACCENTI:
                 m = re.search(rx, s)
                 if m: avviso(file_di[d['g']], d['g'], f'giorno {d["g"]}: {msg}: …{s[max(0, m.start() - 20):m.end() + 20]}…')
-            for tk in TOKEN.findall(s.replace('’', "'")):
+            for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))):
                 pezzi = [p for p in tk.split("'") if p]
                 for i, p in enumerate(pezzi):
                     if (i < len(pezzi) - 1 or tk.endswith("'")) and p.lower() in ELISE: continue
                     dove_it.setdefault(p, d['g'])
         for s in en:
-            for tk in TOKEN.findall(s.replace('’', "'")): dove_en.setdefault(tk.strip("'"), d['g'])
+            for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))): dove_en.setdefault(tk.strip("'"), d['g'])
     for w in sorted(hunspell(list(dove_it), 'it_IT')):
         if w.lower() in ok: continue
         if w[0].isupper(): nomi[w] = dove_it[w]; continue
