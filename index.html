@@ -1462,6 +1462,9 @@
   .gd-kick{font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-ink)}
   .st-hero h2{line-height:1.18;align-items:baseline}
   .st-hero h2 .i{flex:0 0 auto}
+  .targa{position:absolute;right:10px;bottom:10px;max-width:74%;display:flex;align-items:center;gap:5px;padding:5px 10px 5px 8px;border:0;border-radius:999px;background:rgba(28,20,14,.62);color:#fff;font-family:inherit;font-weight:600;font-size:11.5px;line-height:1.25;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);cursor:pointer}
+  .targa span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .targa .i{width:12px;height:12px;flex:0 0 auto}
   .gd-stato{display:flex;gap:6px;flex-wrap:wrap}
   .gd-stato .pill{padding:5px 11px}
   button.pill{cursor:pointer;font-family:inherit}
@@ -8574,6 +8577,17 @@ function barraStoria(righe, T, host){
   onLeave(()=>{ tok++; stopSpeech(); });
   return bar;
 }
+// the name of the place in the picture (a day may borrow the view of another town): tap for its page in the Atlas
+function targaLuogo(ill, nome){
+  const l = (DB.luoghi||[]).find(x=>x.ill===ill);
+  if(!l && ill !== 'piazza') return null;
+  if(!l){ const t = $(`<div class="targa" style="cursor:default">${ic('pin')}<span>Piazza Navona, Roma</span></div>`); return t; }
+  const t = $(`<button class="targa" type="button">${ic('pin')}<span></span></button>`);
+  t.querySelector('span').textContent = nome || l.nome;
+  t.setAttribute('aria-label', `In the picture: ${nome || l.nome}. Open its page`);
+  t.onclick = e=>{ e.stopPropagation(); navigateTo(()=>runLuogo(l)); };
+  return t;
+}
 function heroGiorno(d, o){
   o = o || {};
   const h = $(`<div class="atl-hero st-hero"><div class="atl-art">${illIMG(d.img || modInfo(moduloDi(d.g)).ill || 'piazza')}</div><div class="atl-cap"><div class="gd-kick"></div><h2 role="button" tabindex="0"><span></span>${ic('vol')}</h2><div class="dove"></div></div></div>`);
@@ -8582,6 +8596,8 @@ function heroGiorno(d, o){
   h.querySelector('h2 span').textContent = o.titolo || d.titolo;
   h.querySelector('h2').onclick = ()=>speak(o.titolo || d.titolo);
   if(o.sub) h.querySelector('.dove').innerHTML = o.sub; else h.querySelector('.dove').remove();
+  const targa = targaLuogo(d.img || modInfo(moduloDi(d.g)).ill || 'piazza');
+  if(targa) h.querySelector('.atl-art').appendChild(targa);
   return h;
 }
 function runStoria(g){
@@ -9587,7 +9603,7 @@ function runRegioni(){
 }
 const ILL_REGIONE = {piemonte:'mole', vda:'montebianco', liguria:'cinqueterre', lombardia:'duomomi', trentino:'dolomiti', veneto:'sanmarco', fvg:'miramare', emilia:'duetorri', toscana:'duomofi', umbria:'assisi', marche:'urbino', lazio:'colosseo', abruzzo:'gransasso', molise:'molise', campania:'vesuvio', puglia:'trullo', basilicata:'sassi', calabria:'tropea', sicilia:'tempio', sardegna:'barumini'};
 const schedaRegione = id => ((CORSO && CORSO.regioni)||[]).find(x=>x.id === id) || null;
-const illRegione = id => { const R = schedaRegione(id); return (R && R.ill) || (id === 'molise' ? 'valdorcia' : ILL_REGIONE[id]) || 'piazza'; };
+const illRegione = id => { const R = schedaRegione(id); return (R && R.ill) || ILL_REGIONE[id] || 'piazza'; };
 function runRegione(id){
   const nome = nomeRegione(id), R = schedaRegione(id), st = statoRegione(id);
   const stage = header(nome);
@@ -9595,6 +9611,8 @@ function runRegione(id){
   h.querySelector('h2 span').textContent = nome; h.querySelector('h2').onclick = ()=>speak(nome);
   h.querySelector('.gd-kick').textContent = st.finita ? '✓ Stamped in your passport' : st.fatti ? `${st.fatti} of ${st.tot} days done` : 'One of the twenty regions';
   h.querySelector('.dove').textContent = R ? `${R.capoluogo} · ${R.abitanti}` : '';
+  const targa = targaLuogo(illRegione(id), id === 'molise' ? 'Tartufo bianco' : '');
+  if(targa) h.querySelector('.atl-art').appendChild(targa);
   stage.appendChild(h);
   if(R){
     if(R.motto){

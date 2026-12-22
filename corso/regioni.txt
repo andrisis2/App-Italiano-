@@ -508,6 +508,7 @@ motto: Forte e gentile. | Lo scrisse un giornalista nel 1882, e nessuno ha trova
 ## molise | Molise
 capoluogo: Campobasso
 abitanti: 284.000 abitanti
+ill: tartufo
 motto: Il Molise non esiste. | È la battuta più famosa sulla regione: i molisani, ormai, la raccontano per primi. = Molise doesn't exist.
 
 - «Il Molise non esiste» è una delle battute più ripetute d'Italia. I molisani la raccontano meglio degli altri, e ci hanno fatto le magliette. = "Molise doesn't exist" is one of the most repeated jokes in Italy. The Molisani tell it better than anyone, and have had T-shirts made.
@@ -535,6 +536,7 @@ motto: Il Molise non esiste. | È la battuta più famosa sulla regione: i molisa
 % cavatelli | pasta scavata con le dita = pasta hollowed out with the fingers ~ sud
 % caciocavallo | due formaggi legati insieme e appesi a cavallo di un bastone = two cheeses tied together and hung astride a pole ~ sud
 % pampanella | maiale al forno, rosso di peperone e di peperoncino = roast pork, red with sweet pepper and chilli
+% tartufo bianco | quattro su dieci di quelli che si trovano in Italia, si calcola, vengono dall'Alto Molise = four in ten of all those found in Italy, by some counts, come from upper Molise ~ piemonte, marche, toscana, umbria
 
 " na-našu | «a modo nostro»: la lingua dei croati del Molise = "in our own way": the language of the Croats of Molise
 " 'ndocciata | ad Agnone, la notte di Natale, un fiume di torce = in Agnone, on Christmas Eve, a river of torches
