@@ -1,0 +1,553 @@
+# Settimana 8 | Trentino-Alto Adige | Verbs and their prepositions | Trentino-Alto Adige
+
+## 50 | Ötzi, un delitto di cinquemila anni fa | Il più antico che si conosca
+img: dolomiti
+goal: Describe people and things you are looking for, or that may not exist, with a relative clause in the subjunctive.
+breve: After a superlative, *l'unico, il primo, il solo*: *la mummia più antica **che si conosca***.
+breve: Looking for someone who may not exist → subjunctive: *Cerco qualcuno **che sappia** il tedesco*.
+breve: The person exists → indicative: *Conosco qualcuno **che sa** il tedesco*. After *nessuno, niente* → subjunctive.
+vedi: gym:g01, gym:g14, ref:r001, ref:r012
+parla: Hai un segreto che ti porterai nella tomba? Se fra cinquemila anni trovassero le cose che hai in tasca, che cosa capirebbero di te?
+
+### Storia
+Questo è il *delitto* più vecchio di cui la polizia si sia mai occupata. = This is the oldest murder the police have ever dealt with.
+Il 19 settembre 1991 due turisti tedeschi, Erika e Helmut Simon, vedono un corpo che esce dal *ghiacciaio*, a più di tremila metri. = On 19 September 1991 two German tourists, Erika and Helmut Simon, see a body emerging from the glacier, at over three thousand metres.
+Un *alpinista*, pensano tutti, forse l'ultimo disperso della stagione. = A mountaineer, everyone thinks, perhaps the last person reported missing that season.
+Poi qualcuno guarda meglio l'*ascia* che ha con sé: è di rame. = Then someone takes a better look at the axe he has with him: it's made of copper.
+La *vittima* è morta da più di cinquemila anni. = The victim has been dead for more than five thousand years.
+
+I giornali lo chiamano Ötzi, ed è l'uomo tatuato più antico che si conosca: ha sessantuno segni sulla pelle, forse una cura per il mal di schiena. = The newspapers call him Ötzi, and he's the oldest tattooed man we know of: he has sixty-one marks on his skin, perhaps a treatment for back pain.
+Per dieci anni si crede che sia morto di freddo. = For ten years people believe that he died of cold.
+Nel 2001 una radiografia mostra una *freccia* nella spalla sinistra: qualcuno l'ha colpito *alle spalle*. = In 2001 an X-ray shows an arrow in his left shoulder: somebody shot him in the back.
+Prima di morire aveva mangiato bene, stambecco e pane, quindi non aveva fretta. = Before dying he had eaten well, ibex and bread, so he wasn't in a hurry.
+E l'ascia, l'oggetto più prezioso che possedesse, è rimasta lì: non era un ladro. = And the axe, the most valuable thing he owned, was left there: it wasn't a thief.
+
+Il *movente*? Non c'è nessuno che possa dircelo. = The motive? There is nobody who can tell us.
+A Bolzano la vittima riposa a sei gradi sotto zero, dietro una finestrella di vetro. = In Bolzano the victim rests at six degrees below zero, behind a small glass window.
+Il caso resta aperto. = The case remains open.
+Se conoscete qualcuno che abbia visto qualcosa, telefonate. = If you know anyone who may have seen something, call us.
+? Che cosa fece capire che il corpo era antichissimo? {L'ascia di rame | I vestiti eleganti | La freccia}
+? Come morì Ötzi? {Lo colpirono con una freccia | Morì di freddo | Cadde dalla montagna}
+? Perché non fu un ladro? {L'ascia era ancora lì | Ötzi non possedeva niente | Il corpo era nascosto}
+
+### Lingua
+#### Real or wished for?
+A relative clause can describe something that exists or something you are only imagining:
+
+| It exists → indicative | Does it exist? → subjunctive |
+|---|---|
+| *Ho una guida **che parla** ladino.* | *Cerco una guida **che parli** ladino.* |
+| *Conosco un bar **che è** aperto.* | *C'è un bar **che sia** aperto?* |
+
+And if it certainly does **not** exist, the subjunctive is the rule: *Non c'è **nessuno che possa** aiutarci. Non ho **niente che ti vada** bene.*
+---
+#### The most… that…
+After a superlative and after ***l'unico, il solo, il primo, l'ultimo***, you are measuring against everything you know. Careful Italian uses the subjunctive:
+
+- *È il libro più bello **che io abbia** mai **letto**.* — the most beautiful book I've ever read
+- *È l'unica persona **che mi capisca**.*
+
+> In conversation the indicative is very common here: *il più bello che **ho** mai letto*. You will sound right with either, and elegant with the subjunctive.
+
+#### Whoever, whatever
+*Chiunque, qualunque, dovunque, comunque* ask for it too: ***Chiunque sia**, non aprire. **Dovunque tu vada**, scrivimi.*
+
+### Parole
+il delitto = murder, crime [m]
+il ghiacciaio = glacier [m]
+l'alpinista = mountaineer [mf]
+l'ascia = axe [f; plural le asce]
+la vittima = victim [f; always feminine, even for a man]
+la freccia = arrow; indicator (on a car) [f; mettere la freccia]
+alle spalle = from behind, behind one's back [espr; parlare alle spalle di qualcuno]
+il movente = motive (for a crime) [m]
+
+### Esercizi
+? Cerchiamo una segretaria che ___ il cinese. {parli | parla | parlasse} = We're looking for a secretary who speaks Chinese.
+? Ho un'amica che ___ quattro lingue. {parla | parli | parlare} = I have a friend who speaks four languages. // She exists → indicative.
+? È il film più noioso che io ___ mai visto. {abbia | sia | avere} = It's the most boring film I've ever seen.
+? Non c'è niente che mi ___ tanta paura. {faccia | fa | facesse} = There's nothing that scares me so much.
+> C'è qualcuno che ___ (sapere) usare questa macchina? → sappia = Is there anyone who knows how to use this machine?
+> Dovunque tu ___ (andare), porta un ombrello. → vada = Wherever you go, take an umbrella.
+> È la vittima più antica che si ___ (conoscere). → conosca = He is the oldest known victim.
+! Non conosco nessuno che è salito lassù. → è > sia = I don't know anyone who has been up there.
+~ È l'unico alpinista che ci sia riuscito. = He's the only mountaineer who has managed it.
+@ Parlano sempre alle spalle degli altri. → Come sono? {Falsi | Timidi | Gentili} = They're always talking behind other people's backs.
+& il ladro = ruba | l'assassino = uccide | il testimone = ha visto tutto | la vittima = subisce il delitto
+
+### Costruisci
+Cerco un appartamento che abbia un terrazzo. | Cerco un appartamento che abbia una terrazza. = I'm looking for a flat with a terrace. // Not found yet → subjunctive.
+È la persona più generosa che io conosca. | È la persona più generosa che conosca. = She's the most generous person I know.
+Non c'è nessuno che mi capisca come te. = There's nobody who understands me like you do.
+Chiunque sia stato, aveva una chiave. = Whoever it was, they had a key.
+Hai qualcosa che mi faccia passare il mal di testa? = Have you got anything that will get rid of my headache?
+La polizia ha trovato l'arma, ma non il movente. = The police have found the weapon, but not the motive.
+
+## 51 | Il Concilio che cambiò l'Europa | Cominciare a, smettere di
+img: alpesiusi
+goal: Pick a, di or nothing before an infinitive, automatically.
+breve: Movement, beginning, trying, succeeding → **a**: *comincio **a**, vado **a**, provo **a**, riesco **a**, aiuto **a***.
+breve: Ending, deciding, trying hard, forgetting → **di**: *smetto **di**, decido **di**, cerco **di**, dimentico **di***.
+breve: *Posso, voglio, devo, so, preferisco, mi piace, bisogna, faccio* → nothing.
+vedi: gym:g06, ref:r007
+parla: Che cosa hai deciso di smettere di fare, e che cosa vorresti cominciare a fare?
+
+### Storia
+Trento, 5 dicembre 1563. = Trento, 5 December 1563.
+Caro cugino, finalmente se ne sono andati. = Dear cousin, at last they've gone.
+Quando il Concilio *si aprì|aprirsi*, diciotto anni fa, ero un ragazzo e avevo appena cominciato a lavorare in questa *locanda*. = When the Council opened, eighteen years ago, I was a boy and had just started working at this inn.
+Arrivarono i primi vescovi, una trentina, e io pensai: finiranno di discutere in un mese. = The first bishops arrived, about thirty of them, and I thought: they'll finish arguing in a month.
+*Magari!* = If only!
+
+Un giorno, per paura di un'epidemia, decisero di *trasferirsi* a Bologna, e lasciarono i conti da pagare. = One day, for fear of an epidemic, they decided to move to Bologna, and left their bills unpaid.
+Poi tornarono; poi, con la guerra, scapparono di nuovo; poi tornarono in più di duecento, con segretari, cuochi, cani e *muli*. = Then they came back; then, with the war, they fled again; then more than two hundred came back, with secretaries, cooks, dogs and mules.
+Tutti provavano a parlare latino, nessuno riusciva a capire il latino degli altri, e il vino finiva sempre *per primo*. = Everyone tried to speak Latin, nobody could understand anyone else's Latin, and the wine was always the first thing to run out.
+
+Che cosa hanno deciso? = What did they decide?
+Di dividersi per sempre dai protestanti, mi pare. = To part from the Protestants for good, it seems to me.
+Poi che i vescovi devono smettere di vivere lontano dalle loro città, e che i preti devono andare a scuola. = Then that bishops must stop living far away from their cities, and that priests must go to school.
+E che chi si sposa deve farlo davanti al *parroco* e a due *testimoni*, e il parroco è *obbligato* a scriverlo in un libro. = And that those who marry must do it in front of the parish priest and two witnesses, and the priest is obliged to write it in a book.
+Immagina: fra quattrocento anni qualcuno potrà cercare di sapere chi eravamo, e ci troverà. = Imagine: in four hundred years' time someone may try to find out who we were, and will find us.
+
+Mi chiedi di mandarti i saluti del cardinale: non ho fatto in tempo a chiederglieli. = You ask me to send you the cardinal's regards: I didn't have time to ask him.
+È partito senza pagare. = He left without paying.
+? Chi scrive la lettera? {Un uomo che lavora in una locanda | Un vescovo | Un segretario del cardinale}
+? Perché il Concilio si spostò a Bologna? {Per paura di una malattia | Perché il vino era finito | Per volere dei protestanti}
+? Perché oggi possiamo ritrovare i nostri antenati? {Perché i preti cominciarono a registrare i matrimoni | Perché i vescovi scrivevano in latino | Perché le locande conservavano i conti}
+
+### Lingua
+#### Verb + a + infinitive
+Think of a door you are walking through: **starting, moving, learning, succeeding, helping, pushing others**.
+
+*cominciare, iniziare, mettersi, continuare, provare, riuscire, imparare, insegnare, abituarsi, prepararsi, aiutare, invitare, convincere, costringere, obbligare* **a**
+
+*Mi sono messo **a** ridere. L'ho convinta **a** restare. Non riesco **a** dormire.*
+
+#### Verb + di + infinitive
+**Ending, deciding, saying, thinking, feeling**.
+
+*finire, smettere, decidere, cercare, tentare, sperare, pensare, credere, promettere, dire, chiedere, permettere, proibire, accettare, rifiutare, dimenticare, ricordarsi, evitare, rischiare, avere voglia, avere paura* **di**
+
+*Cerco **di** capire. Mi ha chiesto **di** aspettare. Abbiamo evitato **di** parlarne.*
+---
+#### Nothing at all
+*potere, volere, dovere, sapere, preferire, desiderare, osare, fare, lasciare, piacere, bisognare, basta, è meglio, conviene* + infinitive
+
+*Preferisco **restare**. Basta **chiedere**. Mi piace **camminare**.*
+
+> Three traps: ***provare a*** but ***cercare di*** (both «to try») · ***riuscire a*** but ***potere*** + nothing · ***cominciare a*** but ***finire di***.
+
+#### Finire: di, con, per
+- *Ho finito **di** mangiare.* — I've finished eating.
+- *Ha finito **per** accettare.* — He ended up accepting.
+
+### Parole
+aprirsi = to open (of an event, a door…) [v; past participle aperto]
+la locanda = inn [f]
+magari = if only!; maybe [inter; Magari! as an answer: I wish!]
+trasferirsi = to move (to another place) [v; mi trasferisco]
+il mulo = mule [m; testardo come un mulo]
+per primo = first [avv; also: per prima, per ultimo]
+il parroco = parish priest [m; plural i parroci]
+il testimone = witness; best man [mf; la testimone]
+obbligato = obliged, forced [agg; obbligato a]
+
+### Esercizi
+? Ho smesso ___ fumare tre anni fa. {di | a | per} = I stopped smoking three years ago.
+? Non riesco ___ aprire questa bottiglia. {a | di | da} = I can't open this bottle.
+? Preferisco ___ in treno. {viaggiare | di viaggiare | a viaggiare} = I prefer travelling by train.
+? Mi ha convinto ___ trasferirmi qui. {a | di | per} = She convinced me to move here.
+> Ho provato ___ chiamarti, ma non rispondevi. → a = I tried to call you, but you weren't answering.
+> Ho cercato ___ chiamarti, ma non rispondevi. → di = I tried to call you, but you weren't answering.
+> Ricordati ___ comprare il latte! → di = Remember to buy milk!
+! Dopo tante discussioni ha finito di accettare. → di > per / con l' = After much arguing he ended up accepting. // Finire per / finire con il…
+~ Si è messa a ridere senza motivo. = She burst out laughing for no reason.
+@ Vieni al mare con noi? — Magari! → Che cosa vuol dire? {Mi piacerebbe tanto | Forse | Assolutamente no} = Are you coming to the seaside with us? — I wish!
+& riuscire = a fare | cercare = di fare | potere = fare | finire (= alla fine) = per fare
+
+### Costruisci
+Ho deciso di trasferirmi in montagna. = I've decided to move to the mountains.
+Comincia a piovere, è meglio tornare indietro. | Sta cominciando a piovere, è meglio tornare indietro. = It's starting to rain, we'd better go back.
+Aiutami a cercare le chiavi, per favore. | Mi aiuti a cercare le chiavi, per favore? = Help me look for my keys, please.
+Cerca di non fare rumore quando esci. = Try not to make any noise when you go out.
+Hai voglia di andare a vedere un film? | Ti va di andare a vedere un film? = Do you feel like going to see a film?
+Sono stato obbligato a firmare. | Sono stata obbligata a firmare. | Mi hanno obbligato a firmare. | Mi hanno obbligata a firmare. = I was forced to sign.
+
+## 52 | Due lingue sulla stessa porta | Dipendere da, fidarsi di, pensare a
+img: braies
+goal: Attach nouns and pronouns to verbs with the right preposition: dipende da te, mi fido di lui, penso a voi.
+breve: **a**: *pensare a, credere a, tenere a, rinunciare a, assomigliare a, partecipare a*.
+breve: **di**: *fidarsi di, innamorarsi di, accorgersi di, ricordarsi di, occuparsi di, avere bisogno di*.
+breve: **da** *dipendere, proteggere, separarsi* · **su** *contare, riflettere* · **con** *sposarsi, avercela, prendersela*.
+vedi: gym:g06, ref:r007, ref:r009
+parla: Quanto dipende la tua identità dalla lingua che parli? Ti senti un'altra persona quando parli italiano?
+
+### Storia
+La porta di casa di mia nonna Maria racconta la storia meglio di un libro. = The front door of my grandmother Maria's house tells history better than a book.
+Prima della Grande Guerra sulla *targhetta* c'era scritto «Hofer», e nessuno ci pensava. = Before the Great War the nameplate said "Hofer", and nobody thought about it.
+Nel 1919 il *confine* passò sopra le nostre teste: ci addormentammo austriaci e ci svegliammo italiani. = In 1919 the border passed over our heads: we fell asleep Austrian and woke up Italian.
+Poi arrivò il fascismo, e il tedesco sparì dalle scuole, dai cartelli, perfino dalle *tombe*. = Then came Fascism, and German vanished from the schools, from the signs, even from the graves.
+La nonna si ricordava di una maestra di vent'anni che insegnava a leggere in tedesco in un *fienile*, con un bambino di guardia alla porta. = Gran remembered a teacher of twenty who taught children to read German in a hayloft, with a child keeping watch at the door.
+
+Nel 1939 Hitler e Mussolini si misero d'accordo, e a ogni famiglia toccò scegliere: partire per la Germania e tenersi la lingua, o restare e rinunciare alla lingua. = In 1939 Hitler and Mussolini came to an agreement, and every family had to choose: leave for Germany and keep their language, or stay and give up their language.
+Dipendeva da una firma. = It all depended on a signature.
+Chi restava si sentiva chiamare *traditore*, e i fratelli non si fidavano più dei fratelli. = Those who stayed heard themselves called traitors, and brothers no longer trusted brothers.
+Il nonno non partì: teneva troppo alle sue mele. = Grandad didn't leave: he cared too much about his apples.
+
+Oggi, dopo l'autonomia del 1972, sulla porta ci sono due lingue, e il cane *obbedisce* in tutte e due. = Today, after the autonomy of 1972, there are two languages on the door, and the dog obeys in both.
+«E tu, a quale appartieni?» mi chiedono sempre. = "And which one do you belong to?" people always ask me.
+*Dipende.* In italiano litigo, in tedesco conto, e sogno come capita. = It depends. I argue in Italian, I count in German, and I dream however it comes.
+? Che cosa successe alla famiglia nel 1919? {Cambiò paese senza muoversi | Partì per l'Austria | Cambiò casa}
+? Che scelta c'era nel 1939? {Partire o restare rinunciando alla propria lingua | Studiare o lavorare | Fare la guerra o nascondersi}
+? In quale lingua litiga chi racconta? {In italiano | In tedesco | In tutte e due}
+
+### Lingua
+#### Verbs come with a hook
+English says *depend **on**, trust Ø, think **about***. Italian hooks are different, so learn the verb **with** its preposition, as if it were one word.
+
+| Preposition | Verbs |
+|---|---|
+| **a** | *pensare, credere, tenere, rinunciare, partecipare, assomigliare, abituarsi, appartenere, interessarsi* |
+| **di** | *fidarsi, innamorarsi, accorgersi, dimenticarsi, ricordarsi, occuparsi, parlare, vergognarsi, lamentarsi, avere bisogno* |
+| **da** | *dipendere, proteggere, difendersi, separarsi, guardarsi* |
+| **su** | *contare, riflettere, scommettere* |
+| **con** | *sposarsi, congratularsi, arrabbiarsi, avercela* |
+---
+#### With pronouns
+**a + thing → ci**, **di + thing → ne**:
+
+- *Pensi **al futuro**? — Sì, **ci** penso.*
+- *Ti sei accorto **dell'errore**? — Sì, me **ne** sono accorto.*
+
+With **people** use a stressed pronoun after the preposition: *Mi fido **di lui**. Conto **su di te**. Dipende **da voi**.*
+
+> *Credo **a** te* (I believe what you say) · *credo **in** te* (I have faith in you). *Penso **a** te* (you're on my mind) · *Che pensi **di** me?* (what's your opinion?)
+
+#### No preposition where English has one
+*Ascolto **la radio**, guardo **la foto**, cerco **le chiavi**, aspetto **l'autobus**, pago **il conto**, chiedo **un'informazione***.
+
+### Parole
+la targhetta = nameplate, label [f]
+il confine = border [m]
+la tomba = grave, tomb [f]
+il fienile = hayloft, barn [m]
+il traditore = traitor [m; f. la traditrice; tradire, to betray, to cheat on]
+obbedire = to obey [v; obbedire a qualcuno]
+dipende = it depends [espr; dipende da]
+
+### Esercizi
+? Non mi fido ___ quello che dice. {di | a | su} = I don't trust what he says.
+? Questa decisione non dipende ___ me. {da | di | su} = This decision doesn't depend on me.
+? Puoi contare ___ di noi. {su | in | a} = You can count on us. // Before a pronoun: su di noi.
+? Marta assomiglia moltissimo ___ sua madre. {a | con | come} = Marta looks very much like her mother.
+> Tengo molto ___ questa foto: è di mia nonna. → a = I really care about this photo: it's my grandmother's.
+> Rispondi con un pronome: Hai bisogno della macchina? — Sì, ___ ho bisogno. → ne = Do you need the car? — Yes, I do.
+> Rispondi con un pronome: Pensate mai alla pensione? — Sì, ___ pensiamo spesso. → ci = Do you ever think about retirement? — Yes, we often do.
+! Si è innamorata con un pescatore. → con > di = She fell in love with a fisherman.
+~ Ho dovuto rinunciare al viaggio per colpa dello sciopero. = I had to give up the trip because of the strike.
+@ Ce l'hai con me? → Che cosa ti chiede? {Se sei arrabbiato con lui | Se hai qualcosa di suo | Se vieni con lui} = Are you cross with me?
+& dipendere = da | fidarsi = di | contare = su | rinunciare = a | sposarsi = con
+
+### Costruisci
+Dipende da quanto costa. = It depends on how much it costs.
+Mi fido di lei, ma non mi fido della sua memoria. = I trust her, but I don't trust her memory.
+Penso spesso a te. | Ti penso spesso. = I often think about you.
+Che cosa pensi della nuova legge? | Che ne pensi della nuova legge? | Cosa pensi della nuova legge? = What do you think of the new law?
+Non si è accorto di niente. | Non si è accorto di nulla. = He didn't notice anything.
+Conto su di voi per la cena di sabato. = I'm counting on you for Saturday's dinner.
+
+## 53 | La guerra bianca | Capace di, pronto a, diverso da
+img: dolomiti
+goal: Link adjectives to what follows: capace di tutto, pronto a partire, diverso dagli altri.
+breve: **a**: *pronto, abituato, attento, adatto, disposto, simile, vicino*.
+breve: **di**: *capace, pieno, sicuro, stanco, contento, degno, consapevole*.
+breve: **da** *diverso, lontano, libero* · **per** *famoso, portato, bravo **in***.
+vedi: gym:g06, ref:r007
+parla: A che cosa ti sei abituato, nella vita, che all'inizio ti sembrava impossibile?
+
+### Storia
+Benvenuti sul Lagazuoi, *attenti* alla testa. = Welcome to the Lagazuoi, mind your heads.
+Questa galleria non l'hanno *scavata|scavare* per un treno: l'hanno scavata uomini di vent'anni, con le mani gelate, per arrivare sotto ad altri uomini di vent'anni e farli saltare in aria. = This tunnel wasn't dug for a train: it was dug by men of twenty, with frozen hands, to get underneath other men of twenty and blow them up.
+Qui, fra il 1915 e il 1917, c'era il fronte: da una parte gli alpini, dall'altra gli austriaci, così vicini gli uni agli altri che d'inverno si sentivano tossire. = Here, between 1915 and 1917, was the front line: on one side the Alpini, on the other the Austrians, so close to each other that in winter they could hear each other cough.
+Erano spesso contadini della stessa montagna, abituati agli stessi sentieri. = They were often farmers from the same mountains, used to the same paths.
+
+Il nemico vero, però, era diverso da quello con il *fucile*. = The real enemy, however, was different from the one with the rifle.
+Sulla Marmolada gli austriaci, stanchi di morire di freddo, costruirono dentro il ghiacciaio una città: dormitori, cucine, perfino una cappella. = On the Marmolada the Austrians, tired of dying of cold, built a city inside the glacier: dormitories, kitchens, even a chapel.
+Il 13 dicembre 1916, il giorno di santa Lucia, una *valanga* coprì una *caserma* piena di uomini ancora addormentati. = On 13 December 1916, Saint Lucy's day, an avalanche buried a barracks full of men who were still asleep.
+Ne morirono circa trecento. = About three hundred of them died.
+Su queste cime la neve e il gelo uccisero più dei *proiettili*. = On these peaks snow and frost killed more people than bullets.
+
+Adesso il ghiaccio *si scioglie|sciogliersi*, ed è diventato capace di restituire le cose: una gavetta, una scarpa, una lettera mai spedita. = Now the ice is melting, and it has become capable of giving things back: a mess tin, a shoe, a letter never posted.
+Ogni estate noi guide siamo pronte a trovare qualcuno. = Every summer we guides are ready to find someone.
+E ogni volta siamo sicure di una cosa sola: aveva una madre. = And every time we're sure of only one thing: he had a mother.
+? Perché scavavano gallerie? {Per far esplodere le posizioni nemiche | Per far passare i treni | Per ripararsi dalla pioggia}
+? Che cosa uccise più persone? {Il freddo e le valanghe | Le armi | La fame}
+? Che cosa succede oggi, d'estate? {Dal ghiaccio tornano oggetti e corpi | Le gallerie crollano | I soldati fanno esercitazioni}
+
+### Lingua
+#### Adjectives have hooks too
+
+| Hook | Adjectives | Example |
+|---|---|---|
+| **a** | *pronto, abituato, attento, adatto, disposto, contrario, simile, vicino* | *Siamo pronti **a** partire.* |
+| **di** | *capace, sicuro, stanco, pieno, contento, orgoglioso, geloso, degno, tipico* | *È capace **di** tutto.* |
+| **da** | *diverso, lontano, libero, assente* | *Sei diverso **da** me.* |
+| **per** | *famoso, noto, portato, utile* | *È portato **per** le lingue.* |
+| **in** | *bravo, forte, esperto, laureato* | *È brava **in** matematica.* |
+
+The same preposition works with a noun, a pronoun or an infinitive: *stanco **del** lavoro, stanco **di** te, stanco **di** aspettare*.
+---
+#### Difficult to do, difficult for me
+After *facile, difficile, bello, buono* + a **passive-like** infinitive, Italian uses **da**:
+
+- *È facile **da** capire.* — It's easy to understand. (= it is easily understood)
+- *Una cosa bella **da** vedere.*
+
+But when the infinitive is the subject there is **nothing**: *È facile **sbagliare**.* (Making mistakes is easy.)
+
+> **Bravo a / bravo in**: *bravo **a** cucinare* (verb), *bravo **in** cucina* (noun). **Attento a**: *Attento **al** cane!* (mind the dog).
+
+### Parole
+attento = careful, attentive [agg; attento a; stai attento!, be careful!]
+scavare = to dig [v; lo scavo, excavation]
+il fucile = rifle, gun [m]
+la valanga = avalanche [f; una valanga di soldi, loads of money]
+la caserma = barracks [f]
+il proiettile = bullet [m]
+sciogliersi = to melt, to dissolve; to come undone [v; past participle sciolto]
+
+### Esercizi
+? Sono stanca ___ ripetere sempre le stesse cose. {di | a | da} = I'm tired of always repeating the same things.
+? Mio fratello è completamente diverso ___ me. {da | di | a} = My brother is completely different from me.
+? È una strada facile ___ trovare. {da | a | di} = It's an easy street to find.
+? Non siamo abituati ___ questo freddo. {a | di | con} = We're not used to this cold.
+> Lecce è famosa ___ il barocco. → per = Lecce is famous for the Baroque.
+> Sei sicuro ___ aver chiuso il gas? → di = Are you sure you turned the gas off?
+> Mia figlia è bravissima ___ disegnare. → a = My daughter is very good at drawing.
+! Attento del gradino, è rotto! → del > al = Mind the step, it's broken!
+~ La neve si scioglie appena esce il sole. = The snow melts as soon as the sun comes out.
+@ Ho ricevuto una valanga di messaggi. → Quanti ne ha ricevuti? {Moltissimi | Pochissimi | Nessuno} = I received an avalanche of messages.
+& pronto = a tutto | capace = di mentire | portato = per la musica | diverso = dagli altri | forte = in matematica
+
+### Costruisci
+Sei pronta a partire? | Sei pronto a partire? = Are you ready to leave?
+Non è capace di dire bugie. | Non è capace di mentire. = He's incapable of telling lies.
+È un libro difficile da leggere, ma bello da regalare. = It's a hard book to read, but a nice one to give.
+Sono orgogliosa di te. | Sono orgoglioso di te. | Sono fiero di te. | Sono fiera di te. = I'm proud of you.
+Le tue idee non sono tanto diverse dalle mie. | Le tue idee non sono così diverse dalle mie. = Your ideas aren't so different from mine.
+Il ghiaccio si scioglie sempre più in fretta. | Il ghiaccio si scioglie sempre più velocemente. = The ice is melting faster and faster.
+
+## 54 | Il giardino di re Laurino | In montagna, al mare, da Marta
+img: alpesiusi
+goal: Choose in, a, da, su, per with places without translating from English.
+breve: **In** + countries, regions, shops, rooms, *montagna, centro, campagna*. **A** + cities, *casa, scuola, teatro, letto, mare*.
+breve: **Da** + people: *vado **da** Marta, **dal** medico*. **Per** = through / bound for: *passo **per** Trento, parto **per** Roma*.
+breve: If the place gets specific, the article returns: *in montagna* → *sulle montagne del Trentino*; *a teatro* → *al Teatro Regio*.
+vedi: gym:g06, ref:r007, luogo:dolomiti, luogo:alpesiusi
+parla: Dove vai quando hai bisogno di stare solo? Descrivi il posto e la strada per arrivarci.
+
+### Storia
+Se al tramonto siete in montagna, da queste parti, fermatevi: le rocce diventano rosa, poi rosse, poi *viola*. = If you're in the mountains around here at sunset, stop: the rocks turn pink, then red, then purple.
+I ladini, che in queste valli parlano una lingua tutta loro, la chiamano enrosadira. = The Ladins, who speak a language of their own in these valleys, call it "enrosadira".
+Gli scienziati la spiegano con il tipo di roccia. = Scientists explain it by the kind of rock.
+I nonni la spiegano così. = Grandparents explain it like this.
+
+Dentro il Catinaccio viveva un re dei *nani*, Laurino, che aveva un giardino di rose e, al posto del muro, un filo di seta. = Inside the Catinaccio there lived a king of the dwarfs, Laurin, who had a rose garden and, instead of a wall, a silk thread.
+Un giorno seppe che in una valle vicina c'era una principessa bellissima. = One day he learned that in a nearby valley there was a very beautiful princess.
+Nessuno lo invitò a palazzo, e lui ci andò lo stesso, la prese e la portò via. = Nobody invited him to the palace, and he went all the same, took her and carried her off.
+I cavalieri salirono da lui per liberarla. = The knights climbed up to his place to set her free.
+Laurino non aveva paura: aveva un *mantello* che lo rendeva *invisibile*. = Laurin wasn't afraid: he had a cloak that made him invisible.
+Ma quando corse in giardino, le rose si mossero al suo passaggio, e lo tradirono. = But when he ran into the garden, the roses moved as he passed, and gave him away.
+
+*Furioso* perché le rose lo avevano fatto prendere, lanciò un *incantesimo*: nessuno le avrebbe più viste, né di giorno né di notte. = Furious because the roses had got him caught, he cast a spell: nobody would ever see them again, neither by day nor by night.
+Ma si dimenticò dell'alba e del tramonto. = But he forgot about dawn and dusk.
+Così, due volte al giorno, per pochi minuti, le rose *rifioriscono* sulla roccia, e chi sta tornando a casa si ferma sulla strada. = So, twice a day, for a few minutes, the roses bloom again on the rock, and people on their way home stop on the road.
+? Che cos'è l'enrosadira? {Il colore delle rocce al tramonto | Una lingua delle valli | Un giardino di rose vere}
+? Che cosa fece scoprire Laurino? {Il movimento delle rose | Il filo di seta | La voce della principessa}
+? Che cosa aveva dimenticato il re? {L'alba e il tramonto | Il mantello | I cavalieri}
+
+### Lingua
+#### Same preposition for «at» and «to»
+Italian doesn't distinguish *where you are* from *where you go*: *Sono **a** Trento / Vado **a** Trento.*
+
+| Preposition | Places |
+|---|---|
+| **in** | countries, regions, big islands: *in Italia, in Trentino, in Sicilia* |
+| | *in montagna, in campagna, in centro, in città, in ufficio, in banca, in chiesa, in camera, in giardino* |
+| **a** | towns, small islands: *a Bolzano, a Capri* |
+| | *a casa, a scuola, a teatro, a letto, a pranzo, **al** mare, **al** lago, **al** bar, **al** cinema* |
+| **da** | people and their homes or shops: *da Marta, dal dentista, dai miei* |
+| **su** | surfaces, islands, vehicles: *sul tavolo, sull'autobus, sulla montagna* |
+---
+#### Leaving, passing, heading for
+
+- ***Parto da** Trento* · *parto **per** Trento* (I leave **for** Trento)
+- *Passo **per** Bolzano* or ***da** Bolzano* (via) · *passo **da** te* (I'll drop by yours)
+- *Esco **di** casa*, but *esco **dall'**ufficio*
+- *Vengo **da** Bristol. Sono **di** Bristol.*
+
+#### When the article comes back
+General idea → no article. Specific place → article:
+
+| General | Specific |
+|---|---|
+| *Vado **in** montagna.* | *Vado **sulle** montagne del Trentino.* |
+| *Lavora **in** ufficio.* | *Lavora **nell'**ufficio di suo padre.* |
+| *Siamo **a** teatro.* | *Siamo **al** Teatro Sociale.* |
+
+### Parole
+viola = purple [agg; invariable: due rose viola]
+il nano = dwarf [m]
+il mantello = cloak; (an animal's) coat [m]
+invisibile = invisible [agg]
+furioso = furious [agg]
+l'incantesimo = spell, magic [m; lanciare un incantesimo; spezzare l'incantesimo]
+rifiorire = to bloom again [v]
+
+### Esercizi
+? Sabato andiamo ___ miei genitori. {dai | ai | nei} = On Saturday we're going to my parents'.
+? Preferisci andare ___ mare o in montagna? {al | in | nel} = Do you prefer going to the seaside or to the mountains?
+? Il treno ___ Verona parte dal binario tre. {per | a | in} = The train for Verona leaves from platform three.
+? Vivono ___ Trentino da dieci anni. {in | a | nella} = They've been living in Trentino for ten years.
+> Ho mal di denti: devo andare ___ dentista. → dal = I've got toothache: I have to go to the dentist's.
+> Domani resto ___ letto fino a tardi. → a = Tomorrow I'm staying in bed until late.
+> Per andare a Venezia si passa ___ Padova. → per / da = To go to Venice you pass through Padua.
+! Ci vediamo a centro alle sei. → a > in = Let's meet in the centre at six.
+~ Stasera passo da te dopo il lavoro. = I'll drop by your place this evening after work.
+@ I bambini sono dai nonni. → Dove sono? {A casa dei nonni | In giardino | Con i genitori} = The children are at their grandparents'.
+& in = montagna | al = mare | dal = parrucchiere | a = casa | sull' = autobus
+
+### Costruisci
+Quest'estate andiamo al mare, l'anno prossimo in montagna. = This summer we're going to the seaside, next year to the mountains.
+Passo da te verso le otto e poi andiamo a teatro. | Passo da te verso le otto, poi andiamo a teatro. = I'll come by yours around eight and then we'll go to the theatre.
+Sono partiti per la Sicilia senza passare da casa. = They left for Sicily without stopping by home.
+Abita in centro, ma lavora in campagna. | Vive in centro, ma lavora in campagna. = She lives in the centre, but works in the country.
+Bisogna spezzare l'incantesimo prima del tramonto. = We have to break the spell before sunset.
+Ho lasciato l'ombrello sull'autobus. = I left my umbrella on the bus.
+
+## 55 | De Gasperi, l'uomo di frontiera | Attualmente non è «actually»
+img: braies
+goal: Disarm twenty false friends that make advanced speakers say the opposite of what they mean.
+breve: **attualmente** = currently · *actually* = **in realtà, a dire il vero** · **eventualmente** = if necessary · *eventually* = **alla fine**.
+breve: **pretendere** = to demand · *pretend* = **fare finta** · **sensibile** = sensitive · *sensible* = **ragionevole**.
+breve: **delusione** = disappointment · **parenti** = relatives · **argomento** = topic · **educato** = polite.
+vedi: ref:r007, lettura:l13
+parla: C'è una parola italiana che hai usato per anni nel modo sbagliato? Racconta com'è andata.
+
+### Storia
+Alcide De Gasperi nasce nel 1881 in un paesino del Trentino, *suddito* dell'imperatore d'Austria. = Alcide De Gasperi is born in 1881 in a small village in Trentino, a subject of the Emperor of Austria.
+A trent'anni è già *deputato*, ma nel parlamento di Vienna; a quaranta lo è di nuovo, in quello di Roma. = At thirty he is already an MP, but in the parliament in Vienna; at forty he is one again, in the one in Rome.
+In realtà lui non si è mosso: si è mosso il confine. = Actually he hasn't moved: the border has.
+
+Quando arriva il fascismo finisce in prigione. = When Fascism comes he ends up in prison.
+Nessuno *pretende* che lui si arrenda in ginocchio; basterebbe che stesse zitto. = Nobody demands that he surrender on his knees; it would be enough for him to keep quiet.
+Non lo fa, e per quattordici anni si guadagna da vivere in Vaticano, a catalogare libri. = He doesn't, and for fourteen years he earns his living in the Vatican, cataloguing books.
+Poi la guerra finisce, e quel bibliotecario magro diventa il capo del *governo* di un paese a pezzi. = Then the war ends, and that thin librarian becomes the head of the government of a country in pieces.
+
+Nell'agosto del 1946, a Parigi, parla davanti ai *vincitori*: «Sento che tutto, tranne la vostra personale *cortesia*, è contro di me». = In August 1946, in Paris, he speaks before the victors: "I feel that everything, except your personal courtesy, is against me."
+Nessuno *applaude*. = Nobody applauds.
+Pochi mesi dopo vola in America a chiedere un *prestito*, e si racconta che anche il cappotto fosse in prestito. = A few months later he flies to America to ask for a loan, and they say that even his overcoat was borrowed.
+Alla fine il prestito arriva. = Eventually the loan arrives.
+Con Schuman e Adenauer, due uomini di frontiera come lui, comincia a costruire l'Europa: parlano fra loro in tedesco, la lingua che tutti e tre avevano imparato da ragazzi. = With Schuman and Adenauer, two men of the borderlands like him, he starts building Europe: they speak to one another in German, the language all three had learned as boys.
+Chi è cresciuto su un confine, forse, sa a che cosa serve toglierlo. = Those who grow up on a border, perhaps, know the point of taking it away.
+? In quanti parlamenti è stato De Gasperi? {In due, di due paesi diversi | In uno solo | In nessuno, era un bibliotecario}
+? Come visse durante il fascismo? {Lavorando in una biblioteca | Facendo il deputato | In America}
+? Che cosa avevano in comune De Gasperi, Schuman e Adenauer? {Parlavano tutti tedesco e venivano da terre di confine | Erano tutti italiani | Erano stati soldati insieme}
+
+### Lingua
+#### Words that lie
+They look like English words. They aren't.
+
+| Italian | really means | the English word is |
+|---|---|---|
+| **attualmente** | currently | actually = **in realtà, veramente** |
+| **eventualmente** | if need be, possibly | eventually = **alla fine, prima o poi** |
+| **pretendere** | to demand, to expect | to pretend = **fare finta** |
+| **sensibile** | sensitive | sensible = **ragionevole, di buonsenso** |
+| **educato** | polite | educated = **istruito, colto** |
+| **parenti** | relatives | parents = **genitori** |
+| **delusione** | disappointment | delusion = **illusione** |
+| **argomento** | topic | argument = **discussione, litigio** |
+---
+#### Ten more
+**annoiare** = to bore (*annoy* = dare fastidio) · **assistere a** = to attend, to witness (*assist* = aiutare) · **confrontare** = to compare (*confront* = affrontare) · **fattoria** = farm (*factory* = fabbrica) · **libreria** = bookshop (*library* = biblioteca) · **magazzino** = warehouse (*magazine* = rivista) · **morbido** = soft (*morbid* = morboso) · **patente** = driving licence (*patent* = brevetto) · **simpatico** = nice (*sympathetic* = comprensivo) · **possibilmente** = if possible (*possibly* = forse)
+
+> The dangerous ones are those where the sentence still makes sense: *Eventualmente verrò* does not mean «Eventually I'll come» but «I'll come **if need be**». Your friends will wait for you, politely, in vain.
+
+### Parole
+il suddito = subject (of a king) [m]
+il deputato = member of parliament [m; la deputata]
+pretendere = to demand, to expect [v; past participle preteso; pretendere che + subjunctive]
+il governo = government [m]
+il vincitore = winner, victor [m; f. la vincitrice]
+la cortesia = courtesy, kindness [f; per cortesia, please]
+applaudire = to applaud [v; l'applauso]
+il prestito = loan [m; in prestito, on loan; prendere in prestito, to borrow]
+
+### Esercizi
+? ___ vive a Trento, ma sta cercando casa a Bolzano. {Attualmente | In realtà | Eventualmente} = She currently lives in Trento, but is looking for a place in Bolzano.
+? Sembra timido, ma ___ è solo stanco. {in realtà | attualmente | possibilmente} = He looks shy, but actually he's just tired.
+? È una bambina molto ___: piange per ogni film. {sensibile | sensata | ragionevole} = She's a very sensitive child: she cries at every film.
+? Ho lavorato tutto il giorno in ___, e adesso puzzo di mucca. {fattoria | fabbrica | libreria} = I worked all day on the farm, and now I smell of cows.
+> Traduci «eventually»: Abbiamo litigato per ore, ma ___ ci siamo messi d'accordo. → alla fine = We argued for hours, but eventually we came to an agreement.
+> Traduci «relatives»: A Natale vengono tutti i ___. → parenti = All the relatives come at Christmas.
+> Traduci «to pretend»: Smettila di ___ di non sentire! → fare finta / far finta / fingere = Stop pretending you can't hear!
+! Mia madre è molto educata: ha due lauree. → educata > istruita / colta = My mother is highly educated: she has two degrees.
+~ Che delusione: il museo era chiuso. = What a disappointment: the museum was closed.
+@ Ho assistito a un incidente. → Che cosa ha fatto? {L'ha visto | Ha aiutato qualcuno | L'ha causato} = I witnessed an accident.
+& libreria = bookshop | biblioteca = library | rivista = magazine | magazzino = warehouse
+
+### Costruisci
+A dire il vero, non sono d'accordo. | In realtà, non sono d'accordo. | Veramente non sono d'accordo. = Actually, I don't agree.
+Prima o poi mi ringrazierai. | Alla fine mi ringrazierai. = You'll thank me eventually.
+Possiamo eventualmente cambiare data, se per voi è un problema. | Eventualmente possiamo cambiare data, se per voi è un problema. = We can change the date if need be, if it's a problem for you.
+Non pretendo che tu capisca, ma almeno ascoltami. = I don't expect you to understand, but at least listen to me.
+Fa finta di niente, ma è rimasto deluso. = He's pretending nothing's wrong, but he's disappointed.
+Mi ha chiesto dei soldi in prestito e non me li ha mai restituiti. | Mi ha chiesto in prestito dei soldi e non me li ha mai restituiti. | Mi ha chiesto dei soldi in prestito e non me li ha mai ridati. = He borrowed some money from me and never gave it back.
+
+## 56 | Ripasso della settimana 8
+img: dolomiti
+
+### Romanzo | 8 | Due lingue | Val Pusteria
+«Parlano due lingue e tacciono in una sola.» = "They speak two languages and are silent in just one."
+La cartolina numero cinque mi portò in un maso sopra Brunico, a millequattrocento metri, da una signora di nome Anna Hofer. = Postcard number five took me to a farmhouse above Brunico, at fourteen hundred metres, to a lady called Anna Hofer.
+Nel 1961 aveva quattordici anni; adesso ne aveva quasi ottanta, e un cane che obbediva solo in tedesco. = In 1961 she was fourteen; now she was almost eighty, and had a dog that obeyed only in German.
+«Si ricorda di Tommaso?» = "Do you remember Tommaso?"
+Anna mi versò il tè e tacque così a lungo che pensai di aver detto qualcosa di sbagliato. = Anna poured me some tea and was silent for so long that I thought I had said something wrong.
+Poi capii: era già la risposta. = Then I understood: that was already the answer.
+
+«Era diverso da tutti» disse finalmente. «Gli italiani, allora, venivano da noi in divisa. Lui venne con una scatola e chiese il permesso di ascoltare.» = "He was different from everyone else," she said at last. "Back then, Italians used to come to us in uniform. He came with a box and asked permission to listen."
+Era l'anno delle bombe: in giugno avevano fatto saltare i tralicci, e di notte passavano i soldati. = It was the year of the bombs: in June they had blown up the electricity pylons, and at night soldiers would pass by.
+«Mio padre non si fidava di nessuno. Ma Tommaso si sedette in cucina, posò il microfono sul tavolo e non fece domande. Dopo un'ora mio padre cominciò a cantare.» = "My father didn't trust anyone. But Tommaso sat down in the kitchen, put the microphone on the table and asked no questions. After an hour my father began to sing."
+
+Restò una settimana, e ogni sera, prima di andare a dormire, scriveva una cartolina. = He stayed a week, and every evening, before going to bed, he would write a postcard.
+Sempre alla stessa ragazza, sempre una sola frase. = Always to the same girl, always just one sentence.
+«Ne strappava dieci prima di trovare quella giusta» disse Anna. «Io ero curiosa, e gli chiesi perché ci mettesse tanto. Mi rispose: "L'importante è l'inizio".» = "He would tear up ten before finding the right one," said Anna. "I was curious, and I asked him why it took him so long. He answered: 'The important thing is the beginning'."
+«L'inizio di che cosa?» = "The beginning of what?"
+«Non lo so. Allora pensai: dell'amore.» = "I don't know. Back then I thought: of love."
+
+Mi diede la bobina numero cinque, avvolta in un grembiule. = She gave me reel number five, wrapped in an apron.
+Sulla porta aggiunse una cosa in tedesco, piano. = At the door she added something in German, softly.
+«Che cosa ha detto?» = "What did you say?"
+«Che le parole che contano, a volte, bisogna cercarle in un'altra lingua.» = "That sometimes you have to look for the words that matter in another language."
+? Perché Anna, all'inizio, non risponde? {Il suo silenzio è già una risposta | Non parla italiano | Non si ricorda di nessuno}
+? Come conquistò Tommaso la fiducia del padre di Anna? {Ascoltando senza fare domande | Parlando tedesco | Regalandogli il registratore}
+? Che cosa faceva Tommaso ogni sera? {Scriveva una cartolina, con molta cura | Telefonava a Torino | Suonava}
+? Che cosa rispose quando Anna gli chiese perché ci metteva tanto? {Che l'importante è l'inizio | Che era innamorato | Che non sapeva scrivere}
+
+### Costruisci
+Mio padre non si fidava di nessuno. = My father didn't trust anyone.
+Ha chiesto il permesso di registrare. = He asked permission to record.
+È la donna più silenziosa che io abbia mai incontrato. | È la donna più silenziosa che abbia mai incontrato. = She's the quietest woman I've ever met.
+Cercavo di capire, ma non riuscivo a seguire tutto. = I was trying to understand, but I couldn't follow everything.
+In realtà non dipendeva da lui. | In realtà, non dipendeva da lui. = Actually, it didn't depend on him.
+Prima di partire, passa da noi a salutarci. = Before you leave, come by ours to say goodbye.
+
+### Tocca a te | Una candidatura per la stagione
+it: Un rifugio nelle Dolomiti cerca personale per l'estate (cucina, camere, accoglienza). Scrivi un'e-mail di candidatura: chi sei, che cosa sai fare, perché proprio tu, quando sei disponibile.
+en: A mountain hut in the Dolomites is looking for staff for the summer (kitchen, rooms, front desk). Write an email applying: who you are, what you can do, why you, when you're available.
+- The formal frame: Gentile signora / Buongiorno… Cordiali saluti, and the Lei form
+- Four adjectives with their preposition (abituato a, capace di, portato per, disposto a…)
+- Four verbs + a or di + infinitive (cercare di, riuscire a, imparare a…)
+- One sentence that makes them smile
+modello: Gentile signora Kostner, ho letto il Suo annuncio e vorrei candidarmi per la cucina del rifugio. Mi chiamo Tom, ho ventisei anni e vivo a Leeds. Ho lavorato per tre anni in un ristorante italiano, dove ho imparato a fare la pasta e a non parlare mentre lo chef assaggia. Sono abituato ad alzarmi presto, capace di lavorare in silenzio e disposto a lavare anche le pentole. Parlo inglese e italiano, e sto cercando di imparare il tedesco: per ora riesco a ordinare una birra e a chiedere scusa. Sarei disponibile dal primo giugno alla fine di settembre. Non ho paura dell'altitudine, solo delle mucche, ma sono pronto a fare amicizia. In attesa di una Sua risposta, La ringrazio e Le porgo cordiali saluti. Tom Parker

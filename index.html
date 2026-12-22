@@ -8040,9 +8040,17 @@ function esComponi(f, ctx){
 }
 const notaBox = t => { const n = $(`<div class="nota-box">${ic('bulb')}<div></div></div>`); n.querySelector('div').innerHTML = mdInline(t); return n; };
 
+// Where the wrong part is: a whole word, not a piece of another one («di» in «discussioni»)
+function posErrore(q, ko){
+  const L = c => !!c && /[\p{L}\p{N}]/u.test(c);
+  for(let i = q.indexOf(ko); i >= 0; i = q.indexOf(ko, i + 1)){
+    if(!(L(q[i-1]) && L(ko[0])) && !(L(q[i+ko.length]) && L(ko[ko.length-1]))) return i;
+  }
+  return -1;
+}
 // Find the mistake: tap the wrong part of the sentence, then write it right
 function esErrore(e, ctx){
-  const i = e.q.indexOf(e.ko);
+  const i = posErrore(e.q, e.ko);
   if(i < 0) return false;
   kickC(ctx, '🔎 Find the mistake');
   // the wrong part is one piece; the other words are separate pieces

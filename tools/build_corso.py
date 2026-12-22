@@ -123,7 +123,8 @@ def esercizio(f, n, r):
         if '→' not in corpo or ' > ' not in corpo.split('→', 1)[1]: avviso(f, n, 'manca → sbagliato > giusto'); return None
         frase, c = [x.strip() for x in corpo.split('→', 1)]
         ko, ok = [x.strip() for x in c.split(' > ', 1)]
-        if ko not in frase: avviso(f, n, f'«{ko}» non è nella frase')
+        volte = len(re.findall(r'(?<!\w)' + re.escape(ko) + r'(?!\w)', frase))
+        if volte != 1: avviso(f, n, f'«{ko}» non è nella frase' if not volte else f'«{ko}» è nella frase {volte} volte')
         if ko == ok: avviso(f, n, 'errore e correzione uguali')
         e = OrderedDict(t='e', id='ce' + hash36('!' + frase), q=frase, ko=ko, ok=[x.strip() for x in ok.split(' / ')])
     else: avviso(f, n, f'riga non capita: {segno}{r[:40]}'); return None
@@ -316,7 +317,7 @@ def testi(d):
         if t in 'sw': it.append(e['q'])
         if t in 'ca': it.append(e['it'])
         if t == 'a': it.append(e['q'])
-        if t == 'e': it += [re.sub(r' {2,}', ' ', e['q'].replace(e['ko'], '')), *e['ok']]
+        if t == 'e': it += [re.sub(r' {2,}', ' ', re.sub(r'(?<!\w)' + re.escape(e['ko']) + r'(?!\w)', '', e['q'])), *e['ok']]
         elif 'ok' in e: it += [e['ok']] if isinstance(e['ok'], str) else e['ok']
         en.append(e.get('en', ''))
     for p in d.get('parole', []): it.append(p['it']); en.append(p['en'])
