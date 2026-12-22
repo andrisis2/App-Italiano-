@@ -2,8 +2,8 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–26 (moduli 1–6 e metà di Roma, giorni 1–182) | scritte, controllate, provate |
-| 27–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–27 (moduli 1–6 e tre settimane di Roma, giorni 1–189) | scritte, controllate, provate |
+| 28–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
