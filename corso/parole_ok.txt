@@ -72,3 +72,5 @@ petaloso
 cammin
 sedemmo
 ser
+caval
+dev

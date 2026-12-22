@@ -1,0 +1,577 @@
+# Settimana 20 | Toscana: terra, marmo, vino | Nuance | Toscana
+
+## 134 | Gli Etruschi e le donne a banchetto | Mettersi a, finire per, tornare a: le perifrasi
+img: sangimignano
+goal: Colour an action with a helper verb: si mise a ridere, finì per accettare, torna a trovarci.
+breve: **Mettersi a** = to start · **tornare a** = to do again · **continuare a** = to keep on.
+breve: **Finire di** = to finish · **finire per** = to end up: *Ho **finito per** dirgli di sì*.
+breve: **Smettere di** = to stop · **arrivare a** = to go so far as to · **essere sul punto di** = to be on the verge of.
+vedi: gym:g11, ref:r011, ref:r007
+parla: Racconta una discussione con qualcuno che ami: come è cominciata, com'è finita per finire.
+
+### Storia
+Sono sdraiata accanto a mio marito da ventuno secoli. = I've been lying next to my husband for twenty-one centuries.
+Lo scultore di Volterra non ci ha regalato niente: *rughe|la ruga*, nasi, doppio mento. = The sculptor from Volterra did us no favours: wrinkles, noses, double chins.
+Sembriamo *sul punto di|essere sul punto di* rimetterci a litigare. = We look as though we were on the point of starting to quarrel again.
+
+Noi etrusche mangiavamo con i mariti, sullo stesso letto, davanti a tutti. = We Etruscan women used to eat with our husbands, on the same couch, in front of everybody.
+Avevamo un nome nostro, e qualcuna sapeva leggere. = We had a name of our own, and some of us could read.
+I Greci, che le mogli le tenevano in casa, si misero a scrivere *pettegolezzi|il pettegolezzo*: che *brindavamo|brindare* con chi ci pareva, che bevevamo troppo, che eravamo bellissime. = The Greeks, who kept their wives indoors, started writing gossip: that we drank toasts with whoever we liked, that we drank too much, that we were very beautiful.
+Su quest'ultimo punto finirono per dire la verità. = On that last point they ended up telling the truth.
+
+Poi arrivarono i Romani. = Then the Romans came.
+Cominciarono a copiarci: la toga, le strade, l'arte di leggere il futuro nel *fegato* di una pecora. = They began to copy us: the toga, the roads, the art of reading the future in a sheep's liver.
+Continuarono a sposarci, e un giorno smettemmo di parlare la nostra lingua. = They went on marrying us, and one day we stopped speaking our language.
+Voi riuscite a leggerla, ma non a capirla del tutto. = You can read it, but not understand it completely.
+Il libro più lungo l'hanno trovato in Egitto, tagliato a *strisce*, intorno a una *mummia*. = The longest book was found in Egypt, cut into strips, wrapped around a mummy.
+
+Io torno a fare quello che faccio meglio: guardare lui. = I'm going back to doing what I do best: looking at him.
+Da duemila anni sta per dirmi qualcosa. = For two thousand years he's been about to tell me something.
+? Chi parla? {Una donna etrusca scolpita su un'urna | Una turista | Una mummia}
+? Perché i Greci scrivevano quelle cose? {Li scandalizzava la libertà delle etrusche | Erano innamorati di loro | Volevano sposarle}
+? Qual è il problema della lingua etrusca? {Si legge, ma si capisce solo in parte | Non si riesce a leggere l'alfabeto | Non ci sono testi}
+
+### Lingua
+#### Helpers that start, stop and repeat
+
+| | | |
+|---|---|---|
+| begin | ***cominciare a, mettersi a*** | *Si **mise a** piovere.* |
+| go on | ***continuare a*** | *Continua **a** ridere.* |
+| do again | ***tornare a*** | *È **tornata a** vivere qui.* |
+| stop | ***smettere di*** | *Ho **smesso di** fumare.* |
+| finish | ***finire di*** | *Ho **finito di** leggere.* |
+
+*Mettersi a* is sudden and lively: *si mise a cantare* = he burst into song.
+---
+#### Finire di / finire per
+
+- *Ho **finito di** mangiare.* = I've finished eating.
+- *Ho **finito per** mangiare da sola.* = I ended up eating alone. (Also: *ho finito **col** mangiare da sola*.)
+
+#### How far?
+
+- ***arrivare a***: *È **arrivato a** vendere la macchina.* = He went so far as to sell the car.
+- ***essere sul punto di***: *Ero **sul punto di** andarmene.* = I was on the verge of leaving.
+- ***stare per***, more neutral.
+
+> *Rimettersi a, ricominciare a, ridire, rivedere*: the prefix **ri-** does the job of *again* all by itself.
+
+### Parole
+la ruga = wrinkle [f; le rughe]
+essere sul punto di = to be on the verge of, about to [espr]
+il pettegolezzo = (piece of) gossip [m; fare pettegolezzi; il pettegolo]
+brindare = to drink a toast [v; brindare a qualcuno; il brindisi; cin cin!]
+il fegato = liver; guts, courage [m; avere fegato]
+la striscia = strip; stripe [f; le strisce pedonali, zebra crossing]
+la mummia = mummy (Egyptian) [f; your mummy is la mamma]
+
+### Esercizi
+? All'improvviso ___ a ridere tutti. {si misero | misero | finirono} = All of a sudden everyone started laughing.
+? Ho finito ___ accettare, ma non ero convinta. {per | di | a} = I ended up accepting, but I wasn't convinced.
+? Hai finito ___ parlare? Allora ascolta. {di | per | a} = Have you finished talking? Then listen.
+? È arrivato ___ dormire in macchina per risparmiare. {a | di | per} = He went as far as sleeping in his car to save money.
+? Dopo dieci anni è ___ vivere al paese. {tornata a | tornata di | messa a} = After ten years she has gone back to living in the village.
+> Con «smettere»: Non fuma più. → Ha ___ fumare. → smesso di = He's stopped smoking.
+> Con «mettersi»: Il bambino cominciò a piangere. → Il bambino ___ a piangere. → si mise = The little boy started crying.
+> Con «punto»: Stavo per dirglielo. → Ero ___ dirglielo. → sul punto di = I was on the verge of telling her.
+! Quando smetti a gridare, parliamo. → smetti a > smetti di = When you stop shouting, we'll talk.
+~ Brindiamo alla salute dei nonni! = Let's drink to our grandparents' health!
+@ Alla fine siamo finiti a mangiare un panino in stazione. → Era quello che volevano? {No, è andata così | Sì, da sempre | Non si sa} = In the end we ended up eating a sandwich at the station.
+& finire per = arrivare a un risultato non voluto | smettere di = non fare più | tornare a = fare di nuovo | mettersi a = cominciare
+
+### Costruisci
+Ero sul punto di chiamare la polizia. = I was on the verge of calling the police.
+Si mise a piovere proprio durante il brindisi. | Si è messo a piovere proprio durante il brindisi. | Si è messa a piovere proprio durante il brindisi. = It started raining right in the middle of the toast.
+A forza di pettegolezzi, finirono per litigare. | A forza di pettegolezzi hanno finito per litigare. | A forza di pettegolezzi, hanno finito per litigare. = What with all the gossip, they ended up quarrelling.
+Non smetterò mai di ringraziarti. = I'll never stop thanking you.
+È tornata a insegnare dopo cinque anni. | Dopo cinque anni è tornata a insegnare. = She went back to teaching after five years.
+Continuo a pensare che avesse ragione lei. = I still think she was right.
+
+## 135 | La montagna di Michelangelo | Dev'essere, potrebbe, avrebbe dovuto
+img: cretesenesi
+goal: Deduce, guess and regret with the modals: dev'essere stanco, può darsi, avresti dovuto dirmelo.
+breve: ***Dev'essere*** = it must be · ***dev'essere stato*** = it must have been · ***deve aver dormito*** = must have slept.
+breve: ***Potrebbe essere*** = it might be · ***può darsi*** = maybe · ***potrebbe aver perso*** = may have missed.
+breve: ***Avresti dovuto*** = you should have · ***avrei potuto*** = I could have.
+vedi: gym:g03, ref:r002
+parla: Trovi in soffitta una valigia chiusa da cinquant'anni. Che cosa dev'essere successo? Di chi potrebbe essere?
+
+### Storia
+Vede quel segno, lassù? = Do you see that mark, up there?
+Dev'essere di uno schiavo romano: battevano dei *cunei|il cuneo* di legno nella roccia, li bagnavano, e il legno, gonfiandosi, la spaccava. = It must be a Roman slave's: they'd hammer wooden wedges into the rock, wet them, and the wood, as it swelled, would split it.
+Quell'altro, più fine, potrebbe essere di Michelangelo. = That other one, finer, might be Michelangelo's.
+Ho detto «potrebbe». = I said "might".
+
+Che sia stato qui è sicuro: nel 1505 passò mesi fra noi *cavatori|il cavatore*, a scegliere i blocchi per la tomba di un papa. = That he was here is certain: in 1505 he spent months among us quarrymen, choosing the blocks for a pope's tomb.
+Deve aver mangiato il nostro *lardo*, perché altro non c'era. = He must have eaten our lardo, because there was nothing else.
+Un giorno, raccontano, gli venne voglia di scolpire un monte intero: un gigante che i marinai vedessero da lontano. = One day, they say, he took it into his head to carve a whole mountain: a giant that sailors would see from afar.
+Avrebbe potuto farlo, secondo lei? = Could he have done it, in your opinion?
+Secondo me sì. = I think so.
+
+Portare giù i blocchi, quello era il problema. = Getting the blocks down, that was the problem.
+Li legavano su una *slitta* e li lasciavano scendere piano su *travi|la trave* *insaponate|insaponare*, con tre corde e una dozzina di uomini. = They'd tie them on to a sledge and let them down slowly over soaped beams, with three ropes and a dozen men.
+Il capo camminava davanti, da solo, e gridava gli ordini. = The foreman walked in front, alone, shouting the orders.
+Mio nonno avrebbe dovuto smettere a cinquant'anni. = My grandfather should have stopped at fifty.
+Smise a cinquantuno. = He stopped at fifty-one.
+Non aggiungo altro. = I'll say no more.
+
+Da queste cave sono usciti moltissimi santi, e altrettanti *anarchici|l'anarchico*. = A great many saints have come out of these quarries, and just as many anarchists.
+Dev'essere l'aria. = It must be the air.
+? Di che cosa è sicuro il cavatore? {Che Michelangelo sia stato lì | Che quel segno sia di Michelangelo | Che il gigante esista}
+? Che cosa sognava Michelangelo? {Di scolpire una montagna | Di fare il marinaio | Di comprare la cava}
+? Che cosa è successo al nonno? {Probabilmente è morto sul lavoro | È andato in pensione felice | È diventato anarchico}
+
+### Lingua
+#### How sure are you?
+
+| | Present | Past |
+|---|---|---|
+| almost certain | ***Dev'essere** stanca.* | ***Dev'essere stata** stanca. · **Deve aver** dormito poco.* |
+| possible | ***Può** / **potrebbe** essere vero.* | ***Potrebbe aver** perso il treno.* |
+| impossible | ***Non può** essere lui!* | ***Non può averlo** detto!* |
+
+The modal stays in the present; the **past goes into the infinitive** (*aver dormito, essere stata*).
+Maybe: ***può darsi*** (+ *che* + subjunctive): *Può darsi **che piova**.*
+---
+#### Should have, could have
+Here it's the other way round: the **modal** goes into the past conditional.
+
+- ***Avresti dovuto** dirmelo!* = You should have told me!
+- ***Avrei potuto** vincere.* = I could have won.
+- *Non **sarei dovuta** venire.* = I shouldn't have come.
+
+With a verb of movement both work: *sarei dovuta venire / avrei dovuto venire*.
+
+> *Must* has two faces: *Devi dormire* = you must sleep (order). *Devi essere stanca* = you must be tired (guess).
+
+### Parole
+il cuneo = wedge [m; also a city in Piedmont]
+il cavatore = quarryman [m; la cava]
+il lardo = cured pork fat, lardo [m; cooking lard is lo strutto]
+la slitta = sledge, sleigh [f]
+la trave = beam [f]
+insaponare = to soap, to lather [v; il sapone]
+l'anarchico = anarchist [m; l'anarchia]
+
+### Esercizi
+? Ha due occhiaie così: ___ dormito male. {deve aver | dovrebbe | avrebbe dovuto} = He's got huge bags under his eyes: he must have slept badly.
+? Non risponde: ___ essere in treno. {potrebbe | avrebbe potuto | dovette} = She's not answering: she might be on the train.
+? ___ avvisarmi prima! Ormai è tardi. {Avresti dovuto | Devi aver | Dovresti} = You should have warned me earlier! It's too late now.
+? Quel signore ___ il nuovo direttore. {dev'essere | avrebbe dovuto essere | deve stato} = That gentleman must be the new manager.
+? Può darsi che ___ ragione tu. {abbia | ha | aveva} = Maybe you're right.
+? Non ___ lui: è in Brasile! {può essere | deve essere | avrebbe potuto} = It can't be him: he's in Brazil!
+> Al passato: Dev'essere un errore. → Dev'essere ___ un errore. → stato = It must have been a mistake.
+> Con «potere», per un'occasione persa: Non ho chiesto aiuto, ma era possibile. → ___ chiedere aiuto. → Avrei potuto = I could have asked for help.
+> Con «dovere», per una supposizione: Sicuramente ha perso le chiavi. → Deve ___ le chiavi. → aver perso / avere perso = She must have lost her keys.
+! Hai dovuto dirmelo ieri, adesso è tardi! → Hai dovuto > Avresti dovuto = You should have told me yesterday, now it's too late!
+@ Dev'essere nervosa. → È sicuro? {Quasi, ma è una supposizione | Sì, l'ha detto lei | No, per niente} = She must be nervous.
+& il lardo = si taglia sottile | la slitta = scivola | la trave = regge il tetto | il cuneo = spacca la roccia
+
+### Costruisci
+Devono essersi persi. | Si devono essere persi. | Si saranno persi. = They must have got lost.
+Avremmo dovuto prenotare prima. = We should have booked earlier.
+Potrebbe essere una lettera di mio nonno. = It might be a letter from my grandfather.
+Non può averlo fatto da solo. | Non può averlo fatto da sola. = She can't have done it by herself.
+Avresti potuto almeno telefonare! | Potevi almeno telefonare! = You could at least have phoned!
+Può darsi che le travi non reggano. = Maybe the beams won't hold.
+
+## 136 | Un paesaggio fatto a mano | Sarà, a quanto pare, si direbbe: fare supposizioni
+img: cretesenesi
+goal: Guess politely: saranno le otto, avrà perso il treno, si direbbe, mi sa che, a quanto pare.
+breve: **Future = guess**: ***saranno** le otto* (it must be about eight) · ***avrà perso** il treno* (she'll have missed it).
+breve: ***Mi sa che*** (spoken) + indicative · ***a quanto pare*** · ***si direbbe*** · ***chissà***.
+breve: ***Sarà!*** alone = if you say so…
+vedi: gym:g03, ref:r002, luogo:valdorcia, luogo:cretesenesi, dialogo:d07
+parla: Guarda fuori dalla finestra e scegli uno sconosciuto: chi sarà? Da dove verrà? Che cosa avrà mangiato a colazione?
+
+### Storia
+Gli ospiti dell'agriturismo guardano la collina e fanno *supposizioni|la supposizione*. = The guests at the farmhouse look at the hill and make guesses.
+«Sarà così da sempre» dice lui. = "It must always have been like this," he says.
+«Si direbbe un quadro» dice lei. = "You'd say it was a painting," she says.
+Un quadro, sì. = A painting, yes.
+Ma dipinto con la schiena. = But painted with people's backs.
+
+Quei *cipressi* li ha piantati mio nonno, uno ogni sei passi, perché al padrone piacevano le strade eleganti. = Those cypresses were planted by my grandfather, one every six steps, because the master liked elegant roads.
+La collina era *argilla* nuda, dura come un piatto: l'hanno *addolcita|addolcire* cent'anni di buoi e di *aratri|l'aratro*. = The hill was bare clay, hard as a plate: a hundred years of oxen and ploughs have softened it.
+In questa casa vivevamo in diciannove. = Nineteen of us lived in this house.
+Metà di tutto andava al padrone: metà del grano, metà del vino, metà del maiale. = Half of everything went to the master: half the wheat, half the wine, half the pig.
+La *fatica*, quella, restava intera. = The toil, that stayed whole.
+
+«Saranno stati felici, però, qui, nella natura» sospira lui. = "They must have been happy, though, here, amid nature," he sighs.
+A quanto pare, no. = Apparently not.
+Negli anni Sessanta siamo scappati tutti: in città c'erano il cinema e il *riscaldamento*. = In the sixties we all ran away: in the city there were cinemas and heating.
+Le case sono rimaste vuote, con le porte aperte. = The houses were left empty, with their doors open.
+Poi siete arrivati voi, e avete comprato il silenzio. = Then you lot arrived, and bought the silence.
+
+«Signora, la nostra camera sarà antichissima!» mi dice lei. = "Signora, our room must be ancient!" she says to me.
+«Altroché.» = "It certainly is."
+Ci dormivano le mucche, ma questo non glielo dico. = The cows used to sleep in it, but I don't tell her that.
+Avranno pagato un occhio della testa. = They must have paid a fortune.
+? Che cosa pensano gli ospiti del paesaggio? {Che sia naturale | Che sia brutto | Che sia finto}
+? Che cosa intende la signora con «la fatica restava intera»? {Che il lavoro non lo divideva nessuno con loro | Che lavoravano poco | Che il padrone aiutava}
+? Perché la signora tace sulla camera? {Era una stalla e gli ospiti ne sarebbero delusi | È molto moderna | Ci dormiva il padrone}
+
+### Lingua
+#### The future that guesses
+
+| Now | Before |
+|---|---|
+| ***Saranno** le otto.* It must be about eight. | ***Sarà stata** stanca.* She must have been tired. |
+| ***Avrà** quarant'anni.* He's about forty. | ***Avrà perso** il treno.* He'll have missed the train. |
+
+In questions it wonders aloud: *Chi **sarà**? Dove **avrò messo** gli occhiali?* = Who can it be? Where on earth did I put my glasses?
+---
+#### Other ways of not being sure
+
+| | |
+|---|---|
+| ***mi sa che*** + indicative | *Mi sa che **piove**.* (spoken) |
+| ***a quanto pare / a quanto si dice*** | *A quanto pare **si sposano**.* |
+| ***si direbbe*** + noun / *che* + subj. | *Si direbbe **che dormano**.* |
+| ***chissà*** | *Chissà **dove sarà** adesso!* |
+| ***pare / sembra che*** + subj. | *Pare che **sia** ricchissimo.* |
+
+#### «Sarà!»
+On its own it's a polite raised eyebrow: *Dice che è un genio. — **Sarà**…* = If you say so…
+
+> Concession with the same future: ***Sarà** anche ricco, **ma** è tirchio.* = He may well be rich, but he's stingy.
+
+### Parole
+la supposizione = guess, assumption [f; supporre; suppongo di sì]
+il cipresso = cypress [m]
+l'argilla = clay [f]
+addolcire = to sweeten; to soften [v; dolce]
+l'aratro = plough [m; arare]
+la fatica = effort, toil [f; faticoso, tiring; fare fatica a, to find it hard to]
+il riscaldamento = heating [m; accendere il riscaldamento; il riscaldamento globale]
+
+### Esercizi
+? Che ore sono? — ___ le tre. {Saranno | Sarebbero | Fossero} = What time is it? — It must be about three.
+? Non è ancora arrivato: ___ il treno. {avrà perso | avrebbe perso | perderebbe} = He hasn't arrived yet: he'll have missed the train.
+? Mi sa che domani ___. {nevica | nevichi | nevicherebbe} = I reckon it's going to snow tomorrow.
+? ___ anche famoso, ma è antipatico. {Sarà | Sarebbe | Sia} = He may well be famous, but he's unpleasant.
+? Pare che ___ una fortuna. {abbiano speso | hanno speso | avranno speso} = It seems they've spent a fortune.
+> Con il futuro: Forse ha trent'anni. → ___ trent'anni. → Avrà = He must be about thirty.
+> Con il futuro anteriore: Forse sono usciti. → ___ usciti. → Saranno = They must have gone out.
+> Rispondi con una sola parola, poco convinta: Dice di essere un principe. — ___… → Sarà / Mah = He says he's a prince. — If you say so…
+! Si direbbe che i cipressi sono dipinti. → sono > siano = You'd say the cypresses were painted.
+~ Faccio fatica a crederci. = I find it hard to believe.
+@ Chissà dove avrò messo le chiavi! → Che cosa fa? {Cerca le chiavi | Chiede le chiavi a qualcuno | Ha trovato le chiavi} = Where on earth did I put my keys?
+& mi sa che = penso che, alla buona | a quanto pare = da quello che si vede | chissà = non lo so proprio | sarà! = non ci credo molto
+
+### Costruisci
+Saranno le due di notte: chi può essere? = It must be two in the morning: who can it be?
+A quanto pare il riscaldamento non funziona. = Apparently the heating isn't working.
+Avrà avuto le sue ragioni. = She must have had her reasons.
+Mi sa che abbiamo sbagliato strada. = I think we've gone the wrong way.
+Sarà anche una bella casa, ma manca il tetto. = It may well be a lovely house, but there's no roof.
+Si direbbe che nessuno ci abbia mai vissuto. | Si direbbe che non ci abbia mai vissuto nessuno. = You'd say that nobody had ever lived there.
+
+## 137 | Il gallo nero | Una ventina, il doppio, la metà: quantità e approssimazioni
+img: fiasco
+goal: Count loosely and compare numbers: una ventina di persone, il doppio di prima, tre volte tanto.
+breve: **-ina**: *una **decina**, una **ventina**, una **trentina** di…* (about) · *un **centinaio**, un **migliaio*** (pl. *centin**aia***).
+breve: ***Il doppio, il triplo, la metà, un terzo, un quarto** di* · ***tre volte tanto*** = three times as much.
+breve: ***Un paio di** giorni* = a couple of · ***una manciata di** sale* · ***circa, all'incirca, su per giù***.
+vedi: luogo:chianti, ref:r007
+parla: Descrivi la tua città solo con numeri approssimativi: quanti abitanti, quanti bar, quanti giorni di pioggia…
+
+### Storia
+Problema di matematica per la quinta elementare. = Maths problem for Year 5.
+
+Firenze e Siena si fanno la guerra da più di un secolo per una decina di colline. = Florence and Siena have been at war for more than a century over ten or so hills.
+Stanche, decidono così: al canto del gallo partirà un *cavaliere* da ciascuna città; dove si incontreranno, lì passerà il confine. = Tired of it, they settle it like this: at cockcrow a horseman will set out from each city; where they meet, there the border will run.
+La strada è lunga una settantina di chilometri. = The road is about seventy kilometres long.
+I senesi scelgono un gallo bianco e gli danno il doppio del *grano*. = The Sienese choose a white cockerel and give him twice as much wheat.
+I fiorentini ne scelgono uno nero e lo tengono al buio con una *manciata* di grano in tutto. = The Florentines choose a black one and keep him in the dark with a handful of wheat in all.
+
+Domanda numero uno: chi canta per primo? = Question one: who crows first?
+Risposta: chi ha fame. = Answer: whoever is hungry.
+Il gallo nero canta in piena notte, il suo cavaliere parte con un bel *vantaggio*, e quando i due si incontrano il senese ha fatto sì e no un quarto della strada. = The black cockerel crows in the middle of the night, his horseman sets off with a good head start, and when the two meet the Sienese has covered barely a quarter of the road.
+Domanda numero due: di chi è il Chianti? = Question two: whose is Chianti?
+Di Firenze, quasi tutto. = Florence's, nearly all of it.
+
+Fin qui la leggenda. = So much for the legend.
+La storia dice che nel 1716 un granduca *tracciò|tracciare* i confini di quel vino, fra i primi al mondo, e che nel 1924 una trentina di produttori scelse un *marchio*: il gallo nero. = History says that in 1716 a grand duke traced the boundaries of that wine, among the first in the world, and that in 1924 about thirty producers chose a trademark: the black cockerel.
+
+Domanda numero tre, *facoltativa|facoltativo*: che fine fece, il gallo? = Question three, optional: what became of the cockerel?
+Meglio non saperlo. = Better not to know.
+? Perché vince il gallo nero? {Ha fame e canta prima | È più forte | È stato pagato}
+? Quanta strada fa il cavaliere di Siena? {Circa un quarto | La metà | Quasi tutta}
+? Quale parte del racconto è storia documentata? {I confini del vino nel 1716 | La gara fra i due galli | L'incontro dei cavalieri}
+
+### Lingua
+#### More or less
+
+| | |
+|---|---|
+| ***una decina, una ventina, una trentina… di*** | about ten, twenty, thirty |
+| ***una dozzina di*** | a dozen |
+| ***un centinaio, un migliaio di*** | about 100, 1,000 → ***centinaia, migliaia*** |
+| ***un paio di*** | a couple of → ***due paia di** scarpe* |
+
+The verb can be singular or plural: *Una ventina di persone **aspettava** / **aspettavano**.*
+*Circa, all'incirca, più o meno, su per giù, sì e no* (barely, at most).
+---
+#### Doubles and halves
+
+- ***il doppio, il triplo di***: *Costa **il doppio**! · Ha **il doppio dei** miei anni.*
+- ***la metà di, mezzo***: ***la metà** dei soci · **mezzo** chilo · **mezza** bottiglia · le sette e **mezza***
+- ***un terzo, due terzi, tre quarti***
+- ***tre volte tanto*** = three times as much · ***due volte più** grande* = twice as big
+
+> With a percentage, use an article: ***il** 20 **per cento** degli italiani, **l'**80 per cento*. And a comma, not a point: *3**,**5 milioni*.
+
+### Parole
+il cavaliere = knight, horseman; gentleman [m]
+il grano = wheat [m; anche: denaro, in slang]
+la manciata = handful [f; la mano]
+il vantaggio = advantage; lead, head start [m; il contrario: lo svantaggio]
+tracciare = to trace, to draw (a line) [v; la traccia]
+il marchio = trademark, brand [m; un marchio registrato]
+facoltativo = optional [agg; il contrario: obbligatorio]
+
+### Esercizi
+? Alla festa c'erano una ___ di persone. {ventina | ventine | venti} = There were about twenty people at the party.
+? Ho comprato due ___ di calze. {paia | paio | paie} = I bought two pairs of socks.
+? Il ___ dei miei amici vive all'estero. (15%) {quindici per cento | quindici per cento di | quindicina} = Fifteen per cent of my friends live abroad.
+? Lui guadagna 1000 euro, lei 2000: lei guadagna il ___. {doppio | triplo | mezzo} = He earns 1,000 euros, she earns 2,000: she earns twice as much.
+? Hanno scritto ___ di lettere. {centinaia | centinaio | cento} = They wrote hundreds of letters.
+> Circa trenta: una ___ di chilometri. → trentina = About thirty kilometres.
+> Tre su quattro: i tre ___ degli studenti. → quarti = Three quarters of the students.
+> Una mano piena: una ___ di riso. → manciata = A handful of rice.
+! Un migliaio di persone hanno partecipato, anzi due migliaio! → due migliaio > due migliaia / duemila = About a thousand people took part, or rather, two thousand!
+~ Ha sì e no una quindicina d'anni. = He's barely fifteen or so.
+@ Costa tre volte tanto. → Quanto costa, se prima costava dieci? {Trenta | Tredici | Tre} = It costs three times as much.
+& una dozzina = 12 | un paio = 2 | un centinaio = circa 100 | la metà = 50 per cento
+
+### Costruisci
+Mancano un paio di chilometri. | Manca un paio di chilometri. = There are a couple of kilometres to go.
+Una ventina di persone aspettava fuori. | Una ventina di persone aspettavano fuori. | Fuori aspettava una ventina di persone. | Fuori aspettavano una ventina di persone. = About twenty people were waiting outside.
+Questa bottiglia costa il doppio dell'altra. | Questa bottiglia costa il doppio di quell'altra. = This bottle costs twice as much as the other.
+Un terzo degli studenti lavora la sera. | Un terzo degli studenti la sera lavora. = A third of the students work in the evenings.
+È partito con un'ora di vantaggio. | È partita con un'ora di vantaggio. = He set off with an hour's head start.
+L'ultima domanda è facoltativa. = The last question is optional.
+
+## 138 | Trecento giorni di Napoleone | Babbo, codesto, punto: il toscano e l'italiano
+img: elba
+goal: Recognise Tuscan when you hear it, and know which words Italy borrowed and which it didn't.
+breve: ***Babbo*** = papà · ***codesto*** = that one near you · ***punto*** = not at all / none.
+breve: ***Noi si va*** = noi andiamo · ***mi garba*** = mi piace · ***il tocco*** = one o'clock · ***costì*** = there, where you are.
+breve: Don't imitate it: enjoy it. In standard Italian *codesto* survives only in office letters.
+vedi: luogo:elba, ref:r013
+parla: Quali parole si usano solo nella tua città o nella tua famiglia? Insegnamene tre.
+
+### Storia
+«*Babbo|il babbo*, chi è *codesto* signore col cappello storto?» = "Dad, who's that gentleman next to you with the crooked hat?"
+«È l'imperatore» rispose il mi' bisnonno. «Stai dritto.» = "It's the emperor," answered my great-grandfather. "Stand up straight."
+
+Era il 4 maggio 1814, e a Portoferraio nessuno ci credeva. = It was 4 May 1814, and in Portoferraio nobody could believe it.
+Gli avevano tolto l'Europa e gli avevano dato noi: tredicimila abitanti, qualche *vigna*, una *miniera* di *ferro*. = They'd taken Europe away from him and given him us: thirteen thousand inhabitants, a few vineyards, an iron mine.
+Uno così, ti aspetti che pianga. = A man like that, you expect him to weep.
+Macché: non stava fermo punto. = Not a bit of it: he couldn't keep still at all.
+Fece strade, fece piantare alberi, comprò una casa in campagna, si disegnò perfino la bandiera: tre *api|l'ape* d'oro su una striscia rossa. = He built roads, had trees planted, bought a house in the country, even designed his own flag: three golden bees on a red stripe.
+
+Vennero la madre e la sorella. = His mother and his sister came.
+Una notte, di nascosto, sbarcò anche una bella signora bionda con un bambino. = One night, in secret, a beautiful fair-haired lady landed too, with a child.
+Noi si pensava che fosse l'imperatrice. = We thought she was the empress.
+«Non lo era punto» rideva il bisnonno. = "She was no such thing," great-grandfather used to laugh.
+Due giorni dopo era già ripartita. = Two days later she had already left again.
+
+Una sera di febbraio, mentre l'isola pensava al Carnevale, lui *si imbarcò|imbarcarsi* con mille uomini, e non lo si vide più. = One evening in February, while the island had its mind on Carnival, he set sail with a thousand men, and was never seen again.
+Pochi mesi dopo era su un'altra isola, molto più lontana. = A few months later he was on another island, much further away.
+
+Trecento giorni era rimasto. = Three hundred days he had stayed.
+Il bisnonno diceva che erano stati i più belli. = Great-grandfather used to say they'd been the best.
+Per noi? No, per lui. = For us? No, for him.
+? Come reagì Napoleone all'esilio? {Si mise subito al lavoro | Pianse per mesi | Si chiuse in casa}
+? Chi era la signora bionda? {Non l'imperatrice, come credevano tutti | La sorella | La madre}
+? Quale parola del racconto è toscana? {Babbo | Bandiera | Carnevale}
+
+### Lingua
+#### A pocket Tuscan phrasebook
+
+| Tuscan | Italian | |
+|---|---|---|
+| ***il babbo*** | il papà | dad |
+| ***codesto*** | quello (vicino a te) | that… near you |
+| ***costì*** | lì (dove sei tu) | there |
+| ***non ho punta voglia*** | non ho nessuna voglia | I don't feel like it at all |
+| ***noi si va*** | noi andiamo | we're going |
+| ***mi garba*** | mi piace | I like it |
+| ***il tocco*** | l'una | one o'clock |
+| ***il mi' fratello*** | mio fratello | my brother |
+---
+#### Isn't Tuscan just Italian?
+Nearly, not quite. In the sixteenth century Italy chose the **written** Florentine of the fourteenth; spoken Tuscan went its own way. Italians recognise a Tuscan at once by the *c* that vanishes between vowels: *la **h**asa, una **h**o**h**a-**h**ola*.
+
+#### Three pointers, two survivors
+
+- ***questo*** near me · ***codesto*** near you · ***quello*** far from both.
+- Outside Tuscany *codesto* lives on in formal letters: *Si prega **codesto** ufficio di rispondere…*
+
+> ***Babbo Natale*** is everybody's: the whole country calls Father Christmas by his Tuscan name.
+
+### Parole
+il babbo = dad (Tuscany, central Italy) [m; Babbo Natale]
+codesto = that (near you) [agg; Tuscan or formal]
+la vigna = vineyard [f; anche il vigneto]
+la miniera = mine [f; il minatore; una miniera di informazioni]
+il ferro = iron [m; toccare ferro: to touch wood; il ferro da stiro]
+l'ape = bee [f; plural le api; il miele]
+imbarcarsi = to board (a ship, a plane), to embark [v; la carta d'imbarco]
+
+### Esercizi
+? Un toscano dice: «Non mi garba». Che cosa vuol dire? {Non mi piace | Non mi ricordo | Non mi riguarda} = A Tuscan says: "Non mi garba". What does it mean?
+? «Noi si parte domani» in italiano è: {Noi partiamo domani | Lui parte domani | Loro partono domani} = We're leaving tomorrow.
+? «Ci vediamo al tocco»: a che ora? {All'una | A mezzanotte | Alle otto} = See you at one o'clock.
+? In una lettera ufficiale: «Si prega ___ ufficio di inviare i documenti.» {codesto | cotesti | costì} = Your office is kindly requested to send the documents.
+? Italiani di ogni regione dicono: {Babbo Natale | Papà Natale | Padre Natale} = Father Christmas.
+> In italiano: «Non ho punta fame.» → Non ho ___ fame. → nessuna / per niente = I'm not at all hungry.
+> In italiano: «Il mi' babbo.» → ___ papà. → Mio / Il mio = My dad.
+> Per scongiurare la sfortuna gli italiani toccano… → toccano ___. → ferro = To ward off bad luck Italians touch… iron.
+! Il mio babbo Natale porta i regali il 25 dicembre. → Il mio babbo Natale > Babbo Natale = Father Christmas brings the presents on Christmas Day.
+~ Questo archivio è una miniera di informazioni. = This archive is a mine of information.
+@ Tocca ferro! → Perché lo dice? {Per scaramanzia | Perché il ferro è caldo | Per lavorare} = Touch wood!
+& la vigna = l'uva | la miniera = il ferro | l'ape = il miele | il porto = la nave
+
+### Costruisci
+Codesto cappello ti sta proprio bene. = That hat really suits you.
+Noi si pensava che fosse uno scherzo. | Noi pensavamo che fosse uno scherzo. = We thought it was a joke.
+Mio babbo ha lavorato in miniera per trent'anni. | Il mio babbo ha lavorato in miniera per trent'anni. | Mio padre ha lavorato in miniera per trent'anni. = My dad worked in the mine for thirty years.
+Si imbarcarono di notte, senza salutare nessuno. | Si sono imbarcati di notte, senza salutare nessuno. = They boarded at night, without saying goodbye to anyone.
+Non sta fermo un minuto: sembra un'ape. = He doesn't keep still for a minute: he's like a bee.
+Quest'anno la vigna ha dato la metà dell'uva. | Quest'anno la vigna ha dato metà dell'uva. = This year the vineyard gave half as many grapes.
+
+## 139 | I butteri sfidano Buffalo Bill | Chi dorme non piglia pesci: i proverbi
+img: saturnia
+goal: Understand proverbs, the grammar that makes them short, and drop one at the right moment.
+breve: **Chi** + verb = he who: ***Chi** dorme non piglia pesci*. No articles, present tense, rhyme.
+breve: ***Can che abbaia non morde** · **A caval donato non si guarda in bocca** · **Chi la dura la vince***.
+breve: Italians often say only the first half: ***Can che abbaia…*** and let you finish.
+vedi: luogo:saturnia, cultura:c18
+parla: Qual è il proverbio della tua famiglia? Raccontami quando te l'hanno detto e se era vero.
+
+### Storia
+In Maremma, diceva un proverbio, ci si *arricchisce|arricchirsi* in un anno e si muore in sei mesi. = In the Maremma, a proverb used to say, you get rich in a year and die in six months.
+Colpa delle *zanzare*. = The mosquitoes were to blame.
+Ci restava solo chi non aveva scelta: i butteri, uomini che passavano la vita a cavallo dietro a vacche con le corna lunghe un metro. = The only ones who stayed were those who had no choice: the butteri, men who spent their lives on horseback behind cows with horns a metre long.
+
+Marzo 1890: Buffalo Bill arriva a Roma con gli indiani, i bisonti e i suoi cowboy. = March 1890: Buffalo Bill arrives in Rome with his Indians, his bison and his cowboys.
+Dicono di saper *domare* qualunque cavallo. = They say they can tame any horse.
+«*Can che abbaia|abbaiare* non *morde|mordere*» borbotta qualcuno. = "Barking dogs don't bite," someone mutters.
+Un duca, che di butteri ne ha parecchi, accetta la sfida: i suoi monteranno i cavalli *selvaggi* venuti dall'America. = A duke, who has quite a few butteri, takes up the challenge: his men will ride the wild horses that have come from America.
+
+8 marzo, l'arena è piena. = 8 March, the arena is packed.
+Entra Augusto Imperiali, ventiquattro anni, con nove compagni. = In comes Augusto Imperiali, twenty-four, with nine companions.
+Il cavallo si alza, si butta a terra, prova a morderlo. = The horse rears, throws itself to the ground, tries to bite him.
+Chi la dura la vince: dopo qualche minuto Augusto fa il giro dell'arena in *sella*. = He who perseveres wins: after a few minutes Augusto is riding round the arena in the saddle.
+Buffalo Bill, si racconta, partì senza pagare la scommessa. = Buffalo Bill, so the story goes, left without paying the bet.
+
+La vittoria ha molti padri, dice un altro proverbio. = Victory has many fathers, says another proverb.
+I maremmani raccontano che i butteri erano dei loro; quelli di Cisterna, il paese di Augusto, si arrabbiano ancora oggi. = The people of the Maremma say that the butteri were theirs; those of Cisterna, Augusto's town, still get angry today.
+E hanno ragione. = And they're right.
+? Perché in Maremma si moriva? {Per la malaria | Per i cavalli | Per la guerra}
+? Che cosa dimostrano i butteri? {Di saper montare i cavalli americani | Di avere più soldi | Di sparare meglio}
+? Perché litigano ancora oggi? {Per decidere di dove fossero i vincitori | Per i soldi della scommessa | Per un cavallo}
+
+### Lingua
+#### Why proverbs sound like proverbs
+
+1. **Chi** + present = anyone who: ***Chi** cerca trova. **Chi** va piano va sano e va lontano.*
+2. No articles: ***Can** che abbaia non morde. **Acqua** passata non macina più.*
+3. Rhyme or balance: *Rosso di **sera** bel tempo si **spera**.*
+4. The verb is always **singular** after *chi*, even for many people.
+---
+#### A dozen worth having
+
+| Proverb | English cousin |
+|---|---|
+| *Chi dorme non piglia pesci.* | You snooze, you lose. |
+| *A caval donato non si guarda in bocca.* | Never look a gift horse in the mouth. |
+| *Non è bello ciò che è bello, è bello ciò che piace.* | Beauty is in the eye of the beholder. |
+| *Tutto il mondo è paese.* | People are the same everywhere. |
+| *Tanto va la gatta al lardo che ci lascia lo zampino.* | Curiosity killed the cat. |
+| *Non dire gatto se non ce l'hai nel sacco.* | Don't count your chickens… |
+| *Il lupo perde il pelo ma non il vizio.* | A leopard can't change its spots. |
+
+> One proverb per conversation is charming. Three, and you're somebody's grandmother.
+
+### Parole
+arricchirsi = to get rich [v; mi arricchisco; ricco]
+la zanzara = mosquito [f; la zanzariera]
+domare = to tame; to put out (a fire) [v; indomabile]
+abbaiare = to bark [v; il cane abbaia, il gatto miagola]
+mordere = to bite [v; morso; un morso, a bite]
+selvaggio = wild, savage [agg; una spiaggia selvaggia]
+la sella = saddle [f; il sellino, bicycle seat]
+
+### Esercizi
+? Chi ___ trova. {cerca | cercano | cercare} = Seek and you shall find.
+? A caval ___ non si guarda in bocca. {donato | regalato | dato} = Never look a gift horse in the mouth.
+? Mi hanno regalato un maglione orrendo. — Beh, ___… {a caval donato | chi dorme | tanto va la gatta} = I've been given a hideous jumper. — Well, never look a gift horse…
+? Ha smesso di fumare, ma l'ho visto ieri con la sigaretta. — ___. {Il lupo perde il pelo ma non il vizio | Chi cerca trova | Rosso di sera} = He'd stopped smoking, but I saw him yesterday with a cigarette. — A leopard can't change its spots.
+? Non gridare «ho vinto» prima della fine! — ___. {Non dire gatto se non ce l'hai nel sacco | Acqua passata non macina più | Tutto il mondo è paese} = Don't shout "I've won" before the end! — Don't count your chickens.
+> Finisci il proverbio: Can che abbaia non ___. → morde = Barking dogs don't bite.
+> Finisci il proverbio: Chi la dura la ___. → vince = He who perseveres wins.
+> Finisci il proverbio: Chi va piano va sano e va ___. → lontano = Slow and steady wins the race.
+! Chi dormono non piglia pesci. → dormono > dorme = You snooze, you lose.
+~ Rosso di sera, bel tempo si spera. = Red sky at night, shepherd's delight.
+@ Acqua passata non macina più. → Che cosa consiglia? {Di dimenticare il passato | Di bere più acqua | Di comprare un mulino} = It's water under the bridge.
+& il cane = abbaia | la zanzara = punge | il cavallo = si doma | la sella = sta sul cavallo
+
+### Costruisci
+Chi non risica non rosica. = Nothing ventured, nothing gained.
+Il cane abbaiava, ma non ha mai morso nessuno. | Il cane abbaiava ma non ha mai morso nessuno. = The dog used to bark, but it's never bitten anyone.
+Si è arricchito vendendo zanzariere. | Si è arricchita vendendo zanzariere. = He got rich selling mosquito nets.
+Tutto il mondo è paese, diceva mia nonna. | Mia nonna diceva che tutto il mondo è paese. = People are the same everywhere, my grandmother used to say.
+Hanno domato l'incendio solo all'alba. | L'incendio è stato domato solo all'alba. = They only got the fire under control at dawn.
+Meglio soli che male accompagnati. = Better alone than in bad company.
+
+## 140 | Ripasso della settimana 20
+img: valdorcia
+
+### Romanzo | 20 | Il casale | Val d'Orcia
+Dopo Siena, Andrea mi portò a cena dai suoi. = After Siena, Andrea took me to dinner with his family.
+«Saremo una ventina» mi avvertì. «Non abbia paura: abbaiano, ma non mordono.» = "There'll be about twenty of us," he warned me. "Don't be afraid: they bark, but they don't bite."
+
+La tavola era sotto un noce, lunga come un treno. = The table was under a walnut tree, as long as a train.
+La nonna Assunta, novantadue anni, mi guardò dalla testa ai piedi. = Grandma Assunta, ninety-two, looked me up and down.
+«Codesta ragazza dev'essere inglese: ha freddo a luglio» disse, e mi mise nel piatto il doppio di tutto. = "That girl must be English: she's cold in July," she said, and put twice as much of everything on my plate.
+Poi riempì il bicchiere. = Then she filled my glass.
+«Chi non beve in compagnia o è un ladro o è una spia.» = "Whoever won't drink in company is either a thief or a spy."
+
+Aveva un proverbio per ogni cosa. = She had a proverb for everything.
+Per il lavoro di Andrea: «Chi va piano va sano e va lontano». = For Andrea's work: "Slow and steady wins the race".
+Per Valli: «Il diavolo fa le pentole, ma non i coperchi». = For Valli: "The devil makes the pots, but not the lids".
+E quando le raccontai di mia nonna, che non aveva mai detto a nessuno di Tommaso, restò zitta un bel po'. = And when I told her about my grandmother, who had never told anyone about Tommaso, she stayed silent for quite a while.
+«Avrà avuto le sue ragioni» disse alla fine. «Chi tace, a volte, sta aspettando una domanda.» = "She must have had her reasons," she said at last. "Sometimes people who keep quiet are waiting for a question."
+
+Più tardi, sdraiati sull'erba, guardavamo le lucciole. = Later, lying on the grass, we were watching the fireflies.
+«Ho un messaggio di mia nonna, sul telefono» dissi. «L'ultimo. Non l'ho mai ascoltato.» = "I've got a message from my grandmother on my phone," I said. "Her last. I've never listened to it."
+Mi aspettavo un perché. = I was expecting a why.
+Andrea invece guardò il cielo, a lungo. = Instead Andrea looked at the sky, for a long time.
+«Lo ascolterà quando sarà pronta» disse. = "You will listen to it when you are ready," he said.
+Poi si corresse, e in tutta la Val d'Orcia non c'era un suono più piccolo: «Quando sarai pronta». = Then he corrected himself, moving from «Lei» to «tu», and in the whole Val d'Orcia there wasn't a smaller sound: "When you're ready."
+? Com'è la famiglia di Andrea? {Numerosa e rumorosa | Piccola e silenziosa | Inglese}
+? Che cosa pensa la nonna Assunta di Nora? {Che forse aspettava una domanda | Che era bugiarda | Che era una spia}
+? Che cosa confida Emma ad Andrea? {Di non aver mai ascoltato un messaggio | Di voler tornare a Bristol | Di aver perso il telefono}
+? Che cosa cambia nell'ultima frase? {Andrea passa dal Lei al tu | Andrea si arrabbia | Andrea chiede perché}
+
+### Costruisci
+Saranno state una trentina di persone. | Sarà stata una trentina di persone. = There must have been about thirty people.
+Avrei dovuto dirglielo prima. | Glielo avrei dovuto dire prima. = I should have told her earlier.
+Finii per raccontarle tutto. | Ho finito per raccontarle tutto. = I ended up telling her everything.
+Dev'essere successo qualcosa. | Deve essere successo qualcosa. = Something must have happened.
+Mi misi a ridere, ma ero sul punto di piangere. | Mi sono messa a ridere, ma ero sul punto di piangere. | Mi sono messo a ridere, ma ero sul punto di piangere. = I started laughing, but I was on the verge of tears.
+A quanto pare chi tace acconsente. | A quanto pare, chi tace acconsente. = Apparently silence gives consent.
+
+### Tocca a te | Un proverbio spiegato con una storia
+it: Scegli un proverbio (italiano o del tuo paese, tradotto) e racconta l'episodio della tua vita che lo dimostra, o che lo smentisce. Il proverbio può stare all'inizio, alla fine o nascosto nel mezzo.
+en: Choose a proverb (Italian, or one of your own country's in translation) and tell the episode of your life that proves it, or proves it wrong. The proverb can go at the beginning, at the end, or be hidden in the middle.
+- One guess with the future (sarà stato, avrà avuto…) and one with dev'essere or potrebbe
+- One regret: avrei dovuto or avrei potuto
+- Two periphrases (mettersi a, finire per, tornare a, essere sul punto di…)
+- One loose number: una decina, il doppio, un paio di…
+modello: «Chi la dura la vince», mi ripeteva il mio maestro di nuoto, un uomo che avrà avuto settant'anni e due spalle da trentenne. Io avevo otto anni e una paura nera dell'acqua alta. Ogni lunedì mi mettevo a piangere nello spogliatoio, e ogni lunedì finivo per entrare in vasca, attaccata al bordo come una cozza. Dopo una ventina di lezioni ero ancora lì. Mia madre era sul punto di arrendersi; il maestro no. Un giorno si dimenticò di me, o fece finta: dev'essere stato un trucco. Per seguirlo lasciai il bordo, e quando me ne accorsi ero in mezzo alla piscina. Avrei potuto affogare; invece galleggiavo. Non sono mai diventata una campionessa. Però d'estate, al mare, quando l'acqua sotto di me diventa blu scuro, sento ancora quella voce, e torno a contare le bracciate. Chi la dura galleggia.
