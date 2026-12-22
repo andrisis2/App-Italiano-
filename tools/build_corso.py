@@ -349,7 +349,7 @@ def controlla_testi(giorni, file_di, solo):
         for s in it:
             for rx, msg in ACCENTI:
                 m = re.search(rx, s)
-                if m: avviso(file_di[d['g']], d['g'], f'giorno {d["g"]}: {msg}: …{s[max(0, m.start() - 20):m.end() + 20]}…')
+                if m and m.group(0).lower() not in suoi: avviso(file_di[d['g']], d['g'], f'giorno {d["g"]}: {msg}: …{s[max(0, m.start() - 20):m.end() + 20]}…')
             for tk in TOKEN.findall(AFFISSI.sub(' ', s.replace('’', "'"))):
                 pezzi = [p for p in tk.split("'") if p]
                 for i, p in enumerate(pezzi):

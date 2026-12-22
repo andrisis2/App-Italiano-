@@ -1,0 +1,557 @@
+# Settimana 48 | Le lingue d'Italia | Learning and teaching, recognising accents, classifying, new words, «tu» and «Lei», words with no translation | L'Italia delle lingue
+
+## 330 | Non è mai troppo tardi | Imparare, apprendere, insegnare
+img: mole
+goal: Raccontare come si impara una cosa, chi te l'ha insegnata e quanto ti è costata.
+breve: ***imparare a** leggere · **insegnare a** qualcuno **a** leggere*
+breve: ***apprendere**: imparare, in giacca e cravatta · **ho appreso la notizia**: l'ho saputa*
+breve: *Il mio francese è **arrugginito**. · **Sono negato per** la matematica.*
+vedi: ref:r007, lettura:l01
+ok: Rosaria Salvatore Buenos Aires
+parla: Racconta una cosa che hai imparato tardi. Chi te l'ha insegnata? Che scuse trovavi, prima?
+
+### Storia
+Quaderno di Rosaria, sessantadue anni. Si impara al bar, la sera, davanti al *televisore|il televisore*. = Rosaria's exercise book, aged sixty-two. Lessons are at the bar, in the evening, in front of the television set.
+
+Novembre 1960. O. O. O. Il maestro disegna un *uovo|l'uovo*. Io vedo un uovo. = November 1960. O. O. O. The teacher draws an egg. I see an egg.
+
+Dicembre. Uva. Uovo. Io. = December. Grape. Egg. I.
+
+Gennaio. Mi chiamo Rosaria. Il maestro usa il carbone e non ha fretta. = January. My name is Rosaria. The teacher uses charcoal and is in no hurry.
+
+Marzo. Ho finito l'*alfabeto*. Prima *firmavo|firmare* con una *croce*. Ieri alla posta ho scritto il mio nome, e l'*impiegato* ha aspettato senza dire niente. = March. I've finished the alphabet. I used to sign with a cross. Yesterday at the post office I wrote my name, and the clerk waited without saying a word.
+
+Maggio. In un cassetto c'è una lettera di mio figlio, che vive a Buenos Aires. Ce l'ho da tre anni. A tutti dicevo che non trovavo gli occhiali. = May. In a drawer there's a letter from my son, who lives in Buenos Aires. I've had it for three years. I used to tell everyone I couldn't find my glasses.
+
+Giugno. L'ho letta. C'era scritto che era nata una bambina e che, se mi faceva piacere, le avrebbero dato il mio nome. = June. I've read it. It said that a baby girl had been born and that, if I liked the idea, they would give her my name.
+
+Luglio. «Caro Salvatore, scusami se ti rispondo con tre anni di ritardo: prima ho dovuto imparare.» = July. "Dear Salvatore, forgive me for answering three years late: first I had to learn."
+
+(Rosaria è inventata. Il maestro no: si chiamava Alberto Manzi e insegnava in televisione. Pare che grazie a lui quasi un milione e mezzo di adulti abbia preso la licenza elementare.) = (Rosaria is invented. The teacher isn't: his name was Alberto Manzi and he taught on television. It seems that thanks to him almost a million and a half adults got their primary school certificate.)
+? Che cosa cambia, nel quaderno, da un mese all'altro? {Le frasi diventano più lunghe | Cambia la persona che scrive | I disegni diventano più belli}
+? Perché Rosaria parlava degli occhiali? {Si vergognava di non saper leggere | Li aveva rotti | Costavano troppo}
+? Che cosa diceva la lettera del figlio? {Che la bambina si sarebbe chiamata Rosaria | Che sarebbe tornato | Che gli servivano soldi}
+
+### Lingua
+#### Chi impara e chi insegna
+| | |
+|---|---|
+| **imparare a** | *Ho imparato **a** leggere a sessant'anni.* |
+| **insegnare a** qualcuno **a** | ***Le** ha insegnato **a** leggere un maestro in televisione.* |
+| **apprendere** | *imparare*, in giacca e cravatta: *apprendere un mestiere* |
+| **apprendere** | anche *venire a sapere*: *Ho appreso la notizia dai giornali.* |
+- L'errore più famoso d'Italia è ~~Te lo imparo io~~: si dice *Te lo **insegno** io*.
+---
+#### Com'è andata?
+- *Ho imparato **da sola**, e **a mie spese**.* Sbagliando, e pagando.
+- ***Sono portata per** le lingue. · **Sono negato per** la matematica.*
+- *All'inizio era difficile, poi **ci ho fatto la mano**.*
+- *Il mio francese è un po' **arrugginito**.*
+---
+#### Lo dicono tutti
+- ***Non si finisce mai di imparare.***
+- ***Nessuno nasce imparato.*** Contiene l'errore di prima, e lo fa apposta: si dice sorridendo, a chi sbaglia.
+- ***Vale più la pratica della grammatica.***
+
+> Nel 1981 il maestro Manzi si rifiutò di dare giudizi ai suoi alunni. Sulle schede mise a tutti lo stesso timbro: «Fa quel che può, quel che non può non fa».
+
+### Parole
+il televisore = television set [m; la televisione è quello che guardi]
+l'uovo = egg [m; plurale femminile: le uova]
+l'alfabeto = alphabet [m; analfabeta = illiterate]
+firmare = to sign [v; la firma]
+la croce = cross [f; fare una croce sulla casella]
+l'impiegato = clerk, office worker [m; l'impiegata]
+
+### Esercizi
+? Mi ha insegnato ___ nuotare mio fratello. {a | di | per} = It was my brother who taught me to swim.
+? Dammi qua, te lo ___ io come si fa! {insegno | imparo | apprendo} = Give it here, I'll teach you how it's done!
+? Abbiamo ___ la notizia dai giornali. {appreso | insegnato | studiato} = We learned the news from the papers.
+? «Sono negata per la matematica.» Com'è, in matematica? {Un disastro | Bravissima | Così così} = "I'm hopeless at maths." How is she at maths?
+? «Ormai ci ho fatto la mano.» Che cosa vuol dire? {Adesso mi viene facile | Mi sono fatto male | Ho smesso} = "I've got the knack of it by now." What does it mean?
+> Ho imparato ___ mie spese a leggere bene i contratti. → a = I learned the hard way to read contracts carefully.
+> Il mio francese è un po' ___: non lo parlo da dieci anni. → arrugginito = My French is a bit rusty: I haven't spoken it for ten years.
+> Non si finisce mai ___ imparare. → di = You never stop learning.
+! A cucinare mi ha imparato mia nonna. → imparato > insegnato = It was my grandmother who taught me to cook.
+~ A tutti dicevo che non trovavo gli occhiali. = I used to tell everyone I couldn't find my glasses.
+@ Prima firmava con una croce, adesso scrive il suo nome. → Che cosa è cambiato? {Ha imparato a scrivere | Ha cambiato nome | Ha perso la penna} = He used to sign with a cross, now he writes his name.
+& me la cavo = Abbastanza bene | sono negato = Malissimo | è arrugginito = Una volta lo sapevo | sono portata = Ho talento
+
+### Costruisci
+A cucinare mi ha insegnato mia nonna. | Mia nonna mi ha insegnato a cucinare. | Mi ha insegnato a cucinare mia nonna. = My grandmother taught me to cook.
+Ha imparato a leggere a sessantadue anni. | A sessantadue anni ha imparato a leggere. = She learned to read at sixty-two.
+Non si finisce mai di imparare. = You never stop learning.
+Il mio italiano è un po' arrugginito. = My Italian is a bit rusty.
+Scusami se ti rispondo con tre anni di ritardo. | Scusa se ti rispondo con tre anni di ritardo. | Scusami se rispondo con tre anni di ritardo. | Scusa se rispondo con tre anni di ritardo. = I'm sorry I'm answering you three years late. (to a friend)
+Sono negato per la matematica. | Sono negata per la matematica. | Per la matematica sono negato. | Per la matematica sono negata. = I'm hopeless at maths.
+
+## 331 | Dalla Spezia a Rimini | Riconoscere gli accenti
+img: duetorri
+goal: Sentire da dove viene chi parla: le doppie, le vocali, e le spie che scappano.
+breve: *Sopra la linea le doppie si perdono (**sete** per **sette**), sotto si moltiplicano (**robba**).*
+breve: ***la** Giulia: Nord · **la hasa**: Firenze · **robba**: Roma*
+breve: *Non riesco a **collocare** il tuo accento.*
+vedi: lettura:l14, cultura:c03
+ok: robba perchè hasa Spezia andà mozzarell bell Massa Senigallia na
+parla: Che accento hai, nella tua lingua? Che cosa ti tradisce? E in italiano, che cosa ti dicono?
+
+### Storia
+*Perizia|la perizia* sulla telefonata *anonima|anonimo* delle 20.15. Una voce ha ordinato quaranta pizze a nome del *sindaco*. Il sindaco *nega|negare* tutto. = Expert report on the anonymous phone call at 8.15 p.m. A voice ordered forty pizzas in the mayor's name. The mayor denies everything.
+
+Premessa. Il nostro paese sta proprio sulla linea che gli studiosi tirano da La Spezia a Rimini. Sopra, le doppie si perdono. Sotto, si moltiplicano. Qui si sente di tutto. = Preamble. Our village lies right on the line that scholars draw from La Spezia to Rimini. Above it, double consonants get lost. Below it, they multiply. Here you hear all sorts.
+
+Primo indizio: la voce saluta «la Giulia». L'articolo davanti al nome è roba del Nord. = First clue: the voice says hello to "la Giulia". The article in front of the name is a northern thing.
+
+Secondo: chiede «sete pizze bianche». Voleva dire sette. Il *pizzaiolo*, che è di Bari, ha portato anche l'acqua. = Second: it asks for "sete white pizzas". It meant "sette", seven. The pizza maker, who is from Bari, heard "thirst" and brought water as well.
+
+Terzo: dice «perchè» con la e larga come una piazza. Milano, o lì vicino. = Third: it says "perchè" with an e as wide as a town square. Milan, or thereabouts.
+
+Quarto: quando il pizzaiolo chiede chi paga, la voce si arrabbia. «Ma che robba è questa!» Due b. Questa è Roma. = Fourth: when the pizza maker asks who's paying, the voice gets angry. "Ma che robba è questa!" Two b's. That's Rome.
+
+Conclusione: uomo, cinquant'anni, cresciuto a Milano con una nonna romana. Finché ragiona, è milanese. Quando perde la pazienza, torna la nonna. = Conclusion: male, fifty, raised in Milan with a Roman grandmother. As long as he's reasoning, he's Milanese. When he loses his patience, Grandma comes back.
+
+In paese ne conosco uno solo. È quello che mi ha dato l'*incarico*. = In the village I know only one. He's the one who hired me for the job.
+? Perché il pizzaiolo ha portato l'acqua? {Ha capito «sete» invece di «sette» | Era in offerta | Faceva caldo}
+? Che cosa succede alla voce quando si arrabbia? {Cambia accento | Abbassa il volume | Riattacca}
+? Chi ha telefonato, secondo la perizia? {Il sindaco | Il pizzaiolo | La Giulia}
+
+### Lingua
+#### La linea che divide le voci
+Va da La Spezia a Rimini. Per gli studiosi più precisi, da Massa a Senigallia.
+| | sopra | sotto |
+|---|---|---|
+| le doppie | si perdono: *sete* per *sette* | si moltiplicano: *robba* per *roba* |
+| la **s** di *casa* | come in *sbaglio* | come in *sole* |
+| *perché*, *bene* | le vocali si scambiano: *perchè* | dipende dalla città |
+---
+#### Le spie
+| dove | che cosa si sente |
+|---|---|
+| Milano | *Ho visto **la** Giulia.* |
+| Firenze | ***la hasa** in cima al colle*: la *c* diventa un soffio, e si chiama *gorgia* |
+| Roma | *che **robba** è?* · *devo **andà*** |
+| Napoli | l'ultima vocale sparisce: *'na **mozzarell'*** |
+| Palermo | *Stamattina lo **vidi**.* Per tutti gli altri: *l'ho visto*. |
+| Torino | *Ne ho **solo più** uno.* Per tutti gli altri: *me ne resta uno solo*. |
+---
+#### Parlare di accenti
+- *Non riesco a **collocare** il tuo accento.*
+- *Hai un accento **marcato** · **leggero** · **indefinibile**.*
+- ***Ti tradisce** la erre. · **Appena apro bocca** capiscono da dove vengo.*
+- *Io non ho accento!* Ce l'hanno tutti: chi crede di non averlo ha quello del telegiornale.
+
+> L'accento non è un errore. È un indirizzo.
+
+### Parole
+la perizia = expert report, expert examination [f; il perito]
+anonimo = anonymous [agg; una lettera anonima]
+il sindaco = mayor [m; la sindaca]
+negare = to deny [v; negare tutto]
+il pizzaiolo = pizza maker [m; la pizzaiola]
+l'incarico = task, assignment, commission [m; affidare un incarico]
+
+### Esercizi
+? Chi dice «ho visto la Giulia e il Marco» probabilmente viene ___. {dal Nord | da Napoli | da Palermo} = Someone who says "ho visto la Giulia e il Marco" probably comes from the North.
+? A Bologna qualcuno ordina «sete pizze». Quante ne vuole? {Sette | Nessuna, vuole bere | Seicento} = In Bologna somebody orders "sete pizze". How many does he want?
+? Chi dice «la hasa» viene ___. {da Firenze | da Torino | da Bari} = Someone who says "la hasa" comes from Florence.
+? Non riesco a ___ il tuo accento: sei del Nord? {collocare | collegare | coltivare} = I can't place your accent: are you from the North?
+? «Ti tradisce la erre.» Che cosa vuol dire? {Dalla erre si capisce da dove vieni | Qualcuno ti ha mentito | Non sai scrivere} = "Your r gives you away." What does it mean?
+> Hai un accento così ___ che nessuno indovina da dove vieni. → leggero / indefinibile = Your accent is so slight that nobody can guess where you're from.
+> Ce l'hanno tutti, l'___: anche chi legge il telegiornale. → accento = Everybody has an accent: even newsreaders.
+> Quando perde la ___, gli torna l'accento della nonna. → pazienza / calma = When he loses his patience, his grandmother's accent comes back.
+! Vorrei sete pizze e due birre. → sete > sette = I'd like seven pizzas and two beers.
+~ Quando mi arrabbio mi torna l'accento di casa. = When I get angry my home accent comes back.
+@ Abito a La Spezia da vent'anni, ma appena apro bocca mi chiedono di Napoli. → Di dov'è, probabilmente? {Di Napoli | Di La Spezia | Di Rimini} = I've lived in La Spezia for twenty years, but as soon as I open my mouth people ask me about Naples.
+& Milano = Ho visto la Giulia | Firenze = Torno a hasa | Roma = Ma che robba è? | Palermo = Stamattina lo vidi | Torino = Ne ho solo più uno
+
+### Costruisci
+Non riesco a collocare il tuo accento. | Il tuo accento non riesco a collocarlo. = I can't place your accent. (to a friend)
+Quando si arrabbia gli torna l'accento romano. | Quando si arrabbia, gli torna l'accento romano. | Quando si arrabbia gli torna l'accento di Roma. = When he gets angry his Roman accent comes back.
+Appena apro bocca capiscono da dove vengo. | Appena apro bocca, capiscono da dove vengo. | Appena apro la bocca capiscono da dove vengo. = As soon as I open my mouth they know where I'm from.
+Il sindaco nega tutto. = The mayor denies everything.
+L'accento non è un errore. | Un accento non è un errore. = An accent is not a mistake.
+Tutti hanno un accento. | Ce l'hanno tutti, un accento. | Un accento ce l'hanno tutti. | Hanno tutti un accento. = Everybody has an accent.
+
+## 332 | Dodici lingue in più | Dividere in famiglie: classificare
+img: dolomiti
+goal: Dire di che famiglia fa parte una cosa, e che cosa fare quando non sta in nessuna casella.
+breve: ***si dividono in** due gruppi · **fa parte di** · **rientra tra***
+breve: ***una via di mezzo tra** un divano e un letto · **a seconda della** stagione*
+breve: ***fa eccezione** il sardo · mio zio è **un caso a parte***
+vedi: lettura:l14, ref:r008
+ok: francoprovenzale
+parla: Dividi in categorie i tuoi amici, o i clienti del tuo bar. C'è qualcuno che fa eccezione?
+
+### Storia
+*Promemoria|il promemoria* per il direttore. Oggetto: la *tabella* non torna. = Memo to the director. Subject: the table doesn't add up.
+
+Lei mi ha chiesto di *classificare* le dodici lingue di *minoranza|la minoranza* protette dalla legge. Tre colonne: lingua, regione, Stato vicino. Un lavoro da un'ora, ha detto. Era lunedì. = You asked me to classify the twelve minority languages protected by law. Three columns: language, region, neighbouring state. An hour's work, you said. That was Monday.
+
+Con lo sloveno è andata bene: Friuli, Slovenia. Con il francese anche: Valle d'Aosta, Francia. Con il tedesco: Alto Adige, Austria. = Slovene went well: Friuli, Slovenia. So did French: Aosta Valley, France. And German: Alto Adige, Austria.
+
+Poi è arrivato il catalano. Regione: Sardegna. Stato vicino: il mare. = Then along came Catalan. Region: Sardinia. Neighbouring state: the sea.
+
+Il greco sta in Puglia e in Calabria. L'albanese in sette regioni, da cinque secoli. Il croato in tre paesi del Molise. L'occitano, che dovrebbe restare sulle Alpi, ha un paese anche in Calabria. Il francoprovenzale ne ha due vicino a Foggia. = Greek is in Puglia and Calabria. Albanian is in seven regions, and has been for five centuries. Croatian is in three villages in Molise. Occitan, which ought to stay in the Alps, also has a village in Calabria. Franco-Provençal has two near Foggia.
+
+*Fanno eccezione|fare eccezione* il ladino, il friulano e il sardo: nessuno Stato dall'altra parte. Sono di casa e basta. = Ladin, Friulian and Sardinian are the exception: no state on the other side. They're simply at home.
+
+Ho aggiunto una colonna: «Come è arrivata». A piedi, per mare, scappando, con un re. Poi un'altra: «Quando è andata via». = I've added a column: "How it got here". On foot, by sea, running away, with a king. Then another: "When it left".
+
+Direttore, adesso la tabella è larga due metri. Quell'ultima colonna, però, è facile: le *caselle|la casella* sono tutte vuote. = Sir, the table is now two metres wide. That last column, though, is easy: the boxes are all empty.
+? Perché la tabella «non torna»? {Le lingue non stanno in tre colonne | Mancano delle lingue | Il direttore l'ha persa}
+? Che cosa hanno in comune ladino, friulano e sardo? {Non sono la lingua di uno Stato vicino | Si parlano sulle Alpi | Sono arrivati per mare}
+? Che cosa vogliono dire le ultime caselle vuote? {Nessuna di quelle lingue se n'è andata | L'impiegato era stanco | Mancano i dati}
+
+### Lingua
+#### Mettere in ordine
+- ***dividersi in**: Le dodici lingue **si dividono in** due gruppi.*
+- ***comprendere**: Il primo gruppo **comprende** anche il catalano.*
+- ***fare parte di**: Il friulano **fa parte delle** lingue neolatine.*
+- ***rientrare tra**: Il greco **rientra tra** le lingue protette.*
+- ***a seconda di**: I prezzi cambiano **a seconda della** stagione.*
+---
+#### Quando non sta in nessuna casella
+- ***una specie di**: È **una specie di** torta salata.*
+- ***una via di mezzo tra**: È **una via di mezzo tra** un divano e un letto.*
+- ***fare eccezione**: Il lunedì è tutto chiuso. **Fa eccezione** il museo del pane.*
+- ***un caso a parte**: Mio zio è **un caso a parte**.* Ogni famiglia ne ha uno.
+---
+#### Le dodici, in tre famiglie
+| | |
+|---|---|
+| hanno uno Stato di là dal confine | *francese, tedesco, sloveno* |
+| sono arrivate da lontano | *albanese, greco, croato, catalano* |
+| sono di casa, senza uno Stato | *sardo, friulano, ladino, occitano, francoprovenzale* |
+
+> E il napoletano? E il siciliano? Per la legge non ci sono. Per gli studiosi sì: non sono figli dell'italiano, sono suoi fratelli. La madre è la stessa, il latino.
+
+### Parole
+il promemoria = memo, reminder [m; plurale i promemoria]
+la tabella = table, chart [f; la tabella degli orari]
+classificare = to classify, to sort [v; la classifica = league table]
+la minoranza = minority [f; il contrario è la maggioranza]
+fare eccezione = to be an exception [espr; senza fare eccezioni]
+la casella = box, square (on a form or board) [f; la casella di posta]
+
+### Esercizi
+? Le lingue protette si ___ in due gruppi. {dividono | comprendono | mescolano} = The protected languages are divided into two groups.
+? È una via di mezzo ___ un divano e un letto. {tra | di | da} = It's a cross between a sofa and a bed.
+? Il prezzo cambia a seconda ___ stagione. {della | alla | dalla} = The price changes depending on the season.
+? «Mio zio è un caso a parte.» Com'è lo zio? {Diverso da tutti gli altri | In vacanza | In tribunale} = "My uncle is a case apart." What's the uncle like?
+? La domenica è tutto chiuso. Fa ___ la farmacia. {eccezione | parte | finta} = On Sundays everything's closed. The chemist's is the exception.
+> Il friulano fa ___ delle lingue neolatine. → parte = Friulian is one of the Romance languages.
+> L'elenco ___ (comprendere) dodici lingue. → comprende = The list includes twelve languages.
+> È una ___ di torta salata, ma con il pane vecchio. → specie / sorta = It's a kind of savoury tart, but made with stale bread.
+! Il catalano appartiene le lingue protette. → appartiene le > appartiene alle = Catalan is one of the protected languages.
+~ L'albanese si parla in sette regioni da cinque secoli. = Albanian has been spoken in seven regions for five centuries.
+@ Ci sono tre tipi di viaggiatori: chi prenota, chi parte e chi racconta. → Che cosa fa chi parla? {Classifica | Si scusa | Protesta} = There are three kinds of traveller: those who book, those who go and those who tell the story.
+& catalano = Alghero | ladino = Dolomiti | croato = Tre paesi del Molise | sloveno = Friuli-Venezia Giulia | francese = Valle d'Aosta
+
+### Costruisci
+Le dodici lingue si dividono in due gruppi. | Le dodici lingue sono divise in due gruppi. = The twelve languages are divided into two groups.
+Il sardo fa parte delle lingue protette. | Il sardo rientra tra le lingue protette. | Il sardo appartiene alle lingue protette. | Il sardo è una delle lingue protette. = Sardinian is one of the protected languages.
+È una via di mezzo tra un divano e un letto. | È una via di mezzo fra un divano e un letto. = It's a cross between a sofa and a bed.
+I prezzi cambiano a seconda della stagione. | I prezzi variano a seconda della stagione. = Prices change depending on the season.
+Mio zio è un caso a parte. = My uncle is a case apart.
+Fanno eccezione il sardo e il friulano. | Il sardo e il friulano fanno eccezione. = Sardinian and Friulian are the exceptions.
+
+## 333 | Petaloso | I neologismi
+img: castelluccio
+goal: Capire come nasce una parola nuova, e inventarne una che stia in piedi.
+breve: *petalo + **-oso** = **petaloso**, come **coraggioso** · aperitivo + cena = **apericena***
+breve: *I verbi nuovi finiscono in **-are**: **postare, googlare, spoilerare**.*
+breve: *Una parola entra nel dizionario quando **la usano in tanti**.*
+vedi: ref:r008
+ok: petaloso Copparo Treccani selfie apericena googlare googlato googleato spoilerare spoilerarmi postare postato ghostare ghostato ghosted chattare taggare streaming gattosa scusosa cantautore cappuccinista
+parla: Inventa una parola italiana che non c'è e che servirebbe. Come è fatta? Chi la userebbe?
+
+### Storia
+*Colloquio|il colloquio* di lavoro numero 333. Si presenta una parola. = Job interview number 333. A word walks in.
+— Nome? = "Name?"
+— Petaloso. = "Petaloso."
+— Professione? = "Occupation?"
+— *Aggettivo|l'aggettivo*. Descrivo i fiori. = "Adjective. I describe flowers."
+— Età? = "Age?"
+— Dieci anni. In latino mi avevano già usato nel 1695, in una farmacia di Londra, ma non conta. = "Ten. They'd already used me in Latin in 1695, in a London pharmacy, but that doesn't count."
+— *Genitori|il genitore*? = "Parents?"
+— Un bambino di terza elementare, a Copparo, vicino a Ferrara. La maestra mi ha mandato all'Accademia della Crusca. Hanno risposto che ero «bello e chiaro». = "A third-year primary pupil in Copparo, near Ferrara. His teacher sent me to the Accademia della Crusca. They replied that I was 'beautiful and clear'."
+— Quindi è già nel *dizionario*. = "So you're already in the dictionary."
+— Tra i neologismi. È la *sala d'attesa* dei dizionari. = "Among the neologisms. It's the dictionaries' waiting room."
+— E perché non La fanno entrare? = "And why don't they let you in?"
+— Dicono che non decidono loro. Una parola entra quando la usano in tanti e nessuno chiede più che cosa vuol dire. = "They say it's not up to them. A word gets in when lots of people use it and nobody asks what it means any more."
+— E La usano? = "And do they use you?"
+— Per una settimana mi hanno usato in milioni. Poi è arrivato il video di un gatto. = "For a week millions of people used me. Then a cat video came along."
+— Capisco. *Le faremo sapere|le faremo sapere*. = "I see. We'll let you know."
+— Posso chiedere chi avete preso, al posto mio? = "May I ask who you've hired in my place?"
+— «Selfie». Non ha nemmeno fatto il colloquio. = "'Selfie'. Didn't even have an interview."
+? Chi cerca lavoro? {Una parola inventata da un bambino | Un giardiniere | Un maestro di Ferrara}
+? Quando entra nel dizionario una parola? {Quando la usano in tanti | Quando la inventa un poeta | Quando costa poco}
+? Che cosa vuol dire, qui, «le faremo sapere»? {Un no gentile | Un sì | Un arrivederci a domani}
+
+### Lingua
+#### Quattro modi di fabbricare una parola
+| come si fa | esempi |
+|---|---|
+| attaccare un pezzo in fondo | *petalo + -oso → **petaloso***, come *coraggioso* |
+| cucire due parole | *aperitivo + cena → **apericena** · cantante + autore → **cantautore*** |
+| prendere in prestito | ***selfie, streaming*** |
+| dare un lavoro nuovo a una parola vecchia | ***navigare**, **la rete**, **scaricare**, **il profilo*** |
+---
+#### I verbi nuovi finiscono in -are
+- ***postare** una foto · **googlare** un nome · **taggare** un amico*
+- ***spoilerare**: raccontare il finale a chi non te l'ha chiesto.*
+- ***ghostare**: sparire senza una parola.* Mio nonno, che non lo sa, dice *si è dato alla macchia*.
+- Sono tutti regolari: *io posto, tu posti, ho postato*.
+---
+#### Sta in piedi?
+Prima di usare una parola inventata, tre domande:
+- *Si capisce **da sola**?* Una stanza *gattosa* è piena di gatti: sì.
+- ***Serve** a qualcosa?* Se c'è già una parola, la nuova deve fare di più.
+- *La userebbe **anche qualcun altro**?* Se la usi solo tu, è un soprannome.
+
+> *Apericena*: metà degli italiani dice che è una parola orribile. Spesso lo dice durante un'apericena.
+
+### Parole
+il colloquio = interview; talk [m; un colloquio di lavoro]
+l'aggettivo = adjective [m; petaloso, coraggioso]
+il genitore = parent [m; i genitori]
+il dizionario = dictionary [m; anche il vocabolario]
+la sala d'attesa = waiting room [f; dal medico, in stazione]
+le faremo sapere = we'll let you know (formal) [espr; tra amici: ti faccio sapere]
+
+### Esercizi
+? «Petaloso» è costruito come ___. {coraggioso | petardo | tulipano} = "Petaloso" is built like "coraggioso".
+? Un aperitivo così ricco che poi non ceni è ___. {un'apericena | un antipasto | un pranzo al sacco} = An aperitif so generous that you don't have dinner afterwards is an "apericena".
+? Quale di questi verbi è un neologismo? {Spoilerare | Raccontare | Passeggiare} = Which of these verbs is a neologism?
+? «Mi ha ghostato.» Che cosa è successo? {È sparito senza dire niente | Mi ha fatto paura | Mi ha fotografato} = "He ghosted me." What happened?
+? Le faremo ___: se non La chiamiamo entro lunedì, vuol dire no. {sapere | conoscere | capire} = We'll let you know: if we don't call you by Monday, it means no.
+> Scrive le sue canzoni e le canta: è un ___. → cantautore = He writes his songs and sings them: he's a singer-songwriter.
+> Ieri ho ___ (postare) la foto del cane, e oggi è famoso. → postato = Yesterday I posted the photo of the dog, and today he's famous.
+> Una parola entra nel dizionario quando la usano ___ tanti. → in = A word gets into the dictionary when lots of people use it.
+! Ho googleato il suo nome e non ho trovato niente. → googleato > googlato = I googled his name and found nothing.
+~ Non decidono loro quali parole entrano nel dizionario. = They don't decide which words get into the dictionary.
+@ La ringraziamo di essere venuto. Le faremo sapere. → Dove siamo? {A un colloquio di lavoro | Al ristorante | Dal parrucchiere} = Thank you for coming. We'll let you know.
+& petaloso = Nome + un pezzo in fondo | apericena = Due parole cucite | selfie = Prestito | navigare = Parola vecchia, lavoro nuovo
+
+### Costruisci
+Una parola entra nel dizionario quando la usano tutti. | Una parola entra nel dizionario quando tutti la usano. = A word gets into the dictionary when everyone uses it.
+Non spoilerarmi il finale! | Non mi spoilerare il finale! | Non raccontarmi il finale! = Don't spoil the ending for me! (to a friend)
+Le faremo sapere. | Le faremo sapere! = We'll let you know. (formal)
+È una parola che si capisce da sola. = It's a word that explains itself.
+È sparito senza dire niente. | È sparito senza dire nulla. = He disappeared without saying anything.
+Nessuno mi ha chiesto che cosa volesse dire. | Nessuno mi ha chiesto che cosa vuol dire. | Nessuno mi ha chiesto cosa volesse dire. | Nessuno mi ha chiesto cosa vuol dire. = Nobody asked me what it meant.
+
+## 334 | Quando era vietato il Lei | Tu, Lei, voi: gli allocutivi
+img: piazzaspagna
+goal: Scegliere tra tu, Lei e voi, passare dall'uno all'altro e cavarsela quando non si sa.
+breve: ***darsi del tu** · **Possiamo darci del tu?** · siamo **passati al tu***
+breve: *Lei, signore, è **stato** gentilissimo. **La** ringrazio. **Le** telefono domani.*
+breve: *Mi ha dato **del tu** (fa piacere) · mi ha dato **del bugiardo** (no)*
+vedi: cultura:c04, gym:g13
+parla: Nella tua lingua, come si capisce se due persone sono amiche? E quando si passa da «signora» al nome?
+
+### Storia
+I miei nonni si sono sposati per colpa di un *pronome|il pronome*. = My grandparents got married because of a pronoun.
+
+Roma, ufficio postale, 1938. Il *regime* ha deciso che il Lei è straniero e servile: d'ora in poi si dice voi. Il direttore mette un *salvadanaio* sul bancone: chi sbaglia paga dieci *centesimi|il centesimo*. Dopo un mese è pieno. Li ha messi quasi tutti lui. = Rome, a post office, 1938. The regime has decided that "Lei" is foreign and servile: from now on people say "voi". The manager puts a money box on the counter: anyone who gets it wrong pays ten centesimi. After a month it's full. He put nearly all of them in himself.
+
+Una rivista per signore che si chiama «Lei» cambia nome, per prudenza. = A ladies' magazine called "Lei" changes its name, to be on the safe side.
+
+Mio nonno sta allo sportello tre, mia nonna al quattro. Si danno del Lei da due anni. Con il voi gli sembra di parlare a una folla. = My grandfather is at counter three, my grandmother at counter four. They've been calling each other "Lei" for two years. With "voi" he feels as if he's talking to a crowd.
+«Voi avete un francobollo?» = "Do you have a stamp?"
+«Noi chi?» risponde lei, e si volta a guardare. = "We who?" she answers, and turns round to look.
+
+Una sera mia nonna rilegge la circolare. *Vieta|vietare* il Lei. Ordina il voi. Del tu non dice niente. = One evening my grandmother rereads the circular. It forbids "Lei". It orders "voi". About "tu" it says nothing.
+
+«Allora» dice, con dieci centesimi già in mano, nel caso «ci *diamo del tu|darsi del tu*?» = "Well then," she says, with ten centesimi already in her hand, just in case, "shall we say 'tu'?"
+
+Quella moneta ce l'ho io. Nel salvadanaio non ci è mai finita. = I have that coin. It never ended up in the money box.
+
+(I nonni sono inventati. Il divieto e la rivista no.) = (The grandparents are invented. The ban and the magazine aren't.)
+? Che cosa si vieta, nel 1938? {Di dare del Lei | Di dare del tu | Di sposarsi in ufficio}
+? Perché il salvadanaio si riempie? {Il direttore sbaglia di continuo | I clienti sono generosi | I nonni pagano troppo}
+? Perché la nonna può proporre il tu? {Il regolamento non ne parla | È la più giovane | Il direttore è d'accordo}
+
+### Lingua
+#### Dare e darsi
+- ***dare del tu a** qualcuno · **dare del Lei a** qualcuno · **darsi** del tu*
+- ***Possiamo darci del tu?** · **Dammi pure del tu!***
+- Chi lo propone? Di solito il più anziano, o chi conta di più. Tra ragazzi non si chiede: si fa.
+- *Dopo la cena **siamo passati al tu**.*
+- Attenzione: *mi ha dato **del bugiardo**, **dello stupido*** è un insulto. Tutto dipende dalla parola che viene dopo.
+---
+#### Il Lei è una signora, anche se è un signore
+| | signora | signore |
+|---|---|---|
+| chi fa l'azione | *Lei è **stata** gentilissima* | *Lei è **stato** gentilissimo* |
+| oggetto | ***La** ringrazio* | ***La** ringrazio* |
+| *a Lei* | ***Le** telefono domani* | ***Le** telefono domani* |
+- A più persone, oggi, si dice ***voi***. *Loro* resta nei ristoranti molto cari.
+- Al Sud il *voi* a una persona sola è ancora vivo, e affettuoso: *Nonna, **voi** che dite?*
+---
+#### E se non so che cosa usare?
+Costruisci la frase senza. Funziona con tutti:
+- ***Com'è andato il viaggio?** · **Tutto bene?** · **Che bella giornata!***
+- ***Si può?** · **Un caffè?***
+
+> Un italiano può andare avanti così per anni, con la vicina di sopra. Poi un giorno uno dei due sbaglia, ed è fatta.
+
+### Parole
+il pronome = pronoun [m; io, tu, Lei]
+il regime = regime [m; il regime fascista]
+il salvadanaio = money box, piggy bank [m; rompere il salvadanaio]
+il centesimo = cent, centesimo [m; costare un centesimo]
+vietare = to forbid, to ban [v; vietato entrare]
+darsi del tu = to call each other «tu», to be on first-name terms [espr; darsi del Lei]
+
+### Esercizi
+? Lavoriamo insieme da un anno: possiamo ___ del tu? {darci | dirci | farci} = We've worked together for a year: can we use "tu"?
+? «Dopo la cena siamo passati al tu.» E prima, che cosa si davano? {Del Lei | Del bugiardo | Appuntamento} = "After dinner we switched to tu." And before that?
+? Mi ha dato ___ bugiardo davanti a tutti! {del | dal | al} = He called me a liar in front of everyone!
+? Signor Conti, ___ telefono domani mattina. {Le | La | Gli} = Mr Conti, I'll phone you tomorrow morning.
+? Non sai se dare del tu o del Lei. Quale domanda va bene con tutti? {Com'è andato il viaggio? | Come stai? | Come sta?} = You don't know whether to use "tu" or "Lei". Which question works with everybody?
+> Signora, ___ (ringraziare, io) della pazienza. → La ringrazio = Madam, thank you for your patience.
+> Sono vicini da dieci anni e si danno ancora del ___: che formali! → Lei = They've been neighbours for ten years and they still use "Lei": how formal!
+> Dammi pure ___ tu: ho solo trent'anni. → del = Do call me "tu": I'm only thirty.
+! Signora Bianchi, gli posso offrire un caffè? → gli posso > Le posso = Mrs Bianchi, may I offer you a coffee?
+~ Con il voi gli sembra di parlare a una folla. = With "voi" he feels as if he's talking to a crowd.
+@ Avvocato, La disturbo solo un minuto. → Come si parlano? {Si danno del Lei | Si danno del tu | Non si parlano} = Mr Rossi, I'll only take a minute of your time.
+& a un amico = Ci vediamo stasera? | a un cliente = Posso aiutarLa? | alla nonna, a Napoli = Voi che dite? | a un gruppo di turisti = Seguitemi, per favore!
+
+### Costruisci
+Possiamo darci del tu? | Ci possiamo dare del tu? | Potremmo darci del tu? = Can we call each other «tu»?
+Si danno del Lei da vent'anni. | Da vent'anni si danno del Lei. = They've been calling each other «Lei» for twenty years.
+Mi ha dato del bugiardo davanti a tutti. | Davanti a tutti mi ha dato del bugiardo. = He called me a liar in front of everyone.
+La ringrazio della pazienza. | La ringrazio per la pazienza. | Grazie della pazienza. | Grazie per la pazienza. | La ringrazio per la Sua pazienza. | La ringrazio della Sua pazienza. = Thank you for your patience. (formal)
+Dopo la cena siamo passati al tu. | Dopo cena siamo passati al tu. | Siamo passati al tu dopo cena. | Siamo passati al tu dopo la cena. = After dinner we switched to «tu».
+Si sono sposati per colpa di un pronome. | Si sposarono per colpa di un pronome. | Si sono sposati a causa di un pronome. = They got married because of a pronoun.
+
+## 335 | Parlare con le mani | Le parole intraducibili
+img: pantheon
+goal: Spiegare una parola che non ha traduzione, senza fingere che ce l'abbia.
+breve: ***l'abbiocco**: il sonno dopo un pranzo importante · **la gattara** · **struggente***
+breve: ***Hai presente quando…? Ecco.** · **È un misto di** gioia e malinconia.*
+breve: ***ti voglio bene** non è **ti amo***
+vedi: cultura:c03, luogo:pantheon
+ok: abbiocco gattara dai come on go really stop it you're you welcome after ahead can help so well in that case back then I
+parla: Scegli una parola della tua lingua che in italiano non c'è. Spiegala con un esempio, un gesto e un paragone.
+
+### Storia
+Per dire il mio nome, mio nonno si tocca due volte la guancia. È il mio *segno*: me l'ha dato lui, perché lì ho una *fossetta*. Nella lingua dei segni i nomi si possono scrivere lettera per lettera, ma tra amici si regalano. = To say my name, my grandfather touches his cheek twice. It's my sign: he gave it to me, because I have a dimple there. In sign language names can be spelt out letter by letter, but among friends they are given as presents.
+
+Mio nonno è *sordo*. A scuola le maestre lo facevano sedere sulle mani. Un *congresso*, a Milano, nel 1880, aveva deciso che i bambini sordi dovevano parlare con la bocca. Lui parlava lo stesso, sotto il banco. Dice che sono state le chiacchiere più belle della sua vita. = My grandfather is deaf. At school the teachers made him sit on his hands. A congress in Milan, in 1880, had decided that deaf children had to speak with their mouths. He talked all the same, under the desk. He says those were the best chats of his life.
+
+Il 19 maggio 2021 una legge ha riconosciuto la lingua dei segni italiana. Eravamo in piazza, davanti al Parlamento. Quando è arrivata la notizia, tutti hanno alzato le mani e le hanno fatte girare nell'aria, come *foglie|la foglia*. È così che si applaude. Centinaia di mani, e nessun *rumore*. = On 19 May 2021 a law recognised Italian Sign Language. We were in the square, in front of Parliament. When the news came, everyone raised their hands and made them turn in the air, like leaves. That's how you applaud. Hundreds of hands, and not a sound.
+
+Lui mi ha fatto un segno che non conoscevo. Somiglia a «finalmente», ma dentro ci sono anche la maestra, il banco e settant'anni. Gli ho chiesto come si traduce. = He made a sign I didn't know. It looks like "at last", but inside it there are also the teacher, the desk and seventy years. I asked him how you translate it.
+
+Mi ha toccato la fossetta. «Non si traduce» ha detto, con le mani. «Si aspetta.» = He touched my dimple. "You don't translate it," he said, with his hands. "You wait for it."
+
+(Il nonno è inventato. Il congresso e la legge no.) = (The grandfather is invented. The congress and the law aren't.)
+? Che cos'è, per lui, il nome della nipote? {Un tocco sulla guancia | Una lettera dell'alfabeto | Un applauso}
+? Perché a scuola lo facevano sedere sulle mani? {Per impedirgli di usare i segni | Perché disegnava sul banco | Perché faceva freddo}
+? Come si applaude in quella piazza? {Facendo girare le mani in aria | Battendo i piedi | Gridando}
+
+### Lingua
+#### Parole che non hanno una traduzione
+| | |
+|---|---|
+| ***l'abbiocco*** | il sonno che ti prende dopo un pranzo importante |
+| ***la gattara*** | la signora che dà da mangiare ai gatti di tutta la strada |
+| ***il menefreghista*** | uno a cui non importa di niente, e se ne vanta |
+| ***struggente*** | bello e triste insieme, tanto da fare male |
+| ***commuoversi*** | avere gli occhi lucidi, anche per una cosa bella |
+| ***ti voglio bene*** | si dice alla mamma, a un figlio, a un amico: non è *ti amo* |
+---
+#### Spiegare senza tradurre
+- ***Hai presente quando** mangi troppo e ti si chiudono gli occhi? **Ecco.***
+- ***È un misto di** gioia e malinconia.*
+- ***Si dice di** chi non si preoccupa di niente.*
+- ***Non è proprio** tristezza, **è più** una dolcezza che fa male.*
+- *In inglese **ci vorrebbe** una frase intera.*
+---
+#### Una parola, troppe traduzioni
+| | |
+|---|---|
+| ***dai!*** | come on! · go on! · really? · stop it! |
+| ***prego*** | you're welcome · after you · go ahead · can I help you? |
+| ***allora*** | so · well · in that case · back then |
+
+> Le parole non si traducono. Si spiegano, si regalano, oppure si aspettano.
+
+### Parole
+il segno = sign, mark [m; la lingua dei segni]
+la fossetta = dimple [f; una piccola fossa]
+sordo = deaf [agg; sordo da un orecchio]
+il congresso = congress, conference [m; un congresso di medici]
+la foglia = leaf [f; le foglie secche]
+il rumore = noise [m; fare rumore; rumoroso]
+
+### Esercizi
+? Dopo le lasagne ti si chiudono gli occhi: è ___. {l'abbiocco | la fossetta | il rimpianto} = After the lasagne your eyes start closing: it's the "abbiocco".
+? «Ti voglio bene.» A chi si può dire? {A un'amica, a un figlio, alla nonna | Solo al fidanzato | Solo al direttore} = "Ti voglio bene." Who can you say it to?
+? «Prego!», davanti a una porta aperta, che cosa vuol dire? {Passi pure | Grazie | Vietato entrare} = "Prego!" in front of an open door: what does it mean?
+? Una musica bella e triste insieme, da fare male, è ___. {struggente | stridula | sorridente} = Music that's beautiful and sad at once, so much that it hurts, is "struggente".
+? Non è proprio paura, è ___ di paura e curiosità. {un misto | un paio | un turno} = It isn't exactly fear, it's a mixture of fear and curiosity.
+> Hai ___ quando cerchi gli occhiali e ce li hai in testa? Ecco. → presente = You know when you're looking for your glasses and they're on your head? Exactly that.
+> Al matrimonio della figlia si è ___ (commuoversi) fino alle lacrime. → commosso / commossa = At his daughter's wedding he was moved to tears.
+> «Menefreghista» si ___ di chi non si preoccupa di niente. → dice = "Menefreghista" is said of someone who doesn't care about anything.
+! Ti amo, nonna: sei la migliore. → Ti amo > Ti voglio bene = I love you, Gran: you're the best.
+~ In inglese ci vorrebbe una frase intera per dirlo. = In English you'd need a whole sentence to say it.
+@ Dai, non ci credo! → Che cosa vuol dire «dai», qui? {Davvero? | Dammi qualcosa | Sbrigati} = No way, I don't believe it!
+& l'abbiocco = Dopo il pranzo di Natale | la gattara = Con una scatoletta in ogni tasca | il menefreghista = «Non è un problema mio» | commuoversi = Al cinema, con il fazzoletto
+
+### Costruisci
+Hai presente quando mangi troppo e ti addormenti? = You know when you eat too much and fall asleep? (to a friend)
+Ti voglio bene, nonna. | Nonna, ti voglio bene. | Ti voglio bene, nonna! | Nonna, ti voglio bene! = I love you, Gran.
+È un misto di gioia e malinconia. | È un misto di gioia e di malinconia. = It's a mixture of joy and melancholy.
+Mi commuovo sempre ai matrimoni. | Ai matrimoni mi commuovo sempre. | Ai matrimoni mi commuovo ogni volta. = I'm always moved at weddings.
+Centinaia di mani e nessun rumore. | Centinaia di mani, e nessun rumore. = Hundreds of hands, and not a sound.
+Non si traduce, si aspetta. | Non si traduce: si aspetta. = You don't translate it, you wait for it. (use «si»)
+
+## 336 | Ripasso della settimana 48
+img: pontevecchio
+ok: abbiocco Leeds
+
+### Romanzo | 48 | Montaggio | Firenze
+Nella bottega di Andrea c'erano diciannove scatole, un litro di caffè e nessuna sedia libera. = In Andrea's workshop there were nineteen boxes, a litre of coffee and no free chairs.
+C'era anche la numero sei, quella che era finita sott'acqua a Venezia. Aveva salvato quaranta secondi, ma erano gli ultimi. = There was number six too, the one that had ended up under water in Venice. He had saved forty seconds of it, but they were the last ones.
+
+«In fondo a ogni nastro ci sono poche note» disse. «Sempre diverse. Pensavamo che fossero un saluto.» Aprì il quaderno di Siracusa e lo girò verso mio padre. «Queste sono le note della grotta. Le ho scritte quella sera.» = "At the end of every tape there are a few notes," he said. "Always different. We thought they were a goodbye." He opened the notebook from Syracuse and turned it towards my father. "These are the notes from the cave. I wrote them down that evening."
+
+Tagliò la fine di ogni copia e attaccò i pezzi uno dietro l'altro, in ordine di numero. Ci mise tutta la notte. Mio padre dormiva con la testa sul banco. Alle cinque Andrea premette un tasto. = He cut off the end of each copy and joined the pieces one after another, in number order. It took him all night. My father was asleep with his head on the workbench. At five Andrea pressed a key.
+
+Cinque note, e dietro il rumore di un fiume. Altre quattro, e la neve. Poi un porto, una fila di campane, un temporale, il vento della Barbagia. La melodia attraversava l'Italia senza prendere fiato. = Five notes, and behind them the sound of a river. Four more, and the snow. Then a harbour, a string of bells, a storm, the wind of the Barbagia. The melody crossed Italy without stopping for breath.
+
+Mio padre alzò la testa. «È la mamma» disse. «È la mamma che stende i panni.» = My father raised his head. "It's Mum," he said. "It's Mum hanging out the washing."
+
+Poi la musica si fermò. Si fermò proprio lì, dove si fermava lei. = Then the music stopped. It stopped right there, where she used to stop.
+«Manca la fine.» = "The end is missing."
+«La fine ce l'ha lui» disse Andrea. = "He's got the end," said Andrea.
+
+Alle sette squillò il telefono. Era Gavino, che aveva ritrovato l'agenda del '99 sotto una pila di dischi. = At seven the phone rang. It was Gavino, who had found his 1999 diary under a pile of records.
+«Avete da scrivere? Torino. Corso Casale 56. Secondo piano.» = "Have you got something to write with? Turin. Corso Casale 56. Second floor."
+
+Nessuno parlò. Io rividi una casa gialla, una sera di gennaio, una persiana al secondo piano e qualcuno, dietro, che fischiettava. Poche note, sempre le stesse. = Nobody spoke. I saw again a yellow house, an evening in January, a shutter on the second floor and someone, behind it, whistling. A few notes, always the same ones.
+Il primo giorno. Ero stata sotto la sua finestra il primo giorno. = The first day. I had been under his window on the first day.
+? Che cosa fa Andrea con i nastri? {Unisce le note finali in ordine | Li cancella | Li spedisce a Gavino}
+? Che cosa riconosce David? {La canzone di sua madre | La voce di Valli | Il porto di Genova}
+? Che cosa manca alla melodia? {Il finale | L'inizio | La bobina numero sei}
+? Che cosa capisce Emma alla fine? {Che Tommaso abita nella casa di corso Casale | Che Gavino ha sbagliato | Che Tommaso è a Firenze}
+
+### Costruisci
+Manca la fine. | Manca il finale. = The end is missing.
+Ci ha messo tutta la notte. | Ci mise tutta la notte. = It took him all night.
+Pensavamo che fossero un saluto. | Credevamo che fossero un saluto. = We thought they were a goodbye.
+Avete da scrivere? | Avete qualcosa per scrivere? = Have you got something to write with? (to several people)
+Si fermò proprio dove si fermava lei. | Si fermò proprio lì, dove si fermava lei. | Si è fermata proprio dove si fermava lei. = It stopped right where she used to stop. (the music)
+La melodia attraversava l'Italia senza prendere fiato. = The melody crossed Italy without stopping for breath.
+
+### Tocca a te | La tua autobiografia linguistica
+it: Racconta la tua vita attraverso le lingue: quella di casa, quelle di scuola, l'italiano. Da 150 a 220 parole.
+en: Tell the story of your life through languages: the one at home, those you learned at school, Italian. From 150 to 220 words.
+- La prima parola italiana che ricordi, e dove l'hai sentita.
+- Chi ti ha insegnato qualcosa, e come (imparare a, insegnare a).
+- Un malinteso, o un errore che non farai più.
+- Una parola che non riesci a tradurre, spiegata con un esempio.
+modello: La mia prima lingua è l'inglese, ma la prima parola che ricordo è «sbrigati», e me la diceva mia zia Ines, che era di Bari. Per anni ho creduto che fosse il mio nome. A scuola sono stata portata per tutto tranne che per il francese: la professoressa mi dava del Lei, e io mi voltavo a cercare qualcuno. L'italiano l'ho imparato tardi, a trent'anni, a mie spese: il primo giorno a Bologna ho chiesto una pizza con i peperoni e mi sono arrivati i peperoni. A parlare mi ha insegnato il mio vicino di casa, che ripeteva tutto due volte, la seconda più forte, come se il problema fossero le mie orecchie. Oggi sogno in italiano, soprattutto quando ho fame. Il mio accento è una via di mezzo tra Leeds e il tram numero 11. C'è una parola che non riesco a tradurre alla mia famiglia: abbiocco. Hai presente la domenica alle tre, quando nessuno parla più e il cane russa? Ecco. In inglese ci vorrebbe una frase intera, e intanto passa il sonno.
