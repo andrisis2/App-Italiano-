@@ -2,15 +2,15 @@
 
 | Settimane | Stato |
 |---|---|
-| 1–33 (dal Piemonte a Napoli, giorni 1–231) | scritte, controllate, provate |
-| 34–52 | da scrivere seguendo `PROGRAMMA.md` |
+| 1–34 (dal Piemonte a Pompei, giorni 1–238) | scritte, controllate, provate |
+| 35–52 | da scrivere seguendo `PROGRAMMA.md` |
 
 Come si va avanti: si legge il blocco della settimana in `PROGRAMMA.md`, si scrive `corso/sNN.txt`
 (modello di stile: le settimane già scritte), si lancia `python3 tools/build_corso.py --solo NN` finché
 non ci sono avvisi, si prova nel browser, si fa commit di sorgenti e `corso.json` e si aggiorna questa
 tabella.
 
-## Fili del romanzo da tenere in mano (dopo l'episodio 33)
+## Fili del romanzo da tenere in mano (dopo l'episodio 34)
 - Emma ha le bobine 1–9 (la 6 è ancora in restauro da Andrea), 11 e 12; la 10 ce l'ha Valli, ma le sue sei note
   Andrea le ha registrate da fra Ginepro. Dal 20 in poi Emma e Andrea si danno del tu.
 - Ogni nastro comincia con «Adesso tocca a te» e finisce con poche note fischiate, sempre diverse (ep. 18).
@@ -33,6 +33,9 @@ tabella.
   e mezzo a **registrare matrimoni** («le promesse vanno conservate bene, perché la gente se le dimentica»). Bobina 14 bruciata da un
   lato (candela davanti a Sant'Antonio): la legge Andrea nell'ep. 34. Della scritta «Partita» don Ciro dice: «Questa mano non era
   cattiva. Tremava.» Il telefono di Adele squilla a vuoto.
+- **Ep. 34 (Ercolano)**: Andrea «legge» la 14 con la polvere di ferro: l'andata è salva (voce, silenzio, quattro note fischiate); del ritorno,
+  bruciato, restano **sei secondi del '62–'63**: una campana, una donna che canta, un prete («…Tommaso…»), «Viva gli sposi!».
+  Emma teme che si sia sposato (ep. 35: lo dicono tutti; ep. 36: era il testimone).
 - Il messaggio della nonna dura un minuto e venti (ep. 22) e si ascolta solo nell'ep. 52.
 - Calendario: 25–29 settembre, 30–32 ottobre, 33–36 ottobre/novembre, 37–40 novembre, 41–44 Sicilia, 45–46 dicembre,
   47 Bedford, 48 Firenze, 49–52 Torino fino al 31 dicembre 2026.
@@ -44,4 +47,5 @@ Castello, 157 Recanati, 158 Rossini, 159 Montessori, 160 Fabriano, 162 Ancona, 1
 Ascoli, 166 Sibilla, 171 via Appia, 187 piazza Navona, 188 Pasquino, 190 Porta Pia, 193 Pasolini, 194 Testaccio,
 199 Agro Pontino, 200 Montecassino, 201 e 203 Ventotene, 205 Collemaggio, 206 Sulmona, 207 D'Annunzio, 208 e 210 L'Aquila,
 209 l'orso, 211 Fontamara (Marsica), 212 Fucino, 213 trabocchi, 214 Marcinelle, 217 Scanno, 218–219 e 221–224 Molise (223 Civita va bene), 225 Castel dell'Ovo, 226 università,
-227 piazza Mercato, 228 San Carlo, 229–230 Spaccanapoli o un vicolo.
+227 piazza Mercato, 228 San Carlo, 229–230 Spaccanapoli o un vicolo,
+235 Ercolano, 236 Pozzuoli (Serapeo), 237 Duomo di Napoli.

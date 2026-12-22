@@ -1,0 +1,547 @@
+# Settimana 34 | Sotto il Vesuvio | Suspense, signs and notices, explaining a process, discovering, alarm and caution, superstition and good wishes | Campania
+
+## 232 | L'ultimo giorno di Pompei | Quand'ecco, di colpo: la suspense
+img: pompei
+goal: Tenere chi legge con il fiato sospeso: sfondo, silenzio, colpo.
+breve: Lo sfondo all'imperfetto, il colpo al passato remoto: *Dormivamo. **Di colpo** la terra **tremò**.*
+breve: ***Quand'ecco** (**che**)* · ***a un tratto*** · ***all'improvviso***
+breve: ***Fare in tempo a***: *Feci appena **in tempo a** uscire.*
+vedi: gym:g07, gym:g12, luogo:pompei, luogo:vesuvio
+parla: Racconta una notte di temporale. Fermati proprio un attimo prima del momento più importante.
+
+### Storia
+Avevo diciassette anni e un compito da finire. = I was seventeen and I had homework to finish.
+
+Eravamo a Miseno, dall'altra parte del *golfo*. Verso l'una mia madre indicò una nuvola: aveva la forma di un *pino*, con il tronco e i rami. Mio zio, che comandava la flotta, fece preparare una nave. «Vieni?» «Devo studiare» risposi. Partì. = We were at Misenum, on the other side of the gulf. Towards one o'clock my mother pointed to a cloud: it was shaped like a pine tree, with a trunk and branches. My uncle, who commanded the fleet, had a ship made ready. "Coming?" "I have to study," I answered. He left.
+
+Quella notte la terra tremava, ma dalle nostre parti tremava spesso. *Di colpo* i muri cominciarono a muoversi. Corremmo in cortile. E io che feci? Chiesi un libro di storia e mi misi a prendere appunti. = That night the earth was shaking, but where we lived it often shook. All of a sudden the walls began to move. We ran into the courtyard. And what did I do? I asked for a history book and started taking notes.
+
+All'alba uscimmo dalla città. I carri andavano avanti e indietro da soli. *Quand'ecco* che il mare si ritirò, come *risucchiato|risucchiare*, e lasciò i pesci sulla sabbia. = At dawn we left the city. The carts were rolling back and forth on their own. When suddenly the sea drew back, as if sucked away, and left the fish on the sand.
+«Corri» disse mia madre. «Io sono vecchia.» Le presi la mano. *Facemmo appena in tempo a|fare in tempo a* sederci e venne il buio: non una notte senza luna, ma una stanza chiusa quando si spegne la luce. = "Run," said my mother. "I'm old." I took her hand. We only just had time to sit down, and darkness came: not a moonless night, but a closed room when the light goes out.
+
+Qualcuno pregava gli dei. Qualcuno gridava che gli dei non c'erano più. = Some were praying to the gods. Some were shouting that there were no gods any more.
+
+Poi tornò la luce. Tutto era bianco di cenere, come di neve. = Then the light came back. Everything was white with ash, as if with snow.
+Mio zio lo trovarono due giorni dopo, sulla spiaggia di Stabia. Sembrava uno che dorme. = They found my uncle two days later, on the beach at Stabiae. He looked like a man asleep.
+? Perché il ragazzo non partì con lo zio? {Voleva finire di studiare | Aveva paura del mare | Glielo vietò la madre}
+? Che cosa fece mentre la terra tremava? {Prese appunti da un libro | Preparò una nave | Salì sul Vesuvio}
+? Che cosa era successo allo zio? {Era morto | Si era addormentato | Era tornato a Miseno}
+
+### Lingua
+#### Sfondo e colpo
+Lo **sfondo** va piano, all'imperfetto. Il **colpo** arriva al passato remoto, con una parola che spinge:
+
+| | |
+|---|---|
+| **di colpo** · **a un tratto** · **all'improvviso** | *Dormivamo. **Di colpo** si spense la luce.* |
+| **quand'ecco** (**che**) | *Stavo per uscire, **quand'ecco che** squillò il telefono.* |
+| **proprio allora** | ***Proprio allora** si aprì la porta.* |
+---
+#### Per un soffio
+- ***fare appena in tempo a*** + infinito: *Feci **appena in tempo a** chiudere la finestra.*
+- ***non** … **ancora** … **che***: ***Non** avevamo **ancora** finito **che** cominciò a piovere.*
+- ***per un pelo***: *Abbiamo preso il treno **per un pelo**.*
+---
+#### Il freno
+La suspense non è velocità: è ritardo.
+- Frasi corte. *Un passo. Un altro. Poi più niente.*
+- Prima il segno, poi la cosa: *Qualcosa mi toccò la spalla. Era una mano.*
+
+> Questa storia viene da due lettere vere, che Plinio il Giovane scrisse allo storico Tacito. I manoscritti dicono 24 agosto del 79; molte prove trovate negli scavi fanno pensare all'autunno.
+
+### Parole
+di colpo = all of a sudden [avv]
+quand'ecco = when suddenly [espr; quand'ecco che…]
+il golfo = gulf, bay [m]
+il pino = pine tree [m; la pigna è il frutto]
+risucchiare = to suck back, to suck in [v]
+fare in tempo a = to manage in time to, to have time to [espr; + infinito]
+
+### Esercizi
+? Dormivamo tutti. ___ si accese una luce. {Di colpo | Di solito | Di rado} = We were all asleep. All of a sudden a light came on.
+? Stavo per uscire, ___ squillò il telefono. {quand'ecco che | affinché | anziché} = I was about to go out when suddenly the phone rang.
+? Feci appena in tempo ___ salire sul treno. {a | di | da} = I only just had time to get on the train.
+? Non avevamo ancora mangiato ___ cominciò a piovere. {che | affinché | benché} = We hadn't even eaten when it started raining.
+? Quale frase tiene con il fiato sospeso? {«Qualcosa mi toccò la spalla.» | «Mio fratello mi toccò la spalla.» | «Ho mal di spalla.»} = Which sentence keeps you in suspense?
+> Il verbo (passato remoto): Di colpo il mare si ___ (ritirare). → ritirò = All of a sudden the sea drew back.
+> Una preposizione: Ho preso l'autobus ___ un pelo. → per = I caught the bus by a whisker.
+> Una parola: Hai fatto in ___ a salutarla? → tempo = Did you manage to say goodbye to her in time?
+! Stavo per addormentarmi, quand'ecco che il gatto saltava sul letto. → saltava > saltò / salta = I was about to fall asleep when suddenly the cat jumped on the bed.
+~ Facemmo appena in tempo a uscire dalla città. = We only just had time to get out of the city.
+@ Non aveva ancora chiuso la porta che qualcuno bussò. → Quando bussarono? {Subito dopo | Il giorno dopo | Un'ora prima} = He hadn't even shut the door when someone knocked.
+& lo sfondo = Dormivamo tutti | il colpo = Di colpo tremò la terra | il freno = Un passo. Un altro. | il sollievo = Era solo il gatto
+
+### Costruisci
+Di colpo i muri cominciarono a muoversi. | All'improvviso i muri cominciarono a muoversi. | A un tratto i muri cominciarono a muoversi. | Di colpo i muri iniziarono a muoversi. = All of a sudden the walls began to move. (novel)
+Stavamo per uscire, quand'ecco che si spense la luce. | Stavamo per uscire, quand'ecco che la luce si spense. = We were about to go out when suddenly the light went off. (novel)
+Feci appena in tempo a prendere il treno. | Ho fatto appena in tempo a prendere il treno. = I only just had time to catch the train.
+Non avevo ancora finito che cominciò a piovere. | Non avevo ancora finito quando cominciò a piovere. | Non avevo ancora finito che iniziò a piovere. | Non avevo ancora finito che ha cominciato a piovere. = I hadn't even finished when it started raining.
+Il mare si ritirò e lasciò i pesci sulla sabbia. = The sea drew back and left the fish on the sand. (novel)
+Qualcosa mi toccò la spalla: era una mano. | Qualcosa mi toccò una spalla: era una mano. = Something touched my shoulder: it was a hand. (novel) // Prima il segno, poi la cosa.
+
+## 233 | I muri parlano | Vietato, si prega di: avvisi e cartelli
+img: pompei
+goal: Leggere i cartelli come un italiano, e scriverne uno che funzioni.
+breve: Vietare: ***Vietato** entrare* · ***Divieto di** sosta* · ***Non calpestare** l'erba*
+breve: Chiedere: ***Si prega di** bussare* · ***Siete pregati di** aspettare*
+breve: Promettere: ***Chi** lo trova **riceverà** una ricompensa.*
+vedi: gym:g08, ref:r005, luogo:pompei
+ok: Cave, canem
+parla: Inventa tre cartelli per casa tua: uno per gli ospiti, uno per il gatto, uno per il frigorifero.
+
+### Storia
+Pompei, autunno del 79. Gli ultimi messaggi. = Pompeii, autumn AD 79. The latest messages.
+
+SMARRITO. Dalla bottega è *sparito|sparire* un vaso di bronzo. Chi lo riporta riceverà sessantacinque sesterzi. = LOST. A bronze jar has vanished from the shop. Whoever brings it back will receive sixty-five sesterces.
+
+AMORE. Successo il tessitore ama Iris, la schiava dell'ostessa. Lei non lo guarda nemmeno. Firmato: un rivale. = LOVE. Successus the weaver loves Iris, the innkeeper's slave. She doesn't even look at him. Signed: a rival.
+Risposta, più sotto: «*Invidioso*! Lascia stare chi è più bello di te.» = Reply, further down: "You're just jealous! Leave better-looking men alone."
+
+RECENSIONE. «Oste, vendi acqua, e il vino buono te lo bevi tu.» = REVIEW. "Innkeeper, you sell water, and drink the good wine yourself."
+
+ELEZIONI. «Votate Vazia! Ve lo chiedono tutti i *dormiglioni|il dormiglione*.» Pare che l'abbiano scritto i suoi avversari. = ELECTIONS. "Vote for Vatia! All the sleepyheads are asking you to." Apparently his opponents wrote it.
+
+CARTELLO. «*Vietato* fare i bisogni qui. Chi lo fa se la vedrà con Giove.» = SIGN. "It is forbidden to relieve yourself here. Anyone who does will have Jupiter to deal with."
+ALTRO CARTELLO. «Questo non è un posto per *perdigiorno|il perdigiorno*. Circolare!» = ANOTHER SIGN. "This is no place for idlers. Move along!"
+
+E sopra a tutti, una mano sconosciuta: «Mi meraviglio, muro, che tu non sia ancora crollato sotto il peso di tante *sciocchezze|la sciocchezza*.» = And above them all, an unknown hand: "I'm amazed, wall, that you haven't yet collapsed under the weight of so much nonsense."
+
+Grazie del pensiero. Dopo quasi duemila anni sono ancora in piedi. = Thank you for the thought. After almost two thousand years I'm still standing.
+Firmato: il muro. = Signed: the wall.
+? Che cosa vuole chi scrive il primo messaggio? {Riavere il suo vaso | Vendere un vaso | Comprare del bronzo}
+? Perché quello su Vazia sembra uno scherzo? {I dormiglioni non fanno una bella pubblicità | Vazia non esiste | Iris non può votare}
+? Chi firma l'ultima riga? {Il muro | L'oste | Il tessitore}
+
+### Lingua
+#### La grammatica dei cartelli
+Niente articoli, pochi verbi, molti infiniti.
+
+| | |
+|---|---|
+| **vietare** | *Vietato fumare · Divieto di sosta · Non calpestare l'erba* |
+| **chiedere** | *Si prega di chiudere la porta · Siete pregati di aspettare* |
+| **ordinare** | *Spingere · Tirare · Attenti al cane* |
+| **informare** | *Fuori servizio · Torno subito · Chiuso per ferie* |
+| **cercare, offrire** | *Cercasi cuoco · Affittasi camera* |
+---
+#### Promesse e minacce
+***Chi*** + futuro: *Chi lo trova **riceverà** una ricompensa. Chi sporca **pagherà**.*
+- La voce ufficiale: *I trasgressori **saranno puniti** a norma di legge.*
+- La voce umana: *Sporcare è facile. Pulire tocca a me. Grazie.*
+---
+#### Due tranelli
+- *Vietato **l'ingresso***, ma *vietato **entrare***: con il nome l'articolo, con il verbo no.
+- ***Spingere*** e ***tirare*** sulla porta sono ordini. (Tutti spingono dove c'è scritto *tirare*.)
+
+> *Attenti al cane* funziona anche senza il cane. A Pompei lo scrivevano già, in latino, in un mosaico sulla porta di casa: «Cave canem».
+
+### Parole
+sparire = to vanish [v; è sparito]
+invidioso = envious, jealous of others [agg; geloso si dice in amore]
+il dormiglione = sleepyhead [m]
+vietato = forbidden [agg]
+il perdigiorno = idler, layabout [mf; plurale uguale]
+la sciocchezza = silly thing, nonsense [f]
+
+### Esercizi
+? Quale cartello trovi su un ascensore rotto? {Fuori servizio | Attenti al cane | Chiuso per ferie} = Which sign do you find on a broken lift?
+? Si prega ___ non parlare all'autista. {di | a | che} = Please do not talk to the driver.
+? Vietato ___ ai cani. {l'ingresso | entrata | il entrare} = No dogs allowed.
+? Chi trova il mio gatto ___ una torta. {riceverà | riceverebbe | ricevendo} = Whoever finds my cat will receive a cake.
+? «Torno subito.» Dove lo leggi? {Sulla porta di un negozio | Su un'autostrada | Su una medicina} = "Back in a minute." Where do you read it?
+> Una parola: ___ calpestare l'erba. → Non / Vietato = Keep off the grass.
+> Il participio: I signori clienti sono ___ (pregare) di avere pazienza. → pregati = Customers are kindly asked to be patient.
+> Una preposizione: Attenti ___ cane! → al = Beware of the dog!
+! Vietato di fumare in tutto l'edificio. → Vietato di > Vietato = No smoking anywhere in the building.
+~ Si prega di non dare da mangiare ai piccioni. = Please do not feed the pigeons.
+@ I trasgressori saranno puniti a norma di legge. → Che cos'è? {Una minaccia ufficiale | Una promessa d'amore | Una ricetta} = Offenders will be prosecuted.
+& chi cerca lavoratori = Cercasi cuoco | chi va in vacanza = Chiuso per ferie | chi ha un cane = Attenti al cane | chi ama il suo prato = Non calpestare l'erba
+
+### Costruisci
+Vietato entrare senza bussare. | È vietato entrare senza bussare. | Non entrare senza bussare. = Do not enter without knocking. (on a door)
+Si prega di chiudere bene la porta. | Si prega di chiudere la porta bene. | Siete pregati di chiudere bene la porta. = Please close the door properly. (on a door)
+Chi lo riporta riceverà una ricompensa. | Chi lo riporterà riceverà una ricompensa. | Chi lo riporta avrà una ricompensa. | Chi la riporta riceverà una ricompensa. = Whoever brings it back will receive a reward.
+Questo non è un posto per perdigiorno. | Questo non è posto per perdigiorno. = This is no place for idlers.
+Mi meraviglio che il muro sia ancora in piedi. | Mi stupisce che il muro sia ancora in piedi. | Mi meraviglia che il muro sia ancora in piedi. | Mi stupisco che il muro sia ancora in piedi. = I'm amazed that the wall is still standing.
+Lascia stare chi è più bello di te. | Lascia in pace chi è più bello di te. = Leave those who are better-looking than you alone.
+
+## 234 | Il gesso di Fiorelli | Come funziona: spiegare un processo
+img: pompei
+goal: Spiegare come si fa una cosa: un passo dopo l'altro, con gli avvertimenti giusti.
+breve: *Prima **si scava**, poi **si versa** il gesso: il **si** delle istruzioni.*
+breve: *La cenere **va tolta** piano.* · ***Basta** un foro.* · ***Bisogna** aspettare.*
+breve: ***Una volta** duro…* · ***finché non** è pieno* · ***attenzione a non** rompere*
+vedi: gym:g08, ref:r005, luogo:pompei
+parla: Spiega come si fa il tè, o il caffè con la moka, a qualcuno che non l'ha mai visto fare. Almeno cinque passi e un avvertimento.
+
+### Storia
+Istruzioni per i nuovi operai. Pompei, febbraio 1863. = Instructions for new workmen. Pompeii, February 1863.
+
+Prima di tutto si scava piano. Se sotto la cenere c'è un *vuoto|il vuoto*, ci si ferma: non è un buco qualunque. = First of all, dig slowly. If there's a hollow under the ash, stop: it isn't just any hole.
+Si prepara il *gesso*, né troppo liquido né troppo *denso*. Basta un foro piccolo. Lo si *versa|versare* finché il vuoto non è pieno. = Prepare the plaster, neither too runny nor too thick. A small opening is enough. Pour it in until the hollow is full.
+Poi viene la parte più difficile: non fare niente. Bisogna che il gesso si indurisca. = Then comes the hardest part: doing nothing. The plaster has to set.
+Una volta duro il gesso, la cenere va tolta con le mani. Attenzione a non avere fretta. A poco a poco si vedono una *manica*, un piede, una bocca aperta. = Once the plaster is hard, the ash must be removed by hand. Be careful not to hurry. Little by little you'll see a sleeve, a foot, an open mouth.
+
+L'idea è del direttore, Giuseppe Fiorelli. Qualcuno le chiama statue. Non sono statue: è la forma dell'aria rimasta al posto di una persona. = The idea is the director's, Giuseppe Fiorelli. Some people call them statues. They aren't statues: it's the shape of the air left in a person's place.
+Chi vuole può togliersi il cappello. = Those who wish may take off their hats.
+
+Aggiunta a matita, 2024. = Added in pencil, 2024.
+Ultima regola: non inventarsi la storia. In una casa vennero fuori un adulto con un *bracciale* d'oro e un bambino. «La madre» abbiamo detto tutti. Adesso ha risposto il DNA: era un uomo, e non erano nemmeno parenti. = Last rule: don't make up the story. In one house an adult with a gold bracelet came to light, and a child. "The mother," we all said. Now the DNA has answered: it was a man, and they weren't even related.
+? Che cosa si fa quando si trova un vuoto? {Ci si ferma | Si chiude subito | Si scava più in fretta}
+? Qual è la parte più difficile, secondo le istruzioni? {Aspettare | Preparare il gesso | Togliersi il cappello}
+? Perché qualcuno ha aggiunto l'ultima regola? {Perché tutti avevano dato per scontata una storia falsa | Perché il gesso era sbagliato | Perché mancava un bracciale}
+
+### Lingua
+#### Tre modi di dare istruzioni
+| | |
+|---|---|
+| **si** + verbo | ***Si versa** il gesso. · **Si aprono** le finestre.* |
+| **andare** + participio | *La cenere **va tolta** con le mani.* |
+| **basta**, **bisogna**, **serve** | ***Basta** un foro. · **Bisogna** aspettare. · **Serve** pazienza.* |
+
+Con il *si*, il verbo guarda la cosa: ***si taglia** la cipolla*, ***si tagliano** le cipolle*.
+---
+#### L'ordine dei passi
+**prima di tutto** → **poi** → **a questo punto** → **nel frattempo** → **una volta** + participio → **infine**
+- ***Una volta** tolta la pentola dal fuoco, si aggiunge il sale.*
+- *Si mescola **finché non** diventa denso.*
+---
+#### Lo scopo e i pericoli
+- ***in modo che*** + congiuntivo: *Si copre, **in modo che** non **si raffreddi**.*
+- ***attenzione a non** rompere niente* · ***altrimenti** si rovina tutto*
+- ***il trucco è** non avere fretta*
+
+> Le istruzioni migliori dicono anche come si capisce che è pronto: *quando non si attacca più alle dita*, *quando la moka canta*.
+
+### Parole
+il vuoto = empty space, hollow [m]
+il gesso = plaster, chalk [m]
+denso = thick, dense [agg; di un liquido]
+versare = to pour [v]
+la manica = sleeve [f]
+il bracciale = bracelet [m]
+
+### Esercizi
+? A questo punto ___ le uova, una alla volta. {si aggiungono | si aggiunge | si aggiungere} = At this point the eggs are added, one at a time.
+? La pasta ___ scolata al dente. {va | fa | sta} = Pasta should be drained while it's still firm.
+? ___ un cucchiaio di zucchero, non di più. {Basta | Bisogna | Evita} = One spoonful of sugar is enough, no more.
+? Mescola piano, ___ si formano i grumi. {altrimenti | affinché | infine} = Stir slowly, otherwise you'll get lumps.
+? «Quando la moka canta.» A quale domanda risponde? {Come capisco che è pronto? | Quanto costa? | Dove si compra?} = "When the moka pot sings." Which question does it answer?
+> Il participio: Una volta ___ (aprire) la finestra, si sente il mare. → aperta = Once the window is open, you can hear the sea.
+> Una preposizione: Attenzione ___ non rovesciare il latte. → a = Be careful not to spill the milk.
+> Il verbo: Si copre la pentola, in modo che l'acqua ___ (bollire) prima. → bolla = You cover the pan so that the water boils sooner.
+! Si taglia le cipolle sottili sottili. → Si taglia > Si tagliano = You slice the onions very thin.
+~ Il trucco è non avere fretta. = The trick is not to hurry.
+@ La cenere va tolta con le mani, mai con la pala. → Che cosa non si usa? {La pala | Le mani | Niente} = The ash must be removed by hand, never with a spade.
+& prima di tutto = si prepara il tavolo | nel frattempo = l'acqua si scalda | una volta pronto = si serve caldo | altrimenti = si rovina tutto
+
+### Costruisci
+Prima si prepara il gesso, poi si versa piano. | Prima si prepara il gesso, poi lo si versa piano. | Prima si prepara il gesso e poi si versa piano. | Prima si prepara il gesso, poi si versa lentamente. = First you prepare the plaster, then you pour it slowly.
+La cenere va tolta con le mani. | Bisogna togliere la cenere con le mani. | La cenere si toglie con le mani. | La cenere deve essere tolta con le mani. = The ash must be removed by hand.
+Si mescola finché non diventa denso. | Si mescola finché diventa denso. | Mescolate finché non diventa denso. | Mescola finché non diventa denso. | Bisogna mescolare finché non diventa denso. = You stir until it gets thick.
+Basta un foro piccolo. | Basta un piccolo foro. = A small opening is enough.
+Attenzione a non rompere niente. | Attenzione a non rompere nulla. | Attento a non rompere niente. | Attenta a non rompere niente. | State attenti a non rompere niente. = Be careful not to break anything.
+Una volta aperta la scatola, bisogna controllare tutto. | Una volta aperta la scatola, va controllato tutto. | Una volta aperta la scatola, si controlla tutto. | Aperta la scatola, bisogna controllare tutto. = Once the box is open, you have to check everything.
+
+## 235 | I rotoli bruciati | Scoprire, svelare, rivelare
+img: vesuvio
+goal: Scegliere il verbo giusto quando una cosa nascosta viene fuori.
+breve: ***scoprire*** = trovare, venire a sapere · ***svelare*** = togliere il velo · ***rivelare*** = dire, mostrare
+breve: Da sé: ***affiorare**, **venire a galla**, **saltare fuori***
+breve: ***Lo sapevo*** (già) ≠ ***l'ho saputo*** (ieri)
+vedi: gym:g07, ref:r014, luogo:vesuvio
+ok: spoilerare
+parla: Racconta un segreto di famiglia venuto a galla dopo molti anni. Vero o inventato: non dirci quale dei due.
+
+### Storia
+BIBLIOTECA DI ERCOLANO. Scheda di un libro in ritardo. = HERCULANEUM LIBRARY. Record of an overdue book.
+
+Titolo: perduto. Materiale: papiro. Stato: carbone. = Title: lost. Material: papyrus. Condition: charcoal.
+
+Anno 79. Il Vesuvio lo cuoce insieme a centinaia di altri. Strano ma vero: proprio così si salva. = AD 79. Vesuvius bakes it along with hundreds of others. Strange but true: that's exactly how it is saved.
+
+1752. Gli operai del re scoprono la biblioteca. I rotoli sembrano legna bruciata, e per legna bruciata li *scambiano|scambiare*: molti finiscono buttati via. = 1752. The king's workmen discover the library. The scrolls look like burnt wood, and are taken for burnt wood: many end up thrown away.
+
+1756. Padre Piaggio li *srotola|srotolare* con una macchina di fili di seta. Per il primo ci vogliono quattro anni. = 1756. Father Piaggio unrolls them with a machine made of silk threads. The first one takes four years.
+
+2023. Uno studente americano di ventun anni insegna a un computer a cercare l'*inchiostro* nelle radiografie. Dal carbone *affiora|affiorare* una parola greca: «porpora». = 2023. A twenty-one-year-old American student teaches a computer to look for ink in the X-rays. A Greek word surfaces from the charcoal: "purple".
+
+2024. Lo stesso rotolo *rivela|rivelare* un filosofo che parla di musica, di cibo e di piacere. = 2024. The same scroll reveals a philosopher talking about music, food and pleasure.
+
+2026. Per la prima volta un rotolo si legge dall'inizio alla fine. Nessuno l'ha aperto. = 2026. For the first time a scroll is read from beginning to end. Nobody has opened it.
+
+Ritardo: millenovecentoquarantasette anni. Multa: nessuna. = Overdue by: one thousand nine hundred and forty-seven years. Fine: none.
+Di solito, in biblioteca, chi *svela|svelare* il finale di un libro non è simpatico a nessuno. Per questa volta, grazie. = Normally, in a library, nobody likes the person who gives away the end of a book. Just this once, thank you.
+? Perché il fuoco ha salvato i rotoli? {Li ha trasformati in carbone, che non marcisce | Li ha asciugati dopo la pioggia | Li ha nascosti al re}
+? Perché nel 1752 molti finirono buttati via? {Sembravano legna | Erano già stati letti | Puzzavano}
+? Che cosa succede per la prima volta nel 2026? {Si legge un rotolo intero senza aprirlo | Si apre un rotolo con la seta | Si brucia un rotolo per leggerlo}
+
+### Lingua
+#### Togliere il coperchio
+| | | |
+|---|---|---|
+| **scoprire** | trovare; venire a sapere | *Ho **scoperto** che mente.* |
+| **svelare** | togliere il velo a un mistero | *Ha **svelato** il trucco.* |
+| **rivelare** | dire un segreto; mostrare | *Mi ha **rivelato** il suo vero nome.* |
+| **smascherare** | togliere la maschera a qualcuno | *L'hanno **smascherato**.* |
+| **decifrare** | leggere l'illeggibile | *Non **decifro** la tua scrittura.* |
+---
+#### Quando esce da sé
+- ***affiorare***: piano, dall'acqua o dalla memoria. ***Affiora** un ricordo.*
+- ***venire a galla***: segreti e pasticci. *Prima o poi viene tutto **a galla**.*
+- ***saltare fuori***: per caso. *Le chiavi sono **saltate fuori**!*
+- ***emergere***: nei giornali. *Dall'inchiesta **emerge** che…*
+---
+#### Lo sapevo o l'ho saputo?
+- ***Lo sapevo***: era già nella mia testa.
+- ***L'ho saputo***: me l'hanno detto, l'ho scoperto.
+- ***Sono venuto a sapere** che ti sposi!*
+
+> Per chi racconta la fine di un film oggi c'è un verbo nuovo, «spoilerare». Ma c'era già **rovinare il finale**, e suona meglio.
+
+### Parole
+scambiare = to mistake (for), to swap [v; scambiare una cosa per un'altra]
+srotolare = to unroll [v; ≠ arrotolare]
+l'inchiostro = ink [m]
+affiorare = to surface, to emerge [v; è affiorato]
+rivelare = to reveal [v]
+svelare = to unveil, to give away [v]
+
+### Esercizi
+? Il mago non ha mai ___ il suo trucco. {svelato | affiorato | emerso} = The magician has never given away his trick.
+? Le chiavi sono ___ da sotto il divano. {saltate fuori | svelate | smascherate} = The keys turned up from under the sofa.
+? Prima o poi la verità viene a ___. {galla | mollo | piedi} = Sooner or later the truth comes to the surface.
+? «L'ho saputo ieri.» Che cosa vuol dire? {Me l'hanno detto ieri | Lo sapevo da sempre | L'ho dimenticato ieri} = "I found out yesterday." What does it mean?
+? Che cosa si fa con una scrittura illeggibile? {Si decifra | Si smaschera | Affiora} = What do you do with illegible handwriting?
+> Il participio: Abbiamo ___ (scoprire) che il rotolo parlava di musica. → scoperto = We found out that the scroll was about music.
+> Una preposizione: L'avevo scambiata ___ sua sorella. → per = I'd mistaken her for her sister.
+> Una parola: Sono ___ a sapere che parti! → venuto / venuta = I've heard you're leaving!
+! Sapevo solo ieri che ti sposi: me l'ha detto tua zia. → Sapevo > Ho saputo = I only found out yesterday that you're getting married: your aunt told me.
+~ Dal carbone è affiorata una parola greca. = A Greek word surfaced from the charcoal.
+@ Dall'inchiesta emerge che nessuno aveva controllato il ponte. → Dove senti una frase così? {Al telegiornale | Al mercato | In una favola} = The inquiry shows that nobody had checked the bridge.
+& svelare = un mistero | smascherare = un impostore | decifrare = una scrittura | rovinare = un finale
+
+### Costruisci
+Prima o poi viene tutto a galla. | Prima o poi tutto viene a galla. = Sooner or later everything comes to the surface.
+Li avevano scambiati per legna bruciata. | Li scambiarono per legna bruciata. | Li hanno scambiati per legna bruciata. = They had mistaken them for burnt wood.
+Ho saputo ieri che ti sposi. | Ho scoperto ieri che ti sposi. | Sono venuto a sapere ieri che ti sposi. | Sono venuta a sapere ieri che ti sposi. = I found out yesterday that you're getting married. (to a friend)
+Non svelarmi il finale! | Non mi svelare il finale! | Non rovinarmi il finale! | Non mi rovinare il finale! = Don't give away the ending! (to a friend)
+Hanno letto un rotolo intero senza aprirlo. | Hanno letto un intero rotolo senza aprirlo. = They've read a whole scroll without opening it.
+Non riesco a decifrare la tua scrittura. | Non riesco a leggere la tua scrittura. = I can't make out your handwriting. (to a friend)
+
+## 236 | La terra che respira | Allarme e prudenza
+img: vesuvio
+goal: Capire un avviso d'emergenza e spiegarlo a qualcuno senza spaventarlo.
+breve: La radio: ***si invita la popolazione a** mantenere la calma* · ***in via precauzionale***
+breve: ***allerta** gialla, arancione, rossa* · ***evacuare*** · ***cessato allarme***
+breve: In cucina: ***Niente panico.*** · ***Per sicurezza…*** · ***Non si sa mai.***
+vedi: gym:g13, ref:r013, luogo:vesuvio
+parla: L'ascensore si è fermato tra due piani, e dentro ci sono quattro persone. Tu sei l'unica calma: parla.
+
+### Storia
+Pozzuoli, una notte di marzo del 2025. La radio parla, la nonna traduce. = Pozzuoli, one night in March 2025. The radio speaks, Grandma translates.
+
+«All'una e venticinque si è verificata una scossa di magnitudo 4.6.» = "At one twenty-five a tremor of magnitude 4.6 occurred."
+«Il *lampadario* ha ballato.» = "The ceiling light danced."
+«È in corso uno *sciame* sismico.» = "A seismic swarm is under way."
+«La terra non ha sonno.» = "The earth can't sleep."
+«Il suolo continua a sollevarsi di qualche centimetro al mese.» = "The ground goes on rising by a few centimetres a month."
+«Così vedremo Capri senza alzarci in punta di piedi.» = "So we'll be able to see Capri without standing on tiptoe."
+«L'*allerta* resta gialla.» = "The alert level remains yellow."
+«Gialla, come i limoni. Se diventa rossa, si parte.» = "Yellow, like lemons. If it goes red, we leave."
+«*In via precauzionale* domani le scuole resteranno chiuse.» = "As a precaution, schools will remain closed tomorrow."
+«Domani dormi.» = "You can sleep in tomorrow."
+«Si invita la popolazione a *mantenere la calma*.» = "The population is asked to remain calm."
+«Io sono calmissima. È la terra che è *nervosa|nervoso*.» = "I'm perfectly calm. It's the earth that's on edge."
+
+Nel 1970 i soldati svuotarono il suo quartiere. Nel 1983 se ne andarono in quarantamila, mentre il porto saliva di quasi due metri. La nonna è sempre tornata. = In 1970 soldiers emptied her neighbourhood. In 1983 forty thousand people left, while the harbour rose by almost two metres. Grandma has always come back.
+«Ma come fai?» = "But how do you do it?"
+«La terra, qui, respira. S'impara a dormire accanto a uno che *russa|russare*.» = "The earth breathes here. You learn to sleep next to someone who snores."
+
+Accanto alla porta, però, c'è uno zaino pronto: documenti, acqua, una torcia, le fotografie. = By the door, though, there's a rucksack ready: papers, water, a torch, the photographs.
+? Che cosa fa la nonna mentre la radio parla? {Dice le stesse cose con parole sue | Spegne la luce | Prepara un viaggio a Capri}
+? Che cosa succede se l'allerta diventa rossa? {Bisogna andarsene | Si resta a letto | Riaprono le scuole}
+? Che cosa ci dice lo zaino accanto alla porta? {Che la nonna scherza, ma è pronta | Che la nonna parte per le vacanze | Che la nonna ha dimenticato di disfarlo}
+
+### Lingua
+#### La radio e la cucina
+| la voce ufficiale | in cucina |
+|---|---|
+| *Si è verificata una scossa.* | *Ha tremato tutto.* |
+| *Si invita la popolazione a **mantenere la calma**.* | *Niente panico.* |
+| ***In via precauzionale** le scuole resteranno chiuse.* | *Per sicurezza, domani a casa.* |
+| *È stata disposta l'**evacuazione** dell'area.* | *Dobbiamo andarcene.* |
+| ***Cessato allarme**.* | *È passata.* |
+
+La voce ufficiale non ha paura, perché non ha nessuno dentro: solo *si*, passivi e nomi.
+---
+#### I colori e i verbi
+- **allerta gialla**: attenzione → **arancione**: pronti → **rossa**: si parte
+- *L'allerta **scatta**, **sale**, **scende**.* · *Si **dà** l'allarme.*
+- *Si **evacua** un quartiere; la gente **viene evacuata**.*
+---
+#### Calmare senza mentire
+- ***Non c'è motivo di** allarmarsi, **ma**…*
+- *Prendi una torcia, **non si sa mai**.*
+- ***Un passo alla volta.***
+
+> **Allerta** nasce dal grido delle sentinelle: *all'erta!* L'erta era la salita: il posto da cui si vedeva arrivare il nemico.
+
+### Parole
+il lampadario = ceiling light, chandelier [m]
+lo sciame = swarm [m; di api, di scosse]
+l'allerta = alert, warning [f]
+in via precauzionale = as a precaution [espr; linguaggio ufficiale]
+mantenere la calma = to remain calm [espr]
+nervoso = irritable, on edge [agg; non solo nervous: spesso vuol dire irritato]
+russare = to snore [v]
+
+### Esercizi
+? «In via precauzionale la strada resterà chiusa.» Perché la chiudono? {Per sicurezza | Per una festa | Per errore} = "As a precaution the road will remain closed." Why are they closing it?
+? Si invita la popolazione ___ restare in casa. {a | di | per} = The population is asked to stay indoors.
+? Quale frase calma davvero qualcuno? {«Niente panico: un passo alla volta.» | «Siamo perduti!» | «È tutta colpa tua!»} = Which sentence really calms someone down?
+? Non c'è motivo ___ allarmarsi. {di | a | che} = There's no cause for alarm.
+? «Oggi sono nervoso.» Come sta, probabilmente? {Si arrabbia per niente | Ha mal di testa | È felicissimo} = "I'm on edge today." How is he probably feeling?
+> Una parola: Cessato ___: si può rientrare in casa. → allarme = All clear: you can go back home.
+> Una parola: Prendi l'ombrello, non si ___ mai. → sa = Take the umbrella, you never know.
+> Il verbo: Se l'allerta ___ (diventare) rossa, si parte. → diventa / diventerà = If the alert goes red, we leave.
+! Si invitano la popolazione a non usare l'ascensore. → Si invitano > Si invita = The population is asked not to use the lift.
+~ S'impara a dormire accanto a uno che russa. = You learn to sleep next to someone who snores.
+@ È in corso uno sciame sismico di modesta intensità. → Che cosa succede? {Tante piccole scosse | Una scossa fortissima | Un temporale} = A seismic swarm of modest intensity is under way.
+& Ha tremato tutto = Si è verificata una scossa | Dobbiamo andarcene = È stata disposta l'evacuazione | Niente panico = Mantenere la calma | È passata = Cessato allarme
+
+### Costruisci
+In via precauzionale le scuole resteranno chiuse. | Le scuole resteranno chiuse in via precauzionale. = As a precaution, schools will remain closed. (radio)
+Si invita la popolazione a mantenere la calma. | La popolazione è invitata a mantenere la calma. = The population is asked to remain calm. (radio)
+Non c'è motivo di allarmarsi. | Non c'è ragione di allarmarsi. | Non c'è nessun motivo di allarmarsi. = There's no cause for alarm.
+Prendi una torcia, non si sa mai. | Prendi la torcia, non si sa mai. | Prendete una torcia, non si sa mai. | Prendete la torcia, non si sa mai. = Take a torch, you never know.
+Se l'allerta diventa rossa, si parte. | Se l'allerta diventa rossa, partiamo. = If the alert goes red, we leave.
+Io sono calma: è la terra che è nervosa. | Io sono calmo: è la terra che è nervosa. | Io sono calma, è la terra che è nervosa. | Io sono calmo, è la terra che è nervosa. = I'm calm: it's the earth that's on edge.
+
+## 237 | Il sangue di San Gennaro | Incrociamo le dita: scaramanzia e auguri
+img: plebiscito
+goal: Augurare, sperare e toccare ferro al momento giusto.
+breve: ***Incrociamo le dita** · **Tocchiamo ferro** · **Speriamo bene***
+breve: ***porta bene**, **porta fortuna*** · ***porta male**, **porta sfortuna***
+breve: ***Auguri!*** il giorno giusto · ***Congratulazioni!*** dopo · ***Altrettanto!*** in risposta
+vedi: cultura:c18, cultura:c14, gym:g01
+parla: Domani hai un esame o un colloquio. Racconta che cosa fai «per scaramanzia», e che cosa non diresti mai la sera prima.
+
+### Storia
+Napoli, 13 gennaio 1527. Davanti a me, notaio, sull'altare del Duomo. C'è la peste, c'è la guerra, e con il Vesuvio non si sa mai. = Naples, 13 January 1527. Before me, notary, on the altar of the Cathedral. There is plague, there is war, and with Vesuvius you never know.
+
+Articolo 1. La città *si impegna a|impegnarsi a* costruire a San Gennaro una cappella nuova. = Article 1. The city undertakes to build Saint Januarius a new chapel.
+Articolo 2. San Gennaro si impegna a tenere lontani la peste, la guerra e il fuoco. = Article 2. Saint Januarius undertakes to keep plague, war and fire away.
+Articolo 3. Il Santo, morto nel 305, non firma. Ma *chi tace acconsente*. = Article 3. The Saint, who died in 305, does not sign. But silence means consent.
+
+Note a margine, di altre mani. = Notes in the margin, in other hands.
+1631. Dicono che il Vesuvio si sia calmato davanti alla sua statua. Contratto rispettato. = 1631. They say Vesuvius calmed down in front of his statue. Contract honoured.
+1646. La cappella è finita, con soli centodiciannove anni di ritardo. Il Santo non ha protestato. = 1646. The chapel is finished, a mere one hundred and nineteen years late. The Saint has not complained.
+1799. Il sangue del Santo si scioglie davanti ai generali francesi. Il popolo grida al *tradimento*. = 1799. The Saint's blood liquefies in front of the French generals. The people cry treason.
+Oggi. Tre volte l'anno si aspetta che quel sangue, secco nella sua ampolla, torni liquido. La Chiesa parla di *prodigio*; i chimici hanno le loro idee. Se tarda, qualcuno in prima fila lo *sgrida|sgridare* come un nipote. Gli altri *incrociano le dita|incrociare le dita*, *toccano ferro|toccare ferro* e guardano il vulcano. = Today. Three times a year people wait for that blood, dry in its vial, to turn liquid again. The Church speaks of a wonder; chemists have ideas of their own. If it's late, someone in the front row scolds him like a grandson. The others cross their fingers, touch iron and look at the volcano.
+
+Scadenza: nessuna. *Speriamo bene|speriamo bene*. = Expiry date: none. Let's hope for the best.
+? Perché il Santo non firma? {È morto da più di mille anni | Non sa scrivere | Non è d'accordo}
+? Perché nel 1799 il popolo si arrabbia? {Il Santo sembra fare un favore ai francesi | La cappella non è finita | Il Vesuvio si sveglia}
+? Che cosa fa qualcuno in prima fila, se il sangue tarda? {Rimprovera il Santo | Chiama il notaio | Torna a casa}
+
+### Lingua
+#### Le mani
+- ***incrociare le dita***: come in tutto il mondo.
+- ***toccare ferro***: attenzione, gli inglesi toccano il legno!
+- ***fare le corna***: con le dita verso il basso, contro la sfortuna. Verso una persona, invece, è un insulto.
+---
+#### Porta bene, porta male
+| **porta bene** | **porta male** |
+|---|---|
+| *le lenticchie a Capodanno, il corno rosso* | *il 17, l'olio rovesciato, il cappello sul letto* |
+
+- *Non lo dico a nessuno, **per scaramanzia**.*
+- ***Non dire gatto se non ce l'hai nel sacco***: aspetta, prima di fare festa.
+- ***Speriamo che*** + congiuntivo: *Speriamo che **vada** tutto bene.*
+---
+#### Che cosa si dice, e quando
+| | |
+|---|---|
+| **prima** | *In bocca al lupo! — Crepi!* |
+| **il giorno giusto** | *Auguri! · Cento di questi giorni!* |
+| **dopo** | *Congratulazioni!* |
+| **in risposta** | *Grazie, altrettanto!* |
+
+> Mai fare gli auguri di compleanno in anticipo: in Italia porta male. Meglio due giorni dopo, con una scusa.
+
+### Parole
+impegnarsi a = to undertake to, to commit oneself to [v; + infinito]
+chi tace acconsente = silence means consent [espr; proverbio]
+il tradimento = treason, betrayal [m]
+il prodigio = wonder, marvel [m]
+sgridare = to scold, to tell off [v]
+incrociare le dita = to cross one's fingers [espr]
+toccare ferro = to touch wood [espr]
+speriamo bene = let's hope for the best [espr]
+
+### Esercizi
+? Domani il tuo amico ha un esame. Che cosa NON gli dici? {«Complimenti, l'hai già passato!» | «In bocca al lupo!» | «Incrocio le dita per te!»} = Your friend has an exam tomorrow. What do you NOT say?
+? «Buon Natale!» Come rispondi? {«Grazie, altrettanto!» | «Crepi!» | «Chi tace acconsente!»} = "Merry Christmas!" How do you reply?
+? Speriamo che domani ___ bel tempo. {faccia | facesse | facendo} = Let's hope the weather's nice tomorrow.
+? Tua cugina si è laureata ieri. Che cosa le scrivi? {«Congratulazioni!» | «Crepi il lupo!» | «Speriamo bene!»} = Your cousin graduated yesterday. What do you write to her?
+? Un inglese tocca il legno. E un italiano? {Tocca ferro | Tocca il muro | Tocca il cielo} = An English person touches wood. What about an Italian?
+> Una preposizione: Mi impegno ___ finire entro venerdì. → a = I undertake to finish by Friday.
+> Una parola: Del colloquio non parlo con nessuno, per ___. → scaramanzia = I'm not talking to anyone about the interview, so as not to jinx it.
+> Una parola: Non ha risposto: chi tace ___. → acconsente = He didn't answer: silence means consent.
+! Speriamo che va tutto bene. → va > vada = Let's hope everything goes well.
+~ Il santo non firmò, ma non disse nemmeno di no. = The saint didn't sign, but he didn't say no either.
+@ Tanti auguri, cento di questi giorni! → Che giorno è? {Un compleanno | Un funerale | Un lunedì qualunque} = Many happy returns, may you have a hundred more!
+& prima dell'esame = In bocca al lupo! | il giorno del compleanno = Auguri! | dopo la laurea = Congratulazioni! | in risposta a un augurio = Altrettanto!
+
+### Costruisci
+Incrociamo le dita e speriamo bene. = Let's cross our fingers and hope for the best.
+Speriamo che vada tutto bene. | Speriamo che tutto vada bene. = Let's hope everything goes well.
+Non ha detto niente: chi tace acconsente. | Non ha detto nulla: chi tace acconsente. | Non disse niente: chi tace acconsente. = He didn't say anything: silence means consent.
+Fare gli auguri di compleanno in anticipo porta male. | Porta male fare gli auguri di compleanno in anticipo. | Fare gli auguri di compleanno in anticipo porta sfortuna. | Porta sfortuna fare gli auguri di compleanno in anticipo. = Wishing someone happy birthday early brings bad luck.
+La città si impegnò a costruire una cappella nuova. | La città si impegnò a costruire una nuova cappella. | La città si è impegnata a costruire una cappella nuova. | La città si è impegnata a costruire una nuova cappella. = The city undertook to build a new chapel.
+Grazie degli auguri, altrettanto a te! | Grazie per gli auguri, altrettanto a te! | Grazie degli auguri, altrettanto! | Grazie per gli auguri, altrettanto! = Thanks for the good wishes, the same to you!
+
+## 238 | Ripasso della settimana 34
+img: vesuvio
+
+### Romanzo | 34 | Sotto la cenere | Ercolano
+Andrea arrivò da Firenze con il primo treno e con due valigie. Nella più piccola c'erano i vestiti. = Andrea arrived from Florence on the first train with two suitcases. The clothes were in the smaller one.
+
+Un amico ci aveva prestato il suo laboratorio a Ercolano, a pochi passi dagli scavi. Dalla finestra si vedeva il Vesuvio, calmissimo. Appoggiai sul tavolo la bobina numero 14. = A friend had lent us his workshop in Ercolano, just a few steps from the ruins. From the window you could see Vesuvius, perfectly calm. I put reel number 14 down on the table.
+«Se la faccio girare, si rompe» disse Andrea. «Quindi non la facciamo girare. La leggiamo.» = "If I play it, it'll break," said Andrea. "So we won't play it. We'll read it."
+
+Tagliò un pezzetto di nastro, lo stese sotto la lampada e ci versò sopra una polvere di ferro, fine come il cacao. Poi soffiò. Di colpo, dal nero, affiorarono delle righe sottilissime, una accanto all'altra. = He cut a little piece of tape, laid it out under the lamp and poured iron powder over it, as fine as cocoa. Then he blew. All of a sudden, out of the black, some very thin lines surfaced, one next to the other.
+«Eccola» disse piano. «Questa è una voce.» = "There it is," he said softly. "This is a voice."
+
+Mi spiegò che quei registratori scrivevano su metà del nastro: una metà all'andata, l'altra al ritorno. La candela aveva bruciato il ritorno. L'andata, forse, era salva. = He explained to me that those tape recorders wrote on half of the tape: one half on the way out, the other on the way back. The candle had burnt the way back. The way out, perhaps, was safe.
+
+Ci mettemmo tre giorni. La terza sera Andrea attaccò l'ultimo pezzo e premette un tasto. «Adesso tocca a te» disse Tommaso. Poi venne Napoli: un venditore, una finestra, un lungo silenzio che sembrava una canzone. E quattro note fischiate. = It took us three days. On the third evening Andrea attached the last piece and pressed a button. "Now it's your turn," said Tommaso. Then came Naples: a street seller, a window, a long silence that sounded like a song. And four whistled notes.
+
+«E il ritorno?» chiesi. = "And the way back?" I asked.
+Andrea esitò. «Si salvano sei secondi. E non sono del '61. Forse è meglio che…» = Andrea hesitated. "Six seconds have survived. And they're not from '61. Maybe it'd be better if…"
+«Fammi sentire.» = "Let me hear it."
+Una campana. Una donna che cantava. La voce di un prete: «…Tommaso…». E subito dopo una folla intera: «Viva gli sposi!» = A bell. A woman singing. A priest's voice: "…Tommaso…" And immediately after that a whole crowd: "Long live the bride and groom!"
+
+Nella tasca della giacca la mia mano si chiuse sulla lettera. Fuori, il vulcano dormiva. = In my jacket pocket my hand closed around the letter. Outside, the volcano was sleeping.
+? Perché Andrea non fa girare la bobina? {Perché si romperebbe | Perché manca la corrente | Perché è di un amico}
+? A che cosa serve la polvere di ferro? {A rendere visibile la voce | A pulire la lampada | A riparare il registratore}
+? Che cosa si è salvato meglio? {La metà dell'andata | La metà del ritorno | La candela}
+? Che cosa teme Emma, alla fine? {Che Tommaso si sia sposato | Che il vulcano si svegli | Che Andrea riparta}
+
+### Costruisci
+Ci mettemmo tre giorni e tre notti. | Ci abbiamo messo tre giorni e tre notti. | Ci sono voluti tre giorni e tre notti. | Ci vollero tre giorni e tre notti. = It took us three days and three nights.
+Attenzione a non rompere il nastro: va tagliato piano. | Attenzione a non rompere il nastro, va tagliato piano. = Be careful not to break the tape: it must be cut slowly.
+Si prega di non toccare i rotoli. | Siete pregati di non toccare i rotoli. = Please do not touch the scrolls. (on a sign)
+Di colpo, dal nero, affiorò una riga sottile. | All'improvviso, dal nero, affiorò una riga sottile. | Di colpo dal nero affiorò una riga sottile. = All of a sudden, out of the black, a thin line surfaced. (novel)
+Non c'è motivo di allarmarsi, ma lo zaino è pronto. = There's no cause for alarm, but the rucksack is ready.
+Speriamo che non si sia sposato davvero. | Speriamo che non si sia davvero sposato. = Let's hope he didn't really get married. // *Speriamo che* + congiuntivo passato.
+
+### Tocca a te | Cronaca di un'emergenza
+it: Racconta un'emergenza, seria o ridicola: un ascensore bloccato, la cucina allagata, un temporale in campeggio. Da 130 a 180 parole.
+en: Tell the story of an emergency, serious or ridiculous: a stuck lift, a flooded kitchen, a storm while camping. From 130 to 180 words.
+- Comincia piano, con lo sfondo all'imperfetto.
+- Fai arrivare il colpo con «di colpo», «quand'ecco che» o «proprio allora».
+- Inserisci una frase da avviso ufficiale: «Si prega di…», «In via precauzionale…»
+- Chiudi con un sollievo o con una scaramanzia.
+modello: Erano le sette di sera e tutto il palazzo sapeva di minestrone. Eravamo in quattro nell'ascensore: la signora Pina con la spesa, un uomo con un pacco, un bambino con il monopattino e io. Nessuno parlava. Guardavamo i numeri. Due. Tre. Quand'ecco che la luce tremò e l'ascensore si fermò tra il terzo e il quarto piano. Silenzio. Sopra i tasti c'era un cartello: «In caso di guasto si prega di mantenere la calma». «Io sono calmissima» disse la signora Pina, e cominciò a mangiare le mele. L'uomo del pacco telefonò: sarebbero arrivati in quaranta minuti. Dopo dieci sapevamo tutto del suo divorzio. Dopo venti il bambino ci aveva insegnato un gioco. Feci appena in tempo a vincere la prima partita e, di colpo, l'ascensore ripartì. Al quarto piano le porte si aprirono, ma non uscì nessuno: dovevamo finire la seconda. Da allora prendo le scale. Non per paura: per scaramanzia.
