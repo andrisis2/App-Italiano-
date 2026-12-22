@@ -1,0 +1,560 @@
+# Settimana 12 | Friuli-Venezia Giulia | The passive, and how Italian sounds | Friuli-Venezia Giulia
+
+## 78 | Trieste, il porto dell'Impero | È stato costruito: il passivo
+img: miramare
+goal: Use the passive with essere in every tense, and know when Italians really use it.
+breve: **Essere** (in the tense you need) + participle that agrees: *Il porto **fu costruito** nel 1719*.
+breve: By = **da**: *La città fu fondata **dai** Romani*.
+breve: Compound tenses have **two** participles: *Le case **sono state costruite***.
+vedi: gym:g08, ref:r005, luogo:miramare
+parla: La tua famiglia ha una storia di confini, di traslochi, di cognomi cambiati? Raccontala.
+
+### Storia
+La mia *bisnonna* Pina nacque in Austria, si sposò in Italia, sotto i tedeschi perse il marito, andò in pensione con gli inglesi e morì di nuovo in Italia. = My great-grandmother Pina was born in Austria, got married in Italy, lost her husband under the Germans, retired under the British and died back in Italy.
+Non aveva mai cambiato indirizzo. = She had never changed address.
+
+Trieste è fatta così. = Trieste is like that.
+Per tre secoli e mezzo era stata un paesino di pescatori sotto gli Asburgo; poi, nel 1719, fu dichiarata *porto franco*, e in cent'anni diventò il mare di Vienna. = For three and a half centuries it had been a little fishing town under the Habsburgs; then, in 1719, it was declared a free port, and within a hundred years it became Vienna's seaside.
+Il quartiere più elegante fu costruito sulle vecchie *saline*, e *porta il nome* di Maria Teresa. = The most elegant district was built on the old salt pans, and bears the name of Maria Theresa.
+Arrivarono greci, ebrei, serbi, svizzeri, e a ognuno fu permesso di pregare a modo suo. = Greeks, Jews, Serbs and Swiss arrived, and each of them was allowed to pray in their own way.
+
+Nel 1918 la città fu *annessa|annettere* all'Italia. = In 1918 the city was annexed to Italy.
+Dal 1943 è stata occupata dai nazisti, poi per quaranta giorni dagli jugoslavi; dal 1945 al 1954 fu governata da inglesi e americani, che *lasciarono in eredità* il jazz e qualche figlio con le *lentiggini*. = From 1943 it was occupied by the Nazis, then for forty days by the Yugoslavs; from 1945 to 1954 it was governed by the British and the Americans, who left behind jazz and a few children with freckles.
+Il 26 ottobre 1954 tornò italiana, sotto una pioggia da non credere. = On 26 October 1954 it became Italian again, in unbelievable rain.
+
+Quando le chiedevano di che *cittadinanza* fosse, la bisnonna indicava la finestra. = When people asked her what her citizenship was, great-grandmother would point to the window.
+«Di questa.» = "This one."
+? Che cosa c'è di strano nella vita di Pina? {Ha cambiato paese quattro volte senza traslocare | Ha avuto quattro mariti | Non è mai uscita di casa}
+? Perché la città diventò ricca? {Fu dichiarata porto franco | Vendeva sale a Venezia | Fu governata dagli inglesi}
+? Che cosa intende la bisnonna quando indica la finestra? {Che appartiene alla sua città, non a uno Stato | Che ha freddo | Che vuole partire}
+
+### Lingua
+#### Turning the sentence round
+*Maria Teresa **costruì** il quartiere.* → *Il quartiere **fu costruito** da Maria Teresa.*
+
+The verb **essere** takes the tense, the participle agrees with the new subject:
+
+| Tense | Passive |
+|---|---|
+| presente | *La città **è governata** dagli inglesi.* |
+| imperfetto | ***era** governata* |
+| passato remoto | ***fu** governata* |
+| passato prossimo | ***è stata** governata* |
+| futuro | ***sarà** governata* |
+| congiuntivo | *Credo che **sia stata** governata…* |
+
+> In compound tenses both participles agree: *Le case **sono state** costruit**e***.
+---
+#### Fu costruito or è stato costruito?
+Same difference as in the active: history books and southern speech prefer *fu*; conversation and news prefer *è stato*.
+
+#### What can't be passive in Italian
+Only a **direct** object can become the subject. English says *I was told, I was given a book, she was asked*. Italian can't:
+
+- *I was told* → ***Mi hanno detto** / Mi è stato detto*
+- *She was given a prize* → ***Le hanno dato** un premio / Le è stato dato un premio*
+
+### Parole
+la bisnonna = great-grandmother [f; il bisnonno, great-grandfather]
+il porto franco = free port [m]
+la salina = salt pan, salt works [f]
+portare il nome di = to bear the name of [espr]
+annettere = to annex [v; past participle annesso]
+lasciare in eredità = to leave (in a will), to bequeath [espr; ereditare, to inherit]
+la lentiggine = freckle [f; le lentiggini]
+la cittadinanza = citizenship [f; il cittadino, citizen]
+
+### Esercizi
+? La Lanterna ___ dai genovesi. {fu costruita | fu costruito | ha costruito} = The lighthouse was built by the Genoese.
+? Le lettere ___ ieri. {sono state spedite | sono stati spediti | hanno spedito} = The letters were sent yesterday.
+? Il colpevole ___ presto. {sarà trovato | è trovando | sarà trovare} = The culprit will be found soon.
+? ___ detto di aspettare qui. {Mi è stato | Sono stato | Io ero} = I was told to wait here. // Dire a qualcuno: the person can't be the subject.
+> Al passivo: Gli inglesi governavano la città. → La città ___ dagli inglesi. → era governata = The city was governed by the English.
+> Al passivo: Un architetto famoso ha disegnato queste sedie. → Queste sedie ___ da un architetto famoso. → sono state disegnate = These chairs were designed by a famous architect.
+> Al passivo: Annessero la città all'Italia. → La città ___ all'Italia. → fu annessa = The city was annexed to Italy.
+! Sono stato dato un premio. → Sono stato dato > Mi hanno dato / Mi è stato dato = I was given a prize.
+~ La casa è stata venduta a un prezzo ridicolo. = The house was sold at a ridiculous price.
+@ La villa porta il nome della moglie. → Perché? {La moglie si chiamava così | La moglie l'ha comprata | La moglie l'ha venduta} = The villa bears the wife's name.
+& il nonno = il padre di mio padre | la bisnonna = la madre di mia nonna | il suocero = il padre di mia moglie | il cognato = il fratello di mio marito
+
+### Costruisci
+Il teatro è stato distrutto da un incendio e ricostruito in tre anni. | Il teatro fu distrutto da un incendio e ricostruito in tre anni. = The theatre was destroyed by a fire and rebuilt in three years.
+Mi hanno detto che il museo è chiuso. | Mi è stato detto che il museo è chiuso. = I've been told the museum is closed.
+Da chi è stata scritta questa lettera? | Chi ha scritto questa lettera? = Who was this letter written by?
+La piazza porta il nome di un poeta. = The square bears the name of a poet.
+I documenti saranno consegnati domani. | I documenti saranno consegnati domani mattina. = The documents will be delivered tomorrow.
+Mio nonno mi ha lasciato in eredità una barca e molti debiti. = My grandfather left me a boat and a lot of debts.
+
+## 79 | Svevo e il professor Joyce | Viene letto: il passivo con venire
+img: miramare
+goal: Use venire for actions and habits in the passive, and essere for states.
+breve: **Venire + participle** = action, process, habit: *La porta **viene chiusa** alle otto* (someone does it).
+breve: **Essere + participle** may be a state: *La porta **è chiusa*** (it's shut).
+breve: *Venire* only in **simple** tenses: ✗ *è venuto chiuso* → *è stato chiuso*.
+vedi: gym:g08, ref:r005
+parla: C'è un vizio, piccolo o grande, che hai cercato di perdere? Com'è andata con «l'ultima volta»?
+
+### Storia
+Trieste, 1907. = Trieste, 1907.
+Il signor Schmitz ha quarantacinque anni, i baffi e un ottimo impiego: nella fabbrica dei *suoceri* viene prodotta una vernice speciale per le navi, e viene venduta agli inglesi. = Mr Schmitz is forty-five, has a moustache and an excellent job: his in-laws' factory produces a special paint for ships, which is sold to the English.
+Gli serve l'inglese, e così tre volte alla settimana viene in casa un giovane professore irlandese, sempre senza soldi e spesso in ritardo. = He needs English, and so three times a week a young Irish teacher comes to the house, always penniless and often late.
+Si chiama James Joyce. = His name is James Joyce.
+
+Un giorno il professore gli legge un suo *racconto*. = One day the teacher reads him one of his short stories.
+Il signor Schmitz arrossisce, apre un cassetto e tira fuori due romanzi: li ha pubblicati *a proprie spese*, anni prima, con il nome di Italo Svevo, e *non se li è filati nessuno|non filarsi qualcuno*. = Mr Schmitz blushes, opens a drawer and pulls out two novels: he published them at his own expense, years before, under the name of Italo Svevo, and nobody took the slightest notice of them.
+Joyce torna la volta dopo, e ne recita una pagina *a memoria*. = Joyce comes back next time, and recites a page of them by heart.
+Ci sono scrittori famosi, gli dice, che non saprebbero scriverla così. = There are famous writers, he tells him, who couldn't write it like that.
+
+*Incoraggiato|incoraggiare*, il venditore di vernici ricomincia. = Encouraged, the paint salesman starts again.
+Nel 1923 esce La coscienza di Zeno, la storia di un uomo che fuma sempre «l'ultima sigaretta». = In 1923 Zeno's Conscience comes out, the story of a man who is always smoking his "last cigarette".
+In Italia il libro viene ignorato; allora Joyce lo fa leggere ai critici di Parigi, e a sessant'anni passati l'industriale viene scoperto come un ragazzo prodigio. = In Italy the book is ignored; then Joyce gets the critics in Paris to read it, and at over sixty the businessman is discovered like a child prodigy.
+
+Nel 1928, dopo un incidente d'auto, chiese una sigaretta, ma gli fu negata. = In 1928, after a car accident, he asked for a cigarette, but it was refused him.
+«Questa» *sospirò* «sarebbe stata davvero l'ultima.» = "This one," he sighed, "would really have been the last."
+? Perché Schmitz prende lezioni d'inglese? {Per lavoro | Per leggere Joyce | Per emigrare}
+? Come reagisce Joyce ai romanzi? {Li ammira sinceramente | Li trova noiosi | Li copia}
+? Come diventa famoso Svevo? {Grazie ai critici francesi | Grazie alla vernice | Grazie a un premio italiano}
+
+### Lingua
+#### Two auxiliaries for one passive
+In the simple tenses you can replace *essere* with **venire**. Often they mean the same. But there's a difference English cannot show:
+
+| | |
+|---|---|
+| *Il negozio **è chiuso**.* | the shop is closed (state) |
+| *Il negozio **viene chiuso** alle otto.* | the shop gets closed at eight (action) |
+
+So **venire** is the natural choice for **habits, processes, rules**:
+
+- *Il parmigiano **viene fatto** ancora a mano.*
+- *Le offerte **vengono valutate** da una commissione.*
+---
+#### Only simple tenses
+
+| ✓ | ✗ |
+|---|---|
+| *viene letto, veniva letto, verrà letto, venne letto, venga letto* | *è venuto letto* → ***è stato letto*** |
+
+> In compound tenses *venire* disappears: only *essere* is left. It's the commonest slip of advanced students.
+
+#### Venne or fu
+*Il libro **venne pubblicato** nel 1923* and *Il libro **fu pubblicato** nel 1923*: same meaning. Good writers alternate them to avoid repeating *fu, fu, fu*.
+
+### Parole
+i suoceri = parents-in-law [mp; il suocero, la suocera; il genero, son-in-law; la nuora, daughter-in-law]
+il racconto = short story, tale [m]
+a proprie spese = at one's own expense; the hard way [espr; a mie spese, a tue spese]
+non filarsi qualcuno = not to take the slightest notice of somebody [espr; informal: non mi si fila nessuno]
+a memoria = by heart [avv; sapere a memoria, imparare a memoria]
+incoraggiare = to encourage [v; scoraggiare, to discourage]
+sospirare = to sigh [v; il sospiro]
+
+### Esercizi
+? Ogni anno questi formaggi ___ in tutto il mondo. {vengono esportati | sono venuti esportati | vengono esportare} = Every year these cheeses are exported all over the world.
+? L'accordo ___ ieri. {è stato firmato | è venuto firmato | viene stato firmato} = The agreement was signed yesterday. // Compound tense → essere.
+? Zitti! Il discorso ___ in diretta. {viene trasmesso | è venuto trasmesso | viene trasmettere} = Quiet! The speech is being broadcast live.
+? Nel 1923 il romanzo ___ a Bologna. {venne pubblicato | venne pubblicare | è venuto pubblicato} = In 1923 the novel was published in Bologna.
+> Con «venire»: Il pane è fatto ogni notte. → Il pane ___ ogni notte. → viene fatto = Bread is made every night.
+> Con «venire»: Le finestre erano aperte alle sei. → Le finestre ___ alle sei. → venivano aperte = The windows used to be opened at six.
+> Stato o azione? A quest'ora il museo ___ chiuso, torniamo domani. (essere o venire) → è = At this hour the museum is closed, let's come back tomorrow.
+! La torre è venuta costruita nel Trecento. → è venuta > è stata / fu / venne = The tower was built in the fourteenth century.
+~ L'ho imparato a mie spese. = I learned it the hard way.
+@ Lo so a memoria. → Che cosa vuol dire? {Che lo ricorda parola per parola | Che lo ha dimenticato | Che lo ha scritto} = I know it by heart.
+& il suocero = il padre di mia moglie | il genero = il marito di mia figlia | la nuora = la moglie di mio figlio | la cognata = la sorella di mio marito
+
+### Costruisci
+In questa zona viene prodotto un ottimo vino bianco. | In questa zona si produce un ottimo vino bianco. | In questa zona è prodotto un ottimo vino bianco. = An excellent white wine is produced in this area.
+Le decisioni vengono prese a Roma. | Le decisioni sono prese a Roma. = Decisions are taken in Rome.
+Ha pubblicato il libro a proprie spese. | Ha pubblicato il libro a sue spese. = She published the book at her own expense.
+La porta viene chiusa a mezzanotte, ma adesso è aperta. | La porta viene chiusa a mezzanotte ma adesso è aperta. = The door is locked at midnight, but it's open now.
+Sapevo quella poesia a memoria. = I used to know that poem by heart.
+Alla festa non mi si è filato nessuno. | Alla festa non mi si è filata nessuno. | Alla festa nessuno mi si è filato. = At the party nobody took the slightest notice of me.
+
+## 80 | La capitale del caffè | Va bevuto caldo: il passivo con andare
+img: espresso
+goal: Say what must be done and how, in two words: va fatto, vanno lavati, andava detto.
+breve: **Andare + participle** = *must be done*: *Il caffè **va bevuto** subito* (= deve essere bevuto).
+breve: Agrees like any passive: *Le scarpe **vanno tolte***. Conditional = advice: ***andrebbe** detto*.
+breve: *Andare **perso, distrutto, smarrito*** = to get lost, destroyed (no «must»).
+vedi: gym:g08, ref:r005, luogo:espresso, cultura:c01
+parla: Quali sono le regole sacre del tè o del caffè dalle tue parti? Che cosa non va mai fatto?
+
+### Storia
+Avviso ai *forestieri*: a Trieste il caffè va ordinato con il dizionario. = Notice to outsiders: in Trieste coffee must be ordered with a dictionary.
+Se chiedi «un nero», arriva un espresso. = If you ask for "a black", an espresso arrives.
+Se chiedi «un cappuccino», arriva una *tazzina* minuscola, che altrove si chiama macchiato. = If you ask for "a cappuccino", you get a tiny cup, which elsewhere is called a macchiato.
+Il cappuccino che conosci tu va chiesto come «caffelatte». = The cappuccino you know must be asked for as a "caffelatte".
+E il capolavoro è il «capo in B»: un macchiato in un bicchierino di vetro, perché va guardato prima di essere bevuto. = And the masterpiece is the "capo in B": a macchiato in a little glass, because it should be looked at before it's drunk.
+
+Tutto cominciò al porto. = It all began in the port.
+Dal Settecento i *sacchi* di caffè sbarcano qui, e qui il caffè viene *assaggiato*, *tostato|tostare* e discusso. = Since the eighteenth century sacks of coffee have been unloaded here, and here coffee is tasted, roasted and argued about.
+Negli anni Trenta un ungherese, Francesco Illy, si mise in testa che il *vapore* bruciava l'aroma, e costruì una macchina che usava l'aria: era la nonna di quelle che *sbuffano* in tutti i bar del mondo. = In the 1930s a Hungarian, Francesco Illy, got it into his head that steam burned the aroma, and built a machine that used air: it was the grandmother of those that huff and puff in every bar in the world.
+
+Ultime regole. = Last rules.
+Il caffè va bevuto caldo, in piedi, in tre sorsi. = Coffee should be drunk hot, standing up, in three sips.
+Il *cucchiaino* va usato, poi va lasciato sul piattino, non nella tazza. = The teaspoon is to be used, then left on the saucer, not in the cup.
+E il latte dopo pranzo? = And milk after lunch?
+Non andrebbe chiesto. = It shouldn't be asked for.
+Ma se proprio devi, qui ti perdonano: hanno visto passare imperatori. = But if you really must, they'll forgive you here: they've seen emperors come and go.
+? Che cosa arriva se chiedi un cappuccino a Trieste? {Un macchiato | Un caffelatte grande | Un espresso}
+? Quale fu l'idea di Illy? {Usare l'aria al posto del vapore | Vendere il caffè in bicchiere | Aggiungere il latte}
+? Che cosa va fatto con il cucchiaino? {Lasciarlo sul piattino | Lasciarlo nella tazza | Restituirlo al barista}
+
+### Lingua
+#### The passive that gives orders
+**Andare** + participle means that something **must** be done. It's short, impersonal, and very Italian: nobody is ordering you, the thing itself demands it.
+
+| Long | Short |
+|---|---|
+| *Il caffè **deve essere bevuto** caldo.* | *Il caffè **va bevuto** caldo.* |
+| *I bambini **devono essere ascoltati**.* | *I bambini **vanno ascoltati**.* |
+| *Quel film **dovrebbe essere visto** due volte.* | *Quel film **andrebbe visto** due volte.* |
+
+You find it everywhere: recipes (*la pasta **va scolata** al dente*), labels (***va conservato** in frigo*), advice (*con lui **va usata** pazienza*).
+---
+#### The limits
+- Only **simple tenses**: *va, andava, andrà, andrebbe, vada*. Not *è andato fatto*.
+- You can't say **by whom**: ✗ *va fatto da te*. Use *devi farlo tu*.
+
+#### The other «andare»
+With verbs of loss there is no *must*, only sadness:
+
+*I documenti **sono andati persi**. Tutto **andò distrutto** nell'incendio. La valigia **è andata smarrita**.*
+
+> *Come va fatto?* — How is it done / how should it be done? A question worth learning whole.
+
+### Parole
+il forestiero = outsider, stranger (from another town) [m; not «foreigner», which is straniero]
+la tazzina = small (coffee) cup [f]
+il sacco = sack, bag [m; un sacco di, loads of; un sacco a pelo, sleeping bag]
+assaggiare = to taste, to try (food) [v; un assaggio]
+tostare = to roast, to toast [v]
+il vapore = steam [m; a vapore, steamed, steam-powered]
+sbuffare = to huff, to snort [v]
+il cucchiaino = teaspoon [m]
+
+### Esercizi
+? Questo vino ___ freddo. {va servito | va servire | è andato servito} = This wine should be served cold.
+? Le medicine ___ dopo i pasti. {vanno prese | va preso | vanno prendere} = The medicines must be taken after meals.
+? Una cosa così ___ detta prima! {andava | andando | è andata} = Something like that should have been said earlier!
+? Le foto di quel viaggio ___ perse. {sono andate | hanno andato | vanno state} = The photos from that trip have been lost. // «Andare perso»: no «must» here.
+> Con «andare»: Il pesce deve essere mangiato fresco. → Il pesce ___ fresco. → va mangiato = Fish must be eaten fresh.
+> Con «andare»: Questi moduli devono essere firmati. → Questi moduli ___. → vanno firmati = These forms must be signed.
+> Con «andare», al condizionale: Quel muro dovrebbe essere pulito. → Quel muro ___. → andrebbe pulito = That wall ought to be cleaned.
+! La camicia va lavato a mano. → lavato > lavata = The shirt must be washed by hand.
+~ Come va aperta questa scatola? = How is this box supposed to be opened?
+@ C'era un sacco di gente. → Quanta? {Tantissima | Pochissima | Nessuno} = There were loads of people.
+& la pasta = va scolata | il vino rosso = va fatto respirare | il gelato = va mangiato in fretta | le piante = vanno annaffiate
+
+### Costruisci
+Il pesce va mangiato fresco. | Il pesce va mangiato il giorno stesso. = Fish should be eaten fresh.
+Queste cose andavano dette prima. = These things should have been said earlier.
+Le scarpe vanno lasciate all'ingresso. | Le scarpe vanno lasciate fuori. = Shoes must be left at the entrance.
+Le tue lettere sono andate perse. = Your letters got lost.
+Ho un sacco di cose da fare. = I've got loads of things to do.
+Assaggialo prima di aggiungere il sale. = Taste it before adding salt.
+
+## 81 | Aquileia e il Milite ignoto | Può essere visto, si può vedere
+img: miramare
+goal: Combine must, can and should with the passive, and choose the lightest version.
+breve: ***Deve essere fatto*** (heavy) = ***va fatto*** (light) = ***si deve fare***.
+breve: ***Può essere visto*** = ***si può vedere***; plural: *si **possono** vedere i mosaici*.
+breve: Past: *È **dovuto** essere abbattuto* / *Si è **dovuto** abbattere*: choose the simplest!
+vedi: gym:g08, ref:r005
+parla: Quale persona o quale fatto della storia del tuo paese dovrebbe essere ricordato di più?
+
+### Storia
+Aquileia, fondata nel 181 prima di Cristo, aveva forse centomila abitanti. = Aquileia, founded in 181 BC, may have had a hundred thousand inhabitants.
+Oggi ne ha poco più di tremila, e un campo di grano dove c'era il porto. = Today it has just over three thousand, and a wheat field where the port used to be.
+Della città romana si può vedere poco; ma nel 1909, sotto il pavimento della basilica, fu trovato un mosaico enorme, che doveva essere stato coperto nel Medioevo: pesci, *polpi*, un *gallo* che litiga con una *tartaruga*. = Little can be seen of the Roman city; but in 1909, under the floor of the basilica, a huge mosaic was found, which must have been covered over in the Middle Ages: fish, octopuses, a cockerel quarrelling with a tortoise.
+Si può camminare sopra, su una *passerella* di vetro. = You can walk above it, on a glass walkway.
+
+Il 28 ottobre 1921, davanti all'altare, c'erano undici bare uguali. = On 28 October 1921, in front of the altar, there were eleven identical coffins.
+Dentro, undici soldati che non potevano essere riconosciuti: uno di loro sarebbe stato sepolto a Roma, in nome di tutti gli altri. = Inside, eleven soldiers who could not be identified: one of them would be buried in Rome, in the name of all the others.
+Qualcuno doveva scegliere. = Someone had to choose.
+Fu chiamata una madre di Trieste, Maria Bergamas, che non aveva mai riavuto il corpo di suo figlio. = A mother from Trieste was called, Maria Bergamas, who had never got her son's body back.
+
+Doveva passare davanti a tutte. = She was supposed to walk past them all.
+Alla decima si fermò, gridò il nome del figlio e cadde in ginocchio. = At the tenth she stopped, cried out her son's name and fell to her knees.
+La bara partì su un treno che andava pianissimo, perché potesse essere *salutato|salutare* da ogni stazione. = The coffin left on a train that went very slowly, so that it could be saluted at every station.
+La gente, lungo i *binari*, stava in *ginocchio*. = People knelt along the tracks.
+Le altre dieci sono ancora qui, dietro la chiesa. = The other ten are still here, behind the church.
+Con loro, dal 1954, *riposa* anche Maria. = With them, since 1954, Maria too has been resting.
+? Che cosa fu scoperto nel 1909? {Un grande mosaico sotto il pavimento | La tomba di un soldato | Il porto romano}
+? Perché fu scelta una madre? {Il figlio era fra i dispersi | Abitava ad Aquileia | Era famosa}
+? Perché il treno andava piano? {Perché tutti potessero salutarlo | Perché era vecchio | Perché nevicava}
+
+### Lingua
+#### Three ways to say the same thing
+
+| | must | can |
+|---|---|---|
+| **essere** | *deve essere firmato* | *può essere visitato* |
+| **si** | *si deve firmare* | *si può visitare* |
+| **andare** | *va firmato* | — |
+
+- In **signs and speech**: *si può, si deve, va*.
+- In **documents**: *deve essere, può essere*.
+
+With **si** the modal agrees with the thing: *Si **possono** visitare **i musei**. Si **devono** firmare **tutte le pagine**.*
+---
+#### In the past
+
+- *La città **doveva essere** difesa.* — had to be / was supposed to be defended
+- *La lettera **dovrebbe essere** già **arrivata**.* — should have arrived by now
+- *Deve **essere stato** coperto nel Medioevo.* — it **must have been** covered: a guess!
+
+> ***Deve essere fatto*** = it must be done (an obligation). ***Deve essere stato fatto*** = it must have been done (a deduction).
+
+#### Perché + potesse
+*Il treno andava piano **perché potesse essere** salutato*: *perché* + subjunctive = **so that**.
+
+### Parole
+il polpo = octopus [m]
+il gallo = cock, rooster [m; alzarsi al canto del gallo; la gallina, hen]
+la tartaruga = tortoise, turtle [f; lento come una tartaruga]
+la passerella = walkway; catwalk [f]
+salutare = to greet, to say hello or goodbye [v; salutami tua madre!, give my regards to your mother]
+il binario = track; platform (at a station) [m]
+il ginocchio = knee [m; plural le ginocchia; in ginocchio, on one's knees]
+riposare = to rest [v; riposa in pace; riposati!]
+
+### Esercizi
+? Qui non ___ fare fotografie. {si possono | si può | possono essere} = You can't take photographs here.
+? Il contratto ___ firmato entro venerdì. {deve essere | si deve | va essere} = The contract must be signed by Friday.
+? Il ladro ___ dalla finestra: è rotta. {deve essere entrato | va entrato | si deve entrare} = The thief must have got in through the window: it's broken. // A deduction.
+? Tutte le luci ___ spente. {vanno | va | si devono} = All the lights must be switched off.
+> Con «si»: I biglietti possono essere comprati online. → I biglietti ___ comprare online. → si possono = Tickets can be bought online.
+> Con «essere»: Si deve compilare questo modulo. → Questo modulo deve ___. → essere compilato = This form must be filled in.
+> Un'ipotesi sul passato: Qualcuno l'ha rubato, credo. → Deve ___ rubato. → essere stato = It must have been stolen.
+! Si può visitare tutte le sale. → può > possono = You can visit all the rooms.
+~ Questo ponte non può essere attraversato a piedi. = This bridge can't be crossed on foot.
+@ Salutami i tuoi! → Che cosa devo fare? {Portare i suoi saluti ai miei genitori | Salutarlo | Telefonargli} = Say hello to your parents for me!
+& il gallo = canta all'alba | la tartaruga = va piano | il polpo = ha otto braccia | il pavone = apre la coda
+
+### Costruisci
+Da qui si può vedere il mare. | Da qui si vede il mare. = You can see the sea from here.
+Il biglietto deve essere conservato fino alla fine del viaggio. | Il biglietto va conservato fino alla fine del viaggio. = The ticket must be kept until the end of the journey.
+Deve essere stato un errore. | Sarà stato un errore. = It must have been a mistake.
+Certe storie non dovrebbero essere dimenticate. | Certe storie non andrebbero dimenticate. = Some stories should not be forgotten.
+Il treno per Roma parte dal binario sette. = The train to Rome leaves from platform seven.
+Salutami tua sorella! = Say hello to your sister for me!
+
+## 82 | Ungaretti nelle trincee del Carso | L'ha scritta lui: come gli italiani evitano il passivo
+img: miramare
+goal: Say «it was written by him» the way Italians do: L'ha scritta lui. È stato lui a scriverla.
+breve: Object first + pronoun: ***La** poesia **l'**ha scritta Ungaretti*.
+breve: **Subject last** = it was him, not another: *L'ha detto **lui**. Pago **io**!*
+breve: **È stato lui a** + infinitive · ***Chi** l'ha scritta? — **Io**.*
+vedi: gym:g08, ref:r005
+parla: Se dovessi scrivere una sola frase su un pezzo di carta e spedirla a qualcuno che ami, che cosa scriveresti?
+
+### Storia
+Le poesie più famose del Novecento le ha scritte un soldato semplice, su qualunque cosa avesse in tasca: cartoline, margini di giornale, pezzi di scatole di *munizioni*. = The most famous poems of the twentieth century were written by a private, on whatever he had in his pocket: postcards, newspaper margins, bits of ammunition boxes.
+Giuseppe Ungaretti era nato ad Alessandria d'Egitto, da genitori *toscani*, e l'Italia l'aveva vista per la prima volta a ventiquattro anni. = Giuseppe Ungaretti was born in Alexandria, Egypt, to Tuscan parents, and had seen Italy for the first time at twenty-four.
+Se n'era innamorato, e nel 1915 *si arruolò*. = He had fallen in love with it, and in 1915 he enlisted.
+
+Il Carso è una terra di pietra: le trincee non si potevano scavare, e la pioggia entrava dappertutto. = The Karst is a land of stone: the trenches couldn't be dug, and the rain got in everywhere.
+Lì una notte, accanto a un compagno morto, non scrisse di odio: scrisse una lettera d'amore alla vita. = There one night, beside a dead comrade, he didn't write about hatred: he wrote a love letter to life.
+Quei foglietti li *teneva* nello *zaino*, e non li mostrava a nessuno. = He kept those scraps of paper in his rucksack, and showed them to nobody.
+
+A salvarli fu un giovane ufficiale, Ettore Serra. = It was a young officer, Ettore Serra, who saved them.
+Gli chiese che cosa fossero, se li portò via, e nel dicembre del 1916 li fece stampare a Udine: ottanta *copie*, su carta di guerra. = He asked him what they were, took them away, and in December 1916 had them printed in Udine: eighty copies, on wartime paper.
+Un mese dopo, in un paese dietro il fronte, il soldato vide sorgere il sole e scrisse la poesia più corta della letteratura italiana. = A month later, in a village behind the front, the soldier saw the sun rise and wrote the shortest poem in Italian literature.
+Sono quattro parole: «M'illumino d'immenso». = It is four words long: "M'illumino d'immenso", roughly "I light up with immensity".
+Prova tu a tradurle. = You try translating them.
+Non c'è riuscito nessuno. = Nobody has ever managed it.
+? Dove scriveva Ungaretti? {Su pezzi di carta trovati | Su un quaderno elegante | Sui muri}
+? Chi fece stampare le poesie? {Un ufficiale che le aveva lette | Suo padre | Un editore di Alessandria}
+? Che cosa c'è di speciale in quella poesia? {È brevissima e difficile da tradurre | È lunghissima | È in arabo}
+
+### Lingua
+#### Italians don't love the passive
+They have something better: **word order**. English fixes the subject at the front, so it needs *was written by*. Italian can put the subject wherever it wants.
+
+| English passive | Natural Italian |
+|---|---|
+| The poem **was written by** Ungaretti. | *La poesia **l'ha scritta** Ungaretti.* |
+| The cake **was made by** my mother. | *Il dolce **l'ha fatto** mia madre.* |
+| The bill **was paid by** them. | *Il conto **l'hanno pagato** loro.* |
+
+Recipe: **thing** + **pronoun** (*lo, la, li, le*) + verb + **who did it**, at the end, where the voice falls. The participle agrees with the pronoun: *Le lettere **le** ha scritt**e** lui.*
+---
+#### Pago io!
+The last place is the place of honour. *Io pago* = I'm paying (information). ***Pago io*** = it's me who's paying, put your wallet away.
+
+- *Chi ha chiamato? — **Ha chiamato Marta**.*
+- ***Ci penso io**. **L'ha detto lui**.*
+
+#### È stato lui
+For guilt and glory: ***È stato lui a** rompere il vaso. **Sono stata io**! **A salvarli fu** Serra.* The verb agrees with the person: ***siamo stati noi***.
+
+### Parole
+le munizioni = ammunition [fp]
+toscano = Tuscan [agg; un toscano, a Tuscan; also a type of cigar]
+arruolarsi = to enlist, to join up [v]
+tenere = to keep, to hold [v; tienilo!, keep it!; tenerci a, to care about]
+lo zaino = rucksack, backpack [m; plural gli zaini]
+la copia = copy [f; la coppia, with two p's, is a couple]
+
+### Esercizi
+? Il vino l'___ mio zio. {ha portato | è portato | ha portata} = The wine was brought by my uncle.
+? Le finestre le ___ io. {ho chiuse | ho chiuso | ha chiuse} = It was me who closed the windows.
+? Tranquilli, ___! {pago io | io pago me | sono pagato} = Don't worry, it's on me!
+? ___ a mangiare l'ultimo biscotto? {Sei stato tu | Hai stato tu | Eri tu stato} = Was it you who ate the last biscuit?
+> Come in una conversazione: Questa foto è stata scattata da mia nonna. → Questa foto ___ mia nonna. → l'ha scattata = This photo was taken by my grandmother.
+> Come in una conversazione: I piatti sono stati lavati da Luca. → I piatti ___ Luca. → li ha lavati = The dishes were washed by Luca.
+> Con «è stato… a»: Marta ha avuto l'idea. → ___ ad avere l'idea. → È stata Marta = It was Marta who had the idea.
+! La torta ha fatto mia sorella. → ha fatto > l'ha fatta = My sister made the cake.
+~ Quelle lettere non le ha mai lette nessuno. = Nobody has ever read those letters.
+@ Ci penso io! → Che cosa vuol dire? {Me ne occupo io, non preoccuparti | Ci sto riflettendo | Lo ricordo} = Leave it to me!
+& il dolce = l'ha fatto lei | la porta = l'ha chiusa lui | i biglietti = li hanno comprati loro | le chiavi = le ho perse io
+
+### Costruisci
+Questa casa l'ha costruita mio nonno. = This house was built by my grandfather.
+Chi ha rotto il vaso? — Sono stata io. | Chi ha rotto il vaso? — Sono stato io. = Who broke the vase? — It was me.
+Il conto l'hanno già pagato loro. = The bill's already been paid by them.
+Stasera cucino io. = I'm cooking tonight.
+È stata sua madre a insegnargli l'italiano. | A insegnargli l'italiano è stata sua madre. = It was his mother who taught him Italian.
+Tieni il resto! | Tenga il resto! = Keep the change!
+
+## 83 | Il terremoto e il modello Friuli | Pala o palla? Doppie e accenti
+img: miramare
+goal: Hear and say the difference between pala and palla, casa and cassa, àncora and ancóra.
+breve: **Double consonant** = hold it longer, and shorten the vowel before: *pa-la / pal-la*.
+breve: The accent changes the word: *papa / papà, meta / metà, capito / capitò, àncora / ancóra*.
+breve: Written accent only on the last syllable: *città, perché, più, è, dà, sé, sì, là, tè*.
+vedi: ref:r008
+parla: Raccontami di una volta in cui la tua città, la tua famiglia o i tuoi amici si sono rimboccati le maniche.
+
+### Storia
+Il 6 maggio 1976, alle nove di sera, in Friuli faceva troppo caldo. = On 6 May 1976, at nine in the evening, it was too hot in Friuli.
+I cani abbaiavano. = The dogs were barking.
+Poi la terra cominciò a *ruggire*, e in meno di un minuto cancellò paesi interi: Gemona, Venzone, Osoppo. = Then the earth began to roar, and in less than a minute it wiped out whole towns: Gemona, Venzone, Osoppo.
+Quasi mille morti, decine di migliaia di persone senza casa. = Nearly a thousand dead, tens of thousands of people without a home.
+
+A settembre, quando i primi muri erano già in piedi, arrivarono altre due *scosse*, e buttarono giù anche quelli. = In September, when the first walls were already up, two more tremors came and knocked those down too.
+Molti dissero: basta. = Many people said: enough.
+Trentamila passarono l'inverno negli alberghi vuoti sulla spiaggia, a guardare il mare con la *pala* ancora in macchina. = Thirty thousand spent the winter in empty hotels on the beach, looking at the sea with their shovels still in the car.
+Poi *si rimboccarono le maniche|rimboccarsi le maniche*. = Then they rolled up their sleeves.
+Decisero loro, comune per comune: prima le fabbriche, poi le case, poi le chiese. = They decided for themselves, town by town: first the factories, then the houses, then the churches.
+In friulano si dice «fasìn di bessôi»: facciamo da soli. = In Friulian they say "fasìn di bessôi": we'll do it ourselves.
+
+A Venzone tirarono fuori dalle *macerie*, una a una, le pietre del duomo, migliaia di pietre, le stesero su un *prato* e le numerarono. = In Venzone they pulled the stones of the cathedral out of the rubble, one by one, thousands of them, laid them out on a meadow and numbered them.
+Poi *rimontarono* il *puzzle*. = Then they put the jigsaw back together.
+In dieci anni il Friuli era di nuovo in piedi, dov'era e com'era, e la Protezione civile italiana è nata lì, sotto le tende. = In ten years Friuli was standing again, where it was and as it was, and Italy's civil protection service was born there, under the tents.
+? Perché settembre fu peggio di maggio, per qualcuno? {Crollò ciò che era stato appena ricostruito | Morirono più persone | Cominciò a nevicare}
+? In che ordine ricostruirono? {Fabbriche, case, chiese | Chiese, case, fabbriche | Case, chiese, fabbriche}
+? Come rifecero il duomo di Venzone? {Con le pietre originali, numerate | Con il cemento | In un altro posto}
+
+### Lingua
+#### Hold it!
+A double consonant is **really** longer, and it changes the meaning. Stop on it, as if you hesitated for a moment.
+
+| One | Two |
+|---|---|
+| *pala* shovel | *palla* ball |
+| *casa* house | *cassa* till, crate |
+| *capello* hair | *cappello* hat |
+| *sete* thirst | *sette* seven |
+| *pena* pain, pity | *penna* pen |
+| *note* notes | *notte* night |
+| *copia* copy | *coppia* couple |
+| *nono* ninth | *nonno* grandfather |
+
+> English speakers get the vowel wrong before the consonant: in *pala* the **a** is long, in *palla* it's short. Say *paa-la, pal-la*.
+---
+#### Moving the accent
+Usually on the second-last syllable, but not always, and the meaning may depend on it:
+
+| | |
+|---|---|
+| ***àn**cora* anchor | *an**có**ra* still, again |
+| ***prìn**cipi* princes | *prin**cì**pi* principles |
+| ***sù**bito* at once | *su**bì**to* suffered |
+| ***cà**pito* I happen to be | *ca**pì**to* understood · *capi**tò*** it happened |
+
+#### When you must write it
+Only when it falls on the **last** syllable: *papà, metà, perché, lunedì, può*. And on some monosyllables, to tell twins apart: ***è**/e · **dà**/da · **sì**/si · **sé**/se · **né**/ne · **là**/la · **lì**/li*.
+
+**Grave or acute?** Almost always *à, ì, ò, ù, è*; acute only on closed *é*: ***perché, né, sé, ventitré***.
+
+### Parole
+ruggire = to roar [v]
+la scossa = tremor; electric shock [f; prendere la scossa]
+la pala = shovel [f; the ball is la palla]
+rimboccarsi le maniche = to roll up one's sleeves [espr; literally and figuratively]
+le macerie = rubble [fp]
+il prato = meadow, lawn [m]
+rimontare = to reassemble; to come back (in a match) [v; smontare, to take apart]
+il puzzle = jigsaw puzzle [m; pronounced «pàzol» or «pùzle»]
+
+### Esercizi
+@ Hai visto la mia penna? → Che cosa cerca? {Una cosa per scrivere | Una cosa per volare | Un dolore} = Have you seen my pen?
+@ Ho comprato due casse d'acqua. → Che cosa ha comprato? {Molte bottiglie | Due edifici | Un bicchiere} = I bought two crates of water.
+@ Ha i capelli bagnati. → Che cosa è bagnato? {La testa | Il cappello | L'ombrello} = Her hair is wet.
+? Mi dai una ___ del documento? {copia | coppia | copià} = Can you give me a copy of the document?
+? Sono i ___ in cui credo. {princìpi | prìncipi | principio} = They are the principles I believe in.
+> Con l'accento giusto: Non so ne leggere ne scrivere. → né leggere né scrivere / Non so né leggere né scrivere = I can neither read nor write.
+> Con l'accento giusto: Mio papa e del Friuli. → Mio papà è del Friuli = My dad is from Friuli.
+> Con l'accento giusto: Perche non mi da retta? → Perché non mi dà retta / Perché non mi dà retta? = Why won't he listen to me?
+! Mia nona ha novant'anni. → nona > nonna = My grandmother is ninety.
+~ È tutto da rifare: rimbocchiamoci le maniche. = It all has to be redone: let's roll up our sleeves.
+& la sete = voglia di bere | il sette = dopo il sei | la nota = musica | la notte = il buio
+
+### Costruisci
+La coppia del settimo piano ha chiesto una copia delle chiavi. | La coppia al settimo piano ha chiesto una copia delle chiavi. = The couple on the seventh floor asked for a copy of the keys.
+Mia nonna è nata di notte, il nove maggio. | Mia nonna è nata il nove maggio, di notte. = My grandmother was born at night, on the ninth of May.
+Ho sete, sono già le sette e il bar è ancora chiuso. = I'm thirsty, it's already seven and the bar is still closed.
+Ho preso la scossa mentre cambiavo la lampadina. | Ho preso la scossa cambiando la lampadina. = I got an electric shock while I was changing the light bulb.
+Dopo l'alluvione tutti si sono rimboccati le maniche. = After the flood everyone rolled up their sleeves.
+Se dà la colpa a me, non è vero. = If he's putting the blame on me, it isn't true.
+
+## 84 | Ripasso della settimana 12
+img: miramare
+
+### Romanzo | 12 | Il vento ruba le parole | Trieste
+«Tira un vento che ruba le parole di bocca.» = "There's a wind here that steals the words out of your mouth."
+Non era poesia, era un bollettino meteorologico. = It wasn't poetry, it was a weather forecast.
+Il giorno in cui arrivai a Trieste la bora soffiava a centotrenta all'ora: i motorini venivano legati ai pali, e agli angoli delle strade c'erano le corde per i vecchi. = The day I arrived in Trieste the bora was blowing at a hundred and thirty kilometres an hour: scooters were being tied to posts, and at the street corners there were ropes for old people to hold on to.
+Fui spinta dentro un caffè, letteralmente. = I was pushed into a café, literally.
+«Un nero» ordinai, orgogliosa, e me ne arrivò uno. = "A black one," I ordered, proudly, and one arrived.
+
+La cartolina numero sette portava il timbro di uno studio notarile. = Postcard number seven bore the stamp of a notary's office.
+Il notaio Cossutta aveva una cravatta a pallini e una cassaforte alta come lui. = Cossutta the notary had a polka-dot tie and a safe as tall as he was.
+«La bobina fu depositata qui da mio padre il 14 luglio 1961» lesse. «Va consegnata, cito, "a chi porterà la cartolina, e a nessun altro, per quanto simpatico".» = "The reel was deposited here by my father on 14 July 1961," he read. "It is to be handed over, I quote, 'to whoever brings the postcard, and to no one else, however charming'."
+Alzò gli occhi. = He looked up.
+«La settimana scorsa è venuto un signore di Milano. Simpaticissimo.» = "Last week a gentleman from Milan came by. Most charming."
+Sentii freddo, e non era la bora. = I felt cold, and it wasn't the bora.
+«E Lei?» = "And you?"
+«Mi è stato insegnato a leggere fino in fondo.» = "I was taught to read to the end."
+
+Firmai tre fogli, e la numero sette fu mia. = I signed three sheets, and number seven was mine.
+Fuori, dietro una colonna, chiamai il numero che avevo trovato: laboratorio di restauro audio, Firenze. = Outside, behind a column, I called the number I had found: audio restoration workshop, Florence.
+«Pronto?» disse una voce calma, con un sorriso dentro. = "Hello?" said a calm voice, with a smile in it.
+«Buongiorno, mi chiamo Emma Hartley. Ho sette bobine del 1961, e una è stata sott'acqua. Mi hanno detto che…» = "Good morning, my name is Emma Hartley. I have seven reels from 1961, and one has been under water. I've been told that…"
+Il vento si prese il resto. = The wind took the rest.
+«Non ho sentito niente» disse lui. «Bellissimo. È bora, vero? Stia ferma un attimo, La registro.» = "I didn't hear a thing," he said. "Wonderful. That's the bora, isn't it? Stay still a moment, I'll record you."
+Rimasi lì, con il telefono alzato nel vento, come una matta. = I stood there, with the phone held up in the wind, like a madwoman.
+«Venga a Firenze» disse poi. «E non provi ad ascoltarle: i nastri vecchi vanno svegliati piano.» = "Come to Florence," he said then. "And don't try to listen to them: old tapes have to be woken gently."
+? Perché il notaio non diede la bobina al signore di Milano? {Non aveva la cartolina | Era antipatico | Non aveva i soldi}
+? Chi è, probabilmente, quel signore? {Riccardo Valli | Tommaso | Il padre di Emma}
+? Che cosa fa Andrea quando sente il vento? {Lo registra | Riattacca | Si arrabbia}
+? Che consiglio dà Andrea a Emma? {Di non provare ad ascoltare i nastri | Di asciugare la bobina al sole | Di tornare in Inghilterra}
+
+### Costruisci
+La bobina è stata depositata qui da mio padre. | La bobina fu depositata qui da mio padre. = The reel was deposited here by my father.
+I nastri vecchi vanno trattati con delicatezza. = Old tapes must be handled gently.
+Mi è stato detto di chiedere di Lei. | Mi hanno detto di chiedere di Lei. = I was told to ask for you.
+Questa lettera non l'ha mai letta nessuno. = Nobody has ever read this letter.
+Il pacco va consegnato di persona. | Il pacco deve essere consegnato di persona. = The parcel must be delivered in person.
+Dev'essere stato lui a telefonare. | Deve essere stato lui a telefonare. = It must have been him who phoned.
+
+### Tocca a te | Una notizia di cronaca
+it: Scrivi una breve notizia di cronaca per il giornale locale: un furto strano, un animale scappato, un salvataggio, una torta gigantesca. Vera o inventata, ma con tutti i particolari.
+en: Write a short news item for the local paper: a strange theft, an escaped animal, a rescue, a gigantic cake. True or invented, but with all the details.
+- Who, what, where, when, in the first two sentences
+- At least five passives: two with essere, two with venire, one with andare
+- One «si può / si possono» or «deve essere stato»
+- One sentence that avoids the passive (l'ha scoperto…, è stato… a…)
+modello: Un pavone è stato visto ieri mattina in un supermercato di Gorizia, nel reparto dei surgelati. L'animale, che era scappato dal giardino di una villa, è stato trovato da una cassiera, Paola R., mentre guardava la sua immagine nel vetro. A chiamare i vigili del fuoco è stato un cliente, che all'inizio pensava a una pubblicità. Il negozio è stato chiuso per un'ora. Ogni volta che qualcuno si avvicinava, il pavone apriva la coda, e venivano scattate decine di fotografie. «Va preso con dolcezza» ha spiegato il veterinario, che l'ha convinto con un cestino d'uva. L'uccello viene curato adesso in una clinica: sta bene, ma deve essersi spaventato. Il proprietario ha pagato l'uva, e i surgelati li ha comprati la cassiera.
