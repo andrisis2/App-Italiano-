@@ -1,0 +1,218 @@
+# Giorno 2
+img: piazza
+minuti: 30
+
+## Grammatica: Al parco o nel parco?
+sotto: Le preposizioni di luogo: in, a, al, nel
+
+### Regola
+### Conta il luogo, non il movimento
+In spagnolo scegli così: «estoy **en** Roma», ma «voy **a** Roma». In italiano la preposizione **non cambia**: dipende dal luogo.
+
+| Dove sei? | Dove vai? |
+|---|---|
+| *Sono **a** Roma.* | *Vado **a** Roma.* |
+| *Sono **in** Italia.* | *Vado **in** Italia.* |
+| *Sono **al** cinema.* | *Vado **al** cinema.* |
+
+Quindi per ogni luogo impari **una** preposizione sola.
+
+- **a** + città e isole piccole: *a Torino, a Capri, a Cuba*
+- **in** + Paesi, regioni e isole grandi: *in Spagna, in Toscana, in Sicilia*
+
+> Alcuni nomi vogliono l'articolo: *negli Stati Uniti, nei Paesi Bassi, nel Regno Unito, nelle Marche*.
+---
+### I luoghi di ogni giorno: tre gruppi
+**In**, senza articolo: *in cucina, in camera, in bagno, in giardino, in ufficio, in banca, in chiesa, in palestra, in piscina, in montagna, in campagna, in spiaggia, in centro, in piazza, in vacanza*.
+
+**A**, senza articolo: *a casa, a scuola, a teatro, a letto, a tavola, a lezione, a pranzo, a cena*.
+
+**A + articolo**: *al mare, al lago, al parco, al cinema, al bar, al ristorante, al supermercato, al mercato, al museo, allo stadio, alla fermata*.
+
+> Un trucco: i negozi e i locali in **-ia** e i posti in **-teca** vogliono **in**: *in farmacia, in pizzeria, in libreria, in biblioteca, in discoteca*.
+
+E il parco? *Vado **al** parco* = la meta. *Gli alberi **nel** parco* = quello che c'è dentro. ~~In parco~~ e ~~a parco~~ non esistono.
+---
+### Se dici quale, torna l'articolo
+Senza articolo parli del luogo in generale. Appena dici **quale** o **di chi**, l'articolo torna.
+
+| In generale | Quale? Di chi? |
+|---|---|
+| *in ufficio* | ***nell'**ufficio di Marta* |
+| *in cucina* | ***nella** cucina dei nonni* |
+| *in biblioteca* | ***nella** biblioteca dell'università* |
+| *in Italia* | ***nell'**Italia del Sud* |
+| *a scuola* | ***alla** scuola di mio fratello* |
+| *a teatro* | ***al** teatro Verdi* |
+
+> Due eccezioni. **Casa** resta senza articolo: *a casa mia, a casa di Marta*. E anche gli indirizzi: *in via Roma, in piazza Garibaldi*.
+
+### Punti
+paese: **A** con le città e le isole piccole, **in** con i Paesi, le regioni e le isole grandi. Che ci sia movimento o no, non cambia niente.
+in: Con questo luogo si usa **in** senza articolo, se non dici quale.
+a: Con questa parola si usa **a** senza articolo.
+al: Con questo luogo si usa **a** + articolo, sia se ci sei sia se ci vai.
+dentro: Qui non è la meta: si parla di quello che succede **dentro**. Quindi *in* + articolo.
+quale: Qui si dice **quale** luogo, o **di chi**: l'articolo torna.
+
+### Frasi
+[al] Stasera andiamo {al} cinema: danno un film di Sorrentino.
+[in] D'estate i miei suoceri vanno sempre {in} montagna: il caldo non gli piace.
+[a] I bambini sono già {a} letto: parla piano.
+[paese] Mia sorella si è trasferita {a} Palermo per lavoro.
+[quale] Ci vediamo {nell'} ufficio del direttore, al terzo piano.
+[in] Ho lasciato gli occhiali {in} ufficio: senza non vedo niente. :: Con *di Marta* o *del direttore* diventa *nell'ufficio*.
+[dentro] Le macchine non possono entrare {nel} parco: lasciamola qui fuori.
+[al] Il latte è finito: vado un attimo {al} supermercato.
+[paese] I miei zii vivono {negli} Stati Uniti da vent'anni. :: *Gli Stati Uniti* vogliono l'articolo: *in* + *gli* = *negli*.
+[a] A mezzogiorno siamo tutti {a} tavola.
+[quale] Il pranzo di Natale si fa sempre {nella} cucina grande dei nonni.
+[al] Ti aspetto {alla} fermata del 14, davanti al bar.
+[in] Mamma è {in} cucina: chiamala, è pronto il caffè.
+[paese] Passiamo il Natale {in} Sardegna, dai parenti di Paolo. :: Un'isola grande, che è anche una regione: *in*.
+[a] Domani sera andiamo {a} teatro: c'è una commedia di Goldoni.
+[quale] D'inverno nuoto {nella/alla} piscina comunale, vicino a casa.
+
+### Riserva
+[paese] Da settembre studio {a} Bologna.
+[paese] Il fratello di Elena lavora {in} Germania, in una fabbrica di automobili.
+[paese] Quest'estate facciamo una settimana {a} Capri. :: Un'isola piccola: *a*, come una città.
+[paese] Abbiamo vissuto due anni {nei} Paesi Bassi. :: *I Paesi Bassi*: *in* + *i* = *nei*.
+[paese] Mio cugino fa il cuoco {nel} Regno Unito. :: *Il Regno Unito*: *in* + *il* = *nel*.
+[paese] Suo marito è nato {nelle} Marche. :: *Le Marche*: *in* + *le* = *nelle*.
+[paese] Non sono mai stata {in} Toscana: com'è?
+[in] Ho dimenticato l'ombrello {in} macchina.
+[in] Luca è {in} bagno da mezz'ora: ma che cosa fa?
+[in] D'estate ceniamo sempre {in} giardino.
+[in] Abitiamo {in} campagna, a dieci chilometri dal paese.
+[in] Vado {in} palestra tre volte alla settimana.
+[in] Non si trova mai parcheggio {in} centro.
+[in] Se vai {in} libreria, mi prendi quel romanzo?
+[in] I miei sono {in} vacanza fino a domenica.
+[in] Ti fa male la gola? Vai {in} farmacia e chiedi uno sciroppo.
+[in] Per cambiare i soldi devi andare {in} banca.
+[in] Se domani c'è il sole, andiamo {in/alla} spiaggia. :: Più spesso *in spiaggia*, ma anche *alla spiaggia* è corretto.
+[in] Sabato sera ballano tutti {in} piazza: è la festa del paese.
+[a] Domani i bambini non vanno {a} scuola: c'è sciopero.
+[a] Sabato venite {a} pranzo da noi?
+[a] Alle nove devo essere {a} lezione, e sono ancora sul treno.
+[a] Resta {a} casa mia stanotte: è tardi. :: *Casa* resta senza articolo anche con *mia*, *tua*, *di Marta*.
+[a] Ieri siamo rimasti {a} casa di Giulia fino a mezzanotte. :: *Casa* resta senza articolo anche se dici di chi.
+[al] La mattina faccio colazione {al} bar sotto casa.
+[al] Ad agosto siamo tutti {al} mare: la città è vuota.
+[al] Il sabato mia madre fa la spesa {al} mercato, dove costa meno.
+[al] Domenica tutta la famiglia va {allo} stadio. :: *Lo stadio*: *a* + *lo* = *allo*.
+[al] Festeggiamo {al} ristorante o a casa?
+[al] Compili il modulo e poi lo porti {allo} sportello 5. :: *Lo sportello*: *a* + *lo* = *allo*.
+[al] Vi vengo a prendere {alla/in} stazione. :: *Alla stazione* e *in stazione*: tutti e due corretti.
+[al] Mia cugina studia lingue {all'} università. :: Oggi si sente anche *in università*, ma *all'università* va sempre bene.
+[al] Il fine settimana portiamo il cane {al} parco.
+[dentro] Il Comune ha piantato trecento alberi {nel} parco dietro la stazione.
+[dentro] È enorme: ieri ci siamo persi {nel} parco e siamo usciti dopo un'ora.
+[quale] Hanno una stanza libera {nell'} ufficio accanto al tuo.
+[quale] Mia nonna è cresciuta {nell'} Italia del dopoguerra. :: *In Italia*, ma *nell'Italia del dopoguerra*: dici quale Italia.
+[quale] Stanotte dormi {nella} camera degli ospiti.
+[quale] Il concerto è {al} teatro Regio, non all'auditorium.
+[quale] Mio zio va ancora a messa {nella} chiesa del suo paese.
+[quale] Abbiamo fatto le foto {nel} giardino dei nonni.
+[quale] Ho passato il pomeriggio {nella/alla} biblioteca dell'università.
+
+### Ripasso
+[1.op] Penso che a Roma, in agosto, {faccia|fare} troppo caldo.
+[1.op] Credo che i miei {siano|essere} ancora in vacanza. :: *I miei* = i miei genitori: terza persona plurale.
+[1.inf] Questo fine settimana penso {di andare/d'andare|andare} al lago.
+[1.ind] Secondo me a quest'ora {è|essere} impossibile trovare parcheggio in centro.
+[1.pas] Mi sembra che ieri la banca {abbia chiuso|chiudere} prima del solito.
+[1.ind] So che d'estate i tuoi cugini {vanno|andare} sempre in montagna.
+
+## Parole: Lo sportello
+sotto: Uffici, documenti, permesso di soggiorno
+
+### Elenco
+lo sportello | counter, service window | nome | Il posto dove ti serve l'impiegato: alla posta, in banca, in Comune.
+il modulo | form (to fill in) | nome | L'accento è sulla prima *o*: mòdulo. In spagnolo sarebbe «el formulario».
+compilare | to fill in (a form) | verbo | Falso amico: «compilar» in spagnolo vuol dire raccogliere testi; in italiano si *compila* un modulo.
+allegare | to attach, to enclose | verbo | Falso amico di «alegar». Nelle mail: *in allegato* trova il documento.
+la marca da bollo | revenue stamp | nome | È una tassa sui documenti. Si compra in tabaccheria. Plurale: *le marche da bollo*.
+la ricevuta | receipt (proof of payment) | nome | Al supermercato, invece, ti danno *lo scontrino*.
+fissare un appuntamento | to make an appointment | espressione | Anche *prendere* un appuntamento. Non «fare un appuntamento».
+la questura | police headquarters | nome | L'ufficio della polizia che si occupa di passaporti e permessi di soggiorno.
+le impronte digitali | fingerprints | nome | Al singolare: *l'impronta digitale*. Quelle dei piedi sulla sabbia sono *le orme*.
+rilasciare | to issue (a document) | verbo | Un ufficio *rilascia* un certificato, un passaporto, una ricevuta.
+ritirare | to collect, to pick up | verbo | Si *ritira* un documento pronto, un pacco, un vestito in lavanderia.
+scadere | to expire | verbo | Il passaporto *scade*, lo yogurt pure. Il nome è *la scadenza*.
+
+### Testo: Il permesso di soggiorno, passo dopo passo
+Studiare in Italia è un sogno; mettersi in regola con i documenti, un po' meno. || Studying in Italy is a dream; getting your papers in order, a bit less so.
+Chi viene da un Paese fuori dall'Unione europea ha otto giorni lavorativi per chiedere il permesso di soggiorno, e credo che molti non sappiano da dove cominciare. || Anyone coming from a country outside the European Union has eight working days to apply for a residence permit, and I think many people don't know where to start.
+
+Si comincia alla posta. || It starts at the post office.
+Allo *sportello* giusto (cercate la scritta «Sportello Amico») vi danno una busta con i *moduli=il modulo* da *compilare*. || At the right counter (look for the sign “Sportello Amico”) they give you an envelope with the forms to fill in.
+Dovete *allegare* le fotocopie dei documenti e aggiungere una *marca da bollo* da sedici euro, che si compra in tabaccheria. || You have to enclose photocopies of your documents and add a sixteen-euro revenue stamp, which you buy at a tobacconist's.
+Poi consegnate tutto lì, nello stesso ufficio, e conservate la *ricevuta*: dimostra che avete fatto la domanda. || Then you hand everything in there, at the same office, and keep the receipt: it proves that you have applied.
+
+Vi *fissano anche un appuntamento=fissare un appuntamento* in *questura*, dove mostrate il passaporto e lasciate le *impronte digitali*. || They also make you an appointment at the police headquarters, where you show your passport and leave your fingerprints.
+Per favore, non arrivate in ritardo: mi sembra che in quegli uffici la pazienza sia poca. || Please don't be late: it seems to me that patience is in short supply in those offices.
+
+Dopo qualche settimana, o qualche mese, la questura *rilascia=rilasciare* il permesso e andate a *ritirarlo=ritirare*. || After a few weeks, or a few months, the police headquarters issues the permit and you go and collect it.
+Secondo me il consiglio più utile è uno solo: segnate subito sul calendario il giorno in cui *scade=scadere*, perché il rinnovo si chiede prima. || In my opinion there is only one really useful tip: mark the day it expires on your calendar right away, because you have to apply for the renewal before then.
+
+### Scelte
+[compilare] Bisogna ___ questo modulo in ogni sua parte. | compilare | comporre ; redigere ; iscrivere || Un modulo si *compila* (o si *riempie*). *Redigere* si dice di un testo lungo, come un contratto; *comporre* di una musica o di un numero di telefono.
+[rilasciare] La questura ___ il permesso dopo qualche settimana. | rilascia | licenzia ; lascia ; libera || Un ufficio *rilascia* un documento. *Licenziare* è un falso amico: vuol dire mandare via qualcuno dal lavoro.
+[fissare un appuntamento] Vorrei ___ un appuntamento per la settimana prossima. | fissare | fare ; mettere ; realizzare || Si dice *fissare* o *prendere* un appuntamento. «Fare un appuntamento» è un calco dell'inglese «to make an appointment».
+[allegare] Alla mail ho ___ il mio curriculum. | allegato | attaccato ; legato ; collegato || Un documento si *allega*. «Attaccare» è un calco di «to attach»: si attacca un poster al muro.
+[scadere] Il mio passaporto ___ a maggio: devo rinnovarlo. | scade | finisce ; muore ; cade || I documenti *scadono*. *Finisce* una lezione, o lo zucchero.
+[la ricevuta] Quando paghi la tassa all'ufficio, conserva la ___. | ricevuta | ricetta ; ricezione ; ricevitoria || *La ricetta* è quella del medico o della nonna («receta»), *la ricezione* è quella del telefono, *la ricevitoria* è il posto dove si gioca al lotto.
+[ritirare] Il documento è pronto: può passare a ___ da lunedì. | ritirarlo | raccoglierlo ; toglierlo ; coglierlo || Un documento si *ritira*. *Raccogliere* («recoger»!) si dice di una cosa caduta per terra; *cogliere*, di un fiore.
+[lo sportello] Signora, per il rinnovo deve andare ___ numero 4. | allo sportello | alla finestra ; alla vetrina ; al portello || In inglese è sempre «window»: in italiano *lo sportello* è negli uffici, *la finestra* nelle case, *la vetrina* nei negozi. *Il portello* è quello di un aereo.
+[le impronte digitali] In questura mi hanno preso le ___ digitali. | impronte | orme ; tracce ; stampe || *Le orme* sono quelle dei piedi, *le tracce* i segni in generale, *le stampe* sono fogli stampati.
+[la marca da bollo] Per la domanda serve una ___ da sedici euro: si compra in tabaccheria. | marca da bollo | bolletta ; banconota ; marca di bollo || Si dice *marca **da** bollo*. *La bolletta* è quella della luce o del gas.
+
+### Frasi
+[lo sportello] Per il rinnovo della patente non è qui: vada allo {sportello|counter} numero 4.
+[il modulo] Mi hanno dato un {modulo|form} di sei pagine: non ci capisco niente.
+[compilare] Ieri ho {compilato|to fill in|riempito} la domanda online, ma il sito si è bloccato.
+[allegare] Gentile professoressa, Le {allego|to attach} il mio curriculum e una lettera di presentazione.
+[scadere] La mia tessera sanitaria {è scaduta|to expire} il mese scorso. :: *Scadere* vuole *essere*: *la tessera è scaduta*.
+[rilasciare] Questo certificato lo {rilascia|to issue} il Comune, non la questura.
+[la marca da bollo] Vado un attimo in tabaccheria a comprare una {marca da bollo|revenue stamp}.
+[la ricevuta] Ho pagato in contanti e mi sono fatta dare la {ricevuta|receipt}.
+[fissare un appuntamento] Ho telefonato all'ambasciata per {fissare un appuntamento|to make an appointment|prendere un appuntamento/prendere appuntamento}.
+[la questura] Per il permesso di soggiorno devi andare in {questura|police headquarters}.
+[le impronte digitali] La polizia ha trovato le sue {impronte digitali/impronte|fingerprints} sulla porta.
+[ritirare] Domani devo passare alla posta a {ritirare|to collect|prendere} un pacco.
+
+### Riserva
+[lo sportello] Ho fatto mezz'ora di fila allo {sportello|counter} della posta.
+[lo sportello] Il venerdì pomeriggio gli {sportelli|counters} della banca sono chiusi.
+[il modulo] Il {modulo|form} va firmato in fondo, a destra.
+[il modulo] Sul sito dell'università ci sono tutti i {moduli|forms} per l'iscrizione.
+[compilare] Signora, {compili|to fill in|riempia} questa parte in stampatello, per favore. :: Le dai del *Lei*: imperativo formale.
+[compilare] Non so come {compilare|to fill in|riempire} questo modulo: mi dai una mano?
+[allegare] Ho dimenticato di {allegare|to attach} il file: te lo rimando subito.
+[allegare] Alla domanda vanno {allegate|enclosed} due fotografie. :: *Le fotografie*: femminile plurale.
+[scadere] Attenzione: lo yogurt {scade|to expire} domani.
+[scadere] Il bando {scade|to expire, to close} il 30 aprile: hai ancora due settimane.
+[rilasciare] A chi supera l'esame l'università {rilascia|to issue} un certificato.
+[rilasciare] Il mio passaporto è stato {rilasciato|issued} dall'ambasciata.
+[la marca da bollo] Senza la {marca da bollo|revenue stamp} la domanda non è valida.
+[la marca da bollo] Per questo certificato servono due {marche da bollo|revenue stamps}. :: Il plurale è *marche da bollo*.
+[la ricevuta] Per il rimborso deve presentare tutte le {ricevute|receipts}.
+[la ricevuta] Hai fatto il bonifico? Mandami la {ricevuta|receipt}, per favore.
+[fissare un appuntamento] Ieri il notaio ci {ha fissato un appuntamento|to make an appointment|ha dato un appuntamento/ha dato appuntamento} per lunedì mattina.
+[fissare un appuntamento] Buongiorno, vorrei {fissare un appuntamento|to make an appointment|prendere un appuntamento/prendere appuntamento} con il dottor Neri.
+[la questura] La {questura|police headquarters} apre alle otto e mezza, ma la gente arriva alle sei.
+[la questura] Mi hanno chiamato dalla {questura|police headquarters}: il permesso è pronto.
+[le impronte digitali] Il mio telefono si sblocca con l'{impronta digitale/impronta|fingerprint}. :: Al singolare: *l'impronta digitale*.
+[le impronte digitali] All'aeroporto ci hanno preso le {impronte digitali/impronte|fingerprints} e ci hanno fatto una foto.
+[ritirare] Il vestito è pronto: lo {ritiro|to collect|prendo} io in lavanderia.
+[ritirare] Hai già {ritirato|to collect|preso} le analisi del sangue?
+
+### Ripasso
+[1.fare complimenti] Se hai ancora fame dillo, non {fare complimenti/far complimenti|to stand on ceremony}!
+[1.gli avanzi] In ufficio mi porto sempre gli {avanzi|leftovers} della cena.
+[1.rimanerci male] Mia madre {ci rimane male|to be hurt|ci resta male}, se non la chiamo la domenica.
+[1.dare una mano] Che modulo difficile! Mi {dai una mano|to lend a hand} a compilarlo?
+[1.apparecchiare] In giardino la tavola è già {apparecchiata|set}: venite!
+[1.viziare] Tua suocera ti {vizia|to spoil}: ogni volta ti prepara il dolce che ti piace.

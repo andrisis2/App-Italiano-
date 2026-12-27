@@ -1,0 +1,212 @@
+# Giorno 3
+img: giulietta
+minuti: 30
+
+## Grammatica: L'ho vista, le ho scritto
+sotto: Quando il participio si accorda e quando no
+
+### Regola
+### Con «essere» il participio cambia
+In spagnolo il participio dopo «haber» non cambia mai: «Marta ha salido», «mis padres han llegado». In italiano dipende dall'ausiliare.
+
+| Con **essere**: sì | Con **avere**: no |
+|---|---|
+| *Marta è uscit**a**.* | *Marta ha dormit**o**.* |
+| *I miei sono arrivat**i**.* | *I miei hanno mangiat**o**.* |
+| *Le zie si sono sposat**e**.* | *Le zie hanno lavorat**o**.* |
+
+Vogliono **essere**, e quindi l'accordo, anche:
+
+- tutti i verbi riflessivi: *ci siamo alzati, si è arrabbiata*
+- *piacere, mancare, costare, durare, bastare, volerci, succedere*
+
+> Attenzione al soggetto. In *mi sono piaciute le foto* il soggetto sono **le foto**, non io.
+---
+### Con «avere», guarda che cosa c'è prima
+Con *avere* il participio cambia solo se **prima** del verbo c'è **lo, la, li, le** oppure **ne**.
+
+| L'oggetto è dopo | Il pronome è prima |
+|---|---|
+| *Ho perso le chiavi.* | *Le chiavi? **Le** ho pers**e**.* |
+| *Ho visto Anna.* | ***L'**ho vist**a** ieri.* |
+| *Ho comprato tre mele.* | ***Ne** ho comprat**e** tre.* |
+
+> *L'ho* nasconde **lo** o **la**, ed è il participio a dirti quale: *l'ho visto* (lui), *l'ho vista* (lei).
+---
+### Due trappole
+**1. «Le» può voler dire «a lei».** Se la domanda è *a chi?*, niente accordo.
+
+| Le = le lettere | Le = a lei |
+|---|---|
+| *Le ho scritt**e** ieri.* | *Le ho scritt**o** ieri.* |
+
+**2. Con «che» non si accorda.** *La torta che ho fatt**o***, *le foto che hai vist**o***. L'accordo (*la torta che ho fatta*) si trova nei libri: è corretto, ma oggi suona antico.
+
+> Con **mi, ti, ci, vi** puoi scegliere: *ci ha visto* e *ci ha visti* vanno bene tutti e due.
+
+### Punti
+ess: L'ausiliare è **essere**: il participio si accorda con il soggetto.
+piac: *Piacere*, *costare*, *durare*, *mancare*, *volerci* vogliono **essere**. Cerca il soggetto: spesso è la cosa che viene dopo.
+pro: Prima di *avere* c'è **lo, la, li, le** o **ne**: il participio si accorda con quel pronome.
+av: L'ausiliare è **avere** e prima non c'è nessun *lo, la, li, le, ne*: il participio finisce in **-o**.
+ind: Qui *le* vuol dire **a lei**: non è l'oggetto, quindi niente accordo.
+che: Dopo *che*, con *avere*, il participio oggi resta in **-o**.
+
+### Frasi
+[ess] Ieri Giulia e Marta {sono uscite|uscire} prima di cena.
+[pro] Le chiavi? Le ho {perse/perdute|perdere} di nuovo!
+[av] Ieri sera le mie amiche hanno {cucinato|cucinare} per tutti.
+[piac] Le tue foto mi {sono piaciute|piacere} tantissimo. :: Il soggetto sono *le foto*: *mi sono piaciute*.
+[pro] Anna era al mercato: l'ho {vista|vedere} anch'io. :: *L'ho* = *la ho*: Anna.
+[ind] Sara sa già tutto: le ho {detto|dire} la verità ieri sera.
+[pro] Che buone, queste mele! Ne ho {mangiate|mangiare} tre. :: *Ne* = di mele: *ne ho mangiate tre*.
+[ess] Mia madre {si è arrabbiata|arrabbiarsi} perché ieri sono tornata tardi.
+[che] Ti è piaciuta la torta che ho {fatto|fare|fatta} ieri?
+[piac] Queste scarpe mi {sono costate|costare} un occhio della testa. :: Il soggetto sono *le scarpe*.
+[pro] Gli spaghetti erano buonissimi: li abbiamo {finiti|finire} in cinque minuti.
+[ess] I miei suoceri {sono partiti|partire} stamattina per la montagna.
+[ind] Ieri ho chiamato mia nonna e le ho {chiesto|chiedere} la ricetta. :: *Le* = a lei, alla nonna. L'oggetto è *la ricetta*, che viene dopo.
+[av] Stanotte la bambina ha {dormito|dormire} otto ore di fila.
+[pro] La pasta l'ha {scolata|scolare} tuo padre: ecco perché è scotta! :: *La pasta l'ha* = la ha: l'accordo c'è.
+[piac] La riunione di ieri {è durata|durare} tre ore.
+
+### Riserva
+[ess] Quest'anno le lezioni {sono cominciate|cominciare} il 20 settembre.
+[ess] Mia nonna {è nata|nascere} nel 1938.
+[ess] Ieri Elena e sua sorella {sono tornate|tornare} a casa a piedi.
+[ess] Quest'anno le vacanze {sono finite|finire} troppo presto. :: *Le vacanze sono finite*, ma *io ho finito il libro*: senza oggetto, *essere*.
+[ess] Le mie cugine {si sono trasferite|trasferirsi} a Torino due anni fa.
+[ess] Elena, a che ora {ti sei svegliata|svegliarsi} stamattina?
+[ess] In questi mesi i prezzi {sono aumentati|aumentare} ancora.
+[ess] Ieri al mare i ragazzi {si sono divertiti|divertirsi} molto.
+[ess] Mio fratello e sua moglie {si sono conosciuti|conoscersi} all'università. :: Un uomo e una donna insieme: maschile plurale.
+[piac] Ti {sono piaciuti|piacere} i libri che ti ho prestato?
+[piac] Quest'anno mi {è mancata|mancare} molto la mia famiglia. :: Il soggetto è *la mia famiglia*.
+[piac] Due ore non mi {sono bastate|bastare} per finire l'esame. :: Il soggetto è *due ore*.
+[piac] Con quel traffico {ci sono volute|volerci} tre ore per arrivare. :: *Ci vuole un'ora*, *ci vogliono tre ore*: al passato *ci sono volute tre ore*.
+[piac] Che cosa {è successo|succedere} ieri sera? Eravate tutti così strani! :: Con *che cosa* il participio resta maschile.
+[pro] I biglietti li ha {comprati|comprare} tua sorella.
+[pro] Quella canzone l'abbiamo {cantata|cantare} mille volte.
+[pro] Le finestre? Le ho {chiuse|chiudere} io.
+[pro] Cerchi gli occhiali? Li ho {messi|mettere} sul tavolo.
+[pro] Di fotografie ne abbiamo {fatte|fare} tantissime.
+[pro] Di caffè ne ho {bevuti|bere} già quattro.
+[pro] La tua amica? Non l'ho {invitata|invitare}: me ne sono dimenticata.
+[pro] I tuoi messaggi li ho {letti|leggere} tutti.
+[av] Le ragazze hanno {riso|ridere} tutta la sera.
+[av] Prima di sposarsi, mia sorella ha {viaggiato|viaggiare} molto.
+[av] I bambini hanno {giocato|giocare} in giardino fino alle otto.
+[av] Ieri la professoressa ha {spiegato|spiegare} le preposizioni. :: L'oggetto è dopo il verbo: niente accordo.
+[ind] Quando ho visto la mamma di Luca, le ho {sorriso|sorridere}. :: Si sorride *a* qualcuno: *le* = a lei.
+[ind] Giulia compie gli anni oggi: le hai {telefonato|telefonare}? :: Si telefona *a* qualcuno: *le* = a lei.
+[ind] Mia zia è vegetariana: le ho {preparato|preparare} una frittata.
+[ind] Anna mi ha chiesto scusa, ma io non le ho {risposto|rispondere}. :: Si risponde *a* qualcuno: *le* = a lei.
+[che] Le foto che avete {scattato|scattare|scattate} al matrimonio sono bellissime.
+[che] Non trovo più la ricevuta che mi hanno {dato|dare|data} ieri.
+[che] La pizza che abbiamo {ordinato|ordinare|ordinata} non è ancora arrivata.
+
+### Ripasso
+[1.pas] Credo che Marta {si sia offesa|offendersi}: da ieri non risponde al telefono. :: Congiuntivo passato, e con *essere* il participio si accorda.
+[1.pas] Penso che le tue amiche {siano arrivate|arrivare}: ho sentito il campanello. :: Congiuntivo passato, e con *essere* il participio si accorda.
+[1.op] Mi sembra che tuo marito {abbia|avere} bisogno di una vacanza.
+[1.inf] Credo {di aver/di avere|avere} esagerato: adesso le chiedo scusa.
+[2.in] Dopo la lite è rimasta tutto il giorno {in} camera e non ha mangiato.
+[2.al] Per fare pace, domenica mi ha portata {al} mare.
+[2.quale] I miei si sono conosciuti {nell'} ufficio di un avvocato.
+[2.a] Ieri abbiamo litigato {a} tavola, davanti a tutti.
+
+## Parole: Litigare e fare pace
+sotto: Le relazioni, le parole che servono quando si discute
+
+### Elenco
+litigare | to quarrel, to argue | verbo | Falso amico: «litigar» in spagnolo si fa in tribunale; in italiano si *litiga* anche per il telecomando.
+permaloso | touchy, easily offended | aggettivo | Una persona *permalosa* si offende per niente.
+prendersela | to take offence, to get upset | verbo | *Me la prendo, te la prendi, se la prende*. Al passato: *me la sono presa*.
+tenere il broncio | to sulk | espressione | Anche *fare il broncio* e *mettere il broncio*.
+fare finta di niente | to pretend nothing happened | espressione | *Fare finta di* + infinito = fingere: *fa finta di dormire*.
+sbottare | to snap, to burst out | verbo | Quando non ce la fai più e dici tutto. Vuole *essere*: *è sbottata*.
+rinfacciare | to throw something back in someone's face | verbo | Ricordare a qualcuno, con rabbia, un favore o un errore: *mi rinfaccia tutto*.
+dare per scontato | to take for granted | espressione | In italiano si *dà*, non si «prende».
+mettersi nei panni di | to put oneself in someone's shoes | espressione | *Mettiti nei miei panni!* I *panni* sono i vestiti.
+sfogarsi | to let off steam, to vent | verbo | Dire a qualcuno tutto quello che ti pesa. Il nome è *uno sfogo*.
+chiarirsi | to clear the air, to sort things out | verbo | Parlarsi e capirsi, dopo un litigio.
+portare rancore | to hold a grudge | espressione | Anche *serbare rancore*. In spagnolo «guardar rencor».
+
+### Testo: Litigare bene si può
+Tutte le coppie *litigano=litigare*, anche quelle che dicono di no. || All couples argue, even those who say they don't.
+Molti psicologi pensano che il problema non sia la lite, ma il modo. || Many psychologists think that the problem is not the argument itself, but how you argue.
+
+Prendiamo una coppia qualsiasi. || Let's take any couple.
+Lei è tornata tardi e non ha avvisato. || She came home late and didn't let him know.
+Lui *se l'è presa=prendersela*, ma non le ha detto niente: *ha tenuto il broncio=tenere il broncio* per tutta la cena. || He took offence, but he didn't say anything to her: he sulked all through dinner.
+Lei l'ha visto benissimo e *ha fatto finta di niente=fare finta di niente*. || She noticed perfectly well and pretended nothing was wrong.
+Alla fine lui *è sbottato=sbottare* e le *ha rinfacciato=rinfacciare* perfino le vacanze dell'anno scorso. || In the end he snapped, and even threw last year's holidays back in her face.
+
+Che cosa è andato storto? || What went wrong?
+Lui *ha dato per scontato=dare per scontato* che lei capisse da sola. || He took it for granted that she would understand by herself.
+Lei ha pensato soltanto: «Quanto è *permaloso*!». || All she thought was: “He's so touchy!”
+Nessuno dei due *si è messo nei panni=mettersi nei panni di* dell'altro. || Neither of them put themselves in the other's shoes.
+
+Eppure *sfogarsi* non è sbagliato, se poi ci si siede e *ci si chiarisce=chiarirsi*. || And yet letting off steam is not wrong, if afterwards you sit down and clear the air.
+A volte basta una frase: «Mi sono arrabbiata perché ero preoccupata». || Sometimes one sentence is enough: “I got angry because I was worried.”
+Chi invece *porta rancore=portare rancore* per una settimana, secondo me, la prossima lite l'ha già cominciata. || Whoever holds a grudge for a week, on the other hand, has in my opinion already started the next argument.
+
+### Scelte
+[tenere il broncio] Da due giorni mia sorella ___ il broncio e non parla con nessuno. | tiene | prende ; dà ; lascia || Il broncio si *tiene* (o si *fa*, o si *mette*).
+[portare rancore] Non è cattivo, ma se lo offendi ti ___ rancore per anni. | porta | guarda ; mette ; prende || Il rancore si *porta* o si *serba*. «Guardare» è un calco di «guardar rencor»: in italiano *guardare* vuol dire usare gli occhi.
+[dare per scontato] Non ___ per scontato che tutti la pensino come te. | dare | prendere ; mettere ; fare || In italiano si *dà* per scontato. «Prendere per scontato» è un calco di «to take for granted».
+[mettersi nei panni di] Mettiti nei ___ di tua suocera: al suo posto, tu che cosa faresti? | panni | piedi ; passi ; vestiti || In inglese ci si mette nelle scarpe degli altri («shoes»), in italiano nei *panni*. *Vestiti* vuol dire la stessa cosa, ma l'espressione è fissa.
+[prendersela] Scusami: ieri ero nervosa e ___ sono presa con te. | me la | mi ; me ne ; ce la || *Prendersela con qualcuno* = arrabbiarsi con lui. Il *la* non cambia mai: *me la prendo, te la prendi*.
+[fare finta di niente] Ha sentito benissimo, ma fa ___ di niente. | finta | figura ; caso ; conto || *Fare finta* = fingere. *Fare bella figura* = fare una buona impressione; *fare caso a* = notare; *fare conto su* = contare su.
+[permaloso] È così ___ che si offende anche per un complimento. | permaloso | permissivo ; malizioso ; dispettoso || *Permissivo* = che permette tutto; *malizioso* = che ci vede sempre un doppio senso; *dispettoso* = che fa dispetti agli altri.
+[chiarirsi] Dopo mesi di silenzio i due fratelli si sono parlati e finalmente si sono ___. | chiariti | schiariti ; dichiarati ; rischiarati || *Chiarirsi* = parlarsi e capirsi. Ci si *schiarisce* la voce; *si rischiara* il cielo; ci si *dichiara* a chi si ama.
+[sfogarsi] Che giornata orribile! Ho bisogno di ___ con qualcuno. | sfogarmi | affogarmi ; soffocarmi ; sfocarmi || *Sfogarsi* = tirare fuori la rabbia e raccontare quello che ti pesa. *Affogare* è morire in acqua, *soffocare* è non respirare, *sfocata* è una foto non nitida.
+[rinfacciare] Mi ha ___ i soldi che mi aveva prestato: non glieli chiederò mai più. | rinfacciato | affacciato ; sfacciato ; rinunciato || *Rinfacciare* = ricordare un favore con rabbia. Ci si *affaccia* alla finestra; *sfacciato* è chi non ha vergogna.
+
+### Frasi
+[litigare] I miei fratelli {litigano|to quarrel} per il telecomando ogni sera.
+[permaloso] Con Carla bisogna stare attenti: è molto {permalosa|touchy}.
+[prendersela] Dai, non {prendertela/te la prendere|to take offence}: era solo una battuta!
+[tenere il broncio] Non {tenermi il broncio/mi tenere il broncio/tenere il broncio|to sulk|farmi il broncio/mi fare il broncio/fare il broncio}: ti ho già chiesto scusa!
+[fare finta di niente] Ieri l'ho salutato, mi ha visto benissimo, ma {ha fatto finta di niente|to pretend nothing happened}.
+[sbottare] Alla terza domanda stupida la professoressa {è sbottata|to snap} e ha chiuso il libro. :: *Sbottare* vuole *essere*: *è sbottata*.
+[rinfacciare] Mi {rinfaccia|to throw back in my face} sempre tutto quello che ha fatto per me.
+[dare per scontato] Non {dare per scontato/diamo per scontato/date per scontato|to take for granted} che lui lo sappia: è meglio dirglielo.
+[mettersi nei panni di] Prova a {metterti nei miei panni|to put yourself in my shoes}: tu che cosa avresti fatto?
+[sfogarsi] Quando ho un problema, chiamo mia sorella e {mi sfogo|to let off steam} un po'.
+[chiarirsi] Dopo la lite io e Paolo ci siamo parlati e {ci siamo chiariti|to clear the air}.
+[portare rancore] È una persona buona: litiga, ma poi non {porta rancore|to hold a grudge|serba rancore} a nessuno.
+
+### Riserva
+[litigare] Ieri sera {abbiamo litigato|to quarrel} per una sciocchezza, e oggi non ci parliamo.
+[litigare] Da bambine io e mia sorella {litigavamo|to quarrel} tutti i giorni.
+[permaloso] Con i miei zii non si può scherzare: sono troppo {permalosi|touchy}.
+[permaloso] Com'è {permaloso|touchy} tuo cugino: per una battuta se n'è andato!
+[prendersela] Perché {te la prendi|to get upset} tanto? Non è successo niente.
+[prendersela] Ieri mia madre {se l'è presa|to take offence} perché non l'ho invitata. :: *Se la è presa* → *se l'è presa*: il participio si accorda con *la*.
+[tenere il broncio] Mio figlio {tiene il broncio|to sulk|fa il broncio} da stamattina, perché non l'ho portato al parco.
+[tenere il broncio] Ieri Laura {ha tenuto il broncio|to sulk|ha fatto il broncio} per tutta la cena: non ha detto una parola.
+[fare finta di niente] Ieri l'ho incontrato per strada, ma {ho fatto finta di niente|to pretend nothing happened}.
+[fare finta di niente] Non possiamo {fare finta di niente/far finta di niente|to pretend nothing happened}: dobbiamo parlarne.
+[sbottare] Se mi fai ancora quella domanda, {sbotto|to snap}!
+[sbottare] Ieri mio padre, di solito calmissimo, {è sbottato|to snap} davanti a tutti.
+[rinfacciare] Non voglio il suo aiuto: poi me lo {rinfaccia/rinfaccerà|to throw back in my face}.
+[rinfacciare] Ieri ti ha {rinfacciato|to throw back in your face} i soldi dell'affitto? Che brutto!
+[dare per scontato] In una coppia niente va {dato per scontato|taken for granted}.
+[dare per scontato] Quella sera mia nonna {dava per scontato|to take for granted} che restassimo a cena.
+[mettersi nei panni di] Ha perso il lavoro: {mettiti nei suoi panni|put yourself in his shoes}, invece di criticarlo.
+[mettersi nei panni di] Se {mi metto nei tuoi panni|to put myself in your shoes}, capisco perché sei arrabbiata.
+[sfogarsi] Scusa se parlo tanto: avevo bisogno di {sfogarmi|to let off steam}.
+[sfogarsi] Ieri Marta {si è sfogata|to let off steam} con me: al lavoro va malissimo.
+[chiarirsi] Prima di partire voglio {chiarirmi|to clear the air} con mio padre.
+[chiarirsi] Se non {vi chiarite|to clear the air} subito, finite per non parlarvi più.
+[portare rancore] Ti ho chiesto scusa: non {portarmi rancore/mi portare rancore|to hold a grudge against me|serbarmi rancore/mi serbare rancore}.
+[portare rancore] È passato tanto tempo: non gli {porto rancore|to hold a grudge|serbo rancore}, eravamo giovani.
+
+### Ripasso
+[1.viziare] I suoi suoceri {viziano|to spoil} troppo i bambini, e così ogni domenica si litiga.
+[1.rimanerci male] Perché {ci sei rimasta male/ci sei rimasto male|to be hurt|ci sei restata male/ci sei restato male}? Non parlavo di te!
+[1.sparecchiare] Dopo la lite nessuno ha voluto {sparecchiare/sparecchiare la tavola|to clear the table}: i piatti sono ancora lì.
+[2.scadere] Abbiamo litigato perché ho lasciato {scadere|to expire} l'assicurazione della macchina.
+[2.ritirare] Mi sono dimenticata di {ritirare|to collect|prendere} il suo vestito in lavanderia, e lui se l'è presa.
+[2.compilare] Mio marito odia {compilare|to fill in|riempire} i moduli, così tocca sempre a me.

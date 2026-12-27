@@ -1,5 +1,8 @@
 # A che punto è il corso
 
+> Dal 27/12/2026 il percorso di ogni giorno è un altro: «Un giorno alla volta» (`giorni/`). Questo corso è completo e
+> resta nell'app, nella scheda Theory, per chi viaggia.
+
 | Settimane | Stato |
 |---|---|
 | 1–52 (13 moduli, giorni 1–365) | scritte, controllate, provate: **il corso è completo** |
