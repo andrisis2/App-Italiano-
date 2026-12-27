@@ -19,16 +19,19 @@ illustrazioni **realistiche ad acquarello leggero** di monumenti, paesaggi e pia
 «Immagini»). L'utente **non** vuole né la striscia tricolore né l'orlo ad archi («grechina»)
 sotto la testata o sulla scheda del ripasso: non rimetterli.
 
-Dal 22/12/2026 il percorso principale dell'app è **«Un anno in Italia», il corso in 365 giorni**
-(sorgenti in `corso/`, vedi sotto): i contenuti nuovi vanno lì. A che punto è la scrittura delle
-settimane: **`corso/STATO.md`**.
+Dal 27/12/2026 il percorso di ogni giorno è **«Un giorno alla volta»** (sorgenti in `giorni/`, vedi
+sotto): grammatica + parole, **senza** storie di città. I contenuti nuovi vanno lì. Per ora ci sono
+**tre giorni di prova**: prima di scriverne altri, leggere **`giorni/STATO.md`** (che cosa è stato chiesto).
+Il corso precedente, «Un anno in Italia» (sorgenti in `corso/`), è completo e resta nella scheda Theory.
 
 ## File
 
 | File | Ruolo |
 |------|-------|
-| `index.html` | **L'intera app**: CSS, sprite SVG (icone + illustrazioni) e tutto il JS. Carica i dati da `knowledge.json` e `corso.json`. |
+| `index.html` | **L'intera app**: CSS, sprite SVG (icone + illustrazioni) e tutto il JS. Carica i dati da `knowledge.json`, `corso.json` e `giorni.json`. |
 | `knowledge.json` | Contenuti di riferimento: dizionario, verbi, grammatica, palestra, atlante, letture, dialoghi (vedi sotto). |
+| `giorni/` | **I sorgenti di «Un giorno alla volta»**: `gNNN.txt` (un giorno per file), `FORMATO.md` (come si scrive), `STATO.md`, `PROGRAMMA.md`. |
+| `giorni.json` | **Generato** da `tools/build_giorni.py`: non modificarlo a mano. |
 | `corso/` | **I sorgenti del corso in 365 giorni**: `PROGRAMMA.md` (piano dei giorni e del romanzo), `FORMATO.md` (come si scrive un giorno), `STATO.md`, `moduli.txt`, `s01.txt` … `s52.txt` (una settimana per file), `regioni.txt`, `parole_ok.txt`. |
 | `corso.json` | **Generato** da `tools/build_corso.py`: non modificarlo a mano. |
 | `tools/build_corso.py` | Costruisce `corso.json` dai sorgenti e controlla tutto (vedi «Il corso»). |
@@ -58,23 +61,38 @@ Il JS è diviso in sezioni, nell'ordine in cui compaiono nel file:
 | palestra | `runPalestra`, `runGymTopic`, `runGymQuiz`, `runArticoli`, giochi (`runGiochi`, memory, `runLampo`) |
 | percorso | «Grand Tour d'Italia»: 12 tappe da Torino a Palermo (`runPercorso`, `runTappa`, `avviaPasso`, `passoCompletato`) |
 | corso | «Un anno in Italia»: stato e scelta degli esercizi, attività, sessioni, pagina del giorno (`runGiorno`), panoramica (`runCorso`), passi (`runStoria`, `runLezioneCorso`, `runParoleNuove`, `runEserciziCorso`, `runCostruisciGiorno`, `runRipassoCorso`, `runParlane`, `runRiepilogo`, `runTestCorso`, `runToccaATe`), `runCostruisci` (frasi da costruire, anche fuori dal giorno), `runRomanzo`, `runRegioni`/`runRegione` (mappa e passaporto), `runScritti` |
+| giorni | «Un giorno alla volta»: stato, scelta delle frasi (`frasiPer`), valutazione (`valutaRisposta`), pagina del giorno (`runGiornata`), regola, elenco, testo, esercizi (`runFrasiGiorno`), `makeGiorniHero` (home) |
 | progressi | `runProgressi` (statistiche, traguardi), `runImpostazioni` (tema, voce, backup, aggiornamento), `runCrediti` (crediti delle immagini) |
 | andrea | tutor AI «Andrea» (Gemini, chiave in `sofia_gemini_key`): `runAndrea`, `AndreaSession` |
 | boot | carica `knowledge.json`, `montaVoci`, registra il SW |
 
 Modalità di `start(mode)`: `daily, esercizi, flash, write, conj, frasi, palestra, ascolto, giochi,
 stats, andrea, vocab, verbi, dialoghi, frasario, cultura, atlante, ref, idiomi, pop, anatomia,
-percorso, settings, proverbi, memory, lampo, articoli, phrase, compose, letture`, e quelle del corso:
+percorso, settings, proverbi, memory, lampo, articoli, phrase, compose, letture, giorni`, e quelle del vecchio corso:
 `corso, traduci, romanzo, regioni, scritti`.
 
 ### Chiavi localStorage (da non rinominare: contengono i progressi dell'utente)
 `italiano_srs_v1`, `italiano_user_items`, `italiano_esercizi_v1`, `italiano_settings_v1`,
 `italiano_extra_v1`, `italiano_activity_v1`, `italiano_errori_v1`, `italiano_memory_best_v1`, `italiano_install_nascosto` (scheda «Install» chiusa: torna dopo 30 giorni),
-`italiano_corso_v1` (giorno corrente, passi fatti, risultati dei test), `italiano_corso_sess_v1` (sessioni lasciate a metà), `italiano_scritti_v1` (i testi di «Tocca a te»), `italiano_traduci_v1` (impostazioni di Costruisci),
+`italiano_giorni_v1` («Un giorno alla volta»: passi, frasi risolte, errori per punto), `italiano_giorni_sess_v1` (esercizi lasciati a metà), `italiano_corso_v1` (giorno corrente, passi fatti, risultati dei test), `italiano_corso_sess_v1` (sessioni lasciate a metà), `italiano_scritti_v1` (i testi di «Tocca a te»), `italiano_traduci_v1` (impostazioni di Costruisci),
 `sofia_*` (tutor: il nome storico è rimasto), `flashDir`, `scritturaModo`. Il backup
 esporta tutto ciò che inizia con `italiano_` / `sofia_` tranne la chiave API.
 
-## Il corso: «Un anno in Italia», 365 giorni
+## Il percorso di ogni giorno: «Un giorno alla volta»
+
+Ogni giorno due piccole sezioni: **grammatica** (una regola, poi 20 frasi da completare a memoria, mai
+con le opzioni) e **parole** (elenco → testo → 10 scelte difficili → frasi da completare). In fondo «Altre 10».
+
+- Si modifica `giorni/gNNN.txt` seguendo `giorni/FORMATO.md`, poi `python3 tools/build_giorni.py` finché
+  non ci sono avvisi; commit **sia** dei sorgenti **sia** di `giorni.json`.
+- **Una frase risolta non si chiede mai più** (`italiano_giorni_v1` → `ok`); una sbagliata torna finché non è
+  risolta, poi arriva una frase **nuova** sullo stesso punto, presa dalla riserva. I giorni dopo ripassano
+  punti e parole solo con frasi nuove. Non cambiare questo comportamento: è stato chiesto espressamente.
+- L'interfaccia di questa sezione è in **italiano** (il resto dell'app resta in inglese); niente russo.
+- Gli id nascono dal testo della frase: se la frase cambia, per l'app è una frase nuova.
+- Una risposta giusta ma non cercata (`a`), un accento dimenticato o una lettera sbagliata danno un altro tentativo.
+
+## Il corso precedente: «Un anno in Italia», 365 giorni
 
 Per chi ha **già un B2** e vuole arrivare al C1 e oltre: un viaggio da Torino a Torino attraverso le
 venti regioni, 13 moduli × 4 settimane. Sei giorni di lezione (storia vera → lingua → parole →

@@ -1,0 +1,202 @@
+# Giorno 1
+img: tagliatelle
+minuti: 30
+
+## Grammatica: Credo che sia…
+sotto: Dopo un'opinione, il congiuntivo (in spagnolo no)
+
+### Regola
+### Un'opinione vuole il congiuntivo
+In spagnolo, dopo «creo que», «pienso que», «me parece que», il verbo resta all'indicativo. In italiano no: se dici un'**opinione** con *che*, il verbo va al **congiuntivo**.
+
+| Spagnolo | Italiano |
+|---|---|
+| «Creo que **tiene** razón» | *Credo che **abbia** ragione.* |
+| «Pienso que **es** tarde» | *Penso che **sia** tardi.* |
+| «Me parece que **llueve**» | *Mi sembra che **piova**.* |
+| «Creo que ya **se ha ido**» | *Credo che **sia** già **andato** via.* |
+
+Funziona così con *credo*, *penso*, *immagino*, *suppongo*, *ritengo*, *mi sembra*, *mi pare*, *ho l'impressione*.
+
+> L'azione è già successa? Allora congiuntivo **passato**: *sia* o *abbia* + participio. *Credo che sia uscito un'ora fa.*
+---
+### Quando il congiuntivo non serve
+**1. È la stessa persona.** Chi pensa e chi fa l'azione sono la stessa persona? Niente *che*: si usa **di + infinito**.
+
+| Due persone | La stessa persona |
+|---|---|
+| *Credo che Marta **abbia** la febbre.* | *Credo **di avere** la febbre.* |
+| *Penso che Luca **parta** domani.* | *Penso **di partire** domani.* |
+
+**2. È un fatto sicuro.** *So che*, *sono sicuro che*, *è chiaro che*, *è vero che*, *si vede che* → **indicativo**: *So che **ha** ragione.*
+
+**3. Non c'è il «che».** *Secondo me*, *per me*, *forse* → **indicativo**: *Secondo me **ha** ragione.*
+
+> Attenzione a *forse*: in spagnolo dici «quizás **venga**», in italiano *forse **viene***.
+---
+### Le forme da sapere a memoria
+Al singolare c'è **una forma sola** per *io, tu, lui, lei*. Per *loro* aggiungi **-no**: *abbia*, *abbiano*.
+
+| Verbo | Congiuntivo | Verbo | Congiuntivo |
+|---|---|---|---|
+| essere | *sia* | dovere | *debba* |
+| avere | *abbia* | sapere | *sappia* |
+| fare | *faccia* | dare | *dia* |
+| andare | *vada* | stare | *stia* |
+| venire | *venga* | uscire | *esca* |
+| potere | *possa* | dire | *dica* |
+| volere | *voglia* | bere | *beva* |
+| capire | *capisca* | piacere | *piaccia* |
+
+I verbi regolari: in **-are** finiscono in **-i** (*parlare*, *parli*), in **-ere** e **-ire** finiscono in **-a** (*prenda*, *parta*).
+
+> *Noi* e *voi* finiscono sempre in **-iamo** e **-iate**: *siamo, siate; abbiamo, abbiate; facciamo, facciate*.
+
+### Punti
+op: *Credo*, *penso*, *mi sembra* + *che* esprimono un'opinione: ci vuole il **congiuntivo**, anche se in spagnolo c'è l'indicativo.
+pas: È un'opinione su un'azione già finita: **congiuntivo passato**, cioè *sia* o *abbia* + participio.
+inf: Chi pensa e chi fa l'azione sono la stessa persona: **di + infinito**, senza *che*.
+ind: Qui ci vuole l'**indicativo**: o è un fatto sicuro (*so che*, *è chiaro che*), o non c'è il *che* dell'opinione (*secondo me*, *forse*).
+
+### Frasi
+[op] Credo che Marta {abbia|avere} ragione: ascoltala.
+[op] Penso che {sia|essere} troppo tardi per telefonare a tua madre.
+[op] Mi sembra che i bambini {abbiano|avere} fame: prepariamo qualcosa. :: Il soggetto è *i bambini*: terza persona plurale.
+[inf] Penso {di avere/di aver|avere} la febbre: ho i brividi da stamattina.
+[ind] So che Paolo {ha|avere} molti problemi in questo periodo.
+[op] Non credo che i vicini {vogliano|volere} vendere la casa: ci abitano da trent'anni. :: Il soggetto è *i vicini*: terza persona plurale.
+[pas] Credo che Luca {sia uscito|uscire} mezz'ora fa.
+[ind] Secondo me tua suocera {cucina|cucinare} benissimo: perché ti lamenti? :: Dopo *secondo me* c'è sempre l'indicativo.
+[op] Ho l'impressione che Giulia non {stia|stare} bene: è pallida.
+[op] Mi pare che oggi i negozi {siano|essere} chiusi. :: Il soggetto è *i negozi*: terza persona plurale.
+[inf] Credo {di sapere|sapere} la strada, ma è meglio guardare la mappa.
+[op] Penso che adesso Anna {faccia|fare} l'infermiera in una clinica privata.
+[pas] Mi sembra che ieri sera tuo fratello non {abbia detto|dire} tutta la verità.
+[ind] Forse domani {viene/verrà|venire} anche mia cugina. :: In spagnolo «quizás venga»; in italiano, dopo *forse*, l'indicativo.
+[op] Suppongo che i tuoi genitori {sappiano|sapere} già tutto. :: Il soggetto è *i tuoi genitori*: terza persona plurale.
+[ind] È chiaro che lui non {vuole/vuol|volere} parlarne: cambiamo discorso.
+[op] Credo che tua nonna {vada|andare} dal medico una volta al mese.
+[inf] Mia zia crede {di essere/d'essere/di esser|essere} sempre la più furba di tutti. :: È sempre la zia: *lei crede* e *lei è*. Quindi *di* + infinito.
+[op] Non penso che Marco {capisca|capire} il tedesco: rispondigli in inglese.
+[pas] Eccovi, finalmente! Immagino che il viaggio {sia stato|essere} lungo.
+
+### Riserva
+[op] Ritengo che questa {sia|essere} la soluzione migliore per tutti.
+[op] Penso che voi {siate|essere} troppo severi con vostro figlio. :: Con *voi*: *siate*.
+[op] Mi sembra che tuo padre {beva|bere} troppo caffè: sei tazzine al giorno!
+[op] Credo che a tua sorella non {piaccia|piacere} il pesce: lo lascia sempre nel piatto.
+[op] Ho l'impressione che quei due non {vadano|andare} d'accordo. :: Il soggetto è *quei due*: terza persona plurale.
+[op] Immagino che tu {debba/deva|dovere} studiare molto in questo periodo.
+[op] Mi pare che di solito Chiara {esca|uscire} dall'ufficio alle sei.
+[op] Non credo che Davide {possa|potere} aiutarti: oggi lavora fino a tardi.
+[op] Suppongo che il museo {chiuda|chiudere} alle sette, come tutti gli altri.
+[op] Penso che i miei suoceri {preferiscano|preferire} il treno all'aereo. :: Il soggetto è *i miei suoceri*: terza persona plurale.
+[op] Mi sembra che il pane {stia|stare} per finire: passi tu dal fornaio?
+[op] Credo che Sara e Marco {abitino|abitare} ancora con i genitori. :: I verbi in *-are*: *lui abiti*, *loro abitino*.
+[op] Non penso che questa giacca {valga|valere} duecento euro.
+[op] Ho l'impressione che Matteo {dica|dire} sempre quello che gli altri vogliono sentire.
+[op] Penso che {faccia|fare} più freddo qui dentro che fuori.
+[op] Credo che noi due {siamo|essere} d'accordo su quasi tutto. :: Con *noi* il congiuntivo di *essere* è *siamo*, come l'indicativo.
+[pas] Penso che i bambini {si siano addormentati|addormentarsi}: non si sente più niente.
+[pas] Non credo che Elena {abbia ricevuto|ricevere} il tuo messaggio: non ha ancora risposto.
+[pas] Mi pare che l'anno scorso i vicini {siano andati|andare} in vacanza in Puglia.
+[pas] Immagino che ieri sera voi {abbiate fatto|fare} tardi: avete certe occhiaie!
+[pas] Credo che Giorgio {abbia perso/abbia perduto|perdere} il treno delle otto: non è ancora arrivato.
+[pas] Mi sembra che la zia {si sia offesa|offendersi}: ieri è andata via senza salutare.
+[inf] Credo {di conoscere|conoscere} quella ragazza: era a scuola con me.
+[inf] Penso {di partire|partire} sabato mattina, ma non ho ancora il biglietto.
+[inf] Mi sembra {di sognare|sognare}: abbiamo vinto davvero?
+[inf] Siamo già in autostrada e ho l'impressione {di aver dimenticato/di avere dimenticato|dimenticare} qualcosa a casa. :: La stessa persona e un'azione già finita: *di aver* + participio.
+[ind] Sono sicura che il treno {parte/partirà|partire} dal binario 4: l'ho letto sul tabellone.
+[ind] Per me il vestito blu ti {sta|stare} meglio di quello nero.
+[ind] Si vede che tua madre ti {vuole|volere} un gran bene.
+[ind] È vero che in Italia si {cena|cenare} più tardi che in Inghilterra.
+[ind] Forse Luca non {sa/saprà|sapere} ancora niente: diglielo tu. :: In spagnolo «quizás no sepa»; in italiano, dopo *forse*, l'indicativo.
+[ind] So che a mio padre non {piace|piacere} viaggiare in aereo.
+
+## Parole: La domenica a tavola
+sotto: Il pranzo in famiglia
+
+### Elenco
+apparecchiare | to set the table | verbo | In italiano la tavola si *apparecchia*. Spesso basta il verbo da solo: *chi apparecchia?*
+sparecchiare | to clear the table | verbo | Il contrario di *apparecchiare*.
+le posate | cutlery | nome | Forchette, coltelli e cucchiai. Attenzione: *le coperte* stanno sul letto!
+lo strofinaccio | dishcloth, tea towel | nome | Serve per asciugare i piatti. Si dice anche *canovaccio*.
+dare una mano | to lend a hand | espressione | In spagnolo la mano si «echa»; in italiano si *dà*: *mi dai una mano?*
+fare il bis | to have a second helping | espressione | E chi ne prende ancora fa *il tris*.
+fare complimenti | to stand on ceremony | espressione | Quasi sempre con il *non*: *non fare complimenti!* vuol dire «prendi pure, senza vergogna».
+abbuffarsi | to stuff oneself | verbo | Mangiare tantissimo. Il nome è *un'abbuffata*.
+fare la scarpetta | to mop up the sauce with bread | espressione | Si fa con il pane, *nel* sugo rimasto nel piatto.
+gli avanzi | leftovers | nome | Quello che resta del pranzo e si mangia dopo.
+viziare | to spoil (a child) | verbo | Un bambino *viziato* ha sempre tutto quello che vuole. In spagnolo «mimar», ma *mimare* in italiano è un'altra cosa.
+rimanerci male | to be hurt, to be disappointed | espressione | *Ci sono rimasta male* = mi è dispiaciuto, mi sono un po' offesa. Anche *restarci male*.
+
+### Testo: Guida di sopravvivenza al pranzo della domenica
+Se vi hanno invitato a pranzo dai suoceri, preparatevi: in molte famiglie italiane la domenica si mangia tardi e a lungo. || If you have been invited to lunch at your in-laws', get ready: in many Italian families Sunday lunch is late, and long.
+Arrivate puntuali e offritevi subito di *dare una mano*. || Arrive on time and offer to lend a hand straight away.
+Qualcuno *apparecchia=apparecchiare*, qualcuno cerca le *posate* buone, e in cucina c'è sempre una nonna con lo *strofinaccio* sulla spalla che non vuole nessuno tra i piedi. || Someone sets the table, someone looks for the good cutlery, and in the kitchen there is always a grandmother with a dishcloth over her shoulder who doesn't want anyone under her feet.
+
+Poi comincia la prova più difficile. || Then the hardest test begins.
+Dopo il primo, la padrona di casa vi chiede se volete *fare il bis*. || After the first course, the lady of the house asks if you would like a second helping.
+Se dite di no, credo che *ci rimanga male=rimanerci male*: penserà che il ragù non vi piaccia. || If you say no, I think she will be hurt: she will assume you don't like the ragù.
+Se dite di sì, secondo me arrivate al dolce con molta fatica. || If you say yes, in my opinion you will struggle to make it to dessert.
+«Su, non *fate complimenti=fare complimenti*!», ripete a tutti con il mestolo in mano. || “Come on, don't stand on ceremony!” she keeps telling everyone, ladle in hand.
+
+Il segreto è non *abbuffarsi* subito: dopo il primo arrivano sempre un secondo, un contorno, la frutta e il caffè. || The secret is not to stuff yourself right away: after the first course there is always a main, a side dish, fruit and coffee.
+E il sugo rimasto nel piatto? || And the sauce left on your plate?
+Molti pensano che *fare la scarpetta* sia poco elegante, ma in famiglia è un complimento alla cuoca. || Many people think that mopping it up with bread is not very elegant, but within the family it is a compliment to the cook.
+
+Alla fine tutti si alzano per *sparecchiare*, e qualcuno vi mette in mano un contenitore pieno di *avanzi*. || In the end everyone gets up to clear the table, and someone puts a container full of leftovers in your hands.
+Non rifiutatelo: le nonne *viziano=viziare* così i nipoti, e mi sembra che da quel momento siate di famiglia anche voi. || Don't refuse it: that is how grandmothers spoil their grandchildren, and it seems to me that from that moment on you are family too.
+
+### Scelte
+[apparecchiare] Siamo in sei: sei piatti, sei bicchieri, le posate buone. Chi ___? | apparecchia | imbandisce ; allestisce ; mette || *Apparecchiare* può stare da solo. *Imbandire* e *allestire* vogliono sempre un oggetto (*imbandire un banchetto*, *allestire una mostra*), e «mettere» è un calco di «poner la mesa».
+[fare complimenti] Prendi ancora un po' di arrosto, non ___ complimenti! | fare | dire ; dare ; avere || I complimenti si *fanno*. E *non fare complimenti* vuol dire: prendi pure!
+[fare il bis] La parmigiana era così buona che ho ___ il bis. | fatto | ripetuto ; dato ; messo || Si dice *fare il bis*. «He repetido» in italiano non funziona: *ripetere* si usa per le parole o per l'anno di scuola.
+[rimanerci male] Quando ho rifiutato il dolce, la nonna ci è ___ male. | rimasta | andata ; presa ; sentita || *Rimanerci male* = dispiacersi, offendersi un po'. *Sentirsi male* vuol dire stare male fisicamente; *prenderla male* esiste, ma si costruisce così: *l'ha presa male*.
+[dare una mano] C'è una montagna di piatti da lavare: mi ___ una mano? | dai | butti ; metti ; lasci || La mano si *dà*, non si «butta» («echar una mano»).
+[abbuffarsi] A Natale ci siamo ___: sette portate in quattro ore! | abbuffati | arruffati ; affogati ; affollati || *Abbuffarsi* = mangiare troppo. *Arruffati* sono i capelli, *affollato* è un treno pieno, *affogare* si fa in acqua.
+[viziare] Non ___ troppo quel bambino: ogni giorno un regalo nuovo! | viziare | mimare ; avariare ; sprecare || Un bambino si *vizia*. *Mimare* è un falso amico: vuol dire imitare con i gesti. *Avariato* è il cibo andato a male; *sprecare* si dice del tempo e dei soldi.
+[gli avanzi] Con ___ del pranzo, la sera la nonna fa le polpette. | gli avanzi | gli scarti ; le rimanenze ; i rifiuti || *Gli avanzi* si mangiano ancora. *Gli scarti* (le bucce, per esempio) e *i rifiuti* si buttano; *le rimanenze* sono la merce non venduta di un negozio.
+[lo strofinaccio] I bicchieri sono ancora bagnati: asciugali con ___. | lo strofinaccio | il tovagliolo ; la tovaglia ; il fazzoletto || *Il tovagliolo* è per la bocca, *la tovaglia* copre la tavola, *il fazzoletto* è per il naso.
+[le posate] Mancano le ___: la carne come la tagliamo, con le mani? | posate | stoviglie ; padelle ; coperte || *Le posate* sono forchette, coltelli e cucchiai. *Le stoviglie* sono piatti e tazze; *le coperte* (non «los cubiertos»!) stanno sul letto.
+
+### Frasi
+[dare una mano] Aspetta, ti {do una mano|to lend a hand} io a portare i piatti in cucina.
+[apparecchiare] Sono quasi le otto: chi {apparecchia/apparecchia la tavola|to set the table}, tu o io?
+[sparecchiare] Dopo cena mio fratello {sparecchia/sparecchia la tavola|to clear the table} e io lavo i piatti.
+[le posate] La forchetta a sinistra e il coltello a destra: non sai mai dove vanno le {posate|cutlery}!
+[lo strofinaccio] Non asciugare i piatti con la tovaglia: prendi lo {strofinaccio|dishcloth}.
+[fare il bis] Se c'è ancora un po' di tiramisù, io {faccio il bis|to have a second helping}!
+[fare complimenti] Serviti pure, senza {fare complimenti/far complimenti/complimenti/fare tanti complimenti|to stand on ceremony}: ce n'è per tutti.
+[abbuffarsi] Al matrimonio di mia cugina io e Paolo {ci siamo abbuffati|to stuff oneself}: siamo rimasti a tavola sei ore.
+[fare la scarpetta] Papà ha finito la pasta e adesso, come sempre, {fa la scarpetta|to mop up the sauce with bread}.
+[gli avanzi] Stasera non cucino: mangiamo gli {avanzi|leftovers} di ieri.
+[viziare] Da piccoli i nonni ci {viziavano|to spoil}: ogni domenica c'era un regalo per noi. :: Un'abitudine del passato: imperfetto.
+[rimanerci male] Ieri Giulia {ci è rimasta male/c'è rimasta male|to be hurt|ci è restata male/c'è restata male}, quando ha saputo che non l'avevi invitata.
+
+### Riserva
+[dare una mano] Ieri i vicini ci {hanno dato una mano|to lend a hand} a spostare il divano.
+[dare una mano] Mio padre trasloca sabato e noi vogliamo {dargli una mano|to lend him a hand}.
+[apparecchiare] Il ristorante apre alle sette, ma i tavoli sono già {apparecchiati|set}.
+[apparecchiare] A Natale mia madre {apparecchia/apparecchia la tavola|to set the table} sempre con la tovaglia rossa.
+[sparecchiare] Non alzarti, sei nostra ospite: {sparecchio|to clear the table} io.
+[sparecchiare] Ragazzi, avete finito? Allora {sparecchiate/sparecchiate la tavola|to clear the table}, per favore!
+[le posate] In aereo ti danno le {posate|cutlery} di plastica.
+[le posate] In quel ristorante ci sono dieci {posate|pieces of cutlery} per ogni piatto: quale uso per il pesce?
+[lo strofinaccio] Ho rovesciato il vino! Dov'è lo {strofinaccio|dishcloth}?
+[lo strofinaccio] Gli {strofinacci|dishcloths} puliti sono nel secondo cassetto.
+[fare il bis] Chi vuole {fare il bis|to have a second helping}? C'è ancora un po' di risotto.
+[fare il bis] Ieri la torta era così buona che io e Paolo {abbiamo fatto il bis|to have a second helping}.
+[fare complimenti] Mio suocero si offende, se gli ospiti {fanno complimenti|to stand on ceremony}.
+[fare complimenti] Dai, prendi l'ultima fetta: non {fare complimenti/far complimenti|to stand on ceremony}!
+[abbuffarsi] Se {ti abbuffi|to stuff oneself} di antipasti, poi non mangi più il primo.
+[abbuffarsi] Ieri sera Luca {si è abbuffato|to stuff oneself} di gelato e stanotte è stato male.
+[fare la scarpetta] Forse non è elegante, ma con questo sugo io {faccio la scarpetta|to mop up the sauce with bread} anche al ristorante.
+[fare la scarpetta] Mi passi il pane? Voglio {fare la scarpetta/far la scarpetta|to mop up the sauce with bread}.
+[gli avanzi] Dopo Natale, a casa nostra si mangiano {avanzi|leftovers} per tre giorni.
+[gli avanzi] Non buttare gli {avanzi|leftovers}: domani ci facciamo una frittata.
+[viziare] È figlio unico ed è un po' {viziato|spoilt}: non sa dividere le sue cose con gli altri.
+[viziare] Tua madre {vizia|to spoil} il cane più dei nipoti: gli cucina perfino il pollo.
+[rimanerci male] Non {rimanerci male/ci rimanere male|to be hurt|restarci male/ci restare male}: stavo scherzando!
+[rimanerci male] Quando mi ha risposto così, {ci sono rimasta male/ci sono rimasto male|to be hurt|ci sono restata male/ci sono restato male}.

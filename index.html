@@ -1439,7 +1439,7 @@
 
   /* ============================ UN ANNO IN ITALIA (the course) ============================ */
   .tile[data-mode="daily"]{--tc:#d9463d} .tile[data-mode="daily"] .ico{background:linear-gradient(135deg,#f08a5a,#cf3f3f)}
-  .tile[data-mode="ripcorso"]{--tc:#149c7a} .tile[data-mode="ripcorso"] .ico{background:linear-gradient(135deg,#35cfa0,#138a7e)}
+  .tile[data-mode="corso"]{--tc:#138a4f} .tile[data-mode="corso"] .ico{background:linear-gradient(135deg,#3fbf7a,#0f7a47)}
   .tile[data-mode="traduci"]{--tc:#6b5bd6} .tile[data-mode="traduci"] .ico{background:linear-gradient(135deg,#9a8cff,#5a48d0)}
   .tile[data-mode="romanzo"]{--tc:#b8573f} .tile[data-mode="romanzo"] .ico{background:linear-gradient(135deg,#e8905f,#b44d38)}
   .tile[data-mode="scritti"]{--tc:#c98a14} .tile[data-mode="scritti"] .ico{background:linear-gradient(135deg,#ffcb52,#e28c1c)}
@@ -1772,6 +1772,77 @@
   .rg-d i{font-style:normal;font-size:15px;line-height:1.45;display:block}
   .rg-d small{font-size:12.5px;color:var(--muted);line-height:1.4}
   .chip-daqui{white-space:nowrap}
+
+  /* ============================ UN GIORNO ALLA VOLTA (the daily path) ============================ */
+  .gv-giorni{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:-4px;padding:4px}
+  .gv-giorni button{flex:1 0 82px;max-width:150px;display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border:1px solid var(--line);background:var(--card);color:var(--text2);border-radius:14px;font:inherit;cursor:pointer}
+  .gv-giorni small{font-size:12.5px;font-weight:600}
+  .gv-giorni b{font-size:17px}
+  .gv-giorni .on{border-color:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 3px var(--accent-soft)}
+  .gv-giorni .i{width:16px;height:16px;color:var(--good);stroke-width:3}
+  .gv-due{display:grid;gap:14px}
+  .gv-kick{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent2-ink)}
+  .gv-parte.gr .gv-kick{color:var(--accent-ink)}
+  .gv-parte h2,.gv-testa h2,.gv-titolo{margin:4px 0 0;font-family:var(--serif);font-size:24px;font-weight:700;line-height:1.22;letter-spacing:-.1px}
+  .gv-parte>p{margin:4px 0 12px;font-size:14px;line-height:1.45;color:var(--muted)}
+  .gv-passi{display:flex;flex-direction:column;gap:8px}
+  .gv-passo{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:9px 12px;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
+  .gv-passo b{display:block;font-size:15.5px;line-height:1.3}
+  .gv-passo small{display:block;font-size:13px;line-height:1.35;color:var(--muted)}
+  .gv-ic{flex:0 0 auto;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent2-soft);color:var(--accent2)}
+  .gv-ic .i{width:19px;height:19px}
+  .gr .gv-ic{background:var(--accent-soft);color:var(--accent-ink)}
+  .gv-passo.ora{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .gv-passo.fatto{background:var(--card2)}
+  .gv-passo.fatto .gv-ic{background:var(--good);color:#fff}
+  .gv-passo.piu{border-style:dashed;border-color:var(--line2)}
+  .prog-wrap .gv-regola{flex:0 0 auto}
+  .gv-regola{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text2);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}
+  .gv-regola .i{width:16px;height:16px;color:var(--accent-ink)}
+  .stage:has(>.lz-card){overflow-x:clip;overflow-clip-margin:12px}
+  .gv-sheet{padding:4px 2px 12px}
+  .gv-card{width:100%;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 18px;box-shadow:var(--shadow)}
+  .gv-card .gv-kick{margin-bottom:6px}
+  .gv-frase{margin:0;font-size:20px;font-weight:600;line-height:1.85;overflow-wrap:anywhere}
+  .gv-frase .lt-w{border-bottom-color:transparent}
+  .gv-inp{width:6ch;max-width:100%;height:40px;margin:0 2px;padding:0 6px;border:0;border-bottom:3px solid var(--accent2);border-radius:8px 8px 0 0;background:var(--accent2-soft);color:var(--text);font:inherit;font-weight:700;line-height:1.3;text-align:center;outline:none}
+  .gv-sug{font-size:16px;font-weight:600;color:var(--muted);white-space:nowrap}
+  .gv-sug[lang="en"]{white-space:normal;font-style:italic}
+  .gv-buco{display:inline-block;width:72px;border-bottom:3px solid var(--accent2);margin:0 2px}
+  .gv-ok{color:var(--good);font-weight:800}
+  .gv-ko{color:var(--bad);font-weight:600;text-decoration-thickness:2px}
+  .gv-vol{border:0;background:none;color:var(--accent2);width:32px;height:36px;margin:0 -6px;padding:0;display:inline-grid;place-items:center;vertical-align:middle;border-radius:10px;cursor:pointer}
+  .gv-vol .i{width:19px;height:19px}
+  .gv-msg{margin-top:12px;padding:10px 13px;border-radius:12px;background:var(--gold-soft);color:var(--text2);font-size:14.5px;line-height:1.5}
+  .gv-nota{width:100%;padding:14px 16px;border-radius:16px;background:linear-gradient(var(--bad-soft),var(--bad-soft)),var(--card);font-size:15px;line-height:1.55;color:var(--text)}
+  .gv-nota.ok{background:linear-gradient(var(--good-soft),var(--good-soft)),var(--card)}
+  .gv-why{margin-top:6px}
+  .gv-poi{margin-top:8px;font-size:13px;color:var(--text2)}
+  .gv-perche{float:right;margin:-6px -6px -6px 8px;padding:8px 10px;border:0;background:none;color:var(--accent2-ink);font:inherit;font-weight:700;cursor:pointer}
+  .gv-ricorda .gv-punto{padding:12px 0;border-top:1px solid var(--line)}
+  .gv-ricorda .gv-punto:first-of-type{border-top:0;padding-top:4px}
+  .gv-punto>p:first-child{margin:0 0 6px;font-size:14.5px;line-height:1.55;color:var(--text2)}
+  .gv-punto .gv-frase,.gv-elenco .gv-frase{font-size:16.5px;line-height:1.6}
+  .gv-punto .gv-vol,.gv-elenco .gv-vol{height:26px}
+  .gv-ricorda .gv-punto:last-child{padding-bottom:0}
+  .gv-elenco summary{display:flex;align-items:center;gap:8px;font-weight:700;cursor:pointer;list-style:none}
+  .gv-elenco summary::-webkit-details-marker{display:none}
+  .gv-elenco summary .i{width:18px;height:18px;color:var(--accent2)}
+  .gv-elenco[open] summary{margin-bottom:8px}
+  .gv-elenco .gv-frase+.gv-frase{border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+  .gv-testa{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .gv-testa h2{margin:0}
+  .gv-parole{padding:4px 16px}
+  .gv-par{padding:13px 0;border-top:1px solid var(--line)}
+  .gv-par:first-child{border-top:0}
+  .gv-it{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0;border:0;background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer}
+  .gv-it b{font-size:18px;line-height:1.3}
+  .gv-it .i{width:17px;height:17px;color:var(--accent2);flex:0 0 auto}
+  .gv-en{display:inline-block;font-size:15px;font-weight:600;color:var(--accent2-ink);border-radius:7px}
+  .gv-it+.gv-en{display:table}
+  .coperte .gv-en:not(.vista){color:transparent;background:var(--card3);cursor:pointer;user-select:none}
+  .gv-par p{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--text2)}
+  @media (min-width:760px){ .gv-due{grid-template-columns:1fr 1fr;align-items:start} .gv-frase{font-size:22px} }
 </style>
 </head>
 <body class="is-home">
@@ -3219,15 +3290,12 @@ function renderHome(){
     home.appendChild(ins);
   }
 
-  // --- today's day of the course, sentences to build, reviews, my exercises ---
+  // --- today's day («Un giorno alla volta»), reviews, my exercises ---
   const top = $(`<div class="home-top list" style="gap:12px"></div>`);
-  if(CORSO){
-    top.appendChild(makeCorsoHero());
-    const bi = makeCostruisciTile(); if(bi) top.appendChild(bi);
+  if(GIORNI){
+    top.appendChild(makeGiorniHero());
     top.appendChild(makeRipassoTile());
-  } else top.appendChild(makeDailyHero());          // (the course couldn't be loaded)
-  const perc = !CORSO || Object.keys(percorsoStato()).length ? makePercorsoCard() : null;
-  if(perc) top.appendChild(perc);
+  } else top.appendChild(makeDailyHero());          // (the days couldn't be loaded)
   const ese = esesStore();
   const nVerbi = (ese.verbi||[]).filter(inf=>verbById(inf)).length;
   const eseParts = [];
@@ -3317,6 +3385,15 @@ function renderHome(){
         a.onclick = ()=>start('anatomia');
         grid.appendChild(a);
       }
+      // the first course: cities, regions and the novel, for when you travel
+      if(CORSO){
+        const nf = corsoStato().cur ? nGiorniFatti() : 0;
+        const c = $(`<button class="tile wide feat" data-mode="corso" type="button"><div class="ico">${ic('map')}</div>
+          <div class="txt"><div class="t">Un anno in Italia</div><div class="d">Cities, regions and a novel, for when you travel${nf ? ` &middot; ${plur(nf, 'day', 'days')} done` : ''}</div></div></button>`);
+        c.onclick = ()=>start('corso');
+        grid.appendChild(c);
+      }
+      if(!CORSO || Object.keys(percorsoStato()).length){ const gt = makePercorsoCard(); if(gt){ gt.style.gridColumn = '1 / -1'; grid.appendChild(gt); } }
     }
   }
   tabsDiv.querySelectorAll('.home-tab').forEach(b=>{
@@ -3372,7 +3449,7 @@ function start(mode){
       atlante:()=>runAtlante(), ref:()=>runReference(), idiomi:runIdioms, pop:runPop, anatomia:runAnatomia,
       percorso:runPercorso, settings:runImpostazioni, proverbi:runProverbi, memory:runMemory, lampo:runLampo,
       articoli:runArticoli, phrase:()=>runPhrase(), compose:()=>runComponi(), letture:runLetture,
-      corso:()=>runCorso(), traduci:()=>runCostruisci(), romanzo:runRomanzo, regioni:runRegioni, scritti:runScritti,
+      giorni:()=>runGiornata(), corso:()=>runCorso(), traduci:()=>runCostruisci(), romanzo:runRomanzo, regioni:runRegioni, scritti:runScritti,
     };
     const fn = R[mode];
     if(fn) fn(); else renderHome();
@@ -7042,14 +7119,20 @@ function runGymTopic(p){
 }
 function runGymQuiz(p){
   const P = DB.palestra || [];
-  const pool = p ? (p.domande||[]).map(d=>({d, p})) : P.flatMap(x=>(x.domande||[]).map(d=>({d, p:x})));
-  const qs = sample(pool, Math.min(10, pool.length)).map(({d, p:x})=>{
+  // a question answered right comes back only when the new ones of the topic are over
+  const viste = extraStore().gymOk || {}, vista = q => String(viste[q.p.id]||'').split(' ').includes(String(q.k));
+  const pool = (p ? [p] : P).flatMap(x=>(x.domande||[]).map((d, k)=>({d, k, p:x})));
+  const nuove = shuffle(pool.filter(q=>!vista(q))), altre = shuffle(pool.filter(vista));
+  const qs = shuffle([...nuove, ...altre].slice(0, 10)).map(({d, k, p:x})=>{
     const intera = d.f.replace('___', d.ok);
-    return {kick: p ? null : x.titolo, qHtml:gapHtml(d.f, null), done:gapHtml(d.f, d.ok), sub:d.en, correct:d.ok, opts:shuffle([d.ok, ...d.no]),
+    return {gym:[x.id, k], kick: p ? null : x.titolo, qHtml:gapHtml(d.f, null), done:gapHtml(d.f, d.ok), sub:d.en, correct:d.ok, opts:shuffle([d.ok, ...d.no]),
             speak:intera, speakAfter:true, after:esc(d.perche||''), frase:{it:intera, en:d.en}, err:{it:intera, en:d.en, fonte:x.titolo}};
   });
   runMCQ(qs, p ? p.titolo : 'Mixed workout', ()=>runGymQuiz(p), {
-    onAnswer:(Q, ok)=>recordActivity(ok),
+    onAnswer:(Q, ok)=>{
+      recordActivity(ok);
+      if(ok && Q.gym) updExtra(s=>{ const [id, k] = Q.gym, G = s.gymOk = s.gymOk || {}, a = new Set(String(G[id]||'').split(' ').filter(Boolean)); a.add(String(k)); G[id] = [...a].join(' '); });
+    },
     onEnd:(giuste, tot)=>{
       if(!p || !tot) return;
       const pct = Math.round(giuste/tot*100);
@@ -8535,9 +8618,9 @@ const paginaLezione = txt => String(txt||'').split(/\n-{3,}\s*\n/).map(x=>x.trim
 // ---------- the story, as a page of a book ----------
 // Paragraphs of running text: every word can be tapped (translation of the
 // word and of its sentence, listen, save); today's words are highlighted.
-function testoStoria(host, righe, g){
-  const gl = glossCorso(g), wrap = $(`<div class="st-text"></div>`);
-  const parole = new Map(((giornoC(g)||{}).parole||[]).filter(p=>p.f).map(p=>[normApo(p.f).toLowerCase(), p]));
+function testoStoria(host, righe, g, o){              // o = {gl, parole}: a text of «Un giorno alla volta»
+  const gl = o ? o.gl : glossCorso(g), wrap = $(`<div class="st-text"></div>`);
+  const parole = o ? o.parole : new Map(((giornoC(g)||{}).parole||[]).filter(p=>p.f).map(p=>[normApo(p.f).toLowerCase(), p]));
   const frasi = [];                         // [span of the sentence]
   let P = null;
   righe.forEach((r, k)=>{
@@ -8552,7 +8635,7 @@ function testoStoria(host, righe, g){
       if(!testo) return;
       const box = oggi ? $(`<span class="st-oggi"></span>`) : s;
       const p = oggi ? parole.get(normApo(testo).toLowerCase()) : null;
-      testoCliccabile(box, testo, (el, w, pv)=>popParola(el, p && !/\s/.test(testo) ? testo : w, {glossario:gl, prev:pv, tag:['corso'], parolaCorso:p,
+      testoCliccabile(box, testo, (el, w, pv)=>popParola(el, p && !/\s/.test(testo) ? testo : w, {glossario:gl, prev:pv, tag:o ? [] : ['corso'], parolaCorso:p,
         frase:{it:puro, en:r[1]}, daQui:()=>host.daQui && host.daQui(k)}), null, prev);
       if(oggi) s.appendChild(box);
       prev = (testo.match(/[A-Za-zÀ-ÿ]+['’]?(?=[^A-Za-zÀ-ÿ]*$)/)||[])[0];
@@ -8565,19 +8648,20 @@ function testoStoria(host, righe, g){
   return {wrap, frasi};
 }
 // play all / slowly / show English, for a story
-function barraStoria(righe, T, host){
+function barraStoria(righe, T, host, L){
+  L = L || {piano:'Slowly', nascondi:'Hide English', mostra:'Show English', ferma:'Stop', ascolta:'Listen'};
   const bar = $(`<div class="dlg-bar"></div>`);
   const playBtn = $(`<button class="btn blue sm" type="button"></button>`);
-  const slowBtn = $(`<button class="btn soft sm" type="button">🐢 Slowly</button>`);
+  const slowBtn = $(`<button class="btn soft sm" type="button">🐢 ${L.piano}</button>`);
   const trBtn = $(`<button class="btn soft sm" type="button"></button>`);
   bar.append(playBtn, slowBtn, trBtn);
   let showEn = !!settings().storiaEn;
-  const paintTr = ()=>{ T.wrap.classList.toggle('show-en', showEn); trBtn.innerHTML = `${ic('eye')} ${showEn ? 'Hide English' : 'Show English'}`; };
+  const paintTr = ()=>{ T.wrap.classList.toggle('show-en', showEn); trBtn.innerHTML = `${ic('eye')} ${showEn ? L.nascondi : L.mostra}`; };
   trBtn.onclick = ()=>{ showEn = !showEn; setSetting('storiaEn', showEn); paintTr(); };
   paintTr();
   let tok = 0, playing = false;
   const mark = k => T.frasi.forEach((s,i)=>s.classList.toggle('playing', i===k));
-  const paintPlay = ()=>{ playBtn.innerHTML = playing ? `${ic('stop')} Stop` : `${ic('play')} Listen`; };
+  const paintPlay = ()=>{ playBtn.innerHTML = playing ? `${ic('stop')} ${L.ferma}` : `${ic('play')} ${L.ascolta}`; };
   const stopPlay = ()=>{ tok++; playing = false; mark(-1); paintPlay(); };
   function playDa(k0, rate){
     const my = ++tok; playing = true; paintPlay();
@@ -9759,25 +9843,10 @@ function makeCorsoHero(){
 }
 // the old daily review: mixed activities from the whole app
 function makeRipassoTile(){
-  const p = dailyProgress(), n = corsoAvviato() ? nDovutiCorso() : 0;
-  const dd = p.completatoOggi && !p.fatte ? 'Mixed review · another round if you like' : p.fatte ? `${p.fatte} of ${p.totale} done · go on` : `${p.totale} mixed activities from the whole app`;
+  const p = dailyProgress();
   const el = $(`<button class="tile wide feat" data-mode="daily" type="button"><div class="ico">${ic('refresh')}</div><div class="txt"><div class="t">Daily review</div><div class="d"></div></div></button>`);
-  el.querySelector('.d').textContent = dd;
+  el.querySelector('.d').textContent = p.completatoOggi && !p.fatte ? 'Mixed review · another round if you like' : p.fatte ? `${p.fatte} of ${p.totale} done · go on` : `${p.totale} mixed activities from the whole app`;
   el.onclick = ()=>start('daily');
-  if(!n) return el;
-  const c = $(`<button class="tile wide feat" data-mode="ripcorso" type="button"><div class="ico">${ic('rotate')}</div><div class="txt"><div class="t">Course review</div><div class="d"></div></div></button>`);
-  c.querySelector('.d').textContent = `${n > 20 ? 'More than 20' : n} things from your days to go over`;
-  c.onclick = ()=>navigateTo(()=>runRipassoCorso(null));
-  const f = document.createDocumentFragment(); f.append(c, el);
-  return f;
-}
-function makeCostruisciTile(){
-  if(!CORSO || !CORSO.listaTraduci.length) return null;
-  const L = limiteCostruisci(); if(L < 1) return null;
-  const st = statoCostruisci(L); if(!st.tot) return null;
-  const el = $(`<button class="tile wide feat" data-mode="traduci" type="button"><div class="ico">${ic('blocks')}</div><div class="txt"><div class="t">Build it in Italian</div><div class="d"></div></div></button>`);
-  el.querySelector('.d').textContent = st.dovute ? `${plur(st.dovute, 'sentence', 'sentences')} to review, up to day ${L}` : `${st.tot} sentences to build, up to day ${L}`;
-  el.onclick = ()=>start('traduci');
   return el;
 }
 function makeCorsoProgressCard(){
@@ -9810,6 +9879,494 @@ function traguardiCorso(){
     ['✍️','Penna in mano','Your first text', testi, 1],
     ['📮','Cartoline','10 episodes of the novel', ep, 10],
   ];
+}
+
+// =====================================================================
+// UN GIORNO ALLA VOLTA — the daily path. Every day two small sections:
+// grammar (one rule + sentences to complete from memory) and words (list,
+// a text, hard multiple choice, sentences to complete). Its interface is in
+// Italian. Content: giorni.json, built by tools/build_giorni.py from giorni/.
+// The rule of the exercises: a sentence solved once never comes back; a wrong
+// one returns until it is solved, then a NEW sentence on the same point arrives.
+// =====================================================================
+let GIORNI = null;                                   // {tutti:[…], frase:Map(id → sentence), gloss:Map}
+const GIORNI_KEY = "italiano_giorni_v1", GIORNI_SESS_KEY = "italiano_giorni_sess_v1", N_ANNO = 365;
+function integraGiorni(dati){
+  const frase = new Map(), gloss = new Map();
+  dati.giorni.forEach(d=>{
+    ['gr','pa'].forEach(t=>['frasi','riserva','ripasso','scelte'].forEach(k=>(d[t][k]||[]).forEach(e=>{ e.g = d.g; e.t = t; e.scelta = k === 'scelte'; frase.set(e.id, e); })));
+    d.pa.parole.forEach(p=>{ const w = parolaSola(p); if(!/\s/.test(w)) gloss.set(w.toLowerCase(), p.en); });
+  });
+  if(dati.giorni.length) GIORNI = {tutti:dati.giorni, frase, gloss};
+}
+const giornata = g => GIORNI && GIORNI.tutti[g-1];
+function giorniStato(){
+  let s = null;
+  try{ s = JSON.parse(localStorage.getItem(GIORNI_KEY)||'null'); }catch(e){}
+  s = s && typeof s === 'object' ? s : {};
+  ['g','ok','err'].forEach(k=>{ if(!s[k] || typeof s[k] !== 'object') s[k] = {}; });     // days, solved sentences (per day), mistakes per point
+  return s;
+}
+function updGiorni(fn){ const s = giorniStato(); fn(s); try{ localStorage.setItem(GIORNI_KEY, JSON.stringify(s)); }catch(e){} return s; }
+function giorniSess(k){ try{ return (JSON.parse(localStorage.getItem(GIORNI_SESS_KEY)||'{}')||{})[k] || null; }catch(e){ return null; } }
+function setGiorniSess(k, v){
+  let s = {}; try{ s = JSON.parse(localStorage.getItem(GIORNI_SESS_KEY)||'{}') || {}; }catch(e){}
+  if(v) s[k] = v; else delete s[k];
+  try{ localStorage.setItem(GIORNI_SESS_KEY, JSON.stringify(s)); }catch(e){}
+}
+const risolte = g => new Set(String(giorniStato().ok[g]||'').split(' ').filter(Boolean));
+function segnaRisolta(g, id){ updGiorni(s=>{ const a = String(s.ok[g]||'').split(' ').filter(Boolean); if(!a.includes(id)){ a.push(id); s.ok[g] = a.join(' '); } }); }
+const chiavePunto = e => e.t + ':' + (/^\d+\./.test(e.p) ? e.p : e.g + '.' + e.p);          // «gr:1.op»: the same point for the day and for its later reviews
+const sbagliPunto = e => giorniStato().err[chiavePunto(e)] || 0;
+
+const PASSI_GIORNO = {
+  regola:     ['gr', 'rules',    'La regola'],
+  grammatica: ['gr', 'pen',      'Completa le frasi'],
+  parole:     ['pa', 'list',     'Le parole nuove'],
+  testo:      ['pa', 'bookopen', 'Il testo'],
+  scelte:     ['pa', 'target',   'Scegli la parola giusta'],
+  lessico:    ['pa', 'pen',      'Completa le frasi'],
+};
+const ORDINE_GIORNO = Object.keys(PASSI_GIORNO);
+const fattiGiorno = g => new Set(((giorniStato().g[g]||{}).p)||[]);
+const giornoFatto = g => !!(giorniStato().g[g]||{}).f;
+const prossimoDi = g => { const f = fattiGiorno(g); return ORDINE_GIORNO.find(p=>!f.has(p)) || null; };
+function giornoDiOggi(){                             // the first day not finished yet (the last one when they are all done)
+  const n = GIORNI.tutti.length;
+  for(let g=1; g<=n; g++) if(!giornoFatto(g)) return g;
+  return n;
+}
+function segnaPassoGiorno(g, p){
+  let finito = false;
+  updGiorni(s=>{
+    const i = s.g[g] = s.g[g] || {}; i.p = i.p || [];
+    if(!i.p.includes(p)) i.p.push(p);
+    if(!i.f && ORDINE_GIORNO.every(x=>i.p.includes(x))){ i.f = todayStr(); finito = true; }
+  });
+  if(finito){ segnaGiornoDiStudio(); addXP(50); }
+  return finito;
+}
+
+// ---------- which sentences ----------
+const VOCI_FRASE = { grammatica:['gr','frasi'], lessico:['pa','frasi'], scelte:['pa','scelte'] };
+// the review of the past days: new sentences, first of all on the points that went wrong
+function ripassoDi(d, t){
+  const R = d[t].ripasso || [], da = [...new Set(R.map(e=>e.p.split('.')[0]))], quanti = t === 'gr' ? 4 : 3;
+  const file = da.map(k=>shuffle(R.filter(e=>e.p.split('.')[0] === k)).sort((a,b)=>sbagliPunto(b) - sbagliPunto(a)));
+  const out = [];
+  for(let k=0; out.length < Math.min(quanti, R.length); k++) { const f = file[k % file.length]; if(f.length) out.push(f.shift()); }
+  return out;
+}
+// shuffled so that the same point doesn't come twice in a row (when it can be helped)
+function mescolaPunti(L){
+  const resto = shuffle(L), out = [];
+  while(resto.length){
+    const conta = {}; resto.forEach(e=>{ conta[e.p] = (conta[e.p]||0) + 1; });
+    const ult = out.length ? out[out.length-1].p : null;
+    const max = Object.keys(conta).find(p=>p !== ult && conta[p] * 2 > resto.length);          // a point about to be left alone goes now
+    let k = resto.findIndex(e=>max ? e.p === max : e.p !== ult);
+    out.push(resto.splice(Math.max(0, k), 1)[0]);
+  }
+  return out;
+}
+const inRiserva = (g, t) => { const s = risolte(g); return giornata(g)[t].riserva.filter(e=>!s.has(e.id)); };
+function frasiPer(g, tipo){
+  const d = giornata(g), fatte = risolte(g);
+  if(tipo.endsWith('+')){
+    const L = shuffle(inRiserva(g, tipo === 'grammatica+' ? 'gr' : 'pa')), duri = L.filter(e=>sbagliPunto(e) > 0).slice(0, 6);
+    return mescolaPunti([...duri, ...L.filter(e=>!duri.includes(e))].slice(0, 10));
+  }
+  const [t, k] = VOCI_FRASE[tipo], L = d[t][k].filter(e=>!fatte.has(e.id));
+  return mescolaPunti(tipo === 'scelte' || !L.length ? L : [...L, ...ripassoDi(d, t).filter(e=>!fatte.has(e.id))]);
+}
+
+// ---------- the answer ----------
+const primaDopo = e => { const [a, b] = e.q.split('___'); return [a, b||'']; };
+function fraseIntera(e, r){ const [a, b] = primaDopo(e), x = r || (e.scelta ? e.ok : e.r[0]); return a + x + (/'$/.test(x) ? b.replace(/^ /, '') : b); }
+const senzaSegni = s => stripAcc(normWrite(s)).replace(/['\s]/g, '');
+function unaLettera(a, b){                           // one letter missing, extra, wrong or swapped with the next one
+  if(a === b || Math.abs(a.length - b.length) > 1) return false;
+  let i = 0; while(i < a.length && a[i] === b[i]) i++;
+  const x = a.slice(i), y = b.slice(i);
+  return x.slice(1) === y || x === y.slice(1) || x.slice(1) === y.slice(1) || (x[0] === y[1] && x[1] === y[0] && x.slice(2) === y.slice(2));
+}
+// 'ok' | 'altra' (right, but not what we are looking for) | 'segni' (accents, apostrophes) | 'battitura' (a slip of the keyboard) | 'ko'
+function valutaRisposta(e, scritto){
+  const s = normWrite(scritto), dopo = normWrite(primaDopo(e)[1]).split(' ')[0];
+  const uguali = r => normWrite(r) === s || (/'$/.test(r) && s === normWrite(r) + dopo);
+  if(e.r.some(uguali)) return 'ok';
+  if((e.a||[]).some(uguali)) return 'altra';
+  if(e.r.some(r=>senzaSegni(r) === senzaSegni(s) || (/'$/.test(r) && senzaSegni(r) + senzaSegni(dopo) === senzaSegni(s)))) return 'segni';
+  if(e.s && e.r.some(r=>{                            // only where a word is written, not with the prepositions: there one letter makes the difference
+    const A = normWrite(r).split(' '), B = s.split(' ');
+    if(A.length !== B.length) return false;
+    const div = A.map((w, i)=>i).filter(i=>A[i] !== B[i]);
+    return div.length === 1 && A[div[0]].length >= 4 && unaLettera(A[div[0]], B[div[0]]) && !analizzaParola(B[div[0]], {}).an.length;
+  })) return 'battitura';
+  return 'ko';
+}
+
+function indizioParola(giusta, scritto){             // the first letter of the first word that is different
+  const A = giusta.split(' '), B = normWrite(scritto).split(' '), k = Math.max(0, A.findIndex((w, i)=>normWrite(w) !== B[i]));
+  return A.length > 1 && k ? `La parola da cambiare comincia con «${esc(A[k][0])}».` : `Comincia con «${esc(A[k][0])}».`;
+}
+
+// ---------- the sentence on the screen ----------
+const toccaParola = (el, w, prev) => popParola(el, w, {glossario:GIORNI.gloss, prev, tag:[]});
+function pezzoFrase(host, testo, prev0){ testoCliccabile(host, testo, toccaParola, null, prev0); }
+function fraseCompleta(e, scritto, giusta){          // the solved sentence: every word can be tapped, the answer stands out
+  const [a, b] = primaDopo(e), r = giusta || (e.scelta ? e.ok : e.r[0]);
+  const p = $(`<p class="gv-frase" lang="it"></p>`);
+  pezzoFrase(p, a);
+  if(scritto){ const x = $(`<s class="gv-ko"></s>`); x.textContent = scritto; p.append(x, ' '); }
+  const ok = $(`<b class="gv-ok"></b>`); ok.textContent = r; p.appendChild(ok);
+  pezzoFrase(p, /'$/.test(r) ? b.replace(/^ /, '') : b, r.split(' ').pop());
+  const v = $(`<button class="gv-vol" type="button" aria-label="Ascolta la frase">${ic('vol')}</button>`);
+  v.onclick = ()=>speak(fraseIntera(e, r)); p.append(' ', v);
+  return p;
+}
+function perche(e){                                  // why: the point of the rule (or the word) + the note of the sentence
+  const [g, k] = /^\d+\./.test(e.p) ? [+e.p.split('.')[0], e.p.replace(/^\d+\./, '')] : [e.g, e.p], d = giornata(g);
+  let base = '';
+  if(e.t === 'gr') base = d.gr.punti[k] || '';
+  else if(!e.scelta){ const p = d.pa.parole.find(x=>x.it === k); if(p) base = `**${p.it}** = ${p.en}`; }
+  return [base, e.n].filter(Boolean).map(mdInline).join('<br>');
+}
+
+// ---------- exercises ----------
+const TITOLI_SESS = { grammatica:'Grammatica', 'grammatica+':'Altre frasi', scelte:'Scegli la parola giusta', lessico:'Parole', 'lessico+':'Altre frasi' };
+function runFrasiGiorno(g, tipo){
+  const chiave = g + '.' + tipo, d = giornata(g), t = tipo.startsWith('grammatica') ? 'gr' : 'pa';
+  let S = giorniSess(chiave);
+  if(S){ const viste = risolte(g); S.coda = (S.coda||[]).filter(x=>GIORNI.frase.has(x.id) && !viste.has(x.id)); if(!S.coda.length) S = null; }
+  if(!S){
+    const L = frasiPer(g, tipo);
+    if(!L.length) return runGiaRisolte(g, tipo);
+    S = {coda:L.map(e=>({id:e.id})), tot:L.length, fatte:0, primo:0, ko:[], nuove:0};
+    setGiorniSess(chiave, S);
+  }
+  const stage = header(`Giorno ${g} · ${TITOLI_SESS[tipo]}`, {narrow:true});
+  const bar = progressBar(stage);
+  if(t === 'gr'){
+    const r = $(`<button class="gv-regola" type="button">${ic('rules')} La regola</button>`);
+    r.onclick = ()=>sheetApri('La regola', ()=>{ const b = $(`<div class="lz-card gv-sheet"></div>`); b.innerHTML = d.gr.regola.map(mdHtml).join(''); attivaTap(b); return b; });
+    stage.querySelector('.prog-wrap').appendChild(r);
+  }
+  const wrap = $(`<div class="list" style="gap:12px"></div>`); stage.appendChild(wrap);
+  let onKey = null;
+  const keyh = ev=>{ if(document.querySelector('.sheet-ov,.modal-ov') || (ev.target && /INPUT|TEXTAREA|BUTTON/.test(ev.target.tagName) && ev.key === 'Enter')) return; if(onKey) onKey(ev); };
+  document.addEventListener('keydown', keyh);
+  onLeave(()=>{ document.removeEventListener('keydown', keyh); stopSpeech(); });
+
+  function esito(x, e, ok){                          // called once for each answer
+    S.coda.shift();
+    const primaVolta = !x.ko;
+    if(ok){
+      S.fatte++; if(primaVolta && !x.nuova) S.primo++;
+      segnaRisolta(g, e.id);
+      // it took more than one try: another sentence on the same point, never seen before
+      if(x.ko && !e.scelta && S.nuove < 6){
+        const usate = new Set(S.coda.map(c=>c.id)), k = chiavePunto(e);
+        const n = shuffle(giornata(g)[t].riserva.filter(r=>chiavePunto(r) === k && !usate.has(r.id) && !risolte(g).has(r.id)))[0];
+        if(n){ S.coda.splice(Math.min(2, S.coda.length), 0, {id:n.id, nuova:1}); S.tot++; S.nuove++; }
+      }
+    } else {
+      updGiorni(s=>{ const k = chiavePunto(e); s.err[k] = (s.err[k]||0) + 1; });
+      if(!S.ko.includes(e.id)) S.ko.push(e.id);
+      S.coda.splice(Math.min(4, S.coda.length), 0, {id:e.id, ko:1, nuova:x.nuova});
+    }
+    if(primaVolta) recordActivity(ok);
+    setGiorniSess(chiave, S);
+    haptic(ok);
+    bar.style.width = (S.fatte/S.tot*100) + '%';
+  }
+  function avanti(){
+    const b = $(`<button class="btn primary block" type="button">${S.coda.length ? 'Avanti' : 'Fine'} →</button>`);
+    b.onclick = mostra; wrap.appendChild(b);
+    onKey = ev=>{ if(ev.key === 'Enter'){ ev.preventDefault(); mostra(); } };
+    requestAnimationFrame(()=>{ const r = b.getBoundingClientRect(); if(r.bottom > window.innerHeight) b.scrollIntoView({block:'end', behavior:'smooth'}); });
+  }
+  function mostra(){
+    onKey = null; stopSpeech(); wrap.innerHTML = ''; document.querySelectorAll('.pop').forEach(p=>p.remove()); window.scrollTo(0, 0);
+    if(!S.coda.length){
+      setGiorniSess(chiave, null);
+      return fineFrasiGiorno(stage, g, tipo, S);
+    }
+    bar.style.width = (S.fatte/S.tot*100) + '%'; bar.setNum(S.fatte, S.tot);
+    const x = S.coda[0], e = GIORNI.frase.get(x.id);
+    const da = /^(\d+)\./.exec(e.p);
+    const card = $(`<div class="gv-card"></div>`);
+    const kick = x.ko ? 'Riproviamo' : x.nuova ? 'Una nuova, sullo stesso punto' : da ? `Dal giorno ${da[1]}` : '';
+    if(kick){ const k = $(`<div class="gv-kick"></div>`); k.textContent = kick; card.appendChild(k); }
+    wrap.appendChild(card);
+    (e.scelta ? conScelta : conSpazio)(x, e, card);
+  }
+
+  function conScelta(x, e, card){
+    const p = $(`<p class="gv-frase" lang="it"></p>`), [a, b] = primaDopo(e);
+    pezzoFrase(p, a); p.appendChild($(`<span class="gv-buco" aria-label="spazio"></span>`)); pezzoFrase(p, b, e.ok.split(' ').pop());
+    card.appendChild(p);
+    rpOpzioni({wrap, keys:fn=>{ onKey = fn; }}, shuffle([e.ok, ...e.no]), e.ok, ok=>{
+      esito(x, e, ok);
+      p.replaceWith(fraseCompleta(e));
+      const n = $(`<div class="gv-nota${ok ? ' ok' : ''}"></div>`); n.innerHTML = `<b>${ok ? 'Giusto!' : `La risposta giusta è «${esc(e.ok)}».`}</b><br>${perche(e)}`;
+      attivaTap(n); wrap.appendChild(n);
+      speak(fraseIntera(e));
+      avanti();
+    });
+  }
+
+  function conSpazio(x, e, card){
+    const [a, b] = primaDopo(e), p = $(`<p class="gv-frase" lang="it"></p>`);
+    const inp = $(`<input class="gv-inp" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" lang="it" aria-label="La parola che manca">`);
+    pezzoFrase(p, a); p.appendChild(inp);
+    if(e.s){ const s = $(`<span class="gv-sug"></span>`); s.textContent = `(${e.s})`; if(t === 'pa') s.lang = 'en'; p.append(' ', s); }
+    pezzoFrase(p, b, e.r[0].split(' ').pop());
+    card.appendChild(p);
+    const msg = $(`<div class="gv-msg" role="status" hidden></div>`); card.appendChild(msg);
+    const largo = ()=>{ inp.style.width = Math.max(6, inp.value.length + 1.5) + 'ch'; };
+    inp.addEventListener('input', largo); largo();
+    let chiuso = false, avvisi = {};
+    const keys = makeAccentKeys(inp, ()=>chiuso); if(keys){ keys.setAttribute('aria-label', 'Lettere accentate'); wrap.appendChild(keys); }
+    const row = $(`<div class="row"></div>`);
+    const no = $(`<button class="btn" type="button" style="flex:0 0 auto">Non lo so</button>`);
+    const ck = $(`<button class="btn primary" type="button" style="flex:1">${ic('check')} Controlla</button>`);
+    row.append(no, ck); wrap.appendChild(row);
+    const di = txt => { msg.hidden = false; msg.innerHTML = txt; haptic(false); inp.focus({preventScroll:true}); };
+    function chiudi(ok, scritto, extra){
+      chiuso = true; row.remove(); if(keys) keys.remove(); msg.remove();
+      esito(x, e, ok);
+      const giusta = ok && e.r.find(r=>normWrite(r) === normWrite(scritto)) || e.r[0];
+      p.replaceWith(fraseCompleta(e, ok ? '' : scritto, giusta));
+      const why = perche(e), altre = e.r.filter(r=>r !== giusta && !/^(d'|di (aver|esser)\b)/.test(r));
+      const n = $(`<div class="gv-nota${ok ? ' ok' : ''}"></div>`);
+      const testa = ok ? 'Giusto!' : scritto ? 'Non ancora.' : 'Ecco la risposta.';
+      n.innerHTML = `<b>${testa}</b>${extra ? ' ' + extra : ''}${!ok && altre.length ? ` Va bene anche <b>${altre.map(esc).join('</b> o <b>')}</b>.` : ''}`;
+      const w = $(`<div class="gv-why"></div>`); w.innerHTML = why; attivaTap(w);
+      if(why && ok && t === 'gr'){                   // right: the reason is there for those who want it
+        const q = $(`<button class="gv-perche" type="button">Perché?</button>`); q.onclick = ()=>{ q.replaceWith(w); }; n.appendChild(q);
+      } else if(why && (!ok || e.n)) n.appendChild(w);
+      if(!ok) n.appendChild($(`<div class="gv-poi">Questa frase torna fra poco.</div>`));
+      wrap.appendChild(n);
+      speak(fraseIntera(e, giusta));
+      avanti();
+    }
+    ck.onclick = ()=>{
+      if(chiuso) return;
+      const scritto = inp.value.trim();
+      if(!scritto){ inp.focus(); return; }
+      const v = valutaRisposta(e, scritto), gia = avvisi[v]; avvisi[v] = 1;
+      if(v === 'ok') return chiudi(true, scritto);
+      if(v === 'segni') return gia ? chiudi(true, scritto, `Ma attenzione: si scrive <b>${esc(e.r.find(r=>senzaSegni(r) === senzaSegni(scritto)) || e.r[0])}</b>.`) : di('Ci sei quasi: controlla <b>accenti e apostrofi</b>.');
+      if(v === 'altra') return gia ? chiudi(true, scritto, `Qui cercavamo <b>${esc(e.r[0])}</b>.`)
+        : di(t === 'gr' ? 'Non è un errore, ma oggi è più naturale <b>un\'altra forma</b>: riprova.' : `Va bene anche così, ma cerchiamo <b>un'altra parola</b>. ${indizioParola(e.r[0], scritto)}`);
+      if(v === 'battitura' && !gia) return di('Ci sei quasi: c\'è una <b>lettera sbagliata</b>. Rileggi.');
+      chiudi(false, scritto);
+    };
+    no.onclick = ()=>{ if(!chiuso) chiudi(false, ''); };
+    inp.onkeydown = ev=>{ if(ev.key === 'Enter'){ ev.preventDefault(); ev.stopPropagation(); ck.click(); } };
+    inp.focus({preventScroll:true});                 // inside the tap: iPhone opens the keyboard only this way
+  }
+  mostra();
+}
+
+// the sentences already solved, to read again (they are never asked again)
+function elencoRisolte(g, tipo){
+  const t = tipo.startsWith('grammatica') ? 'gr' : 'pa', s = risolte(g), d = giornata(g);
+  const L = (tipo === 'scelte' ? d.pa.scelte : [...d[t].frasi, ...d[t].ripasso, ...d[t].riserva]).filter(e=>s.has(e.id));
+  const det = $(`<details class="pcard gv-elenco"><summary>${ic('list')} Rileggi le frasi risolte <span class="pill">${L.length}</span></summary><div></div></details>`);
+  det.addEventListener('toggle', ()=>{ const b = det.lastElementChild; if(det.open && !b.childNodes.length) L.forEach(e=>b.appendChild(fraseCompleta(e))); });
+  return L.length ? det : null;
+}
+function pulsanteAltre(g, tipo){
+  const t = tipo.startsWith('grammatica') ? 'gr' : 'pa', n = Math.min(10, inRiserva(g, t).length);
+  if(!n) return $(`<p class="muted" style="margin:0;text-align:center">Hai risolto tutte le frasi di questo tema: non ce ne sono più di nuove.</p>`);
+  const b = $(`<button class="btn block" type="button">${ic('plus')} ${n === 1 ? 'Un\'altra frase' : `Altre ${n} frasi`}</button>`);
+  b.onclick = ()=>sostituisci(()=>runFrasiGiorno(g, t === 'gr' ? 'grammatica+' : 'lessico+'));
+  return b;
+}
+function runGiaRisolte(g, tipo){
+  const stage = header(`Giorno ${g} · ${TITOLI_SESS[tipo]}`, {narrow:true});
+  const base = tipo.replace('+', '');
+  if(!fattiGiorno(g).has(base)) segnaPassoGiorno(g, base);
+  stage.appendChild($(`<div class="done"><div class="big">✅</div><h2>Già risolte</h2><p class="muted" style="margin:0">Una frase risolta non torna più.${base !== 'scelte' && inRiserva(g, base === 'grammatica' ? 'gr' : 'pa').length ? ' Se vuoi continuare, ce ne sono di nuove sullo stesso tema.' : ''}</p></div>`));
+  piedeFrasi(stage, g, tipo);
+}
+function piedeFrasi(stage, g, tipo, finito){
+  const list = $(`<div class="list" style="gap:10px"></div>`), next = prossimoDi(g);
+  if(next){
+    const b = $(`<button class="btn primary block" type="button">${ic(PASSI_GIORNO[next][1])} ${PASSI_GIORNO[next][0] === 'gr' ? 'Grammatica' : 'Parole'}: ${esc(PASSI_GIORNO[next][2].toLowerCase())}</button>`);
+    b.onclick = ()=>sostituisci(()=>apriPassoGiorno(g, next)); list.appendChild(b);
+  } else if(giornata(g+1)){
+    const b = $(`<button class="btn primary block" type="button">Vai al giorno ${g+1} →</button>`);
+    b.onclick = ()=>sostituisci(()=>runGiornata(g+1)); list.appendChild(b);
+  }
+  if(tipo && tipo !== 'scelte') list.appendChild(pulsanteAltre(g, tipo));
+  const t = $(`<button class="btn block" type="button">${ic('back')} Torna al giorno ${g}</button>`); t.onclick = goBack; list.appendChild(t);
+  if(tipo){ const e = elencoRisolte(g, tipo); if(e) list.appendChild(e); }
+  stage.appendChild(list);
+}
+function fineFrasiGiorno(stage, g, tipo, S){
+  const base = tipo.replace('+', ''), finito = segnaPassoGiorno(g, base), n = S.tot - S.nuove, pct = Math.round(S.primo/n*100);
+  const col = pct >= 80 ? 'var(--good)' : pct >= 50 ? 'var(--accent2)' : 'var(--accent)';
+  stage.innerHTML = `<div class="done"><div class="ring" style="--col:${col};background:conic-gradient(${col} ${pct*3.6}deg,var(--card3) 0)"><span>${S.primo}/${n}</span></div>
+    <h2>${finito ? `Giorno ${g} completato!` : pct >= 90 ? 'Ottimo lavoro!' : pct >= 60 ? 'Bel lavoro!' : 'Un passo alla volta'}</h2>
+    <p class="muted" style="margin:0">${S.primo === 1 ? 'Una frase giusta' : `${S.primo} frasi giuste`} al primo colpo su ${n}.${S.ko.length ? ' Quelle sbagliate le hai risolte tutte.' : ''}</p></div>`;
+  haptic(true); if(finito || pct >= 80) confetti(stage.querySelector('.done'));
+  if(finito && !giornata(g+1)) stage.appendChild(fineProva());
+  if(S.ko.length){
+    const c = $(`<div class="pcard gv-ricorda"><h3>${ic('bulb')} Da ricordare</h3></div>`), gruppi = new Map();
+    S.ko.map(id=>GIORNI.frase.get(id)).filter(Boolean).forEach(e=>{ const k = chiavePunto(e); if(!gruppi.has(k)) gruppi.set(k, []); gruppi.get(k).push(e); });
+    gruppi.forEach(L=>{
+      const b = $(`<div class="gv-punto"><p></p></div>`);
+      b.querySelector('p').innerHTML = perche(Object.assign({}, L[0], L[0].scelta ? {} : {n:''}));
+      attivaTap(b.querySelector('p'));
+      L.forEach(e=>b.appendChild(fraseCompleta(e)));
+      c.appendChild(b);
+    });
+    stage.appendChild(c);
+  }
+  piedeFrasi(stage, g, tipo, finito);
+  window.scrollTo(0, 0);
+}
+function fineProva(){
+  return $(`<div class="gv-nota ok"><b>I giorni di prova finiscono qui.</b><br>Che cosa ti è piaciuto? Che cosa era troppo facile, troppo difficile o inutile? Gli altri giorni si scrivono a partire dalle tue risposte.</div>`);
+}
+
+// ---------- rule, words, text ----------
+function apriPassoGiorno(g, p){
+  if(p === 'regola') return runRegolaGiorno(g);
+  if(p === 'parole') return runElencoGiorno(g);
+  if(p === 'testo') return runTestoGiorno(g);
+  return runFrasiGiorno(g, p);
+}
+function passoGiornoFatto(g, p){
+  const finito = segnaPassoGiorno(g, p), next = prossimoDi(g);
+  if(finito || !next) return sostituisci(()=>runGiornata(g));
+  sostituisci(()=>apriPassoGiorno(g, next));
+}
+function runRegolaGiorno(g){
+  const d = giornata(g), pagine = d.gr.regola, stage = header(`Giorno ${g} · La regola`, {narrow:true});
+  const top = $(`<div class="lz-top"><div class="lz-tit"></div><div class="lz-dots"></div></div>`); top.querySelector('.lz-tit').textContent = d.gr.titolo; stage.appendChild(top);
+  const card = $(`<div class="pcard lz-card" lang="it"></div>`); stage.appendChild(card); attivaTap(card);
+  const nav = $(`<div class="row"></div>`), prev = $(`<button class="btn" type="button" style="flex:0 0 auto;padding:0 18px" aria-label="Pagina precedente">${ic('back')}</button>`), next = $(`<button class="btn primary" type="button" style="flex:1"></button>`);
+  nav.append(prev, next); stage.appendChild(nav);
+  let k = 0;
+  function mostra(dir){
+    card.innerHTML = mdHtml(pagine[k]);
+    card.classList.remove('slide-left','slide-right'); void card.offsetWidth; if(dir) card.classList.add(dir === 'left' ? 'slide-left' : 'slide-right');
+    top.querySelector('.lz-dots').innerHTML = pagine.length > 1 ? pagine.map((_, i)=>`<i class="${i === k ? 'on' : ''}"></i>`).join('') : '';
+    prev.style.visibility = k ? 'visible' : 'hidden';
+    next.innerHTML = k < pagine.length-1 ? 'Avanti' : `${ic('pen')} Ho capito: alle frasi`;
+    window.scrollTo(0, 0);
+  }
+  const va = n => { if(n < 0 || n >= pagine.length) return; const dir = n > k ? 'left' : 'right'; k = n; mostra(dir); };
+  prev.onclick = ()=>va(k-1);
+  next.onclick = ()=>{ if(k < pagine.length-1) va(k+1); else { segnaPassoGiorno(g, 'regola'); sostituisci(()=>runFrasiGiorno(g, 'grammatica')); } };
+  onSwipe(card, dir=>va(dir === 'left' ? k+1 : k-1));
+  const onKey = e=>{ if(document.querySelector('.sheet-ov,.modal-ov') || (e.target && e.target.tagName === 'BUTTON' && e.key === 'Enter')) return; if(e.key === 'ArrowRight' || e.key === 'Enter'){ e.preventDefault(); next.click(); } else if(e.key === 'ArrowLeft') prev.click(); };
+  document.addEventListener('keydown', onKey); onLeave(()=>document.removeEventListener('keydown', onKey));
+  mostra();
+}
+function runElencoGiorno(g){
+  const P = giornata(g).pa, stage = header(`Giorno ${g} · Le parole nuove`, {narrow:true});
+  const testa = $(`<div class="gv-testa"><h2 lang="it"></h2><button class="btn soft sm" type="button"></button></div>`);
+  testa.querySelector('h2').textContent = P.titolo; stage.appendChild(testa);
+  const list = $(`<div class="pcard gv-parole"></div>`), occhio = testa.querySelector('button');
+  let coperte = false;
+  const dipingi = ()=>{ list.classList.toggle('coperte', coperte); occhio.innerHTML = `${ic('eye')} ${coperte ? 'Mostra' : 'Copri'} l'inglese`; list.querySelectorAll('.vista').forEach(x=>x.classList.remove('vista')); };
+  occhio.onclick = ()=>{ coperte = !coperte; dipingi(); };
+  P.parole.forEach(p=>{
+    const r = $(`<div class="gv-par"><button class="gv-it" type="button" lang="it"><b></b>${ic('vol')}</button><div class="gv-en" lang="en"></div><p></p></div>`);
+    r.querySelector('b').textContent = p.it; r.querySelector('.gv-en').textContent = p.en; r.querySelector('p').innerHTML = mdInline(p.n);
+    r.querySelector('.gv-it').onclick = ()=>speak(p.it);
+    r.querySelector('.gv-en').onclick = e=>{ if(coperte) e.currentTarget.classList.toggle('vista'); };
+    list.appendChild(r);
+  });
+  attivaTap(list); dipingi(); stage.appendChild(list);
+  const b = $(`<button class="btn primary block" type="button">${ic('bookopen')} Avanti: il testo</button>`);
+  b.onclick = ()=>{ segnaPassoGiorno(g, 'parole'); sostituisci(()=>runTestoGiorno(g)); }; stage.appendChild(b);
+}
+function runTestoGiorno(g){
+  const P = giornata(g).pa, stage = header(`Giorno ${g} · Il testo`, {narrow:true});
+  // «*forma=parola*»: the form in the text and the word of the day it belongs to
+  const forme = new Map(), righe = P.testo.map(([it, en, a])=>[it.replace(/\*([^*=]+)(?:=([^*]+))?\*/g, (_, f, w)=>{
+    const p = P.parole.find(x=>x.it === (w||f) || parolaSola(x) === (w||f));
+    if(p) forme.set(normApo(f).toLowerCase(), {it:p.it, en:p.en, t:({verbo:'v', nome:'m', aggettivo:'agg', avverbio:'avv'})[p.t] || 'espr', nota:p.n.replace(/\*/g, '')});
+    return `*${f}*`; }), en, a]);
+  const h = $(`<h2 class="gv-titolo" lang="it"></h2>`); h.textContent = P.testoTitolo; stage.appendChild(h);
+  const corpo = $(`<div class="pcard st-card"></div>`), T = testoStoria(corpo, righe, g, {gl:GIORNI.gloss, parole:forme});
+  stage.appendChild(barraStoria(righe, T, corpo, {piano:'Piano', nascondi:'Nascondi l\'inglese', mostra:'Mostra l\'inglese', ferma:'Ferma', ascolta:'Ascolta'}));
+  stage.appendChild(corpo);
+  stage.appendChild($(`<p class="muted" style="margin:0">Tocca una parola per la traduzione. Quelle evidenziate sono le parole di oggi.</p>`));
+  const b = $(`<button class="btn primary block" type="button">${ic('target')} Avanti: scegli la parola giusta</button>`);
+  b.onclick = ()=>{ stopSpeech(); segnaPassoGiorno(g, 'testo'); sostituisci(()=>runFrasiGiorno(g, 'scelte')); }; stage.appendChild(b);
+}
+
+// ---------- the day ----------
+function runGiornata(g){
+  if(!GIORNI){ const st = header('Un giorno alla volta'); return emptyDone(st, '📡', 'Non riesco a caricare i giorni', 'Controlla la connessione e riprova.'); }
+  g = Math.max(1, Math.min(GIORNI.tutti.length, g || giornoDiOggi()));
+  const d = giornata(g), fatti = fattiGiorno(g), next = prossimoDi(g), stage = header('Un giorno alla volta');
+  const fila = $(`<div class="gv-giorni" role="group" aria-label="I giorni"></div>`);
+  GIORNI.tutti.forEach(x=>{
+    const b = $(`<button type="button" class="${x.g === g ? 'on' : ''}${giornoFatto(x.g) ? ' fatto' : ''}"${x.g === g ? ' aria-current="true"' : ''}><small>Giorno</small><b>${x.g}</b>${giornoFatto(x.g) ? ic('check') : ''}</button>`);
+    b.onclick = ()=>{ if(x.g !== g) sostituisci(()=>runGiornata(x.g)); }; fila.appendChild(b);
+  });
+  stage.appendChild(fila);
+  const sess = p => { const s = giorniSess(g + '.' + p); return s ? `${s.fatte} su ${s.tot}` : ''; };
+  const nRip = t => Math.min((d[t].ripasso||[]).length, t === 'gr' ? 4 : 3);
+  const cosa = {regola:'Tre minuti, con gli esempi', grammatica:`${d.gr.frasi.length + nRip('gr')} frasi, senza opzioni`, parole:`${d.pa.parole.length} parole con le note`, testo:d.pa.testoTitolo,
+    scelte:`${d.pa.scelte.length} frasi: una sola è giusta`, lessico:`${d.pa.frasi.length + nRip('pa')} frasi, a memoria`};
+  if(next){
+    const b = $(`<button class="btn primary block" type="button">${ic('play')} ${fatti.size || sess(next) ? 'Continua' : 'Comincia'}: ${esc(PASSI_GIORNO[next][2].toLowerCase())}</button>`);
+    b.onclick = ()=>navigateTo(()=>apriPassoGiorno(g, next)); stage.appendChild(b);
+  } else if(giornata(g+1)){
+    const b = $(`<button class="btn primary block" type="button">Giorno ${g} completato: vai al giorno ${g+1} →</button>`);
+    b.onclick = ()=>sostituisci(()=>runGiornata(g+1)); stage.appendChild(b);
+  } else stage.appendChild(fineProva());
+  const griglia = $(`<div class="gv-due"></div>`); stage.appendChild(griglia);
+  [['gr','Grammatica'], ['pa','Parole']].forEach(([t, nome])=>{
+    const c = $(`<section class="pcard gv-parte ${t}"><div class="gv-kick">${nome}</div><h2 lang="it"></h2><p></p><div class="gv-passi"></div></section>`);
+    c.querySelector('h2').textContent = d[t].titolo; c.querySelector('p').textContent = d[t].sotto || '';
+    const L = c.querySelector('.gv-passi');
+    ORDINE_GIORNO.filter(p=>PASSI_GIORNO[p][0] === t).forEach(p=>{
+      const fatto = fatti.has(p), b = $(`<button type="button" class="gv-passo${fatto ? ' fatto' : p === next ? ' ora' : ''}"><span class="gv-ic">${ic(fatto ? 'check' : PASSI_GIORNO[p][1])}</span><span><b></b><small></small></span></button>`);
+      b.querySelector('b').textContent = PASSI_GIORNO[p][2]; b.querySelector('small').textContent = sess(p) ? `Iniziato: ${sess(p)}` : cosa[p];
+      b.onclick = ()=>navigateTo(()=>apriPassoGiorno(g, p)); L.appendChild(b);
+    });
+    const base = t === 'gr' ? 'grammatica' : 'lessico', resto = inRiserva(g, t).length;
+    if(fatti.has(base) && resto){
+      const b = $(`<button type="button" class="gv-passo piu"><span class="gv-ic">${ic('plus')}</span><span><b></b><small></small></span></button>`);
+      b.querySelector('b').textContent = resto === 1 ? 'Un\'altra frase' : `Altre ${Math.min(10, resto)} frasi`; b.querySelector('small').textContent = sess(base + '+') ? `Iniziato: ${sess(base + '+')}` : `Se ti va: ne restano ${resto} mai viste`;
+      b.onclick = ()=>navigateTo(()=>runFrasiGiorno(g, base + '+')); L.appendChild(b);
+    }
+    griglia.appendChild(c);
+  });
+}
+
+// ---------- on the home page ----------
+function makeGiorniHero(){
+  const g = giornoDiOggi(), d = giornata(g), n = GIORNI.tutti.length, streak = dailyStreak(), tutti = giornoFatto(n) && g === n;
+  const f = fattiGiorno(g).size, k = ORDINE_GIORNO.length;
+  const el = $(`<button class="hero corso-hero" type="button" data-mode="giorni" lang="it"><span class="ch-img" aria-hidden="true">${illIMG(d.img || 'piazza')}</span>
+    <div class="h-body"><div class="h-kick"></div><div class="h-title"></div><div class="h-sub"></div><div class="h-actions"><span class="h-btn">${ic('play')} ${tutti ? 'Rivedi i giorni' : f || giorniSess(g + '.grammatica') ? 'Continua' : 'Comincia'}</span>${streak ? `<span class="chip-streak">${ic('flame')} ${streak === 1 ? '1 giorno' : streak + ' giorni'} di fila</span>` : ''}</div></div>
+    <div class="pring">${ringSVG(tutti ? 1 : f/k)}<div class="lab">${tutti ? ic('check') : `<b>${f}</b><small>su ${k}</small>`}</div></div></button>`);
+  el.querySelector('.ch-img img').loading = 'eager';
+  el.querySelector('.h-kick').textContent = tutti ? 'Un giorno alla volta' : `Giorno ${g} di ${N_ANNO}`;
+  el.querySelector('.h-title').textContent = tutti ? 'Giorni di prova finiti!' : d.gr.titolo;
+  el.querySelector('.h-sub').textContent = tutti ? 'Racconta com\'è andata: gli altri giorni nascono da lì.' : `Grammatica, e poi parole: ${d.pa.titolo}. Circa ${d.minuti} minuti.`;
+  el.onclick = ()=>start('giorni');
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ const c = el.querySelector('.val'); if(c) c.style.strokeDashoffset = c.dataset.off; }));
+  return el;
+}
+function makeGiorniProgressCard(){
+  if(!GIORNI || !Object.keys(giorniStato().g).length) return null;
+  const n = GIORNI.tutti.filter(d=>giornoFatto(d.g)).length, fr = GIORNI.tutti.reduce((s, d)=>s + risolte(d.g).size, 0);
+  const c = $(`<div class="pcard" lang="it"><h3>${ic('cal')} Un giorno alla volta</h3><div class="plegend"><span>${n === 1 ? '1 giorno completato' : n + ' giorni completati'}</span><span>${fr === 1 ? '1 frase risolta' : fr + ' frasi risolte'}</span></div>
+    <button class="btn blue block" type="button" style="margin-top:12px">${ic('play')} Apri</button></div>`);
+  c.querySelector('button').onclick = ()=>start('giorni');
+  return c;
 }
 
 // =====================================================================
@@ -9971,6 +10528,7 @@ function runProgressi(){
     <div class="stat s-red">${ic('target')}<b>${st.precisione}%</b><span>right answers</span></div>
   </div>`));
   stage.appendChild(makeLivelloCard());
+  const gc = makeGiorniProgressCard(); if(gc) stage.appendChild(gc);
   const cc = makeCorsoProgressCard(); if(cc) stage.appendChild(cc);
   stage.appendChild(makeTraguardiCard());
 
@@ -10723,11 +11281,13 @@ renderSkeleton();
 // no-cache = always revalidate with the server, but an unchanged file isn't
 // downloaded again (304): faster start, less traffic
 const prendi = f => fetch(f, {cache:"no-cache"}).then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); });
-Promise.all([prendi("knowledge.json"), prendi("corso.json").catch(e=>{ console.warn("corso.json", e); return null; })])
-  .then(([db, corso])=>{
+Promise.all([prendi("knowledge.json"), prendi("corso.json").catch(e=>{ console.warn("corso.json", e); return null; }),
+    prendi("giorni.json").catch(e=>{ console.warn("giorni.json", e); return null; })])
+  .then(([db, corso, giorni])=>{
     db.voci = montaVoci(db);
     DB = db;
     if(corso){ try{ integraCorso(corso); }catch(e){ console.error(e); CORSO = null; } }
+    if(giorni){ try{ integraGiorni(giorni); }catch(e){ console.error(e); GIORNI = null; } }
     renderHome(); hideSplash();
     const h = history.state;
     if(h && h.depth) history.replaceState({depth:0}, "");
