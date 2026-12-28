@@ -1,0 +1,205 @@
+# Giorno 49
+img: carbonara
+minuti: 30
+
+## Grammatica: Voglio che tu venga
+sotto: Il congiuntivo presente, dopo volontà ed emozioni
+
+### Regola
+### Come si fa
+Le tre persone singolari sono **uguali**: per questo spesso serve *tu, lui, lei*.
+
+| | -are | -ere | -ire | -ire (-isc-) |
+|---|---|---|---|---|
+| io, tu, lui | *parl**i*** | *cred**a*** | *dorm**a*** | *cap**isca*** |
+| noi | *parl**iamo*** | *cred**iamo*** | *dorm**iamo*** | *cap**iamo*** |
+| voi | *parl**iate*** | *cred**iate*** | *dorm**iate*** | *cap**iate*** |
+| loro | *parl**ino*** | *cred**ano*** | *dorm**ano*** | *cap**iscano*** |
+
+Lo spagnolo ha la stessa idea: le vocali si scambiano («hable, coma»).
+---
+### Gli irregolari
+Quasi tutti partono da **io**: *vengo → **venga**, dico → **dica**, faccio → **faccia**, vado → **vada**, posso → **possa**, voglio → **voglia**, esco → **esca**, bevo → **beva***.
+
+*Noi* e *voi* tornano alla radice normale: *venga*, ma ***veniamo, veniate***; *vada*, ma ***andiamo, andiate***.
+
+Cinque da imparare a memoria: *essere **sia**, avere **abbia**, stare **stia**, dare **dia**, sapere **sappia***. E *dovere → **debba***.
+---
+### Quando
+Due soggetti diversi, e nel mezzo una **volontà** o un'**emozione**:
+
+- **volontà**: *voglio che, preferisco che, spero che, chiedo che, permetto che, lascio che*
+- **emozione**: *sono contenta che, ho paura che, mi dispiace che, mi fa piacere che, è strano che*
+
+***Voglio che tu venga.** Sono felice che voi **siate** qui.*
+
+In inglese «I want **you to come**»: in italiano ~~voglio te venire~~ non esiste.
+
+> ***Spero che*** funziona come «espero que». Ma qui l'italiano è **diverso dallo spagnolo**: anche ***credo che, penso che*** vogliono il congiuntivo: *credo che **sia** vero*, non «creo que **es**».
+
+### Punti
+are: Verbi in *-are*: **-i** (*parli, parlino*).
+ere: Verbi in *-ere, -ire*: **-a** (*creda, dormano*); con *-isc-*: *capisca*.
+irr: Dalla prima persona: *vengo → venga, faccio → faccia, vado → vada*.
+spec: *Essere, avere, stare, dare, sapere*: *sia, abbia, stia, dia, sappia*.
+noi: *Noi* e *voi* con la radice normale: *veniamo, veniate, andiate*.
+cred: *Credo che, penso che* + congiuntivo, anche se in spagnolo c'è l'indicativo.
+
+### Frasi
+[are] Voglio che il bambino {impari|imparare} a dormire, e che me lo insegni.
+[irr] La mamma vuole che io {faccia|fare} il letto, anche se la sera lo disfo.
+[spec] Ho paura che la bambina {abbia|avere} la febbre, è troppo buona.
+[are] Mio padre preferisce che noi {parliamo|parlare} a tavola, ma non tutti insieme.
+[noi] Sono contenta che voi {veniate|venire} a cena, portate i bambini e i tappi.
+[cred] Credo che il piccolo {sappia|sapere} già dire «no» in tre lingue.
+[ere] Non voglio che tu {legga|leggere} il mio diario, nemmeno la copertina.
+[spec] Mi fa piacere che i ragazzi {siano|essere} educati, almeno fuori casa.
+[irr] Il papà spera che la figlia {esca|uscire} con uno senza motorino.
+[ere] Ho paura che i nonni non {capiscano|capire} lo scherzo, erano così fieri.
+[cred] Penso che tua sorella {menta|mentire}: ha il gelato sul naso.
+[are] È strano che i gemelli non {litighino|litigare}: andiamo a vedere.
+[noi] I miei non vogliono che noi {andiamo|andare} in vacanza da soli, in quattordici.
+[irr] Lascio che mio figlio {scelga|scegliere} i vestiti: oggi è vestito da ape.
+[spec] Spero che la maestra {stia|stare} bene, dopo la nostra festa.
+[ere] Permetti che i bambini {bevano|bere} il caffè? Io a tre anni sì, e guardami.
+
+### Riserva
+[are] Preferisco che tu mi {svegli|svegliare} con il caffè e non con il tamburo.
+[are] La maestra vuole che i genitori {ascoltino|ascoltare}, per una volta.
+[are] Mi dispiace che la nonna {mangi|mangiare} da sola la domenica.
+[are] Spero che nessuno {tocchi|toccare} la torta prima degli zii.
+[are] Non voglio che tu {giochi|giocare} con il telefono di papà: chiama la Cina.
+[ere] Mia madre vuole che io le {scriva|scrivere} appena salgo, appena scendo e nel mezzo.
+[ere] Sono felice che il neonato {dorma|dormire}, parlate piano.
+[ere] Ho paura che i ragazzi {perdano|perdere} le chiavi, la nonna e il cane.
+[ere] Speriamo che la febbre {scenda|scendere} prima della recita.
+[ere] Che bello che vostra figlia {finisca|finire} gli studi prima di voi!
+[ere] Preferiamo che i bambini {vedano|vedere} poca televisione, cioè quella che guardiamo noi.
+[irr] Vuoi che io ti {dica|dire} la verità o che ti lasci dormire?
+[irr] Mi dispiace che la zia non {possa|potere} venire, chi canterà adesso?
+[irr] Spero che i miei figli {vadano|andare} d'accordo almeno a Natale.
+[irr] Ha paura che il bambino {beva|bere} il profumo.
+[irr] Mi piace che tuo marito {tenga|tenere} la porta aperta, ma fuori nevica.
+[irr] È strano che lui non {voglia|volere} il dolce: chiama il medico.
+[spec] Vogliamo che tu {sia|essere} felice, ma con la giacca chiusa.
+[spec] Il padre vuole che il figlio {dia|dare} il buon esempio al cane.
+[spec] Sono contenta che i nonni {abbiano|avere} ancora voglia di ballare.
+[spec] Mi dispiace che voi non {stiate|stare} comodi, è la sedia del gatto.
+[spec] Preferisco che i bambini {sappiano|sapere} la verità sulla carbonara: niente panna.
+[noi] Mio nonno vuole che voi {usciate|uscire} con la sciarpa anche a maggio.
+[noi] Hanno paura che noi {diciamo|dire} tutto alla mamma.
+[noi] Spero che voi {facciate|fare} la pace prima del dolce.
+[noi] È contento che noi {siamo|essere} arrivati sani, salvi e con il vino. :: *Che noi siamo*: uguale all'indicativo.
+[cred] Credo che il problema {sia|essere} il padre, non il cane.
+[cred] Penso che i genitori di oggi {leggano|leggere} troppi libri sui bambini.
+[cred] Crediamo che i vostri figli {abbiano|avere} bisogno di annoiarsi un po'.
+[cred] Non pensi che {debba|dovere} decidere lui? Ha già sei anni!
+[cred] Mia suocera pensa che io {cucini|cucinare} male, e mangia due piatti.
+
+### Ripasso
+[48.fut] La piccola {avrà|avere} sonno: ha messo la testa nella minestra.
+[47.che] È più facile fare i figli {che} vestirli.
+[46.aus] La sera della recita {siamo dovuti/siamo dovute|(noi) dovere (passato prossimo)} correre a comprare due ali.
+[45.ant] Quando {avrai mangiato|(tu) mangiare, prima} i broccoli, vedrai il gelato.
+[41.irr] Quando saranno grandi, {verranno|venire} a trovarci? Con la lavatrice piena, sì.
+[33.ind] Ai figli non si può comprare tutto: un fratello, però, {gli} fa bene. :: *Fare bene a*: *a loro* = *gli*.
+[16.poss] {I nostri|(noi) possessivo} figli si somigliano solo quando dormono.
+[7.inv] Per calmare i gemelli hanno chiamato due {baby-sitter|baby-sitter (plurale)}: sono scappate dalla stessa finestra.
+
+## Parole: Genitori e figli
+sotto: Educare senza perdere la testa, o quasi
+
+### Elenco
+allevare | to raise, to bring up | verbo | *Allevare figli, allevare pecore*. In spagnolo «criar».
+la severità | strictness | nome | L'aggettivo è *severo*. In spagnolo «severidad».
+ubbidire a | to obey | verbo | Con *a*: ***gli** ubbidisco*. Il contrario è *disubbidire*. Anche *obbedire*.
+proibire | to forbid | verbo | *Proibire a qualcuno **di** fare qualcosa*. Anche *vietare*.
+la paghetta | pocket money | nome | I soldi della settimana per i ragazzi. Da *la paga*.
+il castigo | punishment | nome | *Mettere **in** castigo*. Anche *la punizione*.
+il rimprovero | telling-off | nome | Il verbo: *rimproverare*. Più familiare: *sgridare*.
+il neonato | newborn | nome | *Nato da poco*. Poi diventa *un bambino*, poi *un ragazzo*, poi non risponde più.
+il pannolino | nappy, diaper | nome | *Cambiare il pannolino*. Da *panno*.
+imitare | to imitate, to copy | verbo | I bambini *imitano* i grandi, purtroppo.
+responsabile | responsible | aggettivo | *Responsabile **di** qualcosa*. Il nome: *la responsabilità*.
+andare fiero di | to be proud of | espressione | O *essere fiero di, essere orgoglioso di*.
+
+### Testo: Sette cose che nessuno ti dice
+Ogni anno escono trecento libri su come *allevare* un figlio. || Every year three hundred books come out on how to bring up a child.
+Quasi tutti sono scritti da persone riposate. || Nearly all of them are written by people who have slept.
+
+Il primo mese un *neonato=il neonato* ha bisogno di latte, sonno e *pannolini=il pannolino*: esattamente ciò di cui hanno bisogno i genitori, tranne i pannolini. || In the first month a newborn needs milk, sleep and nappies: exactly what the parents need, except the nappies.
+
+Verso i due anni arriva il «no». || Around the age of two, «no» arrives.
+Gli psicologi vogliono che lo ascoltiamo: è il modo in cui il bambino diventa una persona. || Psychologists want us to listen to it: it's how the child becomes a person.
+*Proibire=proibire* tutto non serve; proibire poco, e sempre le stesse cose, sì. || Forbidding everything is no use; forbidding a little, and always the same things, is.
+
+*Severità=la severità* o dolcezza? || Strictness or gentleness?
+I bambini non *ubbidiscono=ubbidire a* alle parole: *imitano=imitare*. || Children don't obey words: they imitate.
+Se urli «non si urla!», impareranno a urlare benissimo. || If you shout «no shouting!», they'll learn to shout very well.
+Un *castigo=il castigo* breve vale più di un *rimprovero=il rimprovero* di quaranta minuti, che dopo il terzo è già musica di sottofondo. || A short punishment is worth more than a forty-minute telling-off, which after the third minute is just background music.
+
+Una piccola *paghetta=la paghetta* insegna il valore dei soldi. || A little pocket money teaches the value of money.
+Un pesce rosso insegna a essere *responsabili=responsabile*, finché dura il pesce. || A goldfish teaches you to be responsible, for as long as the fish lasts.
+
+E poi un giorno tuo figlio lava un piatto senza che nessuno glielo chieda. || And then one day your child washes a plate without anyone asking.
+*Ne vai fiera=andare fiero di*, fotografi il piatto, e lui ti guarda come si guarda un vecchio. || You're proud, you photograph the plate, and he looks at you the way one looks at an old person.
+
+### Scelte
+[ubbidire a] Il cane ubbidisce solo ___ mia figlia di tre anni. | a | di ; da ; per || *Ubbidire a*, *disubbidire a*, *rispondere a*.
+[proibire] Il medico mi ha proibito ___ sollevare pesi e suocere. | di | a ; da ; per || *Proibire, vietare, permettere **a** qualcuno **di** fare*.
+[andare fiero di] ___ fiera dei miei figli, anche di quello che morde. | Vado | Faccio ; Tengo ; Porto || *Andare fiero di* o *essere fiero di*.
+[il castigo] L'hanno messo ___ castigo perché ha venduto la bicicletta del fratello. | in | a ; al ; per || *Mettere in castigo*, *essere in castigo*.
+[il pannolino] Tocca a te ___ il pannolino, io l'ho fatto ieri. | cambiare | scambiare ; muovere ; girare || *Scambiare* = dare una cosa e riceverne un'altra.
+[allevare] Ha ___ cinque figli e undici galline, con la stessa pazienza. | allevato | elevato ; levato ; alleviato || *Alleviare* un dolore, *elevare* il tono, *allevare* i figli.
+[responsabile] Chi è ___ di questo disastro? | responsabile | rispondente ; colpa ; incaricare || *Responsabile di*.
+[la paghetta] Ha speso tutta la ___ in figurine. | paghetta | paglietta ; busta ; pagella || *La pagella* è quella con i voti, *la paglietta* serve per le pentole.
+[imitare] La scimmia ___ tutto quello che fai. | imita | limita ; invita ; irrita || *Imitare* = fare uguale.
+[il rimprovero] Mi ha guardato con un'aria di ___. | rimprovero | rimpianto ; riparo ; rimborso || *Il rimpianto* è per quello che non hai fatto.
+
+### Frasi
+[allevare] {Hanno allevato|to raise} tre figli in due stanze, e una mucca nella terza.
+[la severità] La {severità|strictness} di mio nonno finiva davanti a un gelato.
+[ubbidire a] Il gatto non {ubbidisce a|to obey} nessuno, il gatto dà ordini.
+[proibire] Mi hanno {proibito|to forbid|vietato} di parlare di politica prima del caffè.
+[la paghetta] Chiede l'aumento della {paghetta|pocket money} per iscritto, con il timbro.
+[il castigo] In {castigo|punishment|punizione} ha disegnato tutto il muro.
+[il rimprovero] Dopo {il rimprovero|the telling-off} mi ha chiesto se avevo finito.
+[il neonato] Il {neonato|newborn} dorme venti ore al giorno, mai quando serve.
+[il pannolino] Cambia {il pannolino|the nappy} a occhi chiusi, e si vede.
+[imitare] Mia nipote {imita|to imitate} il preside meglio del preside.
+[responsabile] Il capitano è {responsabile|responsible} di tutti, anche del cuoco.
+[andare fiero di] {Va fiero dei|to be proud of|È fiero dei} suoi pomodori più che dei figli.
+
+### Riserva
+[allevare] Mio zio {alleva|to raise} capre e scrive poesie sulle capre.
+[allevare] Non si {allevano|to raise} figli con le istruzioni in mano.
+[la severità] Con troppa {severità|strictness} i ragazzi imparano solo a nascondersi.
+[la severità] La {severità|strictness} dell'arbitro ha rovinato la partita dei papà.
+[ubbidire a] Da bambina {ubbidivo alla|to obey} nonna perché aveva le caramelle.
+[ubbidire a] Se non {ubbidisci a|to obey} tua madre, almeno corri più veloce di lei.
+[proibire] Chi {ha proibito|to forbid|ha vietato} il pallone in cortile non è mai stato bambino.
+[proibire] Se glielo {proibisci|to forbid|vieti}, lo farà due volte.
+[la paghetta] Con {la paghetta|the pocket money} mi compravo liquirizia e silenzio.
+[la paghetta] Il nonno raddoppia {la paghetta|the pocket money} di nascosto.
+[il castigo] Il peggior {castigo|punishment} era ascoltare lo zio suonare.
+[il castigo] Niente {castighi|punishments|punizioni} oggi, è il tuo compleanno.
+[il rimprovero] È stato un {rimprovero|telling-off} dolce, con la torta in mezzo.
+[il rimprovero] I {rimproveri|tellings-off} di mia madre arrivavano per telefono, a voce bassa: terribili.
+[il neonato] Tutti dicono che {il neonato|the newborn} somiglia al padre, poverino.
+[il neonato] I {neonati|newborns} capiscono tutto, soprattutto quando ti siedi.
+[il pannolino] Ho messo {il pannolino|the nappy} al contrario, e adesso vola.
+[il pannolino] Quanto costano i {pannolini|nappies}! Quasi quanto l'università.
+[imitare] Non {imitarmi/mi imitare|to imitate}, io sbaglio per mestiere.
+[imitare] Il pappagallo {imita|to imitate} il campanello, e io corro alla porta.
+[responsabile] I più {responsabili|responsible} della classe hanno perso il criceto.
+[responsabile] Non sono {responsabile|responsible} di quello che dico prima delle otto.
+[andare fiero di] {Vado fiera di/Vado fiero di|to be proud of|Sono fiera di/Sono fiero di} una sola cosa: so aprire i barattoli.
+[andare fiero di] Dovresti {andare fiero di|to be proud of|essere fiero di} tuo figlio: ha chiesto scusa.
+
+### Ripasso
+[48.il cognome] Il bambino porta {il cognome|the surname} della madre e il naso del padre.
+[47.commovente] La recita è stata {commovente|moving}: l'albero ha salutato la mamma.
+[42.a tempo pieno] Fa il nonno {a tempo pieno|full-time}, straordinari compresi.
+[31.sopportare] I miei figli {sopportano|to put up with} le mie canzoni con coraggio.
+[23.la morale] La {morale|moral} della favola: non fidarti di chi ha i denti troppo bianchi.
+[12.fare i capricci] {Fa i capricci|to throw a tantrum} solo nei negozi, sono più eleganti.

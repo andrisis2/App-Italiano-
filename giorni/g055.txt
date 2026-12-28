@@ -1,0 +1,201 @@
+# Giorno 55
+img: sistina
+minuti: 30
+
+## Grammatica: Il più bello che, chiunque
+sotto: Il congiuntivo dopo un relativo
+
+### Regola
+### 1. Il più bello che…
+Dopo un superlativo, ***unico, solo, primo, ultimo*** + *che*, c'è il congiuntivo:
+
+- *È il quadro **più bello che** io **abbia** mai **visto**.*
+- *È **l'unica** persona **che** mi **capisca**.*
+
+In spagnolo «el cuadro más bonito que **he** visto»: indicativo! In italiano, congiuntivo.
+---
+### 2. Cerco uno che…
+Esiste, lo conosco → **indicativo**. Non so se esiste, lo desidero → **congiuntivo**.
+
+| | |
+|---|---|
+| *Ho una guida che **parla** cinese.* | la conosco |
+| *Cerco una guida che **parli** cinese.* | chi sarà? |
+| *Non c'è nessuno che lo **sappia**.* | non esiste |
+
+Lo spagnolo fa uguale: «busco un guía que hable chino».
+---
+### 3. Chiunque, qualunque, dovunque
+Le parole in ***-unque*** vogliono il congiuntivo:
+
+- ***chiunque*** **venga** (= non importa chi)
+- ***qualunque*** cosa tu **dica**, ***qualsiasi*** cosa **succeda**
+- ***dovunque*** tu **vada**, ***comunque*** **sia**
+
+> Passato: *Era il quadro più bello che **avessi** mai **visto**. Cercavo una guida che **parlasse** cinese.* E *chiunque* da solo, senza un secondo verbo, vuole l'indicativo: *Chiunque **può** entrare*.
+
+### Punti
+sup: Superlativo, *unico, primo, ultimo* + *che* + **congiuntivo**.
+cerco: Una cosa **cercata o che non esiste**: congiuntivo.
+ho: Una cosa **conosciuta**: indicativo.
+unque: *Chiunque, qualunque, dovunque, comunque* + **congiuntivo**.
+pass: Il verbo principale è al passato: congiuntivo **imperfetto** o trapassato.
+par: La parola giusta: *chiunque* (persona), *qualunque, qualsiasi* (+ nome), *dovunque* (posto).
+
+### Frasi
+[sup] È il quadro più piccolo che io {abbia mai visto|vedere, prima (con «mai»)}: lo copriva la guida.
+[cerco] Cerco un museo che {abbia|avere} più panchine che statue.
+[ho] Conosco un custode che {dorme|dormire} in piedi, come i cavalli.
+[unque] Chiunque {tocchi|toccare} la statua fa suonare l'allarme, e sveglia il custode.
+[sup] È l'unica sala che {profumi|profumare} di caffè: sarà il bar.
+[par] {Dovunque|parola in «-unque»|Ovunque} guardi, c'è un angelo che guarda te.
+[pass] Era la guida più veloce che noi {avessimo|avere} mai seguito.
+[cerco] Non c'è nessuno che {capisca|capire} quest'opera, forse nemmeno l'artista.
+[unque] Qualunque cosa Lei {dica|dire}, il biglietto ridotto è per i bambini.
+[ho] Abbiamo una pianta del museo che {è|essere} più grande del museo.
+[sup] Leonardo è il primo che {venga|venire} in mente, ma qui è tutto di suo cugino.
+[par] {Chiunque|parola in «-unque»} può entrare gratis la prima domenica del mese, e infatti ci sono tutti.
+[cerco] Vorremmo un'audioguida che non {parli|parlare} come mio zio.
+[pass] Cercavo un quadro che {andasse|andare} bene con il divano, e ho comprato il divano.
+[unque] Comunque {vada|andare} la visita, alla fine c'è il negozio.
+[ho] Ho un'amica che {piange|piangere} davanti a ogni Caravaggio, e al buffet.
+
+### Riserva
+[sup] Questo è il ritratto più brutto che {esista|esistere}, e somiglia molto a mio cognato.
+[sup] Lei è la sola che {sappia|sapere} dov'è l'uscita.
+[sup] È l'ultima mostra che {facciamo|(noi) fare} con i gatti vivi.
+[sup] È la cosa più strana che mi {sia capitata|capitare, prima} in un museo: mi ha salutato una statua.
+[sup] È l'unico affresco che {si sia salvato|salvarsi, prima} dall'umidità e dalle suore.
+[sup] Sono i mosaici più antichi che si {possano|potere} vedere da così vicino.
+[cerco] Cerchiamo un restauratore che {abbia|avere} pazienza e mani piccole.
+[cerco] C'è qualcuno che mi {spieghi|spiegare} perché questa tela è bianca?
+[cerco] Mi serve una cornice che {costi|costare} meno del quadro.
+[cerco] Non esiste un artista che non {si lamenti|lamentarsi} della luce.
+[cerco] Voglio una guida che {racconti|raccontare} i pettegolezzi, non le date.
+[ho] C'è una signora che {viene|venire} ogni giorno a salutare lo stesso ritratto.
+[ho] Ho una cartolina che {vale|valere} più di questo museo, dice mio zio.
+[ho] Conosciamo un pittore che {dipinge|dipingere} solo pere, una pera al mese.
+[ho] È arrivato il gruppo che {vuole|volere} vedere tutto in venti minuti.
+[ho] Il custode che {ha|avere} le chiavi è andato a pranzo, a casa, in Umbria.
+[unque] Dovunque voi {andiate|andare}, lasciate gli zaini all'ingresso.
+[unque] Chiunque {abbia dipinto|dipingere, prima} questo cavallo non ne aveva mai visto uno.
+[unque] Qualsiasi sala tu {scelga|scegliere}, ci troverai una scolaresca.
+[unque] Comunque la {pensiate|(voi) pensare}, è vietato ridere davanti al direttore.
+[unque] Chiunque {sia|essere} quel signore, ha la mia giacca.
+[pass] Era l'unico quadro che mi {piacesse|piacere}: era lo specchio.
+[pass] Non c'era nessuno che {volesse|volere} salire sulla cupola, tranne la nonna.
+[pass] Cercavano un custode che non {avesse|avere} paura del buio, e hanno assunto un pipistrello.
+[pass] Era la mostra più affollata che io {avessi visto|vedere, prima ancora}: ho visto solo nuche.
+[pass] Volevano una statua che {somigliasse|somigliare} al sindaco, ma con i capelli.
+[par] {Qualunque/Qualsiasi|parola in «-unque» o «-siasi»} biglietto tu compri, la fila è la stessa.
+[par] {Chiunque|parola in «-unque»} abbia perso un bambino biondo lo può ritirare al guardaroba.
+[par] Ti seguirò {dovunque|parola in «-unque»|ovunque} tu vada, tranne nella sala delle mummie.
+[par] {Qualunque/Qualsiasi|parola in «-unque» o «-siasi»} cosa succeda, non appoggiarti a quel vaso.
+[par] {Comunque|parola in «-unque»} sia andata, abbiamo visto il gabinetto più antico di Roma.
+
+### Ripasso
+[54.vorr] Vorrei che il museo {avesse|avere} un letto, uno solo.
+[54.ess] Credevo che il David {fosse|essere} più piccolo e più vestito.
+[53.ess] È incredibile che questi colori {siano rimasti|rimanere, prima} così vivi.
+[52.ind] Siccome {è|essere} vietato toccare, tutti hanno voglia di toccare.
+[50.non] Non è vero che l'arte moderna la {sappiano|sapere} fare tutti.
+[47.sup] È il soffitto più famoso {del|preposizione + articolo} mondo, e il più pericoloso per il collo.
+[45.quando] Quando {uscirete/uscite|(voi) uscire}, avrete visto tutto e capito metà.
+[13.ogni] {Ogni|tutti i…} statua ha perso qualcosa: un naso, un braccio, la pazienza.
+
+## Parole: Al museo
+sotto: Una visita guidata, con pettegolezzi
+
+### Elenco
+il quadro | painting, picture | nome | Attaccato al muro. In spagnolo «cuadro». *Il dipinto* è più elegante.
+la mostra | exhibition | nome | Un'esposizione che dura qualche mese. Falso amico: «exhibición». *Esibizione* è di un artista che canta o balla.
+la cornice | frame | nome | Femminile. A volte vale più del quadro.
+l'affresco | fresco | nome | Dipinto sul muro *fresco*, cioè ancora bagnato.
+la statua | statue | nome | *Fermo come una statua*.
+il ritratto | portrait | nome | *Ritrarre* qualcuno. *È il ritratto di suo padre* = gli somiglia moltissimo.
+il pennello | paintbrush | nome | *Mi sta a pennello* = questo vestito è perfetto per me.
+lo sfondo | background | nome | Quello che sta dietro. *Sullo sfondo*.
+il biglietto ridotto | reduced-price ticket | nome | Il contrario è *intero*.
+raffigurare | to depict | verbo | *Il quadro raffigura una battaglia.* Anche *rappresentare*.
+il custode | attendant, keeper | nome | *Il custode, la custode*. Chi *custodisce* il museo, il palazzo, le chiavi.
+osservare | to observe, to look closely at | verbo | Guardare con attenzione.
+
+### Testo: Visita guidata delle undici
+Buongiorno a tutti e benvenuti. Chi ha il *biglietto ridotto=il biglietto ridotto* stia pure dritto lo stesso. || Good morning, everyone, and welcome. Those of you with a reduced ticket may stand up straight all the same.
+Il *custode=il custode*, signor Nunzio, vi chiede tre cose: non toccate, non correte, non svegliatelo. || The attendant, Mr Nunzio, asks three things of you: don't touch, don't run, don't wake him.
+
+Cominciamo la *mostra=la mostra* da questo *ritratto=il ritratto*. || Let's start the exhibition with this portrait.
+*Raffigura=raffigurare* una duchessa a cui il pittore doveva dei soldi. || It depicts a duchess to whom the painter owed money.
+*Osservate=osservare* il naso: in un primo momento era più lungo. Poi lei ha pagato. || Look closely at the nose: at first it was longer. Then she paid.
+Sullo *sfondo=lo sfondo*, a destra, c'è un omino con un secchio. || In the background, on the right, there's a little man with a bucket.
+È l'unico personaggio che sorrida: è il pittore stesso. || He's the only character smiling: it's the painter himself.
+
+Giratevi. Questa *statua=la statua* non ha testa, ma ha i sandali più belli che io abbia mai visto. || Turn round. This statue has no head, but it has the most beautiful sandals I've ever seen.
+Chiunque l'abbia scolpita conosceva bene i piedi. || Whoever carved it knew feet well.
+
+Sopra di voi, l'*affresco=l'affresco*. Sì, sdraiatevi, tutti lo desiderano e nessuno lo fa. || Above you, the fresco. Yes, lie down: everybody wants to and nobody does.
+Tre anni di lavoro, un *pennello=il pennello* di pelo di maiale e un raffreddore. || Three years of work, a hog's-hair brush and a cold.
+
+Ultima sala: c'è solo una *cornice=la cornice*. || Last room: there is only a frame.
+Il *quadro=il quadro* l'hanno rubato nel 1974, e da allora i visitatori sono raddoppiati. || The painting was stolen in 1974, and since then visitor numbers have doubled.
+Domande? || Any questions?
+
+### Scelte
+[il ritratto] Tua figlia è il ___ di sua nonna! | ritratto | quadro ; ritorno ; rimorso || *Essere il ritratto di qualcuno* = somigliargli moltissimo.
+[il pennello] Quel cappotto ti sta a ___. | pennello | pennarello ; matita ; cornice || *Stare a pennello* = essere perfetto addosso.
+[la mostra] Hanno ___ una mostra sui bottoni del Settecento. | allestito | alzato ; vestito ; acceso || *Allestire una mostra* = prepararla. Parola dei giornali e dei musei.
+[lo sfondo] ___ sfondo si vede il Vesuvio, tranquillo. | Sullo | Nello ; Allo ; Dallo || *Sullo sfondo*, *in primo piano*.
+[raffigurare] Il mosaico ___ un cane con la scritta «attenti al cane». | raffigura | figura ; configura ; trasfigura || È vero, è a Pompei: *cave canem*.
+[la cornice] Abbiamo speso di più per la ___ che per il quadro. | cornice | cornetta ; vernice ; coperta || *La vernice* è il colore, *la cornice* sta intorno.
+[osservare] Fermati e ___ i particolari: c'è una mosca sul limone. | osserva | conserva ; osa ; riserva || *Osservare* = guardare con attenzione.
+[la statua] Il gatto stava fermo come una ___. | statua | stufa ; statura ; stanza || *La statura* è l'altezza di una persona.
+[il biglietto ridotto] Gli studenti pagano il biglietto ___. | ridotto | rimpicciolito ; ristretto ; corto || *Ridotto* il biglietto, *ristretto* il caffè.
+[l'affresco] L'affresco si dipinge sul muro ancora ___. | umido | secco ; asciutto ; caldo || Da qui il nome: *a fresco*.
+
+### Frasi
+[il quadro] Il {quadro|painting} è appeso al contrario dal 1961, e nessuno osa dirlo.
+[la mostra] Alla {mostra|exhibition} sul silenzio c'era un rumore terribile.
+[la cornice] Nella {cornice|frame} c'è ancora la foto del negozio, quella con la famiglia finta.
+[l'affresco] Sotto la vernice hanno trovato {un affresco|a fresco} con un drago vegetariano.
+[la statua] La {statua|statue} ha perso il naso, i piccioni sono addolorati.
+[il ritratto] Per {il ritratto|the portrait} mi ha chiesto di stare ferma quattro ore: ho un tic.
+[il pennello] Ha lavato {i pennelli|the brushes} nel mio caffè.
+[lo sfondo] Nella foto, sullo {sfondo|background}, si vede mio marito che cade.
+[il biglietto ridotto] Ha i baffi bianchi e chiede {il biglietto ridotto|the reduced ticket} per studenti.
+[raffigurare] L'opera {raffigura|to depict} la solitudine, cioè una sedia.
+[il custode] Il {custode|attendant} sa a memoria i nomi di tutti i quadri e di nessun turista.
+[osservare] Mia nonna {osserva|to observe} i passanti e indovina il mestiere.
+
+### Riserva
+[il quadro] Vuole {un quadro|a painting} che nasconda la macchia di umidità.
+[il quadro] Tra i {quadri|paintings} di casa ce n'è uno che segue i ladri con gli occhi.
+[la mostra] Domani chiude {la mostra|the exhibition}: ci saremo in seimila, tutti dell'ultimo giorno.
+[la mostra] In una {mostra|exhibition} di sedie non c'era un posto per sedersi.
+[la cornice] La {cornice|frame} è d'oro, il disegno è di mio nipote.
+[la cornice] Le {cornici|frames} vuote mi fanno pensare ai cugini lontani.
+[l'affresco] Gli {affreschi|frescoes} della cantina raffigurano una cena finita male.
+[l'affresco] Il restauro dell'{affresco|fresco} è durato più della guerra.
+[la statua] I bambini giocano alle {belle statuine|(the game of) statues}, e il più piccolo perde sempre.
+[la statua] Hanno messo un cappello alla {statua|statue} del poeta, gli sta bene.
+[il ritratto] Nel {ritratto|portrait} sembra buono: il pittore non lo conosceva.
+[il ritratto] Il suo {ritratto|portrait} è in salotto, girato verso il muro.
+[il pennello] Con un solo {pennello|brush} ha dipinto una casa, due porte e il cane.
+[il pennello] Il {pennello|brush} costa poco, il talento è a parte.
+[lo sfondo] Come {sfondo|background} del telefono ha la foto di una lasagna.
+[lo sfondo] Il vulcano sullo {sfondo|background} fuma, i turisti anche.
+[il biglietto ridotto] Con {il biglietto ridotto|the reduced ticket} si vede tutto lo stesso, ho controllato.
+[il biglietto ridotto] {Biglietto ridotto|reduced ticket}? «Ho più di sessantacinque anni, e me li sento tutti.»
+[raffigurare] Che cosa {raffigura|to depict}? «Il mio stato d'animo.» E quanto costa?
+[raffigurare] Le monete antiche {raffiguravano|to depict} imperatori di profilo, per via del naso.
+[il custode] La notte {il custode|the attendant} parla con le statue, loro ascoltano meglio.
+[il custode] La {custode|(female) attendant} del cimitero coltiva i pomodori più buoni del paese.
+[osservare] {Osservando|to observe (gerundio)} le formiche ho perso il treno e ho capito la società.
+[osservare] Il falco {osserva|to observe} la gallina, la gallina osserva me.
+
+### Ripasso
+[54.prendere in giro] Il pittore {prendeva in giro|to make fun of} i ricchi nei loro stessi ritratti.
+[53.l'impronta] Sulla tela c'è {l'impronta|the print|un'impronta} del dito di Tiziano.
+[53.sospettare di] Quando sparì la Gioconda, nel 1911, la polizia {sospettò di|to suspect} Picasso.
+[47.il capolavoro] Davanti al {capolavoro|masterpiece} tutti guardavano il telefono.
+[44.gentile] Una signora molto {gentile|kind} mi ha detto che ero davanti all'estintore, non all'opera.
+[22.il soprannome] Quasi nessuno sa che Botticelli era {un soprannome|a nickname}. :: Si chiamava Alessandro Filipepi.

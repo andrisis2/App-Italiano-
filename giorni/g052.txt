@@ -1,0 +1,202 @@
+# Giorno 52
+img: castelmonte
+minuti: 30
+
+## Grammatica: Benché, purché, prima che
+sotto: Le congiunzioni con il congiuntivo
+
+### Regola
+### Quelle che vogliono sempre il congiuntivo
+| Significato | Congiunzioni | |
+|---|---|---|
+| anche se | ***benché, sebbene, nonostante, malgrado*** | *Benché **piova**, esco.* |
+| solo se | ***purché, a patto che, a condizione che*** | *Vieni, purché tu **stia** zitto.* |
+| con lo scopo | ***affinché, perché*** | *Te lo dico perché tu lo **sappia**.* |
+| per il caso | ***nel caso che, qualora*** | *Nel caso che **nevichi**, telefona.* |
+| se non | ***a meno che (non)*** | *Partiamo, a meno che non **piova**.* |
+| prima | ***prima che*** | *Prima che **faccia** buio.* |
+| non succede | ***senza che*** | *Senza che nessuno lo **veda**.* |
+
+---
+### Attenzione a…
+**Anche se** ≠ *benché*: stesso significato, ma ***anche se* + indicativo**: *Anche se **piove**, esco*. In spagnolo «aunque» va con tutti e due i modi; in italiano no.
+
+**Perché** ha due vite:
+
+- causa → indicativo: *Resto perché **piove**.*
+- scopo → congiuntivo: *Apro la finestra perché **entri** l'aria.*
+
+**A meno che non**: quel *non* non è una negazione, come in «à moins que… ne». *A meno che non piova* = se non piove.
+---
+### Quelle che vogliono l'indicativo
+***Dopo che, appena, mentre, siccome, poiché, dato che, anche se, finché***: *dopo che **sono arrivati***, *siccome **nevica***.
+
+> Stesso soggetto, infinito: *prima **di** partire, senza parlare, per capire*. E *nonostante* può stare con un nome: *nonostante **la pioggia***.
+
+### Punti
+ben: *Benché, sebbene, nonostante* + congiuntivo.
+anche: *Anche se* + **indicativo**.
+pur: *Purché, a patto che, a meno che non, nel caso che* + congiuntivo.
+perche: *Perché* di scopo: congiuntivo; *perché* di causa: indicativo.
+prima: *Prima che, senza che* + congiuntivo.
+ind: *Dopo che, siccome, dato che, mentre* + indicativo.
+
+### Frasi
+[ben] Benché il sentiero {sia|essere} facile, mio cugino si è perso due volte.
+[anche] Anche se {nevica|nevicare}, la nonna sale al santuario in ciabatte.
+[pur] Ti porto in vetta, purché tu non {parli|parlare} di calcio.
+[perche] Lego lo zaino bene perché non {cada|cadere} il salame.
+[prima] Scendiamo prima che {arrivi|arrivare} il temporale, o le mucche.
+[ind] Siccome la guida {conosce|conoscere} ogni pietra, la saluta.
+[pur] Dormiremo in tenda, a meno che non {piova|piovere}.
+[ben] Nonostante {abbia|(lui) avere} ottant'anni, cammina più veloce della funivia.
+[perche] Mi fermo spesso perché {sono|essere} stanca, non per il panorama.
+[prima] La marmotta è scappata senza che io {riuscissi/riesca|riuscire} a fotografarla.
+[anche] Anche se il rifugio {è|essere} pieno, un tavolo per chi canta si trova.
+[pur] Nel caso che voi {vediate|vedere} un orso, non offritegli niente.
+[ind] Dopo che il sole {è tramontato|tramontare (passato prossimo)}, abbiamo capito dov'era il nord.
+[ben] Sebbene gli scarponi {facciano|fare} male, non lo ammetterò mai.
+[perche] Parlo piano perché l'eco non {ripeta|ripetere} i miei segreti.
+[prima] Riempite le borracce prima che la fontana {geli|gelare}.
+
+### Riserva
+[ben] Benché i lupi {abbiano|avere} paura di noi, noi ne abbiamo di più.
+[ben] Nonostante {faccia|fare} freddo, c'è sempre uno in pantaloncini.
+[ben] Sebbene la cartina {dica|dire} «un'ora», ne servono tre.
+[ben] Benché tu {vada|andare} in palestra, il monte ti ride in faccia.
+[ben] Malgrado la salita {finisca|finire} qui, le mie gambe non ci credono.
+[anche] Anche se {soffro|(io) soffrire} di vertigini, guardo giù. Male.
+[anche] Anche se {ho|(io) avere} la mappa, seguo il profumo di polenta.
+[anche] Anche se le scarpe {costano|costare} poco, le vesciche sono gratis.
+[anche] Anche se tu {dici|dire} «ci siamo quasi», io vedo ancora montagna.
+[anche] Anche se i ragazzi {brontolano|brontolare}, in cima fanno trecento foto.
+[pur] Potete accendere il fuoco, a patto che lo {spegniate|(voi) spegnere} bene.
+[pur] Ti presto il sacco a pelo, purché tu lo {lavi|lavare}.
+[pur] La gita si fa, a meno che la guida non {si ammali|ammalarsi} di nuovo il sabato.
+[pur] Portate una torcia, nel caso che {faccia|fare} buio prima della merenda.
+[pur] Il cane può venire, a condizione che {cammini|camminare} da solo.
+[perche] Il pastore grida perché le pecore {tornino|tornare} indietro.
+[perche] Il pastore grida perché {è|essere} arrabbiato con il cane.
+[perche] Te lo ripeto perché tu {capisca|capire}: niente tacchi in montagna.
+[perche] Metto il formaggio in alto perché gli animali non lo {prendano|prendere}.
+[perche] Restiamo al rifugio perché la strada {è|essere} chiusa.
+[prima] Mangia il panino prima che lo {trovino|trovare} le formiche.
+[prima] È arrivata in cima senza che nessuno la {aiutasse/aiuti|aiutare}.
+[prima] Partite prima che {si svegli|svegliarsi} la zia, altrimenti viene anche lei.
+[prima] Senza che tu te ne {accorga|accorgersi}, sei salito di mille metri.
+[prima] Torniamo prima che {chiuda|chiudere} la cucina del rifugio: è la vera emergenza.
+[ind] Dato che nessuno {sa|sapere} leggere la bussola, seguiamo quel signore.
+[ind] Mentre voi {fotografate|fotografare} il fiore, io mangio.
+[ind] Siccome {abbiamo|(noi) avere} una sola corda, scegli bene chi legare.
+[ind] Dopo che {ho visto|(io) vedere (passato prossimo)} il precipizio, ho amato la pianura.
+[ind] Poiché il ponte {è|essere} rotto, scopriremo chi sa nuotare.
+
+### Ripasso
+[51.uno] Penso {di fermarmi|di + fermarsi} qui, il panorama è uguale e c'è l'ombra.
+[51.due] Spero che il rifugio {accetti|accettare} le carte, o le lacrime.
+[50.imp] Può darsi che dietro quella roccia {ci sia|esserci} un bar.
+[49.are] Non voglio che tu {cammini|camminare} così vicino al bordo.
+[46.scel] Non {so|(io) sapere, potere o riuscire?} sciare, ma cado con eleganza.
+[45.finche] Resteremo in vetta finché non {vedremo/vediamo|(noi) vedere} qualcosa, oltre alla nebbia.
+[37.att] Ragazzi, {aspettatemi|(voi) aspettare + me}, ho solo due gambe!
+[32.dida] Il rifugio è {a} duemila metri e il caffè costa come a tremila.
+
+## Parole: In montagna
+sotto: Consigli per chi sale e per chi vorrebbe scendere
+
+### Elenco
+il sentiero | path, trail | nome | In spagnolo «sendero». Segnato con strisce bianche e rosse.
+lo zaino | backpack, rucksack | nome | *Lo zaino, gli zaini*: con la *z*, *lo*.
+la vetta | peak, summit | nome | Il punto più alto. Anche *la cima*. *Essere in vetta alla classifica*.
+arrampicarsi | to climb | verbo | *Arrampicarsi **su** un albero*. *Arrampicarsi sugli specchi* = inventare scuse impossibili.
+la borraccia | water bottle | nome | Di metallo o di plastica dura, si riusa. *Il termos* è per il caldo.
+la vescica | blister; bladder | nome | Quella del piede e quella della pancia: lo stesso nome!
+ripido | steep | aggettivo | *Una salita ripida*. In spagnolo «empinado».
+l'escursione | hike, excursion | nome | *Fare un'escursione*. Chi la fa: *l'escursionista*.
+il sacco a pelo | sleeping bag | nome | Plurale: *i sacchi a pelo*.
+la tenda | tent; curtain | nome | *Montare la tenda*. Quella della finestra ha lo stesso nome.
+il panorama | view, landscape | nome | Maschile: *il panorama, i panorami*. In spagnolo «vista».
+inciampare | to trip, to stumble | verbo | *Inciampare **in** un sasso*. In spagnolo «tropezar».
+
+### Testo: Piccolo manuale di sopravvivenza alpina
+Benché il *sentiero=il sentiero* numero 9 sia adatto a tutti, ogni estate qualcuno lo fa in infradito. || Although trail number 9 is suitable for everyone, every summer someone does it in flip-flops.
+Questa guida è per loro. || This guide is for them.
+
+= Prima di partire || Before you set off
+- Nello *zaino=lo zaino* mettete una giacca, una torcia, i cerotti per le *vesciche=la vescica* e una *borraccia=la borraccia* piena. || In your backpack, put a jacket, a torch, plasters for blisters and a full water bottle.
+- Non mettete: anguria, asciugacapelli, scacchi di marmo. È già successo. || Do not put in: watermelon, hairdryer, marble chess set. It has happened.
+
+= In cammino || On the way
+- Salutate chi incontrate. In città è strano, qui è legge. || Say hello to people you meet. In the city it's odd, here it's the law.
+- Nel tratto *ripido* guardate dove mettete i piedi, non il telefono: chi *inciampa=inciampare* lì arriva a valle molto in fretta. || On the steep stretch, watch your feet, not your phone: anyone who trips there reaches the valley very quickly.
+- Non *arrampicatevi=arrampicarsi* sulle rocce per una foto, a meno che non siate capre. || Don't climb the rocks for a photo, unless you're a goat.
+
+= In vetta || At the top
+- Dalla *vetta=la vetta* il *panorama=il panorama* è splendido, purché non ci sia nebbia. C'è sempre nebbia. || From the peak the view is splendid, provided there's no fog. There is always fog.
+
+= La notte || At night
+- Montate la *tenda=la tenda* prima che faccia buio, e lontano dal fiume. || Put up the tent before it gets dark, and away from the river.
+- Scuotete il *sacco a pelo=il sacco a pelo* prima di entrarci: potrebbe essere già occupato. || Shake out your sleeping bag before getting in: it may already be taken.
+
+Dopo un'*escursione=l'escursione* così, direte: mai più. || After a hike like this you'll say: never again.
+Il giovedì dopo guarderete di nuovo la cartina. || The following Thursday you'll be looking at the map again.
+
+### Scelte
+[inciampare] È inciampata ___ gatto e ha salvato la torta. | nel | al ; con il ; dal || *Inciampare in* qualcosa. In spagnolo «tropezar con».
+[arrampicarsi] Per giustificarsi si arrampicava sugli ___. | specchi | alberi ; vetri ; scogli || *Arrampicarsi sugli specchi* = cercare scuse impossibili.
+[la tenda] Prima di sera dobbiamo ___ la tenda. | montare | costruire ; salire ; armare || *Montare la tenda* e poi *smontarla*.
+[il panorama] Dalla terrazza c'è ___ panorama splendido. | un | una ; un' ; del || *Il panorama, il problema, il clima*: maschili in *-ma*.
+[ripido] Le scale sono così ___ che servirebbe una corda. | ripide | rapide ; rigide ; ruvide || *Rapido* = veloce, *rigido* = che non si piega, *ruvido* = non liscio.
+[il sentiero] Restate sul ___ segnato! | sentiero | senso ; corridoio ; sentito || *Il corridoio* è in casa, e lì gli orsi sono rari.
+[l'escursione] Domani ___ un'escursione al lago. | facciamo | prendiamo ; andiamo ; portiamo || *Fare un'escursione, fare una gita, fare una passeggiata*.
+[la vetta] La squadra è ___ vetta alla classifica. | in | a ; sulla ; alla || *In vetta a*, *in cima a*.
+[il sacco a pelo] Dormiremo in un sacco ___ pelo. | a | di ; con ; da || *Sacco a pelo*.
+[la vescica] Le scarpe nuove mi hanno fatto venire una ___ sul tallone. | vescica | vespa ; vasca ; veste || *La vespa* punge, *la Vespa* si guida, *la vescica* fa male quando cammini.
+
+### Frasi
+[il sentiero] Il {sentiero|path} finisce davanti a una mucca, che non si sposta.
+[lo zaino] Nello {zaino|backpack} di Ugo c'erano sei panini e un ferro da stiro.
+[la vetta] In {vetta|summit|cima} ho gridato il tuo nome, e ha risposto un signore di Bergamo.
+[arrampicarsi] Il gatto {si è arrampicato|to climb} sulla tenda e ora chiede aiuto.
+[la borraccia] Nella {borraccia|water bottle} non c'era acqua, ecco perché cantava.
+[la vescica] Dopo otto ore ho più {vesciche|blisters} che dita.
+[ripido] La salita è {ripida|steep}, la discesa pure, io sono rotonda.
+[l'escursione] Doveva essere {un'escursione|a hike} di due ore: era lunedì.
+[il sacco a pelo] Russava così forte che {il sacco a pelo|the sleeping bag} si muoveva.
+[la tenda] La {tenda|tent} si monta in due minuti, dice la scatola.
+[il panorama] Bellissimo {il panorama|the view}, peccato per tuo cugino davanti.
+[inciampare] {È inciampato|to trip} salendo sul palco e il pubblico ha applaudito.
+
+### Riserva
+[il sentiero] Il {sentiero|path} dei contrabbandieri oggi è pieno di maestre in pensione.
+[il sentiero] Seguite {il sentiero|the path}, non le farfalle.
+[lo zaino] Lo {zaino|backpack} pesa più del bambino che lo porta.
+[lo zaino] Gli {zaini|backpacks} vanno lasciati fuori dal rifugio, insieme agli scarponi e all'odore.
+[la vetta] La {vetta|peak|cima} era là, diceva la guida indicando una nuvola.
+[la vetta] Siamo arrivati in {vetta|summit|cima} proprio quando gli altri aprivano il vino.
+[arrampicarsi] Da piccola {mi arrampicavo|to climb} sugli alberi, adesso sulle scale mobili.
+[arrampicarsi] Non {arrampicarti/ti arrampicare|to climb} sulla sedia per cambiare la lampadina!
+[la borraccia] Ho lasciato {la borraccia|the water bottle} al sole: adesso è tè.
+[la borraccia] Regaliamo a tutti {una borraccia|a water bottle} con il logo, ma vuota.
+[la vescica] Metti un cerotto sulla {vescica|blister} e canta, aiuta.
+[la vescica] Con le scarpe della cugina mi è venuta {una vescica|a blister} per piede.
+[ripido] Le stradine sono {ripide|steep}, e le vecchiette di qui hanno polpacci da ciclista.
+[ripido] È un tetto {ripido|steep}, la neve scivola e il gatto anche.
+[l'escursione] All'{escursione|hike} notturna si è presentato in smoking: aveva capito «cena di gala».
+[l'escursione] Durante {l'escursione|the hike} abbiamo visto due aquile e un ispettore delle tasse.
+[il sacco a pelo] Ha dormito nel {sacco a pelo|sleeping bag} davanti al teatro per due biglietti.
+[il sacco a pelo] La cerniera del {sacco a pelo|sleeping bag} si è rotta: portatemi così com'ero.
+[la tenda] Chiudi {la tenda|the curtain}, il vicino ha comprato un binocolo.
+[la tenda] In {tenda|(a) tent} con quattro bambini e la pioggia: non lo auguro a nessuno.
+[il panorama] Pago l'affitto per {il panorama|the view}, la casa è un regalo.
+[il panorama] Dal bagno si gode {un panorama|a view} incredibile sul bagno degli altri.
+[inciampare] Attenta a non {inciampare|to trip} nel tappeto, è l'ottava vittima.
+[inciampare] Quando legge ad alta voce {inciampa|to stumble} sulle parole lunghe e ride.
+
+### Ripasso
+[51.l'ostacolo] Tra il rifugio e noi c'è {un ostacolo|an obstacle}: il fiume.
+[51.mettersi alla prova] Voleva {mettersi alla prova|to put oneself to the test}, e ha scelto il monte sbagliato.
+[50.rispettare] {Rispettate|(voi) to respect} il silenzio: l'orso dorme.
+[45.stancante] È la gita più {stancante|tiring|faticosa} dell'anno, segnatevi tutti.
+[41.la grandine] In cima ci ha sorpresi {la grandine|the hail}: grossa, puntuale, gratis.
+[24.la caviglia] Mi sono storta {la caviglia|my ankle} scendendo dalla macchina, prima della montagna.

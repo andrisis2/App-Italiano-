@@ -1,0 +1,200 @@
+# Giorno 51
+img: duomofi
+minuti: 30
+
+## Grammatica: Spero di, spero che
+sotto: Un soggetto o due?
+
+### Regola
+### Conta le persone
+| | |
+|---|---|
+| **un soggetto**: *io* spero, *io* vengo | *Spero **di venire**.* |
+| **due soggetti**: *io* spero, *tu* vieni | *Spero **che tu venga**.* |
+
+Non ~~spero che io venga~~. In spagnolo «espero venir / espero que vengas»: la logica è uguale, ma in italiano c'è ***di***.
+
+Con ***volere, preferire, potere, dovere*** e *mi piace* l'infinito è **senza** *di*: *Voglio **venire***, ma *voglio **che tu venga***.
+---
+### Di: anche dove lo spagnolo non lo mette
+Con ***credere, pensare, dire, sapere, sperare, temere*** e lo stesso soggetto, l'italiano ama ***di* + infinito**:
+
+- *Credo **di avere** ragione.* — «creo que tengo razón»
+- *Penso **di partire** domani.*
+- *Ha detto **di essere** stanco.*
+- *Sono contenta **di vederti**. Ho paura **di sbagliare**.*
+
+**Al passato** c'è l'infinito composto: *Credo **di aver capito**. Spero **di non essere arrivata** tardi.*
+---
+### Prima, dopo, senza
+Stessa regola:
+
+| Un soggetto | Due soggetti |
+|---|---|
+| *prima **di uscire*** | *prima **che** lui **esca*** |
+| *senza **dire** niente* | *senza **che** nessuno **parli*** |
+| *per **capire*** | *perché tu **capisca*** |
+
+> *Pensare **a*** = avere in mente: *penso **a** te*. *Pensare **di*** = avere intenzione: *penso **di** partire*.
+
+### Punti
+uno: Un soggetto solo: ***di* + infinito**: *spero di venire*.
+due: Due soggetti: ***che* + congiuntivo**: *spero che tu venga*.
+zero: *Volere, preferire, piacere* con un soggetto: infinito **senza** *di*.
+pass: Una cosa già successa: infinito composto: *credo di **aver capito***.
+prima: *Prima di uscire*, ma *prima che lui esca*; *senza dire*, ma *senza che nessuno parli*.
+emo: *Sono contento di, ho paura di, ho bisogno di* + infinito.
+
+### Frasi
+[uno] Spero {di avere|di + avere} un ufficio mio prima dei sessant'anni.
+[due] Il direttore spera che noi {lavoriamo|lavorare} anche con il pensiero.
+[pass] Credo {di aver sbagliato|di + sbagliare, prima} porta: qui fanno yoga.
+[zero] Preferisco {guadagnare|guadagnare} meno e vedere il sole.
+[emo] Ho paura {di diventare|di + diventare} come il mio capo: ieri ho detto «sinergia».
+[prima] Prima che il collega {arrivi|arrivare}, nascondi i biscotti.
+[uno] Penso {di chiedere|di + chiedere} un aumento, o almeno una sedia.
+[due] Mia moglie ha paura che io {faccia|fare} carriera e la valigia.
+[pass] È contenta {di aver cambiato|di + cambiare, prima} lavoro: adesso alleva lumache.
+[prima] È uscito dalla riunione senza che nessuno se ne {accorgesse/accorga|accorgersi}. :: *Accorgesse* se è passato, *accorga* se succede adesso.
+[zero] Vuole {aprire|aprire} una libreria con un forno dentro.
+[due] Voglio che la mia capa {legga|leggere} il progetto, non solo il titolo.
+[emo] Sono fiera {di lavorare|di + lavorare} con te, disse alla pianta.
+[uno] Dice {di essere|di + essere} un genio, ma non trova l'interruttore.
+[prima] Prima {di firmare|firmare} ho letto tutto, compreso il numero di pagina.
+[due] Non credo che i colleghi {vogliano|volere} sentire di nuovo la storia del 1998.
+
+### Riserva
+[uno] Temo {di arrivare|di + arrivare} tardi al mio stesso discorso.
+[uno] Marta pensa {di trasferirsi|di + trasferirsi} a Dublino per la pioggia.
+[uno] Credete {di sapere|di + sapere} tutto dopo due settimane?
+[uno] Il consulente dice {di capire|di + capire} il problema, e fattura.
+[uno] Speriamo {di vincere|di + vincere} la gara, abbiamo già comprato il vino.
+[due] Spero che tu non {dica|dire} al capo dov'ero ieri.
+[due] Temiamo che l'azienda {chiuda|chiudere}: hanno smesso di comprare il caffè.
+[due] Mia madre crede che io {faccia|fare} qualcosa con i computer.
+[due] Il capo pensa che gli stagisti {vivano|vivere} d'aria.
+[due] Preferisco che Lei mi {dia|dare} del tu, siamo nello stesso ascensore da due ore.
+[zero] Non voglio {diventare|diventare} ricca, mi basta il lunedì libero.
+[zero] Le piace {comandare|comandare}, ha cominciato con i fratelli.
+[zero] Preferiamo {pranzare|pranzare} alle tre, quando la mensa è dei filosofi.
+[zero] Vorrei {avere|avere} il tuo stipendio e la mia pausa pranzo.
+[zero] Dobbiamo {imparare|imparare} a dire «non lo so» in riunione.
+[pass] Pensa {di aver fatto|di + fare, prima} una bella figura, lasciamoglielo credere.
+[pass] Spero {di non aver dimenticato|di + non dimenticare, prima} nessuno nei ringraziamenti.
+[pass] Mi pento {di aver accettato|di + accettare, prima} il posto vicino alla stampante.
+[pass] Dicono {di essere partiti|di + partire, prima} da un garage, come tutti.
+[pass] Credevo {di aver spento|di + spegnere, prima} il microfono. Non l'avevo spento.
+[prima] Prima che tu {parli|parlare}, sappi che il capo è dietro di te.
+[prima] Ha cambiato carriera senza {dire|dire} niente ai suoi.
+[prima] Lavora dodici ore senza che nessuno glielo {chieda|chiedere}.
+[prima] Te lo spiego di nuovo perché tu {capisca|capire}, non perché mi piaccia.
+[prima] Prima {di mandare|mandare} quell'e-mail conta fino a cento.
+[emo] Hai bisogno {di dormire|di + dormire}: hai salutato la fotocopiatrice.
+[emo] Sono stanca {di sentire|di + sentire} la parola «urgente».
+[emo] Ha voglia {di viaggiare|di + viaggiare}, e il suo capo di mandarlo via.
+[emo] Siamo felici {di annunciare|di + annunciare} che la macchinetta del caffè è guarita.
+[emo] Non vedo l'ora {di raccontare|di + raccontare} tutto a mia sorella.
+
+### Ripasso
+[50.giud] È meglio che tu {vada|andare} in ferie: ieri hai litigato con una graffetta.
+[50.cert] È chiaro che Livia {merita|meritare} quel posto più di tutti.
+[49.spec] Il capo vuole che le riunioni {siano|essere} brevi, e ne parla per due ore.
+[49.noi] Hanno paura che voi {andiate|andare} a lavorare dalla concorrenza.
+[47.mig] La mia idea {migliore|buono} è arrivata in ascensore, tra il terzo e il quarto piano.
+[42.irr] Con un'ora libera in più {andrei|(io) andare} a nuotare, o a dormire in piscina.
+[30.acon] A forza di insistere sono riuscita {a} parlare con il presidente.
+[29.nome] Ho voglia {di} vacanze, di silenzio e di nessuno.
+
+## Parole: La carriera
+sotto: Salire, scendere, cambiare scala
+
+### Elenco
+la carriera | career | nome | *Fare carriera* = salire. Ma l'università è *il corso di laurea*, non ~~la carriera~~ come in spagnolo.
+la promozione | promotion; special offer | nome | Un posto più alto, o il due per uno al supermercato.
+l'ambizione | ambition | nome | L'aggettivo: *ambizioso*. Non sempre un complimento.
+il collega | colleague | nome | *Il collega, la collega*; *i colleghi, le colleghe*.
+dimettersi | to resign | verbo | *Si è dimessa.* Il nome: *le dimissioni*, solo al plurale: *dare le dimissioni*.
+l'esperienza | experience | nome | *Ho esperienza **in** cucina, **come** cuoca*.
+raggiungere un obiettivo | to reach a goal | espressione | Participio *raggiunto*. *Raggiungere* anche una persona: *vi raggiungo dopo*.
+il traguardo | finishing line; milestone | nome | Quello della corsa, e quello della vita.
+gestire | to manage, to run | verbo | *Gestire un negozio, il tempo, la rabbia*. Si coniuga con *-isc-*: *gestisco*.
+mettersi alla prova | to put oneself to the test | espressione | *Voglio mettermi alla prova.*
+gratificante | rewarding | aggettivo | Un lavoro che dà soddisfazione. *Lo stipendio è basso, ma è gratificante.*
+l'ostacolo | obstacle | nome | *Superare un ostacolo*.
+
+### Testo: Dal grattacielo alle capre
+Rosalba Meli, quarantasei anni, ha lasciato una multinazionale per aprire un caseificio in Molise. || Rosalba Meli, forty-six, left a multinational to open a dairy in Molise.
+@Intervistatore: Lei aveva una bella *carriera=la carriera*. Che cos'è successo? || You had a fine career. What happened?
+@Rosalba: Il giorno della *promozione=la promozione* i *colleghi=il collega* hanno brindato, e io ho pensato: spero di non restare qui per sempre. || On the day of my promotion my colleagues raised a glass, and I thought: I hope I don't stay here for ever.
+@Intervistatore: E *si è dimessa=dimettersi*. || And you resigned.
+@Rosalba: Dopo due anni. Il coraggio è lento. || Two years later. Courage is slow.
+@Intervistatore: Le mancava l'*ambizione=l'ambizione*? || Did you lack ambition?
+@Rosalba: Al contrario. *Gestivo=gestire* sessanta persone senza *raggiungere un obiettivo* che si potesse mangiare. || On the contrary. I was managing sixty people without reaching a single goal you could eat.
+@Intervistatore: Che *esperienza=l'esperienza* aveva con le capre? || What experience did you have with goats?
+@Rosalba: Nessuna, ma avevo lavorato con molti direttori. Volevo *mettermi alla prova=mettersi alla prova*. || None, but I had worked with a lot of directors. I wanted to put myself to the test.
+@Intervistatore: L'*ostacolo=l'ostacolo* più grande? || The biggest obstacle?
+@Rosalba: Mia madre. Crede ancora che io sia in ferie. || My mother. She still thinks I'm on holiday.
+@Intervistatore: È un lavoro *gratificante*? || Is it rewarding work?
+@Rosalba: Mi alzo alle quattro e puzzo di formaggio. Ma ieri un bambino ha assaggiato la mia ricotta e ha chiuso gli occhi. || I get up at four and smell of cheese. But yesterday a little boy tasted my ricotta and closed his eyes.
+@Intervistatore: Il prossimo *traguardo=il traguardo*? || The next milestone?
+@Rosalba: Dormire fino alle sei. || Sleeping until six.
+
+### Scelte
+[la carriera] In quella ditta è impossibile ___ carriera. | fare | prendere ; avere ; dare || *Fare carriera*. Attenzione: «carrera» in spagnolo è anche l'università.
+[dimettersi] Il ministro ha ___ le dimissioni. | dato | fatto ; messo ; tolto || *Dare le dimissioni* (o *rassegnarle*, molto formale) = *dimettersi*.
+[raggiungere un obiettivo] Hanno ___ l'obiettivo in tre mesi. | raggiunto | arrivato ; aggiunto ; giunto || *Raggiungere un obiettivo*; *arrivare **a** un obiettivo*; *giungere **a***.
+[gestire] Non riesce a ___ lo stress e mangia le matite. | gestire | gesticolare ; giustificare ; gettare || *Gesticolare* = parlare con le mani. In Italia si fanno tutte e due le cose.
+[mettersi alla prova] Ha voluto ___ alla prova con una maratona. | mettersi | farsi ; darsi ; portarsi || *Mettersi alla prova, mettere alla prova qualcuno*.
+[l'ostacolo] Il primo ___ è trovare i soldi. | ostacolo | ostacolare ; ospite ; ostello || *Superare un ostacolo*. *Ostacolare* è il verbo.
+[il traguardo] Il ciclista ha tagliato il ___ e poi si è seduto per terra. | traguardo | bersaglio ; obiettivo ; confine || *Tagliare il traguardo* = arrivare alla fine di una gara. *Il bersaglio* si colpisce.
+[l'esperienza] Ha molta esperienza ___ insegnante. | come | per ; in ; a || *Esperienza **come** insegnante, **in** un settore, **con** i bambini*.
+[gratificante] Insegnare è faticoso ma ___. | gratificante | gratuito ; grato ; gradino || *Grato* = che ringrazia. *Gratuito* = che non costa niente.
+[il collega] Le mie ___ sono tutte più giovani di me. | colleghe | college ; colleghi ; collegate || *La collega → le colleghe*, con la *h*.
+
+### Frasi
+[la carriera] Il cane del capo ha fatto più {carriera|career} di me.
+[la promozione] Con {la promozione|the promotion} gli hanno dato una pianta e nove ore in più.
+[l'ambizione] La mia unica {ambizione|ambition} è un pomeriggio senza telefonate.
+[il collega] Il {collega|colleague} nuovo parla con la stampante, e lei gli risponde.
+[dimettersi] {Mi dimetto|to resign}! Ma prima finisco il cornetto.
+[l'esperienza] Cerchiamo un cuoco con {esperienza|experience} e senza opinioni.
+[raggiungere un obiettivo] Quando {ha raggiunto l'obiettivo|to reach the goal}, ne ha comprato uno più grande.
+[il traguardo] Al {traguardo|finishing line} l'aspettavano la mamma e un piatto di pasta.
+[gestire] Mia cugina {gestisce|to run} un albergo per gatti stressati.
+[mettersi alla prova] Per {mettermi alla prova|to put oneself to the test} ho cenato con tutti e quattro i suoceri.
+[gratificante] È {gratificante|rewarding} quando un cliente ringrazia, me l'hanno raccontato.
+[l'ostacolo] L'unico {ostacolo|obstacle} tra me e la torta sei tu.
+
+### Riserva
+[la carriera] Una {carriera|career} brillante, tre divorzi e un'ulcera.
+[la carriera] Ha rinunciato alla {carriera|career} per suonare la fisarmonica, i vicini no.
+[la promozione] Aspetta {una promozione|a promotion} dal 2003 e intanto annaffia le piante del capo.
+[la promozione] I pannolini sono in {promozione|special offer|offerta}: ne ho presi sei pacchi, e non ho figli.
+[l'ambizione] Ha più {ambizione|ambition} che scarpe, e ha molte scarpe.
+[l'ambizione] Senza {ambizione|ambition} si dorme benissimo.
+[il collega] Tra {colleghi|colleagues} ci si aiuta, o almeno ci si presta la penna.
+[il collega] Una {collega|colleague} mi ha regalato i tappi per le orecchie: lei si siede accanto a me.
+[dimettersi] Il sindaco {si è dimesso|to resign} dopo la storia del pesce.
+[dimettersi] Se il presidente {si dimette|to resign}, chi taglia i nastri?
+[l'esperienza] Non ho {esperienza|experience}, ma imparo in fretta e mangio poco.
+[l'esperienza] È stata {un'esperienza|an experience} indimenticabile, purtroppo.
+[raggiungere un obiettivo] Per {raggiungere un obiettivo|to reach a goal} bisogna prima ricordarselo.
+[raggiungere un obiettivo] Se {raggiungiamo l'obiettivo|to reach the goal}, il capo si taglia i baffi.
+[il traguardo] È arrivata ultima al {traguardo|finishing line}, salutando come una regina.
+[il traguardo] Cinquant'anni di matrimonio: un bel {traguardo|milestone}, dice lui. Lei tace.
+[gestire] Non so {gestire|to manage} il tempo, né il freddo, né mia suocera.
+[gestire] {Gestiscono|to run} insieme un bar e una lunga lite.
+[mettersi alla prova] {Si è messa alla prova|to put oneself to the test}: un mese senza zucchero e senza sorrisi.
+[mettersi alla prova] Se vuoi {metterti alla prova|to put oneself to the test}, monta quell'armadio svedese.
+[gratificante] Niente è più {gratificante|rewarding} di cancellare una cosa dalla lista.
+[gratificante] Un lavoro {gratificante|rewarding} non si misura in euro, dice chi paga.
+[l'ostacolo] Tra i bambini e il mare c'era {un ostacolo|an obstacle}: la digestione.
+[l'ostacolo] Ha superato mille {ostacoli|obstacles}, e poi è inciampata nel gatto.
+
+### Ripasso
+[50.lo spreco] Una riunione senza ordine del giorno è {uno spreco|a waste} di biscotti.
+[49.responsabile] Sono la {responsabile|(person) in charge} del progetto, cioè la colpevole.
+[42.licenziare] Prima {ha licenziato|to fire} tutti, poi ha cercato le chiavi.
+[42.la concorrenza] Tutti hanno paura della {concorrenza|competition}, tranne la nostra pizzeria.
+[41.sereno] Da quando non ha più il telefono dell'ufficio, è {sereno|calm|tranquillo}.
+[21.la scadenza] Senza {una scadenza|a deadline} non comincio nemmeno a preoccuparmi.
