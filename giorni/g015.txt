@@ -1,0 +1,200 @@
+# Giorno 15
+img: mole
+minuti: 30
+
+## Grammatica: Molto stanca, mezza addormentata
+sotto: Gli accordi che fanno fermare a pensare
+
+### Regola
+### Molto, troppo, poco, tanto: cambiano o no?
+**Davanti a un nome** sono aggettivi, e cambiano: *molt**a** gente, troppe valigie, poch**i** treni*.
+
+**Davanti a un aggettivo, a un avverbio o dopo un verbo** sono avverbi, e finiscono sempre in **-o**.
+
+| Aggettivo: cambia | Avverbio: non cambia |
+|---|---|
+| *Ho **molta** fame.* | *Sono **molto** stanca.* |
+| *C'è **troppa** gente.* | *È **troppo** lontana.* |
+| *Abbiamo **poche** ore.* | *Le figlie dormono **poco**.* |
+
+Così anche *quanto* e *tutto*, con una differenza: *tutto* davanti a un aggettivo **segue** la persona: *Marta è **tutta** bagnata*.
+---
+### Il verbo: uno o tanti?
+- *La gente, la famiglia, la polizia, il gruppo*: verbo al **singolare**. *La polizia **è** arrivata.*
+- *Qualcuno, nessuno, ognuno*: **singolare**. *Nessuno **sa** niente.*
+- *Un paio di, una decina di* + nome plurale: di solito al **plurale**. *Un paio di amici **sono** venuti.*
+- *La maggior parte di* + plurale: vanno bene tutti e due. *La maggior parte dei treni **è** / **sono** in ritardo.*
+- le ore: *è l'una, è mezzogiorno*; ma ***sono** le due*
+
+---
+### Mezzo, solo, stesso
+**Mezzo** prima del nome cambia: *mezz'ora, mezza mela, mezzo litro*. Dopo un numero: *due ore e mezza* (o *e mezzo*).
+
+**Solo.** *Da solo* cambia: *Marta viaggia **da sola***. *Solo* = soltanto non cambia: *Ho **solo** due euro*.
+
+**Stesso.** *Se **stessa**, noi **stessi***: segue la persona.
+
+> Con *Lei* di cortesia l'aggettivo segue la persona vera, il verbo no: *Signor Neri, Lei **è** arrivat**o***.
+> *Vicino* e *lontano* con *essere* cambiano (*la stazione è vicin**a***), dopo un altro verbo di solito no (*abitano **vicino***).
+
+### Punti
+avv: Davanti a un aggettivo, a un avverbio o dopo il verbo *molto, troppo, poco, tanto* **non cambiano**: *molto stanca*.
+agg: Davanti a un nome *molto, troppo, poco, tanto* **cambiano**: *molta gente, troppe valigie*.
+sing: *Gente, famiglia, polizia, nessuno, qualcuno* vogliono il verbo al **singolare**.
+plur: Qui il verbo va al **plurale**: *sono le due*, *un paio di amici sono*, *mio padre e io siamo*.
+solo: *Da solo* segue la persona (*da sola*); *solo* = soltanto non cambia. Anche *stesso* segue la persona.
+mezzo: *Mezzo* segue il nome che viene dopo: *mezz'ora, mezza valigia*; dopo un numero, *e mezza* o *e mezzo*.
+
+### Frasi
+[avv] Le stazioni di notte sono {molto|molto} tristi.
+[agg] Con {tanta|tanto} pazienza e due panini si arriva ovunque.
+[sing] La gente {corre|correre}, e poi il treno non parte.
+[plur] {Sono|essere} le otto e il binario non c'è ancora sul tabellone.
+[solo] Mia nonna viaggia ancora da {sola|solo}, con tre borse.
+[mezzo] Il volo dura due ore e {mezza/mezzo|mezzo}, il controllo dei documenti di più.
+[avv] Le valigie sono {troppo|troppo} pesanti: togli le scarpe.
+[agg] Ci sono {pochi|poco} treni diretti la domenica.
+[sing] Nessuno {capisce|capire} gli annunci alla stazione, nemmeno gli italiani.
+[solo] Marta parla da {sola|solo} quando ha paura di volare.
+[agg] C'è {troppa|troppo} fila al bar: prendiamo il caffè sul treno.
+[avv] Mia figlia dorme {poco|poco} la notte prima di partire.
+[plur] Un paio di turisti {hanno|avere} sbagliato treno e adesso sono a Foggia.
+[mezzo] Ho aspettato {mezza|mezzo} giornata un autobus che non esiste.
+[solo] Mi restano {solo|solo} due minuti: corro!
+[sing] La famiglia davanti a noi {ha|avere} portato una teglia di parmigiana.
+
+### Riserva
+[avv] Siamo {tanto|tanto} stanchi che abbiamo dormito sulle valigie.
+[avv] Le hostess sono state {molto|molto} gentili, il vicino di posto no.
+[avv] Questa stazione è {poco|poco} illuminata: non mi piace.
+[avv] La coincidenza era {troppo|troppo} stretta, l'abbiamo persa.
+[avv] Le ragazze ridono {tanto|tanto} che il capotreno sorride.
+[avv] I biglietti costano {molto|molto}, ma partono in orario.
+[agg] {Quante|quanto} valigie hai? Stiamo via tre giorni!
+[agg] Non c'è {molto|molto} spazio sotto il sedile.
+[agg] {Troppi|troppo} passeggeri e un solo bagno.
+[agg] Ci vuole {poca|poco} acqua e molto coraggio per bere questo caffè.
+[agg] {Tante|tanto} volte ho preso il treno sbagliato, e sono sempre stata bene.
+[agg] Fuori dal finestrino c'è {tanta|tanto} neve.
+[sing] La polizia {controlla|controllare} i passaporti di tutti.
+[sing] Qualcuno {ha|avere} lasciato un ombrello sul sedile.
+[sing] Ognuno {porta|portare} la propria valigia, anche tu.
+[sing] La squadra {viaggia|viaggiare} in seconda classe, l'allenatore in prima.
+[sing] Tutta la mia famiglia {soffre|soffrire} il mal d'auto.
+[plur] Mio fratello e io {prendiamo|prendere} sempre il treno di notte.
+[plur] Né il controllore né l'autista {sanno|sapere|sa} a che ora si parte.
+[plur] Un paio di valigie {sono|essere} rimaste a Francoforte, compresa la mia.
+[plur] {Erano|essere} le tre di notte e l'aeroporto era deserto.
+[plur] Più di metà dei passeggeri {dormono/dorme|dormire} con la bocca aperta. :: Con *più di metà di* vanno bene tutti e due: *dormono* e *dorme*.
+[solo] Le bambine sono andate da {sole|solo} fino alla carrozza ristorante.
+[solo] Lucia, devi pensare un po' a te {stessa|stesso}: prenditi una vacanza.
+[solo] Ho {solo|solo} una borsa, posso salire?
+[solo] Il cane è tornato a casa da {solo|solo}, prima di noi.
+[solo] I bambini hanno fatto la valigia da {soli|solo}: solo giocattoli.
+[mezzo] Il treno parte tra {mezz'|mezzo} ora.
+[mezzo] Ho mangiato {mezzo|mezzo} panino, l'altro mezzo è tuo.
+[mezzo] {Mezza|mezzo} Italia è in viaggio, l'altra metà è in coda.
+[mezzo] La valigia è {mezza/mezzo|mezzo} vuota: ci stanno i regali. :: Davanti a un aggettivo si dice in tutti e due i modi: *mezza vuota, mezzo vuota*.
+
+### Ripasso
+[14.nuovo] Ho messo la testa fuori dal {finestrino|finestra del treno} e ho perso il cappello.
+[14.gran] Tira giù quel {valigione|valigia grande}, per favore: io non ci arrivo.
+[13.qual] Ogni tanto qualche {treno|treni} arriva perfino in anticipo.
+[13.di] Leggi qualcosa {di} divertente, il viaggio è lungo.
+[12.mal] Sono già {le nove|nove}: abbiamo perso l'ultimo treno.
+[11.art] {Il nostro|nostro} volo è in ritardo di tre ore.
+[8.pre] Aspettami {in} stazione, davanti all'edicola.
+[1.op] Ho l'impressione che il treno {vada|andare} nella direzione sbagliata.
+
+## Parole: In viaggio
+sotto: Treni, aerei e tutto quello che va storto
+
+### Elenco
+il binario | platform, track | nome | *Il treno parte dal binario 5.* In spagnolo «andén» e «vía»: in italiano si usa quasi sempre *binario*.
+in ritardo | late | espressione | *Il treno è in ritardo di dieci minuti.* Il contrario è *in anticipo*; giusto è *in orario*.
+la coincidenza | connection (train, flight) | nome | Il treno che prendi dopo il primo. *Perdere la coincidenza*. È anche il caso: *che coincidenza!*
+lo sciopero | strike | nome | *Fare sciopero, essere in sciopero*. In spagnolo «huelga».
+la carrozza | carriage, coach | nome | *Carrozza 7, posto 12A.* Si dice anche *il vagone*.
+il capotreno | conductor, train manager | nome | Controlla i biglietti e fischia. Il *controllore* lo trovi anche sull'autobus.
+la multa | fine | nome | *Prendere una multa, fare la multa a qualcuno*.
+convalidare | to stamp, to validate | verbo | Il biglietto di carta si *convalida* nella macchinetta, prima di salire. Nel parlato: *timbrare*.
+il volo | flight | nome | *Il volo per Lima*. Il verbo è *volare*. *Prendere al volo* = subito, senza pensarci.
+l'imbarco | boarding | nome | *L'imbarco è al gate 14.* La carta si chiama *carta d'imbarco*.
+il bagaglio a mano | hand luggage | nome | Quello che porti con te. Il resto è *il bagaglio da stiva*.
+atterrare | to land | verbo | Il contrario è *decollare*. Con *essere* o *avere*: *siamo atterrati, l'aereo è atterrato*.
+
+### Testo: Roma–Lecce, in teoria sei ore
+Ore 7.40, stazione Termini. Il treno è *in ritardo* di dieci minuti: normale. || 7.40 a.m., Termini station. The train is ten minutes late: normal.
+Ore 8.05, il *binario* cambia. Trecento persone corrono con le valigie come in un film catastrofico. || 8.05, the platform changes. Three hundred people run with their suitcases as if in a disaster film.
+Ore 8.20, si parte! La mia *carrozza* è la numero 9. Salgo dalla 1. || 8.20, off we go! My carriage is number 9. I get on at number 1.
+
+Ore 10.30, il *capotreno* chiede a un signore se ha *convalidato=convalidare* il biglietto. || 10.30, the conductor asks a man whether he has stamped his ticket.
+Il signore finge di essere svizzero, poi francese, poi malato. Si prende la *multa* lo stesso. || The man pretends to be Swiss, then French, then ill. He gets the fine anyway.
+Ore 12.00, il treno si ferma in mezzo a un campo. Nessuno sa perché, neanche le mucche. || 12.00, the train stops in the middle of a field. Nobody knows why, not even the cows.
+Ore 13.15, la mia *coincidenza* a Bari è partita, puntualissima, senza di me. || 1.15 p.m., my connection in Bari has left, perfectly on time, without me.
+
+Ore 13.30, scopro che dalle due c'è *sciopero=lo sciopero*. || 1.30 p.m., I find out that there's a strike from two o'clock.
+La signora accanto a me mi offre una polpetta e un consiglio: || The lady next to me offers me a meatball and a piece of advice:
+«La prossima volta prenda un *volo=il volo* per Brindisi: *atterra=atterrare* in un'ora.» || «Next time take a flight to Brindisi: it lands in an hour.»
+Io però ho visto quanto costa il *bagaglio a mano=il bagaglio a mano*, e so che cosa succede prima dell'*imbarco=l'imbarco*. || But I've seen how much hand luggage costs, and I know what happens before boarding.
+Resto con le polpette. || I'm sticking with the meatballs.
+
+### Scelte
+[in ritardo] L'autobus è ___ ritardo, come ogni mattina. | in | a ; di ; con || *Essere in ritardo*; e poi *di*: *in ritardo di venti minuti*. In spagnolo «llegar tarde»: in italiano *arrivare in ritardo*.
+[la coincidenza] A Bologna abbiamo ___ la coincidenza per tre minuti. | perso | mancato ; lasciato ; scappato || Un treno si *perde*, come le chiavi. In inglese «to miss», ma in italiano *mi manca il treno* vuol dire tutt'altro.
+[lo sciopero] Domani i treni non partono: c'è uno ___. | sciopero | scioglimento ; scooter ; riposo || Quando i lavoratori si fermano per protesta, è uno *sciopero*.
+[la multa] Ho ___ una multa perché avevo il biglietto sbagliato. | preso | ottenuto ; tirato ; vinto || Una multa si *prende*. Chi la scrive *fa la multa*.
+[il volo] Che bella idea! L'ho presa ___ volo. | al | in ; per ; sul || *Prendere al volo* un'occasione: subito.
+[il binario] Il treno per Firenze parte ___ binario quattro. | dal | sul ; al ; per il || *Parte dal binario, arriva al binario*.
+[atterrare] L'aereo è ___ con un'ora di anticipo e nessuno ci credeva. | atterrato | sbarcato ; atterrito ; sotterrato || *Atterrare* da *terra*. Dalla nave si *sbarca*.
+[la carrozza] Il mio posto è nella ___ numero tre. | carrozza | corazza ; camera ; scatola || Un treno è fatto di *carrozze*. La *corazza* è quella della tartaruga.
+[convalidare] Il biglietto va ___ prima di salire. | convalidato | valutato ; firmato ; valido || Il biglietto si *convalida* o si *timbra*.
+[il bagaglio a mano] Ho solo il bagaglio ___ mano, esco subito. | a | in ; di ; con || *Bagaglio a mano*, ma *bagaglio da stiva*.
+
+### Frasi
+[il binario] Il {binario|platform} 1 est esiste, ma lo trovano solo i più forti.
+[in ritardo] Sono {in ritardo|late}: iniziate a mangiare senza di me.
+[la coincidenza] Ho dieci minuti per la {coincidenza|connection}: corro come una pazza.
+[lo sciopero] Venerdì c'è {sciopero|a strike}, stranamente proprio prima del ponte.
+[la carrozza] Nella {carrozza|carriage} del silenzio tutti telefonano.
+[il capotreno] Il {capotreno|conductor} ha fischiato e il cane ha risposto.
+[la multa] Mio padre ha preso {una multa|a fine} per aver parcheggiato davanti al municipio.
+[convalidare] Ho dimenticato di {convalidare|to stamp|timbrare} il biglietto: speriamo bene.
+[il volo] Il {volo|flight} dura un'ora, arrivare all'aeroporto tre.
+[l'imbarco] L'{imbarco|boarding} chiude tra cinque minuti e tu compri profumi?
+[il bagaglio a mano] Il mio {bagaglio a mano|hand luggage} pesa più di mia nipote.
+[atterrare] Quando l'aereo {atterra|to land}, c'è sempre qualcuno che applaude.
+
+### Riserva
+[il binario] Hanno cambiato {binario|platform} all'ultimo momento, per sport.
+[il binario] Non attraversare i {binari|tracks}, usa il sottopassaggio!
+[in ritardo] La sposa è {in ritardo|late}, il prete anche.
+[in ritardo] Arriva sempre {in ritardo|late} e dà la colpa al traffico.
+[la coincidenza] Se il primo treno è puntuale, prendo la {coincidenza|connection} delle nove.
+[la coincidenza] Che {coincidenza|coincidence}! Anche tu a Foggia?
+[lo sciopero] Gli autisti sono in {sciopero|strike} da ieri.
+[lo sciopero] Lo {sciopero|strike} finisce alle sei, il traffico alle nove.
+[la carrozza] La {carrozza|carriage} ristorante è chiusa: ho dei biscotti.
+[la carrozza] Le prime tre {carrozze|carriages} si fermano fuori dal binario.
+[il capotreno] Il {capotreno|conductor} mi ha chiesto il biglietto tre volte: ho una faccia sospetta?
+[il capotreno] Chieda al {capotreno|conductor}, è quello con il cappello.
+[la multa] La {multa|fine} costa cinquanta euro, il biglietto ne costava due.
+[la multa] Il vigile mi ha fatto {la multa|a fine} mentre compravo il pane.
+[convalidare] Dove si {convalida|to stamp|timbra} questo biglietto?
+[convalidare] Il biglietto non era {convalidato|to stamp|timbrato} e sono arrossita fino alle orecchie.
+[il volo] Ho trovato {un volo|a flight} a venti euro: parte alle cinque di mattina.
+[il volo] I {voli|flights} per Lima fanno quasi tutti scalo a Madrid.
+[l'imbarco] Non trovo più la carta d'{imbarco|boarding}: era qui un secondo fa.
+[l'imbarco] All'{imbarco|boarding} si formano sempre due file, e la mia è la più lenta.
+[il bagaglio a mano] Nel {bagaglio a mano|hand luggage} niente forbici e niente olio, purtroppo.
+[il bagaglio a mano] Viaggio solo con il {bagaglio a mano|hand luggage}: tre magliette e un libro.
+[atterrare] Siamo {atterrati/atterrate|to land} sotto la neve, e nessuno parlava.
+[atterrare] Il gatto {atterra|to land} sempre sulle zampe, io no.
+
+### Ripasso
+[14.il cuscino] In aereo porto sempre {il cuscino|the pillow} da collo.
+[13.lo strato] Mi vesto a {strati|layers}: in treno o si gela o si muore di caldo.
+[12.fare i capricci] Il bambino del posto 7 {fa i capricci|to throw tantrums} da Napoli.
+[9.i mezzi pubblici] Dall'aeroporto si arriva in centro con {i mezzi pubblici|public transport|i mezzi}.
+[7.lo scontrino] Conservo {lo scontrino|the receipt} del panino per il rimborso.
+[5.fare la fila] {Abbiamo fatto la fila|to queue|Abbiamo fatto la coda} per un'ora e poi il volo è stato cancellato.

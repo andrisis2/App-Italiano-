@@ -1,0 +1,201 @@
+# Giorno 12
+img: gelato
+minuti: 30
+
+## Grammatica: Il lunedì, fa il medico
+sotto: Articolo sì, articolo no
+
+### Regola
+### Quando l'italiano vuole l'articolo (e l'inglese no)
+**1. Quando parli in generale:** *Adoro **il** caffè. **La** vita è breve. **I** bambini dicono la verità.*
+
+**2. Con i Paesi, le regioni, le isole grandi, le lingue:** ***l'**Italia, **la** Toscana, **la** Sicilia, **il** russo*. Senza articolo: *Cuba, Malta, Israele, San Marino, Capri* e tutte le città.
+
+**3. Con le ore, gli anni e le percentuali:** *sono **le** tre, **il** 2020, **il** venti per cento*.
+
+**4. Con le parti del corpo e le malattie:** *ha **i** capelli rossi, ho **la** febbre, **il** raffreddore, **la** tosse*. In spagnolo «tengo fiebre», senza articolo.
+
+> *Parlare* + lingua può stare senza: *parlo italiano*. Ma *studio, capisco, imparo **l'**italiano*.
+---
+### I giorni, i titoli, i mestieri
+| Con l'articolo | Senza |
+|---|---|
+| ***Il** lunedì nuoto* (ogni lunedì) | ***Lunedì** nuoto* (il prossimo) |
+| ***Il** signor Rossi è uscito* | ***Signor Rossi**, venga!* |
+| *Fa **il** medico* | *È medico* |
+| *È **un** bravo medico* | |
+
+Attenzione ai mestieri: *fare* vuole l'articolo **determinativo** (*fa **la** maestra*), *essere* lo può lasciare (*è maestra*). Con un aggettivo si usa *un*: *è **una** brava maestra*.
+---
+### Senza articolo, e basta
+- espressioni con *avere*: *avere fame, sete, sonno, paura, ragione, bisogno di*
+- alcuni luoghi: *a casa, a scuola, in cucina, in chiesa, a letto*
+- con *di* + materia o tipo: *un bicchiere d'acqua, un libro di storia*
+- dopo *senza* e *da*: *esce senza ombrello, scarpe da ginnastica*
+- *fare colazione, fare sport, fare amicizia*
+
+> In spagnolo «**otro** día» e «**medio** kilo» non vogliono l'articolo. In italiano sì: ***un** altro giorno*; ma *mezzo chilo*.
+
+### Punti
+gen: Parli della cosa **in generale**: in italiano l'articolo ci vuole. *Adoro il caffè.*
+geo: Paesi, regioni e lingue vogliono l'articolo; città e isole piccole no.
+gior: Con l'articolo vuol dire **ogni** settimana; senza, un giorno solo.
+mest: *Fa il medico*, *è medico*, *è un bravo medico*. E i titoli: *il signor Rossi*, ma *Buongiorno, signor Rossi!*
+mal: Malattie, corpo, ore, anni e percentuali vogliono l'articolo: *ho la febbre*, *il 2020*.
+senza: Espressione fissa **senza** articolo: *avere fame, a casa, a scuola, fare colazione*.
+
+### Frasi
+[gior] {Il sabato|sabato} mattina guardavamo sempre i cartoni in pigiama.
+[mest] Da grande volevo fare {il veterinario/la veterinaria|veterinario}, come tutti i bambini del mondo.
+[gen] A mio figlio non piacciono {le verdure|verdure}, tranne le patatine, che per lui sono verdure.
+[geo] {La Sardegna|Sardegna} è l'isola della mia infanzia.
+[mal] Avevo sempre {la febbre|febbre} il giorno del compito di matematica.
+[senza] A otto anni avevo {paura|paura} del buio e della maestra.
+[gior] Allora ci vediamo {giovedì|giovedì} alle cinque, giusto? Porto io la torta. :: Un giovedì solo, il prossimo: senza articolo.
+[mest] {La signora|signora} Bruni ci dava le caramelle di nascosto.
+[geo] {Cuba|Cuba} è l'isola dei suoi nonni.
+[gen] {I bambini|bambini} capiscono tutto, soprattutto quello che non dovrebbero.
+[mal] Sono nata {nel 2001|2001}, l'ultimo anno della lira.
+[senza] La mattina facevo {colazione|colazione} con pane e Nutella.
+[mest] Mia zia è {una brava|bravo} dentista, ma io scappavo lo stesso.
+[geo] Studio {il russo|russo} da due anni, e capisco già le etichette.
+[mal] Da piccola mio fratello aveva {i capelli|capelli} lunghi e tutti lo chiamavano «signorina».
+[senza] D'inverno andavo a {scuola|scuola} a piedi, al buio, con mio nonno.
+
+### Riserva
+[gior] {La domenica|domenica} si pranzava dai nonni, e nessuno poteva dire di no.
+[gior] {Il venerdì|venerdì} la mamma faceva il pesce, sempre.
+[gior] {Martedì|martedì} scorso ho rivisto la mia maestra: mi ha riconosciuta subito.
+[gior] Lo zoo è chiuso {il lunedì|lunedì}, come tutte le settimane.
+[gior] Vieni alla mia festa {domenica|domenica} prossima?
+[mest] Suo padre faceva {il pescatore|pescatore} e raccontava storie incredibili.
+[mest] Buongiorno, {dottore|dottore}, il bambino non mangia. :: Quando ti rivolgi alla persona, niente articolo.
+[mest] {Il dottor|dottor} Neri mi curava con le barzellette.
+[mest] Mia madre ha fatto {la maestra|maestra} per quarant'anni.
+[mest] {Professoressa|professoressa}, posso andare in bagno?
+[mest] Era {un pessimo|pessimo} cantante, ma un padre meraviglioso.
+[gen] Da piccoli odiavamo tutti {gli spinaci|spinaci}.
+[gen] {Il tempo|tempo} vola quando giochi.
+[gen] Mio nonno diceva che {la televisione|televisione} rovina gli occhi.
+[gen] Preferivo {i cani|cani} alle bambole.
+[gen] {La pazienza|pazienza} non è mai stata il mio forte.
+[geo] {L'Italia|Italia} l'ho conosciuta prima nei libri che dal vero.
+[geo] Mia nonna veniva dalla Puglia, ma sognava {la Svizzera|Svizzera}.
+[geo] {Malta|Malta} ha due lingue ufficiali: il maltese e l'inglese.
+[geo] {Il Portogallo|Portogallo} l'ho visitato con la scuola, in pullman.
+[geo] A sei anni non capivo {l'italiano|italiano}, ma ridevo lo stesso.
+[geo] {Capri|Capri} d'estate è piena di turisti, d'inverno è dei gatti.
+[mal] Con {il raffreddore|raffreddore} niente piscina, diceva mia madre.
+[mal] {Il 1998|1998} è l'anno in cui sono nata.
+[mal] Erano già {le otto|otto} e nessuno trovava le mie scarpe.
+[mal] {Il trenta|trenta} per cento dei bambini della classe portava gli occhiali.
+[mal] La bambola aveva {gli occhi|occhi} azzurri e un braccio solo.
+[senza] Dopo i compiti avevo sempre {fame|fame} e finivo il pane.
+[senza] Quando ero malata restavo a {casa|casa} con la nonna.
+[senza] I miei facevano {sport|sport} insieme, io facevo il tifo.
+[senza] Avevi {ragione|ragione} tu: il cane sapeva aprire il frigo.
+[senza] Usciva sempre senza {ombrello|ombrello} e tornava bagnato.
+
+### Ripasso
+[11.fam] {Mio nonno|mio, nonno} mi portava a scuola in bicicletta.
+[11.mod] {La mia|mio} sorellina tagliava i capelli a tutte le bambole.
+[11.corpo] La sera non volevo mai lavarmi {i} denti.
+[10.ord] Il {primo giorno|giorno, primo} di mare ero sempre rossa come un pomodoro.
+[9.un] Non avevo {nessun|nessuno} giocattolo intero: li smontavo tutti.
+[9.quel] In {quell'|quello} estate ho imparato a nuotare.
+[8.par] Le figurine le avevo {finite|finire} quasi tutte: me ne mancavano due.
+[2.al] D'estate stavamo due mesi {al} mare, con le zie e il cane.
+
+## Parole: L'infanzia
+sotto: Giochi, capricci e pomeriggi lunghissimi
+
+### Elenco
+il giocattolo | toy | nome | L'oggetto. *Il gioco* è l'attività, con le sue regole: *il gioco delle carte*. In spagnolo «juguete» e «juego».
+giocare a nascondino | to play hide-and-seek | espressione | I giochi vogliono *a*: *giocare a carte, a calcio, a nascondino*.
+l'altalena | swing | nome | In spagnolo «columpio». Si dice anche *un'altalena di emozioni*.
+lo scivolo | slide | nome | Da *scivolare*: quello che fai anche sul ghiaccio.
+la figurina | collectable picture card | nome | Quelle dei calciatori si attaccano nell'album. Il nome intero: *figurine Panini*, come l'album.
+la ninna nanna | lullaby | nome | *Cantare la ninna nanna*. I bambini dicono *fare la nanna*.
+fare i capricci | to throw tantrums | espressione | Piangere e gridare per avere qualcosa. *Un bambino capriccioso*. In spagnolo «hacer berrinches».
+fare la spia | to tell on someone | espressione | *La spia* è l'agente segreto, ma a scuola è chi racconta tutto alla maestra.
+dispettoso | mischievous, who plays tricks | aggettivo | Uno che *fa i dispetti*: ti nasconde le scarpe, ti tira i capelli.
+i cartoni animati | cartoons | nome | Nel parlato solo *i cartoni*. *Il cartone* è anche quello delle scatole.
+la merenda | afternoon snack | nome | Verso le quattro: *fare merenda*, senza articolo.
+crescere | to grow, to grow up | verbo | Con *essere* se cresce il soggetto: *sono cresciuta a Lima*. Passato remoto: *crebbi*.
+
+### Testo: Prima delle otto a tavola
+Sono *cresciuta=crescere* in un palazzo di sei piani con ventitré bambini. || I grew up in a six-storey building with twenty-three children.
+Dopo i compiti scendevamo in cortile, e il cortile era il mondo. || After homework we went down to the courtyard, and the courtyard was the world.
+
+C'erano un'*altalena* rotta, uno *scivolo* che d'estate bruciava le gambe e un signore che ci odiava. || There was a broken swing, a slide that burned your legs in summer, and a gentleman who hated us.
+*Giocavamo a nascondino=giocare a nascondino* per ore. || We played hide-and-seek for hours.
+Una volta Dario si è nascosto così bene che l'abbiamo trovato a cena, a casa sua. || Once Dario hid so well that we found him at dinner time, in his own home.
+
+Alle quattro la nonna gridava dalla finestra: «*Merenda=la merenda*!» || At four my grandmother shouted from the window: «Snack time!»
+Pane, burro e zucchero: oggi un medico sverrebbe. || Bread, butter and sugar: a doctor would faint today.
+I maschi scambiavano le *figurine=la figurina*, noi scambiavamo segreti. || The boys swapped cards, we swapped secrets.
+Mia cugina, *dispettosa=dispettoso* e furba, *faceva la spia=fare la spia* con tutti e poi dava la colpa al cane. || My cousin, sly and always up to tricks, told on everybody and then blamed the dog.
+
+Se pioveva, si restava in casa a guardare i *cartoni animati=i cartoni animati*, ognuno con il suo *giocattolo* preferito. || If it rained, we stayed in and watched cartoons, each with our favourite toy.
+E la sera, dopo i soliti *capricci=fare i capricci* per non andare a letto, mio padre cantava la *ninna nanna*. || And in the evening, after the usual tantrums about going to bed, my father sang the lullaby.
+Era così stonato che ci addormentavamo subito, per non sentirlo più. || He was so out of tune that we fell asleep at once, so as not to hear him any more.
+
+### Scelte
+[giocare a nascondino] Da bambini giocavamo ___ nascondino in cortile. | a | – ; al ; con || Con i giochi si usa *giocare a*, senza articolo: *a nascondino, a carte, a tennis*. In spagnolo «jugar **al** escondite».
+[fare i capricci] Se non gli compri il gelato, ___ i capricci davanti a tutti. | fa | ha ; dà ; prende || I capricci si *fanno*.
+[fare la spia] Non dirlo a Sara: ___ sempre la spia. | fa | dice ; è ; gioca || *Fare la spia*: raccontare agli altri quello che doveva restare segreto.
+[la merenda] Alle quattro e mezza i bambini fanno ___. | merenda | alla merenda ; di merenda ; la merendina loro || *Fare merenda, fare colazione*: senza articolo.
+[il giocattolo] In camera c'è una scatola piena di ___ rotti. | giocattoli | giochetti ; giocatori ; gioielli || *I giocattoli* sono gli oggetti; *i giocatori* corrono sul campo.
+[crescere] Mio padre ___ in campagna, tra le galline. | è cresciuto | ha cresciuto ; si è cresciuto ; si ha cresciuto || *Crescere* vuole *essere*. Con *avere* significa «allevare»: *ha cresciuto tre figli*.
+[la figurina] Mi manca una sola ___ per finire l'album. | figurina | figura ; figuraccia ; vignetta || Una *figuraccia* è una brutta figura: quella, purtroppo, non manca mai.
+[la ninna nanna] Per farlo dormire gli ___ la ninna nanna. | canto | recito ; suono ; racconto || Una canzone si *canta*, una favola si *racconta* o si *legge*.
+[lo scivolo] Il più piccolo ha paura dello ___: è troppo alto. | scivolo | scivolone ; scaffale ; scalino || *Lo scivolone* è la caduta.
+[dispettoso] Il mio gatto è ___: butta giù i bicchieri guardandomi negli occhi. | dispettoso | disperato ; dispiaciuto ; rispettoso || *Dispettoso*, con la *d*, è quasi il contrario di *rispettoso*.
+
+### Frasi
+[il giocattolo] A tre anni preferisce le pentole ai {giocattoli|toys}.
+[giocare a nascondino] È impossibile {giocare a nascondino|to play hide-and-seek} in un monolocale.
+[l'altalena] Mia figlia passa ore sull'{altalena|swing}, e io a spingerla.
+[lo scivolo] In piscina c'è {uno scivolo|a slide} così alto che ho cambiato idea.
+[la figurina] Per un rigorista mi davano cinque {figurine|picture cards} normali.
+[la ninna nanna] La {ninna nanna|lullaby} fa dormire me, non il bambino.
+[fare i capricci] Anche i grandi {fanno i capricci|to throw tantrums}, ma li chiamano principi.
+[fare la spia] Chi {fa la spia|to tell on someone} non è figlio di Maria: lo cantavamo tutti.
+[dispettoso] Mio fratello era {dispettoso|mischievous}: mi metteva il sale nel latte.
+[i cartoni animati] So a memoria le canzoni di tutti {i cartoni animati|the cartoons|i cartoni}.
+[la merenda] Per {merenda|afternoon snack} c'è pane e cioccolato.
+[crescere] Come sei {cresciuta/cresciuto|to grow}! L'ultima volta eri alta così.
+
+### Riserva
+[il giocattolo] Il mio {giocattolo|toy} preferito era un cane di legno senza testa.
+[il giocattolo] In soffitta ci sono ancora i nostri {giocattoli|toys}.
+[giocare a nascondino] {Giochiamo a nascondino|to play hide-and-seek}? Io conto, voi scappate.
+[giocare a nascondino] Il gatto {gioca a nascondino|to play hide-and-seek} dentro l'armadio.
+[l'altalena] Quando nessuno guarda, vado anch'io sull'{altalena|swing}.
+[l'altalena] Il nonno ha legato {un'altalena|a swing} all'albero più vecchio.
+[lo scivolo] In fondo allo {scivolo|slide} c'era sempre una pozzanghera.
+[lo scivolo] Sullo {scivolo|slide} si sale dalle scale, non al contrario!
+[la figurina] Ho ancora l'album delle {figurine|picture cards} del 1994.
+[la figurina] Ha scambiato la {figurina|picture card} di Baggio con un panino: se ne pente ancora.
+[la ninna nanna] Ogni regione ha la sua {ninna nanna|lullaby}, e alcune fanno paura.
+[la ninna nanna] Gli ho cantato la {ninna nanna|lullaby} tre volte: niente da fare.
+[fare i capricci] Smettila di {fare i capricci|to throw tantrums}, il negozio sta chiudendo.
+[fare i capricci] Da piccola {facevo i capricci|to throw tantrums} per le scarpe rosse.
+[fare la spia] Se {fai la spia|to tell on someone}, non ti racconto più niente.
+[fare la spia] È stata tua sorella a {fare la spia|to tell on someone}, non io.
+[dispettoso] Un vento {dispettoso|mischievous} mi porta sempre via il cappello.
+[dispettoso] Le bambine più {dispettose|mischievous} si sedevano in ultima fila.
+[i cartoni animati] La domenica mattina {i cartoni animati|cartoons|i cartoni} ci tenevano buoni fino alle dieci.
+[i cartoni animati] Mio marito guarda {i cartoni animati|cartoons|i cartoni} con la scusa dei figli.
+[la merenda] Alle quattro si fa {merenda|afternoon snack}, anche se hai quarant'anni.
+[la merenda] Lo zaino pesava: tre libri, due quaderni e quattro {merende|snacks}.
+[crescere] I pomodori {crescono|to grow} bene, le zucchine troppo.
+[crescere] Siamo {cresciuti/cresciute|to grow up} insieme, porta a porta.
+
+### Ripasso
+[11.il nipote] La zia raccontava le stesse storie a tutti i {nipoti|nephews and nieces}.
+[11.commuoversi] Quando rivedo quelle foto {mi commuovo|to be moved}.
+[10.le lentiggini] Alle elementari mi chiamavano «{lentiggini|freckles}».
+[9.al piano terra] Abitavamo {al piano terra|on the ground floor}: uscivo dalla finestra.
+[5.sbucciare] Mia nonna {sbucciava|to peel} la mela in un colpo solo.
+[2.scadere] Le mie scuse {scadono|to expire} sempre dopo cinque minuti.

@@ -1,0 +1,205 @@
+# Giorno 10
+img: cenacolo
+minuti: 30
+
+## Grammatica: Un vecchio amico, un amico vecchio
+sotto: Il posto dell'aggettivo cambia il significato
+
+### Regola
+### Prima o dopo il nome?
+Il posto normale dell'aggettivo è **dopo** il nome: *una macchina rossa*. Ma con alcuni aggettivi puoi scegliere, e il significato cambia. **Dopo** il nome il senso è quello vero, letterale; **prima** è un altro.
+
+| Prima del nome | Dopo il nome |
+|---|---|
+| *un **vecchio** amico* (da anni) | *un amico **vecchio*** (anziano) |
+| *un **pover'**uomo* (che pena!) | *un uomo **povero*** (senza soldi) |
+| *una **nuova** macchina* (un'altra) | *una macchina **nuova*** (mai usata) |
+| *un **grande** uomo* (importante) | *un uomo **grande*** (grosso, adulto) |
+| *una **cara** amica* (a cui voglio bene) | *una borsa **cara*** (costa molto) |
+
+In spagnolo funziona quasi uguale. In inglese no: per questo conviene pensare in spagnolo!
+---
+### Altri che cambiano
+| Prima del nome | Dopo il nome |
+|---|---|
+| ***diverse** persone* (parecchie) | *persone **diverse*** (non uguali) |
+| ***certe** notizie* (alcune) | *notizie **certe*** (sicure) |
+| *l'**unica** donna* (la sola) | *una donna **unica*** (speciale) |
+| *una **semplice** domanda* (solo una domanda) | *una domanda **semplice*** (facile) |
+| *una **buona** famiglia* (perbene) | *una famiglia **buona*** (gentile) |
+
+---
+### Sempre dopo, sempre prima
+**Sempre dopo il nome**
+
+- colore, nazionalità, forma: *una gonna verde, un ragazzo greco, un tavolo rotondo*
+- participi: *una porta chiusa, le uova sode*
+- l'aggettivo con un avverbio: *una ragazza **molto simpatica**, un film **troppo lungo***
+
+**Sempre prima del nome**
+
+- i numeri e gli ordinali: *il **primo** giorno, il **secondo** piano*
+- *stesso, altro, ultimo*: *lo **stesso** treno, un'**altra** volta, l'**ultimo** giorno*
+
+> Con il tempo si può dire *l'ultima settimana* e *la settimana scorsa*; e *lunedì **prossimo***, *l'anno **prossimo***, dopo il nome.
+
+### Punti
+prima: **Prima** del nome il senso non è quello letterale: *un vecchio amico* = lo conosco da anni; *un pover'uomo* = mi fa pena; *diverse persone* = parecchie.
+dopo: **Dopo** il nome l'aggettivo ha il suo senso letterale: *un amico vecchio* = anziano; *una borsa cara* = costa molto.
+fisso: Colore, nazionalità, forma e participi stanno sempre **dopo** il nome.
+avv: Con *molto, troppo, così, poco* l'aggettivo va **dopo** il nome: *una casa molto bella*.
+ord: *Primo, secondo, stesso, altro, ultimo* stanno **prima** del nome.
+
+### Frasi
+[prima] Ci conosciamo dall'asilo: Marco è un {vecchio amico|amico, vecchio}.
+[dopo] Questa borsa costa novecento euro: è una {borsa cara|borsa, caro}.
+[fisso] Mio zio porta sempre {pantaloni rossi|pantaloni, rosso}: lo vedi da lontano.
+[ord] Abitiamo nello {stesso palazzo|palazzo, stesso}, ma non ci siamo mai incontrati.
+[avv] È una {ragazza molto alta|ragazza, molto alto}: gioca a pallavolo.
+[prima] Gli è morto anche il cane: {pover'uomo/povero uomo|uomo, povero}!
+[dopo] È un {uomo povero|uomo, povero}, ma divide tutto con i vicini.
+[prima] Ho letto {diversi libri|libro, diverso} di lei, almeno una decina.
+[fisso] Ha sposato una {pittrice greca|pittrice, greco} e adesso vive ad Atene.
+[ord] Il {primo giorno|giorno, primo} di scuola ho pianto più di mio figlio.
+[dopo] Io e mia sorella siamo due {persone diverse|persona, diverso}: lei parla, io ascolto.
+[avv] Era un {discorso troppo lungo|discorso, troppo lungo}: due invitati dormivano.
+[prima] Leonardo è stato un {grande artista|artista, grande}, e non finiva quasi mai niente.
+[prima] È {l'unica persona|persona, unico} che mi capisce: gli altri non ci provano neanche.
+[dopo] Non ti devi preoccupare, è una {domanda semplice|domanda, semplice}: quanti anni hai?
+[fisso] Si riconosce dal {cappello nero|cappello, nero} e dalla barba.
+
+### Riserva
+[prima] Ti presento Lucia, una mia {cara amica|amica, caro} dei tempi del liceo.
+[prima] Ho cambiato lavoro e ho un {nuovo capo|capo, nuovo}: vedremo.
+[prima] {Certe persone|persona, certo} non chiedono mai scusa. :: *Certe* prima del nome = alcune.
+[prima] Non è un medico, è un {semplice studente|studente, semplice} al primo anno. :: = solo uno studente.
+[prima] Da {diversi anni|anno, diverso} non la vedo più al bar.
+[prima] Garibaldi è un {grande personaggio|personaggio, grande} della storia italiana.
+[prima] {Povera ragazza|ragazza, povero}, ha perso il telefono e le chiavi!
+[prima] Hai cambiato casa? Dammi il tuo {nuovo indirizzo|indirizzo, nuovo}.
+[dopo] Ho preso la {macchina nuova|macchina, nuovo}, appena uscita dalla fabbrica.
+[dopo] In Italia ci sono ancora molte {famiglie povere|famiglia, povero}, soprattutto al Sud.
+[dopo] Non ho {notizie certe|notizia, certo}, solo voci di corridoio.
+[dopo] La nonna è una {donna unica|donna, unico}: a novant'anni guida il trattore.
+[dopo] Abbiamo {gusti diversi|gusto, diverso}: a lui il dolce, a me il salato.
+[dopo] I {ristoranti cari|ristorante, caro} non sono sempre i migliori.
+[dopo] Il mio gatto è un {gatto vecchio|gatto, vecchio}: dorme venti ore al giorno.
+[fisso] Cerco un {tavolo rotondo|tavolo, rotondo} per sei persone.
+[fisso] Ha una {barba bianca|barba, bianco} lunghissima, sembra Babbo Natale.
+[fisso] Con i {capelli corti|capello, corto} sembri tuo fratello.
+[fisso] Mi piacciono le {scarpe italiane|scarpa, italiano}, ma non i loro prezzi.
+[fisso] Dormo sempre con la {finestra aperta|finestra, aperto}, anche a gennaio.
+[fisso] Porta degli {occhiali quadrati|occhiali, quadrato} che gli coprono metà faccia.
+[ord] È l'{ultima volta|volta, ultimo} che ti presto la macchina!
+[ord] Ogni sera racconta la {stessa storia|storia, stesso}, e ogni sera ride.
+[ord] Il dentista è al {secondo piano|piano, secondo}, porta a sinistra.
+[ord] Vorrei un'{altra fetta|fetta, altro}, se ce n'è ancora.
+[ord] La {terza domanda|domanda, terzo} dell'esame era impossibile.
+[avv] È un {uomo così gentile|uomo, così gentile} che sembra finto.
+[avv] Ho visto un {film molto bello|film, molto bello} e nessuno con cui parlarne.
+[avv] Portava una {giacca troppo grande|giacca, troppo grande}, forse del padre.
+[avv] Sono {domande poco educate|domanda, poco educato}: non rispondere.
+[avv] Vive in una {casa molto piccola|casa, molto piccolo}, ma ci invita tutti.
+
+### Ripasso
+[9.bel] Hai proprio dei {begli|bello} occhi, li hai presi dalla nonna.
+[9.quel] Chi è {quello|quello} strano signore con il cappello?
+[9.un] Non ho {nessun|nessuno} amico con la barba, adesso che ci penso.
+[7.e] Ha le orecchie {grandi|grande} e il cuore ancora di più.
+[7.ista] Tua zia è {pessimista|pessimista}, ma simpatica.
+[6.ia] Ha le {sopracciglia|sopracciglio} foltissime, come suo nonno.
+[1.ind] Secondo me quel signore ci {conosce|conoscere}: ci sta salutando.
+[3.che] Le foto che mi hai {mandato/mandate|mandare} non si aprono.
+
+## Parole: Che faccia ha?
+sotto: Descrivere una persona senza dire solo «alto» e «basso»
+
+### Elenco
+riccio | curly | aggettivo | *Capelli ricci*. Il contrario è *liscio*. Il plurale femminile: *ricce*.
+la frangia | fringe, bangs | nome | I capelli tagliati sulla fronte: *farsi la frangia*.
+le lentiggini | freckles | nome | Femminile, quasi sempre plurale. In spagnolo «pecas».
+calvo | bald | aggettivo | Senza capelli. Nel parlato si dice *pelato*.
+la barba | beard | nome | *Farsi la barba* = tagliarla. *Che barba!* = che noia!
+lo sguardo | look, gaze | nome | Come guardi: *uno sguardo dolce*. *Dare uno sguardo a* = guardare velocemente.
+assomigliare a | to look like, to resemble | verbo | Con *a*: *assomiglio a mio padre*. Anche *somigliare a*.
+dimostrare | to look (an age); to show, to prove | verbo | *Ha sessant'anni, ma non li dimostra*.
+la ruga | wrinkle | nome | Plurale: *le rughe*. In spagnolo «arruga».
+avere l'aria | to look, to seem | espressione | *Ha l'aria stanca* = sembra stanca. L'aggettivo segue di solito la persona.
+di mezza età | middle-aged | espressione | Fra i quaranta e i sessanta, più o meno: *un signore di mezza età*.
+snello | slim | aggettivo | Un complimento. *Magro* è più neutro, *magrissimo* può essere un problema.
+
+### Testo: Come lo riconosco?
+Alle 18.40 arrivi alla stazione di Bari, e io purtroppo lavoro. || At 6.40 p.m. you arrive at Bari station, and unfortunately I'm working.
+Ti viene a prendere zio Nicola: ecco come riconoscerlo. || Uncle Nicola is coming to pick you up: here's how to recognise him.
+
+È un signore *di mezza età*, *calvo*, con una *barba* da pirata. || He's a middle-aged man, bald, with a pirate's beard.
+Ha sessantadue anni, ma ne *dimostra=dimostrare* cinquanta: dice che è merito dell'olio. || He's sixty-two, but he looks fifty: he says it's thanks to the olive oil.
+Una volta era *snello*; adesso è «robusto», come dice la zia. || He used to be slim; now he's «sturdy», as my aunt puts it.
+*Ha l'aria=avere l'aria* seria, quasi cattiva, ma aspetta che rida: gli spariscono gli occhi tra le *rughe=la ruga*. || He looks serious, almost mean, but wait until he laughs: his eyes disappear among the wrinkles.
+
+Con lui ci sarà mia cugina Rosa. || My cousin Rosa will be with him.
+Capelli *ricci=riccio* e rossi, la *frangia* sugli occhi, un milione di *lentiggini=le lentiggini*. || Red curly hair, a fringe over her eyes, a million freckles.
+Non *assomiglia a=assomigliare a* nessuno della famiglia, e lo zio ci scherza da trent'anni. || She doesn't look like anyone in the family, and my uncle has been joking about it for thirty years.
+
+Se non li vedi, segui il rumore: lo zio saluta tutti, anche chi non conosce. || If you can't see them, follow the noise: my uncle says hello to everyone, even people he doesn't know.
+E quando ti chiede se hai fame, con quello *sguardo* da cane triste, tu di' di sì. || And when he asks if you're hungry, with that sad-dog look, say yes.
+
+### Scelte
+[assomigliare a] Tutti dicono che assomiglio ___ mia nonna, soprattutto quando mi arrabbio. | a | con ; di ; come || *Assomigliare a* qualcuno. In spagnolo «parecerse a»: qui la preposizione è uguale.
+[dimostrare] Hai cinquant'anni? Non li ___ proprio! | dimostri | mostri ; sembri ; rappresenti || Gli anni si *dimostrano*. «Aparentar» in spagnolo.
+[la barba] Che ___ questo discorso! Non finisce mai. | barba | baffo ; ruga ; sbadiglio || *Che barba!* = che noia. E *farsi la barba* vuol dire tagliarla.
+[avere l'aria] Marta ha ___ stanca: forse ha dormito poco. | l'aria | la faccia di ; il viso ; il vento || *Avere l'aria* + aggettivo. Con *faccia* si dice *ha una faccia stanca*.
+[riccio] Ha i capelli ___ di natura, non li pettina nemmeno. | ricci | ricchi ; rizzati ; circolari || *Ricci* con *cc* dolce; *ricchi* sono quelli con molti soldi.
+[le lentiggini] D'estate, con il sole, mi vengono le ___ sul naso. | lentiggini | lenticchie ; lenti ; pecore || Le *lenticchie* si mangiano a Capodanno. In spagnolo «pecas».
+[lo sguardo] Dai ___ sguardo a questa foto: riconosci qualcuno? | uno | un ; il ; allo || *Sguardo* comincia con *s* + consonante: *uno sguardo*, *lo sguardo*.
+[di mezza età] Al corso di ballo ci sono soprattutto coppie di ___ età. | mezza | media ; metà ; centro || *Di mezza età* è l'espressione fissa. *L'età media* è un numero: la media dell'età di un gruppo.
+[calvo] A trent'anni era già ___, e risparmiava sullo shampoo. | calvo | calmo ; spelato ; chiaro || *Calvo* = senza capelli.
+[la ruga] Le ___ intorno agli occhi vengono anche a forza di ridere. | rughe | rogne ; righe ; crepe || *Le righe* sono sul quaderno o sulla maglia, *le crepe* nel muro, *le rughe* sul viso.
+
+### Frasi
+[riccio] Mia figlia ha i capelli {ricci|curly} di suo padre e la testa dura di sua madre.
+[la frangia] Mi sono tagliata {la frangia|the fringe|la frangetta} da sola: non farlo mai.
+[le lentiggini] Da piccola odiavo le mie {lentiggini|freckles}, adesso mi piacciono.
+[calvo] Mio nonno è {calvo|bald|pelato}, ma tiene ancora il pettine in tasca.
+[la barba] Con {la barba|a beard} sembri più vecchio di dieci anni.
+[lo sguardo] Ha uno {sguardo|look, gaze} così furbo che non gli compro niente.
+[assomigliare a] Il cane {assomiglia al|to look like|somiglia al} suo padrone: stesso naso, stessa pancia.
+[dimostrare] Mia suocera ha ottant'anni e ne {dimostra|to look (an age)} sessanta.
+[la ruga] La crema contro le {rughe|wrinkles} costa come una vacanza.
+[avere l'aria] Quel ragazzo {ha l'aria|to look, to seem|sembra} di uno che ha perso il treno.
+[di mezza età] Cercano un attore {di mezza età|middle-aged}, possibilmente con i baffi.
+[snello] Porta le righe verticali perché, dice, la fanno più {snella|slim|magra}.
+
+### Riserva
+[riccio] Con l'umidità i miei capelli diventano più {ricci|curly}.
+[riccio] Una bambina {riccia|curly-haired} mi ha chiesto se ero una strega.
+[la frangia] {La frangia|the fringe|la frangetta} ti copre gli occhi: come fai a leggere?
+[la frangia] Quando una mia amica si fa {la frangia|a fringe|la frangetta}, di solito ha appena lasciato qualcuno.
+[le lentiggini] Il bambino è pieno di {lentiggini|freckles}: assomiglia alla nonna irlandese.
+[le lentiggini] Il sole d'agosto mi fa venire {le lentiggini|freckles}.
+[calvo] L'uomo {calvo|bald|pelato} in prima fila è il regista.
+[calvo] È diventato {calvo|bald|pelato} e ha cominciato a collezionare cappelli.
+[la barba] Mio fratello si è fatto crescere {la barba|a beard} e nostra madre piange.
+[la barba] Il bambino tira sempre {la barba|the beard} al nonno.
+[lo sguardo] Mi ha lanciato {uno sguardo|a look} e ho capito che era meglio tacere.
+[lo sguardo] Il suo {sguardo|gaze} triste mi è rimasto in mente per giorni.
+[assomigliare a] A chi {assomigli|to look like|somigli} di più, a tuo padre o a tua madre?
+[assomigliare a] Questo quadro {assomiglia a|to look like|somiglia a} una macchia di caffè.
+[dimostrare] Non {dimostri|to look (an age)} la tua età: il segreto?
+[dimostrare] Con quel cappello {dimostrava|to look (an age)} cent'anni.
+[la ruga] Ho trovato la mia prima {ruga|wrinkle}: le ho dato un nome.
+[la ruga] Ogni {ruga|wrinkle} è una storia, dice la nonna; la mamma dice che è il sole.
+[avere l'aria] La professoressa {ha l'aria|to look, to seem|sembra} severa, ma promuove tutti.
+[avere l'aria] {Hai l'aria|to look, to seem|Sembri} triste: ti va un gelato?
+[di mezza età] Il ladro, {di mezza età|middle-aged}, è scappato in bicicletta.
+[di mezza età] Per me «{di mezza età|middle-aged}» sono sempre gli altri.
+[snello] I cipressi sono alberi {snelli|slim} e un po' tristi.
+[snello] A quarant'anni è ancora {snello|slim|magro}, e mangia per tre.
+
+### Ripasso
+[9.il padrone di casa] Il {padrone di casa|landlord|proprietario} ha i baffi e nessuna pazienza.
+[9.luminoso] Hai una pelle {luminosa|bright, glowing}: hai dormito bene?
+[8.il livido] Quel {livido|bruise} sull'occhio non è trucco: è un armadio.
+[7.abbinare] {Abbina|to match} sempre gli occhiali alle scarpe, non so perché.
+[1.viziare] La zia Rosa mi {vizia|to spoil} come quando avevo sei anni.
+[3.permaloso] Non dirgli che è ingrassato, è {permaloso|touchy}!

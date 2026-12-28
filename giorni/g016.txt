@@ -1,0 +1,203 @@
+# Giorno 16
+img: urbino
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La seconda tappa, mescolata
+
+### Regola
+### Il nome e i suoi vicini
+In questa tappa hai lavorato su tutto quello che sta **intorno al nome**. Un ripasso veloce, e poi le frasi mescolate.
+
+**Prima del nome, si accorciano**
+
+- *bel, bei, begli; quel, quei, quegli*: come l'articolo
+- *buon, nessun*: come *un*
+- *san Paolo, sant'Anna, santo Stefano*
+
+**L'aggettivo si sposta**
+
+- *un vecchio amico* (da anni), *un amico vecchio* (di età)
+- colore, nazionalità, *molto* + aggettivo: sempre **dopo**
+
+**Il possessivo**
+
+- *mia madre*, ma *la mia sorellina, le mie sorelle, la loro madre*
+- *a casa mia, è colpa tua*
+---
+### L'articolo e le quantità
+| Attenzione a | Esempio |
+|---|---|
+| in generale: con l'articolo | *Amo **la** musica.* |
+| ogni settimana: con l'articolo | ***Il** giovedì ho lezione.* |
+| mestieri | *Fa **l'**infermiere, è infermiere.* |
+| *qualche, ogni* + singolare | *qualche person**a**, ogni giorn**o*** |
+| *tutti* + articolo | *tutti **i** giorni* |
+| *di* + aggettivo, *da* + verbo | *niente **di** nuovo, niente **da** dire* |
+
+**Molto** cambia solo davanti a un nome: *molt**a** pazienza*, ma *sono molt**o** pazient**i***.
+
+> *Da sola, da soli* seguono la persona; *solo* = soltanto, mai.
+
+### Punti
+corto: *Bello* e *quello* fanno come *il, lo, i, gli*; *buono* e *nessuno* fanno come *un, uno*.
+posto: Il **posto** dell'aggettivo: colore, nazionalità e *molto* + aggettivo dopo; e *vecchio, povero, grande* cambiano significato.
+poss: Un parente solo: niente articolo. Più parenti, *loro*, o un diminutivo: l'articolo torna.
+art: Con o senza articolo: in generale sì, ogni settimana sì, *avere fame* no.
+quant: *Qualche* e *ogni* + singolare; *tutti* + articolo; *qualcosa **di** bello*, *qualcosa **da** fare*.
+molto: Davanti a un nome cambia (*molta gente*); davanti a un aggettivo o dopo un verbo no (*molto stanca*). *Da solo* segue la persona.
+
+### Frasi
+[corto] Tua cugina ha un {bel|bello} carattere: non si arrabbia mai.
+[poss] {La mia|mio} sorella maggiore decide per tutti, da sempre.
+[quant] Ogni {persona|persone} timida ha un amico che parla per due.
+[posto] È un {grande uomo|uomo, grande}: ha salvato mezza città.
+[molto] Le persone {molto|molto} silenziose mi fanno paura.
+[art] {La gelosia|gelosia} non è una prova d'amore.
+[corto] {Quegli|quello} zii non hanno mai litigato, o forse mai davanti a noi.
+[quant] C'è qualcosa {di} strano nel suo modo di ridere.
+[poss] {Suo padre|suo, padre} è identico a lui, solo con meno capelli.
+[molto] Ha {troppa|troppo} fretta, e poi perde l'autobus.
+[posto] Ha sposato un {ragazzo molto calmo|ragazzo, molto calmo}: ne aveva bisogno.
+[art] Mio cognato fa {lo psicologo|psicologo}, ma con noi non funziona.
+[quant] Litigano tutti {i} giorni e fanno pace tutte le sere.
+[corto] Non ho {nessuno|nessuno} zio simpatico, solo zie.
+[molto] Marta sta bene anche da {sola|solo}, con un libro.
+[poss] {Il loro|loro} figlio non parla: canta.
+
+### Riserva
+[corto] Hai avuto proprio una {bell'|bello} idea a invitarlo.
+[corto] Che {begli|bello} amici che hai! Dove li hai trovati?
+[corto] È un {buon|buono} ascoltatore: annuisce sempre al momento giusto.
+[corto] {Quel|quello} tipo non mi convince, sorride troppo.
+[corto] Non c'è {nessun'|nessuno} altra come lei, per fortuna o purtroppo.
+[posto] È una {vecchia amica|amica, vecchio}: ci conosciamo da trent'anni.
+[posto] Lei porta sempre {vestiti gialli|vestito, giallo}, anche ai funerali.
+[posto] {Pover'uomo|uomo, povero}, nessuno ride alle sue battute!
+[posto] Siamo due {persone diverse|persona, diverso}, ma ridiamo delle stesse cose.
+[posto] È la {prima volta|volta, primo} che lo vedo arrabbiato.
+[posto] Ho conosciuto uno {scrittore russo|scrittore, russo} timidissimo.
+[poss] {I miei|mio} fratelli parlano solo di calcio.
+[poss] A casa {mia/nostra|mio} si grida anche per dire «buonanotte».
+[poss] {Tua madre|tuo, madre} ha capito tutto prima di te.
+[poss] {La nostra|nostro} nonnina ha più energia di noi.
+[poss] {I loro|loro} caratteri sono opposti, eppure funziona.
+[art] Chi ha {paura|paura} del giudizio degli altri parla poco.
+[art] {Il martedì|martedì} ho sempre l'umore a terra.
+[art] Impara {l'italiano|italiano} per capire la suocera, o forse per risponderle.
+[art] {La fiducia|fiducia} si costruisce piano e si perde in un minuto.
+[art] {La dottoressa|dottoressa} Riva dice che ridere fa bene al cuore.
+[quant] Qualche {collega|colleghi} mi trova antipatica: pazienza.
+[quant] {Tutte le|tutto} mie amiche sono più ordinate di me.
+[quant] Non ho niente {da} rimproverarti, stavolta.
+[quant] In ogni {gruppo|gruppi} c'è uno che organizza e dieci che si lamentano.
+[quant] Hai qualcosa {di} gentile da dirmi, ogni tanto?
+[quant] Ci vuole {un po' di/del} coraggio per dire di no. :: *Coraggio* non si conta: *un po' di*. 
+[molto] Conosco {poche|poco} persone oneste come lui.
+[molto] I gemelli sono {tanto|tanto} diversi che non sembrano fratelli.
+[molto] Le mie zie parlano {troppo|troppo}, ma cucinano divinamente.
+[molto] Ha {molti|molto} difetti e una bella risata.
+[molto] I bambini timidi giocano spesso da {soli|solo}.
+
+### Ripasso
+[15.sing] La gente {giudica|giudicare} in tre secondi.
+[14.brut] Ha un {caratteraccio|carattere brutto} solo prima del caffè, poi è un angelo.
+[7.ista] Le persone {ottimiste|ottimista} vivono di più, dicono gli ottimisti.
+[5.dolce] Gli {psicologi|psicologo} hanno una parola per tutto.
+[3.av] Marta e Sara hanno {capito|capire} subito che tipo era.
+[1.op] Penso che i timidi {siano|essere} spesso i migliori ascoltatori.
+[2.dentro] C'è troppa tensione {nell'} aria: usciamo.
+[4.fin] La {tua|tuo} analisi del suo carattere è perfetta: puoi fare la psicologa.
+
+## Parole: Che carattere!
+sotto: Dire com'è una persona, con le parole giuste
+
+### Elenco
+introverso | introverted, an introvert | aggettivo | Chi si ricarica stando da solo. Il contrario è *estroverso*.
+socievole | sociable, outgoing | aggettivo | Chi sta volentieri con gli altri. In inglese «social» non è la stessa cosa.
+riservato | reserved, private | aggettivo | Chi non racconta le sue cose. Non è *timido*: il timido vorrebbe parlare, ma non ci riesce.
+testardo | stubborn | aggettivo | Non cambia idea mai. *Testardo come un mulo*. Anche *cocciuto*.
+tirchio | stingy | aggettivo | Non vuole spendere. Più elegante: *avaro*. Il contrario è *generoso*.
+affidabile | reliable | aggettivo | Una persona o una macchina di cui *ti puoi fidare*.
+sensibile | sensitive | aggettivo | Falso amico: «sensible» in inglese è *ragionevole, sensato*. In spagnolo invece è uguale.
+educato | polite | aggettivo | Falso amico: «educated» è *istruito, colto*. *Un bambino educato* dice «grazie» e «per favore».
+invidioso | envious | aggettivo | Vuole quello che hanno gli altri. *Geloso* ha paura di perdere quello che ha.
+chiacchierone | chatterbox | aggettivo | Parla sempre. Il verbo è *chiacchierare*; *fare due chiacchiere* = parlare un po'.
+fidarsi di | to trust | verbo | *Mi fido di te.* In spagnolo «fiarse de» o «confiar en»; in italiano mai con *in*.
+l'autostima | self-esteem | nome | Quanto credi in te. *Avere poca autostima*.
+
+### Testo: Timido, riservato o introverso?
+Usiamo queste parole come se fossero la stessa, ma non lo sono. || We use these words as if they were the same, but they aren't.
+Il timido vorrebbe parlare e ha paura del giudizio. || A shy person would like to speak and is afraid of being judged.
+Il *riservato* potrebbe parlare benissimo, ma pensa che non siano affari tuoi. || A reserved person could speak perfectly well, but thinks it's none of your business.
+L'*introverso* parla volentieri, con due persone alla volta; dopo una festa ha bisogno di silenzio, come un telefono della corrente. || An introvert is happy to talk, to two people at a time; after a party they need silence, the way a phone needs charging.
+
+Lo psicologo svizzero Carl Gustav Jung rese famose le parole «introverso» ed «estroverso» un secolo fa. || The Swiss psychologist Carl Gustav Jung made the words «introvert» and «extrovert» famous a century ago.
+Oggi si pensa che quasi tutti stiano da qualche parte nel mezzo. || Today it is thought that almost everyone is somewhere in the middle.
+
+Attenzione, poi, alle etichette. || And beware of labels.
+Il collega «*tirchio*» forse ha un mutuo; la zia «*invidiosa=invidioso*» forse si sente sola. || The «stingy» colleague may have a mortgage; the «envious» aunt may feel lonely.
+Chi sembra *testardo* a volte ha soltanto ragione. || Someone who seems stubborn is sometimes simply right.
+Un bambino *sensibile* non è debole, un *chiacchierone* non è sempre *socievole*, e una persona *educata=educato* non è per forza *affidabile*. || A sensitive child is not weak, a chatterbox is not always sociable, and a polite person is not necessarily reliable.
+Prima di *fidarvi=fidarsi di* di un'impressione, bevete insieme almeno tre caffè. || Before trusting an impression, have at least three coffees together.
+E se qualcuno ha qualcosa da dire sul vostro carattere, l'*autostima* serve proprio a questo. || And if anyone has something to say about your character, that is exactly what self-esteem is for.
+
+### Scelte
+[fidarsi di] Non mi fido ___ lui: sorride solo con la bocca. | di | in ; a ; su || *Fidarsi di* qualcuno. *Avere fiducia **in***, invece, vuole *in*.
+[sensibile] È un bambino molto ___: piange se vede un cane solo. | sensibile | sensato ; sensitivo ; sentito || *Sensitivo* è chi dice di leggere il futuro; *sensato* è ragionevole.
+[educato] Suo figlio è così ___! Si alza sempre per far sedere gli anziani. | educato | istruito ; educativo ; studiato || Chi ha buone maniere è *educato*; chi ha studiato è *istruito* o *colto*.
+[testardo] È testardo come un ___: non chiederà mai la strada. | mulo | cane ; leone ; pesce || *Testardo come un mulo*. Il pesce è *muto*, il leone è *forte* o *coraggioso*.
+[affidabile] Cerchiamo una persona ___ a cui lasciare le chiavi di casa. | affidabile | affidata ; fiduciosa ; confidenziale || *Affidabile* = di cui ti puoi fidare. *Fiducioso* è chi si fida degli altri.
+[l'autostima] Dopo quella risposta la mia ___ è finita sotto il tappeto. | autostima | autostrada ; autonomia ; autostop || *L'autostima* è la stima di se stessi. Le altre portano lontano.
+[invidioso] È ___ del successo di suo fratello. | invidioso | invadente ; invidiabile ; invidiato || *Invidiabile* è il successo, *invadente* è chi entra senza bussare.
+[riservato] Marta è molto ___: non sapevamo nemmeno che fosse sposata. | riservata | prenotata ; riserva ; conservata || Il tavolo al ristorante è *prenotato* (o *riservato*), una persona è *riservata*.
+[chiacchierone] Ci vediamo dopo per ___ due chiacchiere? | fare | dire ; dare ; parlare || *Fare due chiacchiere* = parlare del più e del meno.
+[tirchio] È così ___ che ricicla gli auguri di Natale. | tirchio | tirato ; corto ; povero || *Tirchio* = non vuole spendere, anche se i soldi li ha.
+
+### Frasi
+[introverso] Sono {introversa/introverso|introverted}: la festa era bellissima, adesso non chiamatemi fino a giovedì.
+[socievole] Il mio cane è più {socievole|sociable} di mio marito.
+[riservato] Il nuovo vicino è {riservato|reserved}, ci saluta e basta.
+[testardo] Sei {testardo/testarda|stubborn}, ma stavolta hai torto.
+[tirchio] Mio zio è {tirchio|stingy|avaro}: a Natale regala calendari dell'anno prima.
+[affidabile] La mia vecchia auto è più {affidabile|reliable} di molti amici.
+[sensibile] Ho la pelle {sensibile|sensitive}: mi scotto anche con la luna.
+[educato] È {educato/educata|polite} con tutti, perfino con la segreteria telefonica.
+[invidioso] Le amiche {invidiose|envious} ti dicono che il taglio di capelli è «particolare».
+[chiacchierone] Al mare ho un vicino d'ombrellone {chiacchierone|chatterbox}: so tutto della sua ernia.
+[fidarsi di] {Mi fido di|to trust} te, ma il casco lo metto lo stesso.
+[l'autostima] Il gatto ha più {autostima|self-esteem} di tutti noi.
+
+### Riserva
+[introverso] Gli scrittori {introversi|introverted} osservano, quelli estroversi firmano autografi.
+[introverso] Una persona {introversa|introverted} non è triste: sta solo pensando.
+[socievole] Da quando vive in Italia è diventata più {socievole|sociable}.
+[socievole] I bambini sono {socievoli|sociable} finché c'è un gelato solo.
+[riservato] È troppo {riservata/riservato|reserved} per raccontarti del divorzio.
+[riservato] I miei suoceri sono {riservati|reserved}, ma al secondo bicchiere raccontano tutto.
+[testardo] I bambini {testardi|stubborn} diventano bravi avvocati.
+[testardo] La nonna è {testarda|stubborn}: ha guidato con il gesso.
+[tirchio] Non sono {tirchia/tirchio|stingy|avara/avaro}, sono attenta alle spese.
+[tirchio] Che {tirchi|stingy people|avari}! Hanno diviso il conto al centesimo.
+[affidabile] Cerco un idraulico {affidabile|reliable}: esistono?
+[affidabile] Le previsioni sono poco {affidabili|reliable} oltre i tre giorni.
+[sensibile] Con lei scegli bene le parole: è {sensibile|sensitive}.
+[sensibile] I denti {sensibili|sensitive} e il gelato non vanno d'accordo.
+[educato] Una persona {educata|polite} non guarda il telefono a tavola.
+[educato] I turisti {educati|polite} non si siedono sui monumenti.
+[invidioso] Non essere {invidioso/invidiosa|envious|geloso/gelosa}: la prossima fetta è tua.
+[invidioso] È {invidiosa|envious} di sua cugina da quando avevano sei anni.
+[chiacchierone] Mia figlia è una {chiacchierona|chatterbox}: parla anche nel sonno.
+[chiacchierone] I barbieri {chiacchieroni|chatterbox} sanno tutto del quartiere.
+[fidarsi di] Non {si fida di|to trust} nessuno, nemmeno dello specchio.
+[fidarsi di] Posso {fidarmi di|to trust} voi, o lo racconterete a tutti?
+[l'autostima] Un complimento al giorno fa bene all'{autostima|self-esteem}.
+[l'autostima] Con quella voce ci vuole una bella {autostima|self-esteem} per cantare in pubblico.
+
+### Ripasso
+[15.in ritardo] Mia sorella è affidabile, ma sempre {in ritardo|late}.
+[14.appendere] Ha {appeso|to hang up} i suoi diplomi perfino in bagno.
+[13.goloso] È {golosa/goloso|who loves sweet food} e non si vergogna.
+[10.avere l'aria] {Ha l'aria|to look, to seem|Sembra} tranquilla, ma dentro è un vulcano.
+[12.crescere] Con tre sorelle si {cresce|to grow up} in fretta.
+[3.permaloso] È così {permaloso|touchy} che si offende anche per gli auguri.
