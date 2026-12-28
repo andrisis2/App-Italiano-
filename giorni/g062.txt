@@ -1,0 +1,201 @@
+# Giorno 62
+img: pompei
+minuti: 30
+
+## Grammatica: Mi chiedo se, dubito che
+sotto: Dubbi, domande indirette e notizie incerte
+
+### Regola
+### I verbi del dubbio
+***Dubito che, non sono sicura che, non credo che, non mi risulta che*** + congiuntivo, sempre:
+
+- *Dubito che **sia** vero.*
+- *Non mi risulta che **abbia detto** questo.*
+
+***Immagino che, suppongo che, ho l'impressione che, sospetto che***: congiuntivo. *Suppongo che **abbiate** fame.*
+---
+### Le domande indirette
+Una domanda dentro un'altra frase: *Chi è? → Mi chiedo **chi sia***.
+
+| Domanda diretta | Indiretta |
+|---|---|
+| *È vero?* | *Mi chiedo **se sia** vero.* |
+| *Dove abita?* | *Non so **dove abiti**.* |
+| *Perché l'ha fatto?* | *Non capisco **perché l'abbia fatto**.* |
+
+Tutti e due i modi sono possibili: il **congiuntivo** mostra dubbio ed è più curato; l'**indicativo** è normale nel parlato (*non so dove abita*). In spagnolo, invece, solo indicativo: «no sé dónde **vive**».
+
+Al passato: *Mi chiedevo **chi fosse**. Non capivo **perché l'avesse fatto**.*
+---
+### Se la domanda è una richiesta vera
+Con ***dimmi, sai, chiedigli***, di solito **indicativo**: *Dimmi **dov'è**. Sai **chi ha chiamato**?*
+
+> E se non so che cosa **fare io**, basta l'infinito: *Non so **che dire**, non so **dove andare**, mi chiedo **come fare***.
+
+### Punti
+dub: *Dubito che, non credo che, suppongo che, ho l'impressione che* + congiuntivo.
+ind: Domanda indiretta con *mi chiedo, non so, non capisco*: congiuntivo (o indicativo, nel parlato).
+pass: Verbo principale al passato: *mi chiedevo chi fosse*.
+dim: *Dimmi, sai, chiedigli* + **indicativo**.
+inf: Stessa persona: infinito: *non so che dire*.
+prima: Il dubbio è su una cosa **già successa**: congiuntivo **passato**.
+
+### Frasi
+[dub] Dubito che un delfino {sappia|sapere} votare, eppure l'hanno condiviso in ottomila.
+[ind] Mi chiedo chi {creda/crede|credere} ancora che la Terra sia un disco.
+[pass] Mi chiedevo se quel dottore {fosse|essere} un attore: vendeva anche padelle.
+[dim] Dimmi chi ti {ha mandato|mandare, prima} questa catena, e perché sei ancora suo amico.
+[inf] Non so a chi {credere|credere}: mio cugino giura, il giornale smentisce.
+[prima] Non credo che Einstein {abbia detto|dire} questa frase sulle lasagne.
+[dub] Ho l'impressione che quella foto {sia|essere} falsa: il politico ha tre mani.
+[ind] Non capisco perché la gente {condivida/condivide|condividere} senza leggere.
+[prima] Dubito che i gatti {abbiano costruito|costruire} le piramidi, ma spiegherebbe tutto.
+[pass] Nessuno sapeva dove {vivesse|vivere} il famoso esperto. In cantina da sua madre.
+[dub] Suppongo che tu {abbia|avere} una fonte, oltre a «lo dicono tutti».
+[inf] Mi chiedo come {spiegare|spiegare} a mia zia che il principe non esiste.
+[dim] Sai quanto {costa|costare} comprare diecimila amici falsi? Meno di una cena con uno vero.
+[prima] Non mi risulta che il sindaco {sia fuggito|fuggire} con una ballerina. Peccato.
+[ind] Non è chiaro da dove {venga/viene|venire} questa bufala, ma ha le ali.
+[pass] Non capivo perché tutti mi {scrivessero|scrivere}: ero morta, secondo internet.
+
+### Riserva
+[dub] Non sono sicura che la nonna {capisca|capire} la differenza tra un bot e un nipote.
+[dub] Immagino che voi {siate|essere} già caduti nella trappola del concorso.
+[dub] Sospetto che quei commenti li {scriva|scrivere} sempre la stessa persona.
+[dub] Dubitiamo che {basti|bastare} un limone per vivere centocinquant'anni.
+[dub] Non credo che la foto {mostri|mostrare} uno squalo in metropolitana: è un ombrello.
+[ind] Mi domando che cosa {faccia/fa|fare} tutta questa gente sveglia alle quattro.
+[ind] Non so quanti anni {abbia/ha|avere} il tuo influencer, ma ha ancora i denti da latte.
+[ind] Chissà chi {scriva/scrive|scrivere} i titoli, forse un poeta arrabbiato.
+[ind] Mi chiedo se la verità {interessi/interessa|interessare} ancora a qualcuno.
+[ind] Non capisco che cosa {voglia/vuole|volere} dire questa faccina.
+[pass] Ci chiedevamo se lo sconto {fosse|essere} vero: un divano a tre euro.
+[pass] Non si capiva chi {parlasse|parlare}, lui o il suo avvocato.
+[pass] Mi domandavo che cosa {facesse|fare} un pinguino a Taranto: era la pubblicità di un gelato.
+[pass] La polizia voleva sapere chi {avesse inventato|inventare, prima} la storia dell'asteroide.
+[inf] Non sapevo se {ridere|ridere} o chiamare un prete. :: Stessa persona: *io* non sapevo, *io* rido. Infinito.
+[dim] Chiedigli dove {ha letto|leggere, prima} questa stupidaggine.
+[dim] Sai chi {ha vinto|vincere, prima} il televisore? Nessuno, non è mai esistito.
+[dim] Dimmi se {riconosci|(tu) riconoscere} questa voce: è tua o del robot?
+[dim] Spiegami perché {segui|(tu) seguire} un cactus con due milioni di fan.
+[dim] Sapete quando {arriva|arrivare} l'aggiornamento? Il telefono è già offeso.
+[inf] Non sanno che cosa {rispondere|rispondere}, quindi mandano un cuore.
+[inf] Mi chiedo se {cancellare|cancellare} tutto e andare a vivere tra le capre.
+[inf] Non sapevamo dove {cliccare|cliccare} per spegnere quella musica.
+[inf] Non so come {dirtelo|dire + a te + questo}, ma quello nella foto sei tu.
+[inf] Se non sai a chi {chiedere|chiedere}, chiedi alla bibliotecaria: lei controlla.
+[prima] Dubito che voi {abbiate letto|leggere} le condizioni prima di cliccare «accetto».
+[prima] Non credo che i romani {abbiano mangiato|mangiare} mai un pomodoro. :: Vero: è arrivato dall'America, nel Cinquecento.
+[prima] Ho l'impressione che qualcuno {abbia ritoccato|ritoccare} la foto: il muro è curvo.
+[prima] Suppongo che la notizia {sia nata|nascere} al bar, dopo il secondo spritz.
+[prima] Non mi sembra che lei {abbia capito|capire}: ha risposto «grazie, anche a te».
+
+### Ripasso
+[61.come] Scrive commenti come se {fosse|essere} in tribunale.
+[61.mag] Magari internet {avesse|avere} un odore: si sentirebbero le bugie.
+[60.oggi] Se non avessi cliccato su quel link, adesso {avrei|(io) avere} ancora le mie foto.
+[58.ind] Tutti sanno che quella foto {era|essere} del 2004, tranne chi la condivide.
+[55.unque] Chiunque {scriva|scrivere} tutto in maiuscolo sta urlando.
+[49.cred] Penso che i social ci {conoscano|conoscere} meglio dei nostri mariti.
+[47.ugu] Più è assurda la notizia, {più} gente la condivide.
+[37.neg] {Non aprire|(tu) non aprire} quell'allegato, nemmeno se dice «mamma»!
+
+## Parole: Notizie false e social
+sotto: La bufala non è solo una mozzarella
+
+### Elenco
+la bufala | hoax, fake news | nome | Anche l'animale che dà la mozzarella. Una notizia falsa, o un film pessimo.
+condividere | to share | verbo | *Condividere una foto, una stanza, un'opinione*. Participio *condiviso*.
+diffondere | to spread | verbo | *Diffondere una notizia, la musica*. Participio *diffuso*, che vuol dire anche «comune».
+credulone | gullible | aggettivo | Chi crede a tutto. Finisce in *-one*, femminile *credulona*.
+verificare | to check, to verify | verbo | *Verificare una fonte*. Il nome: *la verifica*, anche il compito in classe.
+l'opinione | opinion | nome | *Secondo la mia opinione* o *secondo me*, che è più corto.
+smentire | to deny, to disprove | verbo | Il contrario di *confermare*. Il nome: *la smentita*. Si coniuga con *-isc-*.
+il commento | comment | nome | *Lasciare un commento*. *Senza commenti!* o, all'inglese, «no comment».
+seguire | to follow | verbo | *Seguire una persona, una lezione, una ricetta*. Chi ti segue: *i follower*.
+virale | viral | aggettivo | *Un video virale*. Dalla medicina al telefono.
+ingannare | to deceive | verbo | *L'apparenza inganna.* Il nome: *l'inganno*. In spagnolo «engañar».
+affidarsi a | to rely on | verbo | *Affidarsi **a** un medico, a una fonte seria*. In *fidarsi **di*** la preposizione cambia.
+
+### Testo: Come nasce una bufala (e come si uccide)
+Una mattina qualcuno scrive: «Mangiare cipolla prima di dormire insegna le lingue». || One morning somebody writes: «Eating onion before bed teaches you languages».
+A mezzogiorno il messaggio è *virale*. || By noon the message is viral.
+La sera non si trova più una cipolla. || By evening there isn't an onion to be found.
+
+Come mai? || How come?
+Una *bufala=la bufala* ben fatta ci dice quello che vorremmo che fosse vero. || A well-made hoax tells us what we'd like to be true.
+Non la *condivide=condividere* solo il *credulone*: la condivide chi ha fretta, chi ha paura, chi vuole bene alla cugina che studia tedesco. || It isn't only the gullible who share it: it's shared by those in a hurry, those who are afraid, those who love their cousin who's studying German.
+
+I ricercatori hanno scoperto che il falso si *diffonde=diffondere* più in fretta del vero. || Researchers have found that falsehood spreads faster than truth.
+Il vero, si sa, prima deve mettersi le scarpe. || Truth, as we know, has to put its shoes on first.
+
+Che fare? Tre domande bastano. || What can you do? Three questions are enough.
+Chi lo dice? Un'*opinione=l'opinione* non è un fatto. || Who says so? An opinion isn't a fact.
+Lo dicono anche altri? *Verifica=verificare* su due fonti che non siano tuo cognato e l'altro tuo cognato. || Do others say so too? Check two sources that aren't your brother-in-law and your other brother-in-law.
+Mi fa arrabbiare molto? Allora aspetta: chi vuole *ingannarti=ingannare* preme proprio lì. || Does it make me very angry? Then wait: that's exactly where someone who wants to deceive you presses.
+
+Per la salute, *affidati=affidarsi a* al medico e non ai *commenti=il commento*. || For your health, rely on your doctor and not on the comments.
+E quando qualcuno *smentisce=smentire* una notizia, condividi anche quello. || And when someone disproves a story, share that too.
+
+Quanto alla cipolla: una signora di Rovigo *ha seguito=seguire* il consiglio per un mese. || As for the onion: a lady from Rovigo followed the advice for a month.
+Il tedesco non l'ha imparato, ma adesso dorme da sola. || She hasn't learnt German, but she now sleeps alone.
+
+### Scelte
+[affidarsi a] È meglio affidarsi ___ un esperto. | a | di ; da ; con || *Affidarsi **a***, ma *fidarsi **di***.
+[condividere] Non ___ la tua opinione, ma la rispetto. | condivido | divido ; confido ; decido || *Condividere un'opinione* = essere d'accordo.
+[ingannare] Sembra simpatico, ma l'apparenza ___. | inganna | imbroglio ; mente ; sbaglia || *L'apparenza inganna*: è un proverbio.
+[diffondere] Una malattia molto ___ tra gli studenti: il lunedì. | diffusa | difesa ; confusa ; delusa || *Diffuso* = comune. *Difeso* viene da *difendere*, *deluso* da *deludere*.
+[la bufala] Quella notizia è una ___: non è mai successo. | bufala | mucca ; capra ; pecora || *Una bufala* = una notizia falsa. *Una mozzarella di bufala*, invece, è verissima.
+[smentire] L'attrice ha ___ la notizia del matrimonio: è solo un gatto. | smentito | mentito ; smesso ; svenuto || *Mentire* = dire una bugia; *smentire* = dire che una notizia è falsa.
+[seguire] Quante persone ___ su internet? | segui | insegui ; prosegui ; esegui || *Inseguire* un ladro, *proseguire* dritto, *eseguire* un ordine.
+[verificare] Prima di condividere, ___ la fonte. | verifica | verità ; avvera ; vernicia || *Avverarsi* = diventare vero, come un sogno.
+[credulone] È così ___ che ha comprato il Colosseo. A rate. | credulone | credibile ; creduto ; incredibile || *Credibile* = che si può credere.
+[l'opinione] Hai cambiato ___? Ieri dicevi il contrario. | opinione | mente ; pensieri ; cervello || *Cambiare opinione, cambiare idea*, al singolare e senza articolo.
+
+### Frasi
+[la bufala] È {una bufala|a hoax}: gli spinaci non parlano.
+[condividere] {Condivido|to share} la stanza con una che canta nel sonno, in latino.
+[diffondere] La radio {diffonde|to spread|trasmette} musica triste da quando il direttore è single.
+[credulone] Il mio bisnonno era {credulone|gullible}: ha comprato due volte la stessa mucca.
+[verificare] {Ho verificato|to check|Ho controllato}: la torta è davvero finita.
+[l'opinione] Ha {un'opinione|an opinion} su tutto, soprattutto su quello che non conosce.
+[smentire] Il ministro {smentisce|to deny}, la moglie conferma.
+[il commento] Sotto la foto della minestra ci sono trecento {commenti|comments}, tutti di guerra.
+[seguire] {Seguo|to follow} una ricetta, ma lei va troppo veloce.
+[virale] Il video della capra che sbadiglia è {virale|viral} da ieri.
+[ingannare] Mi {ha ingannata/ha ingannato|to deceive} con gli occhi dolci: voleva la bistecca.
+[affidarsi a] {Mi affido al|to rely on} tuo gusto, ma niente leopardato.
+
+### Riserva
+[la bufala] La notizia era {una bufala|a hoax}, ma la mozzarella pure, per fortuna.
+[la bufala] Le {bufale|hoaxes} girano di notte, come le zanzare.
+[condividere] Prima di {condividere|to share} conta fino a dieci, o fino a due fonti.
+[condividere] {Hanno condiviso|to share} gioie, dolori e uno spazzolino, per errore.
+[diffondere] {Ha diffuso|to spread} la voce che vendo la casa: ho sei persone in cucina.
+[diffondere] Un profumo di pane {si diffonde|to spread} per le scale, e tutti trovano una scusa per scendere.
+[credulone] Che {credulona|gullible}! Ha creduto che tornassi alle nove.
+[credulone] I {creduloni|gullible people} comprano, i furbi vendono, i saggi dormono.
+[verificare] {Verifica|(tu) to check|Controlla} che il gas sia chiuso, e che la casa ci sia ancora.
+[verificare] Nessuno {verifica|to check|controlla} mai le ricette della felicità.
+[l'opinione] Cambia {opinione|opinion|idea} ogni volta che cambia sedia.
+[l'opinione] Secondo {l'opinione|the opinion} del gatto, il divano è suo.
+[smentire] {Smentisco|to deny}: non ho mai ballato su quel tavolo. Era un altro tavolo.
+[smentire] I fatti {hanno smentito|to disprove} le previsioni, ancora una volta.
+[il commento] Ogni suo {commento|comment} finisce con «e non dico altro», e poi dice altro.
+[il commento] Leggere {i commenti|the comments} prima di dormire: mai più.
+[seguire] {Seguitemi|(voi) to follow (+ me)}, ma non troppo da vicino.
+[seguire] Se {segui|to follow} il profumo, arrivi dritto al forno.
+[virale] È diventato {virale|viral} per uno starnuto in diretta.
+[virale] Un'infezione {virale|viral} non si cura con l'antibiotico, chiedi al medico.
+[ingannare] L'etichetta {inganna|to deceive}: «fatto in casa», ma quale casa?
+[ingannare] Per {ingannare|to while away (literally: to deceive)} l'attesa abbiamo contato i calvi.
+[affidarsi a] Non {affidarti a/ti affidare a|to rely on} una guida scritta da chi non è mai uscito.
+[affidarsi a] {Ci siamo affidati al/Ci siamo affidate al|to rely on} destino, e il destino era in pausa pranzo.
+
+### Ripasso
+[61.annullare] Hanno {annullato|to cancel} la fine del mondo, tornate pure al lavoro.
+[58.la fonte] La {fonte|source} della notizia era la notizia stessa.
+[58.pubblicare] Prima {hanno pubblicato|to publish} la smentita, poi la notizia.
+[53.sospettare di] {Sospetto di|to suspect} chiunque scriva «incredibile ma vero».
+[44.cortese] Una risposta {cortese|courteous|gentile} sui social: fotografala, è rara.
+[33.lo schermo] Ha la fronte illuminata dallo {schermo|screen} e gli occhi di un pesce.

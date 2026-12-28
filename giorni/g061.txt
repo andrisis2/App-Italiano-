@@ -1,0 +1,202 @@
+# Giorno 61
+img: pandoro
+minuti: 30
+
+## Grammatica: Magari, come se, vorrei che
+sotto: Il congiuntivo dei desideri e delle finte
+
+### Regola
+### Come se
+***Come se*** immagina una cosa che **non è vera**: solo congiuntivo **imperfetto** o **trapassato**, anche se il verbo principale è al presente.
+
+- *Parla **come se sapesse** tutto.* (non sa tutto)
+- *Mi guarda **come se avessi rubato** il dolce.* (prima)
+
+Mai ~~come se sia~~. In spagnolo «como si supiera, como si hubiera robado»: uguale.
+---
+### Magari
+| | |
+|---|---|
+| ***Magari** + congiuntivo imperfetto* | desiderio: ***Magari venisse!*** |
+| ***Magari** + trapassato* | rimpianto: ***Magari l'avessi saputo!*** |
+| ***magari** + indicativo* | = forse: ***Magari viene** domani.* |
+| ***Magari!*** da solo | *Sei ricco? — **Magari!*** (= purtroppo no) |
+
+Il primo è l'«ojalá» spagnolo, ma attenzione: «ojalá venga» (presente) in italiano è ***speriamo che venga***, non ~~magari venga~~.
+---
+### Altri modi di desiderare
+- ***Vorrei che, mi piacerebbe che*** + imperfetto: *Vorrei che tu **fossi** qui.*
+- ***Avrei voluto che*** + imperfetto o trapassato: *Avrei voluto che tu **venissi**.*
+- ***Se solo, almeno*** + imperfetto: ***Almeno smettesse** di piovere!*
+- ***Che*** + congiuntivo **presente**, per gli ordini a una terza persona: ***Che entri** pure! **Che** nessuno **si muova**!*
+
+> Formule: ***Sia lodato il cielo! Viva gli sposi! Che Dio ti benedica! Ti venga un colpo!*** (l'ultima, solo tra amici).
+
+### Punti
+come: *Come se* + congiuntivo **imperfetto** (adesso) o **trapassato** (prima).
+mag: *Magari!* desiderio: + congiuntivo **imperfetto** o **trapassato**.
+forse: *Magari* = forse: + **indicativo**.
+vorr: *Vorrei che, mi piacerebbe che, avrei voluto che* + **imperfetto**.
+che: *Che* + congiuntivo **presente**: *che entri, che nessuno esca*.
+almeno: *Almeno, se solo* + **imperfetto** o **trapassato**.
+
+### Frasi
+[come] Lo zio balla come se nessuno lo {guardasse|guardare}: lo filmiamo in otto.
+[mag] Magari {venisse|venire} anche la nonna! Senza di lei chi litiga?
+[forse] Non buttare i coriandoli, magari {servono/serviranno|servire} per il battesimo.
+[vorr] Vorrei che questa festa non {finisse|finire} mai, ma il DJ ha sonno.
+[che] Che nessuno {tocchi|toccare} il panettone prima della foto!
+[almeno] Se almeno il cugino {smettesse|smettere} di spiegare i fuochi d'artificio!
+[come] Mi ha abbracciata come se non ci {vedessimo|vedere} da anni: ci eravamo visti a colazione.
+[mag] «Hai vinto la tombola?» Magari l'{avessi vinta|(io) vincere, prima}!
+[vorr] Mi piacerebbe che tu {portassi|portare} qualcosa, ma non la chitarra.
+[che] Se arriva lo zio con i petardi, che {resti|restare} in giardino.
+[come] La torta è lì, intera, come se non {avessimo mangiato|(noi) mangiare, prima} niente.
+[almeno] Almeno {avessero avvisato|(loro) avvisare, prima} che era in maschera! Sono l'unica vestita normale.
+[forse] Suona tu, magari {aprono|(loro) aprire} se sentono una voce giovane.
+[mag] Magari {fosse|essere} festa ogni lunedì!
+[vorr] Avrei voluto che mio marito {vedesse|vedere} la faccia della suocera.
+[come] Applaudono come se la ballerina {fosse|essere} la loro figlia. È la loro figlia.
+
+### Riserva
+[come] Il cane abbaia ai fuochi come se {capisse|capire} la politica.
+[come] Mia zia bacia tutti come se {partisse|partire} per la guerra.
+[come] Parlavate come se {aveste bevuto|(voi) bere, prima} tutto lo spumante. Infatti.
+[come] È entrata come se il salotto {fosse|essere} un palcoscenico.
+[come] Mi salutano come se mi {conoscessero|(loro) conoscere}: sono alla festa sbagliata?
+[mag] Magari {potessimo|(noi) potere} dormire fino all'Epifania!
+[mag] «Ci sono ancora lasagne?» Magari ce ne {fossero|essere (plurale)}!
+[mag] Magari non {avessi messo|(io) mettere, prima} i tacchi! Siamo in un prato.
+[mag] Magari tu {avessi|avere} ragione, e invece piove.
+[mag] Magari l'orchestra {avesse suonato|suonare, prima} la mia canzone, e non quella dei pinguini!
+[forse] Aspettiamo dieci minuti, magari {arriva|(lui) arrivare} con il ghiaccio.
+[forse] Magari {hai|(tu) avere} fame: ci sono sei teglie in cucina.
+[forse] Quel signore non lo conosco, magari {è|essere} un parente. O un ladro elegante.
+[forse] Non ballano, magari {aspettano|(loro) aspettare} il valzer.
+[forse] Porta un maglione, magari dopo mezzanotte {fa/farà|fare} freddo.
+[vorr] Vorremmo che i bambini {andassero|andare} a letto, ma stanno aprendo la pista.
+[vorr] Vorrei che qualcuno mi {spiegasse|spiegare} le regole della tombola napoletana.
+[vorr] Avremmo voluto che voi {foste|essere} con noi, soprattutto per lavare i piatti.
+[vorr] Ti piacerebbe che io {cantassi|cantare}? No? Peccato, ho già il microfono.
+[vorr] Non vorrei che il sindaco {facesse|fare} un discorso. Troppo tardi.
+[che] Che {entrino|(loro) entrare} pure, ma con le scarpe pulite.
+[che] Che la festa {cominci|cominciare}! Chi ha la corrente?
+[che] Se il vicino vuole protestare, che {porti|portare} almeno una bottiglia.
+[che] Che nessuno {dica|dire} alla nonna quanto è costato il vestito.
+[che] Che {si accomodi|accomodarsi} anche il cane, c'è una sedia.
+[almeno] Se solo il fotografo {si ricordasse|ricordarsi} di togliere il tappo!
+[almeno] Almeno la zia {avesse portato|portare, prima} il dolce, e non il fidanzato!
+[almeno] Almeno {smettesse|smettere (la pioggia)} di piovere per la processione!
+[almeno] Se solo {avessimo prenotato|(noi) prenotare, prima} una banda più intonata!
+[almeno] Se solo tu {sapessi|sapere} quante candeline ci sono: chiama i pompieri.
+
+### Ripasso
+[60.se] Se {avessimo invitato|(noi) invitare, prima} anche il vicino, non avrebbe chiamato i vigili.
+[59.cons] Se il cenone finisse a mezzanotte, {sarebbe|essere} una colazione breve.
+[57.ess] Pensavamo che gli sposi {fossero scappati|scappare, prima}: erano al buffet.
+[56.inf] Non vedo l'ora {di spegnere|di + spegnere} le candeline e la musica.
+[53.pres] Spero che la banda {conosca|conoscere} una seconda canzone.
+[44.tu] Ragazzi, {venite|venire} qui, si brinda!
+[36.me] {Ce lo|a noi + il brindisi} chiede sempre la nonna, il brindisi in rima.
+[25.tempo] {A} Ferragosto tutto chiude, tranne la bocca di mio zio.
+
+## Parole: Le feste
+sotto: Inviti, scherzi e avanzi fino a gennaio
+
+### Elenco
+festeggiare | to celebrate | verbo | *Festeggiare un compleanno, una laurea*. In spagnolo «festejar».
+il compleanno | birthday | nome | *Compio trent'anni.* In spagnolo «cumpleaños»: «cumplir» e *compiere* sono parenti.
+fare gli auguri a | to wish (someone) well, happy birthday | espressione | *Ti faccio gli auguri! Tanti auguri!* Sempre plurale.
+la sorpresa | surprise | nome | *Una festa **a** sorpresa*. *Fare una sorpresa a qualcuno*.
+il travestimento | costume, disguise | nome | *Travestirsi **da** pirata*. *Il costume* è anche quello da bagno: attenzione agli inviti!
+i fuochi d'artificio | fireworks | nome | Anche *i fuochi*, e a Napoli una scienza.
+il cenone | big (New Year's/Christmas Eve) dinner | nome | *Il cenone di Capodanno*: *cena* + *-one*. Finisce con le lenticchie.
+la candelina | (birthday) candle | nome | Piccola *candela*. *Spegnere le candeline*.
+annullare | to cancel | verbo | *Annullare una festa*. Il messaggio invece si *cancella*.
+la vigilia | eve | nome | *La vigilia di Natale*: il 24. Senza carne, con tantissimo pesce.
+divertirsi | to have fun, to enjoy oneself | verbo | *Mi sono divertita un mondo.* L'aggettivo: *divertente*.
+la tradizione | tradition | nome | *Per tradizione*. Nasce quando fai due volte la stessa cosa.
+
+### Testo: Sei invitato (non è una scusa)
+Cari amici, || Dear friends,
+sabato 14 è il mio *compleanno=il compleanno*. Quanti anni? Le *candeline=la candelina* saranno coperte da un tovagliolo. || on Saturday the 14th it's my birthday. How many? The candles will be covered with a napkin.
+Vorrei che veniste tutti, anche chi l'anno scorso ha vomitato sul gatto. || I'd like you all to come, even the person who was sick on the cat last year.
+
+= Quando e dove || When and where
+Alle otto, da me. Che nessuno arrivi alle sette «per dare una mano». || At eight, at my place. No one is to arrive at seven «to lend a hand».
+Il *cenone=il cenone* è alle nove, come alla *vigilia=la vigilia*, ma senza parenti. || The big dinner is at nine, like on Christmas Eve, but without relatives.
+
+= Come || How
+In maschera! Tema: «come se fosse il 1970». || Fancy dress! Theme: «as if it were 1970».
+Un *travestimento=il travestimento* serio, per favore: gli occhiali da sole non bastano. || A serious costume, please: sunglasses aren't enough.
+
+= Regali || Presents
+Niente. Oppure una bottiglia. Oppure quella borsa, e qualcuno sa quale. || None. Or a bottle. Or that bag, and somebody knows which one.
+
+= Programma || Programme
+Prima si mangia, poi *mi fate gli auguri=fare gli auguri a* e io fingo una *sorpresa=la sorpresa*. || First we eat, then you all wish me happy birthday and I pretend to be surprised.
+A mezzanotte, *fuochi d'artificio=i fuochi d'artificio*, se il vicino è in vacanza. || At midnight, fireworks, if the neighbour is on holiday.
+Alle due, per *tradizione=la tradizione*, spaghetti aglio e olio. || At two, as is the tradition, spaghetti with garlic and oil.
+
+Se piove, *si festeggia=festeggiare* in salotto. Se piove in salotto, *si annulla=annullare*. || If it rains, we celebrate in the living room. If it rains in the living room, it's cancelled.
+Magari veniste tutti! *Ci divertiremmo=divertirsi* come nel '70, quando nessuno di noi era nato. || If only you could all come! We'd have fun like in '70, when none of us had been born.
+
+### Scelte
+[fare gli auguri a] Hai fatto gli auguri ___ nonna? Ne compie novanta. | alla | la ; per la ; della || *Fare gli auguri **a** qualcuno*: *le ho fatto gli auguri*.
+[la sorpresa] Gli hanno organizzato una festa ___ sorpresa. | a | di ; in ; con || *Una festa a sorpresa*.
+[il compleanno] Domani ___ quarant'anni e ne dimostro cinquanta. | compio | completo ; giro ; arrivo || *Compiere gli anni*. *Completare* = finire una cosa.
+[il travestimento] A Carnevale si è travestito ___ frigorifero. | da | di ; come un ; in || *Travestirsi da, vestirsi da*.
+[annullare] Per la pioggia hanno ___ il concerto. | annullato | nullo ; annunciato ; smesso || *Annullare un concerto, un volo*. *Smettere* **di** fare qualcosa.
+[la vigilia] Il ventiquattro dicembre è la ___ di Natale. | vigilia | veglia ; vigilanza ; vigna || *Fare la veglia* = restare svegli. *La vigna* fa l'uva.
+[divertirsi] Ci siamo divertiti un ___! | mondo | pianeta ; cielo ; paese || *Un mondo* = moltissimo.
+[la candelina] Esprimi un desiderio e ___ le candeline! | spegni | chiudi ; ferma ; finisci || *Spegnere* il fuoco, la luce, le candeline.
+[i fuochi d'artificio] A Capodanno il cielo è pieno di ___ d'artificio. | fuochi | fiamme ; incendi ; focacce || *Un incendio* è un disastro. *Una focaccia* è una fortuna.
+[festeggiare] Dobbiamo ___ la tua promozione! | festeggiare | festeggiarci ; festa ; festivo || *Festeggiare* qualcosa o qualcuno, senza preposizione.
+
+### Frasi
+[festeggiare] {Festeggiamo|to celebrate} il divorzio con la stessa torta del matrimonio.
+[il compleanno] Per {il compleanno|the birthday} del cane sono arrivati undici cani e un gatto timido.
+[fare gli auguri a] {Fai gli auguri a|(tu) to wish happy birthday to} tua sorella, prima che chiami lei.
+[la sorpresa] La {sorpresa|surprise} è riuscita: ha chiamato la polizia.
+[il travestimento] Il suo {travestimento|costume} da fantasma era il lenzuolo buono di mia madre.
+[i fuochi d'artificio] Guardiamo {i fuochi d'artificio|the fireworks} dal tetto, con i gatti offesi.
+[il cenone] Dopo {il cenone|the big New Year's dinner} nessuno ha potuto alzarsi per il brindisi.
+[la candelina] Una sola {candelina|(birthday) candle}, per non spaventare gli ospiti.
+[annullare] {Hanno annullato|to cancel} il matrimonio, ma il pranzo no: era già pagato.
+[la vigilia] La sera della {vigilia|eve} mangiamo sette tipi di pesce e poi diciamo «solo un'insalata».
+[divertirsi] {Ci siamo divertiti/Ci siamo divertite|to have fun} così tanto che il vicino ha traslocato.
+[la tradizione] È {tradizione|tradition} che lo zio cada nella fontana.
+
+### Riserva
+[festeggiare] {Abbiamo festeggiato|to celebrate} la fine della dieta dopo tre ore di dieta.
+[festeggiare] I tifosi {festeggiano|to celebrate} in mutande nella fontana.
+[il compleanno] Il {compleanno|birthday} di mio nonno è il 29 febbraio: ha ventun anni.
+[il compleanno] Per il {compleanno|birthday} gli ho regalato un orologio, e lui è arrivato tardi lo stesso.
+[fare gli auguri a] {Ho fatto gli auguri a|to wish happy birthday to} un estraneo, e aveva davvero gli anni.
+[fare gli auguri a] {Facciamo gli auguri a|to wish well} tutti quelli che lavorano a Natale.
+[la sorpresa] Che {sorpresa|surprise}! Io? A casa mia? Chi l'avrebbe detto.
+[la sorpresa] Non amo {le sorprese|surprises}, dillo ai topi.
+[il travestimento] Nessuno ha capito {il travestimento|the costume}: «Sono la nostalgia».
+[il travestimento] Con quel {travestimento|disguise} non l'ha riconosciuto nemmeno il cane.
+[i fuochi d'artificio] I {fuochi d'artificio|fireworks} sono durati meno della fila per il gelato.
+[i fuochi d'artificio] Il mio pesce odia {i fuochi d'artificio|fireworks}, si nasconde nel castello.
+[il cenone] Al {cenone|big New Year's dinner} eravamo in tredici, abbiamo invitato il tassista.
+[il cenone] Il {cenone|big New Year's dinner} comincia alle otto e finisce nel nuovo anno.
+[la candelina] Ha soffiato sulle {candeline|(birthday) candles} e sulla parrucca della zia.
+[la candelina] Le {candeline|(birthday) candles} si riaccendono da sole, il nonno sta per svenire.
+[annullare] Se {annullano|to cancel} il volo, balliamo in aeroporto.
+[annullare] La festa {è annullata|to be cancelled}, la fame no.
+[la vigilia] Alla {vigilia|eve} dell'esame ho pulito tutti gli armadi.
+[la vigilia] Il cane sa che è {la vigilia|the eve (Christmas)}: guarda il pesce e prega.
+[divertirsi] {Divertitevi|(voi, imperative) to have fun}, ma tornate con tutte e due le scarpe.
+[divertirsi] Il nonno {si diverte|to have fun} a nascondere le chiavi degli altri.
+[la tradizione] Per {tradizione|tradition} la prima fetta va al più anziano, l'ultima al più veloce.
+[la tradizione] Le {tradizioni|traditions} di famiglia: il brodo, la tombola, la porta sbattuta.
+
+### Ripasso
+[59.mettere da parte] Ho {messo da parte|to put aside} una fetta di torta, e l'ha trovata il gatto.
+[59.costare un occhio della testa] La villa per le nozze {costa un occhio della testa|to cost an arm and a leg}, il prato è gratis.
+[57.applaudire] Quando la zia ha finito di cantare {abbiamo applaudito|to clap}, dal sollievo.
+[50.usa e getta] Bicchieri {usa e getta|disposable} con i nomi, e in dieci minuti nessuno trova il suo.
+[39.stare insieme] {Stanno insieme|to be together (a couple)} dal trenino di Capodanno del 2011.
+[36.scartare] I bambini {scartano|to unwrap} tutto in quaranta secondi, e giocano con la carta.

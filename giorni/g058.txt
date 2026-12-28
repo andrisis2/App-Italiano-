@@ -1,0 +1,201 @@
+# Giorno 58
+img: foro
+minuti: 30
+
+## Grammatica: La concordanza dei tempi
+sotto: Tutta in due tabelle
+
+### Regola
+### 1. Verbo principale al presente
+*Credo che…, spero che…, è strano che…* (anche con un futuro: *crederà che…*)
+
+| Quando? | Congiuntivo | Esempio |
+|---|---|---|
+| **prima** | passato | *Credo che ieri **abbia piovuto**.* |
+| **adesso** | presente | *Credo che adesso **piova**.* |
+| **dopo** | presente, o futuro indicativo | *Credo che domani **piova / pioverà**.* |
+
+---
+### 2. Verbo principale al passato
+*Credevo che…, speravo che…, era strano che…, ho pensato che…*
+
+| Quando? | | Esempio |
+|---|---|---|
+| **prima** | trapassato | *Credevo che il giorno prima **avesse piovuto**.* |
+| **nello stesso momento** | imperfetto | *Credevo che in quel momento **piovesse**.* |
+| **dopo** | condizionale passato, o congiuntivo imperfetto | *Credevo che **avrebbe piovuto**.* |
+
+**Dopo volontà** (*volevo, chiedevo, preferivo che*) il «dopo» è **solo** l'imperfetto: *Volevo che **venisse***, mai ~~volevo che sarebbe venuto~~.
+---
+### Le stesse regole con l'indicativo
+*So che, dico che, è vero che*: cambia il modo, non l'idea.
+
+| | prima | adesso | dopo |
+|---|---|---|---|
+| ***So che*** | *ha piovuto* | *piove* | *pioverà* |
+| ***Sapevo che*** | *aveva piovuto* | *pioveva* | *avrebbe piovuto* |
+
+> Il trucco: **trova il verbo principale**, chiediti se è oggi o ieri, poi metti l'altra azione *prima, insieme, dopo*. Tre secondi, e hai la forma.
+
+### Punti
+prpri: Principale al **presente**, azione **prima**: *credo che abbia capito*.
+prora: Principale al **presente**, azione **adesso o dopo**: *credo che capisca*.
+papri: Principale al **passato**, azione **prima**: *credevo che avesse capito*.
+paora: Principale al **passato**, **stesso momento**: *credevo che capisse*.
+padop: Principale al **passato**, azione **dopo**: *credevo che sarebbe venuto*; con volontà: *volevo che venisse*.
+ind: *So, sapevo, dicono* + **indicativo**: *sapevo che aveva mentito*.
+
+### Frasi
+[paora] Il giornalista credeva che il ministro {dormisse|dormire, in quel momento}, e in effetti.
+[prpri] Pare che ieri il sindaco {abbia inaugurato|inaugurare} una rotonda per la terza volta.
+[papri] Tutti pensavano che la notte prima il ponte {fosse crollato|crollare}: era solo la nebbia.
+[prora] È probabile che domani il giornale {esca|uscire} senza oroscopo: panico.
+[padop] Speravano che il governo {avrebbe risposto/rispondesse|rispondere, dopo}. Ha risposto con una poesia.
+[ind] Sapevamo che il titolo {era|essere, in quel momento} falso, ma era bellissimo.
+[paora] Era strano che nel 1950 un quotidiano {costasse|costare} come un caffè. Oggi pure.
+[prpri] Non credo che voi {abbiate letto|leggere, prima} l'articolo: commentate la foto.
+[papri] Il direttore temeva che il giorno prima noi {avessimo pubblicato|pubblicare} la ricetta sbagliata.
+[padop] La redazione voleva che io {scrivessi|scrivere, dopo} mille parole sul cetriolo.
+[prora] Mi sembra che questo giornale {parli|parlare} solo di temperature.
+[ind] Dicono che il prossimo inverno {sarà|essere} il più freddo del secolo, come ogni anno.
+[papri] Mi stupiva che nessuno {avesse notato|notare, prima} l'errore: «Il Papa sposa la dieta».
+[paora] Credevo che la cronista {sapesse|sapere, in quel momento} nuotare, mentre intervistava il pescatore.
+[prora] Spero che l'edicola {resista|resistere}: vende i miei cruciverba.
+[ind] Il testimone sapeva che il ladro {era passato|passare, prima} dalla finestra del bagno.
+
+### Riserva
+[prpri] È strano che stamattina il postino {abbia portato|portare} solo buone notizie.
+[prpri] Penso che ieri sera il telegiornale {sia durato|durare} più della guerra.
+[prpri] Può darsi che nel 1912 i giornali {abbiano esagerato|esagerare} un po'.
+[prpri] Mi dispiace che la rivista {abbia chiuso|chiudere, prima}: era l'unica con i cavalli.
+[prpri] Non è detto che i giornalisti {siano arrivati|arrivare, prima}: quelli sono turisti.
+[prora] Ho paura che la gente {legga|leggere} solo i titoli.
+[prora] Bisogna che qualcuno {controlli|controllare} le fonti, e anche il caffè.
+[prora] Credo che i miei nonni {comprino|comprare} il giornale per i necrologi.
+[prora] È possibile che il prossimo anno la carta {costi|costare} più dell'oro.
+[prora] Sembra che l'intervistato non {voglia|volere} rispondere: canta.
+[papri] Credevo che l'articolo lo {avesse scritto|scrivere, prima} una persona, non un frigorifero.
+[papri] Era un peccato che i fotografi {fossero andati|andare, prima} via prima del bacio.
+[papri] Il lettore pensava che noi {ci fossimo dimenticati/ci fossimo dimenticate|dimenticarsi, prima} di lui.
+[papri] Sembrava che il gatto {avesse mangiato|mangiare, prima} la prima pagina.
+[papri] Non era chiaro chi {avesse vinto|vincere, prima} le elezioni, ma tutti festeggiavano.
+[paora] Mio nonno voleva che il giornale {profumasse|profumare} di inchiostro.
+[paora] Pensavamo che voi {foste|essere, in quel momento} in sciopero, e invece dormivate.
+[paora] Mi sembrava che i due candidati {dicessero|dire, in quel momento} la stessa cosa con cravatte diverse.
+[paora] Non credevano che una donna {potesse|potere, in quel momento} dirigere un giornale. Matilde Serao lo fece.
+[paora] Era normale che le notizie {arrivassero|arrivare} con tre giorni di ritardo.
+[padop] Il direttore chiese che i titoli {fossero|essere, dopo} più corti. «Morto.»
+[padop] Pensavo che con internet la carta {sarebbe scomparsa/scomparisse|scomparire, dopo}, e invece incarta ancora il pesce.
+[padop] Preferivo che non {pubblicassero|(loro) pubblicare, dopo} la mia foto col cavolo.
+[padop] Nessuno immaginava che quel bambino {sarebbe diventato|diventare, dopo} il direttore.
+[padop] Volevamo che i lettori {partecipassero|partecipare, dopo}: hanno partecipato con le pietre.
+[ind] So che ieri voi {avete parlato|parlare} con la stampa: sorridevate troppo.
+[ind] Il cronista scrisse che la folla {applaudiva/applaudì|applaudire}: erano in sette.
+[ind] Hanno detto che lo sciopero {sarebbe finito|finire, dopo} lunedì: quale lunedì, non si sa.
+[ind] È vero che una volta l'edicolante {conosceva|conoscere} tutti per nome.
+[ind] Scoprirono che il «principe» {vendeva|vendere, in quel momento} frigoriferi a Pescara.
+
+### Ripasso
+[57.rif] Credevo che l'autista {si fosse perso|perdersi, prima}: stava solo cercando un'edicola.
+[56.cong] Scrive articoli {senza che|without} nessuno glieli chieda.
+[55.cerco] Cerchiamo un giornalista che {sappia|sapere} scrivere e stare zitto.
+[54.pass] Il nonno aspettava che la moka {borbottasse|borbottare} per aprire il giornale.
+[51.due] Spero che il giornale di domani {parli|parlare} di noi, ma bene.
+[47.di] La pubblicità occupa più spazio {delle|preposizione + articolo} notizie.
+[45.finche] Compro il giornale finché l'edicola {resterà/resta|restare} aperta.
+[35.di] È una vecchia storia, ma i giornali {ne} parlano ogni estate.
+
+## Parole: I giornali
+sotto: Titoli, fonti e cruciverba
+
+### Elenco
+il quotidiano | daily newspaper | nome | Esce ogni giorno. *Il settimanale* ogni settimana, *il mensile* ogni mese.
+la notizia | news, piece of news | nome | *Una notizia, due notizie*: si conta! *La stampa* dà le notizie.
+l'edicola | newsstand | nome | Vende giornali, figurine, biglietti dell'autobus. In spagnolo «kiosco».
+il titolo | headline; title | nome | Attenzione: *il titolo di studio* è il diploma o la laurea.
+la fonte | source | nome | *La fonte di una notizia*, e quella dell'acqua in montagna. Femminile.
+il giornalista | journalist | nome | *Il giornalista, la giornalista; i giornalisti, le giornaliste*.
+pubblicare | to publish | verbo | *Un articolo pubblicato ieri*. Chi pubblica libri è *la casa editrice*.
+abbonarsi a | to subscribe to | verbo | *Mi sono abbonata **a** una rivista.* Il nome: *l'abbonamento*, anche quello dell'autobus.
+la cronaca | news, local news | nome | *La cronaca nera* racconta i delitti, *la cronaca rosa* gli amori.
+la censura | censorship | nome | Il verbo: *censurare*. Falso amico: «censure» in inglese è una critica dura.
+in prima pagina | on the front page | espressione | *Finire in prima pagina*.
+sfogliare | to leaf through | verbo | Da *il foglio*. Si sfogliano i giornali, gli album, le margherite.
+
+### Testo: Com'è nata una notizia
+Il 3 agosto un piccolo *quotidiano=il quotidiano* di provincia ha messo *in prima pagina* un *titolo=il titolo* di tre parole: «Coccodrillo nel lago». || On 3 August a small provincial daily put a three-word headline on its front page: «Crocodile in lake».
+La *fonte=la fonte*? Un signore che passava in bicicletta e credeva di averlo visto. || The source? A man cycling past who thought he'd seen it.
+
+Il giorno dopo l'*edicola=l'edicola* del paese aveva finito tutto, perfino i cruciverba. || The next day the village newsstand had sold out of everything, even the crosswords.
+Arrivarono dodici *giornalisti=il giornalista*, due televisioni e un domatore. || Twelve journalists arrived, two TV crews and an animal tamer.
+Gli alberghi, che temevano che la stagione fosse finita, erano pieni. || The hotels, which had feared the season was over, were full.
+
+Per due settimane la *cronaca=la cronaca* locale *pubblicò=pubblicare* ogni *notizia=la notizia*: un'ombra, una bolla, una papera nervosa. || For two weeks the local news published every item: a shadow, a bubble, a nervous duck.
+Centosei persone *si abbonarono=abbonarsi a* al giornale. || A hundred and six people took out a subscription.
+
+Poi un pescatore tirò su il coccodrillo. Era di gomma, con la valvola. || Then a fisherman pulled the crocodile out. It was a rubber one, with a valve.
+Il sindaco chiese al direttore di aspettare la fine di agosto. || The mayor asked the editor to wait until the end of August.
+*Censura=la censura*? «No» disse il sindaco. «Turismo.» || Censorship? «No,» said the mayor. «Tourism.»
+
+La verità uscì il 2 settembre, a pagina diciannove. || The truth came out on 2 September, on page nineteen.
+Chi *sfogliava=sfogliare* fino in fondo la trovò. Gli altri tornarono l'estate dopo, con il binocolo. || Those who leafed all the way through found it. The others came back the following summer, with binoculars.
+
+### Scelte
+[la cronaca] Nei romanzi di mia zia c'è tanta cronaca ___: delitti, veleni, cugini. | nera | grigia ; blu ; gialla || *Cronaca nera* = i delitti; *cronaca rosa* = gli amori dei famosi.
+[abbonarsi a] Mi sono abbonata ___ rivista di giardinaggio. Vivo al quinto piano. | a una | di una ; per una ; con una || *Abbonarsi a*.
+[la fonte] L'ho saputo da fonte ___: mia suocera. | sicura | certezza ; assicurata ; sicurezza || *Da fonte sicura* = da qualcuno che sa.
+[la notizia] Ho due ___ da darti, una buona e una sul gatto. | notizie | notiziari ; novelle ; nozioni || In inglese «news» non si conta, in italiano sì. *Una novella* è un racconto.
+[in prima pagina] La storia del coccodrillo è finita ___ prima pagina. | in | a ; sulla ; alla || *In prima pagina*, senza articolo.
+[il titolo] Che titolo di ___ ha? «La maturità, e molta pazienza.» | studio | scuola ; maestro ; esame || *Il titolo di studio* = il diploma, la laurea.
+[sfogliare] In sala d'attesa ___ riviste del 2009. | sfoglio | spoglio ; sbuccio ; foglia || *Spogliare* = togliere i vestiti; *sbucciare* = togliere la buccia.
+[pubblicare] Il suo primo romanzo è stato ___ da una piccola casa editrice. | pubblicato | pubblico ; pubblicitario ; editore || *Il pubblicitario* fa la pubblicità.
+[il quotidiano] È un ___: esce ogni mattina, tranne a Ferragosto. | quotidiano | settimanale ; mensile ; annuale || *Quotidiano* come aggettivo = di ogni giorno: *la vita quotidiana*.
+[la censura] Durante la dittatura la ___ tagliava gli articoli. | censura | censimento ; cintura ; cesura || *Il censimento* conta gli abitanti.
+
+### Frasi
+[il quotidiano] Mio padre legge {il quotidiano|the daily newspaper|il giornale} dalla fine, come i manga.
+[la notizia] La {notizia|news} ha fatto il giro del paese prima dell'autobus.
+[l'edicola] L'{edicola|newsstand} all'angolo adesso vende piante grasse e ricordi.
+[il titolo] Il {titolo|headline} diceva «Miracolo», l'articolo parlava di un parcheggio.
+[la fonte] Qual è {la fonte|the source}? «Mio cugino.» Allora no.
+[il giornalista] La {giornalista|journalist} mi ha fatto una domanda e ha risposto lei.
+[pubblicare] {Hanno pubblicato|to publish} la mia lettera, con sei errori nuovi.
+[abbonarsi a] {Ci siamo abbonati a/Ci siamo abbonate a|to subscribe to} una rivista di cucina e ordiniamo la pizza.
+[la cronaca] Nella {cronaca|news} locale c'è il mio gatto, terzo da sinistra.
+[la censura] La {censura|censorship} ha tagliato il bacio e lasciato la guerra.
+[in prima pagina] È finita {in prima pagina|on the front page} per una zucca di trecento chili.
+[sfogliare] {Sfogliavo|to leaf through} il giornale dal barbiere, e ho letto il mio annuncio di matrimonio.
+
+### Riserva
+[il quotidiano] Il primo {quotidiano|daily newspaper} che ho comprato parlava dello sbarco sulla Luna.
+[il quotidiano] Compra due {quotidiani|daily newspapers} di idee opposte e litiga da solo.
+[la notizia] Le brutte {notizie|news} viaggiano in aereo, quelle belle a piedi.
+[la notizia] Che bella {notizia|piece of news}, allora le nozze si fanno! O no?
+[l'edicola] Dietro {l'edicola|the newsstand} si scambiavano figurine e primi baci.
+[l'edicola] Le {edicole|newsstands} chiudono, i giornalai diventano poeti.
+[il titolo] Ho letto solo {il titolo|the headline} e sono già arrabbiatissima.
+[il titolo] Il {titolo|title} del film è più lungo della trama.
+[la fonte] Una {fonte|source} vicina al re dice che il re russa.
+[la fonte] Controlla {le fonti|the sources} prima di gridare al lupo.
+[il giornalista] I {giornalisti|journalists} aspettavano sotto la pioggia una parola: è arrivato un «no».
+[il giornalista] Da bambina intervistava le bambole, adesso è una {giornalista|journalist} famosa.
+[pubblicare] Non {pubblicare|to publish} la foto in cui dormo a bocca aperta.
+[pubblicare] Se {pubblicano|to publish} il mio romanzo, ti regalo la mia penna.
+[abbonarsi a] Per vedere la partita {si è abbonato a|to subscribe to} sei canali, e ha visto la pubblicità.
+[abbonarsi a] {Mi abbono al|to subscribe to} teatro, così esco di casa almeno otto volte.
+[la cronaca] La {cronaca|news report} della riunione di condominio sembra quella di una battaglia.
+[la cronaca] Nella {cronaca|news (section)} rosa c'è la foto di due che si odiano.
+[la censura] A tavola c'è {la censura|censorship}: vietato parlare di eredità.
+[la censura] Contro {la censura|censorship} scrivevano con il succo di limone.
+[in prima pagina] Hanno messo {in prima pagina|on the front page} il tempo, perché non era successo altro.
+[in prima pagina] Con quella faccia {in prima pagina|on the front page}, chi compra il giornale?
+[sfogliare] {Sfogliando|to leaf through (gerundio)} l'album ho scoperto che mia nonna aveva una moto.
+[sfogliare] Non leggo le istruzioni, le {sfoglio|to leaf through}, e poi piango.
+
+### Ripasso
+[57.la gaffe] Il ministro ha fatto {una gaffe|a faux pas} in diretta: ha detto la verità.
+[53.indagare] Una cronista {ha indagato|to investigate} per due anni su un ponte mai costruito.
+[53.la prova] Senza {prove|proof (plural)} è solo un pettegolezzo con la cravatta.
+[50.inquinare] L'azienda che {inquina|to pollute} il fiume paga la pubblicità a pagina tre.
+[47.la recensione] La {recensione|review} del ristorante l'ha scritta il cuoco.
+[43.sprecare] Hanno {sprecato|to waste} due pagine per il matrimonio di un cane.

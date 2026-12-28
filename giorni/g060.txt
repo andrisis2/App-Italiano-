@@ -1,0 +1,201 @@
+# Giorno 60
+img: braies
+minuti: 30
+
+## Grammatica: Se l'avessi saputo
+sotto: Il periodo ipotetico: quello che non è successo
+
+### Regola
+### Il passato che non esiste
+| *se…* | conseguenza |
+|---|---|
+| **congiuntivo trapassato** | **condizionale passato** |
+| *Se l'**avessi saputo**,* | *ti **avrei chiamato**.* |
+| *Se **fossi partita** prima,* | ***sarei arrivata** in tempo.* |
+
+Non l'ho saputo, non ti ho chiamato. È troppo tardi: per questo l'italiano usa due forme lunghe.
+
+In spagnolo «si lo hubiera sabido, te habría llamado». Attenzione: in spagnolo si può dire «te **hubiera** llamado», in italiano la conseguenza è **sempre** condizionale: ~~ti avessi chiamato~~.
+---
+### Il tipo misto
+Un errore di **ieri**, una conseguenza di **oggi**:
+
+- *Se **avessi studiato** medicina, oggi **sarei** ricca.*
+- *Se non **avesse frenato**, adesso **saremmo** all'ospedale.*
+
+Un carattere di **sempre**, una conseguenza di **ieri**:
+
+- *Se **fosse** più attento, non **sarebbe caduto**.*
+
+---
+### Senza *se*
+- ***Avessi** saputo!* (= se avessi saputo)
+- *Con più calma **avrei capito**.*
+- ***Al tuo posto avrei fatto** lo stesso.*
+
+> Nel parlato sentirai *Se lo sapevo, venivo*: imperfetto con imperfetto. Nel parlato va bene; in un esame no. Ne parliamo più avanti.
+
+### Punti
+se: *Se* + **congiuntivo trapassato**: *se avessi saputo, se fossi partita*.
+cons: La conseguenza: **condizionale passato**: *avrei chiamato, sarei venuta*.
+oggi: Un errore di ieri, conseguenza **oggi**: condizionale **presente**.
+car: Un carattere di sempre: *se **fosse** più attento…* congiuntivo **imperfetto**.
+posto: Senza *se*: *al tuo posto avrei…, con più tempo sarei…*
+poss: Ipotesi ancora **possibile**: *se avessi, verrei*.
+
+### Frasi
+[se] Se {avessi guardato|(io) guardare} lo specchietto, avrei visto la mucca.
+[cons] Se fossimo partiti alle sette, {saremmo arrivati/saremmo arrivate|(noi) arrivare} prima dell'incidente. E prima del pranzo.
+[oggi] Se tu avessi messo la cintura, adesso non {avresti|(tu) avere} quel bernoccolo.
+[car] Se mio cognato {fosse|essere, sempre} più prudente, non avrebbe battuto il record di multe.
+[posto] Al posto tuo {avrei frenato|(io) frenare}, non salutato.
+[se] Se il semaforo {fosse stato|essere} rosso, si sarebbe fermato. Forse.
+[cons] Se il cane non avesse abbaiato, nessuno {si sarebbe accorto|accorgersi} di niente.
+[oggi] Se non avessi venduto la bicicletta, oggi {sarei|(io) essere} puntuale e magra.
+[poss] Se {guidassi|(tu) guidare} più piano, vedresti anche il paesaggio.
+[se] Se voi {vi foste fermati/vi foste fermate|fermarsi} al distributore, non saremmo qui a spingere.
+[cons] Se me l'avessi detto, {sarei venuta/sarei venuto|(io) venire} a prenderti con il trattore.
+[posto] Con un po' di fortuna {avremmo trovato|(noi) trovare} parcheggio nello stesso secolo.
+[car] Se {avessi|(io) avere, sempre} il senso dell'orientamento, non sarei finita in Austria.
+[oggi] Se quel giorno non avessi perso il treno, adesso non {saremmo|(noi) essere} sposati.
+[cons] Se non fosse passato il postino, il gatto {sarebbe rimasto|rimanere} sull'albero.
+[se] Se la ruota non {si fosse bucata|bucarsi}, non avremmo mai conosciuto Ottavio.
+
+### Riserva
+[se] Se {avessimo controllato|(noi) controllare} l'olio, il motore non avrebbe cantato.
+[se] Se l'autista non {avesse dormito|dormire}, avremmo visto Bologna.
+[se] Se mia zia {fosse andata|andare} dall'oculista, non avrebbe parcheggiato nella fontana.
+[se] Se tu {avessi ascoltato|ascoltare} il navigatore, ora non saremmo in un campo di zucche.
+[se] Se i freni {avessero funzionato|funzionare}, la vetrina sarebbe ancora intera.
+[se] Se {ci fossimo conosciuti/ci fossimo conosciute|(noi) conoscersi} prima, avremmo litigato prima.
+[cons] Se avessi avuto il casco, non {ti saresti fatto/ti saresti fatta|(tu) farsi} male.
+[cons] Se l'ambulanza non fosse arrivata, l'{avrebbe curato|curare} il veterinario.
+[cons] Se avessero messo un cartello, nessuno {sarebbe caduto|cadere}. Il cartello era nella buca.
+[cons] Se non avessi gridato, voi {sareste finiti/sareste finite|finire} nel lago.
+[cons] Se avessimo avuto una torcia, {avremmo capito|(noi) capire} che spingevamo la macchina di un altro.
+[cons] Se il vigile fosse stato meno simpatico, non lo {avrei sposato|(io) sposare}.
+[oggi] Se avessero costruito il ponte, oggi non {ci sarebbe|esserci} questa coda.
+[oggi] Se da piccolo avessi mangiato gli spinaci, adesso {sposteresti|(tu) spostare} il camion da solo.
+[oggi] Se mio nonno non fosse emigrato, noi {parleremmo|parlare} ancora il dialetto.
+[oggi] Se avessi fatto benzina, ora non {staremmo|(noi) stare} contando le stelle.
+[oggi] Se la macchina non si fosse rotta, a quest'ora {mangeremmo|(noi) mangiare} il pesce, non le patatine.
+[car] Se Olga non {fosse|essere, sempre} così curiosa, non avrebbe aperto lo sportello.
+[car] Se io {sapessi|sapere, sempre} dire di no, non avrei accettato quel passaggio.
+[car] Se i cinghiali {avessero|avere, sempre} le luci, li avremmo visti.
+[car] Se tu non {fossi|essere, sempre} mio fratello, avrei già chiamato la polizia.
+[posto] Senza il tuo aiuto non {ce l'avrei fatta|(io) farcela}.
+[posto] Al posto dell'elefante {mi sarei spostata/mi sarei spostato|(io) spostarsi} anch'io.
+[posto] Con due mani in più {avreste evitato|(voi) evitare} il palo e la vergogna.
+[posto] Un altro {avrebbe pianto|piangere}, lei ha acceso la radio.
+[poss] Se {avessi|(io) avere} la patente, ti porterei al mare. Ho quella del 1974, vale?
+[poss] Se le macchine {volassero|volare}, i piccioni farebbero sciopero.
+[poss] Se tutti andassero in bicicletta, {si sentirebbero|sentirsi (loro)} gli uccelli e i polpacci.
+[poss] Se smettesse di piovere, {cambieremmo|(noi) cambiare} la ruota: abbiamo tempo fino a maggio.
+[poss] Se {trovassimo|(noi) trovare} un meccanico aperto, gli bacerei le mani.
+
+### Ripasso
+[59.modi] Se {fossi|(io) essere} in te, chiederei i danni anche alla mucca.
+[59.sono] Non so se l'assicurazione {paga/pagherà|pagare} per «incontro con cinghiale».
+[58.prpri] Credo che il camionista non ci {abbia visti/abbia viste|vedere, prima}: cantava.
+[57.av] Pensavo che il meccanico {avesse aggiustato|aggiustare, prima} tutto: aveva aggiustato il conto.
+[52.pur] Ti presto la macchina, a patto che tu non la {chiami|chiamare} «bambina».
+[48.lei] Signora, {esca|uscire} dalla macchina con calma, il lampione è già a terra.
+[37.corti] {Stammi|(tu) stare + a me} a sentire: il freno è quello in mezzo.
+[25.tempo] A piedi si va da qui al ponte {in} dieci minuti, in macchina in un'ora.
+
+## Parole: Un incidente
+sotto: Nessun ferito, tranne l'orgoglio
+
+### Elenco
+l'incidente | accident, crash | nome | *Fare un incidente, avere un incidente*. Falso amico: «incident» è un fatto qualsiasi.
+la colpa | fault, blame | nome | *È colpa tua. Dare la colpa **a** qualcuno*. In spagnolo «echar la culpa».
+investire | to run over; to invest | verbo | *Investire un pedone*, che è terribile, o *investire i risparmi*, che a volte pure.
+la frenata | braking; skid mark | nome | Da *frenare*, che conosci dalla neve.
+scontrarsi con | to crash into, to collide with | verbo | Il nome: *lo scontro*. Diverso da *incontrarsi*, ma non sempre.
+l'assicurazione | insurance | nome | *Chiamare l'assicurazione*. Il verbo: *assicurare*.
+il testimone oculare | eyewitness | nome | Chi ha visto con i suoi occhi. *Oculare* viene da *occhio*.
+il danno | damage | nome | *Pagare i danni*. L'aggettivo: *danneggiato*. In spagnolo «daño».
+la precedenza | right of way | nome | *Dare la precedenza* a chi viene da destra.
+il pedone | pedestrian | nome | Anche un pezzo degli scacchi, il primo che perdi.
+il carro attrezzi | tow truck | nome | Porta via la macchina rotta. Plurale: *i carri attrezzi*.
+per un pelo | by a hair's breadth, narrowly | espressione | *Mi ha evitato per un pelo.* In spagnolo «por un pelo».
+
+### Testo: La colpa è della papera
+@Vigile: Buongiorno. Chi mi racconta l'*incidente=l'incidente*? || Good morning. Who's going to tell me about the accident?
+@Signora in rosso: Lui non mi ha dato la *precedenza=la precedenza*! || He didn't give way to me!
+@Signore: Io ho frenato! Guardi che *frenata=la frenata*, lunga sei metri! || I braked! Look at that skid mark, six metres long!
+@Vigile: E perché ha frenato? || And why did you brake?
+@Signore: Per la papera. || For the duck.
+@Vigile: La papera. || The duck.
+@Signore: Attraversava sulle strisce, con i piccoli. Se non avessi frenato, *l'avrei investita=investire*. || It was crossing at the zebra crossing, with its little ones. If I hadn't braked, I'd have run it over.
+@Signora in rosso: E così *ci siamo scontrati=scontrarsi con*. || And so we crashed.
+@Vigile: Una papera è un *pedone=il pedone*? || Is a duck a pedestrian?
+@Signore: Se cammina… || If it's walking…
+@Vigile: Ci sono *testimoni oculari=il testimone oculare*? || Are there any eyewitnesses?
+@Edicolante: Io! La papera è passata *per un pelo*. Se il signore fosse andato più forte, adesso avremmo l'arrosto. || Me! The duck made it by a whisker. If the gentleman had been going any faster, we'd have a roast by now.
+@Vigile: *Danni=il danno*? || Damage?
+@Signora in rosso: Un faro, il paraurti e una torta alla crema. || A headlight, the bumper and a cream cake.
+@Vigile: Allora: chiamate l'*assicurazione=l'assicurazione*, io chiamo il *carro attrezzi=il carro attrezzi*. || Right: you call the insurance, I'll call the tow truck.
+@Signore: E la *colpa=la colpa*, di chi è? || And whose fault is it?
+@Vigile: Sul modulo non c'è la casella «papera». Fate voi. || There's no «duck» box on the form. You decide.
+@Signora in rosso: La torta era al limone, dicevo per dire. Ne è rimasta metà. Qualcuno ha un cucchiaino? || The cake was lemon, actually. There's half of it left. Has anyone got a teaspoon?
+
+### Scelte
+[la precedenza] Allo stop bisogna ___ la precedenza. | dare | fare ; portare ; mettere || *Dare la precedenza* a qualcuno, *avere la precedenza*.
+[la colpa] Non dare la colpa ___ cane, il cane non guida. | al | sul ; del ; nel || *Dare la colpa **a***; *è colpa **di***.
+[per un pelo] Abbiamo preso il treno per un ___. | pelo | capello ; filo ; dito || *Per un pelo*. *Essere appeso a un filo* è un'altra cosa.
+[l'incidente] Ieri ha ___ un incidente con il motorino. | avuto | preso ; messo ; dato || *Avere* o *fare un incidente*.
+[investire] Il ciclista è stato ___ da un carretto dei gelati. | investito | vestito ; invertito ; insistito || *Investire* = colpire una persona con un veicolo.
+[il carro attrezzi] È arrivato il carro ___ e ha portato via la macchina sbagliata. | attrezzi | attrezzato ; armato ; arnesi || *Il carro attrezzi*: il secondo nome non cambia mai. *Un carro armato* è della guerra.
+[scontrarsi con] Un camion si è scontrato ___ un autobus vuoto. | con | a ; di ; su || *Scontrarsi con*.
+[il danno] L'assicurazione non copre i ___ causati dagli elefanti. | danni | dadi ; dannati ; doni || *I dadi* si lanciano nei giochi, o si mettono nel brodo.
+[il testimone oculare] C'è un testimone ___? | oculare | oculista ; occhiali ; ottico || *L'oculista* cura gli occhi, *l'ottico* vende gli occhiali.
+[l'assicurazione] Ho ___ un'assicurazione per la casa. | fatto | messo ; acceso ; dato || *Fare un'assicurazione*. Un mutuo invece si *accende*.
+
+### Frasi
+[l'incidente] L'{incidente|accident} è successo davanti alla scuola guida.
+[la colpa] È {colpa|fault} del tostapane se siamo in ritardo.
+[investire] {Ha investito|to run over} un cartello che diceva «rallentare».
+[la frenata] Dopo {la frenata|the sudden braking} la nonna era sul sedile davanti.
+[scontrarsi con] In corridoio {mi sono scontrata con/mi sono scontrato con|to collide with} il mio futuro marito e il suo caffè.
+[l'assicurazione] L'{assicurazione|insurance} vuole la foto dell'asino.
+[il testimone oculare] L'unica {testimone oculare|eyewitness} portava gli occhiali da sole, di notte.
+[il danno] Il {danno|damage} è piccolo, la fattura enorme.
+[la precedenza] Alla cassa le nonne hanno {la precedenza|the right of way}, è legge non scritta.
+[il pedone] I {pedoni|pedestrians} qui attraversano come i toreri.
+[il carro attrezzi] Il {carro attrezzi|tow truck} si è fermato dietro di noi: si era rotto anche lui.
+[per un pelo] La pigna mi ha mancata {per un pelo|by a hair's breadth}.
+
+### Riserva
+[l'incidente] Dopo {l'incidente|the accident} hanno aperto insieme una gelateria.
+[l'incidente] Quasi tutti {gli incidenti|accidents} domestici cominciano con «guarda che bravo».
+[la colpa] Chi dà {la colpa|the blame} al vento, di solito ha lasciato aperta la finestra.
+[la colpa] Non è {colpa|fault} di nessuno, quindi è del più piccolo.
+[investire] Stavo per {essere investita/essere investito|to be run over} da un risciò.
+[investire] Attento, così {investi|to run over} le galline del parroco!
+[la frenata] Una {frenata|sudden braking} e tutti gli arrosti della spesa in avanti.
+[la frenata] Sull'asfalto si vede ancora {la frenata|the skid mark} del 1988.
+[scontrarsi con] Due nuvole {si sono scontrate|to collide} e piove.
+[scontrarsi con] Se {ti scontri con|to collide with} il capo in ascensore, sorridi.
+[l'assicurazione] Ho {l'assicurazione|insurance} contro tutto, tranne contro l'assicuratore.
+[l'assicurazione] Senza {assicurazione|insurance} non puoi guidare nemmeno il pensiero.
+[il testimone oculare] Tre {testimoni oculari|eyewitnesses}, quattro versioni.
+[il testimone oculare] Secondo {un testimone oculare|an eyewitness}, il ladro ha chiesto scusa.
+[il danno] Il temporale ha fatto {danni|damage (plural)} al tetto e al mio umore.
+[il danno] Chi paga {i danni|the damage (plural)}? Silenzio, e una moneta che cade.
+[la precedenza] Mi dispiace, ha {la precedenza|the right of way} la processione.
+[la precedenza] Quel signore non dà mai {la precedenza|the right of way}, nemmeno al buffet.
+[il pedone] Un {pedone|pedestrian} con quattro borse vale due motorini.
+[il pedone] La domenica il centro è tutto per {i pedoni|pedestrians} e per i piccioni.
+[il carro attrezzi] Hanno chiamato {il carro attrezzi|the tow truck}, è venuto lo zio con i buoi.
+[il carro attrezzi] È arrivata al ballo sul {carro attrezzi|tow truck}, in abito lungo.
+[per un pelo] Ho passato l'esame {per un pelo|by a hair's breadth}, e il pelo era del professore.
+[per un pelo] Ci siamo salvati {per un pelo|by a hair's breadth}: la zia voleva cantare.
+
+### Ripasso
+[59.spendere] Per la macchina {ho speso|to spend} più che per l'università.
+[56.il pericolo] Il {pericolo|danger} più grande su questa strada è mio fratello.
+[46.aggiustare] Il meccanico {aggiusta|to fix|ripara} le macchine e i cuori, i cuori gratis.
+[42.assumere] Lo zio {ha assunto|to hire} un autista che non sa guidare.
+[25.sorpassare] {Ha sorpassato|to overtake|Ha superato} un trattore, due trattori, un matrimonio.
+[24.zoppicare] {Zoppica|to limp} da giovedì, ma dice che è stata la porta.

@@ -1,0 +1,199 @@
+# Giorno 63
+img: tempio
+minuti: 30
+
+## Grammatica: Congiuntivo o indicativo?
+sotto: Italiano e spagnolo a confronto
+
+### Regola
+### Dove l'italiano vuole il congiuntivo e lo spagnolo no
+| | spagnolo | italiano |
+|---|---|---|
+| opinione | «creo que **es**» | *credo che **sia*** |
+| superlativo | «el mejor que **he visto**» | *il migliore che **abbia visto*** |
+| sembra | «parece que **está**» | *sembra che **stia*** |
+| domanda indiretta | «no sé quién **es**» | *non so chi **sia*** (o *è*) |
+| si dice | «dicen que **es**» | *si dice che **sia*** |
+
+---
+### Dove lo spagnolo vuole il congiuntivo e l'italiano no
+| | spagnolo | italiano |
+|---|---|---|
+| *quando* + futuro | «cuando **llegues**» | *quando **arriverai*** |
+| *finché* | «mientras **viva**» | *finché **vivrò*** |
+| *anche se* | «aunque **llueva**» | *anche se **piove*** |
+| *forse* | «quizás **venga**» | *forse **viene*** |
+| no + tu | «no **hables**» | *non **parlare*** |
+| *non credo di* | «no creo que **pueda**» (io) | *non credo di **potere*** |
+
+---
+### Dove sono uguali
+*Voglio che tu **venga*** «quiero que vengas» · *Spero che **stia** bene* «espero que esté bien» · *È giusto che **sappiano*** «es justo que sepan» · *Prima che **parta*** «antes de que salga» · *Se **avessi*** «si tuviera» · *Cerco uno che **parli*** «busco a alguien que hable»
+
+> E una conseguenza che inganna: «si hubiera sabido, **hubiera** venido» → *se avessi saputo, **sarei** venuta*.
+
+### Punti
+opin: *Credo, penso, sembra, si dice che*: **congiuntivo**, diverso dallo spagnolo.
+sup: *Il migliore che, l'unico che*: **congiuntivo**.
+quando: *Quando, finché, appena* + futuro: **indicativo**.
+anche: *Anche se, forse*: **indicativo**.
+neg: *Non* + infinito con *tu*: *non parlare*.
+ug: Uguale allo spagnolo: volontà, *prima che, se avessi…*
+
+### Frasi
+[opin] Credo che mio nonno {abbia portato|portare, prima} più libri che camicie.
+[quando] Quando {imparerai/impari|(tu) imparare} il dialetto, i vicini ti saluteranno due volte.
+[sup] È la minestra più buona che io {abbia mai mangiato|mai mangiare, prima}, ed era solo acqua e nostalgia.
+[anche] Anche se {vivo|(io) vivere} qui da vent'anni, conto ancora nella mia lingua.
+[neg] {Non dimenticare|(tu) non dimenticare} le tue canzoni, mi disse sulla porta.
+[ug] La madre voleva che lui {scrivesse|scrivere} ogni domenica, e ogni domenica scriveva «sto bene».
+[opin] Sembra che qui tutti {cenino|cenare} alle otto: a quell'ora io faccio merenda.
+[anche] Forse {torneremo/torniamo|(noi) tornare}, forse no, intanto piantiamo i pomodori.
+[quando] Finché {avrò/ho|(io) avere} le chiavi della vecchia casa, sarà ancora mia.
+[ug] Prima che {partisse|(lui) partire}, la nonna gli ha cucito i soldi nella giacca.
+[sup] Era l'unico del quartiere che {sapesse|sapere} pronunciare il nostro nome.
+[opin] Si dice che a Buenos Aires la pizza {sia|essere} più alta della nostalgia.
+[neg] {Non avere|(tu) non avere} paura di sbagliare, sbagliamo tutti, in tutte le lingue.
+[ug] Se {avessi|(io) avere} due cuori, uno lo lascerei all'aeroporto.
+[quando] Appena {troverò/trovo|(io) trovare} casa, vi mando l'indirizzo e le istruzioni per il citofono.
+[anche] Anche se il documento {dice|dire} «straniera», il panettiere mi dice «cara».
+
+### Riserva
+[opin] Penso che la prima settimana {sia|essere} la più lunga, e la prima estate la più corta.
+[opin] Mi pare che il mio accento {piaccia|piacere} solo al cane del bar.
+[opin] Si dice che i nonni {siano arrivati|arrivare, prima} con una sola valigia: mio nonno con due galline.
+[opin] Credo che voi {capiate|capire} più di quanto dite.
+[opin] Sembra che l'ufficio {abbia perso|perdere, prima} la mia pratica, non la mia pazienza.
+[opin] Non so che cosa {sia/è|essere} «casa», ma ha odore di cipolla fritta.
+[sup] È il viaggio più lungo che mia madre {abbia fatto|fare, prima}: dal cortile all'altro oceano.
+[sup] Sei la prima persona che mi {chieda|chiedere} come sto e aspetti la risposta.
+[sup] È la parola più bella che io {conosca|conoscere} in italiano: «magari».
+[sup] Era la lettera più triste che {avesse|avere} mai ricevuto, e la firmava il gatto.
+[quando] Quando {avrò/ho|(io) avere} la cittadinanza, piangerò in due lingue.
+[quando] Finché {ci saranno/ci sono|esserci (plurale)} le telefonate della domenica, non siamo lontani.
+[quando] Quando i figli {cresceranno/crescono|crescere}, chiederanno da dove veniamo: preparate l'atlante.
+[quando] Appena {avremo/abbiamo|(noi) avere} le ferie, porto i bambini a conoscere il fiume.
+[quando] Quando {sentirai/senti|(tu) sentire} quella canzone per strada, voltati.
+[anche] Anche se {manca|mancare} il sole, qui abbiamo trovato il pane.
+[anche] Forse un giorno {apriremo/apriamo|(noi) aprire} un ristorante che cucina la malinconia.
+[anche] Anche se {parlo|(io) parlare} bene, al telefono mi chiedono: «E la mamma non c'è?»
+[anche] Forse la frontiera {è|essere} solo una riga che qualcuno ha disegnato di fretta.
+[anche] Anche se non ci {capivamo|(noi) capire}, ridevamo delle stesse cose.
+[neg] {Non buttare|(tu) non buttare} quella foto: è l'unica con tutti dentro.
+[neg] {Non piangere|(tu) non piangere} adesso, il controllore pensa che sia per il biglietto.
+[neg] {Non tradurre|(tu) non tradurre} ogni parola, ascolta la musica.
+[neg] {Non vergognarti/Non ti vergognare|(tu) non vergognarsi} del tuo accento: è una mappa.
+[neg] {Non chiudere|(tu) non chiudere} la valigia, ci manca il formaggio di zia.
+[ug] Spero che la lettera {arrivi|arrivare} prima di me.
+[ug] È giusto che i figli {conoscano|conoscere} la strada dei padri.
+[ug] Cercavano qualcuno che {traducesse|tradurre}, e hanno chiamato una bambina di nove anni.
+[ug] Se non {avesse perso|(lui) perdere, prima} la nave, io sarei brasiliana.
+[ug] Volevo che mia madre {vedesse|vedere} la neve, e lei ha messo gli occhiali da sole.
+
+### Ripasso
+[62.dub] Dubito che un timbro {possa|potere} dire chi sono.
+[62.pass] Si chiedevano che cosa {ci fosse|esserci} dopo l'oceano: c'era un altro ufficio.
+[60.cons] Se fossero rimasti, noi {saremmo nati/saremmo nate|(noi) nascere} con un altro nome.
+[57.stesso] Credevo che l'inverno {durasse|durare, in quel momento} tre mesi. Ingenua.
+[52.ben] Benché {avesse|(lui) avere} nostalgia, non lo scriveva mai.
+[45.princ] Quando troveremo una casa grande, {inviteremo|(noi) invitare} tutto il paese.
+[43.fut] Promise che {sarebbe tornato|(lui) tornare} per la vendemmia.
+[22.ire] Nel 1901 {partirono|partire (passato remoto, loro)} in dodici da un paese di venti.
+
+## Parole: Migrazione
+sotto: Una storia inventata, come tante vere
+
+### Elenco
+l'immigrato | immigrant | nome | Chi *arriva*. *L'emigrato* è chi *è partito*: la stessa persona, da due porti diversi.
+il confine | border | nome | *Passare il confine*. Anche *la frontiera*. *Senza confini* = senza limiti.
+integrarsi | to integrate, to fit in | verbo | *Integrarsi **in** un Paese*.
+il permesso di soggiorno | residence permit | nome | Il documento della questura per chi viene da fuori dall'Unione europea.
+le radici | roots | nome | Quelle dell'albero e quelle della famiglia. Singolare *la radice*. Il contrario di *sradicato*.
+straniero | foreign | aggettivo | *Una lingua straniera*. Come nome: *lo straniero*. In spagnolo «extranjero». Lo *strano* è un altro.
+il rifugiato | refugee | nome | Chi scappa da una guerra o da un pericolo e chiede protezione.
+accogliere | to welcome, to take in | verbo | Si coniuga come *cogliere*: *accolgo, accolto*. Il nome: *l'accoglienza*.
+la madrelingua | native language; native speaker | nome | *La mia madrelingua è…* e *Sono di madrelingua…* In spagnolo «lengua materna».
+raggiungere | to join; to reach | verbo | *La moglie l'ha raggiunto dopo due anni.*
+il ricongiungimento familiare | family reunification | nome | Parola lunghissima degli uffici: far venire la propria famiglia.
+sentirsi a casa | to feel at home | espressione | *Qui mi sento a casa.*
+
+### Testo: La chiave di Tamar
+Tamar arrivò a Bari una mattina di novembre, con un *permesso di soggiorno=il permesso di soggiorno* in tasca e una chiave al collo. || Tamar arrived in Bari one November morning, with a residence permit in her pocket and a key round her neck.
+Era la chiave di casa sua, a Kutaisi, in Georgia. || It was the key to her house, in Kutaisi, in Georgia.
+Aveva passato tre *confini=il confine* e nessuno le aveva chiesto che cosa apriva. || She had crossed three borders and nobody had asked her what it opened.
+
+Trovò lavoro da una vecchia signora, Teresa, che era stata *straniera=straniero* anche lei: vent'anni in Belgio, dove il marito era minatore. || She found work with an old lady, Teresa, who had been a foreigner herself: twenty years in Belgium, where her husband was a miner.
+«Sui cartelli scrivevano: non si affitta agli italiani» raccontava. || «The signs said: no letting to Italians,» she used to say.
+«Eravamo *immigrati=l'immigrato* anche noi. Poi una vicina ci *ha accolti=accogliere* con una zuppa. Orribile. Non l'ho mai dimenticata.» || «We were immigrants too. Then a neighbour welcomed us with a soup. Horrible. I've never forgotten it.»
+
+La sera Teresa correggeva i verbi e Tamar le insegnava a fare i ravioli georgiani. || In the evenings Teresa corrected her verbs and Tamar taught her to make Georgian dumplings.
+La loro *madrelingua=la madrelingua* era diversa, la fame uguale. || Their native languages were different, their appetite the same.
+
+Al piano di sotto viveva Yusuf, un *rifugiato=il rifugiato*, che non parlava con nessuno. Tamar gli lasciava un piatto davanti alla porta. || On the floor below lived Yusuf, a refugee, who spoke to no one. Tamar would leave a plate outside his door.
+Dopo un mese il piatto tornò pieno. *Integrarsi=integrarsi*, disse Teresa, comincia così. || After a month the plate came back full. That, said Teresa, is how fitting in begins.
+
+Ci vollero tre anni per il *ricongiungimento familiare=il ricongiungimento familiare*. || Family reunification took three years.
+Quando il figlio la *raggiunse=raggiungere*, aveva già i baffi. || When her son joined her, he already had a moustache.
+Tamar appese la chiave al muro della cucina. || Tamar hung the key on the kitchen wall.
+«Non la porti più?» chiese Teresa. || «Aren't you wearing it any more?» asked Teresa.
+«Le *radici=le radici* sono lì. Ma qui *mi sento a casa=sentirsi a casa*: ho anche litigato con l'amministratore.» || «My roots are there. But I feel at home here: I've even had a row with the building manager.»
+
+### Scelte
+[accogliere] Ci hanno ___ con una torta e la banda. | accolti | raccolti ; colti ; accorti || *Raccogliere* da terra, *cogliere* un fiore, *accogliere* un ospite.
+[il confine] Il paese è proprio ___ confine con la Svizzera. | al | col ; dal ; del || *Al confine con*. Si dice anche *sul confine*.
+[sentirsi a casa] Dopo un anno ___ sento a casa. | mi | ci ; lo ; io || *Sentirsi a casa*: *mi sento, ti senti, si sente*.
+[la madrelingua] È un'insegnante di ___ francese. | madrelingua | lingua ; linguaggio ; idioma || *Di madrelingua* + lingua. *Il linguaggio* è un modo di parlare: *il linguaggio dei segni*.
+[straniero] È più facile imparare una lingua ___ da piccoli. | straniera | strana ; esterna ; estera || *Una lingua straniera*. *Estero* si usa per la politica e la stampa: *il ministro degli Esteri*.
+[le radici] Quell'albero ha messo ___ sotto la cucina. | radici | radio ; ricerche ; ramo || *Mettere radici*: gli alberi e le persone.
+[il permesso di soggiorno] Devo ___ il permesso di soggiorno: scade a marzo. | rinnovare | rinunciare ; riprovare ; ripassare || *Rinnovare* un documento = farlo di nuovo valido.
+[integrarsi] Non è facile integrarsi ___ un paese dove tutti sono cugini. | in | a ; su ; di || *Integrarsi in* un posto, *con* le persone.
+[il rifugiato] Ha ottenuto lo status di ___. | rifugiato | rifugio ; rifiuto ; refuso || *Il rifugio* è in montagna, *il rifiuto* nel cassonetto, *il refuso* è un errore di stampa.
+[raggiungere] Voi andate, io vi ___ dopo. | raggiungo | aggiungo ; giungo ; congiungo || *Raggiungere* è diretto: *vi raggiungo*. *Aggiungere* il sale.
+
+### Frasi
+[l'immigrato] Molti {immigrati|immigrants} aprono un negozio che chiude quando gli altri aprono.
+[il confine] La mucca ha passato {il confine|the border|la frontiera} senza documenti.
+[integrarsi] {Mi sono integrata/Mi sono integrato|to integrate}: mi lamento del tempo e dell'autobus.
+[il permesso di soggiorno] Ha incorniciato il primo {permesso di soggiorno|residence permit}, quello con gli occhi chiusi.
+[le radici] Ho {radici|roots} in tre Paesi e le scarpe sempre vicino alla porta.
+[straniero] Una moneta {straniera|foreign} nella fontana vale lo stesso desiderio.
+[il rifugiato] Tra {i rifugiati|the refugees} c'era un violinista senza violino.
+[accogliere] Il paese {ha accolto|to welcome} venti famiglie, e la scuola non ha chiuso.
+[la madrelingua] La sua {madrelingua|native language} ha undici parole per dire «neve».
+[raggiungere] Mio padre {ci ha raggiunti/ci ha raggiunte|(us) to join} a Natale, con un baule di marmellate.
+[il ricongiungimento familiare] Per {il ricongiungimento familiare|family reunification} servono casa, reddito e santi in paradiso.
+[sentirsi a casa] {Mi sono sentita a casa/Mi sono sentito a casa|to feel at home} quando mi hanno sgridata.
+
+### Riserva
+[l'immigrato] Il nonno era {un immigrato|an immigrant} a Zurigo, e un signore al paese.
+[l'immigrato] I figli degli {immigrati|immigrants} traducono le bollette ai genitori.
+[il confine] Al {confine|border} ci hanno chiesto se avevamo formaggi: ne avevamo.
+[il confine] La sua fantasia non ha {confini|borders|limiti}, il suo conto sì.
+[integrarsi] Per {integrarsi|to integrate} ha imparato a bere il caffè in piedi.
+[integrarsi] I nuovi vicini {si sono integrati|to integrate} in fretta: hanno già due nemici.
+[il permesso di soggiorno] Il {permesso di soggiorno|residence permit} è arrivato, scade domani.
+[il permesso di soggiorno] In questura, per {il permesso di soggiorno|the residence permit}, ho fatto amicizia con mezzo mondo.
+[le radici] Se tagli {le radici|the roots}, l'albero cade in ogni lingua.
+[le radici] La carota è {una radice|a root}, e anche il mio cognome.
+[straniero] Parla quattro lingue {straniere|foreign} e russa in italiano.
+[straniero] Uno {straniero|foreigner} mi ha indicato la strada di casa mia.
+[il rifugiato] La nonna ha ospitato {un rifugiato|a refugee} nel '44, e non lo disse a nessuno.
+[il rifugiato] La {rifugiata|(female) refugee} insegnava matematica, ora anche a noi.
+[accogliere] {Accoglieteli|(voi) to welcome (+ them)} con un sorriso e una coperta.
+[accogliere] Mia zia {accoglie|to take in} gatti, piante e cugini in crisi.
+[la madrelingua] Cercano {una madrelingua|a native speaker (woman)} per le lezioni di conversazione.
+[la madrelingua] Il pappagallo è di {madrelingua|native language} veneta.
+[raggiungere] {Raggiungetemi|(voi) to join (+ me)} al bar, vi conviene.
+[raggiungere] La neve {ha raggiunto|to reach} il primo piano, entriamo dalla finestra.
+[il ricongiungimento familiare] Dopo {il ricongiungimento familiare|family reunification} erano in sette in due stanze, felici e stretti.
+[il ricongiungimento familiare] La pratica per {il ricongiungimento familiare|family reunification} pesa quanto il bambino.
+[sentirsi a casa] {Sentitevi a casa|(voi, imperative) to feel at home}: i piatti sono da lavare.
+[sentirsi a casa] {Ci sentiamo a casa|to feel at home} solo dove sappiamo dov'è lo zucchero.
+
+### Ripasso
+[62.condividere] {Condividevano|to share} una stanza, una bicicletta e un cappotto.
+[55.la cornice] Nella {cornice|frame} c'è la nave, non i parenti.
+[49.allevare] La zia {ha allevato|to raise|ha cresciuto} i figli di tutti quelli che erano partiti.
+[48.la cittadinanza] Ha chiesto {la cittadinanza|citizenship} e le hanno chiesto di cantare l'inno.
+[43.il destino] Era {destino|destiny}: due paesi vicini, conosciuti a Toronto.
+[22.la nostalgia] La domenica pomeriggio {la nostalgia|homesickness} bussa due volte.
