@@ -139,3 +139,8 @@ cyclette
 screenshot
 social
 dispiacciono
+part
+sitter
+ida
+sedessi
+termos

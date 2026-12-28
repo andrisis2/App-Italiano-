@@ -1,0 +1,200 @@
+# Giorno 41
+img: trevi
+minuti: 30
+
+## Grammatica: Sarà stanco
+sotto: Il futuro, e il futuro per immaginare
+
+### Regola
+### Come si fa
+Un solo sistema per tutti: l'infinito senza la *-e*, e ***-ò, -ai, -à, -emo, -ete, -anno***. Nei verbi in **-are** la *a* diventa **e**.
+
+| | parlare | credere | dormire |
+|---|---|---|---|
+| io | *parl**erò*** | *creder**ò*** | *dormir**ò*** |
+| lui, lei | *parl**erà*** | *creder**à*** | *dormir**à*** |
+| noi | *parl**eremo*** | *creder**emo*** | *dormir**emo*** |
+| loro | *parl**eranno*** | *creder**anno*** | *dormir**anno*** |
+
+**Gli irregolari** perdono una vocale: *avere **avrò**, andare **andrò**, potere **potrò**, dovere **dovrò**, sapere **saprò**, vedere **vedrò**, vivere **vivrò***.
+
+O raddoppiano la **r**: *venire **verrò**, volere **vorrò**, tenere **terrò**, rimanere **rimarrò**, bere **berrò***.
+
+E restano in *-a-*: *fare **farò**, dare **darò**, stare **starò***. *Essere*: ***sarò***.
+---
+### Le ipotesi
+Il futuro serve anche per **immaginare il presente**. Non so, ma penso di sì:
+
+- *Dove **sarà** Luca?* — *Mah, **dormirà**.*
+- *Quanti anni **avrà**?* — *Ne **avrà** quaranta.*
+
+È come in spagnolo: «estará durmiendo». In inglese: «he must be sleeping».
+
+E il **futuro composto** immagina il **passato**: *Non risponde: **avrà dimenticato** il telefono. **Sarà uscita**.*
+---
+### Quando il futuro non serve
+Per i programmi sicuri basta il presente: *Domani **parto***. Il futuro è per le previsioni, le promesse, le ipotesi: *Un giorno **torneremo***.
+
+> *-care, -gare* tengono il suono: *cercare → cer**ch**erò, pagare → pa**gh**erò*. *-ciare, -giare* perdono la *i*: *cominciare → comin**c**erò, mangiare → man**g**erò*.
+
+### Punti
+reg: Regolari: *-are* e *-ere* hanno la **e**: *parlerò, crederò*; *-ire* la **i**: *dormirò*.
+irr: Irregolari: perdono una vocale (*avrò, andrò, potrò*) o raddoppiano la r (*verrò, vorrò, berrò*).
+ort: *-care, -gare* con la **h**: *cercherò, pagherò*; *-ciare, -giare* senza la **i**: *comincerò, mangerò*.
+ipo: Immagini il **presente**: futuro semplice. *Sarà stanco, avrà fame*.
+comp: Immagini il **passato**: futuro composto. *Avrà dimenticato, sarà uscita*.
+pres: Un programma sicuro: basta il **presente**.
+
+### Frasi
+[ort] Secondo il telegiornale domani {nevicherà|nevicare} anche al mare.
+[irr] Nel pomeriggio {verrà|venire} giù tanta acqua che servirà una barca.
+[ipo] Il cielo è verde: che ora {sarà|essere}?
+[comp] Le strade sono bagnate: {avrà piovuto/sarà piovuto|piovere} stanotte.
+[ort] Se continua così, {cercheremo|(noi) cercare} casa in Norvegia.
+[irr] Domenica {potremo|(noi) potere} mangiare fuori, ombrello permettendo.
+[ipo] Il nonno guarda il cielo da un'ora: {avrà|avere} un dubbio.
+[reg] Il vento {porterà|portare} via i panni e qualche vicino.
+[pres] Stasera {ceniamo|(noi) cenare} da mia zia alle otto, è già tutto deciso.
+[comp] Marta non risponde: {sarà uscita|uscire} senza telefono.
+[irr] {Vedrai|(tu) vedere} che per il matrimonio esce il sole.
+[ort] Con questo caldo {mangerò|(io) mangiare} solo anguria fino a settembre.
+[ipo] Suona il campanello: {saranno|essere} i vicini, vogliono l'ombrellone.
+[reg] Le temperature {scenderanno|scendere} di dieci gradi, e noi con loro.
+[comp] La finestra sbatte: qualcuno l'{avrà lasciata|lasciare} aperta.
+[irr] Domani {dovrai|(tu) dovere} metterti due maglioni.
+
+### Riserva
+[reg] La nebbia {coprirà|coprire} tutta la pianura, e il mio profilo migliore.
+[reg] Mia madre dice che la pioggia {finirà|finire} quando finirà.
+[reg] Il sole {tramonterà|tramontare} alle nove, noi molto prima.
+[reg] Al Nord {soffieranno|soffiare} venti forti, legate le sedie.
+[irr] Con questa neve i bambini non {andranno|andare} a scuola, e festeggeranno.
+[reg] Non preoccuparti, il temporale {passerà|passare} in un'ora.
+[irr] Quando {vorrai|(tu) volere} uscire, avrà già smesso.
+[irr] Oggi {berremo|(noi) bere} tre litri d'acqua a testa.
+[irr] Con quaranta gradi {rimarrò|(io) rimanere} in cantina con le patate.
+[irr] I turisti non {sapranno|sapere} dove mettersi, l'ombra è finita.
+[irr] {Faremo|(noi) fare} un pupazzo di neve o una guerra?
+[irr] Tra cent'anni qui si {vivrà|vivere} in costume tutto l'anno.
+[irr] Se tutti vanno al mare, chi {terrà|tenere} i gatti?
+[ort] Chi {pagherà|pagare} l'ombrello che ti ho perso?
+[ort] La pioggia {comincerà|cominciare} proprio quando esci tu.
+[ort] Con questo vento {parcheggerò|(io) parcheggiare} lontano dagli alberi.
+[ort] Ti {mancherà|mancare} la nebbia, quando vivrai ai Caraibi. Forse no.
+[ort] {Lasceremo|(noi) lasciare} le scarpe bagnate davanti alla stufa.
+[ipo] Quanto {farà|fare} freddo lassù? Il cane non vuole scendere dalla macchina.
+[ipo] I pinguini {avranno|avere} freddo ai piedi?
+[ipo] Quella nuvola {peserà|pesare} tonnellate, e sta proprio sopra il mio bucato.
+[ipo] Che tempo {ci sarà|esserci} adesso a Lisbona?
+[ipo] {Starà|stare} dormendo: con la pioggia mio marito dorme come un orso.
+[comp] I pomodori sono neri: {avranno preso|prendere} troppa acqua.
+[comp] Gli escursionisti sono in ritardo: {si saranno fermati|fermarsi} al rifugio.
+[comp] Il gatto è zuppo, {sarà caduto|cadere} nella fontana.
+[comp] L'aereo non è ancora partito: {avranno trovato|trovare} ghiaccio sulle ali.
+[comp] Hai i capelli dritti: {avrai preso|(tu) prendere} un bello spavento con quel fulmine.
+[pres] Domani mattina {parto|(io) partire} alle sei, con qualsiasi tempo.
+[pres] Sabato {andiamo|(noi) andare} allo stadio, abbiamo già i biglietti.
+[pres] Il corso di vela {comincia|cominciare} lunedì alle tre: c'è scritto qui.
+
+### Ripasso
+[40.piac] Mi {servono|servire} gli stivali, ma sono nel furgone di Ivo.
+[39.pass] Le previsioni non mi {sono sembrate|sembrare (passato prossimo)} chiare: «sole con ombrello».
+[38.farc] Con questo caldo non {ce la faccio|(io) farcela} a lavorare.
+[37.lei] Signora, {si copra|(Lei) coprirsi}, tira un vento terribile.
+[35.quant] Ombrelli? {Ne} ho persi quattro da ottobre.
+[28.in] È passato dal sole alla grandine {in} cinque minuti.
+[23.se] Nel gennaio del 1709 il freddo {prese|prendere} tutti di sorpresa: gelò persino la laguna.
+[12.gior] {Il lunedì|lunedì} piove sempre, è una legge della natura.
+
+## Parole: Che tempo fa
+sotto: Previsioni, temporali e meteorologi pentiti
+
+### Elenco
+le previsioni | forecast | nome | *Le previsioni del tempo*, o *il meteo*. In spagnolo «pronóstico».
+il temporale | thunderstorm | nome | Con *tuoni* e *fulmini*. Falso amico: «temporal» in inglese è un'altra cosa.
+nuvoloso | cloudy | aggettivo | Da *la nuvola*. *Il cielo è coperto* = tutto grigio.
+l'afa | mugginess, sultry heat | nome | Caldo umido, senza vento. *Che afa!* L'aggettivo è *afoso*.
+la grandine | hail | nome | Palline di ghiaccio. Il verbo: *grandina*. In spagnolo «granizo».
+gelare | to freeze | verbo | *Il lago è gelato. Si gela!* = fa freddissimo.
+peggiorare | to get worse | verbo | Il contrario di *migliorare*. *Il tempo peggiora*.
+sereno | clear (sky); calm | aggettivo | *Cielo sereno*. E una persona *serena* è tranquilla.
+schiarire | to clear up; to lighten | verbo | *Il cielo si schiarisce*. Il nome è *la schiarita*.
+bagnato fradicio | soaking wet | espressione | Anche *zuppo*. *Sono bagnata fradicia*.
+l'ombra | shade, shadow | nome | *All'ombra* si sta freschi. In spagnolo «sombra».
+la pozzanghera | puddle | nome | I bambini ci saltano dentro, gli adulti ci cadono.
+
+### Testo: Il tempo di domani (forse)
+Buonasera. Al Nord domani cielo *nuvoloso*, con *temporali=il temporale* nel pomeriggio e possibile *grandine=la grandine* sulle vigne e sulle automobili appena lavate. || Good evening. In the North tomorrow, cloudy skies, with thunderstorms in the afternoon and possible hail on vineyards and freshly washed cars.
+In montagna la notte *gelerà=gelare*: chi ha lasciato fuori i gerani li saluti. || In the mountains it will freeze overnight: anyone who has left their geraniums out should say goodbye to them.
+
+Al Centro tempo variabile. || Variable weather in central regions.
+Uscirete con il sole, tornerete *bagnati fradici=bagnato fradicio*. || You will go out in sunshine and come home soaking wet.
+A Roma le *pozzanghere=la pozzanghera* resteranno profonde e i romani puntuali nel lamentarsene. || In Rome the puddles will stay deep, and the Romans punctual in complaining about them.
+
+Al Sud e sulle isole cielo *sereno* e *afa=l'afa*: trentasei gradi all'*ombra=l'ombra*, se la trovate. || In the South and on the islands, clear skies and sultry heat: thirty-six degrees in the shade, if you can find any.
+A Catania si potrà cuocere un uovo sul cofano. || In Catania you'll be able to cook an egg on a car bonnet.
+
+Tendenza: nel fine settimana il tempo *peggiorerà=peggiorare*, naturalmente, e lunedì *si schiarirà=schiarire*. || Outlook: over the weekend the weather will get worse, naturally, and on Monday it will clear up.
+Ieri avevo detto «sole» e mia madre ha steso le lenzuola. || Yesterday I said «sunshine» and my mother hung out the sheets.
+Oggi non mi parla. || Today she isn't speaking to me.
+Queste sono solo *previsioni=le previsioni*, mamma. Buonanotte. || These are only forecasts, Mum. Good night.
+
+### Scelte
+[le previsioni] Le previsioni ___ pioggia per tutto il fine settimana. | danno | tirano ; fanno ; lasciano || *Le previsioni danno pioggia, danno sole*.
+[l'ombra] Ci sono trenta gradi ___ ombra. | all' | nell' ; dell' ; dall' || *All'ombra*, e *al sole*, *al buio*, *al freddo*.
+[il temporale] Sta per ___ un temporale: guarda che cielo! | arrivare | cadere ; crollare ; precipitare || Un temporale *arriva* o *scoppia*. Cade la pioggia.
+[gelare] Chiudi la finestra, qui dentro si ___! | gela | nevica ; raffredda ; sventola || *Si gela!* = fa freddissimo.
+[la grandine] La grandine ha ___ il raccolto e il tetto della macchina. | rovinato | cotto ; piovuto ; sciolto || La grandine *rovina*; il sole la *scioglie*.
+[bagnato fradicio] È tornata a casa bagnata ___. | fradicia | marcia ; fresca ; liquida || *Bagnato fradicio* è una coppia fissa, come *innamorato cotto* e *stanco morto*.
+[nuvoloso] Domani cielo ___, con qualche schiarita. | nuvoloso | nuvola ; annuvolare ; nebbia || L'aggettivo da *nuvola* è *nuvoloso*, da *nebbia* è *nebbioso*, da *afa* è *afoso*.
+[peggiorare] Il tempo sta ___: rientriamo. | peggiorando | peggiore ; peggio ; pessimo || *Peggiorare* è il verbo; *peggiore* e *pessimo* sono aggettivi, *peggio* è un avverbio.
+[sereno] È stato un fulmine a ciel ___. | sereno | chiaro ; pulito ; azzurro || *Un fulmine a ciel sereno* = una notizia che nessuno aspettava.
+[l'afa] Che ___ oggi: trentacinque gradi e neanche un filo di vento! | afa | brezza ; grandine ; nebbia || *L'afa* è il caldo umido e fermo. *La brezza* è un vento leggero.
+
+### Frasi
+[le previsioni] Le {previsioni|forecast} dicevano sole: ho i calzini pieni d'acqua.
+[il temporale] Durante {il temporale|the thunderstorm} il cane si nasconde sotto di me, e io sotto il cane.
+[nuvoloso] Il cielo è {nuvoloso|cloudy} e il mio umore coperto.
+[l'afa] A Milano, d'agosto, {l'afa|the mugginess} e io, sole in tutta la città.
+[la grandine] La {grandine|hail} era grossa come noci, dice mio zio. Quindi come piselli.
+[gelare] Quest'inverno {è gelata|to freeze} la fontana, con dentro un pallone.
+[peggiorare] La cucina di mia cugina {peggiora|to get worse} ogni anno, che tenacia.
+[sereno] Dopo il divorzio è molto più {sereno|calm}.
+[schiarire] Dopo la pioggia il cielo si è {schiarito|to clear up} di colpo.
+[bagnato fradicio] Il postino è arrivato {bagnato fradicio|soaking wet|zuppo}, con le lettere d'amore ormai blu.
+[l'ombra] Ho messo la sdraio all'{ombra|shade} e l'ombra se n'è andata.
+[la pozzanghera] Mia nipote non salta {le pozzanghere|puddles}, ci si siede.
+
+### Riserva
+[le previsioni] Guardi {le previsioni|the forecast} o guardi le rondini?
+[le previsioni] Secondo {le previsioni|the forecast} doveva nevicare: siamo in costume.
+[il temporale] È scoppiato {un temporale|a thunderstorm} proprio al momento del «sì».
+[il temporale] I {temporali|thunderstorms} estivi durano poco e rovinano tutto.
+[nuvoloso] Domani sarà {nuvoloso|cloudy}, dopodomani anche, prendi un libro.
+[nuvoloso] In una giornata {nuvolosa|cloudy} le foto vengono meglio.
+[l'afa] Con {l'afa|the mugginess} il gelato vive quaranta secondi.
+[l'afa] Che {afa|mugginess}! Anche le statue sudano.
+[la grandine] Abbiamo coperto la macchina con i materassi per {la grandine|the hail}.
+[la grandine] La {grandine|hail} ha bucato l'ombrellone e l'orgoglio di papà.
+[gelare] Se stanotte {gela|to freeze}, addio limoni.
+[gelare] Ho le mani {gelate|to freeze}, prestami le tasche.
+[peggiorare] Se la tosse {peggiora|to get worse}, chiami il medico.
+[peggiorare] Le cose possono sempre {peggiorare|to get worse}: può arrivare tuo cugino.
+[sereno] È una bambina {serena|calm}, dorme anche con la banda sotto casa.
+[sereno] Con il cielo {sereno|clear} da qui si vede la Corsica.
+[schiarire] Appena {schiarisce|to clear up}, usciamo a fotografare l'arcobaleno.
+[schiarire] Si è {schiarita|to lighten} i capelli e adesso sembra sua sorella.
+[bagnato fradicio] Eravamo {bagnati fradici|soaking wet|zuppi} e felicissimi.
+[bagnato fradicio] La gatta è {bagnata fradicia|soaking wet|zuppa} e dà la colpa a me.
+[l'ombra] In quella piazza c'è {l'ombra|shade} di un albero solo, e trenta persone sotto.
+[l'ombra] Il bambino ha paura della sua {ombra|shadow}.
+[la pozzanghera] Un camion è passato sulla {pozzanghera|puddle}: ecco perché sono marrone.
+[la pozzanghera] Nella {pozzanghera|puddle} si specchia tutto il campanile.
+
+### Ripasso
+[40.conveniente] Un ombrello più {conveniente|good value|economico}, per favore: dura comunque un giorno.
+[39.arrossire] Il sole tramonta e il mare {arrossisce|to blush}.
+[37.il marciapiede] Il {marciapiede|pavement} è ghiacciato, cammina come un pinguino.
+[34.la sfortuna] Che {sfortuna|bad luck}, piove solo sul nostro tavolo.
+[25.il guasto] La pioggia ha causato {un guasto|a fault} alla linea elettrica.
+[17.scottarsi] Anche con le nuvole {ti scotti|to get sunburnt}, mettiti la crema.

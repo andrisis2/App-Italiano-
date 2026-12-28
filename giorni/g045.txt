@@ -1,0 +1,206 @@
+# Giorno 45
+img: cinqueterre
+minuti: 30
+
+## Grammatica: Quando arriverai
+sotto: Il futuro dove lo spagnolo vuole il congiuntivo
+
+### Regola
+### Quando arriverai, non «cuando llegues»
+In spagnolo, se *quando* parla del futuro, arriva il congiuntivo. In inglese, il presente. In italiano **il futuro**, in tutte e due le parti:
+
+| | |
+|---|---|
+| spagnolo | «cuando **llegues**, llámame» |
+| inglese | «when you **arrive**, call me» |
+| italiano | *quando **arriverai**, chiamami* |
+
+Lo stesso vale per ***appena, finché, dopo che, chi, quello che*** (con *finché* a volte trovi anche il congiuntivo):
+
+- ***Appena saprò** qualcosa, ti scrivo.*
+- ***Finché ci sarà** il sole, resteremo.*
+- ***Chi arriverà** tardi mangerà in piedi.*
+- *Fa' **quello che vorrai**.*
+
+---
+### Prima questo, poi quello
+Se un'azione deve essere **finita** prima dell'altra, c'è il **futuro anteriore**: *avrò, sarò* + participio.
+
+- *Quando **avrai finito**, usciremo.*
+- *Appena **sarò arrivata**, ti chiamo.*
+
+Lo spagnolo usa «cuando hayas terminado».
+---
+### Se
+Anche con ***se*** il futuro è possibile: ***Se pioverà**, staremo a casa*. Oggi spesso basta il presente: ***Se piove**, stiamo a casa*. Mai il congiuntivo presente.
+
+Nel parlato il presente funziona anche con *quando*: *Quando **arrivi**, chiamami*.
+
+> ***Prima che*** è l'eccezione: vuole sempre il **congiuntivo**: *prima che **parta** il treno*. Stesso soggetto: ***prima di** partire*.
+
+### Punti
+quando: *Quando, appena* + un'azione futura: **futuro**, non congiuntivo.
+finche: *Finché, chi, quello che, dove* + futuro: *finché ci sarà il sole*.
+ant: Un'azione **già finita** prima dell'altra: futuro anteriore: *quando avrai finito*.
+se: *Se* + futuro o presente, mai il congiuntivo presente.
+prima: *Prima **di*** + infinito, se la persona è la stessa.
+princ: L'altra metà della frase: anche lì il **futuro**.
+
+### Frasi
+[quando] Quando {arriveremo/arriviamo|(noi) arrivare} all'albergo, la prima doccia è mia.
+[ant] Appena {avrò trovato|(io) trovare, prima} il passaporto, potremo uscire di casa.
+[finche] Finché {ci sarà/c'è|esserci} benzina, andremo avanti.
+[se] Se {pioverà/piove|piovere} anche ad agosto, tornerò a Torino a piedi.
+[princ] Quando vedrai il mare, {dimenticherai|(tu) dimenticare} la coda.
+[prima] Prima {di} partire controlleremo il gas tre volte, come sempre.
+[quando] Appena {atterrerà/atterra|atterrare} l'aereo, tutti si alzeranno per niente.
+[ant] Quando {avrai finito|(tu) finire, prima} di fotografare il piatto, mangeremo.
+[finche] Chi {perderà/perde|perdere} la mappa pagherà la cena.
+[princ] Se troveremo un treno, {saremo|(noi) essere} lì per cena, altrimenti per colazione.
+[quando] Quando {andrai/vai|(tu) andare} a Lisbona, prendi il tram e tieni stretta la borsa.
+[ant] Dopo che {saranno partiti|partire, prima} gli ospiti, dormiremo fino a martedì.
+[finche] Dormiremo dove {ci sarà|esserci} posto, anche in macchina.
+[se] Se la guida non {verrà/viene|venire}, inventeremo la storia del castello.
+[princ] Appena avremo i biglietti, {festeggeremo|(noi) festeggiare}.
+[prima] Prima {di} scegliere l'albergo leggete le recensioni, anche quelle allegre.
+
+### Riserva
+[quando] Quando {torneremo/torniamo|(noi) tornare}, le piante saranno secche e la vicina offesa.
+[quando] Appena {potrò/posso|(io) potere}, prenderò sei mesi di ferie.
+[quando] Quando {sarai/sei|(tu) essere} in cima, mandami una foto, non trentadue.
+[quando] Quando i bambini {vedranno/vedono|vedere} la piscina, addio musei.
+[quando] Appena {aprirà/apre|aprire} il chiosco, saremo già in fila.
+[quando] Quando {farà/fa|fare} buio, accenderemo la torcia. Chi ha la torcia?
+[finche] Finché non {smetterete/smettete|(voi) smettere} di litigare, la macchina resterà ferma.
+[finche] Chi {russerà/russa|russare} dormirà sul balcone.
+[finche] Potrai mangiare tutto quello che {vorrai/vuoi|(tu) volere}, tranne i miei biscotti.
+[finche] Resteremo finché {avremo/abbiamo|(noi) avere} soldi, quindi fino a mercoledì.
+[finche] Chi {sceglierà/sceglie|scegliere} la strada si prenderà la colpa.
+[ant] Quando {avremo visitato|(noi) visitare, prima} l'ultima chiesa, ci meriteremo un gelato.
+[ant] Appena {avrò disfatto|(io) disfare, prima} la valigia, sarà ora di rifarla.
+[ant] Dopo che {avrete visto|(voi) vedere, prima} il conto, capirete perché il cameriere sorrideva.
+[ant] Quando {saremo saliti/saremo salite|(noi) salire, prima} fin lassù, scopriremo che c'era l'ascensore.
+[ant] Solo quando {sarai tornata/sarai tornato|(tu) tornare, prima}, ti dirò che cosa ha combinato il cane.
+[se] Se {perderemo/perdiamo|(noi) perdere} l'ultimo traghetto, dormiremo con i pescatori.
+[se] Se tua madre {chiamerà/chiama|chiamare}, le diremo che siamo in un monastero.
+[se] Se non {troverai/trovi|(tu) trovare} posto in albergo, vieni da noi: c'è il divano.
+[se] Se domani {ci sarà/c'è|esserci} sciopero, faremo l'autostop vestiti da sposi.
+[se] Se vi {perderete/perdete|(voi) perdersi}, cercate la torre storta.
+[prima] Prima {di} salire a bordo fatemi vedere i biglietti.
+[prima] Spegneremo tutto prima {di} uscire, tranne forse il forno.
+[prima] Prima {di} dire «conosco la strada» guarda la mappa.
+[prima] Devi fare il vaccino un mese prima {di} partire.
+[princ] Quando sarò in pensione, {girerò|(io) girare} il mondo in roulotte.
+[princ] Se l'albergo sarà brutto come nelle foto, {piangeremo|(noi) piangere} insieme.
+[princ] Appena arriveremo, i nonni ci {daranno|dare} da mangiare per due giorni.
+[princ] Finché guiderai tu, io {terrò|(io) tenere} gli occhi chiusi.
+[princ] Quando avrete visto Matera, non {vorrete|(voi) volere} più ripartire.
+[princ] Se non troverò la mia taglia di costume, {farò|(io) fare} il bagno di notte.
+
+### Ripasso
+[44.irr] Signora, {vada|andare} al binario sei, e corra.
+[44.pron] {Le} mando il programma stasera, signor Berti.
+[43.fut] Il tassista ci aveva giurato che {saremmo arrivati/saremmo arrivate|(noi) arrivare} in tempo.
+[42.des] {Vorremmo|(noi) volere} una camera con vista sul mare, non sul muro.
+[41.ipo] Questa valigia pesa: {avrai|(tu) avere} dentro anche il frigorifero!
+[33.noi] Siamo le ultime: {ci} hanno lasciate con le valigie sul marciapiede.
+[32.tempo] Il volo parte {a} mezzanotte e un quarto.
+[25.mezzi] Da qui all'isola si va {in} traghetto, o a nuoto.
+
+## Parole: Organizzare un viaggio
+sotto: Il programma, le tappe e le liti
+
+### Elenco
+la tappa | stop, stage (of a trip) | nome | *Fare tappa a Bologna*. Anche le tappe di una gara, o di questo corso.
+la meta | destination | nome | *Camminare senza meta* = senza sapere dove. L'accento cambia tutto: *la metà* è il cinquanta per cento.
+fare la valigia | to pack | espressione | Al plurale: *fare le valigie*. Il contrario è *disfare*.
+il soggiorno | stay; living room | nome | *Un soggiorno di tre notti*. Ma anche la stanza con il divano.
+l'andata e ritorno | return ticket, round trip | nome | *Un biglietto di andata e ritorno*. Il contrario è *solo andata*.
+in anticipo | early, ahead of time | espressione | *Prenotare in anticipo*. Il contrario è *in ritardo*.
+partire per | to leave for | verbo | *Parto **per** Lisbona*, non ~~a Lisbona~~. *Parto **da** Torino*.
+rilassarsi | to relax | verbo | *Rilassati!* L'aggettivo: *rilassante*. In spagnolo «relajarse».
+la guida | guide; driving | nome | Sempre femminile, anche se è un uomo: *Marco è **una** guida*.
+il cambio | change; exchange (rate) | nome | *Ho portato un cambio* = vestiti puliti. *Il cambio* del denaro, e quello della bicicletta.
+il fuso orario | time zone | nome | *Soffrire il fuso orario* = essere a pezzi dopo un volo lungo.
+stancante | tiring | aggettivo | Una cosa è *stancante*, una persona è *stanca*.
+
+### Testo: Programma definitivo (versione 7)
+Cari tutti, *partiamo per=partire per* la Sardegna venerdì. || Dear all, we leave for Sardinia on Friday.
+Vi prego di leggere fino in fondo, soprattutto tu, Bruno. || Please read to the end, especially you, Bruno.
+
+= Prima || Before
+- Le valigie *si fanno=fare la valigia* giovedì, non venerdì alle cinque del mattino. || Packing is to be done on Thursday, not at five on Friday morning.
+- Ognuno porti un *cambio=il cambio* per il traghetto: l'anno scorso il caffè ha vinto. || Everyone should bring a change of clothes for the ferry: last year the coffee won.
+- I biglietti sono di *andata e ritorno=l'andata e ritorno*. Chi litiga avrà solo l'andata. || The tickets are returns. Anyone who argues will get a one-way.
+
+= Durante || During
+Venerdì saremo al porto due ore *in anticipo*. Sì, due. || On Friday we'll be at the port two hours early. Yes, two.
+Prima *tappa=la tappa*: Alghero, *soggiorno=il soggiorno* di tre notti. Quando avremo visto le grotte, andremo al mare. || First stop: Alghero, a three-night stay. When we've seen the caves, we'll go to the beach.
+La *guida=la guida* si chiama Efisio, cammina molto e parla poco. || The guide is called Efisio; he walks a lot and says little.
+Lunedì, riposo: finché farà caldo, *ci rilasseremo=rilassarsi* sotto un albero. || Monday, rest: for as long as it's hot, we'll relax under a tree.
+Martedì, giornata *stancante*: ottocento scalini. || Tuesday, a tiring day: eight hundred steps.
+Mercoledì, passeggiata senza *meta=la meta*, che di solito finisce in gelateria. || Wednesday, a walk with no destination, which usually ends up at the ice-cream parlour.
+
+= Dopo || After
+Dormiremo. Non c'è *fuso orario=il fuso orario*, ma per zia Pina ci sarà lo stesso. || We'll sleep. There's no time difference, but for Aunt Pina there will be one all the same.
+Seguirà la versione 8. || Version 8 to follow.
+
+### Scelte
+[partire per] Domani parto ___ la Sicilia e nessuno mi ferma. | per | a ; in ; su || *Partire per*, anche con le regioni: *partire per la Sicilia*, ma *andare **in** Sicilia*.
+[la guida] ___ guida, un signore di Matera, ci ha portati in una grotta. | La | Il ; Lo ; L' || *La guida* è femminile, come *la persona, la spia, la vittima*.
+[in anticipo] Siamo ___ anticipo di un'ora: caffè? | in | con l' ; di ; da || *In anticipo, in ritardo, in orario*.
+[la tappa] Andando a Roma ___ tappa a Orvieto. | facciamo | prendiamo ; mettiamo ; diamo || *Fare tappa* **a** + città.
+[stancante] È stato un viaggio ___: quattordici ore in autobus. | stancante | stanco ; riposante ; stancato || Il viaggio è *stancante*, il viaggiatore è *stanco*.
+[il fuso orario] Dopo il volo per Tokyo ho ___ il fuso orario per una settimana. | sofferto | malato ; doluto ; soffiato || *Soffrire il fuso orario, il caldo, il solletico*: senza preposizione.
+[la meta] Giravamo per la città senza ___. | meta | metà ; metodo ; metro || *La meta* è dove vuoi arrivare, *la metà* è il cinquanta per cento.
+[il soggiorno] Buon ___! La colazione è dalle sette alle dieci. | soggiorno | permesso ; residenza ; albergo || *Buon soggiorno* lo dice chi ti dà le chiavi.
+[l'andata e ritorno] Un biglietto di ___ e ritorno per Pavia. | andata | andare ; partita ; ida || *Andata e ritorno*: in spagnolo «ida y vuelta».
+[fare la valigia] Hai già ___ la valigia? | fatto | messo ; reso ; detto || *Fare la valigia, fare il letto, fare la spesa*: *fare* è dappertutto.
+
+### Frasi
+[la tappa] Prima {tappa|stop}: il distributore. Seconda tappa: il bagno del distributore.
+[la meta] La {meta|destination} non conta, dice chi ha dimenticato la mappa.
+[fare la valigia] {Faccio la valigia|to pack} in dieci minuti e la disfo in dieci giorni.
+[il soggiorno] Il {soggiorno|stay} comprende la cena, il cane e la suocera del padrone.
+[l'andata e ritorno] Un biglietto di {andata e ritorno|return (ticket)}, anche se vorrei solo l'andata.
+[in anticipo] Mia suocera arriva sempre {in anticipo|early}, di solito di un giorno.
+[partire per] {Partiamo per|to leave for} Lecce appena il gatto esce dalla valigia.
+[rilassarsi] {Rilassati|(tu, imperative) to relax}, il pilota l'ha già fatto altre volte.
+[la guida] La {guida|guide} ha perso il gruppo, o il gruppo ha perso lei.
+[il cambio] Con {questo cambio|this exchange rate} il caffè mi costa sei euro.
+[il fuso orario] Con {il fuso orario|the time difference} ho fatto colazione tre volte.
+[stancante] Le vacanze con i bambini sono {stancanti|tiring|faticose}: torno in ufficio a riposare.
+
+### Riserva
+[la tappa] A ogni {tappa|stop} compriamo una calamita, il frigorifero non si apre più.
+[la tappa] {Facciamo tappa|to stop over} a Parma, per motivi di prosciutto.
+[la meta] Camminiamo senza {meta|(a) destination}, ma con i panini.
+[la meta] La Puglia è {la meta|the destination} preferita dei miei vicini, quindi noi andiamo altrove.
+[fare la valigia] Se {fai la valigia|to pack} tu, ricordati i calzini, almeno due uguali.
+[fare la valigia] {Ha fatto le valigie|to pack (plural)} ed è uscita sbattendo la porta.
+[il soggiorno] Abbiamo prenotato {un soggiorno|a stay} di tre notti e due litigi.
+[il soggiorno] Buon {soggiorno|stay}, e attenti al gallo: canta alle quattro.
+[l'andata e ritorno] Tra {andata e ritorno|(the trip) there and back} abbiamo ascoltato lo stesso disco diciotto volte.
+[l'andata e ritorno] L'{andata e ritorno|return ticket} costa meno della sola andata: chi capisce le compagnie aeree?
+[in anticipo] Prenota {in anticipo|early}, a Ferragosto non trovi neanche una sedia.
+[in anticipo] Siamo {in anticipo|early}: il teatro è ancora chiuso, e anche il bar.
+[partire per] {È partita per|to leave for} l'India con uno zaino e un vocabolario di portoghese.
+[partire per] Quando {partite per|to leave for} le ferie, chi dà da mangiare al pesce?
+[rilassarsi] Non riesco a {rilassarmi|to relax} se tu mi guardi mentre mi rilasso.
+[rilassarsi] In spiaggia tutti {si rilassano|to relax} tranne il bagnino e le mamme.
+[la guida] Ho comprato {una guida|a guidebook} di Napoli del 1987: consiglia bar morti.
+[la guida] Mio cugino è {una guida|a guide} alpina e ha paura delle mucche.
+[il cambio] Porto {un cambio|a change (of clothes)} nello zaino: conosco mio figlio e i gelati.
+[il cambio] Com'è {il cambio|the exchange rate} oggi? Peggio di ieri, meglio di domani.
+[il fuso orario] Tra Roma e New York ci sono sei ore di {fuso orario|time difference}.
+[il fuso orario] Soffre {il fuso orario|(from) jet lag} anche quando cambia l'ora legale.
+[stancante] È {stancante|tiring|faticoso} fare la fila per vedere una fila di quadri.
+[stancante] La parte più {stancante|tiring|faticosa} del viaggio è scegliere dove mangiare.
+
+### Ripasso
+[44.confermare] Ho chiamato per {confermare|to confirm} la camera: non esiste nemmeno l'albergo.
+[43.valere la pena] {Vale la pena|to be worth it} di alzarsi alle quattro per quell'alba, dicono.
+[41.le previsioni] Secondo {le previsioni|the forecast} pioverà solo dove andiamo noi.
+[37.la scorciatoia] Bruno conosce {una scorciatoia|a short cut}: arriveremo domani.
+[32.prenotare] Ho {prenotato|to book} per otto, siamo in tre.
+[15.la coincidenza] A Mestre abbiamo perso {la coincidenza|the connection} per un tramezzino.

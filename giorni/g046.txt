@@ -1,0 +1,201 @@
+# Giorno 46
+img: trullo
+minuti: 30
+
+## Grammatica: Dovresti, avresti potuto
+sotto: Dovere, potere, volere, sapere: tutti i loro significati
+
+### Regola
+### Uno per uno
+| Verbo | Significato | Esempio |
+|---|---|---|
+| ***dovere*** | obbligo | *Devo chiamare l'idraulico.* |
+| | probabilità | ***Deve essere** rotto.* (= sarà rotto) |
+| ***potere*** | possibilità, permesso | *Posso entrare?* |
+| ***sapere*** | essere capace, perché hai imparato | ***So** nuotare.* |
+| ***riuscire a*** | farcela, dopo uno sforzo | *Non **riesco ad** aprire.* |
+| ***volere*** | desiderio | *Voglio capire.* |
+
+**So o posso?** *Non **so** nuotare* (non ho imparato). *Oggi non **posso** nuotare* (ho il gesso). In spagnolo è uguale: «sé, puedo». In inglese tutti e due sono «can».
+---
+### Avere o essere?
+Con un infinito dopo, l'ausiliare è quello dell'**infinito**:
+
+- ***Ho** dovuto **chiamare**.* (chiamare → avere)
+- ***Sono** dovuta **uscire**.* (uscire → essere, e il participio si accorda)
+
+Nel parlato senti anche *ho dovuto uscire*: si accetta. Ma con il pronome **prima**, solo *essere*: ***mi sono** dovuta alzare = **ho** dovuto alzar**mi***.
+---
+### Imperfetto o passato prossimo?
+- ***Dovevo** chiamare* = era il mio compito (l'ho fatto? non si sa)
+- ***Ho dovuto** chiamare* = l'ho fatto davvero
+- ***Volevo** uscire* (e poi?) — ***Ho voluto** uscire* (e sono uscita)
+- ***Sapevo** la verità* (la conoscevo) — ***Ho saputo** la verità* (qualcuno me l'ha detta)
+
+### I consigli, in ritardo
+***Dovresti** chiamare* (adesso) — ***Avresti dovuto** chiamare* (ieri, e non l'hai fatto).
+
+> **Impersonale**: *si deve, si può, bisogna*. *Bisogna* **non** ha persone: *io **devo** andare*, non ~~io bisogno andare~~.
+
+### Punti
+scel: *Sapere* = ho imparato; *potere* = è possibile; *riuscire a* = ce la faccio.
+prob: ***Deve*** = probabilmente: *deve essere rotto, devono aver dimenticato*.
+aus: L'ausiliare è quello dell'infinito: *ho dovuto chiamare, sono dovuta uscire*.
+imp: *Dovevo, volevo, sapevo* = situazione; *ho dovuto, ho voluto, ho saputo* = fatto.
+cons: Consiglio: *dovresti*. Consiglio troppo tardi: *avresti dovuto*.
+bis: *Bisogna* + infinito, per tutti; *devo, devi* con una persona.
+
+### Frasi
+[scel] Mio marito non {sa|sapere, potere o riuscire?} cambiare una lampadina, ma sa spiegarti come si fa.
+[prob] Non esce acqua: il tubo {deve|dovere} essere chiuso.
+[aus] Siccome il rubinetto perdeva, {ho dovuto|(io) dovere (passato prossimo)} chiamare Gino.
+[imp] {Volevo|(io) volere} aggiustarlo da sola, poi ho visto le scintille.
+[cons] {Avresti dovuto|(tu) dovere, ieri} chiudere l'acqua prima, non dopo.
+[bis] {Bisogna|bisognare} staccare la corrente, altrimenti si balla.
+[scel] Non {riesco|(io) sapere, potere o riuscire?} ad aprire la finestra, è bloccata dalla vernice.
+[aus] Con la casa allagata {siamo dovuti/siamo dovute|(noi) dovere (passato prossimo)} andare in albergo.
+[imp] Solo ieri {ho saputo|(io) sapere} che il tecnico è il cugino della vicina.
+[prob] Che puzza! {Deve|dovere} esserci qualcosa di morto nel frigorifero.
+[cons] {Dovresti|(tu) dovere, adesso} leggere le istruzioni, dopo aver finito.
+[scel] Oggi l'elettricista non {può|sapere, potere o riuscire?} venire: ha preso la scossa.
+[bis] Per questa vite {devo|(io) dovere} trovare un cacciavite più piccolo.
+[imp] Alla fine {abbiamo dovuto|(noi) dovere} buttare tutto, e l'abbiamo buttato.
+[aus] Il gatto era dietro la lavatrice e non {è potuto|potere (passato prossimo)} uscire fino a sera.
+[cons] {Avremmo potuto|(noi) potere, ieri} chiedere un preventivo, prima di dire «faccia Lei».
+
+### Riserva
+[scel] {Sai|(tu) sapere, potere o riuscire?} usare il trapano o lo tieni solo per bellezza?
+[scel] Il cassetto è incastrato, non {riusciamo|(noi) sapere, potere o riuscire?} a chiuderlo.
+[scel] Mia nonna {sa|sapere, potere o riuscire?} riparare gli orologi, gliel'ha insegnato suo padre.
+[scel] Con questo braccio rotto non {posso|(io) sapere, potere o riuscire?} dipingere il soffitto, che peccato.
+[scel] Signora, {può|sapere, potere o riuscire?} tenere la scala un secondo? Forte, per favore.
+[scel] {Siete riusciti/Siete riuscite|(voi) riuscire (passato prossimo)} a spegnere l'allarme o viviamo così?
+[prob] I vicini {devono|dovere} aver comprato un trombone.
+[prob] Hai le mani nere: {devi|(tu) dovere} aver toccato la caldaia.
+[prob] La luce è accesa, {devono|(loro) dovere} essere in casa.
+[prob] Il tecnico {deve|dovere} avere novant'anni, ma sale le scale come un gatto.
+[prob] Questa macchia {deve|dovere} essere lì dal tempo dei Borboni.
+[aus] Per il rumore {mi sono dovuta/mi sono dovuto|(io) dovere (passato prossimo) + me} mettere i tappi nelle orecchie.
+[aus] Gino non {ha voluto|volere (passato prossimo)} prendere soldi, solo la torta.
+[aus] Le ragazze non {sono potute|potere (passato prossimo)} entrare, la serratura era ghiacciata.
+[aus] {Abbiamo potuto|(noi) potere (passato prossimo)} salvare solo il divano e la zia.
+[aus] Giulia {è dovuta|dovere (passato prossimo)} scendere in cantina con le candele.
+[imp] {Dovevi|(tu) dovere} chiamare l'idraulico ieri! L'hai fatto?
+[imp] Non {sapevo|(io) sapere} che quel filo fosse importante.
+[imp] Papà {ha voluto|volere} montare l'armadio da solo, e adesso l'armadio è un tavolo.
+[imp] Ieri {volevamo|(noi) volere} dormire, ma il vicino aveva un martello nuovo.
+[imp] Quando {ho saputo|(io) sapere} il prezzo, mi sono seduta sul secchio.
+[cons] {Dovreste|(voi) dovere, adesso} chiamare qualcuno, qualcuno che non sia vostro cugino.
+[cons] {Avresti potuto|(tu) potere, ieri} dirmi che la sedia era rotta, prima che mi sedessi.
+[cons] Quel tubo non {avrebbero dovuto|(loro) dovere, ieri} toccarlo mai.
+[cons] {Dovremmo|(noi) dovere, adesso} cambiare la caldaia, ha più anni di me.
+[cons] {Avrei dovuto|(io) dovere, ieri} fare l'idraulico: guadagna più di un chirurgo.
+[bis] Prima di dipingere {bisogna|bisognare} coprire i mobili, e i bambini.
+[bis] {Dobbiamo|(noi) dovere} aspettare che la colla si asciughi, tu guarda, io dormo.
+[bis] Quando l'allarme suona, {bisogna|bisognare} digitare il codice. Quale codice?
+[bis] {Bisognerebbe|bisognare (condizionale)} rifare il tetto, ma basta un secchio.
+[bis] Marta {deve|dovere} smettere di aggiustare le cose che funzionano.
+
+### Ripasso
+[45.ant] Appena {avrà finito|finire, prima}, l'idraulico ci dirà quanto piangere.
+[45.quando] Quando {suoneranno/suonano|suonare}, apri: è il tecnico, o tua zia.
+[44.imp] Signora, {chiuda|chiudere} il rubinetto, presto!
+[43.pres] L'elettricista promette che {tornerà|tornare} domani. Quale domani?
+[41.comp] C'è acqua dappertutto: {si sarà rotto|rompersi} un tubo.
+[40.cine] Di chiodi {ne ho comprati|(io) comprare (passato prossimo) + chiodi} cento, ne servivano due.
+[29.rie] Non riesco {a} capire da dove viene questo rumore.
+[27.mat] È una porta {di/in} legno, ma si comporta come la carta.
+
+## Parole: Guasti e riparazioni
+sotto: L'idraulico viene tra le otto e giovedì
+
+### Elenco
+l'idraulico | plumber | nome | In spagnolo «fontanero, plomero». Al plurale *gli idraulici*.
+perdere | to leak; to lose | verbo | *Il rubinetto perde* = esce acqua. *Una perdita d'acqua*.
+aggiustare | to fix, to mend | verbo | Anche *riparare*. Nel Sud si aggiusta anche il sale nella pasta.
+la lampadina | light bulb | nome | *Cambiare la lampadina*. *La lampada* è l'oggetto intero.
+la chiave inglese | spanner, wrench | nome | Chissà perché inglese. In francese è uguale: «clé anglaise».
+il tubo | pipe | nome | *Il tubo di scarico*. Nel parlato: *non capisco un tubo* = niente.
+allagare | to flood | verbo | *Il bagno è allagato*. Da *lago*!
+la corrente | electric current; draught | nome | *È andata via la corrente. C'è corrente* = c'è aria tra due finestre.
+il chiodo | nail | nome | *Magro come un chiodo; un chiodo fisso* = un'idea che non se ne va.
+il martello | hammer | nome | In spagnolo «martillo».
+otturato | blocked, clogged | aggettivo | *Il lavandino è otturato*. È lo stesso verbo dei denti: *un'otturazione*.
+arrugginito | rusty | aggettivo | Da *la ruggine*. *Il mio francese è un po' arrugginito*.
+
+### Testo: Tra le otto e le diciotto
+@Signora: L'*idraulico=l'idraulico*, finalmente! La aspettavo martedì. || The plumber, at last! I was expecting you on Tuesday.
+@Idraulico: È martedì. || It is Tuesday.
+@Signora: Quello scorso. Venga: il lavandino è *otturato*, la doccia *perde=perdere* e il bagno *si è allagato=allagare*. || Last Tuesday. Come in: the sink is blocked, the shower leaks and the bathroom has flooded.
+@Idraulico: Chi ci ha messo le mani? || Who's been messing with it?
+@Signora: Mio marito. Voleva *aggiustarlo=aggiustare* lui. || My husband. He wanted to fix it himself.
+@Idraulico: Con che cosa? || With what?
+@Signora: Con un *martello=il martello*. || With a hammer.
+@Idraulico: Eh. Guardi qui: il *tubo=il tubo* è *arrugginito* e c'è dentro un *chiodo=il chiodo*. || Right. Look here: the pipe is rusty and there's a nail inside it.
+@Marito: Teneva bene, all'inizio. || It held well, at first.
+@Idraulico: Avreste dovuto chiamarmi prima. Mi passa la *chiave inglese=la chiave inglese*? || You should have called me sooner. Will you pass me the spanner?
+@Marito: Ho solo quelle italiane. || I've only got Italian ones.
+@Signora: Sta scherzando. Cioè, spero. || He's joking. I mean, I hope so.
+@Idraulico: Ora chiudo l'acqua e stacco la *corrente=la corrente*. || Now I'll turn off the water and cut the power.
+@Marito: Tranquillo, la corrente è già andata via quando ho cambiato la *lampadina=la lampadina*. || Don't worry, the power already went off when I changed the light bulb.
+@Idraulico: Signora, un consiglio gratis: gli compri un cane. || Madam, some free advice: buy him a dog.
+
+### Scelte
+[perdere] Il rubinetto ___: metti un secchio. | perde | versa ; cade ; piange || Un rubinetto *perde*. Il sostantivo: *una perdita*.
+[la corrente] Durante il temporale è ___ via la corrente. | andata | uscita ; caduta ; corsa || *Va via la corrente, torna la corrente*. Oppure *salta* la luce.
+[il chiodo] Quel viaggio è diventato un chiodo ___. | fisso | fermo ; duro ; forte || *Un chiodo fisso* = un'idea che torna sempre.
+[arrugginito] Il mio tedesco è un po' ___, non lo parlo da anni. | arrugginito | rugoso ; arrostito ; arrossito || Come il ferro lasciato fuori. *Rugoso* = con le rughe.
+[l'idraulico] Abbiamo chiamato ___ per la doccia. | l'idraulico | il bagnino ; l'acquario ; il pompiere || *L'idraulico* ripara i tubi, *il pompiere* spegne gli incendi.
+[il tubo] Di quel discorso non ho capito un ___. | tubo | chiodo ; ferro ; vite || *Non capire un tubo* = niente. Si dice anche *un'acca*, come la lettera muta.
+[la lampadina] Si è ___ la lampadina del bagno, prendi la scala. | fulminata | spezzata ; sciolta ; sbiadita || *Una lampadina fulminata* non fa più luce.
+[la chiave inglese] Per stringere questo dado ci vuole una chiave ___. | inglese | americana ; straniera ; francese || *La chiave inglese* si regola con una vite.
+[allagare] Ho lasciato la vasca aperta e ho ___ il piano di sotto. | allagato | allargato ; annaffiato ; allungato || *Allargare* = fare più largo; *annaffiare* si fa con le piante.
+[aggiustare] Questa radio si può ___ o la buttiamo? | aggiustare | giustificare ; aggiungere ; giurare || *Aggiungere* = mettere di più; *giustificare* = dare un motivo.
+
+### Frasi
+[l'idraulico] L'{idraulico|plumber} ha detto «cinque minuti»: era aprile.
+[perdere] La caldaia {perde|to leak}, il termosifone canta, io piango.
+[aggiustare] Mio nonno {aggiusta|to fix|ripara} tutto con lo spago, anche i matrimoni.
+[la lampadina] Quanti filosofi servono per cambiare {una lampadina|a light bulb}? Dipende da che cos'è la luce.
+[la chiave inglese] Ho trovato {la chiave inglese|the spanner} nel cassetto delle posate.
+[il tubo] Dentro {il tubo|the pipe} c'erano un anello, due bottoni e un soldatino.
+[allagare] La lavatrice {ha allagato|to flood} la cucina e il gatto ha imparato a nuotare.
+[la corrente] Chiudi quella porta, c'è {corrente|a draught}, e la nonna ha il collo delicato.
+[il chiodo] Un {chiodo|nail} scaccia l'altro, dice mia cugina, al quarto fidanzato.
+[il martello] Con {un martello|a hammer} in mano, tutto sembra un chiodo.
+[otturato] Il lavandino è {otturato|blocked} dai capelli di tre sorelle.
+[arrugginito] La bicicletta è {arrugginita|rusty}, le mie ginocchia pure.
+
+### Riserva
+[l'idraulico] Ha sposato {un idraulico|a plumber}: la fortuna di certe donne!
+[l'idraulico] Gli {idraulici|plumbers} buoni sono come i tartufi: rari e cari.
+[perdere] Il tetto {perde|to leak} proprio sopra il mio cuscino.
+[perdere] La macchina {perdeva|to leak} olio e noi la pazienza.
+[aggiustare] Se funziona, non {aggiustarlo/lo aggiustare|to fix|ripararlo/lo riparare}!
+[aggiustare] Mi hanno {aggiustato|to fix|riparato} gli occhiali con una graffetta.
+[la lampadina] La {lampadina|light bulb} delle scale si accende solo quando sei già caduto.
+[la lampadina] Servono due {lampadine|light bulbs}, una per il corridoio e una per le idee.
+[la chiave inglese] Mi passi {la chiave inglese|the spanner}? No, quella è una pinza.
+[la chiave inglese] Tiene {una chiave inglese|a spanner} sotto il cuscino, per i ladri e per i rubinetti.
+[il tubo] Il {tubo|pipe} di scarico fa lo stesso rumore di mio zio.
+[il tubo] Non me ne importa {un tubo|(a) thing (literally: a pipe)}!
+[allagare] Dopo il temporale la strada {era allagata|to be flooded} e il vigile dirigeva le barche.
+[allagare] Attento, stai {allagando|to flood} il balcone della signora Pia.
+[la corrente] È tornata {la corrente|the power}: tutti a dire «oh».
+[la corrente] Senza {corrente|power} abbiamo parlato: che persone interessanti!
+[il chiodo] È magro come {un chiodo|a nail} e mangia come un cavallo.
+[il chiodo] Pianta {un chiodo|a nail} qui, ma attento al tubo. Ecco, appunto.
+[il martello] Si è dato {il martello|the hammer} sul dito e ha insegnato ai bambini tre parole nuove.
+[il martello] Il vicino usa {il martello|the hammer} la domenica, alle otto, con amore.
+[otturato] Lo scarico è {otturato|blocked}, il bagno è chiuso, il bar è vicino.
+[otturato] Ho il naso {otturato|blocked|chiuso/tappato} e non sento il profumo dell'arrosto.
+[arrugginito] Attenta ai chiodi {arrugginiti|rusty}, hai fatto l'antitetanica?
+[arrugginito] Il cancello {arrugginito|rusty} avvisa tutti quando torno tardi.
+
+### Ripasso
+[45.in anticipo] Il tecnico è arrivato {in anticipo|early}: abbiamo pensato a uno scherzo.
+[44.rivolgersi a] Per la caldaia {si rivolga a|(Lei) to turn to} mio nipote, è economico e pericoloso.
+[43.rassegnarsi a] {Ci siamo rassegnati a/Ci siamo rassegnate a|to resign oneself to} lavarci in cucina.
+[40.la rata] Pago l'idraulico a {rate|instalments}, come una macchina.
+[26.il preventivo] Dopo {il preventivo|the quote} la goccia mi è sembrata una musica dolce.
+[14.il rubinetto] Chiudi bene {il rubinetto|the tap}, la goccia canta tutta la notte.

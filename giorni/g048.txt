@@ -1,0 +1,201 @@
+# Giorno 48
+img: campo
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La sesta tappa: futuro, condizionale, cortesia
+
+### Regola
+### Futuro o condizionale?
+| Che cosa vuoi dire | Forma | Esempio |
+|---|---|---|
+| succederà | futuro | *Domani **verrò**.* |
+| penso di sì, adesso | futuro | ***Sarà** in ufficio.* |
+| penso di sì, prima | futuro composto | ***Avrà perso** il treno.* |
+| vorrei, ma… | condizionale | ***Verrei**, ma lavoro.* |
+| non è successo | condizionale passato | ***Sarei venuta**, ma lavoravo.* |
+| lo aveva detto | condizionale passato | *Ha detto che **sarebbe venuto**.* |
+
+**Noi**: *andre**m**o* (sicuro), *andre**mm**o* (se potessimo).
+---
+### Quando, appena, se
+***Quando arriverai**, chiamami*: futuro, non congiuntivo. Un'azione già finita: *quando **avrai finito***. Eccezione: *prima che* + congiuntivo.
+### Il Lei
+*Mi **scusi**, **si** accomodi, **prenda, venga, faccia, abbia** pazienza. **La** ringrazio, **Le** scrivo.*
+---
+### Modali e confronti
+- *So* (ho imparato), *posso* (è possibile), *riesco **a*** (ce la faccio)
+- ***Ho** dovuto telefonare, **sono** dovuta tornare*
+- *Dovresti* (adesso), *avresti dovuto* (ieri)
+- *Più alto **di** Leo*, ma *più lungo **che** bello*
+- *I risultati **migliori***, ma *funziona **meglio***
+
+> Prima di scegliere, chiediti: **quando** succede, e **da dove** guardo: da oggi o da ieri?
+
+### Punti
+fut: Previsione, promessa, ipotesi: **futuro**: *verrà, sarà stanco, avrà perso*.
+cond: Gentilezza, desiderio, consiglio: **condizionale**: *vorrei, potrebbe, dovresti*.
+pass: Non è successo, o futuro visto dal passato: ***sarebbe venuto***.
+quando: *Quando, appena, se* + futuro, non congiuntivo.
+lei: Il *Lei*: *venga, prenda, mi dica*; ***La*** diretto, ***Le*** con *a*.
+mod: I modali: *so, posso, riesco a*; *ho dovuto* o *sono dovuta*.
+comp: *Di* o *che*; *migliore* o *meglio*.
+
+### Frasi
+[cond] {Vorrei|(io) volere} cambiare residenza, e se possibile anche vicini.
+[lei] {Prenda|prendere} il numero e aspetti sulla sedia che scricchiola.
+[pass] Mi avevano detto che la carta {sarebbe stata|essere} pronta venerdì.
+[fut] Se il timbro non c'è, l'{avrà preso|prendere, prima} il collega.
+[quando] Quando {avrà|(Lei) avere} tutti i documenti, ne serviranno altri due.
+[mod] {Sono dovuta/Sono dovuto|(io) dovere (passato prossimo)} tornare tre volte per una firma.
+[comp] C'è più gente qui {che} allo stadio.
+[lei] Signor Pini, {La|(a Lei)} chiamiamo noi, o forse no.
+[cond] {Dovresti|(tu) dovere} sorridere nella foto? No, è vietato.
+[fut] La signora dello sportello {starà|stare} bevendo il caffè, il sesto.
+[pass] {Avrei portato|(io) portare} la vecchia tessera, ma l'ha mangiata il cane.
+[mod] Non {riesco|(io) sapere, potere o riuscire?} a leggere la Sua firma: è un disegno?
+[comp] Le foto {migliori|buono} sono quelle dove non mi riconosco.
+[quando] Appena {chiameranno/chiamano|(loro) chiamare} il mio numero, sarò in bagno.
+[lei] {Venga|venire} domani, anzi, dopodomani, anzi, a marzo.
+[comp] L'impiegato è più gentile {del|preposizione + articolo} cartello.
+
+### Riserva
+[fut] Nel nuovo ufficio {ci saranno|esserci} dieci sportelli e un impiegato.
+[fut] Vedrai che {finiremo|(noi) finire} prima di Natale.
+[fut] Quanti anni {avrà|avere} questa sedia? Più di me.
+[fut] Non c'è nessuno in fila: {avranno chiuso|(loro) chiudere, prima}.
+[cond] {Potrebbe|(Lei) potere} scrivere più grande? È un modulo, non un segreto.
+[cond] {Saremmo|(noi) essere} più veloci con un computer, ma abbiamo il signor Ugo.
+[cond] Ti {piacerebbe|piacere} vivere in un Paese senza timbri?
+[cond] {Bisognerebbe|bisognare} venire all'alba, con una sedia e un termos.
+[pass] Ero sicura che {avrei dimenticato|(io) dimenticare} qualcosa: me stessa, quasi.
+[pass] L'impiegata ha promesso che ci {avrebbe scritto|scrivere}: aspettiamo la colomba.
+[pass] {Saremmo venuti/Saremmo venute|(noi) venire} prima, ma l'autobus aveva altri progetti.
+[pass] Mi {sarebbe piaciuto|piacere} chiamarmi Ofelia, ma mio padre aveva fretta.
+[pass] {Avresti potuto|(tu) potere, ieri} dirmelo che il mercoledì è chiuso!
+[quando] Se {ci sarà/c'è|esserci} un problema, La avviseremo con una raccomandata.
+[quando] Quando {sarà arrivato|arrivare, prima} il documento, Le telefoneremo.
+[quando] Chi {arriverà/arriva|arrivare} dopo mezzogiorno troverà solo il portiere.
+[quando] Prima {di} firmare controlli il nome: Lei non è Gianfranco.
+[lei] Mi {dia|dare} un documento, uno qualsiasi dove Lei abbia gli occhi aperti.
+[lei] Signora, {Le} serve anche una fototessera recente, di questo secolo.
+[lei] {Non si arrabbi|non arrabbiarsi}, signore, il computer è lento con tutti.
+[lei] {Faccia|fare} una copia di tutto, e poi una copia della copia.
+[lei] {Abbia|avere} fiducia: prima o poi tocca a tutti.
+[mod] Il collega non {sa|sapere, potere o riuscire?} usare il computer, però canta.
+[mod] Oggi il sistema non funziona, non {possiamo|(noi) sapere, potere o riuscire?} fare niente. Un biscotto?
+[mod] {Abbiamo dovuto|(noi) dovere (passato prossimo)} rifare la foto, il gatto era più grande di me.
+[mod] La macchinetta {deve|dovere} essere rotta: dà solo il numero 13.
+[comp] È più facile sposarsi {che} trovare il certificato.
+[comp] Il venerdì funziona {peggio|male} del lunedì.
+[comp] È l'ufficio più freddo {della|preposizione + articolo} città, portate i guanti.
+[comp] Ho aspettato più {di} due ore per sapere che era la fila sbagliata.
+[comp] È sempre {più} difficile dimostrare di essere nati.
+
+### Ripasso
+[47.meg] Da questa sedia si vede {meglio|bene} il numero, e il bar.
+[46.imp] Solo stamattina {ho saputo|(io) sapere} che il mio nome ha due errori.
+[45.princ] Se perderai anche questo modulo, {vivrai|(tu) vivere} senza identità.
+[40.verb] Quando ha sentito «torni domani», {se n'è andata|(lei) andarsene (passato prossimo)} ridendo.
+[37.neg] {Non perdere|(tu) non perdere} il numerino, è l'unica cosa che abbiamo.
+[35.acc] Di certificati {ne ho chiesti|(io) chiedere (passato prossimo) + certificati} due, me ne hanno dati sei.
+[31.a] Assomiglio più {a} mia nonna che alla mia fototessera.
+[16.poss] Tutti {i miei|(io) possessivo} documenti hanno una foto diversa e la stessa faccia triste.
+
+## Parole: All'anagrafe
+sotto: Dove si dimostra di esistere
+
+### Elenco
+l'anagrafe | registry office | nome | L'ufficio del Comune con i dati di chi ci abita. Femminile: *l'anagrafe è chiusa*.
+la residenza | (registered) residence | nome | *Avere la residenza a Pavia*. Diverso dal *domicilio*: dove vivi per un periodo.
+la carta d'identità | identity card | nome | Oggi è elettronica. In spagnolo «DNI, cédula».
+il codice fiscale | tax code | nome | Sedici lettere e numeri: nasce da nome, data e luogo di nascita.
+il cognome | surname | nome | Falso amico: *il soprannome* è quello che ti danno gli amici.
+il certificato | certificate | nome | *Il certificato di nascita, di matrimonio, di residenza*.
+celibe | unmarried (man) | aggettivo | Per una donna: ***nubile***. Parole da ufficio: nella vita si dice *single, non sposato*.
+la cittadinanza | citizenship | nome | *Chiedere, ottenere la cittadinanza*. In spagnolo «ciudadanía».
+valido | valid | aggettivo | *Valido fino al 2030.* Il contrario è *scaduto*.
+la fototessera | passport photo | nome | *Due fototessere uguali*, e in tutte e due sembri un ricercato.
+trasferirsi | to move (to live elsewhere) | verbo | *Mi sono trasferita **a** Bari*. In spagnolo «mudarse».
+la coda | queue; tail | nome | *Fare la coda = fare la fila. Mettersi in coda*. Anche quella del cane.
+
+### Testo: Il numero 47
+@Impiegata: Quarantasette! || Forty-seven!
+@Signora: Eccomi! Dopo due ore di *coda=la coda*. || Here! After two hours of queuing.
+@Impiegata: Buongiorno. Mi dica. || Good morning. How can I help?
+@Signora: *Mi sono trasferita=trasferirsi* qui a ottobre. Vorrei chiedere la *residenza=la residenza*. || I moved here in October. I'd like to register my residence.
+@Impiegata: Nome e *cognome=il cognome*? || First name and surname?
+@Signora: Dolores Romero Vega. || Dolores Romero Vega.
+@Impiegata: Vega è il secondo nome? || Is Vega your middle name?
+@Signora: No, ho due cognomi: uno del papà e uno della mamma. || No, I have two surnames: one from my dad and one from my mum.
+@Impiegata: Beata Lei. Qui c'è una casella sola. *Carta d'identità=la carta d'identità* o passaporto? || Lucky you. There's only one box here. Identity card or passport?
+@Signora: Passaporto, *valido* fino a giugno. Ecco anche il *codice fiscale=il codice fiscale*, il contratto e due *fototessere=la fototessera*. || Passport, valid until June. Here's my tax code too, the contract and two passport photos.
+@Impiegata: Le foto non servono. Però, che bella faccia seria. Stato civile? || We don't need photos. But what a lovely serious face. Marital status?
+@Signora: *Celibe=celibe*. || Unmarried.
+@Impiegata: Quello è per gli uomini. Lei è nubile. || That's for men. You're «nubile».
+@Signora: Sembra il tempo: domani nubile, con schiarite. || It sounds like the weather: tomorrow «nubile», with sunny spells.
+@Impiegata: Non me l'aveva mai detto nessuno. Il *certificato=il certificato* arriverà tra quarantacinque giorni. Un vigile passerà a controllare. || No one had ever said that to me. The certificate will arrive in forty-five days. A municipal officer will come round to check.
+@Signora: Che cosa controlla? || What does he check?
+@Impiegata: Che Lei esista. E tra qualche anno, se vorrà, parleremo di *cittadinanza=la cittadinanza*. || That you exist. And in a few years, if you like, we'll talk about citizenship.
+@Signora: All'*anagrafe=l'anagrafe*? || At the registry office?
+@Impiegata: Sì. Sempre con il numerino. || Yes. And still with a ticket.
+
+### Scelte
+[la residenza] Devo ___ la residenza: ora abito a Lecce. | cambiare | muovere ; spostarmi ; traslocare || *Cambiare, chiedere, prendere la residenza*. *Traslocare* si fa con i mobili.
+[trasferirsi] Ci siamo ___ in Umbria per stare tranquilli. | trasferiti | traslocato ; mossi ; trasportati || *Trasferirsi* in un'altra città. In spagnolo «mudarse»; *mutare* = cambiare.
+[la coda] C'è una signora che ha ___ la coda. | saltato | corso ; volato ; perso || *Saltare la coda, la fila* = passare avanti agli altri. Non si fa!
+[celibe] Mio zio è ___ e cucina solo uova. | celibe | nubile ; celebre ; vedova || *Celibe* lui, *nubile* lei. *Celebre* = famoso.
+[valido] Il passaporto non è più ___: è scaduto ieri. | valido | vivo ; valoroso ; valente || Un documento è *valido* o *scaduto*.
+[il cognome] Mi scriva nome e ___ in stampatello. | cognome | soprannome ; pronome ; cognato || *Il cognato* è il marito di tua sorella.
+[la cittadinanza] Dopo dieci anni ha ___ la cittadinanza italiana. | ottenuto | detenuto ; contenuto ; mantenuta || *Ottenere la cittadinanza*. *Il detenuto* è in prigione.
+[la fototessera] Per il documento servono due ___ recenti. | fototessere | fotografi ; fototessera ; tessiture || Una parola sola, e cambia solo la fine: *le fototessere*.
+[il certificato] Vorrei un certificato ___ nascita. | di | da ; per ; alla || *Certificato di nascita, di residenza, di matrimonio*.
+[l'anagrafe] Il bambino si registra ___ anagrafe entro dieci giorni. | all' | dell' ; per l' ; dall' || *All'anagrafe*. Dieci giorni se vai in Comune, tre se lo fai in ospedale.
+
+### Frasi
+[l'anagrafe] L'{anagrafe|registry office} apre alle nove, cioè alle nove e venti.
+[la residenza] Ho {la residenza|(registered) residence} a Como, il cuore a Palermo e le chiavi non so.
+[la carta d'identità] Nella foto della {carta d'identità|identity card} sembro mio nonno.
+[il codice fiscale] So a memoria {il codice fiscale|the tax code} e non il mio numero di telefono.
+[il cognome] Il suo {cognome|surname} è così lungo che esce dal campanello.
+[il certificato] Per avere {il certificato|the certificate} serve un altro certificato.
+[celibe] Mio cugino è {celibe|unmarried} per convinzione. Convinzione delle altre.
+[la cittadinanza] Il giorno della {cittadinanza|citizenship} ha giurato, cantato e pianto.
+[valido] Il biglietto è {valido|valid} novanta minuti, il controllore tutta la vita.
+[la fototessera] Ho regalato {una fototessera|a passport photo} al mio ragazzo e si è spaventato.
+[trasferirsi] {Mi sono trasferita/Mi sono trasferito|to move} al sesto piano per i polpacci.
+[la coda] In {coda|queue} ho conosciuto il mio dentista, il mio avvocato e mio marito.
+
+### Riserva
+[l'anagrafe] All'{anagrafe|registry office} risulta che ho centosei anni.
+[l'anagrafe] Hanno registrato il bambino all'{anagrafe|registry office} con il nome del nonno, del santo e del portiere.
+[la residenza] Ha {la residenza|(registered) residence} in un faro, il postino lo odia.
+[la residenza] Per cambiare {residenza|(registered) residence} basta un modulo, e un anno di vita.
+[la carta d'identità] Ho perso {la carta d'identità|my identity card} e per due giorni sono stata nessuno.
+[la carta d'identità] Senza {la carta d'identità|the identity card} non La faccio entrare, nemmeno se è il sindaco.
+[il codice fiscale] Anche il neonato ha {il codice fiscale|a tax code}, ma non i denti.
+[il codice fiscale] Ci dia {il codice fiscale|your tax code}: no, quello è un indovinello.
+[il cognome] In Italia le donne sposate tengono {il cognome|the surname} da ragazza.
+[il cognome] Con quel {cognome|surname} poteva fare solo il macellaio: Bistecca.
+[il certificato] Il {certificato|certificate} dice che sono sana, mia madre dice di no.
+[il certificato] Servono tre {certificati|certificates}, due copie e la pazienza di un santo.
+[celibe] Sul modulo c'è scritto «{celibe|unmarried (man)}, coniugato, vedovo»: e «confuso»?
+[celibe] Era {celibe|unmarried (man)} quando è partito, è tornato con sei figli.
+[la cittadinanza] Chiede {la cittadinanza|citizenship} e sa a memoria tutti i presidenti e le ricette.
+[la cittadinanza] Ha doppia {cittadinanza|citizenship} e tifa per chi vince.
+[valido] La promozione è {valida|valid} solo di lunedì, quando siamo chiusi.
+[valido] I miei documenti sono tutti {validi|valid}, sono io che sono scaduta.
+[la fototessera] Per {la fototessera|the passport photo} non si può ridere, e io rido.
+[la fototessera] Servono due {fototessere|passport photos}, senza cappello, senza gatto.
+[trasferirsi] Se {ti trasferisci|to move} a Trieste, vengo a trovarti ogni volta che c'è vento.
+[trasferirsi] I miei vicini {si trasferiscono|to move}! Porto lo spumante.
+[la coda] Il cane insegue {la coda|its tail} da un'ora e non si annoia.
+[la coda] C'è {coda|a queue} anche per chiedere dov'è la coda.
+
+### Ripasso
+[47.annoiarsi] In fila non {mi annoio|to get bored}: ascolto le vite degli altri.
+[46.perdere] Il soffitto dell'ufficio {perde|to leak} sui certificati di nascita.
+[44.la richiesta] La mia {richiesta|request} ha compiuto un anno, le ho fatto una torta.
+[42.lo stipendio] Con il mio {stipendio|salary} la marca da bollo è un lusso.
+[38.il sollievo] Che {sollievo|relief}: esisto!
+[2.scadere] Il documento {scade|to expire} domani, come il latte.
