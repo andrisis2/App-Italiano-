@@ -1,0 +1,206 @@
+# Giorno 9
+img: duetorri
+minuti: 30
+
+## Grammatica: Bel, buon, quel, gran
+sotto: Gli aggettivi che si accorciano prima del nome
+
+### Regola
+### Bello e quello fanno come l'articolo
+Prima del nome, **bello** e **quello** hanno le stesse finali di *il, lo, l', i, gli*. Pensa all'articolo e la forma viene da sola.
+
+| Articolo | Quello | Bello |
+|---|---|---|
+| ***il** libro* | *qu**el** libro* | *b**el** libro* |
+| ***lo** zaino* | *qu**ello** zaino* | *b**ello** zaino* |
+| ***l'**uomo* | *qu**ell'**uomo* | *b**ell'**uomo* |
+| ***i** libri* | *qu**ei** libri* | *b**ei** libri* |
+| ***gli** occhi* | *qu**egli** occhi* | *b**egli** occhi* |
+
+Al femminile: *quella casa, quell'amica, quelle case; bella casa, bell'idea, belle case*.
+---
+### Buono e nessuno fanno come «un»
+| Articolo | Buono | Nessuno |
+|---|---|---|
+| ***un** amico* | *bu**on** amico* | *ness**un** amico* |
+| ***uno** studente* | *bu**ono** studente* | *ness**uno** studente* |
+| ***una** torta* | *buona torta* | *nessuna torta* |
+| ***un'**idea* | *buon'idea* | *nessun'idea* |
+
+Al plurale *buoni* e *buone* sono normali. *Nessuno* non ha plurale: *nessun problema*, mai ~~nessuni problemi~~.
+
+**Santo**: *san* Paolo, *sant'*Antonio, *santo* Stefano (davanti a *s* + consonante), *santa* Lucia, *sant'*Anna.
+
+**Grande** può diventare *gran* davanti a consonante: *un gran giorno, una gran fatica*. Ma *un grande artista*, *un grande amico*.
+---
+### Dopo il nome, la forma intera
+Se l'aggettivo **non** è subito prima del nome, si usa la forma normale: *bello, bella, belli, belle*; *quello, quelli*.
+
+| Prima del nome | Dopo il nome o il verbo |
+|---|---|
+| *Che **begli** occhi!* | *I tuoi occhi sono **belli**.* |
+| ***Quei** ragazzi ballano.* | ***Quelli** ballano.* |
+| *È un **buon** caffè.* | *Questo caffè è **buono**.* |
+
+> Conta la lettera che viene **subito dopo**, anche se non è il nome: *quell'altro zaino*, *quei bravi studenti*, *un bel vecchio specchio*.
+
+### Punti
+bel: *Bello* prima del nome fa come l'articolo: *il*, *bel*; *lo*, *bello*; *i*, *bei*; *gli*, *begli*; *l'*, *bell'*.
+quel: *Quello* prima del nome fa come l'articolo: *il*, *quel*; *lo*, *quello*; *i*, *quei*; *gli*, *quegli*; *l'*, *quell'*.
+un: *Buono* e *nessuno* al singolare fanno come *un, uno, una, un'*: *buon amico, nessuno studente, buon'idea*.
+san: *San* davanti a consonante, *sant'* davanti a vocale, *santo* davanti a *s* + consonante; *santa* al femminile.
+dopo: Qui non c'è subito un nome: la forma è **intera**: *belli, quelli, buono*.
+
+### Frasi
+[quel] Quanto costa {quell'|quello} appartamento al terzo piano?
+[bel] Che {bei|bello} balconi! Ma chi annaffia tutti quei fiori?
+[un] In questa casa non c'è {nessun|nessuno} armadio: dove li mettiamo i vestiti?
+[dopo] Gli appartamenti {belli|bello} costano sempre troppo.
+[quel] In {quegli|quello} anni si affittava una casa con niente.
+[bel] È un {bell'|bello} ufficio, ma non ha finestre.
+[un] Cercare casa ad agosto non è una {buon'|buono} idea.
+[san] Abito in via {San|Santo} Giovanni, davanti alla farmacia.
+[quel] Hai visto {quello|quello} specchio in corridoio? È più grande di me.
+[bel] Hanno due {begli|bello} alberi in cortile, un fico e un ulivo.
+[dopo] Queste stanze sono piccole: preferisco {quelle|quello} del primo appartamento.
+[un] Per trovare casa ci vuole un {buon|buono} amico in agenzia.
+[quel] {Quei|quello} vicini ascoltano la radio anche di notte.
+[bel] Dal quinto piano si vede un {bel|bello} pezzo di mare.
+[san] La festa di {Sant'|Santo} Antonio, a Padova, è il 13 giugno.
+[dopo] Il quartiere è {buono|buono}, il prezzo un po' meno.
+
+### Riserva
+[quel] Di chi è {quella|quello} bicicletta sulle scale?
+[quel] Non voglio più vedere {quel|quello} divano verde: vendiamolo!
+[quel] {Quegli|quello} studenti cercano una stanza da settembre.
+[quel] In {quell'|quello} agenzia ci hanno trattati malissimo.
+[quel] {Quelle|quello} scale non finiscono mai: ci vuole l'ascensore.
+[quel] Chi ha lasciato {quegli|quello} scatoloni davanti alla porta?
+[quel] {Quell'|quello} altro annuncio era più serio. :: Conta la parola subito dopo: *altro* comincia con vocale.
+[quel] Da {quei|quello} balconi una volta si vedevano le montagne.
+[bel] Che {bell'|bello} idea dipingere la porta di giallo!
+[bel] Mi hanno mandato delle {belle|bello} foto della cucina.
+[bel] Che {bello|bello} studio! Peccato per il rumore della strada.
+[bel] In salotto c'è un {bel|bello} camino, ma non funziona.
+[bel] La padrona ha due {bei|bello} gatti grigi, e la casa sa di gatti.
+[bel] Che {begli|bello} scaffali! Li hai fatti tu?
+[un] Tuo zio è un {buon|buono} elettricista? Qui non funziona niente.
+[un] In tutto il palazzo non c'è {nessuno|nessuno} straniero oltre a me.
+[un] Non ho avuto {nessuna|nessuno} risposta: riprovo domani.
+[un] Il contratto non ha {nessun|nessuno} errore, l'ho letto tre volte.
+[un] È un {buono|buono} stipendio, ma l'affitto se lo mangia tutto.
+[un] Non c'è {nessun'|nessuno} altra casa libera in questa via. :: Prima di *altra*, femminile con vocale, ci vuole l'apostrofo.
+[un] {Buon|buono} anno nuovo, e buona casa nuova!
+[san] La chiesa di {Santo|Santo} Stefano è a due passi da qui. :: Davanti a *s* + consonante: *santo Stefano*, come *lo studente*.
+[san] Il 13 dicembre, per {Santa|Santo} Lucia, i bambini di Verona ricevono i regali.
+[san] Il quartiere di {San|Santo} Lorenzo è pieno di studenti.
+[san] La stazione di {Sant'|Santo} Agnese è chiusa per lavori.
+[san] A {San|Santo} Valentino gli affitti non scendono, le stelle sì.
+[dopo] I quadri sono tuoi? Sono davvero {belli|bello}.
+[dopo] Le case in periferia sono più grandi di {quelle|quello} in centro.
+[dopo] Gli specchi {belli|bello} sono all'ingresso, quelli rotti in bagno.
+[dopo] Tra i due contratti scelgo {quello|quello} più corto.
+[dopo] I vicini {buoni|buono} valgono più di un ascensore.
+[dopo] I mobili della nonna sono vecchi ma {belli|bello}.
+
+### Ripasso
+[7.e] Cerco due stanze {grandi|grande} e silenziose, non importa il piano.
+[7.inv] Le pareti {verde acqua|verde acqua} sono da rifare subito.
+[6.acc] Ho trovato delle lenzuola {pulite|pulito} nell'armadio: un buon segno.
+[5.cia] Il quartiere ha due {farmacie|farmacia} e nessuna libreria.
+[4.a] Il programma di oggi è {semplice|semplice}: tre visite e poi un gelato.
+[2.in] La camera è piccola, si vive {in} cucina.
+[1.op] Mi sembra che l'agente {dica|dire} una bugia: questa non è una camera, è un armadio.
+[3.ess] Le due studentesse del terzo piano sono {partite|partire} ieri.
+
+## Parole: Cercare casa
+sotto: Un annuncio e la risposta giusta
+
+### Elenco
+l'annuncio | ad, listing | nome | *Mettere un annuncio, rispondere a un annuncio*. In spagnolo «anuncio», anche quello della pubblicità; in italiano quella è *la pubblicità*.
+l'affitto | rent | nome | *Pagare l'affitto, prendere una casa in affitto*. Il verbo è *affittare*, in tutti e due i sensi.
+arredato | furnished | aggettivo | Con i mobili. Il contrario: *non arredato* o *vuoto*. «Amueblado» in spagnolo.
+la cauzione | deposit | nome | I soldi che lasci all'inizio e che riprendi alla fine. Di solito due o tre mesi di affitto.
+le spese condominiali | building service charges | nome | Le pulizie delle scale, l'ascensore, la luce comune. Si dicono anche solo *le spese*.
+il padrone di casa | landlord | nome | La donna è *la padrona di casa*. Nei contratti si chiama *il locatore*.
+il coinquilino | flatmate, housemate | nome | Chi divide la casa con te. In spagnolo «compañero de piso».
+luminoso | bright, full of light | aggettivo | Con molta luce. Il contrario è *buio*.
+dare su | to look onto, to overlook | verbo | *La finestra dà sul cortile, sulla strada*: con l'articolo diventa *sul, sulla*.
+al piano terra | on the ground floor | espressione | In Italia sopra il piano terra c'è il *primo piano*.
+trattabile | negotiable | aggettivo | Il prezzo si può abbassare un po', parlando.
+i mezzi pubblici | public transport | nome | Autobus, tram, metropolitana. *Andare con i mezzi*.
+
+### Testo: Stanza libera da settembre
+= L'annuncio || The ad
+Affittasi stanza singola, *arredata=arredato* e *luminosa=luminoso*, in appartamento con due studentesse. || Single room to let, furnished and bright, in a flat with two female students.
+La finestra *dà sul=dare su* cortile: silenzio garantito, tranne il lunedì, quando la signora del secondo piano canta. || The window overlooks the courtyard: silence guaranteed, except on Mondays, when the lady on the second floor sings.
+A cinque minuti dall'università, vicino ai *mezzi pubblici=i mezzi pubblici*. || Five minutes from the university, close to public transport.
+*Affitto=l'affitto* 380 euro, *spese condominiali=le spese condominiali* comprese. Prezzo poco *trattabile*. || Rent 380 euros, service charges included. Price barely negotiable.
+
+= La risposta || The reply
+Buongiorno, || Good morning,
+scrivo per l'*annuncio* della stanza. Studio traduzione, non fumo e so fare un ottimo risotto. || I'm writing about the ad for the room. I study translation, I don't smoke and I can make an excellent risotto.
+Vorrei sapere quanti mesi di *cauzione=la cauzione* chiede il *padrone di casa*, e se il contratto è registrato. || I'd like to know how many months' deposit the landlord asks for, and whether the contract is registered.
+Adesso vivo *al piano terra*, con quattro *coinquilini=il coinquilino* e una lavatrice sola: vi lascio immaginare. || At the moment I live on the ground floor, with four flatmates and only one washing machine: I'll leave it to your imagination.
+Potrei vedere la stanza giovedì o venerdì, dopo le sei? || Could I see the room on Thursday or Friday, after six?
+Grazie, e un saluto alla signora del secondo piano. || Thank you, and my regards to the lady on the second floor.
+
+### Scelte
+[dare su] La camera da letto ___ sul parco: la mattina ti svegliano gli uccelli. | dà | guarda ; apre ; si vede || Una finestra *dà su* qualcosa. Il verbo è sempre *dare*: *dà sul mare, davano sul cortile*.
+[l'annuncio] Ho ___ un annuncio in università: «Cerco stanza». | messo | dato ; fatto ; scritto su || Un annuncio si *mette* o si *pubblica*; chi legge *risponde all'annuncio*.
+[l'affitto] Quanto paghi ___ affitto? | di | in ; con ; a || Si dice *pagare 400 euro di affitto*, come *100 euro di spese*. Ma *una casa in affitto*.
+[la cauzione] Se rompi qualcosa, il padrone di casa si tiene la ___. | cauzione | precauzione ; attenzione ; cancellazione || *La cauzione* sono soldi, *la precauzione* è l'attenzione che eviti i guai.
+[il padrone di casa] Il ___ di casa vuole l'affitto il primo del mese. | padrone | patrone ; maestro ; capo || *Il patrono* è il santo di una città. Il proprietario è il *padrone di casa*.
+[arredato] L'appartamento è ___: ci sono anche le tende. | arredato | armato ; vestito ; addobbato || *Arredato* = con i mobili.
+[trattabile] Il prezzo è ___, ma non più di cinquanta euro. | trattabile | trattato ; discusso ; contabile || Sugli annunci si legge *prezzo trattabile* o *non trattabile*.
+[i mezzi pubblici] Non ho la macchina, mi muovo con i ___. | mezzi | medi ; mezzi pubblicitari ; trasporti comuni || *I mezzi* = i mezzi pubblici: autobus, tram e metro.
+[al piano terra] Abito al ___ terra, e i passanti salutano il mio gatto. | piano | pianoforte ; pavimento ; suolo || *Al piano terra, al primo piano*: con i piani si usa *a* + articolo.
+[luminoso] Il salotto è molto ___: d'estate non accendi la luce fino alle nove. | luminoso | illuminante ; lucente ; lucido || Una stanza con tanta luce è *luminosa*. *Lucente* si dice dei capelli o del metallo.
+
+### Frasi
+[l'annuncio] Nell'{annuncio|ad} c'era scritto «vista mare»: con il binocolo, forse.
+[l'affitto] A Milano {l'affitto|rent} si mangia metà dello stipendio.
+[arredato] La casa è {arredata|furnished|ammobiliata}, ma i mobili sono del 1970.
+[la cauzione] Quando siamo andati via, ci hanno ridato {la cauzione|the deposit|la caparra} fino all'ultimo euro.
+[le spese condominiali] Le {spese condominiali|building service charges|spese} sono alte per colpa dell'ascensore.
+[il padrone di casa] Il {padrone di casa|landlord|proprietario} abita di sopra e sente tutto.
+[il coinquilino] Il mio {coinquilino|flatmate} lava i piatti solo a Pasqua.
+[luminoso] È piccolo ma {luminoso|bright}: ci sono tre finestre in venti metri quadrati.
+[dare su] Il bagno {dà su|to look onto} una scala: conviene tenere chiusa la tenda.
+[al piano terra] Mia nonna cerca un appartamento {al piano terra|on the ground floor}, per via delle ginocchia.
+[trattabile] Il prezzo non è {trattabile|negotiable}, ma il proprietario si commuove facilmente.
+[i mezzi pubblici] Con {i mezzi pubblici|public transport|i mezzi} arrivo in centro in dieci minuti, in macchina in quaranta.
+
+### Riserva
+[l'annuncio] Abbiamo risposto a venti {annunci|ads} e ci hanno richiamato in due.
+[l'annuncio] L'{annuncio|ad} diceva «casa tranquilla»: è sopra una discoteca.
+[l'affitto] {L'affitto|the rent} si paga entro il cinque del mese.
+[l'affitto] Hanno una casa in {affitto|rent} vicino al porto.
+[arredato] Cerchiamo un appartamento non {arredato|furnished|ammobiliato}: i mobili li abbiamo.
+[arredato] Le stanze {arredate|furnished|ammobiliate} costano di più, ma non devi comprare neanche una sedia.
+[la cauzione] Chiedono tre mesi di {cauzione|deposit|caparra}: dove li trovo?
+[la cauzione] Il buco nel muro ci è costato {la cauzione|the deposit|la caparra}.
+[le spese condominiali] Il riscaldamento è compreso nelle {spese condominiali|building service charges|spese}.
+[le spese condominiali] Chi non paga le {spese condominiali|building service charges|spese} litiga con tutto il palazzo.
+[il padrone di casa] Ho chiesto al {padrone di casa|landlord|proprietario} se posso tenere il cane.
+[il padrone di casa] La {padrona di casa|landlady|proprietaria} ci porta sempre i pomodori dell'orto.
+[il coinquilino] Cerchiamo una {coinquilina|flatmate} che non suoni la batteria.
+[il coinquilino] Con i miei {coinquilini|flatmates} parliamo tre lingue e nessuna bene.
+[luminoso] Le stanze più {luminose|bright} sono quelle a sud.
+[luminoso] Il corridoio è poco {luminoso|bright}: metti uno specchio.
+[dare su] Le finestre {danno su|to look onto} un giardino abbandonato, pieno di gatti.
+[dare su] La nostra vecchia casa {dava su|to look onto} una strada senza macchine.
+[al piano terra] Il negozio è {al piano terra|on the ground floor}, noi abitiamo sopra.
+[al piano terra] L'ascensore è rotto ed è fermo {al piano terra|on the ground floor}.
+[trattabile] «Prezzo {trattabile|negotiable}» vuol dire che puoi provare a chiedere.
+[trattabile] Le condizioni del contratto sono {trattabili|negotiable}: parliamone.
+[i mezzi pubblici] Oggi {i mezzi pubblici|public transport|i mezzi} sono fermi: vado a piedi.
+[i mezzi pubblici] Il quartiere è bello, ma {i mezzi pubblici|public transport|i mezzi} passano ogni ora.
+
+### Ripasso
+[8.la nebbia] Dalla finestra, a novembre, si vede solo {la nebbia|the fog}.
+[8.noleggiare] Per il trasloco {noleggiamo|to hire|affittiamo/prendiamo} un furgone.
+[7.stretto] Il corridoio è {stretto|narrow (tight)}: il divano non passa.
+[2.compilare] Per la registrazione del contratto bisogna {compilare|to fill in} un modulo.
+[6.contagioso] L'entusiasmo dell'agente immobiliare non è {contagioso|contagious}.
+[3.dare per scontato] Non {dare per scontato/date per scontato|to take for granted} che la foto sia recente.

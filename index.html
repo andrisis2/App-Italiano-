@@ -2660,6 +2660,13 @@ function analisiDerivata(k){
   // ordinals: ventesimo, trecentotrentesimo
   m = k.match(/^(.{4,}?)esim[oaie]$/);
   if(m) for(const v of ['','o','a','e','i']){ const o = numeroItaliano(m[1]+v); if(o) return [{lemma:k, en:ordinaleEn(o), cat:'num', note:['ordinal number written in words']}]; }
+  // diminutives and the like: tavolino → tavolo, librone → libro, giornataccia → giornata, cagnolino → cane
+  for(const rx of [/^(.{3,})(in|ett|ell|ucci|on|acci)([oaie])$/, /^(.{3,}?)(?:icc|ic|ol|c)(in|ett|ell|ucci|on|acci)([oaie])$/]){
+    m = k.match(rx); if(!m) continue;
+    const st = m[1].replace(/gn$/, 'n').replace(/[cg]h$/, x=>x[0]), b = trova([st+'o', st+'a', st+'e', st+'io', st+'ia', st+'i', st], ['nome','agg']);
+    const come = {in:'little, small', ett:'little, small', ell:'little, small', ucci:'little, dear', on:'big', acci:'bad, ugly'}[m[2]];
+    if(b) return [{lemma:b.lemma, en:`${come} ${primoSenso(b.en)}`, cat:b.cat, note:[`«${b.lemma}» + ‑${m[2]}${m[2] === 'on' ? 'e' : 'o'}`]}];
+  }
   return [];
 }
 const ordinaleEn = n => n.toLocaleString('en-GB') + (/1[123]$/.test(n) ? 'th' : ['th','st','nd','rd'][n % 10] || 'th');

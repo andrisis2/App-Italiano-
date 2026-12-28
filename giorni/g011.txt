@@ -1,0 +1,205 @@
+# Giorno 11
+img: trullo
+minuti: 30
+
+## Grammatica: Mia madre, la mia mamma
+sotto: I possessivi, con e senza articolo
+
+### Regola
+### L'articolo c'è, tranne in famiglia
+In spagnolo e in inglese il possessivo sta da solo: «mi casa», «my house». In italiano vuole l'**articolo**: ***la** mia casa, **i** tuoi libri, **un** mio amico*.
+
+L'eccezione è la famiglia: **un solo parente**, senza aggettivi, **niente articolo**.
+
+| Un parente: niente articolo | Più parenti: articolo |
+|---|---|
+| *mia madre* | *le mie sorelle* |
+| *tuo fratello* | *i tuoi fratelli* |
+| *nostro nonno* | *i nostri nonni* |
+| *suo marito, sua moglie* | *i suoi cugini* |
+
+---
+### Anche in famiglia, a volte l'articolo torna
+**1. Con loro, sempre:** *la loro madre, il loro figlio*. E *loro* non cambia mai.
+
+**2. Se il nome è alterato, affettuoso o ha un aggettivo:** ***la** mia sorell**ina**, **il** mio fratello **maggiore**, **la** mia **cara** zia, **il** mio nonno **di Napoli***.
+
+**3. Con mamma, papà, babbo:** *la mia mamma, il mio papà*. (Si sente anche *mia mamma, mio papà*: è molto comune nel parlato.)
+
+**4. Con chi non è (ancora) parente:** *il mio ragazzo, la mia fidanzata, la mia compagna*.
+
+> *I miei*, da solo, vuol dire *i miei genitori*: *Domenica pranzo dai miei.*
+---
+### Quando il possessivo va dopo, o sparisce
+**Dopo il nome, senza articolo**, in alcune espressioni: *a casa mia, è colpa mia, per merito tuo, da parte sua, mamma mia!, affari tuoi*.
+
+**Niente possessivo con il corpo e i vestiti**, se è chiaro di chi sono. È come in spagnolo, non come in inglese:
+
+- *Mi lavo **le** mani.* («I wash my hands»)
+- *Si è messo **la** giacca.*
+- *Mi fa male **la** testa.*
+
+> *È mio* = appartiene a me. *È **il** mio* = proprio quello, tra tanti: *Quale ombrello è il tuo? Questo è il mio.*
+
+### Punti
+fam: Un parente solo, senza aggettivi: **niente articolo**. *Mia madre, tuo zio, suo marito*.
+art: Fuori dalla famiglia, o con più parenti, l'**articolo** ci vuole: *la mia casa, i miei fratelli*.
+loro: Con *loro* l'articolo c'è **sempre**, e *loro* non cambia: *la loro madre*.
+mod: Con un aggettivo, un diminutivo, o con *ragazzo, fidanzata, compagno*, l'articolo **torna**: *la mia sorellina, il mio ragazzo*.
+dopo: In queste espressioni il possessivo va **dopo** il nome e senza articolo: *a casa mia, colpa tua*.
+corpo: Con il corpo e i vestiti si usa solo l'**articolo**: *mi lavo le mani*.
+
+### Frasi
+[fam] {Mia suocera|mio, suocera} telefona sempre quando siamo a tavola.
+[art] {Il mio|mio} capo si sposa a giugno, per la terza volta.
+[loro] {La loro|loro} figlia studia a Bologna.
+[mod] {La mia|mio} sorellina vuole fare la damigella, ma solo se c'è la torta.
+[dopo] Stasera si cena a casa {mia/nostra|mio}: porta solo il vino.
+[corpo] Mettiti {la} giacca, fuori si gela.
+[art] {I miei|mio} fratelli ballano malissimo, ma ballano tutti.
+[fam] {Tuo zio|tuo, zio} ha pianto più della sposa.
+[loro] Marta e Luca vanno in chiesa con {il loro|loro} cane.
+[mod] Ti presento {il mio|mio} ragazzo: è timido, dagli tempo.
+[art] Alla fine {i suoi|suo} genitori hanno detto di sì.
+[corpo] Durante la cerimonia mi faceva male {la} schiena.
+[dopo] Se piove il giorno del matrimonio, non è colpa {tua/nostra|tuo}. :: *Colpa tua*: il possessivo va dopo.
+[fam] {Suo marito|suo, marito} fa il pilota: è a casa una settimana su tre.
+[mod] {Il mio|mio} fratello maggiore ha organizzato tutto da solo.
+[art] È {un tuo|un, tuo} amico, quello che dorme sul divano?
+
+### Riserva
+[fam] {Mio padre|mio, padre} cucina solo a Ferragosto, sul fuoco.
+[fam] Dove abita {tua cugina|tuo, cugina}, a Lecce o a Bari?
+[fam] {Nostra zia|nostro, zia} conosce tutti i segreti del paese.
+[fam] È arrivata {sua moglie|suo, moglie}, e lui ha smesso di ridere.
+[fam] {Vostro nonno|vostro, nonno} ha fatto la guerra o era troppo giovane?
+[fam] Da {mia nonna|mio, nonna} si mangia alle dodici in punto.
+[art] Dove hai comprato {le tue|tuo} scarpe?
+[art] {Le mie|mio} zie parlano tutte insieme e si capiscono benissimo.
+[art] {La nostra|nostro} macchina è dal meccanico da una settimana.
+[art] Non trovo {i miei|mio} occhiali, e senza occhiali non posso cercarli.
+[art] Ha venduto {la sua|suo} casa di campagna e adesso gli manca.
+[art] {I tuoi|tuo} nonni si danno ancora la mano per strada: che belli!
+[loro] {Il loro|loro} matrimonio è durato meno del viaggio di nozze.
+[loro] {La loro|loro} nonna ha cent'anni e gioca a carte.
+[loro] Hanno venduto {le loro|loro} biciclette per comprare il passeggino.
+[loro] {I loro|loro} cugini vivono in Argentina dal 1950.
+[mod] {La mia|mio} fidanzata non mangia aglio: dillo alla nonna.
+[mod] {Il mio|mio} fratellino ha tagliato la barba al nonno mentre dormiva.
+[mod] {La mia|mio} zia preferita vive da sola con nove gatti.
+[mod] {Il nostro|nostro} nonno di Palermo ci manda le arance.
+[mod] {La sua|suo} compagna è una veterinaria: il cane è contentissimo.
+[mod] {La mia|mio} sorella più piccola è alta un metro e ottanta.
+[dopo] Mamma {mia|mio}, quanta gente!
+[dopo] Salutala da parte {mia/nostra|mio}, se la vedi.
+[dopo] Sono affari {miei/nostri|mio}: non ti devi preoccupare.
+[dopo] A casa {tua/vostra|tuo} fa sempre un caldo terribile.
+[dopo] È merito {tuo/suo|tuo} se siamo arrivati in tempo: grazie!
+[corpo] Lavatevi {le} mani, si mangia!
+[corpo] Mi sono rotta {il} braccio il giorno prima delle nozze.
+[corpo] Togliti {le} scarpe, ho appena lavato per terra.
+[corpo] Ha chiuso {gli} occhi e ha detto «sì».
+
+### Ripasso
+[10.ord] È il {terzo matrimonio|matrimonio, terzo} quest'estate: sono senza soldi.
+[10.prima] Il testimone è un {vecchio amico|amico, vecchio} di famiglia.
+[10.avv] Lei portava un {vestito molto semplice|vestito, molto semplice}, lui sembrava un pinguino.
+[9.quel] In {quegli|quello} abiti neri sembravano camerieri.
+[6.irr] Gli {uomini|uomo} della famiglia piangono solo ai matrimoni e alle partite.
+[4.dop] Il {tavolo|tavolo, tavola} degli sposi è in fondo alla sala.
+[1.inf] Pensiamo {di sposarci|sposarsi} in primavera, senza dirlo a nessuno.
+[3.ess] Mia cugina si è {sposata|sposare} a diciannove anni.
+
+## Parole: Parenti e matrimoni
+sotto: Chi è chi, dal primo brindisi all'ultima lacrima
+
+### Elenco
+il parente | relative | nome | Falso amico: «parent» in inglese è *il genitore*. *I parenti* sono tutta la famiglia.
+la nuora | daughter-in-law | nome | La moglie di tuo figlio.
+il genero | son-in-law | nome | Il marito di tua figlia. In spagnolo «yerno».
+la cognata | sister-in-law | nome | La sorella di tuo marito, o la moglie di tuo fratello. L'uomo è *il cognato*.
+il nipote | nephew; grandson | nome | Vale per i nonni e per gli zii! La donna è *la nipote*.
+il figlio unico | only child | nome | *È figlia unica* = non ha fratelli. In spagnolo «hijo único».
+gli sposi | the bride and groom | nome | *Lo sposo* e *la sposa*, il giorno del matrimonio. Dopo sono *marito e moglie*.
+il testimone | best man, witness | nome | Firma accanto agli sposi. È anche chi ha visto un incidente. Si dice *la testimone* per una donna.
+la bomboniera | wedding favour | nome | Il piccolo regalo per gli invitati, con cinque confetti.
+l'invitato | guest | nome | A una festa. *L'ospite* è chi dorme o mangia a casa tua (e anche chi ti ospita!).
+brindare | to drink a toast | verbo | *Brindare a* qualcuno: *brindiamo agli sposi!* Il nome è *il brindisi*, anche al plurale.
+commuoversi | to be moved | verbo | Come *muovere*: *mi commuovo, mi sono commossa*.
+
+### Testo: Il matrimonio di Valeria
+«Siamo in pochi, solo i *parenti=il parente* stretti» mi aveva detto il mio ragazzo. || «There'll only be a few of us, just close relatives,» my boyfriend had told me.
+Gli *invitati=l'invitato* erano duecentodieci. || There were two hundred and ten guests.
+
+Io, che sono *figlia unica=il figlio unico*, ho passato la mattina a imparare i nomi. || I, being an only child, spent the morning learning names.
+La signora in viola è la *cognata* di mio suocero. || The lady in purple is my father-in-law's sister-in-law.
+Il ragazzo che dorme sulla panca è un *nipote*, ma nessuno sa bene di chi. || The boy asleep on the bench is a nephew, but nobody quite knows whose.
+
+Gli *sposi=gli sposi* sono arrivati con quaranta minuti di ritardo. || The bride and groom arrived forty minutes late.
+Il *testimone* aveva dimenticato gli anelli in macchina, e la macchina era dal meccanico. || The best man had left the rings in the car, and the car was at the garage.
+Quando finalmente hanno detto «sì», perfino il *genero* più duro della famiglia *si è commosso=commuoversi*. || When they finally said «I do», even the toughest son-in-law in the family was moved.
+
+Poi il pranzo: undici portate, cinque ore. || Then lunch: eleven courses, five hours.
+Ogni dieci minuti qualcuno si alzava per *brindare*, e gridava: «Bacio!» || Every ten minutes someone stood up to make a toast, and shouted: «Kiss!»
+Alla fine la suocera ha abbracciato la *nuora*: «Adesso sei mia figlia. Domenica fai tu le lasagne». || At the end the mother-in-law hugged her daughter-in-law: «Now you're my daughter. On Sunday you're making the lasagne.»
+Sono tornata a casa con i piedi distrutti e tre *bomboniere=la bomboniera*. || I went home with my feet destroyed and three wedding favours.
+
+### Scelte
+[il parente] A Natale vengono tutti i ___: zii, cugini, cognati. | parenti | genitori ; padri ; padroni || *I genitori* sono solo la madre e il padre. «Parents» in inglese inganna.
+[brindare] Alziamo i bicchieri e brindiamo ___ sposi! | agli | per gli ; gli ; con gli || *Brindare a* qualcuno: *brindo a te, brindiamo agli sposi*.
+[commuoversi] Al discorso del padre mi sono ___ e ho rovinato il trucco. | commossa | commovente ; mossa ; emozionale || *Mi sono commossa* = quasi piangevo. *Commovente* è il discorso.
+[il testimone] Il mio migliore amico mi ha ___ da testimone. | fatto | dato ; stato ; messo || *Fare da testimone* a qualcuno, come *fare da guida, fare da interprete*.
+[il nipote] Io sono la zia: Luca e Sara sono i miei ___. | nipoti | cugini ; generi ; testimoni || I figli dei figli sono *i nipoti*, come i figli dei fratelli. In spagnolo sono due parole, «nietos» e «sobrinos».
+[il figlio unico] Sono figlia ___, quindi litigavo con i cuscini. | unica | sola ; singola ; una || *Figlio unico, figlia unica*: «only child».
+[l'invitato] Mancano due ___ e abbiamo una sedia in meno. | invitati | invitanti ; inviti ; inviati || *Gli inviti* sono di carta, *gli inviati* sono i giornalisti, *invitante* è il profumo della torta.
+[gli sposi] Viva gli ___! | sposi | sposati ; spossati ; esposti || Il giorno del matrimonio sono *gli sposi*. *Sposati* lo restano dopo; *spossati* = stanchissimi, anche quello è probabile.
+[la nuora] Mia madre adora sua ___, cioè mia moglie. | nuora | suocera ; cognata ; madrina || *La nuora* è la moglie del figlio, *la suocera* la madre del marito o della moglie.
+[la bomboniera] Dentro la ___ ci sono cinque confetti bianchi. | bomboniera | bombola ; bomba ; bombetta || *La bombola* è quella del gas: a un matrimonio, meglio di no.
+
+### Frasi
+[il parente] A Pasqua siamo in ventidue, e sono solo i {parenti|relatives} di mio padre.
+[la nuora] Tra suocera e {nuora|daughter-in-law} c'è un segreto: la ricetta del ragù.
+[il genero] Il {genero|son-in-law} perfetto ripara le cose e non parla di politica.
+[la cognata] Mia {cognata|sister-in-law} è la sorella di mio marito, ma sembra la mia.
+[il nipote] Lo zio non ha figli, ma vizia i {nipoti|nephews, nieces}.
+[il figlio unico] Essendo {figlio unico|an only child}, il gelato non l'ho mai diviso con nessuno.
+[gli sposi] Gli {sposi|bride and groom} sono scappati prima del dolce.
+[il testimone] Il {testimone|best man} ha fatto un discorso di mezz'ora sulle ex dello sposo.
+[la bomboniera] In salotto la zia ha una vetrina piena di {bomboniere|wedding favours}.
+[l'invitato] Ogni {invitato|guest} ha ricevuto un vasetto di miele.
+[brindare] A Capodanno {brindiamo|to drink a toast|si brinda} con lo spumante di mio zio.
+[commuoversi] Papà {si commuove|to be moved|piange} anche con la pubblicità del panettone.
+
+### Riserva
+[il parente] Ho dei {parenti|relatives} in Canada che non ho mai visto.
+[il parente] È {un parente|a relative} lontano, ma mangia come uno vicino.
+[la nuora] La prima {nuora|daughter-in-law} era simpatica, la seconda cucina meglio.
+[la nuora] Aiuta sempre la {nuora|daughter-in-law} con i bambini.
+[il genero] Mio padre e suo {genero|son-in-law} guardano la partita in silenzio, felici.
+[il genero] Il {genero|son-in-law} vegetariano è stato uno shock per la famiglia.
+[la cognata] Le mie due {cognate|sisters-in-law} non si parlano dal Natale scorso.
+[la cognata] Ho chiesto a mia {cognata|sister-in-law} di farmi da testimone.
+[il nipote] Mio {nipote|nephew} ha quattro anni e mi batte a carte.
+[il nipote] I nonni passano l'estate con i {nipoti|grandchildren}.
+[il figlio unico] I {figli unici|only children} parlano da soli, dicono.
+[il figlio unico] Marta è {figlia unica|an only child} e voleva sempre un fratello.
+[gli sposi] {Lo sposo|the groom} ha detto «sì» prima ancora della domanda.
+[gli sposi] {La sposa|the bride} portava le scarpe da ginnastica sotto il vestito.
+[il testimone] Ci sono due {testimoni|witnesses} dell'incidente, ma raccontano due storie diverse.
+[il testimone] Vuoi farmi da {testimone|best man} a settembre?
+[la bomboniera] Invece della {bomboniera|wedding favour} hanno regalato un piccolo albero.
+[la bomboniera] Le {bomboniere|wedding favours} le ha fatte la nonna, a mano.
+[l'invitato] L'ultimo {invitato|guest} se n'è andato alle quattro del mattino.
+[l'invitato] Gli {invitati|guests} vegani mangiavano il pane, poveretti.
+[brindare] {Brindiamo|to drink a toast} alla tua laurea!
+[brindare] Si {brinda|to drink a toast} guardandosi negli occhi: è la regola.
+[commuoversi] Quando ho visto mia madre in prima fila mi {sono commossa/sono commosso|to be moved}.
+[commuoversi] Non {ti commuovere/commuoverti|to be moved|piangere}, è solo un film!
+
+### Ripasso
+[10.assomigliare a] Mia suocera {assomiglia a|to look like|somiglia a} un'attrice famosa, e lo sa.
+[10.di mezza età] Il prete, un signore {di mezza età|middle-aged}, ha perso il foglio del discorso.
+[9.dare su] La sala del ricevimento {dà su|to look onto} un lago.
+[7.stare bene a] Il bianco non mi {sta bene|to suit|dona}: mi sposo in rosso.
+[1.fare il bis] Dopo nove portate, lo zio {ha fatto il bis|to have a second helping} di dolce.
+[3.litigare] I cugini {litigano|to argue} per il posto vicino ai dolci.

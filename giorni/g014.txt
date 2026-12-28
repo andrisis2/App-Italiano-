@@ -1,0 +1,199 @@
+# Giorno 14
+img: burano
+minuti: 30
+
+## Grammatica: Casetta, portone, parolaccia
+sotto: Le finali che rimpiccioliscono, ingrandiscono e insultano
+
+### Regola
+### Più piccolo, più grande, più brutto
+| Finale | Che cosa aggiunge | Esempio |
+|---|---|---|
+| **-ino, -etto, -ello** | piccolo, spesso carino | *gattino, casetta, alberello* |
+| **-uccio** | piccolo e tenero, o povero | *boccuccia, casuccia* |
+| **-one** | grande | *librone, piattone* |
+| **-accio** | brutto, cattivo | *tempaccio, parolaccia* |
+
+In spagnolo «-ito» e «-azo» vanno bene quasi con tutto. In italiano no: ogni nome ha le **sue** finali preferite, e si imparano leggendo. *Casa: casetta, casina*; *libro: libretto, libriccino*; *ragazzo: ragazzino*.
+
+> **-one** è quasi sempre maschile, anche se il nome è femminile: *una donna, un **donnone***; *una scarpa, uno **scarpone***; *una maglia, un **maglione***.
+---
+### Attenzione: non è solo più piccolo
+Molte di queste parole hanno ormai un significato proprio.
+
+| Da | Viene | Che cos'è |
+|---|---|---|
+| *la porta* | ***il portone*** | la porta grande del palazzo |
+| *la finestra* | ***il finestrino*** | quella dell'auto e del treno |
+| *la spazzola* | ***lo spazzolino*** | quello per i denti |
+| *la carta* | ***il cartone*** | quello delle scatole |
+| *il fumo* | ***il fumetto*** | la storia a disegni |
+| *il cartello* | ***il cartellone*** | il manifesto grande |
+
+---
+### Piccole complicazioni
+- A volte entra una **-c-** o un pezzo in più: *cane, **cagnolino***; *uomo, **omino***; *libro, **libriccino***; *leone, **leoncino***; *fiume, **fiumiciattolo***.
+- Funzionano anche con gli aggettivi e gli avverbi: *bello, **bellino***; *pigro, **pigrone***; *bene, **benino***; *male, **maluccio***.
+- **-astro**: *il fratellastro, la sorellastra*, figli di un solo genitore comune.
+
+**Falsi amici**: *il mattone* non è un matto grande, *il bottone* non è una grande botte, *il tacchino* non è un piccolo tacco.
+
+### Punti
+picc: Qualcosa di piccolo o carino: **-ino, -etto, -ello**. Quale? Dipende dal nome.
+gran: Qualcosa di grande: **-one**. Diventa maschile anche se il nome è femminile.
+brut: Qualcosa di brutto o cattivo: **-accio, -accia**.
+nuovo: La finale ha creato una **parola nuova**, con un significato suo: *portone, finestrino, spazzolino*.
+strano: Qui il nome cambia un po' prima della finale: *cagnolino, omino, leoncino*.
+
+### Frasi
+[picc] Hanno comprato una {casetta/casina|casa piccola} al mare, due stanze in tutto.
+[gran] Non voglio un libro da borsetta, voglio un {librone|libro grande} da mille pagine.
+[brut] Non dire {parolacce|parole brutte} davanti ai bambini!
+[nuovo] Le chiavi del {portone|porta del palazzo} le ha solo la portinaia.
+[brut] Con questo {tempaccio|tempo brutto} si sta in casa a leggere.
+[nuovo] In treno voglio il posto vicino al {finestrino|finestra del treno}.
+[strano] La vicina ha un {cagnolino|cane piccolo} che abbaia come un lupo.
+[picc] Un {gattino|gatto piccolo} di due mesi dorme nella mia scarpa.
+[gran] Fa freddo: mettiti il {maglione|maglia pesante} di lana.
+[brut] È stata una {giornataccia|giornata brutta}: prima la multa, poi la pioggia.
+[nuovo] Ho dimenticato lo {spazzolino|spazzola per i denti}, posso usare il dito?
+[picc] Prendi un {tavolino|tavolo piccolo} per il balcone, quello grande non ci sta.
+[gran] È un {pigrone|persona molto pigra}: per alzarsi dal divano chiede aiuto.
+[strano] Dietro casa passa un {fiumiciattolo|fiume piccolo e brutto} pieno di rane.
+[nuovo] Da piccolo leggevo solo {fumetti|storie a disegni}, soprattutto Topolino.
+[picc] Come va? {Benino|abbastanza bene}, grazie, potrebbe andare peggio.
+
+### Riserva
+[picc] Mi porti un {cucchiaino|cucchiaio piccolo} per il caffè?
+[picc] In fondo alla {stradina/stradetta|strada piccola} c'è una fontana.
+[picc] Un {alberello|albero piccolo} di limoni in salotto fa subito estate.
+[picc] Il {fratellino|fratello piccolo} di Giulia ha i denti da latte.
+[picc] Beviamo un {bicchierino|bicchiere piccolo} di grappa e poi a letto.
+[picc] Ho trovato un {ristorantino|ristorante piccolo e carino} senza menù: decide la cuoca.
+[picc] Il suo {nasino|naso piccolo} è rosso di freddo.
+[picc] Sul comodino c'è una {scatoletta/scatolina|scatola piccola} con gli orecchini.
+[gran] Che {piedoni|piedi grandi}! Che numero porti, il quarantasei?
+[gran] Ha comprato un {macchinone|macchina grande} e adesso non trova parcheggio. :: *La macchina*, ma *il macchinone*.
+[gran] Dammi un {bacione|bacio grande} e vai a scuola!
+[gran] È un {simpaticone|persona molto simpatica}: dopo due minuti ridono tutti.
+[gran] Pinocchio, a forza di bugie, si ritrova un {nasone|naso grande}.
+[gran] Per il trasloco servono dieci {scatoloni|scatole grandi}.
+[gran] C'era un {nebbione|nebbia fortissima} che non si vedeva il cane.
+[brut] Quel {ragazzaccio|ragazzo cattivo} mi ha rotto il vetro di nuovo.
+[brut] Ho visto un {filmaccio|film brutto} e l'ho guardato fino alla fine.
+[brut] Hai una {tossaccia|tosse brutta}: vai dal medico.
+[picc] Perdere sempre le chiavi è un {vizietto|vizio piccolo}, non una tragedia. :: Un vizio piccolo: *vizietto*.
+[brut] Ha un {caratteraccio|carattere brutto}, ma un cuore grande.
+[brut] Ha fatto una {figuraccia|figura brutta} davanti a tutti: ha chiamato «mamma» il capo.
+[nuovo] Metti i libri nel {cartone|scatola di carta dura|scatolone} e chiudilo bene.
+[nuovo] Al cinema c'è un {cartellone|manifesto grande} con la faccia di Mastroianni.
+[nuovo] Il bambino gioca a {pallone|palla da calcio} in corridoio, e i quadri tremano.
+[nuovo] Il bambino dorme sul {seggiolino|sedia da bambini per l'auto}, finalmente.
+[nuovo] Tiene i soldi nel {cassettone|mobile con i cassetti grandi} della camera, e lo dice a tutti.
+[strano] Sulla porta del bagno c'è disegnato un {omino|uomo piccolo}.
+[strano] Allo zoo è nato un {leoncino|leone piccolo}: lo hanno chiamato Pasquale.
+[strano] Mi ha scritto un {bigliettino|biglietto piccolo} e l'ha nascosto nel pane.
+[strano] Tiene le poesie in un {libriccino/libretto/librino|libro piccolo} nero.
+[strano] Ti regalo un {cuoricino|cuore piccolo} di cioccolato.
+
+### Ripasso
+[13.qual] In soffitta c'è ancora qualche {mobile|mobili} della nonna.
+[13.ogni] Ogni {stanza|stanze} ha un colore diverso.
+[13.di] Non c'è niente {di} comodo in questo salotto, a parte il gatto.
+[13.tutto] Ho pulito tutta {la} casa e nessuno se n'è accorto.
+[12.gior] {Il sabato|sabato} sistemo sempre la casa, almeno in teoria.
+[10.fisso] Ho comprato un {tappeto rosso|tappeto, rosso} enorme.
+[9.bel] Che {bel|bello} divano! È comodo come sembra?
+[4.o] La radio {vecchia|vecchio} della nonna funziona ancora.
+
+## Parole: Dentro casa
+sotto: I mobili, i muri e le cose che si rompono
+
+### Elenco
+il cassetto | drawer | nome | Più piccolo della *cassa*. Il *cassettone* è il mobile con i cassetti.
+la mensola | wall shelf | nome | Un pezzo di legno fissato al muro. Un mobile intero con i ripiani è *lo scaffale*.
+il tappeto | rug, carpet | nome | In spagnolo «alfombra». *Il tappetino* è quello del bagno o dello yoga.
+il lampadario | ceiling light, chandelier | nome | Quello che sta appeso al soffitto. *La lampada* sta sul tavolo.
+il rubinetto | tap | nome | Si *apre* e si *chiude*. Quando *perde*, l'acqua esce goccia a goccia.
+il ripostiglio | storage cupboard | nome | La stanzetta dove finisce tutto quello che non sai dove mettere.
+il soffitto | ceiling | nome | Sopra la testa, dentro casa. *Il tetto* è fuori; *la soffitta* è la stanza sotto il tetto.
+il pavimento | floor | nome | Falso amico: «pavement» in inglese britannico è *il marciapiede*. Il numero del piano è un'altra cosa: *terzo piano*.
+la presa | socket | nome | Per la corrente. La *spina* è quella del cavo: *infilare la spina nella presa*.
+il cuscino | pillow, cushion | nome | Per il letto e per il divano. In spagnolo «almohada» e «cojín»: in italiano una parola sola.
+la piastrella | tile | nome | Quelle del bagno e della cucina.
+appendere | to hang (up) | verbo | *Appendere un quadro, il cappotto*. Participio: *appeso*.
+
+### Testo: Consigli per non impazzire in 38 metri quadrati
+Una casa piccola è come una valigia: ci sta tutto, se sai piegarlo. || A small home is like a suitcase: everything fits, if you know how to fold it.
+
+- Guardate in alto. Il *pavimento* finisce subito, i muri no: *appendete=appendere* tutto, anche la bicicletta. || Look up. You soon run out of floor, but not of walls: hang everything up, even the bicycle.
+- Una *mensola* sopra ogni porta. Ci vanno i libri che non leggerete mai. || A shelf above every door. That's where the books you'll never read go.
+- Luce. Se il *soffitto* è basso, niente *lampadario*: ci picchierete la testa. Meglio due lampade e uno specchio. || Light. If the ceiling is low, no hanging lights: you'll bang your head on them. Better two lamps and a mirror.
+- Il *tappeto* giusto. Uno grande fa sembrare grande la stanza; tre piccoli fanno solo inciampare. || The right rug. A big one makes the room look big; three small ones just make you trip.
+- Contate le *prese=la presa*. Prima di mettere il letto, non dopo. || Count the sockets. Before placing the bed, not after.
+
+Poi ci sono i piccoli disastri. || Then there are the little disasters.
+Il *rubinetto* che perde alle tre di notte, la *piastrella* che si stacca il giorno in cui arriva la suocera. || The tap that drips at three in the morning, the tile that comes off the day your mother-in-law arrives.
+Tenete sempre un *cassetto* con cacciavite, colla e pazienza. || Always keep a drawer with a screwdriver, glue and patience.
+
+E il *ripostiglio*? Chiudete la porta, mettete un *cuscino* davanti e pensate ad altro. || And the storage cupboard? Shut the door, put a cushion in front of it and think of something else.
+
+### Scelte
+[il rubinetto] Il rubinetto ___ tutta la notte: plic, plic, plic. | perde | piange ; esce ; scappa || Un rubinetto che non chiude bene *perde*. In spagnolo «gotea».
+[il soffitto] In questa stanza il ___ è altissimo: ci starebbe un altro piano. | soffitto | tetto ; cielo ; soffio || *Il soffitto* si vede da dentro, *il tetto* da fuori. In spagnolo «techo» è tutti e due.
+[il pavimento] Non camminare scalza, il ___ è bagnato. | pavimento | suolo ; piano ; marciapiede || In casa si cammina sul *pavimento*. *Suolo* è la terra, in geografia: *il suolo italiano*.
+[la presa] Dov'è la ___? Devo caricare il telefono. | presa | spina ; corrente elettrica ; pressa || La *presa* è nel muro, la *spina* è attaccata al cavo.
+[appendere] Ho ___ il quadro storto, ma dico che è arte. | appeso | appenduto ; appende ; appendendo || *Appendere* ha un participio irregolare: *appeso*.
+[il lampadario] Al centro del soffitto c'è un ___ di vetro. | lampadario | lampo ; lampone ; lampione || Il *lampo* è nel cielo, il *lampone* si mangia, il *lampione* è in strada.
+[il cassetto] Il mio sogno nel ___? Aprire una libreria. | cassetto | armadio ; baule ; sacco || *Un sogno nel cassetto* è un desiderio che tieni segreto.
+[il ripostiglio] Scope, valigie, sci: finisce tutto nel ___. | ripostiglio | risposta ; riposo ; ricovero || *Il ripostiglio* viene da *riporre*, cioè mettere via.
+[la piastrella] In bagno si è rotta una ___ sopra la doccia. | piastrella | piastra ; pietra ; pista || Muri e pavimenti del bagno hanno le *piastrelle*. *La piastra* è per i capelli o per la carne.
+[il cuscino] Dormo con due ___, uno sotto la testa e uno tra le braccia. | cuscini | cuscinetti ; materassi ; coperte || Sotto la testa si mette il *cuscino*.
+
+### Frasi
+[il cassetto] Nel secondo {cassetto|drawer} ci sono le forchette e un mistero di chiavi.
+[la mensola] La {mensola|wall shelf} è caduta, con tutti i miei cactus.
+[il tappeto] Il cane ha nascosto l'osso sotto {il tappeto|the rug}.
+[il lampadario] Il {lampadario|ceiling light} balla: è il terremoto o sono i vicini?
+[il rubinetto] Il vicino ha lasciato aperto {il rubinetto|the tap} e adesso piove in cucina.
+[il ripostiglio] Il {ripostiglio|storage cupboard} è così pieno che non lo apriamo dal 2018.
+[il soffitto] Sul {soffitto|ceiling} c'è una macchia che somiglia alla Sicilia.
+[il pavimento] Il {pavimento|floor} di legno è bello, ma si sente ogni passo.
+[la presa] In salotto c'è una sola {presa|socket}, dietro il divano, ovviamente.
+[il cuscino] I miei figli fanno la guerra con {i cuscini|the pillows} ogni sera.
+[la piastrella] Le {piastrelle|tiles} azzurre della cucina sono di Vietri.
+[appendere] Non {appendere/appendete|to hang up|mettere/mettete} il cappotto lì, è una scultura!
+
+### Riserva
+[il cassetto] Il {cassetto|drawer} non si apre: tira più forte.
+[il cassetto] Tiene le lettere d'amore nel {cassetto|drawer} dei calzini.
+[la mensola] Sulla {mensola|wall shelf} del bagno ci sono sette profumi e nessun sapone.
+[la mensola] Mi aiuti a montare due {mensole|wall shelves}? Io tengo, tu buchi.
+[il tappeto] {Il tappeto|the rug} persiano era del bisnonno: togliti le scarpe.
+[il tappeto] Porto i {tappeti|rugs} a lavare una volta all'anno.
+[il lampadario] La zia vuole regalarci {un lampadario|a chandelier} con ottanta luci: aiuto.
+[il lampadario] Si è bruciata una lampadina del {lampadario|ceiling light}.
+[il rubinetto] Chiudi {il rubinetto|the tap} mentre ti lavi i denti.
+[il rubinetto] Bevo l'acqua del {rubinetto|tap}: è buona e non costa niente.
+[il ripostiglio] La scopa sta nel {ripostiglio|storage cupboard}, dietro l'albero di Natale.
+[il ripostiglio] In questo appartamento manca {un ripostiglio|a storage cupboard}: dove metto gli sci?
+[il soffitto] Le mosche dormono sul {soffitto|ceiling}, beate loro.
+[il soffitto] Dipingere {il soffitto|the ceiling} fa venire il mal di collo: chiedi a Michelangelo.
+[il pavimento] Ho lavato {il pavimento|the floor} e subito è entrato il cane.
+[il pavimento] Dormiamo sul {pavimento|floor}: il letto arriva giovedì.
+[la presa] Non mettere le dita nella {presa|socket}!
+[la presa] In albergo {la presa|the socket} era lontana dal letto, come sempre.
+[il cuscino] Senza {il mio cuscino|my pillow} non dormo, e me lo porto anche in treno.
+[il cuscino] Sul divano ci sono più {cuscini|cushions} che posti.
+[la piastrella] Manca {una piastrella|a tile}: mettici sopra una pianta.
+[la piastrella] Ha posato le {piastrelle|tiles} da solo, e si vede.
+[appendere] Le foto sono ancora da {appendere|to hang up|attaccare}, da tre anni.
+[appendere] Chi ha {appeso|to hang up} i panni sotto la pioggia?
+
+### Ripasso
+[13.la pirofila] La {pirofila|ovenproof dish} sta nel mobile basso, vicino al forno.
+[13.spolverare] Chi {spolvera|to dust} la mensola in alto? Io non ci arrivo.
+[12.il giocattolo] Attento ai {giocattoli|toys} sul pavimento: ieri sono volata.
+[9.arredato] La stanza è {arredata|furnished|ammobiliata} con mobili trovati per strada.
+[9.il coinquilino] Il mio {coinquilino|flatmate} appende i calzini al lampadario.
+[2.fissare un appuntamento] {Fissiamo un appuntamento|to make an appointment|Prendiamo un appuntamento} con l'idraulico, prima di annegare.

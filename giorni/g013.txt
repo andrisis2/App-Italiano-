@@ -1,0 +1,208 @@
+# Giorno 13
+img: tiramisu
+minuti: 30
+
+## Grammatica: Qualche, alcuni, del, ogni
+sotto: Dire «un po'», «tutti» e «niente»
+
+### Regola
+### «Alcuni», in quattro modi
+| Con che cosa va | Esempio |
+|---|---|
+| ***qualche*** + **singolare** | *qualche amico, qualche volta* |
+| ***alcuni, alcune*** + plurale | *alcuni amici, alcune volte* |
+| ***dei, degli, delle*** + plurale | *degli amici, delle volte* |
+| ***un po' di*** + una cosa che non si conta | *un po' di pane, un po' di tempo* |
+
+L'errore classico: *qualche* sembra plurale, ma vuole il **singolare**, anche nel verbo. *Qualche student**e** **è** in ritardo.*
+
+Anche *del, dello, della* + una cosa che non si conta: *Vuoi **del** vino? Compra **della** frutta.*
+
+> Con la negazione niente partitivo: *Non ho amici qui*, *non bevo vino*. In spagnolo «no tengo amigos»: uguale.
+---
+### «Tutti», in due modi
+- ***ogni*** + **singolare**, senza articolo: *ogni giorno, ogni persona*
+- ***tutti, tutte*** + **articolo** + plurale: *tutti **i** giorni, tutte **le** persone*
+- *tutto, tutta* + articolo + singolare = intero: *tutto **il** giorno, tutta **la** torta*
+
+Due errori da evitare: ~~ogni giorni~~ e ~~tutti giorni~~.
+
+Con un numero: ***tutti e** due, **tutte e** tre*: *tutti e due **i** fratelli*.
+---
+### Qualcosa di, niente da
+Prima di un **aggettivo** ci vuole *di*, e l'aggettivo resta al maschile: *qualcosa **di** buono, niente **di** interessante, che cosa c'è **di** nuovo?*
+
+Prima di un **verbo** ci vuole *da* + infinito: *qualcosa **da** mangiare, niente **da** fare*.
+
+E tutte e due insieme: *qualcosa di caldo da bere*.
+
+> In spagnolo «algo bueno», senza preposizione; in inglese «something good». In italiano *di* non si può togliere.
+
+### Punti
+qual: *Qualche* vuole sempre il **singolare**: *qualche uovo*, *qualche volta*.
+alc: *Alcuni* e *alcune* vogliono il **plurale** e seguono il genere del nome.
+part: *Di* + articolo, come *il, lo, la, i, gli, le*: *del pane, dello zucchero, degli amici*.
+ogni: *Ogni* vuole il **singolare**, senza articolo.
+tutto: Dopo *tutto, tutti, tutte* ci vuole l'**articolo**: *tutti i giorni*.
+di: *Qualcosa* e *niente*: **di** + aggettivo, **da** + infinito.
+
+### Frasi
+[qual] Aggiungi qualche {cucchiaio|cucchiai} di caffè, non di più.
+[part] Hai {dello} zucchero? Il mio è finito a metà ricetta.
+[ogni] Ogni {famiglia|famiglie} italiana ha il suo tiramisù, e gli altri sono sbagliati.
+[tutto] Ha mangiato {tutta la|tutto} torta da solo, poi ha dato la colpa al cane.
+[di] C'è qualcosa {di} dolce in questa casa?
+[alc] {Alcuni|alcuno} pasticcieri mettono il miele al posto dello zucchero.
+[part] Compra {delle} uova fresche, almeno sei.
+[tutto] Mia zia fa un dolce diverso tutte {le} domeniche.
+[di] Non c'è niente {da} mangiare: ordiniamo una pizza?
+[qual] Qualche {amica|amiche} mia non mangia latticini.
+[ogni] Controlla il forno ogni dieci {minuti|minuto}, non ogni ora. :: Con un numero dopo *ogni*, il plurale ci vuole: *ogni due giorni*.
+[part] Mettiamoci {del} cioccolato: il cioccolato non è mai sbagliato.
+[alc] Ho trovato {alcune|alcuno} ricette della bisnonna, scritte a mano.
+[tutto] I miei fratelli sono golosi tutti {e} due.
+[di] Questa crema non ha niente {di} speciale, ma finisce subito.
+[qual] Restava solo qualche {biscotto|biscotti}, e tu hai mangiato anche quello.
+
+### Riserva
+[qual] Qualche {volta|volte} il dolce viene male, e lo mangiamo lo stesso.
+[qual] Ci vediamo tra qualche {giorno|giorni}, per il compleanno.
+[qual] Mi serve qualche {uovo|uova} in più: posso chiedere alla vicina?
+[qual] Qualche ospite {arriva|arrivare} sempre prima, purtroppo. :: *Qualche ospite* è singolare: il verbo anche.
+[qual] Conosci qualche {pasticceria|pasticcerie} aperta la domenica?
+[alc] {Alcune|alcuno} torte si mangiano fredde.
+[alc] {Alcuni|alcuno} giorni non ho voglia di cucinare, gli altri neanche.
+[alc] Ho {alcune|alcuno} idee per la cena, ma nessun ingrediente.
+[alc] {Alcuni|alcuno} zii non mangiano il dolce: strana gente.
+[part] Ho conosciuto {degli} spagnoli che fanno un tiramisù con l'arancia.
+[part] Vuoi {della} panna sulle fragole?
+[part] Ho invitato {dei} colleghi: siamo in dodici.
+[part] Nell'armadio c'è {dell'} olio, dietro la farina.
+[part] Ci sono {degli} avanzi di torta: chi li vuole?
+[part] Passami {delle} noci, per favore, quelle nel sacchetto.
+[ogni] Ogni {mattina|mattine} mio nonno inzuppa sei biscotti nel latte.
+[ogni] In ogni {cucina|cucine} c'è un cassetto pieno di cose inutili.
+[ogni] Ogni {regione|regioni} ha il suo dolce di Natale.
+[ogni] Pulisco il forno ogni sei {mesi|mese}, e me ne vanto.
+[ogni] Ogni {ospite|ospiti} porta qualcosa da bere.
+[tutto] Mangia il gelato tutti {i} giorni, anche a gennaio.
+[tutto] {Tutte le|tutto} mie amiche hanno chiesto la ricetta.
+[tutto] Ho cucinato tutto {il} pomeriggio e hanno finito in cinque minuti.
+[tutto] Le due torte sono buone tutte {e} due.
+[tutto] Ha assaggiato {tutti i|tutto} dolci del buffet, per essere giusto.
+[tutto] Ha piovuto {tutto il|tutto} giorno: perfetto per fare una torta.
+[di] Vorrei qualcosa {di} caldo, sono congelata.
+[di] Hai qualcosa {da} dirmi sulla mia crostata?
+[di] Che cosa c'è {di} buono stasera?
+[di] Non ho trovato niente {di} meglio di questo vino.
+[di] Dammi qualcosa {da} fare: taglio la frutta?
+[di] È successo qualcosa {di} strano: la torta è cresciuta troppo.
+
+### Ripasso
+[12.gen] {Il cioccolato|cioccolato} fa bene all'umore, lo dice anche il mio medico.
+[12.mest] Lo zio di Marta fa {il pasticciere|pasticciere} a Treviso.
+[12.gior] {Il venerdì|venerdì} sera facciamo sempre la pizza in casa.
+[11.art] {La tua|tuo} torta è bruciata, ma il centro è buono.
+[7.e] Taglia delle fette {sottili|sottile}: siamo in venti.
+[6.ia] Per la crema bastano tre {uova|uovo}.
+[4.sp] {Il} sale nei dolci ci vuole, poco ma ci vuole.
+[1.pas] Credo che i bambini {abbiano finito|finire} il mascarpone: hanno le facce bianche.
+
+## Parole: Il tiramisù
+sotto: Un dolce senza forno, con tutti i suoi verbi
+
+### Elenco
+il tuorlo | egg yolk | nome | La parte gialla dell'uovo. Nel parlato: *il rosso*.
+l'albume | egg white | nome | La parte trasparente. Nel parlato: *il bianco* o *la chiara*.
+montare | to whip, to whisk | verbo | Fare diventare gonfio e leggero: *montare la panna*. Gli albumi si *montano a neve*. *Montare* è anche mettere insieme un mobile.
+la ciotola | bowl | nome | Quella per mescolare, o per la minestra. In spagnolo «bol».
+la frusta | whisk | nome | Per montare: a mano o elettrica. È anche quella dei cavalli.
+amalgamare | to blend | verbo | Mescolare finché gli ingredienti diventano una cosa sola.
+inzuppare | to dip, to soak | verbo | Mettere un biscotto nel caffè. In spagnolo «mojar».
+lo strato | layer | nome | *Uno strato di crema*. Plurale: *strati*.
+la pirofila | ovenproof dish | nome | Di vetro o di ceramica. Di metallo si chiama *la teglia*.
+spolverare | to dust, to sprinkle | verbo | *Spolverare di cacao, di zucchero a velo*. E *spolverare i mobili*: togliere la polvere!
+goloso | who loves sweet or good food | aggettivo | Chi non sa dire di no a un dolce. Il nome: *la golosità*. Non è un'offesa.
+i savoiardi | ladyfingers, sponge fingers | nome | I biscotti lunghi e leggeri del tiramisù. Il nome viene da Savoia.
+
+### Testo: Il tiramisù che fa litigare le regioni
+È nato in Veneto o in Friuli? Se ne discute da anni. || Was it born in Veneto or in Friuli? People have been arguing about it for years.
+Intanto noi lo mangiamo: dosi per sei persone, o per due molto *golose=goloso*. || In the meantime, let's eat it: serves six, or two people with a very sweet tooth.
+
+= Gli ingredienti || Ingredients
+- 500 grammi di mascarpone || 500 grams of mascarpone
+- 4 uova freschissime e 100 grammi di zucchero || 4 very fresh eggs and 100 grams of sugar
+- 300 grammi di *savoiardi=i savoiardi* || 300 grams of ladyfingers
+- 300 millilitri di caffè della moka, freddo || 300 millilitres of moka coffee, cold
+- cacao amaro || unsweetened cocoa
+
+= Come si fa || Method
+Separate i *tuorli=il tuorlo* dagli *albumi=l'albume*. || Separate the yolks from the whites.
+In una *ciotola* lavorate i tuorli con lo zucchero, usando una *frusta*, finché diventano chiari. || In a bowl, beat the yolks with the sugar, using a whisk, until they turn pale.
+Aggiungete il mascarpone e *amalgamate=amalgamare* bene. || Add the mascarpone and blend well.
+*Montate=montare* gli albumi a neve, poi uniteli alla crema piano piano, dal basso verso l'alto. || Whip the egg whites until stiff, then fold them into the cream very gently, from the bottom up.
+
+*Inzuppate=inzuppare* i biscotti nel caffè: un secondo per lato, altrimenti diventano una zuppa. || Dip the biscuits in the coffee: one second per side, otherwise they turn into soup.
+Metteteli in una *pirofila* e copriteli con uno *strato* di crema. Poi ancora biscotti, ancora crema. || Put them in a dish and cover them with a layer of cream. Then more biscuits, more cream.
+Lasciate riposare in frigorifero almeno quattro ore. È la parte più difficile. || Leave to rest in the fridge for at least four hours. This is the hardest part.
+Prima di servire, *spolverate=spolverare* di cacao. E non respirate mentre lo mangiate: si tossisce. || Before serving, dust with cocoa. And don't breathe while you eat it: it makes you cough.
+
+### Scelte
+[montare] Gli albumi si montano ___ neve, con un pizzico di sale. | a | in ; di ; come || *Montare a neve*: finché diventano bianchi e duri. In spagnolo «a punto de nieve».
+[inzuppare] In Italia è normalissimo ___ i biscotti nel cappuccino. | inzuppare | immergersi ; affogare ; annegare || Nel latte e nel caffè si *inzuppa*. *Affogato* però è il gelato con il caffè sopra!
+[il tuorlo] Per la carbonara uso solo i ___, il bianco lo do al gatto. | tuorli | noccioli ; albumi ; semi || Il giallo dell'uovo si chiama *il tuorlo*, o *il rosso*. *L'albume* è il bianco.
+[lo strato] La lasagna deve avere almeno cinque ___. | strati | piani ; livelli ; letti || Le case hanno i *piani*, i videogiochi i *livelli*, le lasagne gli *strati*.
+[spolverare] Alla fine ___ il dolce di zucchero a velo. | spolvera | strofina ; polverizza ; versa || *Spolverare di* cacao o di zucchero. *Polverizzare* è distruggere.
+[la frusta] Per la panna ci vuole una ___, con la forchetta non finisci più. | frusta | fruttiera ; frustata ; pala || *La frusta* serve a montare; *la frustata* è il colpo di frusta.
+[la ciotola] Metti la farina in una ___ grande. | ciotola | cipolla ; tazzina ; vasca || Una *tazzina* è quella dell'espresso: troppo piccola. *La vasca* è quella del bagno: troppo grande.
+[goloso] Mio padre è così ___ che nasconde i cioccolatini nella cassetta degli attrezzi. | goloso | gustoso ; geloso ; saporito || *Goloso* è chi mangia, *gustoso* e *saporito* sono i piatti. *Geloso* è un'altra storia.
+[la pirofila] Versa le patate nella ___ e metti tutto in forno. | pirofila | caraffa ; scodella ; scatola || In forno va la *pirofila*. La *caraffa* è per l'acqua o il vino.
+[amalgamare] Mescola finché gli ingredienti sono ben ___. | amalgamati | attaccati ; insieme ; confusi || *Amalgamati* = una cosa sola, senza grumi.
+
+### Frasi
+[il tuorlo] Un {tuorlo|egg yolk|rosso d'uovo} in più rende la crema gialla come il sole.
+[l'albume] Con gli {albumi|egg whites} avanzati si fanno le meringhe.
+[montare] Se la ciotola è fredda, la panna si {monta|to whip} prima.
+[la ciotola] Chi ha lasciato la {ciotola|bowl} del cane vicino ai piatti?
+[la frusta] Hai {una frusta|a whisk} elettrica? A mano ci metto un'ora.
+[amalgamare] {Amalgama/Amalgamate|to blend|Mescola/Mescolate} il burro e lo zucchero, poi aggiungi la farina.
+[inzuppare] Mio nonno {inzuppa|to dip} il pane nel vino: colazione dei campioni.
+[lo strato] Sul tavolo c'era {uno strato|a layer} di polvere alto un dito.
+[la pirofila] Attenta, la {pirofila|ovenproof dish} è appena uscita dal forno!
+[spolverare] {Spolvera/Spolverate|to dust} il pandoro di zucchero e chiama i bambini.
+[goloso] Il gatto è {goloso|who loves good food} di tonno, soprattutto del mio.
+[i savoiardi] Se non trovi i {savoiardi|ladyfingers}, vanno bene altri biscotti secchi.
+
+### Riserva
+[il tuorlo] Separa {il tuorlo|the yolk|il rosso} dal bianco senza romperlo: facile a dirsi.
+[il tuorlo] Nelle tagliatelle ci sono solo farina e {tuorli|egg yolks}.
+[l'albume] {L'albume|the egg white|Il bianco} da solo non sa di niente.
+[l'albume] Un {albume|egg white|bianco d'uovo} si conserva in frigo due giorni.
+[montare] Ho {montato|to whip} la panna troppo a lungo ed è diventata burro.
+[montare] {Montiamo|to put together} l'armadio adesso o litighiamo domani?
+[la ciotola] La nonna mangia il minestrone nella {ciotola|bowl} blu, guai a toccarla.
+[la ciotola] Riempi due {ciotole|bowls} di olive e patatine: arrivano gli ospiti.
+[la frusta] La {frusta|whisk} è nel cassetto, sotto i mestoli.
+[la frusta] Con {la frusta|the whisk} si evitano i grumi.
+[amalgamare] La farina non si {amalgama|to blend} se la versi tutta insieme.
+[amalgamare] Ho {amalgamato|to blend|mescolato} tutto e poi mi sono ricordata delle uova.
+[inzuppare] Il biscotto si è rotto mentre lo {inzuppavo|to dip}: tragedia.
+[inzuppare] {Inzuppi|to dip} la pizza nel cappuccino? Esci da questa casa.
+[lo strato] Sotto {lo strato|the layer} di crema c'è una sorpresa.
+[lo strato] D'inverno mi vesto a {strati|layers}, come una cipolla.
+[la pirofila] Per dodici persone servono due {pirofile|ovenproof dishes}.
+[la pirofila] La vicina mi ha restituito {la pirofila|the ovenproof dish} vuota, ma lavata.
+[spolverare] Il sabato {spolvero|to dust} i mobili ascoltando la radio.
+[spolverare] Ho {spolverato|to dust} la torta di cacao per nascondere un buco.
+[goloso] Sono troppo {golosa/goloso|who loves sweet food} per fare la dieta.
+[goloso] I bambini {golosi|who love sweet food} trovano sempre la scatola dei biscotti.
+[i savoiardi] I {savoiardi|ladyfingers} si comprano, il coraggio di farli in casa no.
+[i savoiardi] Hai preso troppi {savoiardi|ladyfingers}: facciamo un altro dolce?
+
+### Ripasso
+[12.la merenda] Dopo la {merenda|afternoon snack} i bambini non cenano mai.
+[12.dispettoso] Mio zio, {dispettoso|who plays tricks}, ha messo il sale nello zucchero.
+[11.brindare] Prima del dolce {brindiamo|to drink a toast} alla cuoca.
+[7.la manica] Tirati su le {maniche|sleeves} prima di toccare il cacao.
+[4.assaggiare] {Assaggia/Assaggiate|to taste|Prova/Provate} la crema: manca lo zucchero?
+[4.mescolare] {Mescola/Mescolate|to stir|Gira/Girate} sempre nella stessa direzione, dice la nonna.
