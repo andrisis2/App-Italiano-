@@ -1,0 +1,209 @@
+# Giorno 17
+img: polignano
+minuti: 30
+
+## Grammatica: Ho corso, sono corsa
+sotto: Essere o avere, quando lo spagnolo non aiuta
+
+### Regola
+### In spagnolo c'è un ausiliare solo, in italiano due
+«He salido, he dormido, me he caído»: sempre «haber». In italiano devi scegliere.
+
+**Essere**, con il participio che segue il soggetto:
+
+- vai o resti in un posto: *andare, venire, partire, arrivare, tornare, entrare, uscire, cadere, restare, stare*
+- cambi stato: *nascere, morire, crescere, diventare, guarire, dimagrire, invecchiare*
+- tutti i riflessivi: *mi **sono** lavat**a**, ci **siamo** vist**i***
+- *piacere, costare, durare, bastare, sembrare, succedere*
+
+**Avere**: quando c'è un oggetto (*ho mangiato la mela*) e con molte attività: *dormire, ridere, piangere, lavorare, parlare*.
+---
+### Il movimento che inganna
+Questi verbi parlano di movimento, ma vogliono **avere**, perché contano l'attività e non la meta:
+
+*camminare, viaggiare, nuotare, passeggiare, ballare, sciare, girare, guidare*
+
+- ***Ho** camminato tutto il giorno.*
+- ***Abbiamo** viaggiato in treno.*
+
+**Correre e volare** cambiano: senza meta *avere*, con una meta *essere*. *Ho corso un'ora* — *Sono cors**a** a casa.*
+---
+### I verbi con due ausiliari
+Hanno **avere** se c'è un oggetto, **essere** se non c'è.
+
+| Con oggetto: avere | Senza oggetto: essere |
+|---|---|
+| *Ho **finito** il libro.* | *Il film è **finito**.* |
+| *Ho **cambiato** casa.* | *Marta è **cambiata**.* |
+| *Ho **salito** le scale.* | *Sono **salita** in camera.* |
+| *Ho **passato** l'esame.* | *Sono **passati** due anni.* |
+| *Ha **aumentato** i prezzi.* | *I prezzi sono **aumentati**.* |
+
+Così anche *cominciare, scendere, migliorare, bruciare, saltare*.
+
+> **Dovere, potere, volere** prendono l'ausiliare del verbo che segue: *sono dovut**a** partire, ho dovuto lavorare*. Con *avere* nel parlato non sbagli quasi mai: *ho dovuto partire*.
+
+### Punti
+ess: Andare, arrivare o restare in un posto, o cambiare stato: **essere**, e il participio segue il soggetto.
+av: È un'attività, senza meta: **avere**. *Ho camminato, ho nuotato, ho viaggiato, ho corso un'ora*.
+rif: Con i riflessivi e i reciproci l'ausiliare è sempre **essere**: *mi sono lavata, ci siamo visti*.
+ogg: Il verbo ha un **oggetto**: *finire, cambiare, passare, salire* vogliono **avere**.
+noogg: Il verbo **non ha oggetto**: *finire, cambiare, passare, aumentare* vogliono **essere**.
+imp: *Piacere, costare, durare, bastare, succedere, sembrare* vogliono sempre **essere**.
+
+### Frasi
+[av] Ieri {abbiamo camminato|(noi) camminare} sulla spiaggia fino al tramonto.
+[ess] Marta {è rimasta|rimanere} in acqua due ore, come un pesce.
+[ogg] {Ho finito|(io) finire} la crema solare: me ne presti un po'?
+[noogg] Le vacanze {sono finite|finire} e io non ho ancora aperto il libro.
+[rif] I bambini {si sono addormentati|addormentarsi} sotto l'ombrellone.
+[imp] La casa al mare ci {è costata|costare} più del viaggio in Perù.
+[av] Mia nonna {ha nuotato|nuotare|nuotava} ogni giorno fino a ottant'anni.
+[ess] Quando {siamo arrivati/siamo arrivate|(noi) arrivare}, pioveva da tre giorni.
+[ogg] Ada {ha cambiato|cambiare} costume quattro volte in una mattina.
+[noogg] Come {sei cambiata/sei cambiato|(tu) cambiare}! Quasi non ti riconoscevo.
+[av] In vita mia {ho viaggiato|(io) viaggiare} molto, ma sempre con la stessa borsa.
+[rif] Ieri sera io e Paolo {ci siamo baciati|baciarsi} sugli scogli.
+[noogg] {Sono passati|passare} dieci anni da quell'estate.
+[imp] Che cosa {è successo|succedere|succede}? Sei tutta bagnata!
+[ess] Il sole {è uscito|uscire} appena siamo saliti in macchina, ovviamente.
+[ogg] {Abbiamo passato|(noi) passare} il pomeriggio a cercare un parcheggio.
+
+### Riserva
+[ess] Le mie amiche {sono partite|partire} per la Puglia senza di me.
+[ess] Mio padre {è diventato|diventare} rosso come un'aragosta.
+[ess] Da allora la zia non {è più tornata|più tornare} in quel paese. :: *Più* va fra l'ausiliare e il participio: *non è più tornata*.
+[ess] {È caduta|cadere} una noce di cocco vicino alla sdraio.
+[ess] Le cicale {sono state|stare} zitte solo un minuto.
+[ess] Il gatto {è salito|salire} sul tetto e non vuole scendere.
+[av] {Hai dormito|(tu) dormire} bene con questo caldo?
+[av] Ieri sera {hanno ballato|(loro) ballare} in piazza fino alle due.
+[av] Papà {ha guidato|guidare} tutta la notte per evitare il traffico.
+[av] Stamattina {ho corso|(io) correre} per mezz'ora, poi mi sono sdraiata.
+[av] {Abbiamo riso|(noi) ridere} tanto che ci faceva male la pancia.
+[av] Ieri sera {abbiamo passeggiato|(noi) passeggiare} sul lungomare fino al porto.
+[av] Il bambino {ha pianto|piangere} per il gelato caduto.
+[rif] Stamattina {mi sono svegliata/mi sono svegliato|(io) svegliarsi} con il rumore delle onde.
+[rif] Lucia {si è innamorata|innamorarsi} del bagnino, come ogni anno.
+[rif] Voi due dove {vi siete conosciuti/vi siete conosciute|conoscersi}?
+[rif] Le mie sorelle {si sono arrabbiate|arrabbiarsi} per la stanza più piccola.
+[rif] Non {ti sei messa/ti sei messo|(tu) mettersi} la crema? Coraggiosa!
+[ogg] Chi {ha cominciato|cominciare} questa bottiglia d'acqua?
+[ogg] Marta {ha passato|passare} l'esame ed è partita subito per il mare.
+[ogg] {Abbiamo salito|(noi) salire} trecento scalini per vedere un'altra spiaggia.
+[ogg] Il bar {ha aumentato|aumentare} i prezzi: un caffè, due euro!
+[ogg] {Ho bruciato|(io) bruciare} il pesce: ordiniamo una pizza.
+[noogg] Il concerto sulla spiaggia {è cominciato|cominciare} con due ore di ritardo.
+[noogg] Quest'estate gli affitti {sono aumentati|aumentare} ancora.
+[noogg] Il tempo {è migliorato|migliorare} il giorno della partenza.
+[noogg] {È finita|finire} l'acqua calda: chi è il colpevole?
+[noogg] La carne {è bruciata|bruciare}, ma dentro è cruda: un capolavoro.
+[imp] La gita in barca {è durata|durare} sei ore, il mal di mare otto.
+[imp] Dieci giorni non mi {sono bastati|bastare}: ne voglio altri dieci.
+[imp] Quella notte il mare mi {è sembrato|sembrare} pieno di stelle.
+[imp] Quanto {sono costate|costare} le sdraio? Come una cena!
+
+### Ripasso
+[16.molto] L'acqua era {molto|molto} fredda, e lui è entrato lo stesso.
+[15.solo] Mia zia è andata in Grecia da {sola|solo} ed è tornata in due.
+[14.brut] Che {tempaccio|tempo brutto}! Addio spiaggia.
+[13.tutto] Siamo andati al mare tutti {i} giorni, anche con la pioggia.
+[11.art] {I nostri|nostro} vicini di ombrellone russano.
+[3.piac] Mi {sono piaciute|piacere} soprattutto le sere, con le finestre aperte.
+[3.pro] Le ciabatte le ho {perse|perdere} in mare.
+[1.ind] È vero che l'acqua {era|essere} gelata, ma ci siamo divertiti.
+
+## Parole: Una giornata al mare
+sotto: Ombrelloni, onde e scottature
+
+### Elenco
+l'ombrellone | beach umbrella | nome | Più grande dell'ombrello. *Il vicino d'ombrellone* è una figura importante dell'estate italiana.
+la sdraio | deckchair | nome | Femminile, e non cambia: *la sdraio, le sdraio*. *Sdraiarsi* = mettersi distesi.
+la crema solare | sun cream | nome | *Mettersi la crema*. In spagnolo «protector solar».
+scottarsi | to get sunburnt; to burn oneself | verbo | Con il sole o con il forno. Il nome è *la scottatura*.
+la riva | shore, water's edge | nome | Dove l'acqua tocca la terra: *camminare in riva al mare*.
+l'onda | wave | nome | In spagnolo «ola». Anche alla radio: *andare in onda*.
+tuffarsi | to dive, to jump in | verbo | Il nome è *il tuffo*: *facciamo un tuffo?*
+la conchiglia | seashell | nome | Si *raccolgono* sulla spiaggia. Le conchiglie sono anche una pasta.
+il bagnino | lifeguard | nome | Guarda chi nuota e fischia. *La bagnina* se è una donna.
+lo scoglio | rock (in the sea) | nome | *Gli spaghetti allo scoglio* sono con i frutti di mare.
+abbronzarsi | to get a tan | verbo | *L'abbronzatura* è il colore che resta. In spagnolo «broncearse».
+la medusa | jellyfish | nome | Se ti tocca, brucia. Medusa era anche un mostro con i serpenti per capelli.
+
+### Testo: Fila tre, ombrellone dodici
+In Italia al mare non si va: ci si trasferisce. || In Italy you don't go to the beach: you move in.
+La famiglia del mio ragazzo ha lo stesso *ombrellone* dal 1987: fila tre, numero dodici. || My boyfriend's family has had the same umbrella since 1987: row three, number twelve.
+
+Il primo giorno ho detto che non mi serviva la *crema solare=la crema solare*. || On the first day I said I didn't need sun cream.
+*Mi sono scottata=scottarsi* perfino le orecchie. || I even burned my ears.
+Il secondo giorno *mi sono tuffata=tuffarsi* dallo *scoglio* più alto, e ho incontrato una *medusa*. || On the second day I dived off the highest rock, and met a jellyfish.
+Il *bagnino*, un ragazzo di vent'anni con gli occhiali da sole, mi ha guardata con pena. || The lifeguard, a twenty-year-old in sunglasses, looked at me with pity.
+
+Dal terzo giorno ho fatto come loro. || From the third day on, I did as they did.
+Alle nove un caffè, alle dieci la passeggiata in *riva* all'acqua, fino al porto e ritorno. || Coffee at nine, at ten the walk along the water's edge, to the harbour and back.
+A mezzogiorno la nonna apriva il frigo portatile e usciva una parmigiana intera. || At noon grandma opened the cool box and out came a whole aubergine parmigiana.
+Dopo pranzo, silenzio: tutti sulla *sdraio*, e guai a chi faceva il bagno prima delle tre. || After lunch, silence: everyone on their deckchairs, and woe betide anyone who went swimming before three.
+
+*Mi sono abbronzata=abbronzarsi* piano piano, ho letto due libri, ho raccolto un sacco di *conchiglie=la conchiglia*. || I got a tan little by little, read two books and collected loads of shells.
+L'ultima sera le *onde=l'onda* erano alte e nessuno parlava. || On the last evening the waves were high and nobody spoke.
+«Allora, l'anno prossimo fila tre?» ha detto la nonna. || «So, row three next year?» said grandma.
+
+### Scelte
+[tuffarsi] Fa caldissimo: ___ un tuffo prima di pranzo? | facciamo | prendiamo ; diamo ; tiriamo || Il tuffo si *fa*. Con il verbo: *ci tuffiamo?*
+[la riva] Ogni mattina faccio una passeggiata ___ riva al mare. | in | a ; sulla ; per || Si dice *in riva al mare, in riva al lago*.
+[scottarsi] Sono rimasta al sole tre ore e mi sono ___. | scottata | cotta ; abbrustolita ; bollita || Con troppo sole ci si *scotta*. Il pane si *abbrustolisce*.
+[la conchiglia] Mia figlia ___ conchiglie e poi le dimentica in macchina. | raccoglie | semina ; pesca ; solleva || Le conchiglie si *raccolgono* da terra. I pesci si *pescano*, il grano si *semina*.
+[la medusa] Mi ha ___ una medusa: brucia tantissimo! | punto | morso ; tagliato ; mangiato || La medusa e la zanzara *pungono* (participio: *punto*). Il cane *morde*.
+[l'onda] Oggi il mare è ___, ci sono onde altissime. | mosso | rotto ; nervoso ; arrabbiato || Con le onde il mare è *mosso* o *agitato*; senza, è *calmo* o *piatto*.
+[l'ombrellone] Alle otto i tedeschi avevano già ___ tutti gli ombrelloni. | aperto | acceso ; teso ; srotolato || Un ombrello e un ombrellone si *aprono* e si *chiudono*.
+[il bagnino] Se il bagnino ___, esci subito dall'acqua. | fischia | soffia ; canta ; russa || Il bagnino e l'arbitro *fischiano*, con il fischietto.
+[la sdraio] Con questo sole mi metto sulla ___ e non mi muovo più. | sdraio | sedile ; cuccia ; sdraiata || *La sdraio* è la sedia lunga da spiaggia. *La cuccia* è il letto del cane.
+[abbronzarsi] Come fai a essere già così ___ a maggio? | abbronzata | arrossita ; tintarella ; tinta || *La tintarella* è il nome: *prendere la tintarella*.
+
+### Frasi
+[l'ombrellone] Il vento ha portato via {l'ombrellone|the beach umbrella} e mio suocero gli correva dietro.
+[la sdraio] Affittano due {sdraio|deckchairs} e un ombrellone a trenta euro al giorno.
+[la crema solare] Metti {la crema solare|sun cream|la crema/la protezione solare} anche sui piedi, fidati.
+[scottarsi] Non toccare la pentola: {ti scotti|to burn oneself|ti bruci}!
+[la riva] La {riva|shore} era piena di alghe, e il cane era felice.
+[l'onda] Un'{onda|wave} si è portata via le mie ciabatte.
+[tuffarsi] Paolo {si tuffa|to dive} sempre di pancia, e si sente fino in paese.
+[la conchiglia] Se appoggi {la conchiglia|the shell} all'orecchio, senti il mare.
+[il bagnino] Il {bagnino|lifeguard} passa più tempo a pettinarsi che a guardare il mare.
+[lo scoglio] Siamo saliti sullo {scoglio|rock} più grande per vedere il tramonto.
+[abbronzarsi] Io non {mi abbronzo|to get a tan}: divento rossa e poi di nuovo bianca.
+[la medusa] Oggi niente bagno, l'acqua è piena di {meduse|jellyfish}.
+
+### Riserva
+[l'ombrellone] Ci spostiamo sotto {l'ombrellone|the beach umbrella}? Sto cuocendo.
+[l'ombrellone] In spiaggia, ad agosto, gli {ombrelloni|beach umbrellas} quasi si toccano.
+[la sdraio] Il nonno si è addormentato sulla {sdraio|deckchair} con il giornale in faccia.
+[la sdraio] Questa {sdraio|deckchair} si chiude da sola: attento alle dita!
+[la crema solare] Ha dimenticato la {crema solare|sun cream|crema/protezione solare} in macchina, e la macchina è lontana.
+[la crema solare] La {crema solare|sun cream|crema/protezione solare} dell'anno scorso non protegge più.
+[scottarsi] {Mi sono scottata/Mi sono scottato|to get sunburnt|Mi sono bruciata/Mi sono bruciato} la schiena e dormo seduta.
+[scottarsi] Soffia sulla minestra, se no {ti scotti|to burn oneself|ti bruci} la lingua.
+[la riva] Resta vicino alla {riva|shore}: non sai nuotare!
+[la riva] Un vecchio pescava in {riva|shore} al fiume, senza fretta.
+[l'onda] Le {onde|waves} più belle arrivano quando il bagnino chiude la spiaggia.
+[l'onda] La trasmissione va in {onda|(literally) wave} ogni sera alle nove.
+[tuffarsi] Non {tuffarti/ti tuffare|to dive}, qui l'acqua è bassa!
+[tuffarsi] {Ci siamo tuffati/Ci siamo tuffate|to jump in} vestiti, per scommessa.
+[la conchiglia] Ho fatto una collana con {le conchiglie|the seashells} di Tropea.
+[la conchiglia] Dentro {la conchiglia|the shell} abitava un granchio, offesissimo.
+[il bagnino] Mio cugino fa {il bagnino|the lifeguard} a Rimini e parla quattro lingue, male.
+[il bagnino] Il {bagnino|lifeguard} ha messo la bandiera rossa.
+[lo scoglio] Gli {scogli|rocks} scivolano: mettiti le scarpette.
+[lo scoglio] Stanotte una barca ha preso {uno scoglio|a rock}, ma stanno tutti bene.
+[abbronzarsi] Voglio {abbronzarmi|to get a tan} senza alzarmi mai.
+[abbronzarsi] I miei amici {si abbronzano|to get a tan} in due ore, che invidia!
+[la medusa] Contro {le meduse|jellyfish} ognuno ha un rimedio, e nessuno funziona.
+[la medusa] Una {medusa|jellyfish} trasparente galleggiava tra noi, elegantissima.
+
+### Ripasso
+[16.fidarsi di] {Ti fidi di|to trust} un bagnino che non sa nuotare?
+[15.la multa] In certe spiagge, se porti via la sabbia, prendi {una multa|a fine}.
+[12.crescere] Sono {cresciuta/cresciuto|to grow up} lontano dal mare e ne ho ancora paura.
+[10.calvo] Lo zio {calvo|bald|pelato} mette la crema anche in testa.
+[6.guarire] Dopo due giorni la scottatura {è guarita|to heal|è passata}.
+[7.la taglia] Il costume dell'anno scorso è di una {taglia|size} più piccola: si è ristretto lui.

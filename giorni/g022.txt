@@ -1,0 +1,209 @@
+# Giorno 22
+img: lampedusa
+minuti: 30
+
+## Grammatica: Andai, credetti, fui
+sotto: Il passato remoto: quando si usa e come si fa
+
+### Regola
+### Quando si usa
+Il **passato remoto** è il tempo dei libri, della storia e delle fiabe: *Garibaldi **partì** da Quarto. Pinocchio **aprì** la porta.*
+
+Nel parlato quasi tutti usano il **passato prossimo**. Al Sud e in Toscana il remoto si sente ancora, per cose lontane.
+
+| Passato prossimo | Passato remoto |
+|---|---|
+| ha un legame con adesso: ***Ho perso** le chiavi* (e non entro) | è lontano e chiuso: *Mio bisnonno **perse** tutto* |
+| parlato, e-mail, giornali | romanzi, storia, biografie |
+
+> Non funziona come in spagnolo! «Ayer comí» = *ieri **ho mangiato***. Con *ieri* e *stamattina* il remoto, in quasi tutta l'Italia, fa ridere.
+---
+### I verbi regolari
+| | parlare | credere | partire |
+|---|---|---|---|
+| io | *parl**ai*** | *cred**ei** / cred**etti*** | *part**ii*** |
+| tu | *parl**asti*** | *cred**esti*** | *part**isti*** |
+| lui, lei | *parl**ò*** | *cred**é** / cred**ette*** | *part**ì*** |
+| noi | *parl**ammo*** | *cred**emmo*** | *part**immo*** |
+| voi | *parl**aste*** | *cred**este*** | *part**iste*** |
+| loro | *parl**arono*** | *cred**erono** / cred**ettero*** | *part**irono*** |
+
+Attenzione all'accento: *parlò* e *partì* si scrivono con l'accento; e a *noi*: **due m** (*parla**mm**o*), se no è presente.
+---
+### I quattro che servono sempre
+| | essere | avere | fare | dire |
+|---|---|---|---|---|
+| io | *fui* | *ebbi* | *feci* | *dissi* |
+| tu | *fosti* | *avesti* | *facesti* | *dicesti* |
+| lui, lei | *fu* | *ebbe* | *fece* | *disse* |
+| noi | *fummo* | *avemmo* | *facemmo* | *dicemmo* |
+| voi | *foste* | *aveste* | *faceste* | *diceste* |
+| loro | *furono* | *ebbero* | *fecero* | *dissero* |
+
+E poi *dare* (*diedi, desti, **diede***, *diedero*) e *stare* (*stetti, stesti, **stette***, *stettero*).
+
+L'imperfetto resta al suo posto: *Mio nonno **partì** una mattina che **pioveva**.*
+
+### Punti
+are: Verbi in **-are**: *parlai, parlò, parlarono*. Alla terza persona c'è l'accento.
+ire: Verbi in **-ire**: *partii, partì, partirono*.
+ere: Verbi in **-ere** regolari: *credette* o *credé*, *credettero* o *crederono*.
+irr: I verbi che servono sempre: *fu, ebbe, fece, disse, diede, stette*. Terza plurale: *furono, ebbero, fecero, dissero, diedero*.
+impf: È una descrizione o un'abitudine: anche nei libri resta l'**imperfetto**.
+oggi: Con *ieri, stamattina, oggi*, o se il risultato si vede adesso: **passato prossimo**.
+
+### Frasi
+[are] Mio bisnonno {arrivò|arrivare} a Buenos Aires nel 1908, con una valigia e un violino.
+[ire] La nave {partì|partire} da Genova una mattina di marzo.
+[irr] Il viaggio {fu|essere} lungo e terribile.
+[ere] All'arrivo {vendette/vendé|vendere} il violino per comprare un cappotto.
+[impf] Sulla nave la gente {dormiva|dormire} per terra, una famiglia accanto all'altra.
+[are] I passeggeri {salutarono|salutare} la costa finché non sparì.
+[oggi] Stamattina {ho trovato|(io) trovare} le sue lettere in soffitta.
+[irr] La bisnonna gli {diede|dare} un santino e una ricetta.
+[ire] Dopo tre settimane {finirono|finire} anche le arance.
+[irr] Un marinaio {disse|dire}: «Terra!», e tutti piansero.
+[are] Per due anni lui non {mandò|mandare} notizie.
+[impf] Aveva diciannove anni e non {sapeva|sapere} leggere.
+[ere] La famiglia {credette/credé|credere} che fosse morto.
+[irr] Al porto gli {fecero|(loro) fare} mille domande in una lingua sconosciuta.
+[ire] Una domenica {capì|capire} di essere felice, e si spaventò.
+[oggi] Ieri {ho raccontato|(io) raccontare} questa storia a mia figlia.
+
+### Riserva
+[ire] Nel 1912 lui {aprì|aprire} una panetteria con un socio di Napoli. :: *Aprire* fa *aprii, aprì*; esiste anche *aperse*, molto letterario.
+[are] Il socio {rubò|rubare} i soldi e sparì.
+[are] Lei lo {aspettò|aspettare} sette anni.
+[are] I fratelli {lavorarono|lavorare} nella stessa miniera.
+[are] Nessuno {tornò|tornare} mai al paese.
+[are] Il capitano {ordinò|ordinare} di buttare in mare le valigie vuote.
+[are] Un giorno i bambini {cominciarono|cominciare} a rispondere in inglese.
+[ire] Una donna {partorì|partorire} durante la tempesta: lo chiamarono Oceano.
+[ire] I due amici {costruirono|costruire} una casa di legno in tre mesi.
+[ire] La zia non {uscì|uscire} mai dal suo quartiere.
+[ire] Quella notte nessuno {dormì|dormire}.
+[ire] Dopo la guerra {partirono|partire} anche i cugini.
+[ere] I miei bisnonni {dovettero/doverono|dovere} vendere la terra.
+[ere] Il postino {batté|battere} tre volte alla porta.
+[ere] {Ricevettero/Riceverono|(loro) ricevere} una lettera con dentro dieci dollari.
+[ere] Il vecchio si {sedette/sedé|sedersi} e non disse più una parola.
+[irr] Nel 1920 i due {ebbero|avere} una figlia, mia nonna.
+[irr] Gli inizi {furono|essere} duri.
+[irr] Il padrone gli {diede|dare} un letto e nessuno stipendio.
+[irr] {Fece|(lui) fare} tutti i mestieri, tranne il ricco.
+[irr] Lei {stette|stare} zitta a lungo, poi rise.
+[irr] «Io non torno» {dissero|dire} i due fratelli, insieme.
+[irr] {Fui|(io) essere} l'ultima a salutarlo.
+[impf] Ogni domenica gli italiani {si incontravano|incontrarsi} al porto per parlare dialetto.
+[impf] In cucina {c'era|esserci} sempre odore di basilico, anche a Chicago.
+[impf] La casa era piccola e ci {vivevano|vivere} in undici.
+[impf] Mentre la nave {si allontanava|allontanarsi}, sua madre diventò un punto nero.
+[oggi] Oggi {abbiamo visitato|(noi) visitare} il museo dell'emigrazione.
+[oggi] Hai gli occhi rossi: {hai pianto|(tu) piangere}?
+[oggi] Stanotte {ho sognato|(io) sognare} una nave.
+[oggi] La settimana scorsa mio zio {ha compiuto|compiere} cent'anni.
+
+### Ripasso
+[21.da] La mia famiglia {vive|vivere} a Toronto da tre generazioni.
+[21.a] La nonna continuò {a} cucinare come al paese.
+[21.per] La nave stava {per partire|partire, tra pochissimo} quando lui arrivò di corsa.
+[20.gia] Non {aveva mai visto|(lui) mai vedere} il mare, e ci passò un mese sopra.
+[19.sfondo] A quei tempi un biglietto {costava|costare} più di una mucca.
+[18.nto] «Ho {vinto|vincere} io» disse, e aveva perso tutto.
+[11.loro] {Il loro|loro} cognome fu scritto male al porto, e così rimase.
+[6.irr] Partirono soprattutto gli {uomini|uomo} giovani.
+
+## Parole: Quelli che partirono
+sotto: L'emigrazione italiana, in una valigia
+
+### Elenco
+emigrare | to emigrate | verbo | Con *essere*: *è emigrato*. Chi parte è *un emigrante*; per il Paese dove arriva è *un immigrato*.
+la miseria | extreme poverty | nome | Più forte di *povertà*. *Costa una miseria* = costa pochissimo. *Porca miseria!* è un'esclamazione.
+la traversata | crossing (by sea) | nome | Il viaggio da una costa all'altra.
+la stiva | hold (of a ship) | nome | La parte più bassa della nave. E *il bagaglio da stiva*, in aereo.
+sbarcare | to land, to disembark | verbo | Scendere da una nave. *Sbarcare il lunario* = arrivare con fatica alla fine del mese.
+il compaesano | fellow villager | nome | Uno dello stesso paese. In spagnolo «paisano».
+il mestiere | trade, job | nome | Un lavoro che si impara con le mani: *il mestiere del falegname*. *Fare tutti i mestieri*.
+arrangiarsi | to manage, to make do | verbo | Cavarsela con quello che c'è. *L'arte di arrangiarsi* è quasi una materia nazionale.
+la nostalgia | homesickness, longing | nome | *Avere nostalgia **di** casa*. In spagnolo «echar de menos»: *mi manca casa mia*.
+il pregiudizio | prejudice | nome | Un'idea già pronta su chi non conosci. In spagnolo «prejuicio».
+fare fortuna | to make one's fortune | espressione | Diventare ricco. *Avere fortuna* è un'altra cosa: vincere alla lotteria.
+il soprannome | nickname | nome | Il cognome è quello della famiglia; il soprannome te lo danno gli amici.
+
+### Testo: Il violino di Pasquale
+Tra il 1876 e il 1915 circa quattordici milioni di italiani lasciarono il loro Paese. || Between 1876 and 1915 about fourteen million Italians left their country.
+Pasquale fu uno di loro. || Pasquale was one of them.
+
+*Emigrò=emigrare* a diciannove anni, per scappare dalla *miseria=la miseria*. || He emigrated at nineteen, to escape poverty.
+La *traversata* durò ventisei giorni, nella *stiva* di una nave che puzzava di pesce e di paura. || The crossing took twenty-six days, in the hold of a ship that stank of fish and fear.
+Quando *sbarcò=sbarcare*, sapeva dire due parole: «lavoro» e «grazie». || When he landed, he could say two words: «work» and «thank you».
+
+Un *compaesano* lo ospitò in una stanza con altri nove. || A man from his village put him up in a room with nine others.
+*Si arrangiò=arrangiarsi* come poté: scaricò navi, lavò piatti, vendette giornali che non sapeva leggere. || He made do as best he could: he unloaded ships, washed dishes, sold newspapers he couldn't read.
+C'erano molti *pregiudizi=il pregiudizio* contro gli italiani, e su certe porte c'era scritto che per loro non c'era posto. || There was a lot of prejudice against Italians, and on some doors it was written that there was no room for them.
+La sera, per *nostalgia=la nostalgia*, suonava il violino sul tetto. || In the evenings, out of homesickness, he played the violin on the roof.
+
+Una sera qualcuno applaudì dal palazzo di fronte. || One evening someone applauded from the building opposite.
+Era una ragazza irlandese, e il suo *mestiere* era riparare strumenti. || It was an Irish girl, and her trade was repairing instruments.
+Non *fecero fortuna=fare fortuna*, ma fecero cinque figli. || They didn't make a fortune, but they had five children.
+Nel quartiere il suo *soprannome=il soprannome* era «Paganini». Suonava malissimo, dice mia nonna. || In the neighbourhood his nickname was «Paganini». He played terribly, says my grandmother.
+
+### Scelte
+[la nostalgia] Dopo un mese all'estero ho nostalgia ___ casa. | di | con ; a ; da || *Avere nostalgia di* qualcosa. E poi *mi manca*: *mi manca il mare*.
+[emigrare] I miei nonni ___ emigrati in Germania negli anni Sessanta. | sono | hanno ; erano stati ; stanno || *Emigrare* vuole *essere*: *sono emigrati*.
+[la miseria] Che affare! Questa giacca costa una ___. | miseria | povertà ; fame ; misura || *Costare una miseria* = costare pochissimo.
+[fare fortuna] Partì con dieci euro e ___ fortuna vendendo gelati. | fece | prese ; diede ; mise || *Fare fortuna* = diventare ricco. *Avere fortuna* = essere fortunato.
+[sbarcare] Con quello stipendio si fatica a sbarcare il ___. | lunario | lunedì ; mare ; mese || *Sbarcare il lunario* = arrivare alla fine del mese. *Il lunario* era il calendario.
+[il pregiudizio] Aveva molti pregiudizi ___ gli stranieri, poi ne ha sposata una. | contro | da ; di ; in || *Pregiudizi contro* o *verso* qualcuno.
+[arrangiarsi] Il frigo è vuoto: ___ con pane e olio. | ci arrangiamo | arrangiamo ; ci arrendiamo ; ci ripariamo || *Arrangiarsi* = fare con quello che c'è. *Arrangiare* una canzone è un'altra cosa.
+[il mestiere] Da giovane ha fatto tutti ___: cameriere, pittore, pugile. | i mestieri | i maestri ; i ministeri ; gli affari || *Fare tutti i mestieri* è l'espressione fissa.
+[il soprannome] Per tutti è «il Lungo»: è un ___ dai tempi della scuola. | soprannome | cognome ; nominativo ; prenome || *Il cognome* è Rossi, *il nome* è Mario, *il soprannome* è «il Lungo».
+[la stiva] La valigia grande va ___ stiva, quella piccola la tengo io. | in | alla ; sopra ; per || *Mettere in stiva, bagaglio da stiva*.
+
+### Frasi
+[emigrare] Metà del paese {è emigrata/emigrò|to emigrate} in Belgio, a lavorare in miniera.
+[la miseria] La nonna parla poco della {miseria|extreme poverty} di quegli anni.
+[la traversata] Durante {la traversata|the crossing} suonavano e ballavano per non pensare.
+[la stiva] La mia valigia è rimasta nella {stiva|hold} di un aereo per Oslo.
+[sbarcare] I passeggeri {sbarcano|to disembark|scendono} dal traghetto con le macchine piene.
+[il compaesano] A Melbourne ho incontrato {un compaesano|a fellow villager}: conosceva mia zia!
+[il mestiere] Il falegname è {un mestiere|a trade} bellissimo, se hai ancora tutte le dita.
+[arrangiarsi] Non ho avuto aiuto da nessuno, {mi sono arrangiata/mi sono arrangiato|to manage}.
+[la nostalgia] Ogni volta che sento quella canzone mi viene {nostalgia|homesickness}.
+[il pregiudizio] Viaggiare aiuta contro {i pregiudizi|prejudices}, a volte.
+[fare fortuna] Suo nonno {ha fatto fortuna/fece fortuna|to make one's fortune} con i bottoni.
+[il soprannome] Il mio {soprannome|nickname} a scuola era «Radio»: non stavo mai zitta.
+
+### Riserva
+[emigrare] Molti giovani italiani {emigrano|to emigrate} ancora oggi, con la laurea in tasca.
+[emigrare] Mia zia non voleva {emigrare|to emigrate}, e infatti è tornata dopo un mese.
+[la miseria] Ho comprato questo tavolo per {una miseria|a pittance}: venti euro.
+[la miseria] Venivano da una {miseria|extreme poverty} che oggi non immaginiamo.
+[la traversata] La {traversata|crossing} da Napoli a Palermo dura una notte.
+[la traversata] Il mare era calmo e {la traversata|the crossing} è stata un piacere.
+[la stiva] Il cane viaggia nella {stiva|hold}, ma è riscaldata.
+[la stiva] Hanno trovato un gatto nella {stiva|hold}: aveva girato mezzo mondo.
+[sbarcare] {Siamo sbarcati/Siamo sbarcate|to disembark} a Olbia alle sei, verdi come zucchine.
+[sbarcare] Gli alieni, se {sbarcano|to land}, cercheranno parcheggio come tutti.
+[il compaesano] I {compaesani|fellow villagers} si aiutavano con le case e con il lavoro.
+[il compaesano] Mio padre saluta come {un compaesano|a fellow villager} chiunque parli calabrese.
+[il mestiere] La sarta è un {mestiere|trade} che sta sparendo.
+[il mestiere] Ha imparato {il mestiere|the trade} dal padre, a dodici anni.
+[arrangiarsi] Se non trovi il cacciavite, {arrangiati|to make do} con un coltello.
+[arrangiarsi] In cucina {mi arrangio|to manage|me la cavo}: so fare tre cose.
+[la nostalgia] Ho {nostalgia|longing} delle domeniche dai nonni.
+[la nostalgia] La {nostalgia|homesickness} arriva la sera, puntuale come il telegiornale.
+[il pregiudizio] È solo {un pregiudizio|a prejudice}: non tutti i napoletani cantano.
+[il pregiudizio] Anch'io avevo dei {pregiudizi|prejudices} sulla pizza con l'ananas, e li ho ancora.
+[fare fortuna] È partito per l'Australia per {fare fortuna|to make one's fortune} e ha trovato moglie.
+[fare fortuna] Nessuno {fa fortuna|to make one's fortune} scrivendo poesie.
+[il soprannome] Al paese ogni famiglia ha {un soprannome|a nickname}, e il cognome non lo usa nessuno.
+[il soprannome] Perché il tuo {soprannome|nickname} è «Tonno»? No, non dirmelo.
+
+### Ripasso
+[21.sbrigare] Le pratiche per il passaporto le {sbrighiamo|to get done} lunedì.
+[20.lo spavento] Il mare grosso fu {uno spavento|a scare} per tutti.
+[18.ambientarsi] Mia nonna non si è mai {ambientata|to settle in} in città.
+[16.riservato] Era un uomo {riservato|reserved} e non parlava mai della guerra.
+[14.il cassetto] Nel {cassetto|drawer} c'era ancora il biglietto della nave.
+[11.il parente] Abbiamo {parenti|relatives} in tre continenti.
