@@ -1,0 +1,209 @@
+# Giorno 50
+img: orecchiette
+minuti: 30
+
+## Grammatica: È giusto che, è vero che
+sotto: Il congiuntivo con le frasi impersonali
+
+### Regola
+### Giudizio o certezza?
+Dopo ***è*** + aggettivo + ***che***, chiediti: sto **giudicando** o sto dicendo che è **certo**?
+
+| Giudizio, possibilità → congiuntivo | Certezza → indicativo |
+|---|---|
+| *è giusto che, è meglio che* | *è vero che* |
+| *è importante che, è necessario che* | *è chiaro che, è evidente che* |
+| *è possibile che, è probabile che* | *è sicuro che, è certo che* |
+| *è strano che, è normale che* | *si vede che* |
+| *è un peccato che* | *è un fatto che* |
+
+*È importante che tu **sappia**. — È vero che lui **sa** tutto.*
+
+Lo spagnolo divide allo stesso modo: «es importante que sepas», «es verdad que sabe».
+---
+### Senza *è*
+Anche questi vogliono il congiuntivo:
+
+- ***bisogna che*** tu **parta**
+- ***può darsi che*** **piova**  (= forse)
+- ***sembra che, pare che*** **sia** vero
+- ***conviene che, basta che*** voi **chiamiate**
+- ***si dice che*** **abbia** vent'anni
+
+*Forse* e *magari* (= forse), invece, vogliono l'indicativo: ***Forse piove***. In spagnolo «quizás llueva»: in italiano mai.
+---
+### Il *non* che cambia tutto
+*È vero che **è** tardi*, ma ***non** è vero che **sia** tardi*: se neghi la certezza, torna il congiuntivo. Nel parlato senti anche l'indicativo.
+
+### Senza una persona: infinito
+*È importante **dormire*** (tutti) — *È importante che tu **dorma*** (tu). Non ~~è importante di dormire~~: niente preposizione!
+
+> *Purtroppo, fortunatamente, sicuramente* sono avverbi: indicativo. *Purtroppo **è** tardi*.
+
+### Punti
+giud: Un giudizio (*è giusto, è meglio, è strano che*) vuole il **congiuntivo**.
+cert: Una certezza (*è vero, è chiaro, è sicuro che*) vuole l'**indicativo**.
+imp: *Bisogna che, può darsi che, sembra che, basta che* + congiuntivo.
+forse: *Forse, purtroppo, sicuramente* + indicativo.
+non: *Non è vero che, non è detto che* + congiuntivo.
+inf: Nessuna persona: *è importante **dormire***, senza *di* e senza *che*.
+
+### Frasi
+[giud] È importante che tutti {spengano|spegnere} la luce, tranne il faro.
+[cert] È vero che il vetro {va|andare} nel contenitore verde, almeno da noi.
+[imp] Bisogna che qualcuno {porti|portare} giù la spazzatura, e ho detto qualcuno.
+[forse] Forse la bottiglia {pesa|pesare} poco, ma il mare la sente.
+[giud] È un peccato che le balene {mangino|mangiare} i nostri sacchetti.
+[inf] È meglio {andare|andare} a piedi, si arriva anche prima.
+[non] Non è vero che gli alberi {siano|essere} tutti uguali: chiedi a un cane.
+[cert] È chiaro che questa fabbrica {inquina|inquinare}: i pesci hanno la tosse.
+[imp] Può darsi che domani {manchi|mancare} l'acqua: riempi la vasca.
+[giud] È normale che le api {siano|essere} nervose, lavorano gratis.
+[imp] Sembra che il ghiaccio {si sciolga|sciogliersi} più in fretta del previsto.
+[cert] Si vede che i ragazzi {tengono|tenere} al pianeta: hanno smesso di stirare.
+[giud] È giusto che {paghi|pagare} chi sporca, anche se è mio zio.
+[forse] Purtroppo quel fiume non {arriva|arrivare} più al mare.
+[imp] Basta che voi {chiudiate|chiudere} il rubinetto mentre vi lavate i denti.
+[non] Non è detto che la macchina elettrica {vada|andare} bene per tutti.
+
+### Riserva
+[giud] È meglio che tu {prenda|prendere} la bicicletta, e anche il casco.
+[giud] È strano che la plastica {duri|durare} più dei matrimoni.
+[giud] È necessario che il Comune {pulisca|pulire} la spiaggia, non solo le parole.
+[giud] È probabile che nel 2050 i nipoti ci {facciano|fare} delle domande.
+[giud] È importante che i bambini {sappiano|sapere} da dove viene il latte.
+[giud] È bello che i vicini {condividano|condividere} l'orto, e anche le zucchine.
+[cert] È evidente che {beviamo|(noi) bere} troppa acqua in bottiglia.
+[cert] È sicuro che la carta sporca di pizza non {va|andare} nella carta.
+[cert] È un fatto che le città {sono|essere} più calde della campagna.
+[cert] È chiaro che voi {avete|avere} acceso il riscaldamento e aperto la finestra.
+[cert] È vero che mia nonna {ricicla|riciclare} tutto, perfino le battute.
+[imp] Bisogna che noi {consumiamo|consumare} meno, e che i vicini imparino da noi.
+[imp] Pare che le mucche {inquinino|inquinare} più dei motorini.
+[imp] Conviene che voi {compriate|comprare} una lavatrice che consumi poco.
+[imp] Si dice che quell'olivo {abbia|avere} duemila anni, e ancora fa l'olio.
+[imp] Può darsi che le bottiglie {tornino|tornare} di vetro, come ai tempi di mio nonno.
+[imp] Sembra che le lucciole {abbiano|avere} paura dei lampioni.
+[forse] Forse {possiamo|(noi) potere} fare a meno di tre asciugacapelli.
+[forse] Sicuramente il gatto {è|essere} il più ecologico della famiglia: si lava da solo.
+[forse] Purtroppo i nostri cassonetti {sono|essere} pieni già il lunedì.
+[forse] Magari {ha|(lei) avere} ragione tua figlia: meno carne, più lenticchie.
+[forse] Forse non {serve|servire} una borsa di stoffa in più, ne ho già quaranta.
+[non] Non è vero che {basti|bastare} spegnere la luce, ma aiuta.
+[non] Non è sicuro che il treno {inquini|inquinare} meno, se viaggia vuoto.
+[non] Non è detto che le mele brutte {siano|essere} cattive, vale anche per le persone.
+[non] Non è chiaro chi {debba|dovere|deve} svuotare il secchio dell'umido. Io lo so: tu.
+[inf] È importante {bere|bere}, ma dal rubinetto.
+[inf] Non è necessario {comprare|comprare} tutto nuovo, a parte lo spazzolino.
+[inf] È vietato {bruciare|bruciare} le foglie in giardino, anche per nostalgia.
+[inf] È facile {dire|dire} «cambiamo il mondo» con l'aria condizionata accesa.
+[inf] È inutile {lavare|lavare} i piatti prima di metterli in lavastoviglie.
+
+### Ripasso
+[49.irr] Voglio che anche il sindaco {venga|venire} a pulire la spiaggia.
+[49.cred] Credo che l'acqua del rubinetto {sia|essere} più controllata di quella in bottiglia.
+[48.mod] {Abbiamo dovuto|(noi) dovere (passato prossimo)} spiegare al nonno che il fiume non è un cestino.
+[46.bis] {Bisogna|bisognare} separare la carta dalla plastica, e i cugini dal vino.
+[43.non] {Avremmo piantato|(noi) piantare} un albero, ma sul balcone ci sono le biciclette.
+[41.irr] Tra trent'anni {berremo|(noi) bere} acqua di mare?
+[30.zero] Non serve {lasciare|lasciare} il motore acceso mentre saluti.
+[24.impf] Quando ero piccola il latte {arrivava|arrivare} in bottiglie di vetro.
+
+## Parole: L'ambiente
+sotto: Dove si butta una tazza rotta?
+
+### Elenco
+la raccolta differenziata | separate waste collection | nome | Carta, vetro, plastica, umido… Ogni città ha i suoi colori.
+la spazzatura | rubbish, trash | nome | *Buttare la spazzatura*. Anche *i rifiuti*, *l'immondizia*. In spagnolo «basura».
+il cassonetto | large rubbish container | nome | Quello grande, per strada. *Il cestino* è piccolo.
+buttare | to throw (away) | verbo | *Buttare via*. *Buttare la pasta* = metterla nell'acqua, non nel cassonetto!
+inquinare | to pollute | verbo | Il nome: *l'inquinamento*. In spagnolo «contaminar».
+il risparmio energetico | energy saving | nome | *Risparmiare energia*. Le lampadine *a basso consumo*.
+la siccità | drought | nome | Molti mesi senza pioggia. In spagnolo «sequía».
+l'umido | food waste | nome | Bucce, avanzi, fondi di caffè. In altre città: *l'organico*.
+usa e getta | disposable | espressione | *Un piatto usa e getta*: non cambia mai. Da *gettare* = buttare.
+la discarica | landfill, dump | nome | Dove finisce tutto quello che non ricicliamo.
+rispettare | to respect | verbo | *Rispettare la natura, la fila, l'orario*. Il nome: *il rispetto*.
+lo spreco | waste | nome | Quello che si *spreca*. *Che spreco!*
+
+### Testo: Guida pratica per coinquilini
+Cari coinquilini, dopo l'episodio della lasagna nel sacco della carta è necessario che ci parliamo. || Dear flatmates, after the incident of the lasagne in the paper bin, we need to talk.
+Ecco una guida alla *raccolta differenziata=la raccolta differenziata*. || Here is a guide to separate waste collection.
+
+= Lunedì: umido || Monday: food waste
+- Nell'*umido=l'umido* vanno bucce, avanzi e fondi di caffè. || Peelings, leftovers and coffee grounds go in the food waste.
+- Non ci va il criceto, pace all'anima sua. || The hamster does not, may he rest in peace.
+
+= Mercoledì: plastica || Wednesday: plastic
+- I piatti *usa e getta* vanno puliti prima. Meglio ancora: non comprateli. || Disposable plates must be cleaned first. Better still: don't buy them.
+- Una bottiglia buttata in mare *inquina=inquinare* per secoli: è probabile che i vostri pronipoti la incontrino. || A bottle thrown into the sea pollutes for centuries: your great-grandchildren will probably meet it.
+
+= Venerdì: tutto il resto || Friday: everything else
+- Una tazza rotta non è vetro: è ceramica. *Si butta=buttare* con la *spazzatura=la spazzatura* indifferenziata. || A broken cup isn't glass: it's ceramic. It goes in the general rubbish.
+- Quel sacco finisce in *discarica=la discarica*, quindi facciamolo piccolo. || That bag ends up in landfill, so let's make it a small one.
+- Il *cassonetto=il cassonetto* è in fondo alla via, non in fondo alle scale. || The bin is at the end of the street, not at the bottom of the stairs.
+
+= Sempre || Always
+- Per il *risparmio energetico=il risparmio energetico* spegnete la luce del bagno, soprattutto quando uscite dal bagno. || To save energy, turn off the bathroom light, especially when you leave the bathroom.
+- C'è *siccità=la siccità*: bisogna che le docce durino meno di un album dei Pink Floyd. || There's a drought: showers must last less than a Pink Floyd album.
+- *Rispettate=rispettare* i turni. Lo *spreco=lo spreco* peggiore è litigare tutte le settimane per un sacchetto. || Respect the rota. The worst waste is quarrelling every week over a bag.
+
+### Scelte
+[buttare] L'acqua bolle: ___ la pasta! | butta | getta via ; tira ; spingi || *Buttare la pasta* = metterla nell'acqua. Se la *butti via*, resti a digiuno.
+[la raccolta differenziata] Nel nostro palazzo si ___ la raccolta differenziata dal 2009. | fa | prende ; dà ; mette || *Fare la raccolta differenziata*.
+[usa e getta] Basta con i rasoi ___ e getta! | usa | usi ; uso ; usare || *Usa e getta* non cambia mai: *due rasoi usa e getta*.
+[la siccità] Per la ___ il lago ha perso tre metri. | siccità | seccatura ; sete ; asciutto || *La siccità* è della terra, *la sete* è della gola.
+[inquinare] I motorini vecchi ___ più dei camion nuovi. | inquinano | contagiano ; macchiano ; inchinano || *Contagiare* si fa con l'influenza, *inchinarsi* davanti a una regina.
+[l'umido] Le bucce di patata vanno ___ umido. | nell' | all' ; sull' ; dell' || *Buttare **nell'**umido, **nella** carta, **nel** vetro*.
+[rispettare] Se non ___ gli orari, il condominio ti fa la multa. | rispetti | aspetti ; conservi ; ispezioni || *Rispettare gli orari, le regole, il silenzio*.
+[lo spreco] Lasciare la doccia aperta per cinque minuti: che ___! | spreco | sprecare ; sporco ; spacco || *Lo spreco* è il nome, *sprecare* il verbo.
+[la discarica] Il vecchio frigorifero è finito in ___. | discarica | carica ; discesa ; scaricato || *La discesa* è una strada che va giù.
+[il cassonetto] Ha gettato per sbaglio la fede nel ___. | cassonetto | cassetto ; casello ; cassiere || *Il cassetto* è quello del comodino, *il casello* è quello dell'autostrada.
+
+### Frasi
+[la raccolta differenziata] Fa {la raccolta differenziata|separate waste collection} anche dei parenti: utili, inutili, da evitare.
+[la spazzatura] Chi porta giù {la spazzatura|the rubbish|l'immondizia/i rifiuti}? Silenzio. Bellissimo silenzio.
+[il cassonetto] Un gatto elegante abita dietro {il cassonetto|the rubbish container}.
+[buttare] Non {buttare|to throw away|gettare} quella scatola, può servire tra vent'anni.
+[inquinare] La fabbrica non {inquina|to pollute} più: ha chiuso.
+[il risparmio energetico] Per {il risparmio energetico|energy saving} mio padre ci fa vivere al buio dal 1994.
+[la siccità] Dopo quattro mesi di {siccità|drought} ballava sotto la pioggia anche il parroco.
+[l'umido] Il sacco dell'{umido|food waste} si è rotto in ascensore, con noi dentro.
+[usa e getta] Piatti {usa e getta|disposable}, amicizie pure: che feste tristi.
+[la discarica] Vicino alla {discarica|landfill} vivono più gabbiani che al mare.
+[rispettare] In quel paese {si rispettano|to respect} i vecchi, gli alberi e l'ora del pranzo.
+[lo spreco] Per mia nonna {lo spreco|waste} era un peccato, più della gola.
+
+### Riserva
+[la raccolta differenziata] La {raccolta differenziata|separate waste collection} è una scienza: dove va il cartone unto?
+[la raccolta differenziata] I turisti guardano i sei bidoni della {raccolta differenziata|separate waste collection} e piangono.
+[la spazzatura] Tra {la spazzatura|the rubbish|l'immondizia/i rifiuti} ha trovato un quadro e un'idea.
+[la spazzatura] Il camion della {spazzatura|rubbish|immondizia} passa alle cinque e canta.
+[il cassonetto] Il {cassonetto|rubbish container} è pieno, riporta a casa il divano.
+[il cassonetto] Hanno dipinto {i cassonetti|the rubbish containers} con fiori e farfalle, puzzano uguale.
+[buttare] {Butto|to throw (in)} la pasta quando sento l'ascensore.
+[buttare] Ha {buttato|to throw away|gettato} via le lettere dell'ex, ma nella carta.
+[inquinare] Anche il rumore {inquina|to pollute}, dillo al vicino.
+[inquinare] Se {inquiniamo|to pollute} il mare, che cosa mangeranno i gatti?
+[il risparmio energetico] Una lampadina a {risparmio energetico|energy saving} e tre televisori: complimenti.
+[il risparmio energetico] Il {risparmio energetico|energy saving} comincia dal maglione.
+[la siccità] La {siccità|drought} ha fatto riapparire un paese intero sotto il lago.
+[la siccità] In caso di {siccità|drought} è vietato lavare la macchina, che gioia.
+[l'umido] I fondi di caffè vanno nell'{umido|food waste}, o sulle rose.
+[l'umido] Chi ha messo un calzino nell'{umido|food waste}?
+[usa e getta] Una macchina fotografica {usa e getta|disposable} per il viaggio di nozze: ventiquattro foto del dito.
+[usa e getta] Non è un mondo {usa e getta|disposable}: ripara, cuci, incolla!
+[la discarica] Vogliono fare {una discarica|a landfill} accanto alla scuola, le mamme sono sul piede di guerra.
+[la discarica] La mia scrivania è {una discarica|a dump} con vista.
+[rispettare] {Rispetta|(tu) to respect} la fila, anche se hai solo un limone.
+[rispettare] Se {rispettassimo|to respect} i limiti, arriveremmo vivi e in ritardo.
+[lo spreco] Contro {lo spreco|waste} il ristorante ti dà gli avanzi in un sacchetto.
+[lo spreco] Che {spreco|waste}, tutto questo talento per il karaoke!
+
+### Ripasso
+[49.proibire] Hanno {proibito|to forbid|vietato} le macchine in centro, e le galline sono tornate.
+[47.il pubblico] Il {pubblico|audience} applaude i netturbini: finalmente.
+[45.rilassarsi] Vado nel bosco per {rilassarmi|to relax}, e incontro tutto l'ufficio.
+[43.sprecare] Non {sprecare|to waste} il pane: diventa polpette, zuppa, torta.
+[41.l'ombra] Senza alberi non c'è {ombra|shade}, senza ombra non c'è siesta.
+[36.riciclare] {Ricicla|to recycle} i vasetti e ci mette dentro i bottoni.

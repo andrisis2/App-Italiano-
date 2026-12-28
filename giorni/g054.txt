@@ -1,0 +1,209 @@
+# Giorno 54
+img: stromboli
+minuti: 30
+
+## Grammatica: Volevo che venisse
+sotto: Il congiuntivo imperfetto
+
+### Regola
+### Come si fa
+Quasi sempre regolare: togli *-re* e aggiungi ***-ssi, -ssi, -sse, -ssimo, -ste, -ssero***.
+
+| | parlare | avere | dormire |
+|---|---|---|---|
+| io, tu | *parla**ssi*** | *ave**ssi*** | *dormi**ssi*** |
+| lui, lei | *parla**sse*** | *ave**sse*** | *dormi**sse*** |
+| noi | *parla**ssimo*** | *ave**ssimo*** | *dormi**ssimo*** |
+| voi | *parla**ste*** | *ave**ste*** | *dormi**ste*** |
+| loro | *parla**ssero*** | *ave**ssero*** | *dormi**ssero*** |
+
+L'accento: *parl**à**ssimo, parl**à**ssero*. In spagnolo «hablase, hablara»: la prima è la stessa forma.
+---
+### Gli irregolari
+Sono pochi, e vengono dall'**imperfetto**: *facevo → **facessi**, dicevo → **dicessi**, bevevo → **bevessi***.
+
+E tre da imparare: *essere → **fossi**, dare → **dessi**, stare → **stessi***. Non ~~dassi~~, non ~~stassi~~!
+
+| | essere |
+|---|---|
+| io, tu | *fossi* |
+| lui, lei | *fosse* |
+| noi, voi, loro | *fossimo, foste, fossero* |
+
+---
+### Quando
+Le stesse espressioni del congiuntivo presente, ma il verbo principale è al **passato**:
+
+| Presente | Passato |
+|---|---|
+| *Voglio che tu **venga**.* | *Volevo che tu **venissi**.* |
+| *È strano che **pianga**.* | *Era strano che **piangesse**.* |
+| *Credo che **sia** tardi.* | *Credevo che **fosse** tardi.* |
+
+> E dopo ***vorrei che, mi piacerebbe che***: *Vorrei che tu **venissi***, non ~~che tu venga~~. In spagnolo «me gustaría que vinieras»: uguale.
+
+### Punti
+reg: Regolari: l'infinito senza *-re* + *-ssi, -sse, -ssimo, -ste, -ssero*.
+ess: *Essere*: *fossi, fosse, fossimo, foste, fossero*.
+irr: *Dare → dessi, stare → stessi, fare → facessi, dire → dicessi, bere → bevessi*.
+pass: Il verbo principale è al **passato**: congiuntivo **imperfetto**.
+pres: Il verbo principale è al **presente**: congiuntivo **presente**.
+vorr: *Vorrei che, mi piacerebbe che* + congiuntivo **imperfetto**.
+
+### Frasi
+[reg] A quindici anni volevo che tutti mi {guardassero|guardare} e che nessuno mi vedesse.
+[ess] Credevo che il liceo {fosse|essere} come nei telefilm, senza la matematica.
+[irr] Mia madre voleva che io {facessi|fare} danza, io volevo dormire.
+[vorr] Vorrei che i miei {bussassero|bussare} prima di entrare, almeno una volta.
+[pass] Era strano che Luca mi {scrivesse|scrivere}: di solito mi tirava le palline di carta.
+[pres] Oggi spero che nessuno {legga|leggere} mai quel diario.
+[reg] Mio padre temeva che io {uscissi|uscire} con un batterista. Ci uscivo.
+[irr] Non volevo che la mamma mi {desse|dare} un bacio davanti a scuola.
+[ess] Pensavamo che i trentenni {fossero|essere} vecchi.
+[vorr] Mi piacerebbe che tu {conoscessi|conoscere} la me di allora, con l'apparecchio e le poesie.
+[pass] Aspettavo che il telefono {squillasse|squillare}, e squillava sempre per mio fratello.
+[irr] Avevo paura che i miei amici {dicessero|dire} tutto a Marco.
+[reg] La prof pretendeva che noi {capissimo|capire} Kant alle otto del mattino.
+[pres] Mia figlia non vuole che io {balli|ballare} davanti ai suoi amici.
+[ess] Speravo che voi {foste|essere} in camera vostra, non nella mia.
+[pass] Bastava che lui {sorridesse|sorridere}, e io prendevo quattro in latino.
+
+### Riserva
+[reg] Volevo che i jeans {avessero|avere} i buchi, e la nonna li cuciva di notte.
+[reg] Preferivano che io {tornassi|tornare} prima di mezzanotte, e io tornavo prima dell'alba.
+[reg] Era ora che qualcuno {spegnesse|spegnere} quella musica: ero io che cantavo.
+[reg] Credevo che i miei non {capissero|capire} niente. Capivano tutto.
+[reg] Sembrava che noi {parlassimo|parlare} un'altra lingua, fatta di «boh».
+[ess] Mi dispiaceva che tu {fossi|essere} nell'altra classe, quella con le finestre.
+[ess] Era importante che le scarpe {fossero|essere} uguali a quelle di tutti.
+[ess] Benché {fosse|(lei) essere} la più brava, non faceva copiare nessuno.
+[ess] Mia sorella pretendeva che io {fossi|essere} invisibile quando veniva Dario.
+[ess] Nessuno credeva che noi {fossimo|essere} gemelle: lei era simpatica.
+[irr] Il medico voleva che {bevessi|(io) bere} più latte per crescere: sono un metro e cinquanta.
+[irr] Mi vergognavo che mio padre {stesse|stare} in ciabatte alla fermata.
+[irr] Non sopportavo che mi {dessero|(loro) dare} del bambino.
+[irr] Era normale che noi {facessimo|fare} i compiti in autobus, tutti gli stessi.
+[irr] Aspettavo che tu {dicessi|dire} qualcosa, e hai detto «che caldo».
+[vorr] Vorrei che la mia prof {vedesse|vedere} dove sono arrivata. In ritardo, come allora.
+[vorr] Ci piacerebbe che i figli ci {raccontassero|raccontare} qualcosa, oltre a «niente».
+[vorr] Vorresti che io {tornassi|tornare} ad avere sedici anni? Io no.
+[vorr] Vorremmo che la festa {finisse|finire} prima dell'arrivo dei vigili.
+[vorr] Mi piacerebbe che mio figlio {smettesse|smettere} di chiamarmi «capo».
+[pass] Ho aspettato che tutti {dormissero|dormire} per piangere con stile.
+[pass] Il preside chiese che i colpevoli {alzassero|alzare} la mano: la alzammo tutti.
+[pass] Speravo che il motorino {partisse|partire}, almeno davanti a lei.
+[pass] Mi truccavo in ascensore prima che papà mi {vedesse|vedere}.
+[pass] Uscivo dalla finestra senza che nessuno se ne {accorgesse|accorgersi}. Poi ho scoperto che lo sapevano.
+[pres] Mio figlio pretende che io {chieda|chiedere} permesso per entrare in cucina.
+[pres] Credo che gli adolescenti {abbiano|avere} bisogno di dormire dodici ore, e di mangiarne tre.
+[pres] È normale che a tredici anni {si vergognino|(loro) vergognarsi} di tutto.
+[pres] Ho paura che la storia {si ripeta|ripetersi}: ieri mia figlia ha conosciuto un batterista.
+[pres] Bisogna che qualcuno {dica|dire} a mio figlio che esistono i cassetti.
+
+### Ripasso
+[53.av] Credo che mia madre {abbia letto|leggere, prima} tutte le lettere di Marco.
+[53.inf] Penso {di aver pianto|di + piangere, prima} per una pettinatura.
+[52.ben] Benché {siano|essere} passati vent'anni, ricordo il suo numero di telefono.
+[52.pur] Potevi uscire, a patto che tua sorella {venisse|venire} con te.
+[51.zero] A sedici anni preferivo {morire|morire} piuttosto che mettere il casco.
+[48.pass] Avevo promesso che {avrei studiato|(io) studiare}, senza dire quando.
+[43.mod] {Avrei dovuto|(io) dovere, ieri} ascoltare mia nonna: quel ragazzo portava i sandali con i calzini.
+[19.abit] A quattordici anni {scrivevo|(io) scrivere} poesie sul banco, e il bidello le correggeva.
+
+## Parole: L'adolescenza
+sotto: Dal diario segreto (letto da tutti)
+
+### Elenco
+vergognarsi di | to be ashamed of, embarrassed | verbo | *Mi vergogno **di** ballare.* Il nome: *la vergogna*. In spagnolo «avergonzarse».
+il brufolo | spot, pimple | nome | Arriva sempre il giorno della foto.
+avere una cotta per | to have a crush on | espressione | *Ho una cotta per lui.* Da *cotto*, participio di *cuocere*.
+ribellarsi a | to rebel against | verbo | *Si ribella **ai** genitori.* L'aggettivo: *ribelle*.
+l'apparecchio | (teeth) brace; device | nome | *Portare l'apparecchio*. Anche un telefono, una radio, un aereo.
+il diario | diary | nome | *Il diario segreto*, e *il diario di scuola*, dove si scrivono i compiti.
+essere imbranato | to be clumsy, awkward | espressione | Parola simpatica per chi inciampa nei propri piedi.
+di moda | in fashion, fashionable | espressione | *Va di moda, è di moda*. Il contrario: *fuori moda, passato di moda*.
+prendere in giro | to make fun of | espressione | *Mi prendono in giro.* Il pronome è **diretto**. In spagnolo «tomar el pelo».
+la compagnia | group of friends; company | nome | *La mia compagnia* = il gruppo di amici con cui esco. *Fare compagnia **a** qualcuno*.
+il segreto | secret | nome | *Mantenere un segreto*. *Un segreto di Pulcinella* = una cosa che sanno tutti.
+esagerare | to exaggerate, to overdo it | verbo | *Esagerato!* si dice a chi ha pianto per tre giorni.
+
+### Testo: Caro diario
+12 marzo || 12 March
+Caro *diario=il diario*, ho un *brufolo=il brufolo* sul naso grande come la Svizzera. || Dear diary, I have a spot on my nose the size of Switzerland.
+Volevo che la mamma scrivesse una giustificazione. Ha detto che *esagero=esagerare*. || I wanted Mum to write me a sick note. She said I'm overdoing it.
+
+15 marzo || 15 March
+*Ho una cotta per=avere una cotta per* M. È un *segreto=il segreto*: lo sanno solo Giada, Bea, la bidella e adesso tu. || I've got a crush on M. It's a secret: only Giada, Bea, the caretaker and now you know.
+Oggi mi ha chiesto una gomma. Gliel'ho data. *Sono imbranata=essere imbranato*: gli ho dato anche il panino. || Today he asked me for a rubber. I gave it to him. I'm so awkward: I gave him my sandwich too.
+
+2 aprile || 2 April
+Mi hanno messo l'*apparecchio=l'apparecchio*. Quando rido, brillo. || I've had a brace fitted. When I laugh, I sparkle.
+Matteo della III B mi *prende in giro=prendere in giro*, ma lui *si vergogna=vergognarsi di* di sua madre, quindi siamo pari. || Matteo from 3B makes fun of me, but he's embarrassed by his mother, so we're even.
+
+20 aprile || 20 April
+La *compagnia=la compagnia* va al mare. Papà voleva che ci andasse anche mio cugino Ivo, con i sandali. || My friends are going to the seaside. Dad wanted my cousin Ivo to go too, with his sandals.
+*Mi sono ribellata=ribellarsi a*. Ivo è venuto. || I rebelled. Ivo came.
+
+21 aprile || 21 April
+Tutti volevano parlare con Ivo. Dicono che quei sandali sono *di moda* a Berlino. || Everyone wanted to talk to Ivo. They say those sandals are in fashion in Berlin.
+M. gli ha dato metà del suo panino. Il mio. || M. gave him half his sandwich. Mine.
+
+### Scelte
+[prendere in giro] Smettetela di ___ in giro mio fratello solo perché ha i capelli verdi! | prendere | portare ; mettere ; andare || *Portare in giro* = accompagnare qualcuno. *Prendere in giro* = ridere di lui.
+[avere una cotta per] Ha una cotta ___ il bibliotecario. | per | di ; a ; con || *Una cotta per*; *innamorato **di***.
+[vergognarsi di] Non ti vergogni ___ quello che hai fatto? | di | a ; con ; da || *Vergognarsi di*.
+[di moda] I pantaloni a zampa d'elefante ___ di nuovo di moda. | vanno | fanno ; hanno ; stanno || *Andare di moda, essere di moda, tornare di moda*.
+[il segreto] Sai ___ un segreto? Io sì, ed ecco qual è. | mantenere | trattenere ; ottenere ; contenere || *Mantenere un segreto*.
+[la compagnia] Il gatto mi ___ compagnia mentre studio. | fa | dà ; porta ; prende || *Fare compagnia a qualcuno*; *tenere compagnia* si dice pure.
+[l'apparecchio] Per tre anni ho ___ l'apparecchio ai denti. | portato | vestito ; montato ; caricato || *Portare* gli occhiali, l'apparecchio, i baffi.
+[ribellarsi a] Si è ribellato ___ padre a trentasette anni. | al | dal ; col ; sul || *Ribellarsi a* qualcuno.
+[esagerare] Con il profumo hai ___: piange anche il gatto. | esagerato | esaurito ; esigente ; esultato || *Esaurito* = finito, che non c'è più; *esigente* = che chiede molto; *esagerare* = fare troppo.
+[il brufolo] Mi è ___ un brufolo proprio oggi! | spuntato | salito ; aperto ; nevicato || Un brufolo, il sole e i denti *spuntano*.
+
+### Frasi
+[vergognarsi di] A tredici anni {mi vergognavo di|to be embarrassed by} tutto, perfino di avere le orecchie.
+[il brufolo] Ho chiamato {il brufolo|the pimple} Vesuvio.
+[avere una cotta per] {Avevo una cotta per|to have a crush on} il commesso, compravo un chiodo al giorno.
+[ribellarsi a] Il pupazzo {si ribella al|to rebel against} ventriloquo.
+[l'apparecchio] Con {l'apparecchio|the brace} non potevo mangiare il torrone, e la vita non aveva senso.
+[il diario] Ha chiuso {il diario|the diary} con tre lucchetti e lo ha lasciato sul tavolo.
+[essere imbranato] {Sono imbranata/Sono imbranato|to be clumsy}: ho rovesciato l'acqua, e non ce n'era.
+[di moda] I baffi sono tornati {di moda|in fashion}, mio zio lo aspettava dal 1981.
+[prendere in giro] Mio nonno {prende in giro|to make fun of} tutti, ma con affetto e in dialetto.
+[la compagnia] Con {la compagnia|my group of friends} del muretto abbiamo risolto tutti i problemi del mondo.
+[il segreto] È {un segreto|a secret}, quindi parla piano al telefono.
+[esagerare] {Ha esagerato|to overdo it} con la lacca: i capelli arrivano prima di lei.
+
+### Riserva
+[vergognarsi di] Non {vergognarti di/ti vergognare di|to be embarrassed about} chiedere, qui nessuno sa niente.
+[vergognarsi di] {Si vergogna del|to be embarrassed by} suo secondo nome: Ermenegildo.
+[il brufolo] Più tocchi {il brufolo|the pimple}, più si sente importante.
+[il brufolo] A quarant'anni i {brufoli|pimples} dovrebbero chiedere permesso.
+[avere una cotta per] Tutta la classe {aveva una cotta per|to have a crush on} la supplente di ginnastica.
+[avere una cotta per] {Hai una cotta per|to have a crush on} qualcuno? Hai messo il sale nel caffè.
+[ribellarsi a] Le lumache {si ribellano alla|to rebel against} fretta.
+[ribellarsi a] {Mi sono ribellata alla/Mi sono ribellato alla|to rebel against} dieta alle undici di sera.
+[l'apparecchio] Il dentista mi ha tolto {l'apparecchio|the brace} e un mese di stipendio.
+[l'apparecchio] Quell'{apparecchio|device} serve a misurare il rumore, o a farlo.
+[il diario] Sul {diario|diary} c'era scritto «compiti: nessuno», con la sua scrittura.
+[il diario] Tiene {un diario|a diary} dove scrive solo che cosa ha mangiato.
+[essere imbranato] Al primo appuntamento {era imbranato|to be awkward}: ha baciato il menù.
+[essere imbranato] Come {siamo imbranati/siamo imbranate|to be clumsy}, l'ombrello era aperto dall'inizio!
+[di moda] Andare a dormire presto non è mai stato {di moda|in fashion}.
+[di moda] Il suo cappello non è {di moda|in fashion}, è archeologia.
+[prendere in giro] Mi stai {prendendo in giro|to make fun of}? Questa è la terza cicala che mi mostri.
+[prendere in giro] A scuola la {prendevano in giro|to make fun of}, adesso le chiedono un prestito.
+[la compagnia] Il cane mi fa {compagnia|company} e non giudica i miei pigiami.
+[la compagnia] Nella nostra {compagnia|group of friends} c'era sempre uno senza casco e uno senza soldi: era lo stesso.
+[il segreto] Il {segreto|secret} della ricetta è morto con la zia, purtroppo prima di pranzo.
+[il segreto] Non ho {segreti|secrets}, ho password.
+[esagerare] Non {esagerare|to exaggerate}, non c'erano mille persone, c'era un pullman.
+[esagerare] Gli zii {esagerano|to overdo it} sempre: per il battesimo hanno chiamato una banda.
+
+### Ripasso
+[53.spiare] Mio fratello mi {spiava|to spy on} dal buco della serratura.
+[49.il castigo] Ero in {castigo|punishment|punizione} e ho scritto il mio primo romanzo, di mezza pagina.
+[39.arrossire] Bastava il suo nome per farmi {arrossire|to blush|diventare rossa/diventare rosso}.
+[38.fare scena muta] All'interrogazione {ho fatto scena muta|to go blank}, ma con un bel sorriso.
+[31.confidarsi con] {Mi confidavo con|to confide in} il gatto, che non ha mai tradito.
+[19.marinare la scuola] Il giorno che {ho marinato la scuola|to skip school}, al parco c'era la preside.

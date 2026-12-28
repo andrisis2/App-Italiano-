@@ -1,0 +1,206 @@
+# Giorno 56
+img: lago
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La settima tappa: il congiuntivo
+
+### Regola
+### Tre domande
+**1. Quante persone?** Una sola → ***di* + infinito**: *Spero **di dormire***. Due → *che*: *Spero **che tu dorma***.
+
+**2. Certezza o no?** Certezza → indicativo: *so che, è vero che, è chiaro che, anche se, siccome, forse*. Tutto il resto (volontà, emozione, opinione, giudizio) → congiuntivo.
+
+**3. Quando?**
+
+| Verbo principale | Adesso o dopo | Prima |
+|---|---|---|
+| **presente**: *credo che* | *dorma* | *abbia dormito* |
+| **passato**: *credevo che* | *dormisse* | *avesse dormito* |
+
+L'ultima casella è il tema di domani.
+---
+### Le parole che lo chiamano
+- *voglio, spero, ho paura, mi dispiace, credo, penso, sembra* **che**
+- *è giusto, è strano, è importante, bisogna, può darsi* **che**
+- *benché, nonostante, purché, a meno che non, prima che, senza che, affinché*
+- *il più… che, l'unico che, cerco uno che, chiunque, qualunque, dovunque*
+
+### E dopo il condizionale
+*Vorrei che, mi piacerebbe che* + **imperfetto**: *Vorrei che tu **fossi** qui*.
+---
+### Le forme che si dimenticano
+| | presente | imperfetto |
+|---|---|---|
+| essere | *sia, siano* | *fosse, fossero* |
+| dare, stare | *dia, stia* | *desse, stesse* |
+| fare, dire | *faccia, dica* | *facesse, dicesse* |
+| andare, venire | *vada, venga* | *andasse, venisse* |
+| sapere, potere | *sappia, possa* | *sapesse, potesse* |
+
+> In spagnolo «aunque llueva», «creo que es»: ricorda le due differenze più grandi: *anche se **piove**, credo che **sia***.
+
+### Punti
+pres: Congiuntivo **presente**: *spero che tu dorma*.
+pass: Congiuntivo **passato**: *credo che abbia dormito*.
+imp: Congiuntivo **imperfetto**, dopo un passato o dopo *vorrei che*.
+ind: Certezza, *anche se, siccome, forse*: **indicativo**.
+inf: Un soggetto solo: **infinito**, con o senza *di*.
+cong: La congiunzione giusta: *benché, purché, prima che, chiunque…*
+
+### Frasi
+[pres] È importante che tu {respiri|respirare}: dentro, fuori, e poi rispondi alla mail.
+[ind] Anche se {ho|(io) avere} paura dell'aereo, adoro gli aeroporti.
+[imp] La psicologa voleva che io {scrivessi|scrivere} tutto quello che mi preoccupa: ho finito la penna.
+[inf] Credo {di essere|di + essere} calma, chiedilo alle mie unghie.
+[pass] Mi sembra strano che lei non {abbia chiamato|chiamare}: sarà morta, o in palestra.
+[cong] {Benché/Sebbene/Nonostante/Malgrado|although} la porta sia chiusa, torno a controllare.
+[pres] Ho paura che l'ascensore {si fermi|fermarsi}, e che dentro ci sia mio suocero.
+[imp] Vorrei che la mia testa {avesse|avere} un interruttore.
+[ind] È vero che il tè {calma|calmare}, soprattutto se c'è la torta.
+[inf] Prima {di dormire|di + dormire} ripasso tutte le figuracce dal 1994.
+[pass] Può darsi che io {abbia esagerato|esagerare}: ho chiamato l'ambulanza per uno starnuto.
+[cong] Conto le pecore {finché|until, for as long as} non si addormentano loro.
+[pres] Non c'è niente che mi {rilassi|rilassare} come lavare i piatti degli altri.
+[imp] Credevo che lo yoga {fosse|essere} facile, poi ho visto dov'era il mio piede.
+[ind] Siccome {dormo|(io) dormire} poco, conosco tutti i gatti del quartiere.
+[cong] Puoi preoccuparti, {purché/a patto che/a condizione che|provided that} tu lo faccia dopo cena.
+
+### Riserva
+[pres] Bisogna che i genitori {ascoltino|ascoltare} di più e parlino di meno.
+[pres] È il pensiero più stupido che mi {venga|venire} in mente ogni notte alle tre.
+[pres] Il medico teme che voi {beviate|bere} troppo caffè, e lo dice bevendo un caffè.
+[pres] Qualunque cosa {succeda|succedere}, abbiamo la cioccolata.
+[pres] Spero che tu {stia|stare} meglio, anche il tuo cane lo spera.
+[pres] Pensi che un pesce {possa|potere} essere ansioso? Il mio lo è.
+[pass] Mi dispiace che voi {abbiate aspettato|aspettare} tanto, il dottore meditava.
+[pass] È possibile che il problema {sia nato|nascere} in ascensore.
+[pass] Credo che Olga {si sia iscritta|iscriversi} a un corso per imparare a non fare corsi.
+[pass] Sono contenta che la paura {sia passata|passare}, il cane invece è ancora sotto il letto.
+[pass] Sembra che i ricercatori {abbiano scoperto|scoprire} una cosa che mia nonna diceva già.
+[imp] Era meglio che io non {leggessi|leggere} i sintomi su internet.
+[imp] Avevo paura che tutti mi {guardassero|guardare}, e guardavano il buffet.
+[imp] Mi piacerebbe che la gente {dicesse|dire} «ho paura» come dice «ho fame».
+[imp] Bastava che lei mi {desse|dare} la mano, e il temporale finiva.
+[imp] Volevano che noi {facessimo|fare} silenzio per un'ora: ho pensato solo a rumori.
+[ind] So che di notte tutto {sembra|sembrare} più grande, specialmente il frigorifero.
+[ind] Forse {hai|(tu) avere} solo bisogno di una passeggiata e di un cornetto.
+[ind] È chiaro che lo stress {fa|fare} male: guarda il capo.
+[ind] Dopo che {ha parlato|(lei) parlare (passato prossimo)} due ore, si è sentita leggera e io pesante.
+[ind] Dato che non {posso|(io) potere} controllare tutto, controllo il gas.
+[inf] Non riesco a {smettere|smettere} di pensare a quello che non devo pensare.
+[inf] Ho deciso {di non rispondere|di + non rispondere} dopo le nove di sera, nemmeno a me stessa.
+[inf] È utile {scrivere|scrivere} tre cose belle al giorno: ieri erano tre pizze.
+[inf] Penso {di aver dimenticato|di + dimenticare, prima} di preoccuparmi di qualcosa.
+[inf] Parla senza {respirare|respirare}, come chi vende pentole.
+[cong] Usciamo {prima che|before} mi venga in mente un'altra scusa.
+[cong] Non parlo, {a meno che|unless} non mi chiediate del mio gatto.
+[cong] È arrivata in ufficio {senza che|without} nessuno notasse le pantofole.
+[cong] {Chiunque|whoever, anyone who} abbia detto «rilassati» non ha mai rilassato nessuno.
+[cong] {Dovunque/Ovunque|wherever} vada, il mio pensiero arriva dieci minuti prima.
+
+### Ripasso
+[55.sup] È la persona più tranquilla che io {conosca|conoscere}, ed è un vigile del fuoco.
+[55.ho] Ho un'amica che {ride|ridere} quando ha paura: ai funerali è un problema.
+[53.rif] Credo che il gatto {si sia preso|prendersi, prima} la mia ansia, e il mio posto.
+[51.emo] Ho paura {di volare|di + volare}, di cadere e del menù a bordo.
+[48.lei] Dottore, {mi dica|(Lei) dire + a me} la verità, ma quella bella.
+[40.piac] Per calmarmi mi {bastano|bastare} due gatti e una coperta.
+[35.di] È una paura antica e {ne} ridiamo insieme.
+[30.nome] Ho bisogno {di} silenzio, disse, e accese la radio.
+
+## Parole: L'ansia
+sotto: Perché il cervello suona l'allarme
+
+### Elenco
+preoccuparsi per | to worry about | verbo | *Mi preoccupo **per** te*. In inglese «about», ma non ~~su di te~~. L'aggettivo: *preoccupato*.
+il respiro | breath | nome | *Fare un respiro profondo*. Il verbo: *respirare*.
+la paura | fear | nome | *Avere paura **di***, *fare paura **a***. In spagnolo «miedo».
+affrontare | to face, to deal with | verbo | *Affrontare un problema, una paura*. In spagnolo «afrontar, enfrentar».
+il pericolo | danger | nome | L'aggettivo: *pericoloso*. In spagnolo «peligro».
+il cervello | brain | nome | In spagnolo «cerebro».
+l'attacco di panico | panic attack | nome | *Avere un attacco di panico*. Dura poco, sembra moltissimo.
+distrarsi | to take one's mind off things; to get distracted | verbo | Participio *distratto*, che è anche un aggettivo.
+la consapevolezza | awareness | nome | *Essere consapevole **di** qualcosa* = saperlo bene.
+evitare | to avoid | verbo | *Evitare **di** fare qualcosa*. Il contrario di *affrontare*.
+sfuggire al controllo | to get out of hand | espressione | Quando qualcosa diventa più forte di te.
+il sudore | sweat | nome | Il verbo *sudare* lo conosci dalla palestra. *Sudore freddo*.
+
+### Testo: L'allarme che suona per il pane tostato
+Immagina un allarme antincendio molto sensibile. || Imagine a very sensitive fire alarm.
+Suona per il fuoco, ma anche per il pane tostato. || It goes off for fire, but also for toast.
+L'ansia funziona così: il *cervello=il cervello* vede un *pericolo=il pericolo* anche dove c'è solo una riunione. || Anxiety works like that: the brain sees danger even where there's only a meeting.
+
+Non è un difetto. Per migliaia di anni la *paura=la paura* ci ha salvato la vita. || It isn't a fault. For thousands of years fear has saved our lives.
+Chi *si preoccupava=preoccuparsi per* per ogni rumore è diventato nostro antenato; chi era tranquillo è diventato la cena di qualcuno. || Those who worried about every noise became our ancestors; those who were relaxed became somebody's dinner.
+
+Il problema comincia quando tutto *sfugge al controllo=sfuggire al controllo*: il cuore corre, arriva il *sudore=il sudore* freddo, manca l'aria. || The problem starts when everything gets out of hand: your heart races, a cold sweat comes on, you can't get enough air.
+Un *attacco di panico=l'attacco di panico* spaventa molto, ma di solito passa in pochi minuti. || A panic attack is very frightening, but it usually passes within minutes.
+
+Che cosa aiuta? || What helps?
+Prima di tutto un *respiro=il respiro* lento: più lungo quando l'aria esce. || First of all, slow breathing: longer on the way out.
+Poi la *consapevolezza=la consapevolezza*: dire «è ansia, passerà» è già spegnere mezza sirena. || Then awareness: saying «it's anxiety, it will pass» already turns off half the siren.
+*Distrarsi=distrarsi* serve, ma non sempre; *evitare* tutto quello che ci spaventa, invece, rende la paura più grande. || Taking your mind off it helps, but not always; avoiding everything that scares us, on the other hand, makes the fear bigger.
+Meglio *affrontarla=affrontare* a piccoli passi, magari con qualcuno che lo faccia di mestiere. || Better to face it in small steps, perhaps with someone who does that for a living.
+
+E il pane tostato? Mangialo. || And the toast? Eat it.
+
+### Scelte
+[preoccuparsi per] Mia madre si preoccupa ___ me anche quando dormo. | per | su ; circa ; a || *Preoccuparsi per* qualcuno, o *di* qualcosa.
+[affrontare] Prima o poi dovrai ___ il problema. | affrontare | affondare ; confrontare ; affettare || *Affondare* = andare sotto l'acqua; *affettare* si fa con il salame.
+[il respiro] Fai un respiro ___ e poi parla. | profondo | alto ; basso ; fondo || *Un respiro profondo, un sonno profondo*.
+[evitare] Cerco di ___ gli ascensori dopo quella volta. | evitare | invitare ; vietare ; evidenziare || *Vietare* = proibire. *Invitare* gli ascensori sarebbe strano.
+[la paura] I tuoni ___ paura al cane e a mio padre. | fanno | danno ; hanno ; portano || *Fare paura **a** qualcuno*. In spagnolo «dar miedo».
+[distrarsi] Leggo per ___ un po'. | distrarmi | distruggermi ; estrarmi ; attrarmi || *Distruggere* = fare a pezzi.
+[sfuggire al controllo] La festa ci è ___ al controllo: è arrivata la banda. | sfuggita | fuggente ; scivolata ; sfumata || *Sfuggire al controllo*, *sfuggire di mano*.
+[il pericolo] Il medico ha detto che è fuori ___. | pericolo | paura ; disturbo ; danno || *Fuori pericolo* = non è più in pericolo di vita.
+[la consapevolezza] Non era ___ di aver parlato ad alta voce. | consapevole | colpevole ; conosciuto ; sapiente || *Consapevole di* = che lo sa.
+[il cervello] Usa il ___, prima di usare la bocca! | cervello | cervo ; cerotto ; cervicale || *Il cervo* ha le corna e vive nel bosco.
+
+### Frasi
+[preoccuparsi per] Non {preoccuparti per/ti preoccupare per|to worry about} me, ho un ombrello e due sorelle.
+[il respiro] Ho fatto {un respiro|a breath} così lungo che si è spenta la candela.
+[la paura] La {paura|fear} del dentista comincia già al telefono.
+[affrontare] {Ho affrontato|to face} il drago: era solo la direttrice prima del caffè.
+[il pericolo] Il cane ha sentito {il pericolo|the danger}: stava arrivando il bagno.
+[il cervello] Il mio {cervello|brain} dorme di giorno e fa le riunioni di notte.
+[l'attacco di panico] Al supermercato ha avuto {un attacco di panico|a panic attack}, una cassiera le ha tenuto la mano.
+[distrarsi] Per {distrarmi|to take one's mind off things} ho pulito il forno: ansia passata, schiena rotta.
+[la consapevolezza] Con l'età arriva {la consapevolezza|awareness}, e anche il mal di ginocchia.
+[evitare] {Evito|to avoid} le persone allegre prima delle otto.
+[sfuggire al controllo] Il compleanno {è sfuggito al controllo|to get out of hand}: c'erano nove torte e un pony.
+[il sudore] Aveva {il sudore|sweat} sulla fronte e un biglietto della lotteria in mano.
+
+### Riserva
+[preoccuparsi per] Il nonno {si preoccupa per|to worry about} i pomodori più che per noi.
+[preoccuparsi per] {Mi sono preoccupata per/Mi sono preoccupato per|to worry about} niente: dormiva sotto il tavolo.
+[il respiro] Conta fino a quattro e trattieni {il respiro|your breath}.
+[il respiro] Il panorama toglie {il respiro|one's breath|il fiato}, e la salita pure.
+[la paura] Mio zio ha {paura|fear} dei piccioni, a Venezia va di notte.
+[la paura] La {paura|fear} ha gli occhi grandi, dice un proverbio.
+[affrontare] Bisogna {affrontare|to face} la verità: abbiamo comprato troppi cuscini.
+[affrontare] Il pinguino {affronta|to face} il freddo stringendosi agli amici.
+[il pericolo] Attenzione, {pericolo|danger} di caduta tegole e di vicini.
+[il pericolo] Chi non vede {il pericolo|the danger} di solito ha tre anni.
+[il cervello] Gli scienziati studiano {il cervello|the brain} con il cervello, che confusione.
+[il cervello] Il {cervello|brain} pesa circa un chilo e mezzo, il mio lunedì di più.
+[l'attacco di panico] Gli {attacchi di panico|panic attacks} si possono curare, chiedi aiuto.
+[l'attacco di panico] Dopo {l'attacco di panico|the panic attack} si è sdraiato sull'erba e ha guardato le nuvole.
+[distrarsi] Se {ti distrai|to get distracted}, il latte scappa dalla pentola.
+[distrarsi] Il portiere {si è distratto|to get distracted} per salutare la mamma: gol.
+[la consapevolezza] La {consapevolezza|awareness} è il primo passo, il secondo è il gelato.
+[la consapevolezza] Ci vuole più {consapevolezza|awareness} e meno notifiche.
+[evitare] Se vuoi {evitare|to avoid} la coda, vieni all'alba o mai.
+[evitare] Mi {evita|to avoid} da quando gli ho chiesto i soldi del regalo.
+[sfuggire al controllo] Quando la situazione {sfugge al controllo|to get out of hand}, la nonna batte le mani una volta.
+[sfuggire al controllo] Le zucchine nell'orto {sono sfuggite al controllo|to get out of hand}: aiutateci.
+[il sudore] Una goccia di {sudore|sweat} è caduta sul compito di matematica, proprio sul risultato.
+[il sudore] Odorava di menta e {sudore|sweat}: era l'istruttore di salsa.
+
+### Ripasso
+[55.osservare] {Osserva|(tu) to observe} il tuo respiro, dice la voce. E la voce, chi la osserva?
+[54.esagerare] Con le tisane {ho esagerato|to overdo it}: ho dormito in bagno.
+[52.la vetta] In {vetta|summit|cima} la paura è rimasta indietro, senza fiato.
+[49.imitare] Per calmarmi {imito|to imitate} il gatto: mi stiro e ignoro tutti.
+[43.pentirsi di] Non {mi pento di|to regret} aver chiesto aiuto.
+[38.l'ansia] Il lunedì {l'ansia|anxiety} arriva la domenica sera, in anticipo.

@@ -1,0 +1,208 @@
+# Giorno 53
+img: reggia
+minuti: 30
+
+## Grammatica: Credo che sia partito
+sotto: Il congiuntivo passato
+
+### Regola
+### Come si fa
+*Abbia* o *sia* + participio. È il passato prossimo, ma con l'ausiliare al congiuntivo:
+
+| Indicativo | Congiuntivo |
+|---|---|
+| *ha mangiato* | *che **abbia mangiato*** |
+| *è partita* | *che **sia partita*** |
+| *hanno detto* | *che **abbiano detto*** |
+| *si sono visti* | *che **si siano visti*** |
+
+*Che io, tu, lui **abbia**, noi **abbiamo**, voi **abbiate**, loro **abbiano***. *Che io, tu, lui **sia**, noi **siamo**, voi **siate**, loro **siano***.
+
+Lo spagnolo ha la stessa forma: «que haya comido», ma sempre con «haber»: «que haya salido» = *che **sia uscita***.
+---
+### Presente o passato?
+Il verbo principale è al **presente**. L'altra azione quando succede?
+
+| Quando? | | |
+|---|---|---|
+| adesso o dopo | *Credo che **dorma**.* | presente |
+| prima | *Credo che **abbia dormito**.* | passato |
+
+*È strano che non **abbia chiamato**. Mi dispiace che **siate partiti**. Può darsi che **si sia perso**.*
+
+Funziona con tutte le espressioni che conosci: *spero che, è possibile che, sembra che, benché, a meno che non…*
+---
+### Un soggetto solo
+Di nuovo: stessa persona, infinito composto.
+
+- *Credo **di aver chiuso** la porta.* (io, io)
+- *Credo che lui **abbia chiuso** la porta.* (io, lui)
+
+> **Certezza**: indicativo. *Sono sicura che **è uscito***, ma *non sono sicura che **sia uscito***.
+
+### Punti
+av: *Abbia* + participio, con i verbi che prendono *avere*.
+ess: *Sia, siano* + participio che si **accorda**: *che siano partite*.
+rif: I riflessivi: *che si sia nascosto*.
+pres: Succede **adesso o dopo**: congiuntivo **presente**.
+inf: Un soggetto solo: *credo **di aver visto***.
+ind: Certezza: **indicativo**: *so che ha mentito, è chiaro che è fuggito*.
+
+### Frasi
+[av] Penso che il maggiordomo {abbia nascosto|nascondere} le chiavi nella zuppiera.
+[ess] È possibile che l'assassino {sia uscito|uscire} dalla finestra, come il gatto.
+[rif] Sembra che la contessa {si sia addormentata|addormentarsi} prima del grido.
+[pres] Credo che il gatto {sappia|sapere} tutto, ma non parla.
+[inf] Il cuoco dice {di aver sentito|di + sentire, prima} un rumore alle undici e tre minuti.
+[ind] È chiaro che qualcuno {ha bevuto|bere} dal bicchiere sbagliato.
+[av] Mi sembra strano che nessuno {abbia visto|vedere} un elefante in giardino.
+[ess] Può darsi che le due sorelle {siano arrivate|arrivare} con treni diversi.
+[rif] Il commissario pensa che i testimoni {si siano messi|mettersi} d'accordo.
+[av] È un peccato che voi {abbiate toccato|toccare} tutto, anche il cadavere.
+[pres] Zitti: ho paura che l'assassino {sia|essere} ancora in casa.
+[inf] Credo {di aver capito|di + capire, prima} chi è stato, ma voglio il dolce.
+[ess] Non è detto che il conte {sia morto|morire}: russa.
+[ind] So che lei {ha mentito|mentire}, signora: il pappagallo ripete tutto.
+[av] Spero che la polizia {abbia trovato|trovare} la mia collana, e non il resto.
+[rif] Benché {si sia lavato|(lui) lavarsi} le mani, profuma ancora di mandorle amare.
+
+### Riserva
+[av] Non credo che il giardiniere {abbia scritto|scrivere} quella lettera: ha solo due parole, e giuste.
+[av] È probabile che i ladri {abbiano lasciato|lasciare} la porta aperta per gentilezza.
+[av] Il commissario sospetta che tu {abbia mangiato|mangiare} la prova.
+[av] È incredibile che noi {abbiamo dormito|dormire} mentre rubavano il pianoforte.
+[av] Si dice che la vedova {abbia avuto|avere} cinque mariti e un solo vestito nero.
+[av] Pare che il postino {abbia riconosciuto|riconoscere} la voce, non il nome.
+[ess] Temo che le prove {siano finite|finire} nella lavatrice.
+[ess] Mi dispiace che voi {siate venuti/siate venute|venire} fin qui per un falso allarme.
+[ess] È strano che il cane non {sia sceso|scendere} a cena.
+[ess] Pensi che io {sia nata/sia nato|nascere} ieri, commissario?
+[ess] Sembra che la pistola {sia caduta|cadere} nel brodo.
+[ess] Non sono sicura che l'ombra {sia salita|salire} da quella scala.
+[rif] Credo che il testimone {si sia sbagliato|sbagliarsi}: la luna non era verde.
+[rif] È possibile che le gemelle {si siano scambiate|scambiarsi} i cappotti.
+[rif] Il notaio teme che qualcuno {si sia seduto|sedersi} sul testamento.
+[rif] Mi meraviglio che tu {ti sia accorta/ti sia accorto|accorgersi} solo ora del sangue sul tappeto.
+[rif] Può darsi che i due {si siano conosciuti|conoscersi} in carcere, o in palestra.
+[pres] È importante che nessuno {esca|uscire} da questa stanza.
+[pres] Mi sembra che quel quadro ci {guardi|guardare}.
+[pres] Temo che la zia {voglia|volere} raccontare tutto dall'inizio.
+[pres] Pensate che l'arma {abbia|avere} ancora le impronte?
+[pres] È meglio che Lei {si sieda|sedersi}, contessa: abbiamo contato i cucchiaini.
+[inf] Sono sicura {di aver visto|di + vedere, prima} un'ombra con il cappello della nonna.
+[inf] Il maggiordomo ammette {di essere entrato|di + entrare, prima} in cantina, ma per il vino.
+[inf] La cameriera giura {di non aver aperto|di + non aprire, prima} quel cassetto.
+[inf] Temo {di aver parlato|di + parlare, prima} troppo, disse, e parlò ancora.
+[ind] È vero che ieri io {ho litigato|litigare} con la vittima, ma litigavo con tutti.
+[ind] Sono certa che il colpevole {è passato|passare} di qui: ha finito i biscotti.
+[ind] Si vede che lei non {ha pianto|piangere}: il trucco è perfetto.
+[ind] Forse il barone {ha perso|perdere} la memoria, o la vergogna.
+[ind] Dicono tutti la stessa cosa: è evidente che {hanno provato|(loro) provare} la scena.
+
+### Ripasso
+[52.prima] Il conte fugge prima che la polizia gli {faccia|fare} una domanda.
+[52.anche] Anche se {ha|(lui) avere} un alibi, suda come un innocente.
+[51.due] Il commissario vuole che noi {restiamo|restare} qui fino al dolce.
+[50.forse] Forse la chiave {apre|aprire} la porta sbagliata, quella giusta è finta.
+[49.irr] Ho paura che qualcuno {venga|venire} a riprendersi la lettera.
+[43.non] {Avrei gridato|(io) gridare} anch'io, ma avevo la bocca piena.
+[34.cosa] Un fantasma? Non {ci credo|(io) credere + a questo}, però dormo con la luce.
+[20.ess] Quando siamo arrivati, il colpevole {era già scappato|già scappare}.
+
+## Parole: Un giallo
+sotto: Chi ha rubato la ricetta della contessa?
+
+### Elenco
+il giallo | detective story | nome | Dalla copertina gialla dei libri Mondadori, dal 1929. In spagnolo «novela negra»: altro colore!
+il colpevole | culprit | nome | *Essere colpevole **di** un furto*. Il contrario è *innocente*. Da *la colpa*.
+l'indizio | clue | nome | *Un indizio* fa pensare, *una prova* dimostra.
+la prova | proof, evidence; test | nome | Anche *una prova di teatro* e *la prova del camerino*.
+indagare | to investigate | verbo | *Indagare **su** un caso*. *Le indagini*, quasi sempre al plurale.
+sospettare di | to suspect | verbo | *Sospettano **di** lui.* L'aggettivo: *sospetto*. Il nome: *il sospetto*.
+il commissario | police inspector | nome | Quello della polizia. Nei gialli italiani mangia benissimo.
+confessare | to confess | verbo | Al commissario, al prete, alla mamma. Il nome: *la confessione*.
+l'impronta | (finger)print, footprint | nome | *Le impronte digitali* le conosci già dalla questura.
+il movente | motive | nome | Il *perché* di un delitto: soldi, gelosia, ricette.
+spiare | to spy on | verbo | *Spiare dalla finestra*. *La spia* è femminile anche per un uomo.
+il testamento | will | nome | *Fare testamento*, *lasciare qualcosa in eredità*.
+
+### Testo: La torta scomparsa
+Alle nove la torta c'era. Alle nove e un quarto c'erano le briciole. || At nine the cake was there. At a quarter past nine the crumbs were there.
+Il *commissario=il commissario* Pavone chiuse la porta. «Nessuno esca. Neanche il cane.» || Inspector Pavone closed the door. «Nobody leaves. Not even the dog.»
+
+Era la torta di nonna Elvira, novant'anni, che quella sera doveva leggere il suo *testamento=il testamento*. || It was Grandma Elvira's cake. She was ninety, and that evening she was to read out her will.
+La ricetta era scritta lì, sotto la crema, in una scatolina. || The recipe was hidden there, under the cream, in a little box.
+Ecco il *movente=il movente*: valeva più della casa. || There was the motive: it was worth more than the house.
+
+Pavone *indagò=indagare* per mezz'ora. || Pavone investigated for half an hour.
+Primo *indizio=l'indizio*: un'*impronta=l'impronta* di crema sulla maniglia. || First clue: a cream fingerprint on the door handle.
+Secondo: lo zio Remo, che non mangia dolci, aveva sete. || Second: Uncle Remo, who doesn't eat sweets, was thirsty.
+Tutti *sospettavano=sospettare di* di Remo. Tutti, tranne Pavone. || Everyone suspected Remo. Everyone except Pavone.
+«Credo che Remo abbia solo *spiato=spiare* dalla porta» disse. «E che abbia visto qualcosa che non vuole dire.» || «I think Remo only spied through the door,» he said. «And that he saw something he doesn't want to tell.»
+
+Poi si voltò verso la nonna. «Signora, Lei ha dello zucchero sul mento.» || Then he turned to Grandma. «Madam, you have sugar on your chin.»
+Silenzio. || Silence.
+«E va bene, *confesso=confessare*» disse Elvira. «Il *colpevole=il colpevole* sono io. Volevo vedere chi di voi piangeva per me e chi per la torta.» || «All right, I confess,» said Elvira. «I'm the culprit. I wanted to see which of you would cry for me and which for the cake.»
+«E la *prova=la prova*?» chiese Pavone. || «And the proof?» asked Pavone.
+«Hanno pianto tutti per la torta.» || «They all cried for the cake.»
+La ricetta la lasciò al cane. Il *giallo=il giallo* era risolto, la fame no. || She left the recipe to the dog. The mystery was solved; the hunger was not.
+
+### Scelte
+[indagare] La polizia sta indagando ___ furto del salame. | sul | del ; al ; nel || *Indagare su*. *Le indagini su un caso*.
+[sospettare di] Tutti sospettano ___ vicino con gli occhiali scuri. | del | il ; al ; sul || *Sospettare **di** qualcuno*. In spagnolo «sospechar de».
+[la prova] Senza ___ non lo possiamo arrestare. | prove | provini ; provviste ; proverbi || *La prova* dimostra. *Il provino* è per gli attori.
+[il testamento] Ha ___ testamento e ha lasciato tutto al pappagallo. | fatto | dato ; messo ; tenuto || *Fare testamento*, senza articolo.
+[l'impronta] Il ladro ha lasciato le ___ sul vetro. | impronte | improvvise ; imprese ; stampelle || *Un'impresa* è un'azione difficile, o un'azienda.
+[confessare] Ha confessato ___ aver mangiato l'ultima fetta. | di | a ; per ; da || *Confessare di* + infinito passato.
+[il giallo] Sul comodino ho sempre un ___ e una lampada. | giallo | nero ; verde ; rosso || In italiano *un giallo* è un romanzo poliziesco. *Un romanzo rosa* è una storia d'amore.
+[l'indizio] L'unico ___ è un bottone verde. | indizio | inizio ; indirizzo ; giudizio || *Un indizio* fa sospettare.
+[il movente] Aveva l'occasione, ma non aveva un ___. | movente | movimento ; motorino ; momento || *Il movente* è il motivo di un delitto.
+[spiare] La vicina ci ___ da dietro la tenda. | spia | spiega ; spinge ; spegne || *Spiare* = guardare di nascosto.
+
+### Frasi
+[il giallo] Nei {gialli|detective stories} di mia zia muore sempre l'ex marito.
+[il colpevole] Il {colpevole|culprit} aveva i baffi pieni di panna.
+[l'indizio] L'unico {indizio|clue} era una scarpa sinistra, numero 47.
+[la prova] Non ho {prove|proof (plural)}, ma ho una suocera che sa tutto.
+[indagare] La polizia {indaga|to investigate} sulla scomparsa di quaranta nani da giardino.
+[sospettare di] {Sospetto del|to suspect} gatto: mi evita lo sguardo.
+[il commissario] Il {commissario|police inspector} interroga i testimoni solo dopo pranzo.
+[confessare] {Ha confessato|to confess} tutto, anche cose che non aveva fatto.
+[l'impronta] Sul divano c'è {l'impronta|the print|un'impronta} perfetta di mio marito.
+[il movente] Il {movente|motive} era la gelosia, o il parcheggio.
+[spiare] Non {spio|to spy on} i vicini, li studio.
+[il testamento] Nel {testamento|will} c'è scritto: «A mio nipote lascio un consiglio».
+
+### Riserva
+[il giallo] Ha letto {il giallo|the detective story} dalla fine, per risparmiare tempo.
+[il giallo] Il {giallo|mystery} dei calzini scomparsi resta senza soluzione.
+[il colpevole] Nei film {il colpevole|the culprit} torna sempre sul posto, a volte per gli occhiali.
+[il colpevole] Chi è {il colpevole|the culprit} di questo caffè?
+[l'indizio] Ha lasciato {un indizio|a clue}: la ricevuta con nome, cognome e firma.
+[l'indizio] Tre {indizi|clues} fanno una prova, diceva Agatha Christie, più o meno.
+[la prova] La {prova|proof} è nel frigorifero, o quello che ne resta.
+[la prova] Lo spettacolo è domani e alle {prove|rehearsals} non è venuto nessuno.
+[indagare] {Ho indagato|to investigate} e ho scoperto che il fantasma è il termosifone.
+[indagare] Meglio non {indagare|to investigate} su che cosa c'è nella polpetta.
+[sospettare di] All'inizio {sospettavano di|to suspect} tutti, perfino del prete.
+[sospettare di] Nessuno {sospetta di|to suspect} una signora con i ferri da maglia.
+[il commissario] La {commissaria|(female) police inspector|commissario} ha risolto il caso in un quarto d'ora e poi ha cercato parcheggio per due.
+[il commissario] «Lei sa troppo» disse {il commissario|the inspector} al barista.
+[confessare] {Confesso|to confess}: la pasta era quella pronta.
+[confessare] Se non {confessi|to confess}, ti canto tutto l'album.
+[l'impronta] Nella neve c'erano {le impronte|the footprints} di un cane con tre zampe.
+[l'impronta] La nonna ha lasciato {un'impronta|a mark, print} di rossetto su ogni nipote.
+[il movente] Senza {un movente|a motive} non c'è romanzo, solo un incidente.
+[il movente] Il suo {movente|motive} pesava due chili e sapeva di tartufo.
+[spiare] Il cane {spia|to spy on} il postino da dietro la siepe.
+[spiare] Qualcuno ci {sta spiando|to spy on (stare + gerundio)|spia}: quella tenda si muove.
+[il testamento] Ha cambiato {il testamento|the will} undici volte, una per ogni pranzo di Natale.
+[il testamento] Il notaio ha letto {il testamento|the will} e poi ha chiesto dell'acqua.
+
+### Ripasso
+[52.la tenda] Dietro {la tenda|the curtain} si vedevano due scarpe.
+[51.dimettersi] Dopo il caso del salame il commissario {si è dimesso|to resign} e ha aperto una trattoria.
+[47.il brivido] È una storia da {brivido|shiver (spine-chilling)}, leggila con qualcuno.
+[46.la corrente] Quando è tornata {la corrente|the power|la luce}, la collana non c'era più.
+[41.la pozzanghera] L'impronta nella {pozzanghera|puddle} era di un tacco alto.
+[20.inseguire] Il commissario {ha inseguito|to chase} il ladro fino al bar, e lì si è fermato.
