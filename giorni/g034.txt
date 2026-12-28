@@ -1,0 +1,202 @@
+# Giorno 34
+img: vesuvio
+minuti: 30
+
+## Grammatica: Ci penso io
+sotto: La piccola parola ci
+
+### Regola
+### Ci = lì, in quel posto
+*Ci* sostituisce un luogo già nominato, con *a, in, da, su*:
+
+- *Vai a Napoli? Sì, **ci** vado domani.*
+- *Sei stato in Molise? Non **ci** sono mai stato.*
+
+In spagnolo e in inglese si può tacere («voy mañana», «I've never been»). In italiano *ci* serve quasi sempre.
+---
+### Ci = a questo, in questo, con questo
+Sostituisce *a, in, su, con* + una cosa o una frase:
+
+| Verbo | Esempio |
+|---|---|
+| *pensare **a*** | *Al regalo **ci** penso io.* |
+| *credere **a / in*** | *Agli spiriti? Non **ci** credo.* |
+| *riuscire **a*** | *Aprire questa scatola? Non **ci** riesco.* |
+| *contare **su*** | *Vieni? **Ci** conto!* |
+| *parlare, giocare **con*** | *Con lui non **ci** parlo.* |
+| *abituarsi, rinunciare **a*** | *Al caffè non **ci** rinuncio.* |
+
+Con *di* e *da* invece si usa **ne**: lo vediamo domani.
+---
+### Le espressioni fisse
+| | |
+|---|---|
+| ***volerci*** | ***ci vuole** un'ora, **ci vogliono** due ore* (al passato *c'è voluta un'ora*) |
+| ***metterci*** | ***ci metto** un'ora* (la persona conta; al passato *ci ho messo*) |
+| ***averci*** | *hai le chiavi? **Ce** le ho* |
+| ***entrarci*** | *io non **c'entro*** (non è colpa mia) |
+| ***tenerci*** | ***ci tengo*** (per me è importante) |
+| ***vederci, sentirci*** | *senza occhiali non **ci vedo*** |
+
+> *Volerci* si accorda con la cosa: ***ci vuole** pazienza, **ci vogliono** tre uova*. *Metterci* con la persona: *io **ci metto**, noi **ci mettiamo***.
+
+### Punti
+luogo: **Ci** = in quel posto: *ci vado, ci sono stata, ci abito*.
+cosa: **Ci** = a questo, in questo, su questo: *ci penso, ci credo, ci riesco, ci conto*.
+vol: *Volerci* si accorda con **la cosa**: *ci vuole un'ora, ci vogliono due ore*.
+met: *Metterci* si accorda con **la persona**: *ci metto, ci mettiamo*. Al passato *ci ho messo*.
+fissi: Espressioni fisse: *c'entro, ci tengo, ci vedo, ci sento*.
+lo: Qui non serve *ci*: è una cosa diretta o una persona con *a*: *lo, la, gli, le*.
+
+### Frasi
+[cosa] Un gatto nero? Io non {ci credo|(io) credere + a questo}, però cambio strada.
+[luogo] A Napoli {ci sono stata/ci sono stato|(io) essere + in quel posto} tre volte, sempre di venerdì 17.
+[vol] Per rompere l'incantesimo {ci vogliono|volerci} sette grani di sale e una zia.
+[met] Per girare intorno alla scala {ci metto|(io) metterci} dieci secondi, che cosa mi costa?
+[fissi] Lo specchio si è rotto da solo, io non {c'entro|(io) entrarci}!
+[cosa] Alla cena {ci pensa|pensare + a questo} mia suocera, io penso al dolce.
+[lo] Il cornetto rosso? {Lo} porto sempre in tasca.
+[luogo] È una casa bellissima, ma non {ci abita|abitare + in quel posto} nessuno dal 1970.
+[vol] {Ci vuole|volerci} coraggio per aprire l'ombrello in salotto.
+[fissi] Al compleanno {ci tengo|(io) tenerci} molto: niente fiori gialli.
+[cosa] Ho provato a non toccare ferro, ma non {ci riesco|(io) riuscire + a questo}.
+[met] La strega {ci ha messo|metterci (passato prossimo)} due ore a leggere le carte.
+[lo] Se vedi mia nonna, non {le} dire che ho buttato il sale.
+[luogo] Sotto quella scala non {ci passo|(io) passare + in quel posto} neanche morta.
+[fissi] Spegni la candela, non {ci vedo|(io) vederci} più niente. :: Qui *non ci vedo* = i miei occhi non funzionano con questa luce.
+[vol] {C'è voluta|volerci (passato prossimo)} una settimana per ritrovare il ferro di cavallo.
+
+### Riserva
+[luogo] Bella chiesa: {ci entriamo|(noi) entrare + in quel posto} un minuto?
+[luogo] In quel bar non {ci torno|(io) tornare + in quel posto} più: mi hanno versato il vino con la mano sinistra.
+[luogo] Se vai al mercato, {ci vengo|(io) venire + in quel posto} anch'io.
+[luogo] Nel cassetto {ci metto|(io) mettere + in quel posto} le candele, il sale e i dubbi.
+[luogo] Conosci Benevento, la città delle streghe? {Ci sono nata/Ci sono nato|(io) nascere (passato) + in quel posto}!
+[cosa] Al destino {ci credi|(tu) credere + a questo} o no?
+[cosa] Non è facile smettere, ma {ci provo|(io) provare + a questo}.
+[cosa] Ti porto un amuleto: {ci conto|(io) contare + su questo}, disse lui.
+[cosa] Il tavolo che balla? {Ci sono abituata/Ci sono abituato|(io) essere abituata + a questo}.
+[cosa] Non {ci avevo pensato|(io) pensare (trapassato) + a questo}: siamo in tredici a tavola!
+[cosa] Al pane capovolto non {ci fa caso|fare caso + a questo} nessuno, tranne la nonna.
+[vol] Quanto {ci vuole|volerci} per leggere una mano?
+[vol] Di solito {ci vogliono|volerci} due persone per spostare quello specchio.
+[vol] {Ci sono voluti|volerci (passato prossimo)} tre idraulici per capire che era il fantasma.
+[vol] Per credere all'oroscopo {ci vuole|volerci} fantasia.
+[vol] Domani {ci vorranno|volerci (futuro)} gli stivali.
+[met] Quanto {ci metti|(tu) metterci} a vestirti? Il gatto nero è già passato.
+[met] {Ci abbiamo messo|(noi) metterci (passato prossimo)} un anno a convincere il nonno a buttare il ferro di cavallo.
+[met] I miei {ci mettono|(loro) metterci} mezz'ora a salutare sulla porta.
+[met] Se prendi la metro, {ci metti|(tu) metterci} la metà.
+[fissi] Che cosa {c'entra|entrarci} la luna con i miei capelli?
+[fissi] Parla più forte, il nonno non {ci sente|sentirci} bene.
+[fissi] Mia madre {ci tiene|tenerci} che tutti brindino guardandosi negli occhi.
+[fissi] Sono tradizioni diverse, i numeri non {c'entrano|entrarci}.
+[fissi] Senza lenti Marta non {ci vede|vederci} da qui a lì.
+[lo] Lo specchio rotto {lo} butto o porta male anche buttarlo?
+[lo] Ho incontrato la maga e {le} ho chiesto i numeri del lotto.
+[lo] Il sale rovesciato {lo} lancio dietro la spalla sinistra.
+[lo] Le candele {le} accendo io, tu apri la porta.
+[lo] Gianni è superstizioso: {gli} ho regalato un gatto nero e ha sorriso piano.
+
+### Ripasso
+[33.dir] La gatta è nera e {la} adoro.
+[33.ind] Se tua zia legge le carte, {le} chiedi se passo l'esame?
+[32.verbo] Tutto dipende {dalla} luna, dice mia nonna.
+[31.zero] Non incrociare mai {le|l'articolo, e forse una preposizione} posate sul piatto.
+[30.di] Evitate {di} fischiare in teatro. :: A teatro porta male anche il viola.
+[23.stra] Il gatto {nacque|nascere} di venerdì e visse vent'anni.
+[20.prima] Aveva paura perché quella mattina {aveva visto|vedere} una scopa cadere.
+[8.gen] {Il|articolo} problema è che oggi è martedì 17.
+
+## Parole: Superstizioni
+sotto: Che cosa porta bene, che cosa porta male
+
+### Elenco
+portare sfortuna | to bring bad luck | espressione | Anche *portare male*. Il contrario: *portare fortuna, portare bene*.
+la sfortuna | bad luck | nome | *Che sfortuna!* L'aggettivo è *sfortunato*. In spagnolo «mala suerte».
+toccare ferro | to touch wood | espressione | In spagnolo «tocar madera»: in Italia si tocca il *ferro*.
+incrociare le dita | to cross one's fingers | espressione | Come in inglese. *Incrociamo le dita!*
+il malocchio | evil eye | nome | Da *male* + *occhio*. Lo si toglie, in certe famiglie, con olio e acqua.
+rovesciare | to spill, to knock over | verbo | *Rovesciare il sale, il vino*. Il vino invece porta bene.
+la scaramanzia | superstitious act, for luck | nome | *Non dico niente, per scaramanzia.* Parola che in inglese non c'è.
+l'oroscopo | horoscope | nome | *Di che segno sei?* I segni sono dodici: *ariete, toro, gemelli…*
+in bocca al lupo | good luck, break a leg | espressione | Prima di un esame. Si risponde *crepi!*, o *viva il lupo!*. Mai *grazie*, dicono i superstiziosi.
+il quadrifoglio | four-leaf clover | nome | Il trifoglio normale ha tre foglie.
+pari | even (number) | aggettivo | Invariabile. Il contrario è *dispari*: *il 17 è dispari*.
+scongiurare | to ward off, to avert | verbo | *Scongiurare un pericolo*. *Fare gli scongiuri* = fare gesti contro la sfortuna.
+
+### Testo: Diciassette
+In molti Paesi il numero che *porta sfortuna=portare sfortuna* è il 13. In Italia è il 17. || In many countries the unlucky number is 13. In Italy it's 17.
+Una spiegazione viene dal latino: in numeri romani 17 si scrive XVII, e cambiando l'ordine delle lettere esce VIXI, «ho vissuto». Cioè: sono morto. || One explanation comes from Latin: in Roman numerals 17 is written XVII, and changing the order of the letters gives VIXI, «I have lived». In other words: I'm dead.
+Per molto tempo su alcuni aerei è mancata la fila 17, e in certi alberghi manca la stanza. || For a long time some planes had no row 17, and in some hotels the room is missing.
+Non è questione di numeri *pari* o dispari: è *scaramanzia=la scaramanzia*. || It's not a matter of even or odd numbers: it's superstition.
+
+Se uno nomina la *sfortuna=la sfortuna*, l'altro *tocca ferro=toccare ferro*. || If someone mentions bad luck, the other person touches iron.
+Prima di un esame non si dice «buona fortuna», ma «*in bocca al lupo*», e guai a rispondere «grazie». || Before an exam you don't say «good luck», but «into the wolf's mouth», and woe betide you if you answer «thank you».
+Chi *rovescia=rovesciare* il sale ne lancia un pizzico dietro le spalle, di solito negli occhi di qualcuno. || Anyone who spills salt throws a pinch over their shoulder, usually into somebody's eyes.
+Mia nonna toglieva il *malocchio=il malocchio* con una goccia d'olio nell'acqua. || My grandmother removed the evil eye with a drop of oil in water.
+Per *scongiurare* i guai portava in borsa un *quadrifoglio=il quadrifoglio* di plastica: «Quello vero appassisce». || To ward off trouble she carried a plastic four-leaf clover in her bag: «A real one withers».
+
+Io non ci credo. Leggo l'*oroscopo=l'oroscopo* solo per ridere. || I don't believe in it. I only read my horoscope for a laugh.
+Ma questo articolo lo consegno domani, non oggi. || But I'm handing in this article tomorrow, not today.
+Oggi è il 17, e io *incrocio le dita=incrociare le dita*. || Today is the 17th, and I'm keeping my fingers crossed.
+
+### Scelte
+[toccare ferro] Non ho mai avuto un incidente, ___ ferro! | tocco | prendo ; batto ; bacio || *Toccare ferro*. In spagnolo e in inglese si tocca il legno.
+[in bocca al lupo] Domani ho l'esame. In bocca ___ lupo! | al | del ; dal ; a || E tu rispondi: *crepi!* o *viva il lupo!*
+[la sfortuna] Rompere uno specchio porta ___. | sfortuna | sfortunato ; infelice ; fortunata || *Portare sfortuna*, senza articolo. Sette anni, dicono.
+[incrociare le dita] ___ le dita, forse smette di piovere. | Incrociamo | Attraversiamo ; Mescoliamo ; Leghiamo || Si *incrociano* le dita, si *attraversa* la strada.
+[rovesciare] Attenta, stai per ___ il vino sul vestito! | rovesciare | piovere ; rovistare ; roteare || *Rovistare* = cercare in un cassetto, mettendo tutto in disordine.
+[pari] Il 18 è un numero ___, il 17 no. | pari | paro ; paia ; parecchio || *Pari* non cambia mai: *un numero pari, due numeri pari*.
+[l'oroscopo] Di che ___ sei? Io sono dei gemelli. | segno | segnale ; stella ; simbolo || *Il segno zodiacale*. *Il segnale* è quello della strada o del telefono.
+[la scaramanzia] Non ti dico quanto manca alla laurea, ___ scaramanzia. | per | di ; da ; con || *Per scaramanzia*: per non attirare la sfortuna.
+[scongiurare] Il pericolo è ___, il cane dorme. | scongiurato | congiunto ; giurato ; scomparire || *Scongiurare un pericolo* = evitarlo.
+[il malocchio] Mia zia dice che qualcuno mi ha ___ il malocchio. | fatto | scritto ; tirato ; visto || *Fare il malocchio* a qualcuno, e *togliere il malocchio*.
+
+### Frasi
+[portare sfortuna] Il cappello sul letto {porta sfortuna|to bring bad luck|porta male}, toglilo subito!
+[la sfortuna] Che {sfortuna|bad luck}: ha smesso di piovere appena ho comprato l'ombrello.
+[toccare ferro] Appena ha visto il carro funebre, {ha toccato ferro|to touch wood}.
+[incrociare le dita] Tu studia, io {incrocio le dita|to cross one's fingers}: dividiamoci il lavoro.
+[il malocchio] Contro {il malocchio|the evil eye} mio zio porta tre cornetti e un santino.
+[rovesciare] Se {rovesci|to spill} il vino, bagnati un dito e toccati l'orecchio.
+[la scaramanzia] Per {scaramanzia|luck, out of superstition} gioca sempre con gli stessi calzini, non lavati.
+[l'oroscopo] L'{oroscopo|horoscope} diceva «incontro speciale»: era il controllore.
+[in bocca al lupo] «{In bocca al lupo|good luck!}» «Crepi!» E il lupo, come sempre, non ha colpa.
+[il quadrifoglio] Ho cercato {un quadrifoglio|a four-leaf clover} per ore e ho trovato una multa sulla macchina.
+[pari] Le uova vanno in frigo in numero {pari|even}, dice mia suocera, e nessuno sa perché.
+[scongiurare] Con una torta ha {scongiurato|to avert} il divorzio.
+
+### Riserva
+[portare sfortuna] Per gli attori il viola {porta sfortuna|to bring bad luck|porta male}.
+[portare sfortuna] Mio zio non {porta sfortuna|to bring bad luck|porta male}: è solo che dove va lui piove.
+[la sfortuna] Non è {sfortuna|bad luck}, è che non leggi le istruzioni.
+[la sfortuna] Ha avuto {la sfortuna|the bad luck} di sedersi accanto a mia zia.
+[toccare ferro] Se parli di ospedali, {tocca ferro|(imperative) to touch wood}.
+[toccare ferro] {Tocchiamo ferro|to touch wood}: finora nessuno si è fatto male.
+[incrociare le dita] {Incrociate le dita|to cross one's fingers}, oggi arrivano i risultati!
+[incrociare le dita] Durante i rigori mio padre {incrociava le dita|to cross one's fingers}, anche quelle dei piedi.
+[il malocchio] La vicina sa togliere {il malocchio|the evil eye}, ma non le macchie.
+[il malocchio] Non è {il malocchio|the evil eye}, sono sei caffè al giorno.
+[rovesciare] Il cane {ha rovesciato|to knock over} il secchio e ha lavato il corridoio.
+[rovesciare] Chi {rovescia|to spill} l'olio pulisce tutta la cucina.
+[la scaramanzia] È solo {scaramanzia|a superstitious act}, ma la maglia fortunata non la presto.
+[la scaramanzia] Per {scaramanzia|luck, out of superstition} non ha comprato niente prima della nascita del bambino.
+[l'oroscopo] Mia madre legge {l'oroscopo|the horoscope} a tutti, anche a chi non vuole.
+[l'oroscopo] Secondo {l'oroscopo|the horoscope} oggi dovevo restare a letto.
+[in bocca al lupo] Domani parli davanti a trecento persone? {In bocca al lupo|good luck!|Buona fortuna}!
+[in bocca al lupo] Le ho detto «{in bocca al lupo|good luck!}» e lei ha risposto «grazie»: disastro.
+[il quadrifoglio] Tiene {un quadrifoglio|a four-leaf clover} secco dentro il dizionario.
+[il quadrifoglio] Mia nipote mi ha disegnato {un quadrifoglio|a four-leaf clover} con cinque foglie.
+[pari] Abito al lato {pari|even} della via, tu cercavi sul lato sbagliato.
+[pari] Siamo in numero {pari|even}: possiamo fare due squadre.
+[scongiurare] L'accordo ha {scongiurato|to avert} lo sciopero.
+[scongiurare] Per {scongiurare|to ward off} la pioggia basta portare l'ombrello.
+
+### Ripasso
+[33.sbagliare numero] «Pronto, maga Circe?» «No, {ha sbagliato numero|to dial the wrong number}, ma dica.»
+[32.essere allergico a] {Sono allergica ai/Sono allergico ai|to be allergic to} gatti, soprattutto a quelli neri.
+[30.l'abitudine] Ho {l'abitudine|the habit} di salutare le gazze: non si sa mai.
+[29.la sconfitta] Dopo {la sconfitta|the defeat} hanno dato la colpa ai calzini nuovi.
+[23.l'incantesimo] L'{incantesimo|spell} funziona solo se ci credi.
+[23.la strega] La {strega|witch} di Benevento arrivava volando su una scopa.

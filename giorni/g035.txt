@@ -1,0 +1,203 @@
+# Giorno 35
+img: bicerin
+minuti: 30
+
+## Grammatica: Ne ho due
+sotto: La piccola parola ne
+
+### Regola
+### Ne = una parte, una quantità
+Quando dici **quanto**, l'italiano vuole *ne*:
+
+- *Quanti caffè bevi? **Ne** bevo **tre**.* (non ~~bevo tre~~)
+- *Vuoi del latte? Sì, **ne** voglio **un po'**.*
+- *Hai fratelli? No, non **ne** ho.*
+
+In spagnolo e in inglese non c'è niente: «tengo tres», «I have three». Per questo *ne* si dimentica sempre!
+
+Se invece prendi **tutto**, si torna a *lo, la, li, le*: *I biscotti? **Li** ho mangiati **tutti***.
+---
+### Ne = di questo, da questo
+Sostituisce *di* o *da* + una cosa, una persona, una frase:
+
+| Verbo | Esempio |
+|---|---|
+| *parlare **di*** | *Politica? Non **ne** parliamo.* |
+| *avere bisogno, voglia, paura **di*** | *Prendi l'ombrello, **ne** hai bisogno.* |
+| *pensare **di*** (opinione) | *Che cosa **ne** pensi?* |
+| *accorgersi, ricordarsi **di*** | *Non me **ne** sono accorta.* |
+| *uscire, venire fuori **da*** | *È un guaio, come **ne** usciamo?* |
+
+*Ci penso* = penso **a** questo. *Che **ne** pensi?* = che cosa pensi **di** questo.
+---
+### L'accordo al passato
+Con *ne* di quantità il participio segue la cosa:
+
+- *Quante brioche hai mangiato? **Ne** ho mangiat**e** due, **ne** ho mangiat**a** una.*
+
+Ma con *ne* = *di questo*, niente accordo: *Delle ragazze? **Ne** ho parlat**o** ieri.*
+
+> Espressioni fisse: ***andarsene*** (*me ne vado*), ***ne vale la pena***, *non **ne** posso più* (sono stufa), ***ce n'è**, **ce ne sono***: *Zucchero? **Ce n'è** poco.*
+
+### Punti
+quant: **Quantità**: *ne* + numero, *molti, un po', nessuno*. *Ne ho due*.
+di: **Di questo**, o da questo: *ne parlo, ne ho bisogno, che ne pensi?*
+acc: Con la quantità il participio segue la cosa: *ne ho mangiate due*.
+fissi: Espressioni fisse: *me ne vado, non ne posso più, ne vale la pena, ce n'è*.
+tutto: Se è **tutto**, o una cosa precisa, non è *ne*: *lo, la, li, le*.
+ci: *A, in, su* + cosa: è **ci**, non *ne*: *ci penso, ci credo*.
+
+### Frasi
+[quant] Quanti cornetti vuole? {Ne} prendo due, uno è per il viaggio fino al tavolo.
+[di] Lo zucchero? Il mio caffè non {ne} ha bisogno, io sì.
+[acc] Di spremute oggi {ne ho fatte|(io) fare + spremute} cinquanta, e ho le mani arancioni.
+[fissi] Sono qui dalle sei, non {ne posso più|(io) non poterne più}!
+[tutto] La brioche alla crema {l'} ha presa il signore con il cane.
+[ci] Il conto? {Ci penso|(io) pensare + a questo} io, tu metti la mancia.
+[quant] Di baristi così {ne} nasce uno ogni cent'anni.
+[di] Il caffè americano? Al bar di Ugo è meglio non {parlarne|parlare + di questo}.
+[fissi] Se non arriva il mio tramezzino, {me ne vado|(io) andarsene}.
+[acc] Tazzine rotte: ieri {ne abbiamo contate|(noi) contare + tazzine} sette.
+[quant] Caffè la sera? Non {ne} bevo mai, poi parlo con i mobili.
+[tutto] I giornali {li} leggono tutti, il conto nessuno.
+[di] Ha aperto un nuovo bar: che cosa {ne} dici?
+[fissi] C'è ancora latte? Sì, {ce n'è|(latte) esserci} un litro.
+[ci] Al bar sotto casa {ci vado|(io) andare + in quel posto} anche solo per litigare di calcio.
+[acc] Aperitivi? {Ne ho preso|(io) prendere + aperitivi} solo uno, giuro.
+
+### Riserva
+[quant] Mi dà dei tovaglioli? {Ne} servono almeno dieci.
+[quant] Ho tre zie bariste, tu quante {ne} hai?
+[quant] La torta al cioccolato è finita, {ne} resta solo il piatto.
+[quant] Quanti anni hai? {Ne} ho trentadue, di mattina sessanta.
+[quant] Vuole delle olive? {Ne} assaggi una!
+[quant] Di caffè buoni {ne} ho bevuti pochi fuori dall'Italia.
+[di] Hanno chiuso il vecchio bar e tutto il quartiere {ne} parla.
+[di] Ho visto quel film: {ne} ho un ricordo confuso, dormivo.
+[di] È entrato nel bar e {ne} è uscito dopo tre ore.
+[di] È un'idea folle, e {ne} sono orgogliosa.
+[di] Vuoi un cornetto? No, non {ne} ho voglia. Va bene, metà.
+[di] Il barista sa tutto di tutti, ma non {ne} approfitta.
+[acc] Patatine? {Ne ho mangiate|(io) mangiare + patatine} tre, il resto è un mistero.
+[acc] Di succhi di frutta {ne abbiamo venduti|(noi) vendere + succhi} pochi: è gennaio.
+[acc] Birre? {Ne ho bevuta|(io) bere + birre} una, piccola, a pranzo.
+[acc] Le tazzine nuove sono belle, ma {ne hanno già rotte|(loro) già rompere + tazzine} quattro.
+[acc] Di storie strane il barista {ne ha sentite|sentire + storie} tante.
+[acc] Di panini {ne ho mangiati|(io) mangiare + panini} due, e poi mi lamento.
+[fissi] La cioccolata calda qui costa sei euro, ma {ne vale la pena|valerne la pena}.
+[fissi] È tardi, {ce ne andiamo|(noi) andarsene}?
+[fissi] Tavoli liberi non {ce ne sono|(tavoli) esserci}, venga al banco.
+[fissi] Il cliente del tavolo tre {se n'è andato|andarsene (passato prossimo)} senza pagare.
+[fissi] Basta con questa musica, non {ne possiamo più|(noi) non poterne più}!
+[tutto] Le chiavi del bar {le} tiene la nonna, che ha novant'anni.
+[tutto] Il caffè {lo} bevo solo amaro, come la verità.
+[tutto] Le noccioline {le} ha finite il pappagallo del barista.
+[tutto] I due cornetti {li} ho mangiati tutti e due, non farmi domande.
+[ci] Un bar senza sedie? Non {ci credo|(io) credere + a questo}.
+[ci] In quel locale {ci lavora|lavorare + in quel posto} mia cugina: chiedi di Lea.
+[ci] A fare il cappuccio con il cuore io non {ci riesco|(io) riuscire + a questo}, mi viene una patata.
+
+### Ripasso
+[34.vol] Per una buona cioccolata {ci vogliono|volerci} dieci minuti e nessuna fretta.
+[34.fissi] La schiuma non {c'entra|entrarci}, è il latte che è freddo.
+[33.ind] Il barista mi conosce: {gli} basta uno sguardo.
+[33.cort] Signora, {Le|(a Lei)} porto il solito?
+[32.luogo] Ci vediamo {al} bar o da te?
+[27.mat] Un bicchiere {d'/di} acqua, frizzante, grazie.
+[13.part] Vorrei {dei|di + articolo} grissini, se ci sono.
+[1.op] Credo che il caffè qui {sia|essere} il migliore del quartiere.
+
+## Parole: Al bar
+sotto: Al banco o al tavolo, macchiato o corretto
+
+### Elenco
+al banco | at the counter, standing | espressione | In piedi: costa meno. *Al tavolo* c'è il servizio. *Il bancone* è il mobile.
+macchiato | (coffee) with a drop of milk | aggettivo | *Caldo* o *freddo*. *Un caffè macchiato*. *Macchiare* una camicia è un'altra storia.
+la schiuma | foam, froth | nome | Quella del cappuccino, della birra, del mare.
+la spremuta | freshly squeezed juice | nome | Fatta sul momento. *Il succo* è quello in bottiglia.
+il cornetto | croissant (Italian style) | nome | Al Nord si dice *la brioche*. *Vuoto, alla crema, alla marmellata*. È anche il portafortuna rosso.
+frizzante | sparkling | aggettivo | *Acqua frizzante* o *gassata*; il contrario è *naturale*.
+il tramezzino | (triangular) sandwich | nome | Pane bianco e morbido, a triangolo. *Il panino* è con il pane normale.
+la cassa | till, cash desk | nome | *Pagare **alla** cassa*. *Fare la cassiera* è il mestiere.
+offrire | to offer; to treat (to a drink) | verbo | *Offro io!* = pago io. Participio *offerto*.
+la cannuccia | (drinking) straw | nome | Per bere. *La paglia* è quella dei cavalli, e della cannuccia di carta.
+affollato | crowded | aggettivo | Pieno di gente. Da *la folla*. In spagnolo «lleno de gente».
+il solito | the usual | nome | *Il solito?* dice il barista. Vuol dire che sei uno di casa.
+
+### Testo: Il solito
+@Barista: Prego! || Yes, please!
+@Cliente nuova: Un cappuccino e un *cornetto=il cornetto*, grazie. || A cappuccino and a croissant, please.
+@Barista: Al tavolo o *al banco*? || At a table or at the counter?
+@Cliente nuova: Che differenza c'è? || What's the difference?
+@Barista: Un euro e cinquanta. || One euro fifty.
+@Cliente nuova: Al banco. || At the counter.
+@Barista: Lo scontrino si fa prima, alla *cassa=la cassa*. Cappuccino con molta *schiuma=la schiuma*? || You get the receipt first, at the till. Cappuccino with lots of foam?
+@Signore anziano: Sono le undici e mezza. Il cappuccino, a quest'ora… || It's half past eleven. A cappuccino, at this hour…
+@Cliente nuova: Che cosa prende lei? || What are you having?
+@Signore anziano: Un caffè *macchiato* freddo, un'acqua *frizzante* e un *tramezzino=il tramezzino* al tonno. *Il solito=il solito*, da trentadue anni. || A coffee with cold milk, sparkling water and a tuna sandwich. The usual, for thirty-two years.
+@Barista: E al nipotino la *spremuta=la spremuta* con la *cannuccia=la cannuccia*. || And for your little grandson, the orange juice with a straw.
+@Cliente nuova: È sempre così *affollato* qui? || Is it always this crowded here?
+@Barista: No, signora. Di solito c'è gente. || No, madam. Usually there are people.
+@Signore anziano: Oggi *offro=offrire* io. Però niente cappuccino: un caffè. || It's on me today. But no cappuccino: a coffee.
+@Cliente nuova: Va bene. Ma il cornetto resta. || All right. But the croissant stays.
+@Barista: Domani, allora: «il solito»? || So tomorrow: «the usual»?
+
+### Scelte
+[offrire] Metti via il portafoglio, oggi ___ io. | offro | invito ; spendo ; regalo || *Offro io* = pago io per tutti. In spagnolo «invito yo».
+[al banco] In piedi, al ___, il caffè costa meno. | banco | banca ; tavolo ; panca || *La banca* tiene i soldi, *la panca* è per sedersi al parco.
+[la spremuta] Una ___ d'arancia, senza zucchero. | spremuta | pressata ; stretta ; spruzzata || *Spremere* un'arancia; *una spruzzata* di limone è poca, e dallo spray.
+[frizzante] L'acqua la vuole naturale o ___? | frizzante | frizionata ; vivace ; schiumosa || *Frizzante* o *gassata*. In spagnolo «con gas».
+[la cassa] Si paga ___ cassa, prima di ordinare. | alla | nella ; sulla ; dalla || *Pagare alla cassa*. E poi porti lo scontrino al banco.
+[il cornetto] Un cornetto ___ marmellata e un caffè. | alla | di ; in ; da || Il gusto vuole *a* + articolo: *alla marmellata, al cioccolato, alla crema*.
+[affollato] La domenica il lungomare è ___: non si cammina. | affollato | affamato ; affumicato ; affondato || *Affamato* ha fame, *affumicato* è il salmone, *affondato* è il Titanic.
+[macchiato] Ho ___ la camicia con il caffè macchiato. | macchiato | macellato ; mescolato ; marcato || *Una macchia* di latte nel caffè, o di caffè sulla camicia.
+[la schiuma] La ___ della birra non deve superare due dita. | schiuma | spugna ; piuma ; nuvola || *La spugna* lava i piatti, *la piuma* è dell'uccello.
+[il solito] ___ solito arrivo prima io. | Di | Al ; Da ; In || *Di solito* = normalmente; *come al solito* = come sempre. *Il solito* = la stessa cosa di sempre.
+
+### Frasi
+[al banco] {Al banco|at the counter} si beve in piedi e si parla con chiunque.
+[macchiato] Un caffè {macchiato|with a drop of milk} caldo, e una parola gentile.
+[la schiuma] Hai i baffi di {schiuma|foam}, non muoverti: foto!
+[la spremuta] Mia figlia vuole {una spremuta|a freshly squeezed juice} senza arancia.
+[il cornetto] L'ultimo {cornetto|croissant|brioche} è mio, l'ho visto per primo.
+[frizzante] Il prosecco è {frizzante|sparkling}, mia zia dopo due bicchieri pure.
+[il tramezzino] Venezia è la patria del {tramezzino|triangular sandwich} con troppo ripieno. :: Il tramezzino è nato a Torino, ma a Venezia è diventato una religione.
+[la cassa] Alla {cassa|till} mi hanno chiesto se volevo un sacchetto, un premio e un mutuo.
+[offrire] Il barista ci {ha offerto|to treat} il secondo caffè perché abbiamo riso alla sua battuta.
+[la cannuccia] Con {la cannuccia|the straw} si finisce la granita in dodici secondi.
+[affollato] L'autobus era così {affollato|crowded} che ho letto il giornale di un altro.
+[il solito] Mi ha portato {il solito|the usual} prima che aprissi bocca.
+
+### Riserva
+[al banco] Mangiamo {al banco|at the counter} o ci sediamo?
+[al banco] {Al banco|at the counter} un caffè costa poco più di un euro.
+[macchiato] Il bambino vuole il latte {macchiato|(milk) with a drop of coffee}, per sentirsi grande.
+[macchiato] Ho ordinato un caffè {macchiato|with a drop of milk} e mi è arrivato un cappuccino timido.
+[la schiuma] Le onde lasciano {la schiuma|the foam} sulla sabbia.
+[la schiuma] Con {la schiuma|the foam} disegna cuori, gatti e, una volta, mia suocera.
+[la spremuta] Una {spremuta|freshly squeezed juice} al giorno e il raffreddore passa lo stesso.
+[la spremuta] Bevi subito {la spremuta|the freshly squeezed juice}, se no diventa amara.
+[il cornetto] Un {cornetto|croissant|brioche} caldo alle tre di notte: ecco la felicità.
+[il cornetto] Preferisco {i cornetti|croissants|le brioche} vuoti, così ci metto dentro il gelato.
+[frizzante] L'acqua {frizzante|sparkling|gassata} mi fa il solletico al naso.
+[frizzante] Beviamo un bianco {frizzante|sparkling} per festeggiare.
+[il tramezzino] Un {tramezzino|triangular sandwich} al prosciutto e via, il treno parte.
+[il tramezzino] Chi ha mangiato la crosta dei {tramezzini|triangular sandwiches}? Appunto, non c'è.
+[la cassa] In {cassa|the till} mancavano due euro: li ha trovati nella scarpa.
+[la cassa] La fila alla {cassa|till} accanto è sempre più veloce.
+[offrire] Stasera {offro|to treat|pago} io, ordina senza guardare i prezzi.
+[offrire] Mi {hanno offerto|to offer} un lavoro in un bar sulla spiaggia: pensaci tu a dirlo a mamma.
+[la cannuccia] La {cannuccia|straw} di carta dura tre sorsi.
+[la cannuccia] Mi dà due {cannucce|straws}? Il cocktail è uno, noi siamo in due.
+[affollato] Il bar della stazione è {affollato|crowded} dalle cinque.
+[affollato] Odio le spiagge {affollate|crowded}, a parte la mia.
+[il solito] Da oggi basta con {il solito|the usual}: voglio un tè. Va bene, un caffè.
+[il solito] Come al {solito|usual}, ho dimenticato il portafoglio.
+
+### Ripasso
+[34.rovesciare] Ho {rovesciato|to spill} lo zucchero e nessuno ha detto niente: non porta male.
+[34.la sfortuna] Che {sfortuna|bad luck}: il cornetto era vuoto, e io lo volevo alla crema.
+[32.la mancia] Il barattolo delle {mance|tips} ha gli occhi disegnati.
+[31.il pettegolezzo] Il barista conosce tutti {i pettegolezzi|the gossip} e serve anche il caffè.
+[21.la macchinetta] Dopo il caffè della {macchinetta|vending machine}, questo sembra un regalo.
+[5.gli spiccioli] Ho solo {spiccioli|small change}: li conto io o li conta lei?

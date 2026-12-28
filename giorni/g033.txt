@@ -1,0 +1,204 @@
+# Giorno 33
+img: galleria
+minuti: 30
+
+## Grammatica: Lo ringrazio, gli telefono
+sotto: I pronomi diretti e indiretti
+
+### Regola
+### Due serie
+| | Diretti (chi? che cosa?) | Indiretti (a chi?) |
+|---|---|---|
+| io, tu | *mi, ti* | *mi, ti* |
+| lui | ***lo*** | ***gli*** |
+| lei, Lei | ***la*** | ***le*** |
+| noi, voi | *ci, vi* | *ci, vi* |
+| loro | ***li, le*** | ***gli*** (o *a loro*) |
+
+La differenza si vede solo alla **terza persona**. Quindi la domanda è: il verbo vuole *a* o no?
+
+- *ringrazio Paolo* → ***lo** ringrazio*
+- *telefono **a** Paolo* → ***gli** telefono*
+- *telefono **a** Sara* → ***le** telefono* (non ~~gli~~, almeno quando scrivi)
+
+---
+### Dove lo spagnolo e l'inglese ingannano
+In spagnolo spesso si dice «le» per una persona: «le ayudo, le llamo». In italiano questi verbi vogliono il **diretto**: ***lo** aiuto, **la** chiamo, **lo** ringrazio, **la** ascolto, **li** aspetto*.
+
+E questi l'**indiretto**, anche se in inglese non c'è «to»: ***gli** telefono, **le** chiedo, **gli** rispondo, **le** dico, **gli** piace, **le** serve, **gli** credo, **le** somiglia*.
+
+> In spagnolo il doppio pronome è normale: «**le** digo **a Ana**». In italiano no: *dico **ad Ana***, oppure ***le** dico*. Tutti e due insieme solo per insistere, nel parlato: *a me mi piace*. A scuola te lo segnano.
+---
+### Dove vanno
+Prima del verbo: ***lo** vedo, non **lo** vedo, **l'**ho visto*.
+
+Attaccati all'infinito e al gerundio: *vederlo, vedendolo*. Con *volere, potere, dovere, sapere* scegli tu: *voglio veder**lo***, ***lo** voglio vedere*.
+
+**Lo** e **la** perdono la vocale prima di *ho, hai, ha*: *l'ho visto, l'ho vista*. ***Li***, ***le*** e gli indiretti mai: *le ho parlato*.
+
+**Lo** può essere una frase intera: *Marta arriva domani: **lo** so*.
+
+### Punti
+dir: Il verbo **non** vuole *a*: *lo, la, li, le*. *Aiutare, chiamare, ringraziare, ascoltare, aspettare*.
+ind: Il verbo vuole **a**: *gli* (a lui, a loro), *le* (a lei). *Telefonare, chiedere, dire, rispondere, servire, piacere*.
+cort: Con il *Lei*: **La** ringrazio (diretto), **Le** scrivo (indiretto), anche se è un uomo.
+att: Dopo l'infinito e il gerundio il pronome si **attacca**: *vederlo, scriverle*.
+frase: *Lo* può sostituire una **frase intera**: *lo so, lo dico, lo spero*.
+noi: *Mi, ti, ci, vi* sono uguali per tutti e due.
+
+### Frasi
+[dir] Il telefono non è rotto: {lo} hai messo in lavatrice.
+[ind] Se vedi Sara, {le} dici che ha dimenticato la suoneria accesa a teatro?
+[dir] I vocali di mia madre? {Li} ascolto a velocità doppia.
+[ind] Ho chiamato Paolo e {gli} ho detto tutto in un respiro.
+[frase] Dov'è il telecomando? Non {lo} so, chiedi al cane.
+[cort] Signor Conti, {La|(a Lei)} ringrazio per la pazienza.
+[att] Mia nonna ha un tablet, ma preferisce non {usarlo|usare + il tablet}.
+[ind] I miei suoceri non usano le chat: {gli} mando una cartolina.
+[dir] La batteria? {La} ricarico tre volte al giorno.
+[noi] Ragazzi, {vi} richiamo appena scendo dall'albero.
+[ind] Laura è triste: {le} serve una telefonata lunga.
+[dir] Conosci quelle ragazze? No, ma {le} seguo sui social.
+[cort] Dottoressa, {Le|(a Lei)} scrivo per disdire l'appuntamento.
+[att] Volevo salutare Marta, ma non sono riuscita a {vederla|vedere + Marta}.
+[frase] Mio fratello si sposa, ma mia madre non {lo} sa ancora.
+[noi] Appena arrivi, {mi} mandi la posizione?
+
+### Riserva
+[dir] Il caricabatterie {lo} presto solo a chi firma un contratto.
+[dir] Ho trovato i tuoi messaggi e {li} ho letti tutti, scusa.
+[dir] La suoneria con il gallo? {La} cambio domani, promesso.
+[dir] Quando squilla il telefono della ditta, tutti {lo} guardano e nessuno risponde.
+[dir] Le tue foto del 2006? {Le} conservo come assicurazione.
+[dir] Paolo è in difficoltà: chi {lo} aiuta con le password?
+[ind] Quando vede il nonno, {gli} chiede sempre la password del Wi-Fi.
+[ind] Teresa non scrive mai: {le} piace solo mandare cuori.
+[ind] I bambini vogliono un telefono, ma {gli} ho regalato un libro.
+[ind] Hai visto Bice? {Le} devo venti euro e una scusa.
+[ind] Se il capo scrive di domenica, non {gli} rispondo.
+[ind] Mia sorella ha una voce strana: {le} ho chiesto se piangeva, mangiava una cipolla.
+[cort] Signora, {La|(a Lei)} richiamo tra cinque minuti.
+[cort] Professore, {La|(a Lei)} disturbo?
+[cort] Signor Bassi, {Le|(a Lei)} mando il documento stasera.
+[cort] Signora, {Le|(a Lei)} serve una mano con il telefono?
+[cort] Avvocato, {La|(a Lei)} aspettiamo domani alle nove.
+[att] Il messaggio era lungo e mi sono stancata di {leggerlo|leggere + il messaggio}.
+[att] Lea non risponde: ho provato a {telefonarle|telefonare + a lei} cinque volte.
+[att] Se vuoi le foto, posso {mandartele/inviartele|mandare + a te + le foto}.
+[att] {Vedendolo|vedere (gerundio) + lui} al telefono, ho capito che era nei guai.
+[att] Il cane ha preso il telefono: qualcuno può {fermarlo|fermare + il cane}?
+[att] Prima di {rispondergli|rispondere + a lui}, conta fino a dieci.
+[frase] «Domani smetto di usare il telefono». {Lo} dici tutte le sere.
+[frase] Il numero è cambiato e nessuno me {l'} ha detto.
+[frase] Verrà davvero? {Lo} spero.
+[frase] È stato lui a mandare quel messaggio, ma non {lo} ammette.
+[noi] Amore, {ti} dispiace se metto in carica il telefono?
+[noi] Il gestore {ci} ha raddoppiato la tariffa per sbaglio.
+[noi] Bambini, chi {vi} ha insegnato a sbloccare il mio telefono?
+[noi] Se {mi} lasci parlare, ti spiego tutto.
+
+### Ripasso
+[32.inf] Ho cercato {di} spegnere il telefono e ho chiamato il mio ex.
+[31.a] Rispondi sempre {ai} messaggi di tua madre entro un'ora.
+[31.con] Ho litigato {con} il gestore per quaranta minuti, musica inclusa.
+[29.rie] Non {sono riuscita/sono riuscito|(io) riuscire} a cancellare quel messaggio in tempo.
+[28.dur] {Durante|durante o mentre?} la chiamata mio figlio è entrato vestito da dinosauro.
+[24.stare] Scusa, stavo {per richiamarti|richiamarti, tra pochissimo}.
+[19.abit] Da ragazzi {telefonavamo|(noi) telefonare} dal bar, con i gettoni.
+[18.tto] Mi ha {scritto|scrivere} «ok», con il punto: è furiosa.
+
+## Parole: Telefono e messaggi
+sotto: Chi scrive, chi manda i vocali, chi sparisce
+
+### Elenco
+il vocale | voice message | nome | *Mandare un vocale*. Corto per *messaggio vocale*.
+la suoneria | ringtone | nome | *Togliere la suoneria* = mettere il silenzioso.
+caricare | to charge; to load, to upload | verbo | *Il telefono è scarico, lo metto in carica*. *Il caricabatterie* serve a questo.
+il campo | signal; field | nome | *Non c'è campo* = il telefono non prende. In spagnolo «cobertura». E *il campo* di grano, di calcio.
+riattaccare | to hang up; to stick back on | verbo | Anche *mettere giù*. *Mi ha riattaccato in faccia* = ha chiuso senza salutare.
+richiamare | to call back | verbo | *Ti richiamo tra poco.* Diretto: ***la** richiamo*.
+la linea | line, connection | nome | *È caduta la linea* = la chiamata si è interrotta. *La linea è occupata*.
+cancellare | to delete; to cancel | verbo | *Cancellare un messaggio*. Un appuntamento si *disdice*.
+inoltrare | to forward | verbo | Mandare a qualcuno il messaggio di un altro.
+lo schermo | screen | nome | *Fare uno screenshot* si dice proprio così.
+sbagliare numero | to dial the wrong number | espressione | Senza articolo: *Scusi, ho sbagliato numero*.
+rispondere a tono | to give a fitting reply | espressione | Rispondere nel modo giusto, spesso con un po' di pepe.
+
+### Testo: Famiglia Riva (chat, 9 partecipanti)
+@Mamma: Chi viene domenica? || Who's coming on Sunday?
+@Luca: 👍 || 👍
+@Mamma: Luca, il pollice che cosa vuol dire? Vieni o ti piace la domenica? || Luca, what does the thumb mean? Are you coming, or do you like Sundays?
+@Zia Pina: *Vocale=il vocale*, sette minuti e quaranta. || Voice message, seven minutes and forty seconds.
+@Sara: Zia, sono in riunione e ho dimenticato di togliere la *suoneria=la suoneria*. Hanno sentito tutti della tua ernia. || Auntie, I'm in a meeting and I forgot to turn my ringtone off. Everyone heard about your hernia.
+@Nonno: BUONGIORNO. NON C'È *CAMPO=il campo*. || GOOD MORNING. NO SIGNAL.
+@Luca: Nonno, se scrivi c'è campo. || Grandpa, if you're writing there is a signal.
+@Nonno: CHI È LUCA || WHO IS LUCA
+@Mamma: Papà, è tuo nipote. Hai *caricato=caricare* il telefono? || Dad, he's your grandson. Have you charged your phone?
+@Zia Pina: L'ho *richiamato=richiamare* io e mi *ha riattaccato=riattaccare* in faccia. || I called him back and he hung up on me.
+@Nonno: ERA CADUTA LA *LINEA=la linea* || THE LINE HAD DROPPED
+@Papà: Ho *inoltrato=inoltrare* per sbaglio questa chat al mio capo. Come si *cancella=cancellare*? || I forwarded this chat to my boss by mistake. How do you delete it?
+@Sara: Papà, no. || Dad, no.
+@Capo di papà: Buongiorno a tutti. Domenica porto il vino? || Good morning, everyone. Shall I bring wine on Sunday?
+@Mamma: Benvenuto! Siamo in dieci. || Welcome! That makes ten of us.
+@Sconosciuto: Scusate, credo abbiate *sbagliato numero=sbagliare numero*. Ma la zia Pina sta meglio? || Excuse me, I think you've got the wrong number. But is Aunt Pina feeling better?
+@Zia Pina: Questo sì che sa *rispondere a tono*. Siamo in undici, e lui lo guardo volentieri anche sullo *schermo=lo schermo*. || Now that's a fitting reply. We're eleven, and I'll happily look at him on the screen too.
+
+### Scelte
+[la linea] Pronto? Pronto? È ___ la linea. | caduta | rotta ; scaduta ; scesa || *È caduta la linea*. Quando torna, si *richiama*.
+[il campo] In montagna non c'è mai ___. | campo | segno ; campagna ; copertina || *Non c'è campo* o *non prende*: *il telefono non prende*.
+[riattaccare] Era arrabbiata e mi ha riattaccato ___ faccia. | in | alla ; per ; sulla || *Riattaccare in faccia, chiudere la porta in faccia*.
+[caricare] Hai un caricabatterie? Il telefono è ___. | scarico | vuoto ; scarno ; stanco || *Scarico* è il contrario di *carico*.
+[inoltrare] Mi puoi ___ l'e-mail di Marta? Non l'ho ricevuta. | inoltrare | avanzare ; spostare ; oltrepassare || *Inoltrare* = mandare avanti una cosa ricevuta.
+[sbagliare numero] Mi scusi, ho ___ numero. | sbagliato | confuso ; mancato ; perso || *Sbagliare numero, sbagliare strada, sbagliare porta*: senza articolo.
+[la suoneria] A teatro ___ la suoneria, per favore. | togliete | tagliate ; uscite ; chiudete || La suoneria si *toglie*, il telefono si *spegne*.
+[cancellare] Ho ___ la foto per sbaglio. | cancellato | disdetto ; annullato ; tagliato || Un file si *cancella*; una prenotazione si *annulla*.
+[richiamare] Adesso guido: ti ___ io stasera. | richiamo | richiedo ; richiudo ; ripeto || Attenzione alla terza persona: *Sara? **La** richiamo*, ma ***le** ritelefono*.
+[il vocale] Non mandarmi ___ di dieci minuti, scrivimi! | vocali | vocalizzi ; voci ; volanti || *Le vocali* (femminile) sono a, e, i, o, u; ***i** vocali* sono i messaggi.
+
+### Frasi
+[il vocale] Il suo {vocale|voice message} cominciava con «breve breve» e durava nove minuti.
+[la suoneria] La {suoneria|ringtone} di mio padre è un treno, e in stazione è un problema.
+[caricare] Mentre {caricavo|to charge} il telefono, ho parlato con mio marito: simpatico.
+[il campo] In cantina non c'è {campo|signal}: ci vado per stare in pace.
+[riattaccare] Il venditore parlava ancora quando ho {riattaccato|to hang up|messo giù}.
+[richiamare] Devo {richiamare|to call back} il dentista, ma ho finito il coraggio.
+[la linea] Non è caduta {la linea|the line}, hai messo giù tu!
+[cancellare] Ho {cancellato|to delete} il suo numero, ma lo so a memoria.
+[inoltrare] Mia suocera {inoltra|to forward} catene di sant'Antonio dal 2011.
+[lo schermo] Sullo {schermo|screen} c'è una crepa a forma di fulmine.
+[sbagliare numero] {Ha sbagliato numero|to dial the wrong number}, eppure abbiamo parlato un'ora.
+[rispondere a tono] Mia figlia ha sei anni e sa già {rispondere a tono|to give a fitting reply}.
+
+### Riserva
+[il vocale] Ascolto {i vocali|voice messages} della zia mentre stiro: finiscono insieme alle camicie.
+[il vocale] Mi ha chiesto scusa con {un vocale|a voice message} cantato.
+[la suoneria] Chi ha {la suoneria|the ringtone} con la risata? Siamo a un funerale!
+[la suoneria] Con {la suoneria|the ringtone} spenta ho perso quindici chiamate e nessun amico.
+[caricare] Sto {caricando|to upload} le foto, ci vorrà un secolo.
+[caricare] Hai {caricato|to load} la lavastoviglie come un pittore astratto.
+[il campo] Qui {il campo|the signal} c'è solo se sali sul tavolo.
+[il campo] Dalla finestra si vede {un campo|a field} di girasoli.
+[riattaccare] Non {riattaccare|to hang up|mettere giù}, ti prego: ho quasi finito la storia!
+[riattaccare] Mi {riattacchi|to stick back on} il bottone della giacca?
+[richiamare] La {richiamo|to call back} io, signora, stia tranquilla.
+[richiamare] Ha promesso di {richiamarmi|to call back (+ me)}: era il 2014.
+[la linea] Resti in {linea|line}, il prossimo operatore è in ferie.
+[la linea] La {linea|line} è sempre occupata: parla con sua sorella.
+[cancellare] «Questo messaggio è stato {cancellato|to delete|eliminato}»: ora voglio saperlo.
+[cancellare] Non riesco a {cancellare|to erase} quella macchia dal muro.
+[inoltrare] Mi {inoltri|to forward} la foto del menù?
+[inoltrare] Ha {inoltrato|to forward} il messaggio proprio alla persona di cui parlava male.
+[lo schermo] Il cinema ha {uno schermo|a screen} grande come un palazzo.
+[lo schermo] Togli le dita dallo {schermo|screen}, hai mangiato le patatine!
+[sbagliare numero] Se {sbagli numero|to dial the wrong number}, almeno saluta.
+[sbagliare numero] Ogni sera qualcuno {sbaglia numero|to dial the wrong number} e chiede di Ivano.
+[rispondere a tono] Il nonno {risponde a tono|to give a fitting reply} anche alle pubblicità.
+[rispondere a tono] Avrei voluto {rispondere a tono|to give a fitting reply}, ma la battuta giusta mi è venuta in doccia.
+
+### Ripasso
+[32.salato] La bolletta del telefono era {salata|(very high) salty}: chiamate con la Nuova Zelanda.
+[31.tenersi in contatto] Con questa chat {ci teniamo in contatto|to keep in touch} anche troppo.
+[31.sopportare] Non {sopporto|to stand} chi scrive tutto in maiuscolo.
+[30.sgridare] Il nonno mi ha {sgridata/sgridato|to tell off} perché non rispondevo.
+[28.squillare] Ha {squillato|to ring|suonato} tutta la notte: era la sveglia di un altro.
+[21.la riunione] In {riunione|a meeting} tengo la telecamera spenta e la merenda accesa.

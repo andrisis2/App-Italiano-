@@ -1,0 +1,199 @@
+# Giorno 40
+img: duomomi
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La quinta tappa: i pronomi
+
+### Regola
+### Quale pronome?
+| Che cosa sostituisci | Pronome | Esempio |
+|---|---|---|
+| una cosa o una persona, senza *a* | *lo, la, li, le* | *La carta? **La** blocco.* |
+| *a* + persona | *gli, le* | *Al direttore? **Gli** scrivo.* |
+| una quantità, *di* + cosa | *ne* | *Euro? **Ne** ho dieci. **Ne** ho bisogno.* |
+| *a, in, su* + cosa, un posto | *ci* | *In banca? **Ci** vado. **Ci** penso.* |
+| una frase intera | *lo* | *Hanno aumentato i costi? **Lo** so.* |
+
+---
+### Due insieme
+**Persona + cosa**: *me lo, te la, ce li, ve ne*; a lui, a lei, a loro, a Lei: ***glielo***.
+
+**Dove?** Prima del verbo; attaccati all'infinito, al gerundio e all'imperativo con *tu, noi, voi*:
+
+- ***me lo** dica* (Lei), ma *di**mmelo*** (tu)
+- ***glielo** posso spiegare = posso spiegar**glielo***
+
+**Participio**: *la carta me **l'**hanno bloccat**a**, i soldi **li** ho versat**i**, **ne** ho versat**i** due*.
+---
+### Verbi speciali
+- ***farcela, cavarsela, andarsene, prendersela***: *ce la faccio, me la cavo, me ne vado, me la prendo*
+- ***mancare, servire, bastare, restare***: il soggetto è la cosa: *mi **servono** due documenti*
+- ***volerci, metterci***: *ci **vogliono** tre giorni*, ma *ci **metto** tre giorni*
+
+> Prima domanda, sempre: **il verbo vuole *a*?** *Aiuto lui → **lo**. Telefono a lui → **gli***.
+
+### Punti
+sempl: Un pronome: con *a* + persona *gli, le*; senza *a* *lo, la, li, le*.
+cine: *Ne* per la quantità e *di* + cosa; *ci* per il posto e *a, in, su* + cosa.
+comb: Due insieme: prima la persona, poi la cosa: *me lo, glielo, ce ne*.
+imp: Con *tu* e *voi* si attacca: *dammelo*; con il *Lei* sta prima: *me lo dia*.
+verb: I verbi pronominali: *ce la faccio, me la cavo, me ne vado, me la prendo*.
+piac: Il verbo segue la cosa: *mi servono due firme, mi manca un documento*.
+
+### Frasi
+[sempl] Il direttore è occupato: {gli} lascio un messaggio?
+[cine] In banca {ci vado|(io) andare + in quel posto} solo quando finisce il contante.
+[comb] La password? Non {gliela|a Lei + la password} posso dire, signora, è scritta sul Suo braccio.
+[imp] La carta è nel cassetto: {prendimela|(tu) prendere + a me + la carta}.
+[verb] Con i numeri {me la cavo|(io) cavarsela}, è con le lettere della banca che piango.
+[piac] Per aprire il conto {servono|servire} due documenti e molta calma.
+[cine] Monete da due euro {ne ho|(io) avere + monete} una sola, e la tengo per il carrello.
+[sempl] Mia zia non usa mai la carta: {la} tiene nel congelatore.
+[comb] Il prestito {ce lo|a noi + il prestito} hanno negato con un sorriso bellissimo.
+[verb] Dopo un'ora di musica al telefono {me ne sono andata/me ne sono andato|(io) andarsene (passato prossimo)} a dormire.
+[imp] Signora, {mi dia|(Lei) dare + a me} un documento, per favore.
+[piac] Mi {restano|restare} sette euro e nove giorni di mese.
+[cine] Al sicuro, dietro le uova: ai risparmi {ci pensa|pensare + a questo} la nonna.
+[comb] Hai la ricevuta? {Me la|a me + la ricevuta} fai vedere?
+[verb] Non {ce la faccio|(io) farcela} a capire questo contratto senza avvocato.
+[sempl] Le impiegate sono gentili, {le} conosco tutte per nome.
+
+### Riserva
+[sempl] La signora dello sportello è nuova: chi {l'} ha vista ieri?
+[sempl] Chiama tuo padre e {gli} chiedi il codice.
+[sempl] Se arriva l'estratto conto, {lo} nascondo a mio marito.
+[sempl] Marta è in rosso: {le} presto qualcosa io.
+[sempl] I miei risparmi? {Li} chiamo per nome, sono tre.
+[sempl] Il bancomat ha mangiato la mia carta: come {la} recupero?
+[cine] Le commissioni sono altissime e nessuno {ne} parla.
+[cine] È un investimento sicuro? Non {ci credo|(io) credere + a questo}.
+[cine] Hai aperto un conto online? Che {ne} pensi?
+[cine] Al pagamento con il telefono non {mi ci abituo|(io) abituarsi + a questo}. :: *Mi* + *ci*: *mi ci abituo, mi ci trovo bene*.
+[cine] Di banconote false {ne ho vista|(io) vedere (passato) + banconote} una, ed era bellissima.
+[comb] I soldi di Ugo? {Glieli|a lui + i soldi} rendo venerdì, quale venerdì non so.
+[comb] Abbiamo chiesto uno sconto e {ce l'hanno fatto|a noi + lo sconto + fare (loro)}!
+[comb] Il codice {te lo|a te + il codice} mandano per posta, tra un mese.
+[comb] La busta era aperta quando {me l'hanno consegnata|a me + la busta + consegnare (loro)}.
+[comb] Signore, le monete non {gliele|a Lei + le monete} possiamo cambiare.
+[imp] {Dimmi|(tu) dire + a me} quanto hai speso, sono seduta.
+[imp] Signor Presti, {firmi|(Lei) firmare} qui e anche qui.
+[imp] Se vedi la mia carta, {bloccala|(tu) bloccare + la carta} subito!
+[imp] {Non dargli/Non gli dare|(tu) non dare + a lui} il numero del conto, è un truffatore.
+[imp] {Se lo segni|(Lei) segnarsi + il numero}, il numero verde: è gratuito.
+[verb] Non {prendertela/te la prendere|(tu) prendersela} con l'impiegata, le regole non le fa lei.
+[verb] La banca ha chiuso e i clienti {se ne sono andati|(loro) andarsene (passato prossimo)} brontolando.
+[verb] {Ce l'abbiamo fatta|(noi) farcela (passato prossimo)}: il mutuo è finito, noi quasi.
+[verb] Quanto {ci metti|(tu) metterci} a contare le monete? C'è gente in fila.
+[verb] Non se la sente {di} investire: tiene tutto nel materasso.
+[piac] Per il bonifico {ci vogliono|volerci} due giorni lavorativi.
+[piac] A mio cugino non {basta|bastare} mai lo stipendio.
+[piac] {Ci mancano|(a noi) mancare} venti euro per pagare l'affitto.
+[piac] Per capire le spese {mi sono serviti|servire + a me (passato prossimo)} tre caffè.
+[piac] Le {interessa|interessare} un'assicurazione contro le assicurazioni?
+
+### Ripasso
+[39.manc] Cari risparmi, {mi mancate|(voi) mancare + a me} tanto.
+[37.corti] {Fammi|(tu) fare + a me} vedere la ricevuta, qui c'è un errore.
+[36.ne] Ha due conti in Svizzera, e {me ne|a me + di questo} parla solo sottovoce.
+[32.tempo] La banca chiude {tra/fra} cinque minuti, corri!
+[27.fun] Mi cambia una banconota {da} cento?
+[24.trap] La carta non funzionava perché l'{avevo bloccata|(io) bloccare} io stessa.
+[21.ger] Stanno {contando|contare} le monete del salvadanaio, tutte da un centesimo.
+[13.di] Non c'è niente {di} gratis, legga le note in piccolo.
+
+## Parole: In banca
+sotto: Aprire un conto, e capire dove finiscono i soldi
+
+### Elenco
+il conto corrente | current account | nome | *Aprire, chiudere un conto*. In spagnolo «cuenta corriente».
+prelevare | to withdraw (cash) | verbo | *Prelevare cento euro **al** bancomat.* Il nome: *il prelievo*. Vale anche per il sangue!
+versare | to pay in; to pour | verbo | *Versare i soldi **sul** conto, versare il vino **nel** bicchiere*.
+il bonifico | bank transfer | nome | *Fare un bonifico*. Serve l'*IBAN*, un codice lunghissimo.
+il mutuo | mortgage | nome | Il prestito per la casa. Attenzione: *muto* è chi non parla.
+il prestito | loan | nome | *Chiedere un prestito*. *Prendere in prestito* un libro.
+la rata | instalment | nome | *Pagare a rate*. In spagnolo «cuota».
+gli interessi | interest (money) | nome | Al plurale. Quello che la banca ti chiede in più.
+essere in rosso | to be in the red, overdrawn | espressione | *Il conto è in rosso.* E *essere al verde* = non avere più soldi. La finanza italiana è a colori.
+la filiale | branch (of a bank) | nome | Femminile: ***la** filiale di via Roma*.
+truffare | to swindle, to scam | verbo | *Mi hanno truffata.* Il nome: *la truffa*. In spagnolo «estafar».
+conveniente | good value, cheap | aggettivo | Che costa il giusto o meno. Falso amico: «convenient» è *comodo*.
+
+### Testo: Un conto giovane
+@Impiegato: Buongiorno, si accomodi. In che cosa posso aiutarla? || Good morning, take a seat. How can I help you?
+@Cliente: Vorrei aprire un *conto corrente=il conto corrente*. Il più *conveniente* che avete. || I'd like to open a current account. The cheapest you have.
+@Impiegato: C'è il conto Giovani, a zero spese. Quanti anni ha? || There's the Youth account, with no charges. How old are you?
+@Cliente: Trentasei. || Thirty-six.
+@Impiegato: È fino a trentacinque. || It's up to thirty-five.
+@Cliente: Da quando? || Since when?
+@Impiegato: Da ieri, nel Suo caso. Auguri. || Since yesterday, in your case. Happy birthday.
+@Cliente: E con l'altro, posso *prelevare* gratis? || And with the other one, can I withdraw cash for free?
+@Impiegato: In tutte le nostre *filiali=la filiale*, sì. I *bonifici=il bonifico* online non costano niente. *Versare=versare* contanti, invece, si fa allo sportello. || At all our branches, yes. Online transfers cost nothing. Paying in cash, on the other hand, is done at the counter.
+@Cliente: Se poi volessi un *mutuo=il mutuo*? || And if I wanted a mortgage later on?
+@Impiegato: Certo! *Prestito=il prestito* per la casa, trent'anni, una *rata=la rata* al mese. Tra *interessi=gli interessi* e capitale… guardi, ho fatto un disegno. || Of course! A home loan, thirty years, one instalment a month. Between interest and capital… look, I've done a drawing.
+@Cliente: È una montagna. || It's a mountain.
+@Impiegato: Lei è qui, con lo zaino. || You're here, with the backpack.
+@Cliente: E se il conto *va in rosso=essere in rosso*? || And if the account goes into the red?
+@Impiegato: Le telefoniamo. Ma attenzione: noi non chiediamo mai il codice. Chi lo chiede vuole *truffarla=truffare*. || We'll phone you. But be careful: we never ask for your code. Anyone who does wants to scam you.
+@Cliente: Mio nipote me lo chiede sempre. || My nephew always asks me for it.
+@Impiegato: Appunto. || Exactly.
+
+### Scelte
+[essere in rosso] A fine mese il mio conto è sempre ___ rosso. | in | al ; di ; nel || *In rosso* il conto, ***al** verde* la persona.
+[la rata] Abbiamo comprato il divano ___ rate. | a | in ; per ; di || *Pagare a rate*. Il contrario: *tutto in una volta*.
+[prelevare] Passo dal bancomat a ___ cinquanta euro. | prelevare | sollevare ; rilevare ; estrarre || I soldi al bancomat si *prelevano*. *Sollevare* si fa con i pesi.
+[il bonifico] Ti ho ___ un bonifico ieri: arriva domani. | fatto | dato ; tirato ; scritto || *Fare un bonifico*.
+[conveniente] A gennaio il volo è più ___: ottanta euro. | conveniente | convinto ; convincente ; convenuto || *Conveniente* = che costa poco. *Comodo* = pratico, piacevole.
+[truffare] Un falso idraulico ha ___ mia nonna. | truffato | tuffato ; trafitto ; truccato || *Tuffarsi* si fa in mare, *truccarsi* davanti allo specchio.
+[versare] Mi ___ un po' d'acqua, per favore? | versi | rovesci ; verifichi ; bagni || *Versare* apposta, *rovesciare* per sbaglio.
+[il prestito] Ho ___ in prestito la giacca di mia sorella. Lei non lo sa. | preso | tolto ; fatto ; messo || Chi riceve *prende in prestito*, chi dà *presta* o *dà in prestito*.
+[il mutuo] Per comprare casa hanno ___ un mutuo di trent'anni. | acceso | scaldato ; bruciato ; montato || Nella lingua delle banche un mutuo si *accende* e poi si *estingue*, come un fuoco.
+[gli interessi] La banca chiede il quattro per cento di ___. | interessi | interessati ; interesso ; attenzioni || *Gli interessi* della banca. *Gli interessi* sono anche le cose che ti piacciono.
+
+### Frasi
+[il conto corrente] Il mio {conto corrente|current account} fa ginnastica: su, giù, giù, giù.
+[prelevare] {Ho prelevato|to withdraw} venti euro e sono durati venti minuti.
+[versare] Mia nonna {versa|to pour} il vino fino all'orlo: «Così non torni in cucina».
+[il bonifico] Il {bonifico|bank transfer} è partito, dicono: a piedi, evidentemente.
+[il mutuo] Abbiamo {un mutuo|a mortgage} fino al 2054 e un divano fino a domani.
+[il prestito] Ho chiesto {un prestito|a loan} a mio fratello, ha chiesto garanzie.
+[la rata] Mancano solo due {rate|instalments} e la lavatrice è nostra. Si è rotta ieri.
+[gli interessi] Con {gli interessi|the interest} che ricevo compro un caffè all'anno.
+[essere in rosso] Il conto {è in rosso|to be in the red}, come la mia faccia alla cassa.
+[la filiale] Hanno chiuso {la filiale|the branch} del paese, e il direttore ora vende miele.
+[truffare] L'hanno {truffato|to swindle} vendendogli una spiaggia.
+[conveniente] La benzina è più {conveniente|cheap|economica} al supermercato.
+
+### Riserva
+[il conto corrente] Ha aperto {un conto corrente|a current account} a nome del gatto, per sbaglio.
+[il conto corrente] Per lo stipendio serve {un conto corrente|a current account}, il materasso non basta.
+[prelevare] Non si può {prelevare|to withdraw} più di cinquecento euro al giorno, che peccato.
+[prelevare] Mentre {prelevavo|to withdraw}, il signore dietro contava con me.
+[versare] {Ho versato|to pay in} cento euro sul conto di mia figlia.
+[versare] {Versa|(tu) to pour} l'olio piano, non è un'alluvione.
+[il bonifico] Accettate {il bonifico|a bank transfer} o solo sacchi d'oro?
+[il bonifico] Ha sbagliato {bonifico|bank transfer} e ha pagato l'affitto a uno sconosciuto.
+[il mutuo] La banca ci ha dato {il mutuo|the mortgage}: adesso la porta è nostra, il resto è loro.
+[il mutuo] Il tasso del {mutuo|mortgage} è salito, noi siamo scesi al discount.
+[il prestito] Il {prestito|loan} si restituisce, il regalo si ricicla.
+[il prestito] Ho preso in {prestito|(in …) loan} il suo ombrello nel 2016.
+[la rata] La prima {rata|instalment} si paga a settembre, insieme ai libri di scuola.
+[la rata] Pago il dentista a {rate|instalments}, un dente al mese.
+[gli interessi] Gli {interessi|interest} sono scritti in piccolo, i sorrisi in grande.
+[gli interessi] Con tutti {gli interessi|the interest} abbiamo pagato la casa due volte.
+[essere in rosso] Quando {siamo in rosso|to be in the red}, mangiamo in bianco.
+[essere in rosso] Se il conto {è in rosso|to be in the red}, la banca ti scrive con molto affetto.
+[la filiale] Lavora nella {filiale|branch} accanto al mercato: profuma di pesce.
+[la filiale] Nelle {filiali|branches} nuove ci sono poltrone bellissime e nessun impiegato.
+[truffare] Attenta, vogliono {truffarti|to scam}: nessuno regala un telefono.
+[truffare] Totò {ha truffato|to swindle} un turista vendendogli la Fontana di Trevi, in un film. :: È una scena famosa di *Tototruffa 62*.
+[conveniente] È {conveniente|good value} solo se ne compri sei, e io vivo da sola.
+[conveniente] I ristoranti {convenienti|good value|economici} sono sempre dove non passano i turisti.
+
+### Ripasso
+[39.lasciare] Il fidanzato l'ha {lasciata|to break up with}, la banca no: scrive ogni mese.
+[38.il sollievo] Che {sollievo|relief}, l'ultima rata!
+[36.restituire] Quando {restituisci|to give back|ridai} i soldi, conta anche quelli del gelato.
+[33.la linea] La {linea|line} è occupata da un'ora, conosco a memoria la musichetta.
+[25.il guasto] Il bancomat ha un {guasto|fault} e regala biglietti da venti. Magari!
+[14.il cuscino] Tiene i soldi dentro {il cuscino|the pillow}, e dorme malissimo.

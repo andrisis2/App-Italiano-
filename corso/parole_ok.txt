@@ -136,3 +136,6 @@ valigione
 bruschetta
 cicorie
 cyclette
+screenshot
+social
+dispiacciono

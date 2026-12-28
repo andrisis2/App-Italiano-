@@ -1,0 +1,197 @@
+# Giorno 37
+img: rialto
+minuti: 30
+
+## Grammatica: Dimmelo, vattene
+sotto: L'imperativo e i pronomi dopo il verbo
+
+### Regola
+### Tu, noi, voi: tutto attaccato
+Con l'imperativo di *tu, noi, voi* i pronomi vanno **dopo**, attaccati: *aspetta**mi**, scrivi**gli**, prendi**lo**, andiamo**ci**, ditemi, prestate**melo***.
+
+| Verbo | tu | Con *mi* | Con *mi lo* |
+|---|---|---|---|
+| parlare | *parl**a*** | *parlami* | |
+| prendere | *prend**i*** | *prendimi* | *prendimelo* |
+| aprire | *apr**i*** | *aprimi* | *aprimelo* |
+| finire | *fin**isci*** | | *finiscilo* |
+
+L'accento della voce resta dov'era: *telèfona → telèfonami*, *prèstami → prèstamelo*.
+---
+### I cinque corti
+*Andare, dare, dire, fare, stare* hanno una forma cortissima: ***va'**, **da'**, **di'**, **fa'**, **sta'***. Quando si attacca il pronome, la consonante **raddoppia** (non con *gli*):
+
+- *da' + mi* → ***dammi***; *da' + mi + lo* → ***dammelo***
+- *di' + mi* → ***dimmi***, ***dimmelo***; ma *di' + gli* → ***digli***, ***diglielo***
+- *fa' + ci* → ***facci***; *fa' + lo* → ***fallo***
+- *va' + ci* → ***vacci***; *va' + te + ne* → ***vattene***
+- *sta' + mi* → ***stammi***
+
+---
+### No, e il Lei
+**Tu negativo = non + infinito**: *non parlare, non dirlo*. Il pronome va dopo o prima: *non dir**lo***, *non **lo** dire*. In spagnolo «no lo digas»: in italiano niente congiuntivo.
+
+**Con il Lei** il pronome va **prima** e staccato: ***mi** dica, **si** accomodi, **me lo** dia, non **si** preoccupi*.
+
+> Irregolari: *essere → **sii**, siate*; *avere → **abbi**, abbiate*; *sapere → **sappi***.
+
+### Punti
+att: Con *tu, noi, voi* il pronome si **attacca** dopo: *aspettami, prendilo, scrivetegli*.
+corti: *Da', di', fa', va', sta'*: la consonante raddoppia: *dammi, dimmi, fallo, vacci*. Non con *gli*: *digli*.
+due: Due pronomi, una parola sola: *dimmelo, prestamela, vattene*.
+neg: *Tu* negativo: **non + infinito**: *non parlare, non dirlo*.
+lei: Con il *Lei* il pronome sta **prima**, staccato: *mi dica, si accomodi*.
+irr: Le forme speciali: *sii, abbi, sappi*; *siate, abbiate*.
+
+### Frasi
+[corti] {Dimmi|(tu) dire + a me} la verità: ci siamo persi?
+[att] {Aspettami|(tu) aspettare + me} all'angolo, arrivo zoppicando.
+[lei] Scusi, signora, {mi dica|(Lei) dire + a me}: è lontano il ponte?
+[neg] {Non girare|(tu) non girare} a sinistra: c'è un canale!
+[due] La mappa ce l'hai tu: {dammela|(tu) dare + a me + la mappa}.
+[corti] {Fammi|(tu) fare + a me} un favore, chiedi tu la strada.
+[irr] {Sii|(tu) essere} gentile con quel signore, è l'unico che sa dov'è la stazione.
+[att] Questa via è bellissima: {fotografiamola|(noi) fotografare + la via}!
+[due] Se il piccione ti guarda così, {vattene|(tu) andarsene}!
+[lei] Prego, {si accomodi|(Lei) accomodarsi}, il vaporetto parte tra poco.
+[neg] La strada è quella: {non chiederlo/non lo chiedere|(tu) non chiedere + questo} di nuovo!
+[corti] C'è un bagno in quel bar: {vacci|(tu) andare + in quel posto} adesso, dopo è tardi.
+[due] Il gondoliere non sa che abbiamo sbagliato canale: {diteglielo|(voi) dire + a lui + questo} voi.
+[att] Ragazzi, {seguitemi|(voi) seguire + me}, conosco una scorciatoia.
+[irr] {Abbi|(tu) avere} pazienza, a Venezia tutti girano in tondo.
+[neg] {Non preoccuparti/Non ti preoccupare|(tu) non preoccuparsi}, siamo già passati di qui tre volte.
+
+### Riserva
+[corti] {Dagli|(tu) dare + a lui} una moneta, suona da stamattina.
+[corti] {Fatti|(tu) fare + a te} un giro mentre io cerco parcheggio.
+[corti] {Digli|(tu) dire + a lui} che il museo è chiuso, io non ho il coraggio.
+[corti] {Stammi|(tu) stare + a me} vicino, c'è troppa gente.
+[corti] È l'ultimo autobus: {fallo|(tu) fare + questo} per i miei piedi, corri!
+[corti] {Dacci|(tu) dare + a noi} un'indicazione, o almeno un panino.
+[corti] Vuoi salire sulla torre? {Facci|(tu) fare + a noi} sapere quando scendi.
+[att] {Scusami|(tu) scusare + me}, credevo fossi la guida.
+[att] Se vedete il cane, {chiamateci|(voi) chiamare + noi}!
+[att] Il semaforo è verde: {attraversiamo|(noi) attraversare}, su!
+[att] Il biglietto? {Tienilo|(tu) tenere + il biglietto} in mano, arriva il controllore.
+[att] La cartina è inutile, {buttala|(tu) buttare + la cartina} via.
+[att] {Telefonale|(tu) telefonare + a lei} e chiedi a che numero abita.
+[due] Hai due caramelle: {dammene|(tu) dare + a me + caramelle} una.
+[due] Se trovi le chiavi, {portamele|(tu) portare + a me + le chiavi} subito.
+[due] Il nome della via? {Scrivimelo|(tu) scrivere + a me + il nome} sulla mano.
+[due] {Andiamocene|(noi) andarsene}, quel gatto non vuole ospiti.
+[due] Se avete capito la strada, {spiegatecela|(voi) spiegare + a noi + la strada}.
+[neg] {Non correre|(tu) non correre}, il ponte è scivoloso.
+[neg] {Non dirmi/Non mi dire|(tu) non dire + a me} che hai dimenticato l'indirizzo.
+[neg] {Non fidarti/Non ti fidare|(tu) non fidarsi} del navigatore, vuole che guidiamo nel mare.
+[neg] {Non toccarlo/Non lo toccare|(tu) non toccare + il gabbiano}, il gabbiano: morde.
+[lei] {Mi scusi|(Lei) scusare + me}, scende alla prossima?
+[lei] {Non si preoccupi|(Lei) non preoccuparsi}, il traghetto torna sempre.
+[lei] Signore, il cappello! {Se lo tenga|(Lei) tenersi + il cappello}, c'è vento.
+[lei] {Mi creda|(Lei) credere + a me}, a piedi fa prima.
+[lei] La borsa? {Me la dia|(Lei) dare + a me + la borsa}, la porto io.
+[irr] {Sappi|(tu) sapere} che quel ristorante è una trappola per turisti.
+[irr] Bambini, {siate|(voi) essere} educati: niente spinte sul vaporetto.
+[irr] Non {abbiate|(voi) avere} fretta, la città non scappa.
+[irr] {Sii|(tu) essere} puntuale, il tram non ti aspetta.
+
+### Ripasso
+[36.glie] Quella signora ha perso un guanto: corri, {glielo|a lei + il guanto} riporti?
+[36.acc] La strada {ce l'ha indicata|a noi + la strada + indicare (lui)} un bambino di sei anni.
+[35.quant] Di ponti {ne} abbiamo attraversati trenta.
+[34.met] A piedi {ci mettiamo|(noi) metterci} dieci minuti, se non guardiamo le vetrine.
+[33.dir] Il ponte {lo} vedi dietro la chiesa.
+[26.orig] Lontano {dalla} piazza le strade sono vuote.
+[25.modo] Il ponte è {ad/a} arco, di pietra bianca.
+[15.sing] Nessuno {conosce|conoscere} questa via, nemmeno chi ci abita.
+
+## Parole: Per strada
+sotto: Chiedere indicazioni, e capirle
+
+### Elenco
+l'incrocio | crossroads, junction | nome | Dove due strade si incontrano. In spagnolo «cruce».
+le strisce pedonali | zebra crossing | nome | *Attraversare **sulle** strisce.* Nel parlato basta *le strisce*.
+il marciapiede | pavement, sidewalk | nome | Falso amico: «pavement» non è *il pavimento*, che è dentro casa.
+girare | to turn | verbo | *Girare a destra, girare l'angolo*. E *girare un film*. Con *a* + direzione.
+proseguire | to go on, to continue | verbo | *Prosegua dritto fino al semaforo*. Si coniuga come *seguire*.
+dritto | straight on; straight | avverbio | *Sempre dritto*. Come aggettivo: *un quadro dritto*, il contrario è *storto*.
+l'isolato | block (of buildings) | nome | *È a due isolati da qui.* In spagnolo «cuadra, manzana».
+il vicolo | alley, narrow street | nome | *Un vicolo cieco* = una strada senza uscita. A Venezia si chiama *calle*.
+la scorciatoia | short cut | nome | Una strada più *corta*. Non sempre più veloce.
+sbagliare strada | to go the wrong way | espressione | Senza articolo, come *sbagliare numero*.
+orientarsi | to find one's way | verbo | *Non mi oriento* = mi perdo sempre. *Il senso dell'orientamento*.
+la fermata | stop (bus, tram) | nome | *Scendo alla prossima fermata.* Il treno ha *le stazioni*.
+
+### Testo: Sempre dritto
+@Turista: Scusi, per la stazione? || Excuse me, which way to the station?
+@Signore: Allora. *Prosegua=proseguire* *dritto* fino all'*incrocio=l'incrocio*. || Right. Go straight on as far as the crossroads.
+@Signora: Ma no, dritto! Ci sono i lavori. *Giri=girare* a destra nel *vicolo=il vicolo*, è una *scorciatoia=la scorciatoia*. || No, not straight on! There are roadworks. Turn right into the alley, it's a short cut.
+@Signore: La scorciatoia! L'ultima volta ci abbiamo messo un'ora. || The short cut! Last time it took us an hour.
+@Signora: Perché *hai sbagliato strada=sbagliare strada* tu. || Because you went the wrong way.
+@Signore: Mi ascolti, signorina. Attraversi sulle *strisce pedonali=le strisce pedonali*, conti due *isolati=l'isolato*, e prenda il tram. || Listen to me, miss. Cross at the zebra crossing, count two blocks and take the tram.
+@Turista: Dov'è la *fermata=la fermata*? || Where's the stop?
+@Signora: Dove c'era la farmacia. || Where the chemist's used to be.
+@Turista: E adesso che cosa c'è? || And what's there now?
+@Signora: Una banca. Però tutti diciamo «alla farmacia». || A bank. But we all say «at the chemist's».
+@Turista: Io non *mi oriento=orientarsi* molto bene… || I'm not very good at finding my way…
+@Signore: Neanche mia moglie. È nata qui. || Nor is my wife. She was born here.
+@Signora: Sa che cosa facciamo? L'accompagniamo. Cammini sul *marciapiede=il marciapiede*, e non dia retta a lui. || You know what? We'll walk with you. Stay on the pavement, and don't listen to him.
+
+### Scelte
+[dritto] Vada sempre ___ fino al semaforo. | dritto | diretto ; destra ; giusto || *Sempre dritto*. Attenzione: *a destra* gira, *dritto* no. In spagnolo «derecho» è *dritto*, «derecha» è *destra*.
+[girare] Al semaforo giri ___ sinistra. | a | di ; per ; in || *Girare a destra, a sinistra*.
+[la fermata] Scusi, scende ___ prossima? | alla | nella ; dalla ; per la || Si sottintende *fermata*: *scendo alla prossima*.
+[le strisce pedonali] Attraversa ___ strisce, che c'è il vigile. | sulle | alle ; dalle ; per || *Sulle strisce*.
+[sbagliare strada] Siamo a Pisa? Dovevamo andare a Siena! Abbiamo sbagliato ___. | strada | senso ; via ; cammino || *Sbagliare strada*, senza articolo.
+[il vicolo] È un vicolo ___: bisogna tornare indietro. | cieco | sordo ; muto ; zoppo || *Un vicolo cieco* non ha uscita. Anche in senso figurato.
+[l'isolato] La farmacia è ___ due isolati da qui. | a | in ; per ; di || La distanza vuole *a*.
+[orientarsi] In questa città non riesco a ___. | orientarmi | orientale ; indirizzarmi ; situarmi || *Orientarsi* = capire dove si è.
+[il marciapiede] Cammina sul ___, passano le macchine! | marciapiede | pavimento ; piede ; scalino || *Il pavimento* è dentro casa, *lo scalino* è uno della scala.
+[proseguire] La mostra ___ al primo piano. | prosegue | insegue ; persegue ; consegue || *Proseguire* = andare avanti; *inseguire* = correre dietro a qualcuno.
+
+### Frasi
+[l'incrocio] All'{incrocio|crossroads} c'è un vigile che dirige il traffico come un'orchestra.
+[le strisce pedonali] I piccioni attraversano sulle {strisce pedonali|zebra crossing|strisce}, i turisti no.
+[il marciapiede] Il {marciapiede|pavement} è occupato da tre motorini e un divano.
+[girare] {Gira|(tu) to turn} l'angolo e segui il profumo: il forno è lì.
+[proseguire] {Proseguite|(voi) to go on|Continuate}, io mi siedo su questo muretto.
+[dritto] Vai {dritto|straight on} e fermati quando senti le campane.
+[l'isolato] Abbiamo fatto tre volte il giro dell'{isolato|block}, il parcheggio non nasce.
+[il vicolo] In quel {vicolo|alley} i panni di una finestra toccano quelli dell'altra.
+[la scorciatoia] La sua {scorciatoia|short cut} passava per un pollaio.
+[sbagliare strada] {Ho sbagliato strada|to go the wrong way} e ho trovato la spiaggia più bella.
+[orientarsi] Mio padre {si orienta|to find one's way} con le chiese, mia madre con i negozi.
+[la fermata] Alla {fermata|stop} dell'autobus si impara tutta la storia del quartiere.
+
+### Riserva
+[l'incrocio] Al secondo {incrocio|crossroads} c'è una statua senza testa: lì.
+[l'incrocio] È {un incrocio|a junction} pericoloso, suona il clacson.
+[le strisce pedonali] Hanno dipinto {le strisce pedonali|the zebra crossing|le strisce} di mille colori.
+[le strisce pedonali] Aspetta sulle {strisce pedonali|zebra crossing|strisce} finché non si fermano, cioè a lungo.
+[il marciapiede] Scendi dal {marciapiede|pavement}, passa una sposa!
+[il marciapiede] Sui {marciapiedi|pavements} di Napoli si gioca, si vende, si vive.
+[girare] Non {girare|to turn} qui, è contromano!
+[girare] Hanno {girato|to shoot (a film)} un film nella nostra via, e io ho fatto la vicina.
+[proseguire] La strada {prosegue|to go on|continua} fino al mare, poi continui a nuoto.
+[proseguire] Se {prosegui|to go on|continui} così, ti perdi.
+[dritto] Il quadro non è {dritto|straight}, o è la casa che pende?
+[dritto] Sempre {dritto|straight on}, poi chieda a qualcuno.
+[l'isolato] Il rumore si sentiva a tre {isolati|blocks} di distanza.
+[l'isolato] In quell'{isolato|block} ci sono quattro barbieri e nessuna libreria.
+[il vicolo] Siamo in {un vicolo|an alley} cieco, in tutti i sensi.
+[il vicolo] I {vicoli|alleys} di Genova sono così stretti che si cammina in fila.
+[la scorciatoia] Per imparare una lingua non c'è {scorciatoia|short cut}.
+[la scorciatoia] Se prendi {la scorciatoia|the short cut}, arrivi con le scarpe piene di fango.
+[sbagliare strada] Se {sbagli strada|to go the wrong way}, chiedi al fornaio.
+[sbagliare strada] A forza di {sbagliare strada|to go the wrong way}, conosco tutta la regione.
+[orientarsi] A Venezia nemmeno i gatti {si orientano|to find one's way}.
+[orientarsi] Per {orientarti|to find one's way} guarda dov'è il campanile.
+[la fermata] Ho dormito e ho perso {la fermata|the stop}, anzi, ne ho perse sei.
+[la fermata] La {fermata|stop} è davanti al cinema, ma l'autobus preferisce l'edicola.
+
+### Ripasso
+[36.il favore] Mi fa {un favore|a favour|un piacere}? Tenga il cane mentre leggo la mappa.
+[35.affollato] Il ponte è {affollato|crowded}: metà fotografa l'altra metà.
+[34.toccare ferro] Finora non mi hanno mai rubato niente, {tocco ferro|to touch wood}.
+[33.il campo] Senza {campo|signal} il navigatore è solo una lampada.
+[25.la rotonda] Alla {rotonda|roundabout} segua il camion dei gelati.
+[20.inseguire] Un'oca ci {ha inseguiti/ha inseguite|to chase} per tutto il lungolago.

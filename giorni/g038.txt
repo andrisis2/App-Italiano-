@@ -1,0 +1,208 @@
+# Giorno 38
+img: mole
+minuti: 30
+
+## Grammatica: Me la cavo, ce la faccio
+sotto: I verbi pronominali
+
+### Regola
+### Verbi con il pronome dentro
+Certi verbi hanno uno o due pronomi che non sostituiscono niente: cambiano il **significato**. *Fare* è fare; ***farcela*** è riuscire.
+
+| Verbo | Significato | Io, oggi | Io, ieri |
+|---|---|---|---|
+| ***farcela*** | riuscire | ***ce la faccio*** | *ce l'ho fatt**a*** |
+| ***cavarsela*** | uscirne bene, abbastanza bene | ***me la cavo*** | *me la sono cavat**a*** |
+| ***andarsene*** | andare via | ***me ne vado*** | *me ne sono andat**a/o*** |
+| ***prendersela*** | offendersi | ***me la prendo*** | *me la sono pres**a*** |
+| ***sentirsela*** | avere il coraggio, la voglia | ***me la sento*** | *me la sono sentit**a*** |
+| ***fregarsene*** (volgare) | non interessarsi | ***me ne frego*** | |
+
+Con **la** il participio è sempre in **-a**: *Paolo ce l'ha fatt**a***.
+---
+### Come si coniuga
+| | farcela | cavarsela | andarsene |
+|---|---|---|---|
+| io | *ce la faccio* | *me la cavo* | *me ne vado* |
+| tu | *ce la fai* | *te la cavi* | *te ne vai* |
+| lui, lei | *ce la fa* | *se la cava* | *se ne va* |
+| noi | *ce la facciamo* | *ce la caviamo* | *ce ne andiamo* |
+| voi | *ce la fate* | *ve la cavate* | *ve ne andate* |
+| loro | *ce la fanno* | *se la cavano* | *se ne vanno* |
+
+*Farcela* tiene sempre **ce la**; negli altri cambia solo il primo pronome.
+---
+### Altri che senti ogni giorno
+- ***avercela con*** qualcuno = essere arrabbiato: *Perché **ce l'hai** con me?*
+- ***mettercela tutta*** = fare il massimo: ***ce l'ho messa tutta***
+- ***smetterla, finirla***: *Smetti**la**! Finisci**la**!*
+- ***spassarsela, godersela*** = divertirsi
+- ***saperla lunga*** = essere furbo
+- ***darsela a gambe*** = scappare
+
+> Con *a* + infinito: *ce la faccio **a** finire, me la sento **di** parlare*. In spagnolo «me las arreglo», «no puedo más»: *me la cavo, non ce la faccio più*.
+
+### Punti
+farc: *Farcela* = riuscire. *Ce la* non cambia mai: *ce la faccio, ce la fanno, ce l'ho fatta*.
+cav: *Cavarsela* = uscirne abbastanza bene: *me la cavo, se la cava, me la sono cavata*.
+and: *Andarsene* = andare via: *me ne vado, se ne vanno, se n'è andata*.
+pren: *Prendersela* = offendersi; *sentirsela* = avere il coraggio, la voglia.
+altri: *Avercela con* = essere arrabbiato; *mettercela tutta* = fare il massimo; *smetterla*.
+prep: *Farcela **a***, *sentirsela **di***, *avercela **con***.
+
+### Frasi
+[farc] Trecento pagine in due giorni? Non {ce la faccio|(io) farcela}!
+[cav] In matematica {me la cavo|(io) cavarsela}, in fisica prego.
+[and] Il professore ha chiuso il registro e {se n'è andato|andarsene (passato prossimo)} senza una parola.
+[pren] È solo un voto, non {prendertela/te la prendere|(tu) prendersela}!
+[altri] {Ce l'ho messa|(io) metterci + la (passato prossimo)} tutta, ma la commissione aveva fame.
+[prep] Non ce la fa {a} stare zitto nemmeno in biblioteca.
+[farc] Ho passato l'esame al quinto tentativo: {ce l'ho fatta|(io) farcela (passato prossimo)}!
+[cav] Non sapeva niente, eppure {se l'è cavata|cavarsela (passato prossimo)} con un sorriso.
+[altri] Perché la prof {ce l'ha|avercela} con me? Ho solo russato un po'.
+[pren] Domani c'è l'orale e non {me la sento|(io) sentirsela} di uscire.
+[and] Se non mi chiamano entro le due, {me ne vado|(io) andarsene}.
+[prep] Il presidente ce l'aveva {con} chi arrivava in ciabatte.
+[altri] {Smettila|(tu) smetterla} di ripetere a voce alta, sono le tre di notte!
+[farc] Forza ragazzi, {ce la fate|(voi) farcela}: manca solo il capitolo più lungo.
+[cav] Voi come {ve la cavate|(voi) cavarsela} con il latino?
+[prep] Te la senti {di} rispondere a un'altra domanda?
+
+### Riserva
+[farc] Mio fratello {ce l'ha fatta|farcela (passato prossimo)}: è dottore, in filosofia.
+[farc] Se studiamo insieme, {ce la facciamo|(noi) farcela}.
+[farc] Con un caffè ogni ora {ce la fanno|(loro) farcela} fino a domani.
+[farc] Non {ce la faceva|(lei) farcela (imperfetto)} più ed è andata a nuotare.
+[farc] Secondo te {ce la farò|(io) farcela (futuro)} a laurearmi prima dei quaranta?
+[cav] Nessuno ci ha aiutati, ma {ce la siamo cavata|(noi) cavarsela (passato prossimo)}.
+[cav] In cucina mio cognato {se la cava|cavarsela}: sa bollire l'acqua.
+[cav] Non preoccuparti, {te la caverai|(tu) cavarsela (futuro)} benissimo.
+[cav] I gatti {se la cavano|(loro) cavarsela} sempre.
+[cav] {Me la sono cavata|(io) cavarsela (passato prossimo)} con un diciotto e tre capelli bianchi.
+[and] Dopo la festa {ce ne siamo andati/ce ne siamo andate|(noi) andarsene (passato prossimo)} in silenzio, con le scarpe in mano.
+[and] Perché {ve ne andate|(voi) andarsene} già? C'è ancora la torta!
+[and] Gli ospiti non {se ne vanno|(loro) andarsene} mai prima dell'una.
+[and] {Me ne sono andata/Me ne sono andato|(io) andarsene (passato prossimo)} perché l'aula era un forno.
+[and] È tardi, {vattene|(tu) andarsene (imperativo)} a letto!
+[pren] Mia sorella {se la prende|prendersela} per tutto, anche per il tempo.
+[pren] Il prof {se l'è presa|prendersela (passato prossimo)} perché ho sbadigliato.
+[pren] {Te la senti|(tu) sentirsela} di venire o preferisci dormire?
+[pren] I ragazzi non {se la sentono|(loro) sentirsela} di confessare chi ha copiato.
+[pren] Era uno scherzo, perché {te la sei presa|(tu) prendersela (passato prossimo)}?
+[altri] {Mettetecela|(voi) mettercela (imperativo)} tutta, siete quasi alla fine!
+[altri] Con chi {ce l'hai|(tu) avercela} oggi? Con il mondo o solo con me?
+[altri] {Finiscila|(tu) finirla} di mangiare le unghie, è solo un esame.
+[altri] Appena hanno visto il preside, {se la sono data|darsela (passato prossimo)} a gambe.
+[altri] Quella vecchia volpe {la sa|saperla} lunga: ha studiato solo tre domande, quelle giuste.
+[altri] Mentre io studiavo, voi {ve la spassavate|(voi) spassarsela (imperfetto)} al mare.
+[prep] Non ce la faccio più {a} ripetere le stesse date.
+[prep] Non se la sente {di} guardare i risultati: guardali tu.
+[prep] Ce l'hanno {con} noi perché facciamo rumore.
+[prep] Ce l'abbiamo fatta {a} trovare un'aula libera, in cantina.
+[prep] Se te la senti {di} aspettare, il professore riceve alle sette di sera.
+
+### Ripasso
+[37.due] Se conosci le domande, {dimmele|(tu) dire + a me + le domande}!
+[37.irr] {Sii|(tu) essere} sincera: ho parlato troppo?
+[36.me] Il libretto {te lo|a te + il libretto} firma l'assistente.
+[35.di] È un esame terribile, tutti {ne} parlano sottovoce.
+[34.fissi] Che cosa {c'entra|entrarci} Dante con l'economia?
+[31.con] Mi sono congratulata {con} chi ha preso trenta.
+[30.nome] Ho bisogno {di} dormire e di un miracolo, in quest'ordine.
+[23.sse] Lo studente {lesse|leggere} la domanda e impallidì.
+
+## Parole: Gli esami
+sotto: Prepararsi, sudare e passare, prima o poi
+
+### Elenco
+l'ansia | anxiety, nerves | nome | *Avere l'ansia, mettere ansia*. L'aggettivo è *ansioso*.
+ripassare | to revise, to go over | verbo | Studiare di nuovo. In spagnolo «repasar». E anche *passare di nuovo*: *ripasso domani*.
+a memoria | by heart | espressione | *Imparare, sapere **a** memoria*. In spagnolo «de memoria».
+il promosso | (someone) who has passed | nome | *Essere promosso* = passare l'anno, o avere un lavoro migliore: *una promozione*.
+laurearsi | to graduate | verbo | *Mi laureo in biologia.* Il nome: *la laurea*. All'esame finale: *la corona d'alloro*.
+la domanda a trabocchetto | trick question | nome | Quella che nasconde un tranello.
+fare scena muta | to go blank, to be speechless | espressione | Non dire una parola a un esame, come un attore senza battute.
+impappinarsi | to get tongue-tied | verbo | Confondersi mentre si parla. Suona già come quello che significa.
+la commissione | examining board; errand | nome | Le persone che ti fanno l'esame. Al plurale, *fare commissioni* = sbrigare piccole cose in città.
+il sollievo | relief | nome | *Che sollievo!* = non ho più quel peso. In spagnolo «alivio».
+superare | to pass (a test); to overcome | verbo | *Superare un esame, un problema, una macchina*.
+la lode | praise, honours | nome | *Trenta e lode* è il voto più alto. *Lodare* = dire bene di qualcuno.
+
+### Testo: Trenta minuti di gloria
+La notte prima dell'esame ho *ripassato=ripassare* tutto, compresi i ringraziamenti del libro. || The night before the exam I went over everything, including the acknowledgements in the book.
+Sapevo trecento date *a memoria*. Alle tre non sapevo più la mia. || I knew three hundred dates by heart. By three o'clock I no longer knew my own.
+
+In corridoio l'*ansia=l'ansia* si poteva tagliare con il coltello. || In the corridor you could have cut the anxiety with a knife.
+Una ragazza piangeva, un ragazzo dormiva: quello con più esperienza. || One girl was crying, one boy was asleep: the more experienced one.
+È uscito uno pallido. «*Ha fatto scena muta=fare scena muta*» ha sussurrato qualcuno. || Someone came out looking pale. «He went blank,» somebody whispered.
+
+Poi hanno chiamato me. La *commissione=la commissione* mangiava biscotti. || Then they called me. The board was eating biscuits.
+«Mi parli di un argomento a piacere.» || «Tell me about a topic of your choice.»
+Era una *domanda a trabocchetto=la domanda a trabocchetto*: non ne avevo mai preparato uno. || It was a trick question: I had never prepared one.
+*Mi sono impappinata=impappinarsi*, ho detto «Napoleone» tre volte, e poi, non so come, ho parlato di mia nonna, che nel '43 nascondeva il prosciutto ai soldati. || I got tongue-tied, I said «Napoleon» three times, and then, I don't know how, I talked about my grandmother, who in '43 used to hide the ham from the soldiers.
+Hanno smesso di masticare. || They stopped chewing.
+
+«Ventotto» ha detto il presidente. «Il prosciutto merita la *lode=la lode*, le date no.» || «Twenty-eight,» said the chairman. «The ham deserves honours, the dates don't.»
+Che *sollievo=il sollievo*! || What a relief!
+Ho *superato=superare* anche l'ultimo, e a luglio *mi laureo=laurearsi*. || I've passed the last one too, and I graduate in July.
+Tra i *promossi=il promosso*, vicino al mio nome, qualcuno ha disegnato un prosciutto. || On the pass list, next to my name, somebody has drawn a ham.
+
+### Scelte
+[a memoria] Ho imparato la poesia ___ memoria. | a | di ; per ; in || In spagnolo «de memoria», in italiano *a memoria*.
+[superare] Ha ___ l'esame di guida con un solo errore: il muretto. | superato | sorpassato ; oltrepassato ; approvato || L'esame si *supera* o si *passa*. *Approvare* lo fa il professore: *approva la tesi*.
+[la commissione] Esco a fare due ___: posta, farmacia e pane. | commissioni | committenti ; mansioni ; missioni || *Fare commissioni* = sbrigare piccole cose in città.
+[fare scena muta] Davanti al professore ho fatto scena ___. | muta | zitta ; silenziosa ; vuota || *Fare scena muta*, come al cinema prima del 1927.
+[laurearsi] Si è laureata ___ medicina a ventiquattro anni. | in | a ; di ; per || *Laurearsi in* una materia, *a* Bologna, *con* centodieci.
+[la lode] Ha preso trenta e ___! | lode | lodo ; gloria ; bravo || *Trenta e lode, centodieci e lode*.
+[l'ansia] Non mi ___ ansia, ho ancora due ore! | mettere | dire ; tirare ; portare || *Mettere ansia* **a** qualcuno, o *far venire l'ansia*.
+[ripassare] Prima dell'esame ___ gli appunti in autobus. | ripasso | ripesco ; rimando ; riposo || *Ripassare* = guardare di nuovo quello che hai studiato.
+[il sollievo] Che ___! Pensavo di aver perso il passaporto. | sollievo | rilievo ; sollevo ; allievo || *L'allievo* è lo studente, *il rilievo* è quello delle montagne sulla carta.
+[la domanda a trabocchetto] Attenta, è una domanda ___ trabocchetto. | a | di ; su ; da || *Una domanda a trabocchetto*, come *una camicia a righe*: *a* dice com'è fatta.
+
+### Frasi
+[l'ansia] L'{ansia|anxiety} da esame mi fa pulire tutta la casa.
+[ripassare] {Ripasso|to revise} la grammatica sotto la doccia, con lo shampoo negli occhi.
+[a memoria] Sa {a memoria|by heart} tutte le canzoni di Mina, ma non il codice fiscale.
+[il promosso] Il nome di mia figlia è tra {i promossi|those who have passed}: offro da bere a tutti!
+[laurearsi] Mio nonno {si è laureato|to graduate} a settantanove anni, con la nipote in prima fila.
+[la domanda a trabocchetto] «Sono ingrassata?» è {una domanda a trabocchetto|a trick question}.
+[fare scena muta] Ha studiato un mese e poi {ha fatto scena muta|to go blank}.
+[impappinarsi] Quando parlo in pubblico {mi impappino|to get tongue-tied} sul mio cognome.
+[la commissione] La {commissione|examining board} aveva più sonno di me.
+[il sollievo] È stato {un sollievo|a relief} togliersi quelle scarpe.
+[superare] Per {superare|to overcome} la paura del buio, dorme con il cane.
+[la lode] Trenta e {lode|honours}, e la nonna ha chiesto: «Solo?»
+
+### Riserva
+[l'ansia] Le telefonate dopo mezzanotte mi mettono {ansia|anxiety}.
+[l'ansia] Contro {l'ansia|anxiety} respira, conta, mangia un cioccolatino.
+[ripassare] Domani {ripasso|to come by again} a prendere il pacco, oggi ho fretta.
+[ripassare] Abbiamo {ripassato|to revise} insieme e abbiamo riso per tre ore.
+[a memoria] L'autista conosce {a memoria|by heart} i passeggeri e i loro problemi.
+[a memoria] Non imparare tutto {a memoria|by heart}, cerca di capire.
+[il promosso] I {promossi|those who have passed} festeggiano in piazza con la farina in testa.
+[il promosso] Per tutti {i promossi|those who have passed} c'è un gelato, per i bocciati due.
+[laurearsi] Se {ti laurei|to graduate} prima di me, ti stiro le camicie per un anno.
+[laurearsi] {Mi laureo|to graduate} in ingegneria e non so montare un comodino.
+[la domanda a trabocchetto] La prof ama {le domande a trabocchetto|trick questions}, è la sua unica gioia.
+[la domanda a trabocchetto] Attenzione, la numero sette è {una domanda a trabocchetto|a trick question}.
+[fare scena muta] Alla domanda della polizia {ha fatto scena muta|to be speechless}.
+[fare scena muta] Meglio dire una sciocchezza che {fare scena muta|to go blank}.
+[impappinarsi] Il sindaco {si è impappinato|to get tongue-tied} e ha salutato il paese vicino.
+[impappinarsi] Se {ti impappini|to get tongue-tied}, sorridi e ricomincia.
+[la commissione] La {commissione|examining board} è composta da tre professori e un ventilatore.
+[la commissione] Faccio due {commissioni|errands} e torno, tieni d'occhio il sugo.
+[il sollievo] Con {sollievo|relief} di tutti, lo zio non ha cantato.
+[il sollievo] Che {sollievo|relief}, il dentista è malato!
+[superare] {Abbiamo superato|to overcome} momenti peggiori, per esempio il matrimonio di Ivo.
+[superare] La temperatura ha {superato|to exceed} i quaranta gradi e il gatto i limiti.
+[la lode] Si è laureata con {la lode|honours} e adesso non trova le chiavi.
+[la lode] Una {lode|(word of) praise} del capo vale meno di un aumento.
+
+### Ripasso
+[37.sbagliare strada] Il giorno dell'esame {ho sbagliato strada|to go the wrong way} e sono arrivata in un'altra facoltà.
+[36.deludere] Non voglio {deludere|to disappoint} i miei, hanno già comprato lo spumante.
+[36.indovinare] Se non sai la risposta, prova a {indovinare|to guess}.
+[34.incrociare le dita] Tutta la famiglia {incrocia le dita|to cross one's fingers} da Bari.
+[30.tenere duro] {Tieni duro|(imperative) to hang in there}, dopo l'esame c'è il mare.
+[19.bocciare] L'hanno {bocciato|to fail} in ginnastica: un record.

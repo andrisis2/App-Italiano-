@@ -1,0 +1,201 @@
+# Giorno 36
+img: panettone
+minuti: 30
+
+## Grammatica: Te lo dico, glielo do
+sotto: I pronomi combinati
+
+### Regola
+### Prima la persona, poi la cosa
+Quando ci sono due pronomi, l'ordine è: **persona + cosa**. E *mi, ti, ci, vi, si* diventano **me, te, ce, ve, se**.
+
+| | **lo** | **la** | **li** | **le** | **ne** |
+|---|---|---|---|---|---|
+| mi | *me lo* | *me la* | *me li* | *me le* | *me ne* |
+| ti | *te lo* | *te la* | *te li* | *te le* | *te ne* |
+| **gli, le** | ***glielo*** | ***gliela*** | ***glieli*** | ***gliele*** | ***gliene*** |
+| ci | *ce lo* | *ce la* | *ce li* | *ce le* | *ce ne* |
+| vi | *ve lo* | *ve la* | *ve li* | *ve le* | *ve ne* |
+| si | *se lo* | *se la* | *se li* | *se le* | *se ne* |
+
+In spagnolo l'ordine è lo stesso: «**me lo** das». Ma *gli* e *le* fanno **una parola sola**: «se lo doy» = ***glielo** do*.
+---
+### Glielo: a lui, a lei, a loro, a Lei
+Non cambia mai la prima parte:
+
+- *Do il libro a Marco* → ***glielo** do*
+- *Do il libro a Marta* → ***glielo** do*
+- *Do il libro ai ragazzi* → ***glielo** do*
+- *Signora, il libro **glielo** do io.*
+
+Cambia solo la seconda, secondo la **cosa**: *la torta: gli**ela** do; i fiori: gli**eli** do; due euro: gli**ene** do due*.
+---
+### Al passato
+Il participio segue *lo, la, li, le*: *la torta? Me **l'**ha portat**a** Sara. I fiori? Glie**li** ho dat**i** io.*
+
+Attaccati all'infinito: una parola sola: *puoi dir**melo**? Voglio regalar**glielo***.
+
+> Prima di *ho, hai, ha*: *me l'ha detto, gliel'ho detto*. Con *si*: *si mangia la torta → **se la** mangia*.
+
+### Punti
+me: *Mi, ti, ci, vi* davanti a *lo, la, li, le* diventano **me, te, ce, ve**.
+glie: A lui, a lei, a loro, a Lei: sempre **glie-**, attaccato: *glielo, gliela, glieli, gliele*.
+ne: Con una **quantità**, o *di questo*: *me ne, te ne, gliene*.
+acc: Al passato il participio segue la cosa: *me l'ha portata, glieli ho dati*.
+att: Con l'infinito tutto attaccato: *dirtelo, regalarglielo*.
+se: Con i riflessivi: *si toglie la giacca, **se la** toglie*.
+
+### Frasi
+[me] Bella sciarpa! {Me la|a me + la sciarpa} presti per una sera, o per sempre?
+[glie] Se la nonna vuole il telecomando, {glielo|a lei + il telecomando} porto io.
+[ne] Hai due ombrelli: {me ne|a me + ombrelli} dai uno?
+[acc] Queste scarpe {me le ha regalate|a me + le scarpe + regalare (lei)} mia sorella: di un numero in meno.
+[att] È un segreto, ma se insisti posso {dirtelo|dire + a te + il segreto}.
+[se] Paolo ha visto l'ultima fetta e {se l'è mangiata|mangiarsi (passato prossimo) + la fetta}.
+[glie] I libri di Sara sono ancora qui: quando {glieli|a lei + i libri} riporti?
+[me] Il cane capisce tutto, {te lo|a te + questo} garantisco: sparisce quando dico «bagno».
+[ne] La signora voleva tre candele, {gliene|a lei + candele} ho date cinque.
+[acc] La lettera ai nonni? {Gliel'ho spedita|a loro + la lettera + spedire (io)} ieri, senza francobollo.
+[att] Ho comprato un cactus a mio cognato, ma ho paura di {darglielo|dare + a lui + il cactus}.
+[se] La giacca nuova? Marta non {se la|a sé + la giacca} toglie nemmeno per dormire.
+[glie] Signora, le borse {gliele|a Lei + le borse} porto su io.
+[me] Avete dimenticato la torta? {Ve la|a voi + la torta} teniamo da parte, forse.
+[acc] Il motorino {ce l'hanno rubato|a noi + il motorino + rubare (loro)} davanti alla questura.
+[att] Vuoi il mio parere? Preferisco non {dartelo|dare + a te + il parere}.
+
+### Riserva
+[me] Le tue chiavi? {Te le|a te + le chiavi} lancio dal balcone, prendile!
+[me] Il conto {ce lo|a noi + il conto} porta quando finiamo di litigare.
+[me] Avete fame? I panini {ve li|a voi + i panini} preparo in un attimo.
+[me] Se scopri la verità, {me la|a me + la verità} dici?
+[me] Le istruzioni {ce le|a noi + le istruzioni} legge mio nonno, con voce da teatro.
+[me] Vuoi un consiglio? {Te lo|a te + il consiglio} do gratis: scappa.
+[glie] Se il vicino chiede il trapano, {glielo|a lui + il trapano} presto solo di pomeriggio.
+[glie] Marta ama le orchidee, ma non {gliele|a lei + le orchidee} regalare: le uccide.
+[glie] Se i bambini vogliono la verità su Babbo Natale, {gliela|a loro + la verità} dici tu.
+[glie] Il professore non ha la mia tesi: {gliela|a lui + la tesi} mando domani, come ieri.
+[glie] Dottore, il pigiama {glielo|a Lei + il pigiama} ricompro io, mi scusi.
+[glie] La zia adora i miei gatti, ma non {glieli|a lei + i gatti} lascio mai.
+[ne] Ho troppe zucchine: {te ne|a te + zucchine} porto un sacco.
+[ne] Che bei biscotti! {Ce ne|a noi + biscotti} dai due per il viaggio?
+[ne] Il problema? Non {me ne|a me + di questo} parlare.
+[ne] Mio nonno ama i cioccolatini, ma il medico {gliene|a lui + cioccolatini} permette uno al giorno.
+[ne] Vi piacciono i miei quadri? {Ve ne|a voi + quadri} regalo uno, quello grande.
+[acc] La bicicletta {me l'ha aggiustata|a me + la bicicletta + aggiustare (lui)} mio padre, con lo spago.
+[acc] I soldi di Teo? {Glieli ho restituiti|a lui + i soldi + restituire (io)} a Natale, tutti in monete.
+[acc] Questa ricetta {ce l'ha insegnata|a noi + la ricetta + insegnare (lei)} una suora.
+[acc] Le foto del matrimonio non {ve le abbiamo mostrate|a voi + le foto + mostrare (noi)} per un motivo.
+[acc] Il segreto {te l'ha detto|a te + il segreto + dire (lui)} lui o hai ascoltato dalla porta?
+[acc] Gli orecchini? {Me li ha prestati|a me + gli orecchini + prestare (lei)} una collega: attenta!
+[att] Ha visto il vestito e ha deciso di {comprarselo|comprarsi + il vestito}.
+[att] Se i ragazzi non trovano la strada, puoi {spiegargliela|spiegare + a loro + la strada} tu?
+[att] Il regalo è per te: non vedo l'ora di {dartelo|dare + a te + il regalo}.
+[att] Le bollette? Mia suocera vuole {pagarcele|pagare + a noi + le bollette}, e io la lascio fare.
+[se] Gli occhiali {se li|a sé + gli occhiali} mette solo per cercare gli occhiali.
+[se] Le mani {se le|a sé + le mani} lavano prima di cena, o almeno lo dicono.
+[se] È una brutta storia, ma lui {se la|a sé + la storia} ricorda come un film.
+[se] Luca aveva una barba bellissima e {se l'è tagliata|tagliarsi (passato prossimo) + la barba}.
+
+### Ripasso
+[35.quant] Quanti regali hai comprato? {Ne} ho dimenticati tre.
+[35.fissi] Se scartate prima di mezzanotte, {me ne vado|(io) andarsene}.
+[34.cosa] Ai regali di Natale {ci penso|(io) pensare + a questo} dal 24 alle cinque.
+[33.att] Il pacco era così bello che mi dispiaceva {aprirlo|aprire + il pacco}.
+[31.di] Non mi ricordo mai {del} compleanno di mio suocero.
+[28.entro] Bisogna spedire il pacco {entro||per} il dodici.
+[27.fun] Le ho regalato una vestaglia {da} camera. :: *Vestaglia da camera*, *giacca da camera*: a che cosa serve.
+[14.picc] È solo un {regalino|regalo piccolo}, ma ci ho messo tre ore a incartarlo.
+
+## Parole: Favori e regali
+sotto: Chiedere, prestare, restituire, riciclare
+
+### Elenco
+il favore | favour | nome | *Fare un favore **a*** qualcuno, *chiedere un favore*. Anche *il piacere*: *mi fai un piacere?*
+prestare | to lend | verbo | *Te lo presto*. Chi riceve *prende in prestito*: in inglese «borrow».
+restituire | to give back | verbo | *Restituisco*. Nel parlato: *ridare, riportare*. In spagnolo «devolver».
+incartare | to wrap (in paper) | verbo | *Me lo può incartare?* Con *la carta da regalo* e *il fiocco*.
+scartare | to unwrap; to discard | verbo | *Scartare un regalo*. Anche *non scegliere*: *hanno scartato la mia idea*.
+indovinare | to guess | verbo | *Indovina chi viene a cena!* In spagnolo «adivinar».
+il pensiero | thought; (small) gift | nome | *È solo un pensiero* = è un regalo piccolo. *Basta il pensiero.*
+riciclare | to recycle; to regift | verbo | La plastica, la carta… e i regali brutti.
+il disturbo | trouble, bother | nome | *Non volevo dare disturbo. Tolgo il disturbo* = vado via.
+ricambiare | to return (a favour, feelings) | verbo | *Vorrei ricambiare il favore.* E *l'amore non ricambiato*.
+di nascosto | secretly, on the sly | espressione | Senza farsi vedere. *L'ho comprato di nascosto.*
+deludere | to disappoint | verbo | Participio: *deluso*. *Sono delusa*. In spagnolo «decepcionar».
+
+### Testo: Il vaso
+Tutto è cominciato con un *favore=il favore*. || It all began with a favour.
+Ada mi aveva *prestato=prestare* la macchina, e io volevo *ricambiare*. || Ada had lent me her car, and I wanted to return the favour.
+A casa avevo un vaso orrendo, regalo di nozze di una zia. || At home I had a hideous vase, a wedding present from an aunt.
+L'ho *incartato=incartare* bene, con il fiocco, e gliel'ho portato. || I wrapped it nicely, with a bow, and took it to her.
+«È solo un *pensiero=il pensiero*» ho detto. || «It's just a little something,» I said.
+Lei l'ha *scartato=scartare* e ha detto: «Non dovevi». E lo pensava davvero. || She unwrapped it and said: «You shouldn't have». And she really meant it.
+
+A Natale mia suocera ci ha chiamati in salotto. «*Indovinate=indovinare* che cos'è!» || At Christmas my mother-in-law called us into the living room. «Guess what it is!»
+Ho riconosciuto il fiocco. || I recognised the bow.
+Gliel'aveva dato la sua parrucchiera, che l'aveva avuto da Ada: il vaso, *riciclato=riciclare* due volte, era tornato a casa. || Her hairdresser had given it to her, who had got it from Ada: the vase, regifted twice, had come home.
+
+Non volevo *deludere* nessuno. L'ho messo sul mobile e ho aspettato. || I didn't want to disappoint anyone. I put it on the sideboard and waited.
+Una notte, *di nascosto*, l'ho lasciato davanti alla porta dei vicini, con un biglietto: «Scusate il *disturbo=il disturbo*». || One night, secretly, I left it in front of the neighbours' door, with a note: «Sorry for the trouble».
+La mattina dopo il vicino ha suonato. || The next morning the neighbour rang the bell.
+«Credo sia suo» ha detto. «Glielo *restituisco=restituire*. Anche noi ne abbiamo uno uguale: è di sua zia, vero?» || «I think it's yours,» he said. «I'm giving it back to you. We've got one just like it: it's from your aunt, isn't it?»
+
+### Scelte
+[prestare] Ho dimenticato la penna: me ne ___ una? | presti | prendi ; rendi ; affitti || Chi dà *presta*, chi riceve *prende in prestito*.
+[il favore] Mi ___ un favore? Chiudi la porta. | fai | dai ; prendi ; metti || *Fare un favore*. In spagnolo «hacer un favor».
+[il pensiero] Che bel regalo! Non dovevi! Ma dai, è solo un ___. | pensiero | pensare ; pesante ; parere || *È solo un pensiero* = una cosa piccola, fatta con affetto.
+[il disturbo] È tardi: ___ il disturbo. | tolgo | porto ; lascio ; finisco || *Togliere il disturbo* = andare via, con educazione.
+[ricambiare] Le ha scritto cento lettere: è un amore non ___. | ricambiato | cambiato ; restituito ; rimborsato || I sentimenti e i favori si *ricambiano*, i soldi si *restituiscono*.
+[deludere] Il film mi ha ___: mi aspettavo di più. | delusa | decisa ; derisa ; divisa || *Deludere, deluso*. *Illudere* = far credere una cosa bella e falsa.
+[indovinare] ___ chi ho visto al supermercato! | Indovina | Conta ; Cerca ; Trova || *Indovinare*: dire la cosa giusta senza saperla.
+[di nascosto] Mangia la cioccolata ___ nascosto, la notte. | di | in ; a ; da || *Di nascosto* = senza farsi vedere. *Nascosto* viene da *nascondere*.
+[incartare] È un regalo: me lo può ___? | incartare | scartare ; incarnare ; incantare || *Incartare* e *scartare*: mettere e togliere la carta.
+[restituire] Se la maglia non va bene, puoi ___ entro un mese. | restituirla | tornarla ; ritornarla ; rigirarla || *Tornare* in italiano non prende oggetto: *torno a casa*, ma ***restituisco** la maglia*.
+
+### Frasi
+[il favore] Ti chiedo {un favore|a favour|un piacere} enorme: assaggia tu per primo.
+[prestare] I libri che {presto|to lend} non tornano mai: hanno trovato una casa migliore.
+[restituire] Mi ha {restituito|to give back|ridato} l'ombrello rotto, dicendo che era già così.
+[incartare] Mio marito {incarta|to wrap} i regali come se fossero pesci.
+[scartare] I bambini {scartano|to unwrap} tutto in tre minuti e poi giocano con le scatole.
+[indovinare] Ha {indovinato|to guess} il mio peso, e non gliel'avevo chiesto.
+[il pensiero] Un {pensiero|small gift} così piccolo mi ha fatto piangere.
+[riciclare] Se {ricicli|to regift, to recycle} un regalo, controlla che non ci sia il tuo nome.
+[il disturbo] Non è {un disturbo|any trouble}, il divano letto è già aperto.
+[ricambiare] Per {ricambiare|to return (the favour)} l'invito ci tocca cucinare.
+[di nascosto] Il nonno fuma {di nascosto|secretly} dietro i pomodori.
+[deludere] Non voglio {deluderti/deludere|to disappoint}, ma il coniglio non era magico.
+
+### Riserva
+[il favore] Fammi {un favore|a favour|un piacere}: non cantare in macchina.
+[il favore] Mi deve tre {favori|favours} e una lavatrice.
+[prestare] Mi {presti|to lend} dieci euro fino a domani? Domani di quale anno?
+[prestare] Non {prestare|to lend} mai la moka a un inglese.
+[restituire] Quando mi {restituisci|to give back|ridai/riporti} la teglia? È di mia madre!
+[restituire] La biblioteca vuole che io {restituisca|to give back|riporti} un libro del 1997.
+[incartare] Ho {incartato|to wrap} la bicicletta: secondo te si capisce?
+[incartare] Me lo {incarta|to wrap}, per favore? È per mia suocera, carta sobria.
+[scartare] Posso {scartare|to unwrap} il regalo adesso? Il compleanno è a giugno.
+[scartare] La giuria ha {scartato|to discard} la mia torta perché russava. Il gatto, non la torta.
+[indovinare] {Indovina|(imperative) to guess} quanto ho pagato questo cappotto!
+[indovinare] Non {indovinerai|to guess} mai chi si sposa.
+[il pensiero] Basta {il pensiero|the thought}, dicono, ma il profumo aiuta.
+[il pensiero] Ti ho portato {un pensiero|a small gift} da Procida: un limone enorme.
+[riciclare] Questa candela è {riciclata|to regift}: la conosco.
+[riciclare] A Milano {riciclano|to recycle} anche l'umido, nel cortile di mia cugina no.
+[il disturbo] Scusi il {disturbo|trouble}, ha visto un pappagallo verde?
+[il disturbo] Togliamo {il disturbo|(literally) the trouble}, domani vi alzate presto.
+[ricambiare] Gli ho fatto gli auguri e non {ha ricambiato|to return}.
+[ricambiare] Come posso {ricambiare|to return (a favour)} tanta gentilezza?
+[di nascosto] Ha imparato a guidare {di nascosto|secretly}, nel campo dello zio.
+[di nascosto] Do il prosciutto al cane {di nascosto|secretly}, sotto il tavolo.
+[deludere] La città mi {ha delusa/ha deluso|to disappoint}, il pane no.
+[deludere] Le aspettative alte {deludono|to disappoint} sempre, comincia dal basso.
+
+### Ripasso
+[35.offrire] Oggi {offro|to treat} io, così siamo pari.
+[34.pari] Ora siamo {pari|even}: tu mi hai aiutata, io ti ho aiutato.
+[33.inoltrare] Gli ho {inoltrato|to forward} la lista dei desideri, per caso.
+[31.sincero] Vuoi un parere {sincero|sincere, honest}? È un vaso orrendo.
+[30.il risparmio] Un regalo fatto a mano è {un risparmio|a saving}, tranne le ore.
+[7.i saldi] A gennaio, con {i saldi|the sales}, compro i regali per il Natale dopo.

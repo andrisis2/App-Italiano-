@@ -1,0 +1,207 @@
+# Giorno 39
+img: taormina
+minuti: 30
+
+## Grammatica: Mi manchi, mi servono
+sotto: I verbi che funzionano come piacere
+
+### Regola
+### Chi è il soggetto?
+Con *piacere* il soggetto è **la cosa che piace**, non la persona: *Mi **piacciono** le tue mani*. Lo sai già dallo spagnolo: «me gustan».
+
+In italiano ce ne sono molti altri così, e in inglese la frase si rovescia:
+
+| Verbo | Esempio | In inglese |
+|---|---|---|
+| ***mancare*** | *Mi **manchi**.* | «I miss you» |
+| ***servire*** | *Mi **servono** due uova.* | «I need two eggs» |
+| ***bastare*** | *Ti **basta** un'ora?* | «is an hour enough for you?» |
+| ***restare, rimanere*** | *Mi **restano** tre euro.* | «I have three euros left» |
+| ***sembrare*** | *Mi **sembrano** stanchi.* | «they look tired to me» |
+| ***dispiacere*** | *Mi **dispiace** per ieri.* | «I'm sorry about yesterday» |
+| ***interessare*** | *Ti **interessa** il cinema?* | «are you interested in…» |
+| ***dare fastidio*** | *Le **dà** fastidio il fumo?* | «does the smoke bother you?» |
+| ***capitare, succedere*** | *Mi è **capitata** una cosa strana.* | «something strange happened to me» |
+
+---
+### Mancare: attenzione!
+*Io manco **a** te* = tu pensi a me. *Tu manchi **a** me* = ***mi** manchi*.
+
+| Chi sente la mancanza | Chi manca | Frase |
+|---|---|---|
+| io | tu | ***mi manchi*** |
+| tu | io | ***ti manco**?* |
+| Marta | i suoi | *a Marta **mancano** i suoi* |
+
+In spagnolo «te echo de menos» o «me haces falta»: la seconda funziona proprio così.
+---
+### Al passato: con essere
+*Mi **sei** mancat**a**. Mi **sono** serviti due giorni. Mi **è** sembrato strano. Ti **è** dispiaciuto?*
+
+Il participio segue la cosa: *mi **sono** piaciut**e** le tue lettere*.
+
+> Davanti a un infinito il verbo è singolare: *mi **piace** ballare e cantare, mi **manca** parlare con te*.
+
+### Punti
+pl: Il verbo segue **la cosa**: se è plurale, *mi servono, mi mancano, mi restano*.
+sg: La cosa è singolare, o è un infinito: *mi serve, mi manca, mi piace ballare*.
+manc: *Mi manchi* = sento la tua mancanza. *Ti manco?* = senti la mia?
+pass: Al passato con **essere**, e il participio segue la cosa: *mi sono servite due ore, mi sei mancata*.
+pron: Chi sente? *Mi, ti, gli, le, ci, vi*, oppure *a Marta*.
+cong: *Dispiacere, dare fastidio, capitare, interessare*: anche questi vogliono *mi, ti, gli*.
+
+### Frasi
+[manc] È una settimana che sei via e {mi manchi|(tu) mancare + a me} già da otto giorni.
+[pl] Mi {servono|servire} tre ore per prepararmi e tu dici «sei pronta?».
+[sg] A Dario {manca|mancare} il coraggio di dirle che la ama.
+[pass] Il suo sorriso mi {è piaciuto|piacere} subito, le sue scarpe mai.
+[pron] Quando Livia lo vede, {le} tremano le ginocchia.
+[cong] {Ti dispiace|(tu) dispiacere} se rileggo la tua lettera per la decima volta?
+[pl] Mi {restano|restare} solo due messaggi suoi, li imparo a memoria.
+[pass] Quanto {mi sei mancata/mi sei mancato|(tu) mancare + a me (passato prossimo)} in questi mesi!
+[sg] Non mi {basta|bastare} un bacio, ne voglio un condominio.
+[manc] Dimmi la verità: {ti manco|(io) mancare + a te}?
+[pron] Il cuore di Paolo batte forte: {gli} succede solo con lei e sulle scale.
+[pl] I tuoi occhi mi {sembrano|sembrare} più verdi con questa pioggia.
+[pass] Per innamorarmi {mi sono bastati|bastare + a me (passato prossimo)} due minuti, per dirlo due anni.
+[cong] Mi {è capitata|capitare (passato prossimo)} una cosa assurda: ho sognato il tuo citofono.
+[sg] Mi {piace|piacere} guardarti mentre cerchi gli occhiali che hai in testa.
+[pl] Le {danno|dare} fastidio i complimenti, tranne i miei. Spero.
+
+### Riserva
+[pl] A mia madre {mancano|mancare} i miei fiori, a mio padre le mie bugie.
+[pl] Per la torta mi {servono|servire} sei uova e il tuo aiuto.
+[pl] A Bruno {restano|restare} dieci euro, e vuole invitarla a cena.
+[pl] Non mi {interessano|interessare} i tuoi ex, raccontami solo di quello con il pappagallo.
+[pl] Mi {dispiacciono|dispiacere} le parole di ieri, non il tono.
+[pl] Vi {bastano|bastare} due cuscini o ne volete altri?
+[sg] Quando ami, ti {serve|servire} poco: pane, olio, wi-fi.
+[sg] A Rosa {interessa|interessare} l'astronomia, o forse l'astronomo.
+[sg] Ci {manca|mancare} solo un cane, e siamo una famiglia.
+[sg] Le {dà|dare} fastidio il rumore dei baci in ascensore.
+[sg] Non mi {sembra|sembrare} il momento di parlare di tua madre.
+[manc] Appena parto, {ti manco|(io) mancare + a te}? Neanche un po'?
+[manc] Voi {ci mancate|(voi) mancare + a noi} tanto, la casa è troppo ordinata.
+[manc] {Gli manca|(lei) mancare + a lui} da morire, ma non lo ammette.
+[manc] Nonna, quando siamo in vacanza {ci manchi|(tu) mancare + a noi}, e anche le tue polpette.
+[manc] Quando ero lontana {mi mancavi|(tu) mancare + a me (imperfetto)} soprattutto la domenica.
+[pass] Le tue lettere {mi sono servite|servire + a me (passato prossimo)} a imparare l'italiano, e a piangere.
+[pass] A Gaia {è sembrata|sembrare (passato prossimo)} una serata magica, a lui una serata lunga.
+[pass] Mi {sono rimaste|rimanere (passato prossimo)} in mano solo due rose e lo scontrino.
+[pass] La sua risposta non {mi è piaciuta|piacere + a me (passato prossimo)} per niente.
+[pass] Ci {è bastato|bastare (passato prossimo)} uno sguardo, poi è arrivato il cameriere.
+[pron] Se Anna non risponde, forse {le} serve tempo.
+[pron] Quando chiedi a mio nonno dell'amore, {gli} brillano gli occhi.
+[pron] Siete pallidi: {vi} manca l'aria o l'amore?
+[pron] Siamo timidi e {ci} serve sempre un'altra occasione.
+[pron] Agli innamorati basta poco, ma non {gli} basta mai.
+[cong] {Vi dà|(a voi) dare} fastidio se ci baciamo? Siamo in ascensore da un'ora.
+[cong] {Mi è dispiaciuto|dispiacere + a me (passato prossimo)} non salutarti alla stazione.
+[cong] A lui {capita|capitare} spesso di innamorarsi in autobus.
+[cong] {Le interessa|(a lei) interessare} più il tuo dolce che la tua poesia, credo.
+[cong] {Ti è mai capitato|(a te) mai capitare (passato prossimo)} di ridere durante un bacio?
+
+### Ripasso
+[38.pren] Non {me la sento|(io) sentirsela} di dirgli addio.
+[38.cav] Con le parole {se la cava|cavarsela}, con i gesti è un disastro.
+[37.neg] {Non dirle/Non le dire|(tu) non dire + a lei} che la ami per messaggio!
+[36.acc] Queste rose {me le ha portate|a me + le rose + portare (lui)} sotto la pioggia.
+[34.cosa] L'amore a prima vista? {Ci credo|(io) credere + a questo}, porto gli occhiali.
+[31.di] Si è innamorato {della} voce di lei, al telefono.
+[17.rif] {Ci siamo conosciuti/Ci siamo conosciute|(noi) conoscersi} in fila alle poste.
+[12.gen] {L'|articolo} amore non passa, passa il postino.
+
+## Parole: Innamorarsi
+sotto: Dal colpo di fulmine alla suocera
+
+### Elenco
+il colpo di fulmine | love at first sight | nome | *È stato un colpo di fulmine.* In spagnolo «flechazo».
+corteggiare | to court, to woo | verbo | *La corteggia da mesi.* In spagnolo «cortejar».
+arrossire | to blush | verbo | Con *essere*: *è arrossita*. *Arrossisco* sempre.
+fidanzarsi con | to get engaged to | verbo | *Il fidanzato* oggi è spesso solo il ragazzo con cui stai.
+geloso di | jealous of | aggettivo | *È geloso **del** suo passato.* Il nome: *la gelosia*.
+lasciare | to leave; to break up with | verbo | *Mi ha lasciata* = la storia è finita. *Ci siamo lasciati*.
+il battito | (heart)beat | nome | *Il battito del cuore*. Il verbo: *il cuore batte*.
+abbracciare | to hug | verbo | *Un abbraccio* è anche la fine di una lettera.
+la dichiarazione | declaration | nome | *Fare una dichiarazione d'amore*. C'è anche quella *dei redditi*, meno romantica.
+stare insieme | to be together, to be a couple | espressione | *Stiamo insieme da tre anni.* Con una persona: ***stare con** qualcuno*.
+rompere | to break | verbo | Un vaso, un cuore, il silenzio. Con *essere* se non ha oggetto: *si è rotto*.
+la carezza | caress, stroke | nome | Il verbo è *accarezzare*. In spagnolo «caricia».
+
+### Testo: Lettera mai spedita
+Caro sconosciuto del 64, || Dear stranger on the number 64 bus,
+non credo al *colpo di fulmine=il colpo di fulmine*: credo agli autobus in ritardo. || I don't believe in love at first sight: I believe in late buses.
+Ventitré minuti alla fermata, e tu leggevi un libro che ho letto anch'io, piangendo, nel 2012. || Twenty-three minutes at the stop, and you were reading a book that I'd read too, in tears, in 2012.
+Hai alzato gli occhi e *sono arrossita=arrossire* fino ai piedi. || You looked up and I blushed down to my toes.
+Sentivo il *battito=il battito* del cuore nelle orecchie, o forse era il motore. || I could hear my heartbeat in my ears, or maybe it was the engine.
+
+Non so *corteggiare*, e le *dichiarazioni=la dichiarazione* le lascio agli attori. || I don't know how to woo, and I leave declarations to actors.
+Ma mi piacerebbe sapere se sei *geloso=geloso di* dei tuoi libri, se *abbracci=abbracciare* forte, se quando *rompi=rompere* un bicchiere dici una parolaccia o «viva gli sposi». || But I'd like to know if you're possessive about your books, if you hug tight, if when you break a glass you swear or say «long live the bride and groom».
+
+Forse *stai insieme=stare insieme* a qualcuno. || Maybe you're with someone.
+Forse *ti sei fidanzato=fidanzarsi con* ieri con una ragazza che non perde mai l'autobus. || Maybe yesterday you got engaged to a girl who never misses her bus.
+Allora questa lettera è solo una *carezza=la carezza*, da lontano. || In that case this letter is just a caress, from afar.
+
+Quando sei sceso, mi hai *lasciato=lasciare* il posto e il segnalibro. || When you got off, you left me your seat and your bookmark.
+C'è scritto un numero. Mi manca solo il coraggio. || There's a number written on it. All I lack is courage.
+E, dal numero, una cifra. || And, from the number, one digit.
+
+### Scelte
+[stare insieme] ___ insieme da sei anni e litigano ancora per il telecomando. | Stanno | Fanno ; Vanno ; Hanno || *Stare insieme* = essere una coppia.
+[geloso di] È gelosa ___ migliore amica del suo ragazzo. | della | alla ; dalla ; sulla || *Geloso di*, come *innamorato di*.
+[il colpo di fulmine] È stato un ___ di fulmine: due sguardi e addio. | colpo | tiro ; botto ; pezzo || *Colpo di fulmine*. E altri colpi: *colpo di sole, colpo di telefono, colpo di testa*.
+[lasciare] La sua ragazza l'ha ___ per un ballerino. | lasciato | smesso ; rinunciato ; finito || Una persona si *lascia*; un'attività si *smette*.
+[rompere] Mi ha ___ il cuore, e anche il vaso di mia nonna. | rotto | rovesciato ; chiuso ; bucato || Participio *rotto*. Il cuore si *rompe* o si *spezza*.
+[la dichiarazione] Le ha ___ una dichiarazione d'amore dal balcone sbagliato. | fatto | messo ; tenuto ; dato || *Fare una dichiarazione*.
+[abbracciare] Vieni qui, ___! | abbracciami | abbracciarmi ; allacciami ; imbracciami || *Abbracciare* è diretto: *abbraccia**mi***. *Imbracciare* si fa con un fucile o una chitarra.
+[fidanzarsi con] Mia cugina si è fidanzata ___ un pompiere. | con | a ; di ; per || *Fidanzarsi con, sposarsi con*; ma *innamorarsi **di***.
+[il battito] Il dottore ha controllato i ___ del cuore. | battiti | battenti ; botte ; battute || *Le battute* fanno ridere, *i battiti* fanno vivere.
+[la carezza] Il gatto accetta solo tre ___, poi morde. | carezze | carenze ; carrozze ; cariche || *Una carenza* = quando manca qualcosa, per esempio di vitamine.
+
+### Frasi
+[il colpo di fulmine] Il loro è stato {un colpo di fulmine|love at first sight}, durato fino a Bologna.
+[corteggiare] Mio nonno {corteggiava|to court} la nonna con le melanzane del suo orto.
+[arrossire] Se mi guardano in due, {arrossisco|to blush|divento rossa/divento rosso}.
+[fidanzarsi con] {Si è fidanzato con|to get engaged to} la sua dentista: ora sorride sempre.
+[geloso di] Il cane è {geloso del|jealous of} neonato e gli ruba i calzini.
+[lasciare] {Mi ha lasciata/Mi ha lasciato|to break up with} con un messaggio, e con un errore di grammatica.
+[il battito] Il {battito|beat} delle ali del piccione l'ha svegliato.
+[abbracciare] {Abbraccia|(tu) to hug} tua madre da parte mia, e rubale una polpetta.
+[la dichiarazione] La {dichiarazione|declaration} dei redditi mi fa piangere più di quella d'amore.
+[stare insieme] {Stiamo insieme|to be together} da un mese e ha già visto le foto di quando avevo l'apparecchio.
+[rompere] Hai {rotto|to break} il ghiaccio e anche il bicchiere.
+[la carezza] Una {carezza|caress} vale più di un «stai calma».
+
+### Riserva
+[il colpo di fulmine] Tra me e il tiramisù c'è stato {un colpo di fulmine|love at first sight}.
+[il colpo di fulmine] Non cerco {il colpo di fulmine|love at first sight}, mi basta uno che lavi i piatti.
+[corteggiare] Il pavone {corteggia|to court} chiunque, anche il giardiniere.
+[corteggiare] Oggi si {corteggia|to court} mandando cuori sotto le foto.
+[arrossire] {È arrossita|to blush|È diventata rossa} quando ha sentito il suo nome.
+[arrossire] Sa mentire senza {arrossire|to blush}: farà carriera.
+[fidanzarsi con] I miei {si sono fidanzati|to get engaged} alla fermata del tram.
+[fidanzarsi con] Se {ti fidanzi con|to get engaged to} mio fratello, sappi che russa.
+[geloso di] Era {gelosa di|jealous of} tutti, perfino del postino.
+[geloso di] Non sono {geloso/gelosa|jealous}, voglio solo sapere chi, dove, quando e perché.
+[lasciare] {Ci siamo lasciati/Ci siamo lasciate|to break up} da amici, con lo stesso gatto a settimane alterne.
+[lasciare] Non {lasciare|to leave} la porta aperta, entra l'inverno.
+[il battito] A quella notizia il cuore ha perso {un battito|a beat}.
+[il battito] Dopo le scale il mio {battito|heartbeat} fa la samba.
+[abbracciare] Si {abbracciano|to hug} in stazione come alla fine di un film.
+[abbracciare] {Ho abbracciato|to hug} un albero, e un signore mi ha chiesto se stavo bene.
+[la dichiarazione] Ha preparato {la dichiarazione|the declaration} per settimane, e poi ha detto «bel tempo, eh».
+[la dichiarazione] Il ministro non ha fatto {dichiarazioni|statements}.
+[stare insieme] {Stanno insieme|to be together} ma lo sanno tutti tranne i genitori.
+[stare insieme] Non dobbiamo per forza {stare insieme|to be together} anche al supermercato.
+[rompere] Qualcuno {ha rotto|to break} il silenzio con una forchetta.
+[rompere] Il mio telefono si è {rotto|to break} nel momento più romantico.
+[la carezza] Le {carezze|caresses} della nonna sapevano di farina.
+[la carezza] Ha dato {una carezza|a stroke} al cavallo e il cavallo le ha starnutito addosso.
+
+### Ripasso
+[38.impappinarsi] Volevo farle un complimento e {mi sono impappinato/mi sono impappinata|to get tongue-tied}.
+[36.di nascosto] Si vedevano {di nascosto|secretly} dietro la chiesa.
+[31.andare d'accordo con] {Vanno d'accordo|to get on} su tutto, tranne sulla temperatura del letto.
+[31.tradire] Chi mi {tradisce|to cheat on} dorme con le galline.
+[28.l'impegno] Ho cancellato tutti {gli impegni|the engagements} per un caffè con lui.
+[10.lo sguardo] Uno {sguardo|look} e ho dimenticato la ricetta, il nome e l'indirizzo.
