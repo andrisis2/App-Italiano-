@@ -1,0 +1,203 @@
+# Giorno 57
+img: amalfi
+minuti: 30
+
+## Grammatica: Pensavo che fosse partito
+sotto: Il congiuntivo trapassato
+
+### Regola
+### L'ultima casella
+*Avessi* o *fossi* + participio. Serve quando il verbo principale è al **passato** e l'altra azione è **ancora prima**:
+
+- *Pensavo che **fosse partito**.* (prima l'ha fatto, poi io ho pensato)
+- *Credevo che tu **avessi capito**.*
+
+| | mangiare | partire |
+|---|---|---|
+| io, tu | *avessi mangiato* | *fossi partito/a* |
+| lui, lei | *avesse mangiato* | *fosse partito/a* |
+| noi | *avessimo mangiato* | *fossimo partiti/e* |
+| voi | *aveste mangiato* | *foste partiti/e* |
+| loro | *avessero mangiato* | *fossero partiti/e* |
+
+In spagnolo «pensaba que había salido», indicativo; in italiano congiuntivo.
+---
+### Nello stesso momento o prima?
+| Verbo al passato | Nello stesso momento | Prima |
+|---|---|---|
+| *Credevo che…* | *lui **dormisse*** | *lui **avesse dormito*** |
+| *Era strano che…* | *lei **piangesse*** | *lei **avesse pianto*** |
+
+**Dopo**, cioè un futuro visto dal passato, torna il condizionale: *Credevo che lui **sarebbe venuto***.
+---
+### Altri posti
+- *Era la festa più bella **che avessi mai visto**.*
+- ***Benché avesse studiato**, non passò l'esame.*
+- ***Come se niente fosse successo**.*
+- ***Magari me l'avessi detto!***
+
+> Con **pensavo che** l'italiano parlato usa spesso l'indicativo: *pensavo che era partito*. Impara a riconoscerlo, ma scrivi *fosse partito*.
+
+### Punti
+av: *Avessi* + participio: *credevo che avesse capito*.
+ess: *Fossi* + participio che si **accorda**: *pensavo che fossero partite*.
+rif: Riflessivi: *che si fosse offeso, che si fossero persi*.
+stesso: **Nello stesso momento**: congiuntivo **imperfetto**: *credevo che dormisse*.
+dopo: Un futuro visto dal passato: **condizionale passato**.
+pres: Il verbo principale è al **presente**: *credo che **abbia capito***.
+
+### Frasi
+[av] Credevo che il microfono lo {avessero spento|spegnere (loro), prima}. Mi sentivano in tutto il paese.
+[ess] Pensavo che gli ospiti {fossero usciti|uscire, prima} e ho cominciato a cantare.
+[stesso] Credevo che quella signora {fosse|essere, in quel momento} mia zia, e l'ho baciata.
+[rif] Avevo paura che il sindaco {si fosse offeso|offendersi, prima}: gli avevo chiesto il conto.
+[dopo] Ero sicura che nessuno {avrebbe notato|notare, dopo} il buco nei pantaloni.
+[pres] Spero che la sposa non {abbia sentito|sentire, prima} quello che ho detto del vestito.
+[av] Benché {avessi controllato|(io) controllare, prima} due volte, ero alla festa sbagliata.
+[ess] Era strano che la torta {fosse caduta|cadere, prima} proprio sulla suocera.
+[stesso] Pensavo che tutti {ridessero|ridere, in quel momento} con me. Ridevano di me.
+[rif] Non sapevo che voi {vi foste lasciati|lasciarsi, prima}, scusate per il brindisi.
+[av] Era il discorso più lungo che io {avessi mai fatto|mai fare, prima}, e avevo lo spinacio tra i denti.
+[dopo] Pensavo che il pavimento {si sarebbe aperto|aprirsi, dopo} per salvarmi.
+[pres] Credo che il preside mi {abbia riconosciuta/abbia riconosciuto|riconoscere, prima} sotto il costume da gallina.
+[ess] Temevo che le foto {fossero arrivate|arrivare, prima} al gruppo del lavoro.
+[av] Mi sembrava strano che la guida ci {avesse portati/avesse portate|portare, prima} in una casa privata.
+[stesso] Non immaginavo che il direttore {parlasse|parlare, in quel momento} così bene il mio dialetto.
+
+### Riserva
+[av] Credevo che tu {avessi chiuso|chiudere, prima} la porta del bagno. Buongiorno, signora.
+[av] Era un miracolo che nessuno {avesse filmato|filmare, prima} la mia caduta. L'avevano filmata in sei.
+[av] Pensavano che io {avessi vinto|vincere, prima} qualcosa, e invece agitavo le braccia per una vespa.
+[av] Sembrava che voi {aveste visto|vedere, prima} un fantasma: era il conto.
+[av] Non credevo che mia madre {avesse invitato|invitare, prima} anche il dentista.
+[ess] Pensavo che la prof {fosse andata|andare, prima} via, e facevo la sua imitazione.
+[ess] Era incredibile che noi {fossimo entrati/fossimo entrate|entrare, prima} al funerale sbagliato.
+[ess] Credevo che i pantaloni {fossero|essere, in quel momento} chiusi. :: *Essere* da solo: è lo stesso momento.
+[ess] Non sapevano che io {fossi rimasta/fossi rimasto|rimanere, prima} in linea: ho sentito tutto.
+[ess] Temevo che il pesce {fosse morto|morire, prima} di noia durante la mia lezione.
+[rif] Credevo che la statua {si fosse mossa|muoversi, prima}: era un mimo, gli ho dato un pugno.
+[rif] Mi dispiaceva che la nonna {si fosse vestita|vestirsi, prima} da sposa per errore.
+[rif] Pensavo che i bambini {si fossero addormentati|addormentarsi, prima}, e ho detto la parolaccia.
+[rif] Era ora che tu {ti fossi accorto/ti fossi accorta|accorgersi, prima} della cerniera aperta.
+[rif] Non credevo che gli invitati {si fossero tolti|togliersi, prima} le scarpe: solo io ero in calzini, ma diversi.
+[stesso] Credevo che «novio» {volesse|volere, in quel momento} dire «nuovo» e mi sono presentata come novia.
+[stesso] Pensavo che il cane {dormisse|dormire, in quel momento} e gli ho raccontato i miei segreti.
+[stesso] Era imbarazzante che tutti {sapessero|sapere, in quel momento} il mio soprannome.
+[stesso] Non volevo che il cameriere mi {vedesse|vedere, in quel momento} rubare lo zucchero.
+[stesso] Mi sembrava che lei {sorridesse|sorridere, in quel momento} a me: aveva il sole negli occhi.
+[dopo] Non pensavo che la sedia {avrebbe resistito|resistere, dopo}, e infatti.
+[dopo] Ero convinta che dopo una settimana tutti {avrebbero dimenticato|dimenticare, dopo}: ne parlano ancora.
+[dopo] Speravo che il treno {sarebbe partito|partire, dopo} subito, dopo quell'addio così drammatico. Un'ora ferma.
+[dopo] Sapevo che un giorno {avrei riso|(io) ridere, dopo} di quella sera, non pensavo da sola.
+[dopo] Credevamo che la sorpresa ti {sarebbe piaciuta|piacere, dopo}, non sapevamo dei clown.
+[pres] Mi sembra che tu {abbia messo|mettere, prima} la maglietta al contrario.
+[pres] Spero che nessuno {abbia letto|leggere, prima} quel messaggio: era per il mio ragazzo, l'ho mandato all'idraulico.
+[pres] Temo che il vescovo {si sia seduto|sedersi, prima} sul mio cornetto.
+[pres] È possibile che io {abbia chiamato|chiamare, prima} «amore» il professore.
+[pres] Credo che i vicini {abbiano capito|capire, prima} che non era la televisione.
+
+### Ripasso
+[56.ind] Anche se tutti {ridevano|ridere (imperfetto)}, io salutavo come una regina.
+[55.pass] Era l'unica persona che non {ridesse|ridere}: il marito.
+[54.irr] La nonna voleva che io {dessi|dare} un bacio a tutti i cugini, anche a quello finto.
+[53.av] Penso che tu {abbia sbagliato|sbagliare, prima} matrimonio: qui la sposa si chiama Gina.
+[52.perche] Tossivo forte perché mio marito {smettesse|smettere} di parlare.
+[46.aus] Dopo quel brindisi {sono dovuta/sono dovuto|(io) dovere (passato prossimo)} uscire dalla cucina.
+[36.glie] Il direttore aveva un'oliva in testa e nessuno {gliel'ha detto|a lui + questo + dire (passato prossimo)}.
+[17.rif] Ieri {mi sono seduta/mi sono seduto|(io) sedersi (passato prossimo)} sul cappello del notaio.
+
+## Parole: Figuracce
+sotto: I momenti che ricorderai alle tre di notte
+
+### Elenco
+la figuraccia | embarrassing moment | nome | *Fare una figuraccia*. Il contrario è *fare bella figura*, sport nazionale.
+imbarazzante | embarrassing | aggettivo | Falso amico famoso: «embarazada» è *incinta*. *Essere imbarazzato* è un'altra cosa.
+scambiare per | to mistake for | verbo | *L'ho scambiato **per** il cameriere.*
+diventare rosso | to go red | espressione | *Rosso come un peperone*, che è un po' più di *arrossire*.
+scivolare | to slip | verbo | *Scivolare su una buccia di banana*. L'aggettivo: *scivoloso*. Ausiliare *essere*.
+la gaffe | gaffe, faux pas | nome | Parola francese, plurale uguale. In puro italiano: *una gaffe* resta *una gaffe*.
+fare apposta | to do on purpose | espressione | *Non l'ho fatto apposta!* La prima frase che imparano i bambini.
+sussurrare | to whisper | verbo | *Sussurrare all'orecchio.* In spagnolo «susurrar».
+applaudire | to applaud, to clap | verbo | *Il pubblico applaude*, o *applaudisce*: valgono tutti e due. Il nome: *l'applauso*.
+sprofondare | to sink | verbo | *Volevo sprofondare* = scomparire dalla vergogna.
+sudare freddo | to break into a cold sweat | espressione | Paura, non palestra.
+riderci sopra | to laugh it off | espressione | *Ci ho riso sopra*. Ci vogliono di solito dieci anni.
+
+### Testo: Il discorso del testimone
+Lo zio di mio marito si sposava, e io arrivavo tardi. || My husband's uncle was getting married, and I was late.
+Davanti alla villa ho visto un signore in nero e gli ho dato le chiavi della macchina. *L'avevo scambiato=scambiare per* per il parcheggiatore. || Outside the villa I saw a man in black and gave him the car keys. I had mistaken him for the parking attendant.
+Era il padre della sposa. *Sono diventata rossa=diventare rosso*, lui ha parcheggiato benissimo. || He was the bride's father. I went red; he parked beautifully.
+
+A tavola *ho sussurrato=sussurrare* alla vicina: «Che vestito terribile, la mamma dello sposo». || At the table I whispered to the woman next to me: «What a terrible dress, the groom's mother's».
+«L'ho cucito io» ha risposto. || «I made it,» she replied.
+*Sudavo freddo=sudare freddo*. Due *gaffe=la gaffe* prima dell'antipasto. || I was in a cold sweat. Two gaffes before the starters.
+
+Poi mi hanno dato il microfono. Credevo che mio marito li avesse avvisati: io non parlo in pubblico. || Then they handed me the microphone. I thought my husband had warned them: I don't speak in public.
+Mi sono alzata, *sono scivolata=scivolare* su un gamberetto e mi sono aggrappata alla tovaglia. || I stood up, slipped on a prawn and grabbed hold of the tablecloth.
+La torta è arrivata prima di me. || The cake got there before I did.
+
+Silenzio *imbarazzante*. Volevo *sprofondare*. || An embarrassing silence. I wanted the floor to swallow me up.
+Poi lo zio ha cominciato ad *applaudire*, e tutti dietro. Pensavano che l'avessi *fatto apposta=fare apposta*. || Then the uncle started clapping, and everyone followed. They thought I'd done it on purpose.
+
+Oggi *ci rido sopra=riderci sopra*. || Today I laugh about it.
+È stata la *figuraccia=la figuraccia* più grande della mia vita, e il video ha ottomila visite. || It was the most embarrassing moment of my life, and the video has eight thousand views.
+
+### Scelte
+[la figuraccia] Ho ___ una figuraccia davanti a tutta la famiglia. | fatto | preso ; avuto ; messo || *Fare una figuraccia, fare bella figura, fare brutta figura*.
+[scambiare per] Mi hanno scambiata ___ una modella: era buio. | per | con ; come ; a || *Scambiare per* = confondere con. In spagnolo «confundir con, tomar por».
+[fare apposta] Scusa, non l'ho fatto ___! | apposta | posta ; apposito ; appoggio || *Apposta* = con intenzione. *Alla posta* si spediscono i pacchi.
+[imbarazzante] È stata una situazione molto ___. | imbarazzante | incinta ; imbarcata ; imbarazzo || «Embarazada» è *incinta*. Attenzione dal medico!
+[diventare rosso] È diventato rosso come un ___. | peperone | cocomero ; girasole ; cetriolo || *Rosso come un peperone*: per la vergogna, per il sole o per la rabbia.
+[riderci sopra] Per fortuna ci abbiamo riso ___. | sopra | sotto ; dietro ; dentro || *Riderci sopra*. *Ridere sotto i baffi* = ridere di nascosto.
+[scivolare] Attenta, il pavimento è ___! | scivoloso | scivolo ; scivolante ; scivolata || *Lo scivolo* è quello del parco giochi.
+[applaudire] Il pubblico ha fatto un lungo ___. | applauso | applaudito ; appalto ; applicato || *Fare un applauso*; *applaudire* l'attore, senza preposizione.
+[sprofondare] Volevo sprofondare ___ vergogna. | dalla | alla ; della ; nella || *Morire dalla vergogna, dal ridere, dalla noia*: la causa vuole *da*.
+[sussurrare] Mi ha sussurrato il voto ___ orecchio. | all' | nell' ; dell' ; sull' || *Sussurrare all'orecchio*.
+
+### Frasi
+[la figuraccia] Ho salutato con entusiasmo uno specchio: che {figuraccia|embarrassing moment}!
+[imbarazzante] È {imbarazzante|embarrassing} incontrare il dentista in sauna.
+[scambiare per] {Ha scambiato|to mistake} il sale per lo zucchero, e il capo ha preso due fette.
+[diventare rosso] {Divento rossa/Divento rosso|to go red|Arrossisco} appena qualcuno dice il mio nome al microfono.
+[scivolare] {È scivolato|to slip} sul ghiaccio e ha fatto finta di pattinare.
+[la gaffe] Complimentarsi per la gravidanza con una che ha solo mangiato: {gaffe|faux pas} dell'anno.
+[fare apposta] Non {l'ho fatto apposta|to do it on purpose}, il vaso si è buttato.
+[sussurrare] In biblioteca {sussurrava|to whisper} così forte che lo hanno cacciato.
+[applaudire] Quando l'aereo atterra, mia zia {applaude/applaudisce|to clap} e si fa il segno della croce.
+[sprofondare] Il divano è così morbido che ci {sprofondi|to sink} fino alle orecchie.
+[sudare freddo] {Sudo freddo|to break into a cold sweat} quando la nonna prende le forbici.
+[riderci sopra] Un giorno {ci rideremo sopra|to laugh it off}, oggi però chiudi la porta.
+
+### Riserva
+[la figuraccia] Dopo quella {figuraccia|embarrassing moment} ha cambiato palestra, quartiere e taglio.
+[la figuraccia] Le {figuracce|embarrassing moments} degli altri fanno sempre bene alla salute.
+[imbarazzante] In ascensore c'era un silenzio {imbarazzante|embarrassing} e un odore pure.
+[imbarazzante] Ha due foto {imbarazzanti|embarrassing} di me, e io quattro di lui.
+[scambiare per] {Mi scambiano|to mistake} sempre per mio fratello, che deve soldi a tutti.
+[scambiare per] {Ho scambiato|to mistake} la crema per il dentifricio: denti idratati.
+[diventare rosso] I bambini {diventano rossi|to go red|arrossiscono} quando vedono la maestra al supermercato.
+[diventare rosso] {È diventato rosso|to go red|È arrossito} e ha dato la colpa al vino.
+[scivolare] La saponetta {scivola|to slip}, corre, vive la sua vita.
+[scivolare] Non correre in piscina, {scivoli|to slip}! Ecco.
+[la gaffe] Ha fatto {una gaffe|a faux pas} con la regina: le ha chiesto che lavoro fa.
+[la gaffe] Mio zio colleziona {gaffe|faux pas} e tappi di bottiglia.
+[fare apposta] {Lo fai apposta|to do it on purpose}? Hai cantato solo quando dormivo.
+[fare apposta] Il gatto {ha fatto apposta|to do on purpose}: mi guardava mentre spingeva il bicchiere.
+[sussurrare] Il vento {sussurra|to whisper}, il vicino urla.
+[sussurrare] {Mi ha sussurrato|to whisper (to me)} «ti amo», o «ti chiamo»: non ho capito.
+[applaudire] {Applaudivano|to clap} tutti tranne la madre del rivale.
+[applaudire] Non {applaudire|to clap}, non è finita: ha solo respirato.
+[sprofondare] La barca di carta {è sprofondata|to sink|è affondata} dopo due metri di gloria.
+[sprofondare] Quando ho visto chi c'era dietro di me, volevo {sprofondare|to sink}.
+[sudare freddo] Alla parola «volontario» tutta la classe {sudava freddo|to break into a cold sweat}.
+[sudare freddo] {Ho sudato freddo|to break into a cold sweat} fino all'ultimo rigore.
+[riderci sopra] Meglio {riderci sopra|to laugh it off}: il parrucchiere non ha più capelli da tagliare.
+[riderci sopra] {Ci abbiamo riso sopra|to laugh it off} tutti, tranne chi portava la torta.
+
+### Ripasso
+[56.evitare] Da quel giorno {evito|to avoid} i microfoni e i gamberetti.
+[55.il ritratto] Ho detto «che bel nonno!»: era {il ritratto|the portrait} di sua moglie.
+[54.vergognarsi di] {Mi vergognavo di|to be ashamed of} aver riso, ma aveva la parrucca al contrario.
+[52.inciampare] {Sono inciampata/Sono inciampato|to trip} nel velo della sposa e l'abito è rimasto a me.
+[39.abbracciare] {Ho abbracciato|to hug} da dietro uno sconosciuto con la giacca di mio marito.
+[33.inoltrare] Per sbaglio {ho inoltrato|to forward} la barzelletta al direttore.

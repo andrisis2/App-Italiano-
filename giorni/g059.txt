@@ -1,0 +1,201 @@
+# Giorno 59
+img: garda
+minuti: 30
+
+## Grammatica: Se potessi, verrei
+sotto: Il periodo ipotetico: le ipotesi possibili
+
+### Regola
+### Due tipi di *se*
+| | *se…* | conseguenza |
+|---|---|---|
+| **reale** (succede davvero) | presente o futuro | presente, futuro, imperativo |
+| | *Se **piove**,* | ***resto** a casa.* |
+| **possibile o immaginario** | **congiuntivo imperfetto** | **condizionale presente** |
+| | *Se **avessi** tempo,* | ***verrei**.* |
+
+Esattamente come in spagnolo: «si **tuviera** tiempo, **vendría**». E in inglese: «if I had time, I would come».
+---
+### L'errore che fanno tutti
+Il condizionale **non** va mai accanto a *se*:
+
+- ~~Se avrei tempo~~ → *Se **avessi** tempo*
+- ~~Se potrei~~ → *Se **potessi***
+
+I bambini italiani imparano una filastrocca: il congiuntivo dopo il *se*, il condizionale dopo la virgola. L'ordine può cambiare: *Verrei, **se avessi** tempo*.
+
+E mai il congiuntivo **presente** dopo *se*: ~~se io sia ricco~~ → *se **fossi** ricco*.
+---
+### Consigli e richieste
+- ***Se fossi in te**, accetterei.* (= al tuo posto) — in spagnolo «si fuera tú»
+- ***Se potesse** aiutarmi, le sarei grata.*
+- ***E se** andassimo al mare?* (= una proposta)
+- ***Se solo** avessi vent'anni!*
+
+> C'è un *se* che accetta il condizionale: quello delle domande indirette. *Non so **se verrebbe**.* Lì *se* non fa un'ipotesi: vuol dire «sì o no?».
+
+### Punti
+se: Dopo *se* immaginario: **congiuntivo imperfetto**: *se avessi, se potessi*.
+cons: La conseguenza: **condizionale presente**: *verrei, sarebbe*.
+reale: Ipotesi **reale**: *se piove, resto; se pioverà, resterò*.
+irr: Le forme difficili: *se fossi, se dessi, se stessi, se facessi*.
+modi: Formule: *se fossi in te…, e se andassimo…?*
+sono: *Non so se…* = sì o no? Qui il *se* non fa un'ipotesi: *non so se paga, se pagherà, se pagherebbe*.
+
+### Frasi
+[se] Se {avessi|(io) avere} un milione, comprerei il silenzio del vicino.
+[cons] Se guadagnassi di più, {spenderei|(io) spendere} di più: sono una persona coerente.
+[se] Se i soldi {crescessero|crescere} sugli alberi, avrei un balcone ricchissimo.
+[reale] Se spendi tutto il primo del mese, il due {mangi/mangerai|(tu) mangiare} da tua madre.
+[modi] Se {fossi|(io) essere} in te, non comprerei il terzo tostapane.
+[cons] Se fossimo ricchi, {avremmo|(noi) avere} gli stessi problemi, ma in piscina.
+[se] Che cosa faresti se {trovassi|(tu) trovare} un portafoglio pieno?
+[sono] Non so se il direttore ci {farà/fa/farebbe|fare} credito: ha visto il conto.
+[irr] Se tu {facessi|fare} la lista della spesa, compreremmo solo quello che manca.
+[reale] Se {trovi|(tu) trovare} un centesimo per terra, raccoglilo: porta fortuna, dicono.
+[modi] E se {vendessimo|(noi) vendere} la macchina e comprassimo due asini?
+[cons] Se smettessi di fumare, in un anno {risparmieresti|(tu) risparmiare} duemila euro.
+[se] Mio nonno dormirebbe meglio se la banca non {avesse|avere} le finestre così grandi.
+[irr] Se Carlo mi {desse|dare} i soldi che mi deve, lo inviterei a cena con i suoi soldi.
+[cons] Se la felicità si comprasse a rate, io {pagherei|(io) pagare} fino al 2070.
+[reale] Se la bolletta {arriverà/arriva|arrivare} anche questo mese, fingeremo di esserci trasferiti.
+
+### Riserva
+[se] Se {cucinassi|(io) cucinare} a casa, risparmierei, ma i vicini chiamerebbero i pompieri.
+[se] Cambierebbero vita, se {potessero|(loro) potere}, ma domani hanno il dentista.
+[se] Se le scarpe {parlassero|parlare}, le mie chiederebbero una pensione.
+[se] Se voi {metteste|mettere} via dieci euro a settimana, a Natale avreste cinquecento euro.
+[se] Che bello se la spesa {si facesse|farsi} da sola!
+[se] Se {vincessi|(tu) vincere} alla lotteria, me lo diresti? Quel silenzio non mi piace.
+[cons] Se il caffè costasse cinque euro, gli italiani {farebbero|fare} la rivoluzione.
+[cons] Se tu leggessi gli scontrini, {piangeresti|piangere} anche per il prezzemolo.
+[cons] {Vivremmo|(noi) vivere} in centro, se l'affitto non fosse uno scherzo crudele.
+[cons] Mia sorella {sarebbe|essere} milionaria, se le scuse si vendessero.
+[cons] Se vi prestassi cento euro, quando li {rivedrei|(io) rivedere}?
+[irr] Se {fossimo|(noi) essere} formiche, avremmo già le provviste per l'inverno.
+[irr] Se tu {stessi|stare} attento alle offerte, non avremmo diciotto shampoo.
+[irr] Se vi {dicessi|(io) dire} quanto l'ho pagato, non mi parlereste più.
+[irr] Se tutti {bevessero|bere} l'acqua del rubinetto, risparmieremmo soldi, plastica e scale.
+[irr] Se il divano {fosse|essere} mio, non ci mangeresti sopra gli spaghetti.
+[reale] Se {vai|(tu) andare} al mercato alle due, la frutta costa la metà.
+[reale] Se non paghi la multa entro cinque giorni, {aumenta/aumenterà|aumentare}.
+[reale] Se hai bisogno di un prestito, {chiedi|(tu) chiedere} a zia Pia, ma porta i pasticcini.
+[reale] Se {apri|(tu) aprire} quel salvadanaio, tuo figlio chiama l'avvocato.
+[reale] Se i prezzi salgono ancora, {torneremo/torniamo|(noi) tornare} al baratto: due uova, un taglio di capelli.
+[modi] Se fossi in Lei, signora, {chiederei|(io) chiedere} un altro parere, e un altro idraulico.
+[modi] E se per un mese non {comprassimo|(noi) comprare} niente? «E il formaggio?»
+[modi] Se {fossimo|(noi) essere} in voi, terremmo i gioielli lontano dalla gazza.
+[modi] Se solo {avessi|(io) avere} un euro per ogni volta che dici «è l'ultimo»!
+[modi] Le sarei grata se mi {rispondesse|(Lei) rispondere} entro lunedì, o entro la pensione.
+[sono] Mi chiedo se un materasso {costi/costa|costare} davvero come una moto.
+[sono] Non so se {hai notato/abbia notato|(tu) notare, prima}, ma viviamo di pane e sconti.
+[sono] Chiedigli se {accetta|accettare} le carte, o solo i complimenti.
+[sono] Non ricordo se {ho pagato|(io) pagare, prima} o se sono scappata.
+[sono] Dimmi se {vieni|(tu) venire} al mercato, i pomodori non aspettano.
+
+### Ripasso
+[58.paora] Pensavo che il direttore della banca {fosse|essere, in quel momento} più alto dei suoi interessi.
+[58.papri] Mia madre credeva che io {avessi risparmiato|risparmiare, prima} qualcosa. Che tenera.
+[57.dopo] Pensavo che quei pantaloni mi {sarebbero durati|durare, dopo} dieci anni: dieci giorni.
+[54.vorr] Vorrei che la settimana {avesse|avere} due stipendi e un solo lunedì.
+[50.imp] Basta che tu {spenda|spendere} meno di quello che guadagni: facile, no?
+[42.des] Ci {piacerebbe|piacere} vivere di rendita, o almeno di pasta.
+[39.pl] A fine mese mi {restano|restare} tre monete e molta dignità.
+[35.quant] Di soldi {ne} parlano tutti, li vedono in pochi.
+
+## Parole: Soldi e risparmio
+sotto: Come arrivare a fine mese, e forse al primo
+
+### Elenco
+risparmiare | to save (money) | verbo | *Risparmiare soldi, tempo, energia*. In inglese «to save» fa tutto; in italiano *salvare* si fa con una vita, o con un file.
+arrivare a fine mese | to make ends meet | espressione | Con i soldi che bastano fino allo stipendio dopo.
+spendere | to spend (money) | verbo | *Spendere **per** i vestiti*. Il tempo di solito si *passa*: *passare un'ora al mare*. Participio *speso*.
+la spesa | expense; shopping | nome | *Fare la spesa* = comprare da mangiare. *Le spese* = quello che si paga.
+gratis | free (of charge) | avverbio | Non cambia mai. Come aggettivo: *gratuito*. Se sei libero, sei *libero*, non *gratis*.
+valere | to be worth | verbo | *Quanto vale?* Participio *valso*. *Il valore* è il nome.
+costare un occhio della testa | to cost an arm and a leg | espressione | In spagnolo «costar un ojo de la cara»: quasi uguale!
+essere al verde | to be broke | espressione | Non avere più un soldo. Dicono che le candele di una volta avessero il fondo verde.
+tirare avanti | to get by | espressione | *Come va? Si tira avanti.*
+la bolletta | bill (electricity, gas, water) | nome | *Il conto* è al ristorante, *la fattura* in ufficio, *la bolletta* a casa. *Essere in bolletta* = essere al verde.
+mettere da parte | to put aside | espressione | *Mettere da parte i soldi*, o un problema.
+l'investimento | investment; road accident (hitting a pedestrian) | nome | Doppio significato pericoloso: *investire* soldi, *investire* un pedone.
+
+### Testo: Il metodo della zia Ida
+Mia zia Ida non ha mai letto un libro di economia e non è mai stata *al verde=essere al verde*. || My aunt Ida has never read an economics book and has never been broke.
+Le ho chiesto come fa. || I asked her how she does it.
+
+«Il primo del mese divido i soldi in quattro barattoli» dice. || «On the first of the month I divide my money into four jars,» she says.
+«*Bollette=la bolletta*, *spesa=la spesa*, imprevisti e pazzie.» || «Bills, food shopping, the unexpected, and madness.»
+Il quarto è il più importante: chi non *spende=spendere* niente per una pazzia, a metà mese fa una pazzia vera. || The fourth is the most important: if you spend nothing on madness, halfway through the month you do something truly mad.
+
+Regola numero due: prima *metti da parte=mettere da parte*, poi spendi. Mai il contrario. || Rule number two: first put money aside, then spend. Never the other way round.
+«Se aspettassi la fine del mese per *risparmiare*, risparmierei bottoni.» || «If I waited till the end of the month to save, I'd be saving buttons.»
+
+Regola numero tre: davanti a una vetrina, conta le ore. || Rule number three: in front of a shop window, count the hours.
+Quella borsa *costa un occhio della testa=costare un occhio della testa*? Quante ore di lavoro *vale=valere*? || Does that bag cost an arm and a leg? How many hours of work is it worth?
+Di solito la mano torna in tasca da sola. || Usually your hand goes back into your pocket by itself.
+
+E gli *investimenti=l'investimento*? «Un buon materasso e scarpe comode. In uno dei due ci passi la vita.» || And investments? «A good mattress and comfortable shoes. You spend your life in one or the other.»
+Con la pensione che ha, *tirare avanti* sarebbe già un successo. || With the pension she has, just getting by would be a success.
+Lei *arriva a fine mese=arrivare a fine mese*, e a volte anche a Parigi. || She makes ends meet, and sometimes even makes it to Paris.
+I consigli, aggiunge, sono *gratis*: il caffè lo offro io. || Advice, she adds, is free: the coffee's on me.
+
+### Scelte
+[arrivare a fine mese] Con uno stipendio solo non si arriva ___ fine mese. | a | in ; alla ; di || *Arrivare a fine mese*, senza articolo.
+[spendere] Ha ___ tutto lo stipendio in un pomeriggio. | speso | passato ; sparso ; sospeso || I soldi si *spendono*, il pomeriggio si *passa*. In inglese «to spend» fa tutto.
+[risparmiare] Se compri tre confezioni, ___ il venti per cento. | risparmi | salvi ; conservi ; riservi || *Salvare* una vita, un file. *Risparmiare* soldi.
+[essere al verde] Questo mese sono ___ verde. | al | in ; nel ; di || *Essere al verde*, e il conto *in rosso*.
+[gratis] I bambini sotto i sei anni entrano ___. | gratis | liberamente ; gratuiti ; franchi || *Entrare gratis*: è un avverbio. *L'ingresso è gratuito*: aggettivo.
+[costare un occhio della testa] Il vestito da sposa costa un ___ della testa. | occhio | dente ; capello ; orecchio || In spagnolo l'occhio è «de la cara».
+[la bolletta] È arrivata la ___ della luce: spegni tutto! | bolletta | bolla ; ricetta ; pagella || *La ricetta* dal medico o in cucina, *la pagella* a scuola.
+[mettere da parte] Ogni mese metto ___ parte cinquanta euro. | da | in ; a ; di || *Mettere da parte*.
+[valere] Quella vecchia lampada ___ una fortuna. | vale | valuta ; validità ; valida || *Vale una fortuna, non vale niente, vale la pena*.
+[l'investimento] L'istruzione è il migliore ___ che tu possa fare. | investimento | inseguimento ; vestito ; rivestimento || *L'inseguimento* è quello della polizia.
+
+### Frasi
+[risparmiare] Per {risparmiare|to save (money)} andiamo in vacanza sul balcone, vista cortile.
+[arrivare a fine mese] Se {arriviamo a fine mese|to make ends meet}, festeggiamo con il tonno.
+[spendere] {Ho speso|to spend} dieci euro in parcheggio per comprare un limone.
+[la spesa] Ho fatto {la spesa|the (food) shopping} con la fame: abbiamo sei tipi di formaggio.
+[gratis] L'assaggio è {gratis|free|gratuito}, il quinto assaggio un po' meno.
+[valere] Un amico con il furgone {vale|to be worth} oro.
+[costare un occhio della testa] Le ciliegie a gennaio {costano un occhio della testa|to cost an arm and a leg}.
+[essere al verde] {Sono al verde|to be broke}: il gelato lo guardo e basta.
+[tirare avanti] Con due lavori e un orto {tirano avanti|to get by} in sei.
+[la bolletta] Quando arriva {la bolletta|the bill} del gas, il nonno indossa il cappotto in salotto.
+[mettere da parte] {Ha messo da parte|to put aside} tremila euro in monete da due.
+[l'investimento] Quel frigorifero è stato {un buon investimento|a good investment}: ha visto tre divorzi.
+
+### Riserva
+[risparmiare] {Abbiamo risparmiato|to save (money)} sull'albergo e speso tutto in antidolorifici.
+[risparmiare] {Risparmia|(tu) to save (your)} il fiato, non mi convinci.
+[arrivare a fine mese] Non {arriva a fine mese|to make ends meet}, ma il cane mangia salmone.
+[arrivare a fine mese] È difficile {arrivare a fine mese|to make ends meet} quando il mese è di trentuno giorni.
+[spendere] {Spende|to spend} più per i capelli che per l'affitto, e si vede.
+[spendere] Non {spendere|to spend} tutto in caramelle, compra anche il pane.
+[la spesa] Le {spese|expenses} impreviste sono le più puntuali.
+[la spesa] Ogni sabato fa {la spesa|the (food) shopping} per la vicina del quinto piano.
+[gratis] Nessuno lavora {gratis|for free|gratuitamente}, a parte le nonne.
+[gratis] Il wi-fi è {gratis|free|gratuito}, la presa per il telefono due euro.
+[valere] Il quadro non {valeva|to be worth} niente, il chiodo sì: era del Settecento.
+[valere] Quanto {vale|to be worth} un tramonto? Al ristorante sul mare, dodici euro in più.
+[costare un occhio della testa] Il dentista {costa un occhio della testa|to cost an arm and a leg}, e comincia dai denti.
+[costare un occhio della testa] La borsa le {è costata un occhio della testa|to cost an arm and a leg}, e dentro c'è solo lo scontrino.
+[essere al verde] Dopo i regali {siamo al verde|to be broke} fino a Carnevale.
+[essere al verde] Quando {era al verde|to be broke}, dipingeva i ristoratori in cambio della cena.
+[tirare avanti] Come sta la zia? «{Tira avanti|to get by}, e tira anche le orecchie.»
+[tirare avanti] Il negozio {tira avanti|to get by} grazie ai turisti che si perdono.
+[la bolletta] Le {bollette|bills} le apriamo insieme, tenendoci per mano.
+[la bolletta] Ho pagato {la bolletta|the bill} della luce, quindi stasera leggo fino a tardi.
+[mettere da parte] {Metti da parte|(tu) to put aside} una fetta per chi arriva tardi.
+[mettere da parte] {Mettiamo da parte|to put aside} l'orgoglio e chiediamo indicazioni.
+[l'investimento] Il suo ultimo {investimento|investment}: ottocento anatre di plastica.
+[l'investimento] Imparare a cucinare è {un investimento|an investment} che si mangia.
+
+### Ripasso
+[58.abbonarsi a] {Mi sono abbonata alla/Mi sono abbonato alla|to subscribe to|Mi sono iscritta alla/Mi sono iscritto alla} palestra: un modo caro di fare la doccia.
+[56.affrontare] {Affronto|to face} gli scontrini una volta al mese, con un bicchiere vicino.
+[48.la coda] Per lo sconto c'era {una coda|a queue|una fila} fino alla chiesa.
+[45.partire per] Con i soldi del vaso {siamo partiti per|to leave for} Corfù.
+[42.andare in pensione] Quando {andrò in pensione|to retire}, aprirò tutti i barattoli.
+[40.prelevare] Ha {prelevato|to withdraw} venti euro e li ha guardati a lungo.

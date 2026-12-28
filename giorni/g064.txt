@@ -1,0 +1,194 @@
+# Giorno 64
+img: sangimignano
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: L'ottava tappa: tutto il congiuntivo
+
+### Regola
+### I quattro tempi
+| Verbo principale | Adesso o dopo | Prima |
+|---|---|---|
+| **presente**: *credo che* | *dorma* | *abbia dormito* |
+| **passato**: *credevo che* | *dormisse* | *avesse dormito* |
+
+*Vorrei che, magari, come se*: solo la seconda riga. *Credevo che* + futuro nel passato: *sarebbe venuto*.
+---
+### Le tre ipotesi
+| | *se…* | conseguenza |
+|---|---|---|
+| succede | *Se **piove*** | ***resto*** |
+| immagino | *Se **avessi** tempo* | ***verrei*** |
+| non è successo | *Se **avessi saputo*** | ***sarei venuta*** |
+
+Misto: *Se **avessi dormito** ieri, oggi **starei** meglio.*
+
+Mai il condizionale dopo *se*: ~~se avrei~~.
+---
+### Con che cosa **non** va
+*So che, è vero che, anche se, siccome, forse, quando, appena, finché, dimmi* → **indicativo**.
+
+Stesso soggetto → **infinito**: *Credo **di** avere, voglio **andare**, prima **di** uscire*.
+
+> Ultimo controllo, in tre secondi: **chi** (una persona o due?), **quando** (prima, adesso, dopo?), **quanto sono sicura**?
+
+### Punti
+pres: Principale al **presente**: *credo che dorma, che abbia dormito*.
+pass: Principale al **passato**: *credevo che dormisse, che avesse dormito*.
+ip2: Immagino: *se **avessi**, **verrei***.
+ip3: Non è successo: *se **avessi saputo**, **sarei venuta***.
+des: *Vorrei che, magari, come se* + **imperfetto** o **trapassato**.
+ind: Certezza, *anche se, quando, forse*: **indicativo**; stessa persona: **infinito**.
+
+### Frasi
+[pres] Credo che la farmacista {ricordi|ricordare} tutti i miei raffreddori per nome.
+[pass] Pensavo che lo sciroppo {fosse|essere, in quel momento} dolce: sapeva di armadio.
+[ip2] Se {bevessi|(tu) bere} più acqua, non avresti bisogno di me, dice il cartello.
+[ip3] Se {avessi letto|(io) leggere, prima} il foglietto, non avrei guidato il trattore.
+[des] Tossisce come se {volesse|volere} vincere un premio.
+[ind] Anche se {sto|(io) stare} benissimo, entro sempre: profuma di menta.
+[pass] Il dottore temeva che il paziente {avesse preso|prendere, prima} le gocce del cane.
+[ip2] Se la medicina avesse un buon sapore, i bambini {si ammalerebbero|ammalarsi} apposta.
+[pres] Bisogna che Lei {prenda|prendere} una compressa dopo i pasti, non al posto dei pasti.
+[des] Vorrei che questo naso {appartenesse|appartenere} a un altro, almeno fino a domenica.
+[ip3] Se non fossi uscita con i capelli bagnati, {avrei|(io) avere, oggi} ancora la voce.
+[ind] Quando {finirà/finisce|finire} l'inverno, i fazzoletti saranno finiti da un pezzo.
+[pres] È strano che il cerotto {resista|resistere} alla doccia ma non al bambino.
+[pass] Era meglio che voi {chiamaste|chiamare} il medico, invece dello zio.
+[ind] Penso {di avere|di + avere} la febbre, ma il termometro non è d'accordo.
+[ip3] Se {fossi arrivata/fossi arrivato|(io) arrivare, prima} cinque minuti fa, avrei trovato aperto.
+
+### Riserva
+[pres] Spero che il vaccino non {faccia|fare} male: guardo il poster della vacca.
+[pres] Non credo che la nonna {abbia preso|prendere, prima} la pillola: è sotto il centrino.
+[pres] È possibile che voi {siate|essere} allergici al lunedì.
+[pres] Può darsi che il cane {abbia mangiato|mangiare, prima} le vitamine: corre da ieri.
+[pres] Tenete le medicine in alto, prima che i bambini le {trovino|trovare}.
+[pass] Credevo che in farmacia {vendessero|vendere, in quel momento} solo medicine, e ho comprato delle ciabatte.
+[pass] La mamma voleva che io {dormissi|dormire} con il maglione, la sciarpa e l'aglio.
+[pass] Non sapevo che la nonna {avesse lavorato|lavorare, prima} in farmacia: ecco perché leggeva quelle calligrafie.
+[pass] Era incredibile che nessuno {si fosse accorto|accorgersi, prima} della febbre: scottava anche la sedia.
+[pass] Il medico sperava che voi {smetteste|smettere} di fumare; voi speravate che smettesse lui di parlare.
+[ip2] Se lo zenzero {guarisse|guarire} tutto, mia zia sarebbe immortale.
+[ip2] Se i medici scrivessero meglio, i farmacisti {si annoierebbero|annoiarsi}.
+[ip2] Se {potessi|(io) potere} scegliere una malattia, sceglierei quella dove si mangia gelato.
+[ip2] Che cosa {faresti|(tu) fare} se il cane avesse la tosse?
+[ip2] Se tu {stessi|stare} a letto due giorni, il mondo andrebbe avanti lo stesso.
+[ip3] Se {avessimo comprato|(noi) comprare, prima} i cerotti, non useremmo il nastro adesivo.
+[ip3] Se non avesse starnutito, il ladro non {l'avrebbero scoperto|scoprire (loro) + il ladro}.
+[ip3] Se {ti fossi messo/ti fossi messa|(tu) mettersi, prima} la crema, oggi non saresti un gambero.
+[ip3] Se il farmacista non mi avesse sorriso, {avrei comprato|(io) comprare} solo le aspirine.
+[ip3] Se avessi ascoltato la nonna, {mi sarei coperta/mi sarei coperto|(io) coprirsi} e adesso canterei.
+[des] Magari {esistesse|esistere} uno sciroppo contro i parenti!
+[des] Mi piacerebbe che la sala d'attesa {avesse|avere} riviste di questo secolo.
+[des] Mi guarda come se {avessi inventato|(io) inventare, prima} il mal di testa.
+[des] Vorrei che qualcuno mi {portasse|portare} un brodo e poi se ne andasse in silenzio.
+[des] Magari {avessi dormito|(io) dormire, prima} otto ore! Ne ho dormite otto in tutta la settimana.
+[ind] Forse {è|essere} solo stanchezza, forse è lunedì.
+[ind] So che le vitamine {fanno|fare} bene, ma le ciliegie sono più simpatiche.
+[ind] Prima {di prendere|di + prendere} qualsiasi cosa, chieda al medico o al farmacista.
+[ind] Dimmi dove ti {fa|fare} male, e non dire «dappertutto».
+[ind] Siccome la farmacia {è|essere} chiusa, andiamo a quella di turno, a venti chilometri.
+
+### Ripasso
+[63.quando] Appena {ti sentirai/ti senti|(tu) sentirsi} meglio, restituiscimi la borsa dell'acqua calda.
+[62.ind] Non capisco perché il foglietto {sia/è|essere} più grande del letto.
+[62.inf] Non so quale sciroppo {scegliere|scegliere}: fragola o tristezza?
+[61.che] Che {entri|(lui) entrare} il prossimo! E si metta la mascherina.
+[59.reale] Se la tosse {continua|continuare}, torni dal medico.
+[55.sup] È la medicina più amara che io {abbia mai preso|mai prendere, prima}.
+[44.imp] {Agiti|agitare} bene la bottiglia prima dell'uso, signora. La bottiglia, non il marito.
+[28.dur] Le gocce si prendono {durante|durante o mentre?} i pasti.
+
+## Parole: In farmacia
+sotto: Tre volte al giorno, lontano dai pasti
+
+### Elenco
+la compressa | tablet, pill | nome | Anche *la pastiglia, la pillola*. *Una compressa al giorno*.
+lo sciroppo | syrup | nome | *Lo sciroppo per la tosse*, e quello di menta nell'acqua.
+il foglietto illustrativo | leaflet (in medicine box) | nome | Nel parlato: *il bugiardino*, piccolo bugiardo. Bellissima parola.
+il raffreddore | cold | nome | *Avere il raffreddore, essere raffreddato*. Con *l'influenza* c'è la febbre.
+la pomata | ointment, cream | nome | *Mettere una pomata sulla schiena*.
+l'effetto collaterale | side effect | nome | Plurale: *gli effetti collaterali*. Da leggere seduti.
+senza ricetta | without prescription, over the counter | espressione | *La ricetta* è quella del medico, qui.
+le gocce | drops | nome | *Venti gocce in un po' d'acqua*. *La goccia che fa traboccare il vaso* = l'ultima di troppe cose.
+il termometro | thermometer | nome | *Misurare la febbre* o *provare la febbre*.
+bruciare | to burn, to sting | verbo | *Mi brucia la gola. Brucia un po'* dice il medico, e mente.
+il fazzoletto | handkerchief, tissue | nome | *Un pacchetto di fazzoletti*. In spagnolo «pañuelo».
+la farmacia di turno | duty chemist's | nome | Quella aperta di notte e la domenica. *Essere di turno*.
+
+### Testo: Qualcosa per dormire
+@Farmacista: Buonasera. Dica. || Good evening. How can I help?
+@Signora: Finalmente! La mia era chiusa. Lei è la *farmacia di turno=la farmacia di turno*, vero? || At last! Mine was closed. You're the duty chemist's, aren't you?
+@Farmacista: Fino alle otto di domattina, purtroppo per me. || Until eight tomorrow morning, sadly for me.
+@Signora: Ho il *raffreddore=il raffreddore*, mi *brucia=bruciare* la gola e ho finito i *fazzoletti=il fazzoletto* nel 2019. || I've got a cold, my throat's burning and I ran out of tissues in 2019.
+@Farmacista: Febbre? || Any fever?
+@Signora: Non so, il *termometro=il termometro* l'ha usato mio figlio per la minestra. || I don't know, my son used the thermometer for the soup.
+@Farmacista: Prende altre medicine? È allergica a qualcosa? || Are you taking any other medicines? Are you allergic to anything?
+@Signora: Una *pomata=la pomata* per la schiena. E sono allergica a mio cognato, ma vive lontano. || An ointment for my back. And I'm allergic to my brother-in-law, but he lives far away.
+@Farmacista: Allora: queste *compresse=la compressa* sono *senza ricetta*, una dopo i pasti. E lo *sciroppo=lo sciroppo* la sera. || Right: these tablets don't need a prescription, one after meals. And the syrup in the evening.
+@Signora: Non erano meglio le *gocce=le gocce*? Mia madre voleva sempre che prendessimo le gocce. || Wouldn't drops be better? My mother always wanted us to take drops.
+@Farmacista: Sua madre aveva il suo metodo. Legga il *foglietto illustrativo=il foglietto illustrativo*, e se tra tre giorni non passa, vada dal medico. || Your mother had her own method. Read the leaflet, and if it hasn't gone in three days, see your doctor.
+@Signora: *Effetti collaterali=l'effetto collaterale*? || Side effects?
+@Farmacista: Può dare sonnolenza. || It may cause drowsiness.
+@Signora: Magari! Me ne dia due. || If only! I'll take two.
+
+### Scelte
+[la farmacia di turno] Di notte è aperta solo la farmacia ___ turno. | di | a ; in ; da || *Di turno*: la farmacia, il medico, il collega triste.
+[bruciare] Mi ___ gli occhi: chi taglia le cipolle? | bruciano | spengono ; accendono ; bollono || *Bruciano gli occhi, la gola*. *Scotta* la pentola, o la fronte con la febbre.
+[il raffreddore] Ho ___ il raffreddore sotto la pioggia. | preso | fatto ; messo ; raccolto || *Prendere il raffreddore, prendere freddo*.
+[il termometro] Prova la ___ e poi decidiamo. | febbre | calore ; tosse ; scottatura || *Provare la febbre, misurare la febbre*. *Avere la febbre **a** trentotto*.
+[le gocce] Quella telefonata è stata la ___ che ha fatto traboccare il vaso. | goccia | gocciola ; lacrima ; pioggia || *La goccia che fa traboccare il vaso*. In spagnolo «la gota que colma el vaso».
+[lo sciroppo] Un cucchiaio di sciroppo tre volte ___ giorno. | al | il ; per ; nel || *Tre volte **al** giorno, una volta **alla** settimana*.
+[la pomata] Metta la pomata e faccia un ___ leggero. | massaggio | messaggio ; passaggio ; assaggio || *Un massaggio* si fa con le mani, *un messaggio* con il telefono.
+[la compressa] Una compressa ___ i pasti, con molta acqua. | dopo | dietro ; indietro ; dopodomani || *Prima dei pasti* ma *dopo i pasti*, senza preposizione.
+[l'effetto collaterale] Le gocce fanno ___ dopo mezz'ora. | effetto | affetto ; efficace ; difetto || *Fare effetto* = funzionare. *L'affetto* fa effetto, ma è un'altra cosa.
+[senza ricetta] Mi dispiace, questo non posso darglielo senza ___. | ricetta | ricevuta ; prescritto ; cassetta || *La ricetta* del medico. *La ricevuta* è quella del pagamento.
+
+### Frasi
+[la compressa] Il gatto ha sputato {la compressa|the tablet|la pastiglia/la pillola} per la quinta volta, guardandomi.
+[lo sciroppo] Lo {sciroppo|syrup} sa di fragola triste.
+[il foglietto illustrativo] Dopo aver letto {il foglietto illustrativo|the leaflet|il bugiardino} aveva tutti i sintomi.
+[il raffreddore] Il {raffreddore|cold} passa in una settimana con le medicine, e in sette giorni senza.
+[la pomata] Ha scambiato {la pomata|the ointment} per il dentifricio.
+[l'effetto collaterale] Unico {effetto collaterale|side effect}: canta.
+[senza ricetta] La cioccolata si vende ancora {senza ricetta|without prescription}, per fortuna.
+[le gocce] Venti {gocce|drops} prima di dormire: alla quindicesima dormivo.
+[il termometro] Il {termometro|thermometer} segna quaranta: era nel tè.
+[bruciare] «{Brucia|to sting} un po'» ha detto l'infermiera, che non aveva un taglio nel dito.
+[il fazzoletto] Mio nonno faceva un nodo al {fazzoletto|handkerchief} e poi non sapeva perché.
+[la farmacia di turno] Alle tre di notte nella {farmacia di turno|duty chemist's} si incontra tutto il quartiere, in pigiama.
+
+### Riserva
+[la compressa] Spezza {la compressa|the tablet|la pastiglia/la pillola} a metà, e la metà anche.
+[la compressa] Le {compresse|tablets|pastiglie/pillole} blu di mattina, le rosse di sera, o il contrario.
+[lo sciroppo] Un cucchiaio di {sciroppo|syrup} per te, uno per l'orso.
+[lo sciroppo] D'estate acqua, ghiaccio e {sciroppo|syrup} di menta.
+[il foglietto illustrativo] Il {foglietto illustrativo|leaflet|bugiardino} non rientra mai nella scatola, è fisica.
+[il foglietto illustrativo] Legge {il foglietto illustrativo|the leaflet|il bugiardino} ad alta voce, come un romanzo.
+[il raffreddore] Con questo {raffreddore|cold} non sento l'odore, quindi lascia pure cucinare tuo marito.
+[il raffreddore] Ha {il raffreddore|a cold} e si comporta come un imperatore morente.
+[la pomata] La {pomata|ointment} puzza così tanto che il dolore scappa.
+[la pomata] Ti serve {una pomata|an ointment} o una scusa per non fare i piatti?
+[l'effetto collaterale] Tra gli {effetti collaterali|side effects} c'è «voglia improvvisa di verità».
+[l'effetto collaterale] L'amore non ha {effetti collaterali|side effects}, è un effetto collaterale.
+[senza ricetta] Posso averlo {senza ricetta|without prescription}, o devo tossire davanti al medico?
+[senza ricetta] I consigli della suocera arrivano {senza ricetta|without prescription}, e senza richiesta.
+[le gocce] Una {goccia|drop} dopo l'altra, il rubinetto mi parla.
+[le gocce] Le {gocce|drops} per gli occhi finiscono sempre sul naso.
+[il termometro] Ha messo {il termometro|the thermometer} vicino alla lampada per non andare a scuola.
+[il termometro] Abbiamo tre {termometri|thermometers} e nessuno è d'accordo.
+[bruciare] Mi {brucia|to burn} la gola da quando ho cantato con voi.
+[bruciare] {Hai bruciato|to burn} l'acqua? Come si fa a bruciare l'acqua?
+[il fazzoletto] Al cinema porta sempre {i fazzoletti|the tissues}, anche per le commedie.
+[il fazzoletto] Un {fazzoletto|handkerchief} di seta, una lettera e una chiave: la mia eredità.
+[la farmacia di turno] Dov'è {la farmacia di turno|the duty chemist's}? Dopo la chiesa, dietro la fila.
+[la farmacia di turno] Mio cugino ha conosciuto la moglie alla {farmacia di turno|duty chemist's}: tossivano a tempo.
+
+### Ripasso
+[63.accogliere] La farmacista {accoglie|to welcome} tutti con lo stesso sorriso e lo stesso termometro.
+[62.verificare] Prima di mescolare le medicine {verifica|(tu) to check|controlla} con il farmacista.
+[60.la colpa] Se starnutisco, è {colpa|fault} del gatto, o dell'amore.
+[57.sussurrare] {Ha sussurrato|to whisper} il nome della pomata, e il farmacista l'ha gridato.
+[56.il respiro] Faccia {un respiro|a breath} profondo. Non così profondo, signora, siamo in tanti.
+[6.contagioso] È {contagioso|contagious}? «Solo se mi abbracci.»
