@@ -3,7 +3,7 @@
 Advanced Italian for English speakers: a static PWA (one `index.html` + `knowledge.json`, `corso.json` and `giorni.json`),
 live at **https://andrisis2.github.io/App-Italiano-/**.
 
-- **Un giorno alla volta**: the daily path (three trial days so far). Every day one grammar rule with twenty sentences to
+- **Un giorno alla volta**: the daily path, 96 days in twelve stages from B2 towards C1. Every day one grammar rule with twenty sentences to
   complete from memory, and a dozen new words with a text, hard collocation questions and gaps. A solved sentence never comes back.
 - **Un anno in Italia**: a 365-day course from B2 to C1+. Every day a true story from one of the twenty
   regions, its grammar, real expressions, exercises and six sentences to build in Italian; every seventh

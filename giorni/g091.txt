@@ -1,0 +1,198 @@
+# Giorno 91
+img: valdorcia
+minuti: 30
+
+## Grammatica: Accanto a te, senza di me
+sotto: Preposizioni: le eccezioni e le locuzioni
+
+### Regola
+### Il verbo sceglie la sua preposizione
+| preposizione | verbi |
+|---|---|
+| ***a*** | *pensare a, credere a* (una storia)*, partecipare a, assistere a, giocare a, tenere a, abituarsi a* |
+| ***di*** | *parlare di, ricordarsi di, dimenticarsi di, avere bisogno di, accorgersi di, innamorarsi di, ridere di* |
+| ***da*** | *dipendere da, difendersi da, allontanarsi da* |
+| ***in*** | *credere in* (Dio, te)*, consistere in* |
+| ***con*** | *arrabbiarsi con, congratularsi con* |
+
+In spagnolo «soñar **con**, pensar **en**, enamorarse **de**»: in italiano *sognare* **senza niente** (o *sognare **di** + infinito*), *pensare **a***, *innamorarsi **di***.
+
+E senza preposizione, in italiano: *cercare qualcosa, aspettare qualcuno, ascoltare qualcuno, guardare qualcuno, salutare qualcuno*.
+---
+### Locuzioni: due o tre parole
+- con ***a***: *accanto **a**, vicino **a**, di fronte **a**, davanti **a**, in mezzo **a**, in cima **a**, insieme **a**, fino **a**, intorno **a***
+- con ***di***: *prima **di**, a causa **di**, invece **di**, al posto **di**, per mezzo **di**, nei confronti **di***
+- con ***da***: *lontano **da**, a partire **da***
+- da sole: *dietro la casa, lungo il fiume, durante la notte*
+---
+### Prima di «me, te, lui, lei…» arriva un *di*
+*senza **di** te, dopo **di** me, dietro **di** lui, verso **di** noi, su **di** lei, contro **di** voi, fra **di** noi, sotto **di** me*
+
+Con i nomi, invece, no: *senza zucchero, dopo Marta, contro il muro*.
+
+### Punti
+verba: Verbo + ***a***: *pensare a, partecipare a, giocare a*.
+verbd: Verbo + ***di*** o ***da***: *innamorarsi di, dipendere da*.
+verb0: Senza niente: *sognare, cercare, aspettare qualcuno*; e *credere in, congratularsi con*.
+loca: Locuzioni con ***a***: *accanto a, in cima a*.
+locd: Locuzioni con ***di*** e ***da***: *a causa di, lontano da*.
+pron: ***Di*** davanti a *me, te, lui…*: *senza di te*.
+
+### Frasi
+[verba] Cammino e penso {a|preposizione} una sola cosa: il pranzo.
+[loca] In cima {alla|preposizione + articolo} montagna c'è una croce, e un signore che vende calzini.
+[pron] Senza {di|preposizione} te questo zaino sarebbe più leggero, e io più triste.
+[verbd] Il mio umore dipende {dalle|preposizione + articolo} ginocchia.
+[locd] A causa {di|preposizione} un gregge siamo fermi da un'ora. Ci guardano loro.
+[verb0] Il materasso di casa? {L'ho sognato|(io) sognare (passato prossimo) + il materasso} stanotte, parlava piano.
+[verbd] Si è innamorata {di|preposizione} un ciclista e adesso ha il fiatone anche al telefono.
+[loca] Dormo accanto {a|preposizione} un tenore: russa in do.
+[pron] Dietro {di|preposizione} noi cammina un tale che canta da Lucca.
+[verba] Ha partecipato {a|preposizione} una marcia per la pace e ha litigato con tutti.
+[locd] Lontano {dalla|preposizione + articolo} città si sentono le stelle, e le zanzare.
+[verb0] Mi sono congratulata {con|preposizione} il cane: è arrivato primo.
+[verbd] Mi sono dimenticato {di|preposizione} tutto, tranne che del formaggio.
+[loca] La chiesa è di fronte {al|preposizione + articolo} bar, o il contrario: dipende dalla sete.
+[pron] Su {di|preposizione} lei si può contare: conta tutto, anche i gradini.
+[verba] Non credo {alle|preposizione + articolo} previsioni: porto l'ombrello e il costume.
+
+### Riserva
+[verba] Tengo molto {a|preposizione} questi calzini, abbiamo sofferto insieme.
+[verba] La sera i pellegrini giocano {a|preposizione} carte e puntano i cerotti.
+[verba] Abbiamo assistito {al|preposizione + articolo} tramonto, in piedi, con applausi.
+[verba] Non pensare {ai|preposizione + articolo} chilometri, pensa alle lasagne.
+[verba] Mi sono abituata {a|preposizione} tutto, anche al signore che prega starnutendo.
+[verbd] Ho bisogno {di|preposizione} silenzio, di una doccia e di altri piedi.
+[verbd] Il cane si difende {dalle|preposizione + articolo} oche abbassando gli occhi.
+[verbd] Nessuno si è accorto {della|preposizione + articolo} mia assenza, nemmeno io.
+[verbd] Ridono {di|preposizione} me perché saluto le mucche per nome.
+[verbd] Si è innamorato {di|preposizione} una fontana e siamo in ritardo di due giorni.
+[verb0] Credo {in|preposizione} te, ma la cartina la tengo io.
+[verb0] La felicità consiste {nel|preposizione + articolo} togliersi le scarpe.
+[verb0] Gino è in ritardo: {lo|a lui o lui?} aspettiamo noi, e lui aspetta un'illuminazione.
+[verb0] Non arrabbiarti {con|preposizione} la pioggia, ha più tempo di te.
+[verb0] La guida parla da due ore, e solo la quercia {l'ascolta|ascoltare + la guida}.
+[loca] Intorno {al|preposizione + articolo} fuoco ognuno mente sul proprio passato.
+[loca] In mezzo {al|preposizione + articolo} bosco abbiamo trovato una sedia da ufficio, girevole.
+[loca] Cammina insieme {a|preposizione} sua moglie, a tre chilometri di distanza.
+[loca] Vieni con me fino {al|preposizione + articolo} ponte, poi ti insulto e torni.
+[loca] Davanti {a|preposizione} tanta bellezza ho finito il panino in silenzio.
+[locd] Al posto {del|preposizione + articolo} cuscino uso il mio passato, cioè le mutande.
+[locd] A partire {da|preposizione} domani niente dolci. Domani, come parola, mi piace.
+[locd] Prima {della|preposizione + articolo} partenza ha pesato tutto, tranne se stesso.
+[locd] Nei confronti {delle|preposizione + articolo} capre provo un certo rispetto.
+[locd] Lontano {da|preposizione} casa anche la minestra della suocera sembra poesia.
+[pron] Dopo {di|preposizione} voi arriva sempre qualcuno che ha finito l'acqua calda.
+[pron] Un cinghiale correva verso {di|preposizione} me, o verso i miei biscotti.
+[pron] Fra {di|preposizione} noi c'è uno che non è mai partito: è il cuoco.
+[pron] Contro {di|preposizione} lei nessuno discute, ha il bastone e ottant'anni.
+[pron] Sotto {di|preposizione} me dorme un belga che ride nel sonno.
+
+### Ripasso
+[90.ess] Secondo l'oste, un santo {sarebbe passato|passare, ieri} di qui, e non avrebbe pagato.
+[89.pot] Me lo {potevi|(tu) potere, come a tavola|avresti potuto} dire che «due passi» erano trenta chilometri!
+[87.stare] A forza di camminare {sto|(io) essere o stare?} benissimo, tranne sotto le caviglie.
+[86.ri] Dopo la sosta {ripartiamo|(noi) partire, di nuovo}, il cane vota contro.
+[84.avan] Vai {avanti|continua} senza guardare giù. Ho detto senza!
+[81.lo] Le vesciche {le|le vesciche} conto la sera, invece delle pecore.
+[70.tempo] {Camminando|camminare} s'impara a perdonare, soprattutto le salite.
+[28.fa] Sono partita tre mesi {fa|preposizione o avverbio?} per un fine settimana.
+
+## Parole: In cammino
+sotto: Appunti di una che voleva solo dimagrire
+
+### Elenco
+il pellegrino | pilgrim | nome | Chi cammina verso un luogo santo, o verso il pranzo.
+l'ostello | hostel | nome | Letti a castello, una doccia, sei nazionalità, uno che russa.
+il bastone | stick, walking stick | nome | Per camminare, per i vecchi, per le mucche.
+la salita | uphill climb | nome | *In salita, in discesa.* Il contrario lo conosci dallo sci.
+il fango | mud | nome | Acqua, terra e pentimento.
+l'alba | dawn | nome | *All'alba*. Il contrario: *il tramonto*.
+la fatica | effort, tiredness | nome | *Fare fatica **a** respirare*. *Che fatica!* L'aggettivo lo conosci.
+la solitudine | loneliness, solitude | nome | In inglese due parole, in italiano una sola.
+la quercia | oak | nome | L'albero delle ghiande e dei re.
+inginocchiarsi | to kneel down | verbo | Da *ginocchio*. *In ginocchio*.
+la sosta | stop, break | nome | *Fare una sosta*. *Divieto di sosta* per le macchine.
+il timbro | stamp | nome | Quello d'inchiostro, sulla carta. E quello della voce.
+
+### Testo: Diario dei piedi
+= Giorno 1 || Day 1
+Partita *all'alba=l'alba* con uno zaino di nove chili. A mezzogiorno ho regalato il phon a una suora. || Left at dawn with a nine-kilo rucksack. By noon I'd given my hairdryer to a nun.
+
+= Giorno 3 || Day 3
+Pioggia. Il *fango=il fango* mi ha preso una scarpa e non la restituisce. || Rain. The mud took one of my shoes and won't give it back.
+Un vecchio *pellegrino=il pellegrino* con un *bastone=il bastone* intagliato mi ha detto: «La *salita=la salita* finisce sempre». Non mi ha detto quando. || An old pilgrim with a carved stick told me: «The climb always ends». He didn't tell me when.
+
+= Giorno 6 || Day 6
+*Ostello=l'ostello*, ventidue letti. Sopra di me un notaio di Bergamo, accanto a me sua madre. || Hostel, twenty-two beds. Above me a notary from Bergamo, next to me his mother.
+*Faccio fatica=la fatica* a dormire e nessuna fatica a mangiare. || I find it hard to sleep, and not at all hard to eat.
+
+= Giorno 9 || Day 9
+Oggi non ho parlato con nessuno per undici ore. || Today I didn't speak to anyone for eleven hours.
+Credevo che la *solitudine=la solitudine* fosse un vuoto. È una stanza, e c'è anche una finestra. || I thought solitude was an emptiness. It's a room, and there's even a window.
+Lunga *sosta=la sosta* sotto una *quercia=la quercia*: lei non ha fatto domande. || A long break under an oak: it asked no questions.
+
+= Giorno 14 || Day 14
+Il prete mi ha messo l'ultimo *timbro=il timbro*. || The priest gave me my last stamp.
+Davanti a me una donna *si è inginocchiata=inginocchiarsi*. Pensavo che pregasse. || In front of me a woman knelt down. I thought she was praying.
+Si allacciava una scarpa, e piangeva. Mi sono inginocchiata anch'io, e le ho tenuto il laccio. || She was tying her shoe, and crying. I knelt down too, and held the lace for her.
+
+### Scelte
+[la fatica] Faccio ___ a crederti: hai il baffo di cioccolato. | fatica | sforzo ; stanchezza ; faccia || *Fare fatica **a** + infinito* = trovare difficile.
+[la sosta] Qui c'è il divieto di ___, ma il cavallo non sa leggere. | sosta | posta ; resto ; siesta || *Divieto di sosta* = non si può parcheggiare.
+[l'alba] Ci alziamo ___ alba, si alza anche il gallo, deluso. | all' | nell' ; dell' ; sull' || *All'alba, al tramonto, a mezzogiorno*.
+[inginocchiarsi] Le ha chiesto la mano in ___, poi non riusciva a rialzarsi. | ginocchio | ginocchia ; ginocchiera ; ginocchiata || *In ginocchio, in piedi*.
+[la salita] La strada è tutta ___ salita, anche al ritorno. | in | a ; di ; su || *In salita, in discesa, in piano*.
+[il timbro] Manca il ___: senza, il santo non è valido. | timbro | tamburo ; timone ; timore || *Il timone* guida la barca, *il timore* è una paura educata.
+[la solitudine] Le piace la ___, purché ci sia compagnia. | solitudine | solitaria ; soletta ; solidarietà || *La solidarietà* è aiutarsi. *La soletta* sta dentro la scarpa.
+[l'ostello] Nell'ostello c'erano dodici ___ a castello e un solo sonno. | letti | posti ; lenzuoli ; cuscini || *Un letto a castello* = due letti, uno sopra l'altro.
+[il fango] Dopo la pioggia eravamo coperti ___ fango e di gloria. | di | del ; a ; per || *Coperto **di** fango, di neve, di baci*.
+[il bastone] Cammina ___ bastone, balla senza. | con il | al ; del ; sul || *Camminare con il bastone*.
+
+### Frasi
+[il pellegrino] Il {pellegrino|pilgrim} chiede acqua, l'oste capisce «vino», e tutti pregano meglio.
+[l'ostello] Nell'{ostello|hostel} qualcuno parla nel sonno, in sei lingue.
+[il bastone] Il {bastone|stick} del nonno indica, minaccia e cambia canale.
+[la salita] Dopo la {salita|climb} c'è una curva, e dopo la curva un'altra salita.
+[il fango] Le terme: paghi cento euro per {il fango|the mud} che mia madre lavava via gratis.
+[l'alba] L'{alba|dawn} è bellissima per chi non è ancora andato a letto.
+[la fatica] Che {fatica|effort}: ho dovuto ascoltare e annuire insieme.
+[la solitudine] Il faro è il posto giusto per {la solitudine|solitude} e per i cruciverba.
+[la quercia] La {quercia|oak} ha trecento anni e nessuna fretta.
+[inginocchiarsi] {Si è inginocchiato|to kneel down} per l'anello, che era rotolato nel tombino.
+[la sosta] Una {sosta|break} ogni ora, per guardare indietro e mangiare avanti.
+[il timbro] Ha un bel {timbro|(voice) timbre} di voce, peccato per le parole.
+
+### Riserva
+[il pellegrino] I {pellegrini|pilgrims} lasciano un sasso, io ho lasciato un tallone.
+[il pellegrino] Una {pellegrina|(female) pilgrim} di novant'anni ci ha sorpassati fischiando.
+[l'ostello] Gli {ostelli|hostels} migliori hanno il silenzio alle dieci e un gatto alle undici.
+[l'ostello] In questo {ostello|hostel} il cuscino si porta, i sogni sono già usati.
+[il bastone] Un {bastone|walking stick} da passeggio con dentro una fiaschetta: genio.
+[il bastone] Appoggiato al {bastone|stick}, il pastore ci guarda come una serie in replica.
+[la salita] In {salita|uphill climb} nessuno racconta barzellette.
+[la salita] L'ultima {salita|climb} l'ha fatta in taxi, con lo sguardo basso.
+[il fango] Il maiale nel {fango|mud} ha capito qualcosa che a noi sfugge.
+[il fango] Aveva {fango|mud} fino alle orecchie e un sorriso pulito.
+[l'alba] All'{alba|dawn} il fornaio e il ladro si salutano.
+[l'alba] Dipinge solo {albe|dawns}, si sveglia a pranzo.
+[la fatica] Fa {fatica|effort} a salire le scale, a scendere il conto no.
+[la fatica] Senza {fatica|effort} ho sollevato il problema e l'ho posato su mio fratello.
+[la solitudine] In mezzo alla folla {la solitudine|loneliness} porta i gomiti.
+[la solitudine] Combatte {la solitudine|loneliness} parlando al ficus, che ora ha un'opinione.
+[la quercia] Sotto {la quercia|the oak} il nonno dorme e la nonna decide.
+[la quercia] Dalla {quercia|oak} cadono ghiande, foglie e mio cugino.
+[inginocchiarsi] Per parlare con i bambini {si inginocchia|(lei) to kneel down}, e loro si siedono.
+[inginocchiarsi] Non {inginocchiarti|(tu) to kneel down}, il pavimento è appena cerato.
+[la sosta] Senza {sosta|stop} per nove ore: il bambino chiede ancora perché.
+[la sosta] La {sosta|stop} in autogrill è durata più del viaggio.
+[il timbro] Ci vuole un {timbro|stamp} per chiedere il permesso di avere un timbro.
+[il timbro] Mette {timbri|stamps} dappertutto, anche sulla mano della moglie.
+
+### Ripasso
+[90.la vittima] La prima {vittima|victim} del cammino è stata la crema antirughe.
+[89.non vedere l'ora di] {Non vedo l'ora di|(io) to look forward to} arrivare, così riparto.
+[88.la cicatrice] Una {cicatrice|scar} sul ginocchio: Appennino, chilometro novanta.
+[83.la valle] Dalla {valle|valley} sale il profumo del pane, e noi scendiamo.
+[52.la vescica] Ha dato un nome a ogni {vescica|blister}: questa è Teresa.
+[52.lo zaino] Nello {zaino|rucksack} porta un'anguria «per ogni evenienza».

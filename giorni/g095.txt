@@ -1,0 +1,197 @@
+# Giorno 95
+img: espresso
+minuti: 30
+
+## Grammatica: Che, di, da, se
+sotto: Costruire una frase lunga senza perdersi
+
+### Regola
+### Che o di?
+| soggetti diversi → ***che*** | stesso soggetto → ***di* + infinito** |
+|---|---|
+| *Penso **che** tu **abbia** ragione.* | *Penso **di avere** ragione.* |
+| *Spero **che venga**.* | *Spero **di venire**.* |
+| *Dice **che** Ada **è** pronta.* | *Dice **di essere** pronto.* |
+
+Se l'azione è già successa: *Credo **di aver capito**. Ammetto **di essere arrivata** tardi.*
+
+*Volere, potere, dovere, preferire*: senza niente. *Voglio **partire**.* «Quiero que vengas» = *Voglio **che** tu **venga***.
+---
+### Prima, dopo, senza, per
+| soggetti diversi | stesso soggetto |
+|---|---|
+| ***prima che** tu parta* | ***prima di** partire* |
+| ***dopo che** è partito* | ***dopo essere** partito* |
+| ***senza che** nessuno lo sappia* | ***senza** saperlo* |
+| ***perché** tu capisca* | ***per** capire* |
+
+---
+### Da, se, a
+- ***così, tanto, troppo… da / per* + infinito**: *È così stanco **da** dormire in piedi. È troppo tardi **per** cambiare.*
+- ***se*** nelle domande indirette: *Non so **se** verrà. Mi chiedo **se** sia vero.*
+- ***a* + infinito** = se: ***A** pensarci bene… **A** dire la verità…*
+
+### Punti
+di: Stesso soggetto → ***di* + infinito**: *penso di avere ragione*.
+che: Soggetti diversi → ***che***: *spero che venga*.
+mod: Il modo giusto dopo *che, prima che, senza che, perché*.
+pass: L'azione è già successa: *credo di **aver capito**, dopo **essere partito***.
+da: ***Così… da***; ***troppo… per***.
+se: ***Se*** nella domanda indiretta; ***a*** + infinito: *a pensarci bene*.
+
+### Frasi
+[di] Il tesoriere sostiene {di|una parola} aver visto i soldi, da lontano.
+[che] Mi pare {che|una parola} il verbale sia scritto in rima.
+[mod] Votiamo prima che {arrivino|arrivare} i pasticcini.
+[da] La riunione è così lunga {da|una parola} avere una sua primavera.
+[se] Non è chiaro {se|una parola} il presidente dorma o rifletta.
+[pass] Credo di {aver capito/avere capito|capire, prima di adesso}: non siamo d'accordo nemmeno sul caffè.
+[di] Propongo {di|una parola} votare con i piedi: chi è contro, esca.
+[mod] Hanno cambiato la serratura senza che nessuno se ne {accorgesse|accorgersi}, nemmeno il fabbro.
+[pass] Dopo {essere uscito|uscire}, il segretario è rientrato dalla finestra.
+[da] È troppo tardi {per|una parola} cambiare idea, ma non per cambiare sedia.
+[che] Vorrei {che|una parola} qualcuno spegnesse il signor Galli.
+[se] {A|una parola} dire la verità, sono qui per il riscaldamento.
+[mod] Parlo piano perché tutti {possano|potere} non ascoltarmi.
+[di] Il cane finge {di|una parola} prendere appunti.
+[pass] Ammettiamo di {aver mangiato/avere mangiato|mangiare, prima di adesso} la torta dell'altra riunione.
+[se] Il custode chiede {se|una parola} vogliamo dormire qui.
+
+### Riserva
+[di] Ho deciso {di|una parola} astenermi anche dal respirare vicino a Ferruccio.
+[di] Ci ha pregati {di|una parola} non applaudire quando tace.
+[di] La signora Pia minaccia {di|una parola} leggere le poesie.
+[di] Prima {di|una parola} alzare la mano, finisci il panino.
+[di] Sono convinta {di|una parola} avere ragione, e mi sto antipatica.
+[che] Il regolamento dice {che|una parola} le urla vanno a verbale.
+[che] È strano {che|una parola} abbiano scelto proprio la sala senza porte.
+[che] Dopo {che|una parola} il sindaco è uscito, abbiamo parlato di lui.
+[che] Non credo {che|una parola} una pianta possa votare, ma ha più presenze di te.
+[che] Bisogna {che|una parola} qualcuno dica al relatore del rossetto.
+[mod] Spero che nessuno {proponga|proporre} un'altra commissione.
+[mod] Siamo rimasti finché la candela non si {è spenta|spegnere (passato prossimo)|spense}, per rispetto.
+[mod] Aveva parlato due ore prima che gli {dicessero|(loro) dire} che era la stanza sbagliata.
+[mod] Dice che la proposta {è|essere} geniale: l'ha scritta lui.
+[mod] Benché {fossimo|(noi) essere} in tre, abbiamo votato in cinque modi.
+[pass] Dopo {aver letto/avere letto|leggere} il bilancio, il gatto ha lasciato la stanza.
+[pass] È stato multato per {aver riso/avere riso|ridere} al punto quattro.
+[pass] Sostiene di {essere arrivata|(lei) arrivare} puntuale, a un'altra riunione.
+[pass] Mi scuso per {aver cantato/avere cantato|cantare} durante il voto segreto.
+[pass] Nega di {aver detto/avere detto|dire} quello che ha registrato.
+[da] La sedia è tanto scomoda {da|una parola} rendere democratici tutti.
+[da] Era così emozionato {da|una parola} stringere la mano al termosifone.
+[da] Siamo troppo pochi {per|una parola} litigare bene.
+[da] Ha un tono tale {da|una parola} addormentare le cimici.
+[da] Le scuse erano troppo belle {per|una parola} essere vere.
+[se] Mi domando {se|una parola} il punto sette esista o sia una leggenda.
+[se] {A|una parola} sentire lui, l'idea dell'ascensore era sua.
+[se] Nessuno sa {se|una parola} la mozione sia passata o sia solo caduta.
+[se] {A|una parola} pensarci bene, eravamo più felici senza il proiettore.
+[se] Verifichi {se|una parola} il microfono è spento, prima di parlare di mia moglie.
+
+### Ripasso
+[94.verbo] Abbiamo {preso|«made» (participio)} una decisione, e subito un aperitivo.
+[93.art] {Il|articolo} 70% dei presenti era presente solo con il corpo.
+[92.qual] Qualora {mancasse|mancare|manchi} il numero legale, contate anche il cane.
+[91.verba] Ho partecipato {alla|preposizione + articolo} riunione in pigiama, dalla vita in giù.
+[90.rif] Secondo il verbale, il presidente {si sarebbe alzato|alzarsi, ieri} solo per il dolce.
+[88.ind] Ognuno {ha|avere} diritto a cinque minuti, la signora Pia a cinque vite.
+[84.avan] Se andiamo {avanti|continuiamo} così, il verbale lo firmano i nipoti.
+[56.pres] È necessario che tu {venga|venire}: porti le chiavi.
+
+## Parole: La riunione
+sotto: Verbale di un piccolo coro
+
+### Elenco
+l'ordine del giorno | agenda | espressione | La lista degli argomenti di una riunione. *Essere all'ordine del giorno* = succedere spesso.
+la seduta | session, meeting | nome | *Aprire, sospendere, sciogliere la seduta*. Anche dal dentista.
+proporre | to propose, to suggest | verbo | Come *porre*: *propongo, proposto*. Il nome: *la proposta*.
+approvare | to approve | verbo | *Approvare una legge, un bilancio, un fidanzato*.
+respingere | to reject | verbo | Participio *respinto*. Una proposta, un attacco, un bacio.
+all'unanimità | unanimously | espressione | Tutti d'accordo. In Italia si festeggia.
+prendere la parola | to take the floor | espressione | Cominciare a parlare in una riunione. Restituirla è difficile.
+esporre | to set out, to display | verbo | *Esporre un problema, un quadro*. Come *porre*: *esposto*.
+incaricare | to entrust, to appoint | verbo | *Incaricare qualcuno **di** fare qualcosa*. Il nome: *l'incarico*.
+sciogliere | to dissolve, to melt, to untie | verbo | *Sciolgo, sciolto*. Il ghiaccio, i nodi, le sedute.
+opporsi a | to oppose | verbo | *Mi oppongo!* = non sono d'accordo, in tribunale o in cucina.
+il tesoriere | treasurer | nome | Chi tiene i soldi, e il segreto su quanti sono.
+
+### Testo: Verbale del coro «Le Rane»
+Il giorno 12 novembre, alle ore 21, si è riunito in palestra il coro «Le Rane». || On 12 November, at 9 p.m., the choir «The Frogs» met in the gym.
+Presenti: undici. Assenti: il tenore, che è rimasto chiuso nello spogliatoio e partecipa attraverso la porta. || Present: eleven. Absent: the tenor, who has got locked in the changing room and is taking part through the door.
+
+= Punto 1 dell'*ordine del giorno=l'ordine del giorno*: il concerto di Natale || Item 1 on the agenda: the Christmas concert
+*Prende la parola=prendere la parola* la direttrice, che *espone=esporre* il problema: sappiamo una sola canzone. || The conductor takes the floor and sets out the problem: we know only one song.
+Il basso *propone=proporre* di cantarla tre volte, con cappelli diversi. || The bass suggests singing it three times, in different hats.
+La proposta è *approvata=approvare* *all'unanimità*. || The proposal is approved unanimously.
+
+= Punto 2: le divise || Item 2: the uniforms
+Il *tesoriere=il tesoriere* comunica che in cassa ci sono quattordici euro e un bottone. || The treasurer reports that there are fourteen euros and a button in the kitty.
+La proposta di comprare mantelli di velluto è *respinta=respingere*. || The proposal to buy velvet cloaks is rejected.
+La signora Elide *si oppone al=opporsi a* colore verde, «visto il nome». || Mrs Elide objects to the colour green, «given the name».
+
+= Punto 3: varie ed eventuali || Item 3: any other business
+Il tenore chiede, sempre attraverso la porta, se qualcuno abbia chiamato il custode. || The tenor asks, still through the door, whether anyone has called the caretaker.
+Si decide di *incaricare* il basso. Il basso credeva che l'avesse fatto la direttrice. || It is decided to put the bass in charge. The bass thought the conductor had done it.
+In attesa della chiave, il coro canta la canzone. Dallo spogliatoio arriva, per la prima volta, l'acuto giusto. || While waiting for the key, the choir sings the song. From the changing room comes, for the first time, the right high note.
+Si stabilisce, prima di *sciogliere* la *seduta=la seduta*, che il concerto si terrà lì. || Before the session is closed, it is agreed that the concert will be held there.
+
+### Scelte
+[prendere la parola] Quando prende la ___, i camerieri si siedono. | parola | voce ; lingua ; frase || *Prendere la parola* = cominciare a parlare.
+[incaricare] Mi hanno incaricata ___ comprare le candeline, per quarantadue persone. | di | a ; per ; da || *Incaricare qualcuno **di** + infinito*.
+[l'ordine del giorno] Al primo punto dell'ordine del ___: chi ha le chiavi? | giorno | mese ; diario ; tavolo || *L'ordine del giorno* = gli argomenti.
+[opporsi a] Mi oppongo ___ questa minestra, Vostro Onore. | a | di ; da ; per || *Opporsi **a***.
+[all'unanimità] Approvato ___ unanimità, con un solo sbadiglio. | all' | con ; dell' ; sull' || *All'unanimità* = tutti d'accordo.
+[respingere] La mia domanda è stata ___, quella del cane accettata. | respinta | spinta ; respirata ; rispettata || *Spingere → spinto, respingere → respinto*.
+[proporre] Io ___ una pausa, e poi un'altra riunione sulla pausa. | propongo | propone ; proponga ; proposto || *Porre → pongo; proporre → propongo*.
+[sciogliere] Il gelato si è ___ durante la preghiera. | sciolto | sceso ; scelto ; scosso || *Sciogliere → sciolto, scegliere → scelto*.
+[la seduta] La ___ è aperta, la finestra pure. | seduta | sedia ; sede ; sosta || *La sede* è il posto, *la sedia* è di legno, *la seduta* è l'incontro.
+[esporre] Il pittore ___ in un garage, tra due biciclette. | espone | esporta ; espande ; esplode || *Esporre* = mostrare al pubblico. *Esportare* = vendere all'estero.
+
+### Frasi
+[l'ordine del giorno] Le liti sono all'{ordine del giorno|agenda, everyday occurrence}, i baci in fondo.
+[la seduta] La {seduta|session} dal dentista è finita con un abbraccio e una fattura.
+[proporre] {Ha proposto|to suggest} il matrimonio e il menù nella stessa frase.
+[approvare] Mia madre {approva|to approve} il cappello, non la testa.
+[respingere] Il portiere {ha respinto|to push back, to reject} il pallone con il naso.
+[all'unanimità] Il gatto è stato eletto {all'unanimità|unanimously}, e non ha ringraziato.
+[prendere la parola] Quando lo zio {prende la parola|to take the floor}, noi prendiamo il cappotto.
+[esporre] {Espone|to display} i suoi trofei in bagno: tutti di briscola.
+[incaricare] {Hanno incaricato|to entrust} un piccione di portare le scuse.
+[sciogliere] Il sorriso della nonna {scioglie|to melt} anche il maresciallo.
+[opporsi a] Il bambino {si oppone a|to oppose} ogni verdura, con argomenti solidi.
+[il tesoriere] Il {tesoriere|treasurer} è partito, il tesoro pure.
+
+### Riserva
+[l'ordine del giorno] Ultimo punto all'{ordine del giorno|agenda}: perché siamo qui.
+[l'ordine del giorno] Hanno perso {l'ordine del giorno|the agenda} e finalmente hanno parlato.
+[la seduta] Durante la {seduta|session} spiritica il nonno ha chiesto gli occhiali.
+[la seduta] La {seduta|session} è sospesa, come il lampadario.
+[proporre] {Propongo|to suggest} un brindisi a chi ha lavato i bicchieri.
+[proporre] Che cosa {proponi|(tu) to suggest}, oltre a scappare?
+[approvare] Il Parlamento {ha approvato|to approve} la legge alle tre, in ciabatte.
+[approvare] La nonna non {approva|to approve} i pantaloni con i buchi: li ha cuciti.
+[respingere] {Hanno respinto|to reject} il romanzo in dodici, il tredicesimo l'ha perso.
+[respingere] Con eleganza {respinge|to reject} complimenti, inviti e broccoli.
+[all'unanimità] {All'unanimità|unanimously} abbiamo deciso che paga Bruno. Bruno era in bagno.
+[all'unanimità] La giuria, {all'unanimità|unanimously}, ha mangiato la prova.
+[prendere la parola] Il pappagallo {ha preso la parola|to take the floor} e ha rovinato due matrimoni.
+[prendere la parola] Vorrei {prendere la parola|to take the floor}, se la signora Pia la lascia.
+[esporre] L'avvocata {ha esposto|to set out} i fatti, i fatti erano imbarazzati.
+[esporre] Al mercato {espongono|to display} il pesce come gioielli.
+[incaricare] {Sono stata incaricata|(io) to be entrusted (passivo)} di sorridere ai creditori.
+[incaricare] Nessuno {ha incaricato|to appoint} il nonno di dirigere il traffico, eppure.
+[sciogliere] {Si è sciolta|to melt|Si è sciolto} la statua di burro, resta il naso.
+[sciogliere] Per {sciogliere|to untie} quel nodo ci vuole un marinaio o un divorzio.
+[opporsi a] Chi {si oppone a|to oppose} questo matrimonio parli ora, o al buffet.
+[opporsi a] {Ci opponiamo al|(noi) to oppose + il} parcheggio con le sdraio.
+[il tesoriere] Il {tesoriere|treasurer} conta, sospira, riconta.
+[il tesoriere] Hanno eletto {tesoriere|treasurer} l'unico che ha paura dei soldi.
+
+### Ripasso
+[94.ambiguo] La sua risposta è {ambigua|ambiguous}: ha detto «eh».
+[94.la bozza] La {bozza|draft} del verbale comincia con «C'era una volta».
+[92.la firma] Manca la {firma|signature} del basso: l'ha messa troppo in basso.
+[90.il tribunale] Per una divisa verde sono finiti in {tribunale|court}.
+[83.lo stretto] Fra i due tavoli c'è {uno stretto|a strait, narrows} pericoloso.
+[78.il palcoscenico] Sul {palcoscenico|stage} c'erano dodici rane e un tenore commosso.

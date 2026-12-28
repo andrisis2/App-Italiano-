@@ -1,0 +1,197 @@
+# Giorno 90
+img: colosseo
+minuti: 30
+
+## Grammatica: Sarebbe fuggito
+sotto: Il condizionale dei giornali
+
+### Regola
+### «Dicono, ma non lo garantiamo»
+Quando il giornale non è sicuro, usa il **condizionale**:
+
+| certo | non confermato |
+|---|---|
+| *Il ladro **ha** 40 anni.* | *Il ladro **avrebbe** 40 anni.* |
+| *Il ladro **è fuggito**.* | *Il ladro **sarebbe fuggito**.* |
+| ***Ha rubato** un quadro.* | ***Avrebbe rubato** un quadro.* |
+
+- **Condizionale presente** = notizia di adesso: *il ministro **sarebbe** malato*
+- **Condizionale passato** = notizia già successa: ***avrebbe** detto, **sarebbe** partito*
+
+In inglese «allegedly, reportedly»; in spagnolo «habría robado».
+---
+### Tutte le forme
+- **Passivo**: *Il quadro **sarebbe stato venduto** all'estero.*
+- **Riflessivo**: *L'uomo **si sarebbe nascosto** in cantina.*
+- Con *essere*, il participio si accorda: *La donna sarebbe fuggit**a**.*
+---
+### Le parole che lo accompagnano
+***secondo** gli inquirenti, **stando a** un testimone, **pare che** + congiuntivo, **a quanto pare**, **il presunto** colpevole*
+
+> Attenzione: *secondo me* + **indicativo**: *secondo me **è** colpevole*. Il condizionale è per le parole degli altri.
+>
+> E se la notizia è sicura, torna l'indicativo: *Secondo il giornale **sarebbe** innocente. Il giudice ha deciso: **è** innocente.*
+
+### Punti
+av: Non confermato, passato, con ***avere***: *avrebbe rubato*.
+ess: Non confermato, passato, con ***essere***: *sarebbe fuggito, sarebbero fuggite*.
+pres: Non confermato, adesso: *avrebbe quarant'anni*.
+pass: Passivo: *sarebbe stato venduto*.
+rif: Riflessivo: *si sarebbe nascosto*.
+certo: Fatto sicuro, o *secondo me* → **indicativo**.
+
+### Frasi
+[av] Secondo i vicini, l'uomo {avrebbe rubato|rubare, ieri} soltanto formaggi stagionati.
+[ess] I due {sarebbero fuggiti|fuggire, ieri} su un pedalò, senza fretta.
+[pres] Stando alle prime notizie, il quadro falso {avrebbe|avere, adesso} più valore di quello vero.
+[certo] Il sindaco conferma: la statua {è|essere, adesso} sparita, il piedistallo no.
+[pass] Il gioiello {sarebbe stato ingoiato|ingoiare, passivo, ieri} dal pappagallo, che non parla.
+[rif] Secondo il custode, il ladro {si sarebbe addormentato|addormentarsi, ieri} nel letto di Napoleone.
+[av] Tre pensionate {avrebbero fermato|fermare, ieri} il bandito con le borse della spesa.
+[ess] Una mucca {sarebbe entrata|entrare, ieri} in banca, chiedendo, pare, un prestito.
+[certo] Secondo me {è stato|essere (passato prossimo)} il maggiordomo: ha le scarpe troppo pulite.
+[pres] Il sospettato {vivrebbe|vivere, adesso} in una roulotte con quattro violini.
+[pass] Le lettere {sarebbero state scritte|scrivere, passivo, ieri} da un ghostwriter di nome Pina.
+[rif] I complici {si sarebbero conosciuti|conoscersi, ieri} a un corso di ceramica.
+[av] Stando a un testimone, la contessa {avrebbe riso|ridere, ieri} per tutto l'interrogatorio.
+[certo] Le telecamere non lasciano dubbi: il cane {ha mangiato|mangiare, ieri} la prova.
+[ess] La cassaforte {sarebbe caduta|cadere, ieri} dal balcone sopra l'unica macchina della polizia.
+[pres] Le banconote false {sarebbero|essere, adesso} riconoscibili: il volto sorride.
+
+### Riserva
+[av] Il rapinatore {avrebbe chiesto|chiedere, ieri} «per favore» due volte, e il resto.
+[av] Secondo la stampa, l'attore {avrebbe comprato|comprare, ieri} un'isola per il suo criceto.
+[av] Gli scienziati {avrebbero trovato|trovare, ieri} una formica che russa.
+[av] Stando al portiere, nessuno {avrebbe sentito|sentire, ieri} l'esplosione: c'era la partita.
+[av] Il parroco {avrebbe vinto|vincere, ieri} a poker il campanile del paese vicino.
+[ess] Il testimone {sarebbe partito|partire, ieri} per un ritiro spirituale alle Bahamas.
+[ess] Le due sorelle {sarebbero tornate|tornare, ieri} a prendere anche il tappeto.
+[ess] A quanto pare il fantasma {sarebbe apparso|apparire, ieri} solo agli ospiti con la mezza pensione.
+[ess] Quattro galline {sarebbero scomparse|scomparire, ieri} poco prima della sagra.
+[ess] Il treno {sarebbe arrivato|arrivare, ieri} in anticipo, ma mancano conferme.
+[pres] Secondo una rivista, l'uomo più vecchio del mondo {avrebbe|avere, adesso} una fidanzata.
+[pres] Il prossimo governo {sarebbe|essere, adesso} pronto, manca solo la foto.
+[pres] I due famosi attori {starebbero|stare, adesso} insieme, o almeno nello stesso yacht.
+[pres] Il tunnel segreto {partirebbe|partire, adesso} da un confessionale.
+[pres] Il bottino {ammonterebbe|ammontare, adesso} a sei euro e un panino.
+[pass] Il dipinto {sarebbe stato trovato|trovare, passivo, ieri} dietro il frigorifero di un pizzaiolo.
+[pass] Il cantante {sarebbe stato riconosciuto|riconoscere, passivo, ieri} dalla voce, sotto la doccia dell'hotel.
+[pass] Due panchine {sarebbero state portate|portare, passivo, ieri} via da una coppia stanca.
+[pass] La villa {sarebbe stata comprata|comprare, passivo, ieri} da un piccione con molti soci.
+[pass] I gioielli {sarebbero stati nascosti|nascondere, passivo, ieri} in un salame.
+[rif] La signora {si sarebbe difesa|difendersi, ieri} con un prosciutto intero.
+[rif] Il ladro {si sarebbe travestito|travestirsi, ieri} da cactus per nove ore.
+[rif] I due calciatori {si sarebbero insultati|insultarsi, ieri} in latino.
+[rif] Il fuggitivo {si sarebbe tagliato|tagliarsi, ieri} i baffi, e li avrebbe spediti alla madre.
+[rif] La modella {si sarebbe innamorata|innamorarsi, ieri} del fotografo, o della luce.
+[certo] Ora è ufficiale: il tesoro {è|essere, adesso} una scatola di bottoni.
+[certo] Il tribunale ha deciso: la capra {è|essere, adesso} innocente.
+[certo] Secondo me il maresciallo {ha|avere, adesso} una cotta per l'indiziata.
+[certo] La polizia ha pubblicato il video: l'uomo {ha salutato|salutare, ieri} la telecamera.
+[certo] Ha confessato: {ha rubato|(lui) rubare, ieri} la bicicletta per andare a costituirsi.
+
+### Ripasso
+[89.imp] Il ladro sospira: «Se {chiudevo|(io) chiudere, come a tavola|avessi chiuso} la bocca, ero a Rio».
+[89.averci] «Ha un alibi?» «{Ce l'ho|(io) averci + l'alibi}, ma è timida.»
+[88.avv] Hanno {appena|un momento fa} arrestato un signore che si era arrestato da solo.
+[86.dis] È un ladro {disattento|attento, contrario}: ha lasciato il biglietto da visita.
+[85.ta] La {scoperta|scoprire} del corpo ha rovinato l'aperitivo: era un manichino.
+[78.dom] Il commissario gli ha chiesto dove {fosse/era|essere, un momento fa} alle nove. A cena, dal commissario.
+[68.da] Il fuggitivo è stato tradito {dal|da + articolo} suo profumo.
+[64.pass] Pare che il direttore del museo non {si sia accorto|accorgersi, ieri} di niente fino a martedì.
+
+## Parole: La cronaca
+sotto: Leggere un giornale fino in fondo
+
+### Elenco
+la rapina | robbery | nome | Con la minaccia. *Il furto* è di nascosto. *Il rapinatore*.
+arrestare | to arrest | verbo | *È stato arrestato.* Il nome: *l'arresto*. Anche *un arresto cardiaco*.
+il complice | accomplice | nome | *La complice* se è una donna. *Uno sguardo complice* è romantico.
+la refurtiva | stolen goods | nome | Sempre singolare, anche se è un camion di prosciutti.
+il tribunale | court | nome | *Andare in tribunale*. *Il palazzo di giustizia* è l'edificio.
+il giudice | judge | nome | *Il giudice, la giudice*. Il verbo: *giudicare*, sport di famiglia.
+condannare | to sentence, to condemn | verbo | *Condannare **a** due anni*. Il contrario: *assolvere*, participio *assolto*.
+presunto | alleged | aggettivo | *Il presunto colpevole* = forse è stato lui.
+l'indagine | investigation | nome | Femminile: *le indagini sono in corso*. Il verbo lo conosci: *indagare*.
+evadere | to escape (from prison), to evade | verbo | Participio *evaso*. Anche *evadere le tasse*.
+la vittima | victim | nome | Sempre femminile, anche per un uomo: *la vittima, il signor Bo*.
+il carcere | prison | nome | Anche *la prigione*. Plurale: *le carceri*, al femminile, chi sa perché.
+
+### Testo: Furto al prosciutto: tre arresti e un cane
+Notte movimentata in un salumificio della provincia. || An eventful night in a cured-meat factory in the provinces.
+Secondo una prima ricostruzione, tre uomini sarebbero entrati da una finestra verso le due e avrebbero caricato su un furgone novanta prosciutti. || According to an initial reconstruction, three men allegedly got in through a window at around two and loaded ninety hams into a van.
+La *rapina=la rapina* vera e propria sarebbe cominciata solo dopo, quando il guardiano si è svegliato: i tre lo avrebbero minacciato con un salame. || The actual robbery is said to have begun only afterwards, when the watchman woke up: the three allegedly threatened him with a salami.
+La *vittima=la vittima*, 61 anni, sta bene e avrebbe chiesto di tenere l'arma. || The victim, 61, is well and has reportedly asked to keep the weapon.
+
+A tradire il *presunto* capo della banda è stato il suo cane, che ha seguito il furgone per dodici chilometri con grande interesse. || What gave away the alleged leader of the gang was his dog, which followed the van for twelve kilometres with great interest.
+La polizia ha seguito il cane. || The police followed the dog.
+L'uomo, 45 anni, è stato *arrestato=arrestare* insieme a due *complici=il complice*. || The man, 45, was arrested together with two accomplices.
+Uno dei due era *evaso=evadere* dal *carcere=il carcere* di un'altra città nascosto, a quanto pare, in un cesto di lenzuola. || One of the two had escaped from prison in another city hidden, apparently, in a laundry basket.
+
+La *refurtiva=la refurtiva* è stata recuperata, tranne due prosciutti. || The stolen goods have been recovered, except for two hams.
+Le *indagini=l'indagine* continuano. Il cane, ingrassato, non collabora. || Investigations continue. The dog, now heavier, is not cooperating.
+
+Ieri i tre sono comparsi in *tribunale=il tribunale*. || Yesterday the three appeared in court.
+Se saranno *condannati=condannare*, rischiano alcuni anni. || If convicted, they face several years.
+«È stata fame» avrebbe detto uno di loro al *giudice=il giudice*. || «It was hunger,» one of them allegedly told the judge.
+L'udienza è stata rinviata per il pranzo. || The hearing was adjourned for lunch.
+
+### Scelte
+[condannare] L'hanno condannato ___ sei mesi e a chiedere scusa alla gallina. | a | di ; per ; in || *Condannare **a** una pena **per** un reato*.
+[l'indagine] Le indagini sono in ___, il commissario è in vacanza. | corso | corsa ; percorso ; discorso || *In corso* = che stanno succedendo. *Di corsa* = in fretta.
+[la rapina] Rapina ___ mano armata, di ombrello. | a | con ; di ; in || *Rapina **a** mano armata*.
+[il tribunale] Si sono visti in ___ per una siepe. | tribunale | tribuna ; tribù ; tribuno || *La tribuna* è allo stadio, *la tribù* nella foresta.
+[evadere] È ___ dal carcere con un cucchiaio e molta pazienza. | evaso | evitato ; invaso ; eluso || *Evadere → evaso*, con *essere*. *Invadere* = entrare con un esercito.
+[la refurtiva] La polizia ha ___ la refurtiva in un pollaio. | recuperato | ricoverato ; ricamato ; rincuorato || *Recuperare* = riavere. *Ricoverare* si fa in ospedale.
+[presunto] Il ___ colpevole è innocente da stamattina. | presunto | presuntuoso ; presente ; previo || *Presuntuoso* è chi si crede il migliore.
+[arrestare] Sei in ___! Ma prima finisci il gelato. | arresto | arrosto ; arretrato ; resto || *Essere in arresto*. L'*arrosto* va in forno.
+[il giudice] Non ___ un libro dalla copertina, dice il giudice in vestaglia. | giudicare | giustiziare ; giocare ; giustificare || *Giudicare* = dare un giudizio. *Giustiziare* è molto peggio.
+[la vittima] ___ vittima, il signor Neri, si è alzata e ha chiesto un caffè. | La | Il ; Un ; Lo || *La vittima, la persona, la guida*: femminili anche per un uomo.
+
+### Frasi
+[la rapina] La {rapina|robbery} è durata quattro minuti, la fila per denunciarla quattro ore.
+[arrestare] {Hanno arrestato|to arrest} la banda del tiramisù, i cucchiaini parlano.
+[il complice] Il {complice|accomplice} faceva il palo, letteralmente: era un ballerino.
+[la refurtiva] La {refurtiva|stolen goods}: un gatto di porcellana e tutti i telecomandi.
+[il tribunale] In {tribunale|court} si alzano tutti, tranne il nonno, che è il re.
+[il giudice] Il {giudice|judge} ha chiesto silenzio al suo stesso stomaco.
+[condannare] Lo {hanno condannato|to sentence} a un anno di matrimoni con discorsi.
+[presunto] Il {presunto|alleged} mago non è riuscito a sparire.
+[l'indagine] L'{indagine|investigation} ha rivelato che la torta non è mai esistita.
+[evadere] Il canarino {è evaso|to escape}, la gabbia era una sua scelta.
+[la vittima] La {vittima|victim} del furto è un nano da giardino, molto scosso.
+[il carcere] In {carcere|prison|prigione} ha scritto un libro di ricette: solo pane e acqua.
+
+### Riserva
+[la rapina] Una {rapina|robbery} in farmacia: hanno preso solo le caramelle per la gola.
+[la rapina] Con quel conto, il ristorante ha fatto {una rapina|a robbery}, con il sorriso.
+[arrestare] Mi {arrestano|to arrest} se canto alle tre di notte? «No, la ascoltiamo.»
+[arrestare] È stata {arrestata|to arrest} una nonna per eccesso di zucchero.
+[il complice] Il mio {complice|accomplice} ha sette anni e sa arrivare ai biscotti.
+[il complice] Due {complici|accomplices}, un piano, nessuna scala.
+[la refurtiva] Ha nascosto {la refurtiva|the stolen goods} nel presepe: un re magio aveva il Rolex.
+[la refurtiva] I ladri litigano per {la refurtiva|the stolen goods}, il cane sceglie per loro.
+[il tribunale] Il {tribunale|court} dei gatti si riunisce sul mio cofano.
+[il tribunale] Ha portato in {tribunale|court} il vicino, il basilico e tre testimoni.
+[il giudice] La {giudice|(woman) judge} ha dormito, poi ha detto: «Ha ragione lei».
+[il giudice] I {giudici|judges} del concorso di torte non sentono più le gambe.
+[condannare] {Condannarono|to sentence (passato remoto)} il poeta all'esilio, e lui scrisse di più.
+[condannare] È stato {condannato|to sentence} a restituire le barzellette.
+[presunto] La {presunta|alleged} contessa vendeva aspirapolvere.
+[presunto] I {presunti|alleged} fidanzati negano, tenendosi per mano.
+[l'indagine] Dopo lunghe {indagini|investigations} ho trovato gli occhiali: erano sulla fronte.
+[l'indagine] Una mia piccola {indagine|investigation} dimostra che il vicino ha due vite e un solo cappotto.
+[evadere] {Evadono|to escape} in tre, tornano in quattro, per la cena.
+[evadere] Leggere è un modo di {evadere|to escape} senza rompere niente.
+[la vittima] Fa sempre {la vittima|the victim}, anche a carte.
+[la vittima] Le {vittime|victims} della moda si riconoscono dai lividi ai piedi.
+[il carcere] È uscito dal {carcere|prison} e la moglie gli ha dato la lista della spesa.
+[il carcere] Un museo in un vecchio {carcere|prison}: si paga per entrare, si paga per uscire.
+
+### Ripasso
+[89.perdere le staffe] L'avvocato {ha perso le staffe|to lose one's temper (passato prossimo)} e pure la causa.
+[89.piantare in asso] Il complice l'{ha piantato in asso|to leave in the lurch (passato prossimo)} con il motore acceso.
+[85.il secolo] Il furto del {secolo|century} è finito in lavanderia.
+[84.la scopa] L'arma del delitto è {una scopa|a broom}, il movente il pavimento.
+[53.l'indizio] Un solo {indizio|clue}: una scarpa col tacco, numero quarantasette.
+[20.il ladro] Il {ladro|thief} ha lasciato una recensione: «Casa carina, poco oro».

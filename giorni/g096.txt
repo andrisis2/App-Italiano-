@@ -1,0 +1,199 @@
+# Giorno 96
+img: tortellini
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: L'ultima tappa: tutto quello che sai
+
+### Regola
+### Quale congiuntivo?
+| la frase prima | contemporaneo o dopo | prima |
+|---|---|---|
+| *Credo che…* | ***venga*** | ***sia venuto*** |
+| *Credevo che…* | ***venisse*** | ***fosse venuto*** |
+| *Vorrei che…* | ***venisse*** | ***fosse venuto*** |
+
+***Se** avessi tempo, **verrei**. **Se** avessi avuto tempo, **sarei venuta**.*
+
+Un fatto sicuro resta all'indicativo: *so che **viene**; anche se **piove***.
+---
+### Accordo, pronomi, preposizioni
+- *problem**i** difficil**i**, un**a** man**o** fredd**a**, le ho comprat**e**, ci siamo vist**e***
+- *me lo, te ne, gliel**i**, se la*: ***me li** ha dati, **gliene** ho parlato*
+- *in Italia, **a** Bari, **dal** medico, **in** banca, **al** mare; penso **a** te, sogno **di** partire, dipende **da** me*
+---
+### Relativi e connettivi
+- *la casa **in cui** vivo, l'amica **con cui** parlo, l'uomo **il cui** cane ride*
+- ***nonostante*** + congiuntivo, ***anche se*** + indicativo, ***quindi***, ***invece***, ***infatti***
+
+> Se ogni tanto sbagli, sei in buona compagnia: sbagliano anche gli italiani, e con molta più sicurezza.
+
+### Punti
+cong: Quale **congiuntivo**, o nessuno: *credevo che venisse*.
+temp: Il **tempo** giusto: imperfetto, passato, trapassato, condizionale.
+acc: L'**accordo**: *le ho comprate, una mano fredda*.
+pron: I **pronomi**: *me lo, gliene, ci, ne*.
+prep: Le **preposizioni**: *a Bari, dal medico, sogno di*.
+conn: **Relativi e connettivi**: *in cui, nonostante, infatti*.
+
+### Frasi
+[cong] Non credevo che si {potesse|potere} piangere per una zuppa.
+[temp] Quando sono arrivata, i miei calzini {avevano già imparato|già imparare} tre parolacce.
+[acc] Le scarpe rosse le ho {messe|mettere} per l'esame: hanno parlato loro.
+[prep] Domani vado {dal|preposizione + articolo} dentista, a parlare del passato remoto.
+[pron] Il segreto della nonna? Non {me l'ha|a me + il segreto + ha} detto: me l'ha cucinato.
+[conn] La panchina {su cui/in cui/dove|preposizione + relativo breve|sulla quale/nella quale} studiavo ora ha una targa, di piccione.
+[cong] Se mi {avessero detto|(loro) dire, prima di adesso} che avrei sognato in italiano, avrei comprato un pigiama migliore.
+[temp] Mentre {cercavo|(io) cercare} la parola giusta, l'autobus è partito.
+[prep] Sono riuscita {a|preposizione} litigare con un tassista e a vincere.
+[pron] Di cugini {ne|di cugini} conosco ormai sessantadue, e sono solo i paterni.
+[acc] Ho scritto due {lunghe|lungo} lettere al congiuntivo, risponde quando vuole.
+[conn] {Nonostante/Sebbene/Benché|«a pesar de que» + congiuntivo|malgrado} fosse agosto, la suocera mi ha dato una maglia di lana.
+[cong] È bello che tu {ti sia fermata|fermarsi (tu, femminile), prima di adesso}, la pasta è per nove.
+[temp] La prof ha detto che non {avrebbe dimenticato|(lei) dimenticare, dopo di allora} mai la mia pronuncia di «aglio».
+[conn] Parlo con le mani, {infatti|conferma} ho rovesciato il lampadario.
+[prep] Ho sognato {di|preposizione} essere un gerundio, passando.
+
+### Riserva
+[cong] Voglio che la festa {finisca|finire} quando finisce il vino, non prima.
+[cong] Era ora che qualcuno {ridesse|ridere} alle mie barzellette, anche il cane.
+[cong] Cerco un maglione che {resista|resistere} a due zie e a un gatto.
+[cong] So che la luna {è|essere} lontana, ma stasera è sul balcone.
+[cong] Pensavo che la nonna {avesse già mangiato|già mangiare, prima}: era solo il primo.
+[temp] Da bambina {credevo|(io) credere} che l'Italia fosse un grande piede.
+[temp] Se avessi una macchina, {verrei|(io) venire} a prenderti anche in cantina.
+[temp] Quando {avrò finito|(io) finire, prima} questo libro, ne avrò paura.
+[temp] Tre anni fa non sapevo una parola, e {ho ordinato|(io) ordinare|ordinai} per sbaglio un trattore.
+[temp] Il gatto {dormiva|dormire} da ore quando ho acceso l'aspirapolvere: ora vive sul tetto.
+[acc] Mi piacciono i {vecchi|vecchio} cinema, con le poltrone che mordono.
+[acc] Le mie sorelle si sono {vestite|vestire} uguali, e hanno litigato con lo specchio.
+[acc] Con le mani {sporche|sporco} di farina ho firmato il contratto.
+[acc] Sono drammi {tipici|tipico} di chi ha un pavone.
+[acc] Quella crema l'ho {assaggiata|assaggiare}: era per i piedi.
+[pron] Se vuoi il mio ombrello, {te lo|a te + l'ombrello} do: ha tre buchi e un'anima.
+[pron] A mia suocera ho comprato i fiori, ma {glieli|a lei + i fiori} ha mangiati la capra.
+[pron] A Trieste {ci|a Trieste} torno ogni autunno, per farmi pettinare dal vento.
+[pron] Se ne {è andata|andarsene (lei, passato prossimo)} ballando, e la musica è rimasta.
+[pron] Parla{gliene|a lui + di questo}, del debito, ma dopo il dolce.
+[prep] Lavoro {in|preposizione} banca, cioè dormo su una panchina con vista.
+[prep] È una tazza {da|preposizione} tè, ma ci vive un pesce.
+[prep] Studio italiano {da|preposizione} tre anni e capisco tutti, tranne i bambini.
+[prep] Sono nata {in|preposizione} un paese dove la nebbia ha il cognome.
+[prep] Finiremo {di|preposizione} montare l'armadio prima della pensione?
+[conn] Il vicino, {il cui|articolo + cui} violino soffre, ci invita a cena.
+[conn] {Anche se|«aunque» + indicativo} è tardi, il nonno comincia un'altra guerra.
+[conn] Ha detto «arrivo», {quindi|conseguenza|perciò/dunque} abbiamo un'ora.
+[conn] Non è pigro, {anzi|correggo e rafforzo}: corre appena sente il forno.
+[conn] La ragazza {con cui|preposizione + relativo breve} divido l'ufficio parla alle piante, e loro prendono ferie.
+
+### Ripasso
+[95.di] Credevo {di|una parola} aver finito, invece comincia adesso.
+[94.imp] Mi {hanno chiesto|«I was asked»} di dove sono, e ho risposto: «Del secondo piano».
+[93.data] È cominciato tutto {il|articolo} primo giorno, con un paio di forbici e un'offesa.
+[91.verba] Penso spesso {a|preposizione} quella minestra, e lei a me.
+[90.certo] È sicuro: la lingua italiana {ha|avere, adesso} più eccezioni che parole.
+[89.imp] Se lo {sapevo|(io) sapere, come a tavola|avessi saputo} che era così bella, cominciavo prima.
+[87.sta] Il congiuntivo adesso mi {sta|essere o stare?} simpatico, è timido.
+[83.ormai] {Ormai|non si torna indietro} dico «boh» anche nella mia lingua.
+
+## Parole: Un anno dopo
+sotto: Una lettera senza francobollo
+
+### Elenco
+abituarsi a | to get used to | verbo | *Mi sono abituata **al** caffè corto.* Il nome lo conosci: *l'abitudine*.
+smettere di | to stop, to quit | verbo | *Smettila!* = basta! Participio *smesso*.
+essere in grado di | to be able to, to be capable of | espressione | *Potere*, ma con il vestito buono.
+la conquista | conquest, achievement | nome | Di un popolo, di un diritto, o del telecomando.
+affezionarsi a | to grow fond of | verbo | *Mi sono affezionata **a** questa città.* Prima dell'amore, o dopo.
+la gratitudine | gratitude | nome | Aggettivo: *grato*. Il contrario: *l'ingratitudine*.
+il ricordo | memory; souvenir | nome | *Un bel ricordo*. *La memoria* è la capacità, *il ricordo* è quello che c'è dentro.
+la sfida | challenge | nome | Il verbo: *sfidare*. In spagnolo «desafío».
+sentire la mancanza di | to miss | espressione | *Sento la mancanza **di** casa*. Come *mi manca*.
+spontaneo | spontaneous, natural | aggettivo | *Mi viene spontaneo* = lo faccio senza pensarci.
+voltare pagina | to turn over a new leaf, to move on | espressione | Si fa con i libri, i fidanzati e i lavori.
+a proprio agio | at ease, comfortable | espressione | *Mi sento **a mio** agio, si sente **a suo** agio*. Il contrario: *a disagio*.
+
+### Testo: Cara me di un anno fa
+Cara me, || Dear me,
+ti scrivo dalla cucina che oggi ti fa paura. || I'm writing to you from the kitchen that scares you today.
+So che stai provando a dire una cosa semplice e che, mentre cerchi il verbo, gli altri sono già al dolce. || I know you're trying to say something simple and that, while you look for the verb, everyone else is already on dessert.
+Tranquilla: al dolce ci arriverai anche tu, e con un'opinione. || Don't worry: you'll get to dessert too, and with an opinion.
+
+*Ti abituerai a=abituarsi a* molte cose. Al caffè che dura un sorso, ai saluti che durano mezz'ora, a una famiglia che discute con amore di un pomodoro. || You'll get used to many things. To coffee that lasts one sip, to goodbyes that last half an hour, to a family that argues lovingly about a tomato.
+Un giorno *smetterai di=smettere di* tradurre in testa. Non te ne accorgerai: sarà solo più silenzioso. || One day you'll stop translating in your head. You won't notice: it will just be quieter.
+
+La prima *conquista=la conquista* sarà piccola: una battuta che fa ridere la nonna. Non sapevi di *essere in grado di* farlo. || Your first achievement will be small: a joke that makes the grandmother laugh. You didn't know you were able to do that.
+La seconda *sfida=la sfida* sarà più difficile: litigare in italiano. Vincerai con un congiuntivo. || The second challenge will be harder: arguing in Italian. You'll win with a subjunctive.
+
+Certe sere *sentirai la mancanza di=sentire la mancanza di* casa, e va bene così. || Some evenings you'll miss home, and that's all right.
+Non bisogna *voltare pagina* per forza: si può tenere il dito fra due pagine e leggerle tutte e due. || You don't always have to turn the page: you can keep a finger between two pages and read them both.
+
+*Ti affezionerai=affezionarsi a* perfino alle eccezioni. || You'll even grow fond of the exceptions.
+Un giorno dirai «magari» e ti verrà *spontaneo*. Qualcuno ti chiederà di che regione sei. || One day you'll say «magari» and it will come naturally. Someone will ask you which region you're from.
+
+Ho molti *ricordi=il ricordo* di te, e per te una grande *gratitudine=la gratitudine*: eri tu quella che non si sentiva mai *a suo agio=a proprio agio*, e che continuava lo stesso. || I have many memories of you, and great gratitude for you: you were the one who never felt at ease, and who carried on all the same.
+Io ho solo finito la frase. || All I did was finish the sentence.
+
+Un abbraccio, || Love,
+tu || you
+P.S. La pentola piccola non è per il sugo. Fidati. || P.S. The small pan isn't for the sauce. Trust me.
+
+### Scelte
+[abituarsi a] Mi sono abituata ___ rumore, adesso è il silenzio che mi sveglia. | al | del ; con il ; dal || *Abituarsi **a***.
+[smettere di] Ha smesso ___ fumare e ha cominciato a mordere le matite. | di | a ; da ; per || *Smettere **di**, finire **di**, cominciare **a***.
+[essere in grado di] Sei in ___ di dormire con questa zia che canta? | grado | gradino ; giro ; gusto || *Essere in grado di* = essere capace.
+[a proprio agio] Alle feste si sente a suo ___ solo vicino al frigorifero. | agio | aglio ; adagio ; oggi || *A mio agio, a tuo agio, a suo agio*. *L'aglio* aiuta a stare soli.
+[la sfida] È una bella ___: parcheggiare a Napoli il sabato. | sfida | sfera ; sfilata ; fiducia || *Accettare una sfida, lanciare una sfida*.
+[spontaneo] Mi viene ___ ridere quando il prete starnutisce. | spontaneo | spontanea ; spaventoso ; sospetto || *Mi viene spontaneo* + infinito.
+[voltare pagina] Dopo il divorzio ha voltato ___ e ha comprato una moto. | pagina | foglio ; libro ; strada || *Voltare pagina*, senza articolo = ricominciare.
+[affezionarsi a] Ci siamo ___ alla goccia del rubinetto: la chiamiamo Lina. | affezionati | affettati ; affettuosi ; affacciati || *Affettare* è per il salame.
+[la conquista] La ___ del divano è costata al gatto due anni. | conquista | conchiglia ; inquilina ; richiesta || *La conquista* = quello che hai ottenuto con fatica.
+[il ricordo] Di quella gita ho un bel ___ e una multa. | ricordo | record ; memoria ; ricorso || *Il record* si batte, *il ricorso* si presenta al giudice.
+
+### Frasi
+[abituarsi a] {Mi sono abituata a/Mi sono abituato a|(io) to get used to (passato prossimo)} tutto, tranne alle campane delle sei.
+[smettere di] {Smetti di|(tu) to stop} correggere il pappagallo, è di Bari.
+[essere in grado di] {È in grado di|(lui) to be able to} aprire le ostriche con lo sguardo.
+[la conquista] La {conquista|conquest, achievement} della settimana: ho fatto ridere un notaio.
+[affezionarsi a] {Si è affezionata a|(lei) to grow fond of (passato prossimo)} una patata e ora nessuno può cucinarla.
+[la gratitudine] In segno di {gratitudine|gratitude} mi ha regalato un'anatra, viva.
+[il ricordo] Un {ricordo|memory} profuma di mandarino, un altro di benzina.
+[la sfida] Ha accettato {la sfida|the challenge}: trenta minuti senza parlare di sé.
+[sentire la mancanza di] {Sento la mancanza di|(io) to miss} qualcuno che mi rubi le patatine.
+[spontaneo] Un applauso {spontaneo|spontaneous}, organizzato da mia madre.
+[voltare pagina] È ora di {voltare pagina|to move on}: ho cancellato il numero e tenuto il cane.
+[a proprio agio] In cucina mi sento {a mio agio|at ease}, i piatti un po' meno.
+
+### Riserva
+[abituarsi a] Non {ci abitueremo a|(noi) to get used to (futuro)} dormire senza il russare del nonno.
+[abituarsi a] I pesci {si sono abituati al|to get used to + il (passato prossimo)} jazz, muovono la coda in ritardo.
+[smettere di] {Ha smesso di|(lui) to stop (passato prossimo)} piovere, e abbiamo perso la scusa.
+[smettere di] Non riesco a {smettere di|to stop} pensare a quel cannolo.
+[essere in grado di] Dopo il quarto piatto non {ero in grado di|(io) to be able to (imperfetto)} salutare.
+[essere in grado di] Un robot {in grado di|able to} piegare le lenzuola con gli angoli!
+[la conquista] Il weekend è {una conquista|an achievement} dei lavoratori e del divano.
+[la conquista] Racconta le sue {conquiste|conquests}, la moglie corregge le date.
+[affezionarsi a] {Ci siamo affezionati al/Ci siamo affezionate al|(noi) to grow fond of + il (passato prossimo)} fantasma, paga anche la luce.
+[affezionarsi a] Non {affezionarti a|(tu) to grow fond of} quella pecora: è domenica.
+[la gratitudine] La {gratitudine|gratitude} dura quanto l'arrosto, dice lo zio cinico.
+[la gratitudine] Con eterna {gratitudine|gratitude} e una crostata bruciata.
+[il ricordo] Tutti {i ricordi|the memories} di famiglia stanno in una scatola di biscotti.
+[il ricordo] Ha portato un {ricordo|souvenir} da ogni viaggio, e una multa da ogni città.
+[la sfida] La vera {sfida|challenge} è alzarsi dal divano basso con dignità.
+[la sfida] Due nonne, {una sfida|a challenge}, quattrocento ravioli.
+[sentire la mancanza di] Le piante {sentono la mancanza di|to miss} te, soprattutto quelle finte.
+[sentire la mancanza di] {Sentiva la mancanza del|(lui) to miss + il (imperfetto)} suo mare, e apriva scatole di sardine.
+[spontaneo] La sua gentilezza è {spontanea|spontaneous, natural}, le fatture anche.
+[spontaneo] In giardino crescono erbe {spontanee|wild, spontaneous} e cugini.
+[voltare pagina] Per {voltare pagina|to turn over a new leaf} ha dipinto la casa di giallo, e il gatto.
+[voltare pagina] La squadra {ha voltato pagina|to move on (passato prossimo)}: ora perde con eleganza.
+[a proprio agio] Fate sentire l'ospite {a suo agio|at ease}: nascondete la bilancia.
+[a proprio agio] Siamo {a nostro agio|at ease} solo in ciabatte, noi due.
+
+### Ripasso
+[95.proporre] {Propongo|to suggest} di festeggiare: ho già comprato i bicchieri.
+[95.sciogliere] Il burro {si scioglie|to melt}, il cuore pure, la grammatica no.
+[94.la sfumatura] Adesso sento ogni {sfumatura|nuance}, anche nei silenzi della suocera.
+[89.fare quattro chiacchiere] Scendo a {fare quattro chiacchiere|to have a chat} con chiunque, anche con il lampione.
+[51.il traguardo] Al {traguardo|finish line} c'è un piatto di pasta e nessun giudice.
+[1.fare la scarpetta] Per finire bene, {fai la scarpetta|(tu) to mop up the sauce with bread}, sempre.
