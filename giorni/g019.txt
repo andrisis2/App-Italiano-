@@ -1,0 +1,200 @@
+# Giorno 19
+img: assisi
+minuti: 30
+
+## Grammatica: Sapevo, ho saputo
+sotto: Imperfetto o passato prossimo
+
+### Regola
+### Il film e la fotografia
+In spagnolo distingui già «dormía» e «dormí / he dormido»: usa lo stesso istinto. L'**imperfetto** è lo sfondo, il **passato prossimo** è quello che succede.
+
+| Imperfetto | Passato prossimo |
+|---|---|
+| com'era: *La scuola **era** vecchia.* | che cosa è successo: *La scuola **ha chiuso**.* |
+| ogni volta: *Ogni lunedì **pioveva**.* | una volta: *Lunedì **ha piovuto**.* |
+| era in corso: ***Dormivo** quando…* | …interrompe: *…**è suonato** il telefono.* |
+
+Con ***mentre*** quasi sempre l'imperfetto: *Mentre **mangiavo**, è arrivata Sara.* Due azioni insieme, due imperfetti: *Mentre io **studiavo**, lui **cantava**.*
+---
+### Un periodo chiuso vuole il passato prossimo
+Anche se è durato molto: se dici **quanto** è durato, o quante volte, l'azione è chiusa.
+
+- ***Ho vissuto** a Lima **per dieci anni**.*
+- *Ieri **ho studiato tutto il giorno**.*
+- ***Abbiamo litigato tre volte**.*
+
+> In inglese «I lived in Lima» va bene per tutto. In italiano devi scegliere: *Da piccola **vivevo** a Lima* (com'era la mia vita), ***ho vissuto** a Lima dieci anni* (periodo chiuso).
+---
+### Cinque verbi che cambiano significato
+| Imperfetto | Passato prossimo |
+|---|---|
+| ***Sapevo** la verità.* (la avevo in testa) | ***Ho saputo** la verità.* (me l'hanno detta) |
+| ***Conoscevo** Sara.* (era già un'amica) | ***Ho conosciuto** Sara.* (la prima volta) |
+| ***Volevo** uscire.* (ma forse no) | ***Ho voluto** uscire.* (e l'ho fatto) |
+| ***Dovevo** studiare.* (era un obbligo) | ***Ho dovuto** studiare.* (e l'ho fatto) |
+| ***Potevo** vincere.* (era possibile) | ***Ho potuto** votare.* (ci sono riuscita) |
+
+### Punti
+sfondo: **Imperfetto**: descrivi com'era una persona, un luogo, un'età, un sentimento.
+abit: **Imperfetto**: succedeva di solito, ogni giorno, sempre.
+corso: **Imperfetto**: l'azione era in corso, spesso dopo *mentre*, quando è successo qualcos'altro.
+fatto: **Passato prossimo**: è successo una volta, ed è finito.
+chiuso: **Passato prossimo**: dici quanto è durato o quante volte. *Per dieci anni, tutto il giorno, tre volte*.
+senso: *Sapere, conoscere, volere, dovere, potere* cambiano significato: *sapevo* = lo avevo in testa, *ho saputo* = me l'hanno detto.
+
+### Frasi
+[sfondo] La mia maestra {aveva|avere} i capelli bianchi e una voce da generale.
+[fatto] Un giorno un piccione {è entrato|entrare} in classe durante il compito.
+[abit] Ogni mattina mio padre mi {accompagnava|accompagnare} fino al cancello.
+[corso] Mentre il professore {spiegava|spiegare}, noi giocavamo a battaglia navale.
+[senso] Ieri {ho saputo|(io) sapere} da un'amica che la nostra scuola chiude.
+[chiuso] {Ho studiato|(io) studiare} il pianoforte per sei anni e so suonare «Tanti auguri».
+[sfondo] A dieci anni {ero|(io) essere} la più alta di tutti, maschi compresi.
+[senso] {Conoscevo|(io) conoscere} Marta già da prima, per questo ci siamo sedute vicine.
+[corso] {Dormivo|(io) dormire} quando la professoressa ha detto il mio nome.
+[fatto] L'ultimo giorno di scuola {abbiamo buttato|(noi) buttare} i libri dalla finestra.
+[abit] Il sabato {avevamo|(noi) avere} educazione fisica con un signore di settant'anni.
+[chiuso] Quell'anno {siamo andati/siamo andate|(noi) andare} in gita tre volte.
+[senso] Non potevo più aspettare e {ho dovuto|(io) dovere} chiamare i miei.
+[sfondo] In classe {faceva|fare} freddo e i termosifoni erano finti.
+[fatto] Quando ho aperto lo zaino, {ho visto|(io) vedere} che c'era dentro il gatto.
+[senso] La prima volta che {ho conosciuto|(io) conoscere} mio marito, copiava da me.
+
+### Riserva
+[sfondo] Il banco era piccolo, la sedia dura, e io {volevo|volere} solo la finestra.
+[sfondo] {Era|essere} una giornata bellissima, purtroppo di maggio e di scuola.
+[sfondo] I corridoi {odoravano|odorare} di gesso e di mandarini.
+[sfondo] La bidella si {chiamava|chiamare} Rosaria e sapeva tutto di tutti.
+[sfondo] Da bambina {avevo|(io) avere} paura della matematica, non dei fantasmi.
+[abit] Durante la ricreazione noi {scambiavamo|scambiare} panini e pettegolezzi.
+[abit] Mio nonno mi {aiutava|aiutare} sempre con la storia: c'era stato.
+[abit] Tutti i venerdì la mensa {puzzava|puzzare} di pesce.
+[abit] Prima di ogni esame {mangiavo|(io) mangiare} una mela rossa: portava fortuna.
+[abit] D'inverno {uscivamo|(noi) uscire} da scuola che era già buio.
+[corso] Mentre {scrivevo|(io) scrivere}, mi è finita la penna.
+[corso] {Pioveva|piovere} forte quando siamo scesi dal pullman.
+[corso] Mentre tu {ridevi|ridere}, il preside era dietro di te.
+[corso] I miei {guardavano|guardare} la televisione quando ho confessato il cinque in latino.
+[sfondo] {Stavo|(io) stare} male quel giorno, ma nessuno mi ha creduta.
+[fatto] Ieri il mio ex professore mi {ha riconosciuta/ha riconosciuto|riconoscere} per strada.
+[fatto] A un certo punto la lavagna {è caduta|cadere} e siamo usciti tutti.
+[fatto] Nel 2015 mia sorella {ha preso|prendere} il diploma, e papà ha pianto.
+[fatto] Quella volta Dario {ha risposto|rispondere} al posto mio, e bene.
+[fatto] Stamattina mio figlio {ha perso|perdere} la terza giacca dell'anno.
+[chiuso] La lezione {è durata|durare} due ore, la mia attenzione dieci minuti.
+[chiuso] Ieri {abbiamo aspettato|(noi) aspettare} il pullman per un'ora.
+[chiuso] Mia madre {ha insegnato|insegnare} nella stessa scuola per trent'anni.
+[chiuso] Al liceo {ho cambiato|(io) cambiare} banco quattro volte, sempre per parlare.
+[chiuso] Tutta la notte il cane {ha abbaiato|abbaiare}, e io avevo l'esame.
+[senso] Scusa, non {sapevo|(io) sapere} che oggi c'era il compito!
+[senso] Non {conoscevo|(io) conoscere} nessuno in quella classe, il primo giorno.
+[senso] Nonostante la febbre Sara {ha voluto|volere} fare l'esame, e l'ha passato.
+[senso] {Volevo|(io) volere} chiederti una cosa, ma vedo che hai da fare.
+[senso] Come {hai saputo|(tu) sapere} del mio voto? Chi te l'ha detto?
+[senso] Il treno era in sciopero e {siamo dovuti/siamo dovute/abbiamo dovuto|(noi) dovere} tornare in autobus.
+
+### Ripasso
+[18.so] Mi hanno {messo/messa|mettere} vicino al ragazzo più antipatico.
+[18.sto] La professoressa ha {risposto|rispondere} con un'altra domanda.
+[18.lto] Abbiamo {scelto|scegliere} la gita a Pompei, tre voti contro due.
+[17.av] In gita {abbiamo camminato|(noi) camminare} dodici chilometri, e le lamentele di più.
+[17.imp] La gita {è costata|costare} poco, i souvenir molto.
+[10.dopo] Era una scuola per {famiglie ricche|famiglia, ricco}: lì tutti avevano due case.
+[13.qual] Qualche {professore|professori} ci voleva bene davvero.
+[5.fem] Le aule erano {antiche|antico}, i professori anche.
+
+## Parole: A scuola
+sotto: Voti, gite e interrogazioni
+
+### Elenco
+il voto | mark, grade | nome | A scuola va da 0 a 10, e il 6 è *la sufficienza*. All'università va da 18 a 30. È anche quello delle elezioni.
+la materia | (school) subject | nome | *La mia materia preferita era storia.* Falso amico: «subject» non è *soggetto*.
+bocciare | to fail, to make someone repeat the year | verbo | *Mi hanno bocciata* = devo rifare l'anno. Il contrario è *promuovere*.
+l'interrogazione | oral test | nome | Tu alla lavagna, il professore con le domande. Il verbo: *interrogare*.
+la ricreazione | break, playtime | nome | Alle superiori si dice *l'intervallo*. In spagnolo «recreo».
+copiare | to copy, to cheat (in a test) | verbo | *Copiare **da** qualcuno*.
+la gita | school trip, outing | nome | *Andare in gita*. Un giorno o pochi giorni; un viaggio lungo è *un viaggio*.
+il banco | school desk | nome | Quello degli studenti. *La cattedra* è quella del professore. *La scrivania* è quella di casa.
+fare l'appello | to call the register | espressione | Leggere i nomi per vedere chi c'è. All'università *l'appello* è anche la data dell'esame.
+prendere appunti | to take notes | espressione | Falso amico: *le note* sono quelle musicali, o quelle del professore ai genitori.
+la pagella | school report | nome | Il foglio con tutti i voti.
+marinare la scuola | to skip school | espressione | Non andare a scuola di nascosto. Ogni regione ha la sua parola: *fare sega, bigiare, fare filone*.
+
+### Testo: La terza B
+Al liceo sedevo nell'ultimo *banco* vicino alla finestra, il più ambito della terza B. || In secondary school I sat at the last desk by the window, the most coveted one in class 3B.
+La professoressa di latino entrava alle otto in punto e *faceva l'appello=fare l'appello* senza alzare gli occhi. || The Latin teacher came in at eight on the dot and called the register without looking up.
+Poi apriva il registro, e noi smettevamo di respirare: *interrogazione=l'interrogazione*. || Then she opened the register, and we stopped breathing: oral test.
+
+La mia *materia* preferita era la *ricreazione*. || My favourite subject was break time.
+In matematica *copiavo=copiare* da Elena, che in cambio *copiava=copiare* i miei temi. || In maths I copied from Elena, who in exchange copied my essays.
+Un giorno abbiamo sbagliato foglio: lei ha consegnato un'equazione in italiano, io una poesia di trigonometria. || One day we mixed up our papers: she handed in an equation for Italian, and I a poem for trigonometry.
+Il *voto* è stato lo stesso, tre. || We got the same mark: three.
+
+Solo una volta ho *marinato la scuola=marinare la scuola*. || Only once did I skip school.
+Era una mattina di maggio, siamo andati al lago, e lì abbiamo incontrato la professoressa di latino, che aveva chiamato per dire che era malata. || It was a May morning, we went to the lake, and there we met the Latin teacher, who had phoned in to say she was ill.
+Nessuno ha mai detto niente a nessuno. || Nobody ever said anything to anyone.
+
+A giugno, sulla *pagella*, ho trovato un otto in latino. || In June, on my report, I found an eight in Latin.
+Dario invece l'hanno *bocciato=bocciare*, ma era venuto in *gita* a Roma e diceva che ne valeva la pena. || Dario, on the other hand, had to repeat the year, but he had come on the trip to Rome and said it was worth it.
+*Prendeva appunti=prendere appunti* solo quando qualcuno raccontava barzellette. || He only took notes when someone was telling jokes.
+
+### Scelte
+[prendere appunti] All'università ___ appunti a mano, così ricordo meglio. | prendo | metto ; noto ; do || *Prendere appunti*. «Prendere note» è un calco dell'inglese.
+[il voto] Quanto hai ___ in storia? | preso | ricevuta ; avuta ; guadagnato || Un voto si *prende*: *ho preso sette*.
+[la gita] Domani la classe di mio figlio va ___ gita al museo. | in | a ; per ; di || *Andare in gita*, come *andare in vacanza*.
+[copiare] Il professore mi ha vista mentre copiavo ___ mia compagna. | dalla | la ; alla ; della || *Copiare da* qualcuno.
+[bocciare] Se non studi, ti ___ e ripeti l'anno. | bocciano | bucano ; licenziano ; perdono || Chi non passa l'anno è *bocciato*. *Licenziare* si fa al lavoro.
+[la materia] In quale ___ andavi meglio? | materia | soggetto ; argomento ; tema || *L'argomento* è quello di una sola lezione, *il tema* è anche il testo che si scrive in classe.
+[l'interrogazione] Domani c'è ___ di filosofia e non ho aperto libro. | l'interrogazione | la domanda ; l'interrogatorio ; la questione || *L'interrogatorio* lo fa la polizia. Anche se a volte sembrava uguale.
+[la ricreazione] Mangio la mela durante la ___. | ricreazione | creazione ; vacanza ; ricarica || A scuola la pausa è *la ricreazione* o *l'intervallo*.
+[la pagella] Ha nascosto la ___ sotto il materasso: tre insufficienze. | pagella | pagina ; paginetta ; patente || *La pagella* è quella con tutti i voti; *la patente* serve per guidare.
+[il banco] Eravamo compagne di ___: tutto il giorno a parlare. | banco | tavolo ; banca ; sedia || *Compagno di banco* = chi siede accanto a te a scuola.
+
+### Frasi
+[il voto] Il {voto|mark} più alto che ho preso in chimica è stato un sei meno.
+[la materia] La {materia|subject} che odiavo di più oggi è il mio lavoro.
+[bocciare] Mio zio l'hanno {bocciato|to fail} due volte, e adesso è il sindaco.
+[l'interrogazione] Durante {l'interrogazione|the oral test} ho dimenticato perfino il mio nome.
+[la ricreazione] A {ricreazione|break} il cortile sembrava lo stadio di Napoli.
+[copiare] Se {copi|to copy}, almeno cambia il nome sul foglio!
+[la gita] Quest'anno la {gita|school trip} è a Siracusa: due notti e zero ore di sonno.
+[il banco] Sul mio {banco|desk} c'era inciso il nome di mia madre.
+[fare l'appello] Quando {fa l'appello|to call the register}, il supplente sbaglia tutti i cognomi.
+[prendere appunti] Non riesco ad ascoltare e {prendere appunti|to take notes} insieme.
+[la pagella] Con quella {pagella|school report} il motorino te lo scordi.
+[marinare la scuola] A Napoli «{marinare la scuola|to skip school}» si dice «fare filone».
+
+### Riserva
+[il voto] Ha pianto per {un voto|a mark} che io avrei incorniciato.
+[il voto] I {voti|marks} non dicono tutto, ma dillo a mia madre.
+[la materia] Quante {materie|subjects} studi quest'anno?
+[la materia] La sua {materia|subject} preferita è educazione fisica, l'unica senza libri.
+[bocciare] Ho paura che mi {boccino|to fail} all'esame di guida.
+[bocciare] Einstein non è mai stato {bocciato|to fail} in matematica: è una leggenda.
+[l'interrogazione] Le {interrogazioni|oral tests} a sorpresa dovrebbero essere vietate.
+[l'interrogazione] Per evitare {l'interrogazione|the oral test} ha finto uno svenimento.
+[la ricreazione] La {ricreazione|break|pausa} dura dieci minuti, la fila al bar quindici.
+[la ricreazione] È finita {la ricreazione|the break|la pausa}: tutti al lavoro!
+[copiare] Ho {copiato|to copy} la ricetta di tua madre, ma manca qualcosa: lei.
+[copiare] Chi {copia|to copy} si riconosce dagli errori: sono gli stessi.
+[la gita] In {gita|a school trip} dormivano solo i professori.
+[la gita] Domenica facciamo {una gita|an outing} al lago: vieni?
+[il banco] In ogni {banco|desk} c'erano due ragazzi e tre gomme da masticare.
+[il banco] Era la mia compagna di {banco|desk} e adesso è la mia avvocata.
+[fare l'appello] Il professore {fa l'appello|to call the register} e metà della classe risponde per l'altra metà.
+[fare l'appello] Prima di partire {abbiamo fatto l'appello|to call the register}: mancava l'autista.
+[prendere appunti] Mi presti il quaderno? Ieri non {ho preso appunti|to take notes}.
+[prendere appunti] {Prendeva appunti|to take notes} su tutto, anche sul menù della mensa.
+[la pagella] Il giorno della {pagella|school report} mio fratello spariva fino a cena.
+[la pagella] I nonni mi davano dieci euro per ogni otto in {pagella|the school report}.
+[marinare la scuola] Una volta abbiamo {marinato la scuola|to skip school} per andare in biblioteca: che ribelli.
+[marinare la scuola] Chi {marinava la scuola|to skip school} finiva sempre nello stesso bar.
+
+### Ripasso
+[18.fare a meno di] Non posso {fare a meno del|to do without} dizionario, nemmeno al mare.
+[18.spostare] La maestra mi ha {spostata/spostato|to move} in prima fila per farmi tacere.
+[16.testardo] Ero {testarda/testardo|stubborn} e volevo sempre avere ragione.
+[12.fare la spia] Chi ha {fatto la spia|to tell on someone} al preside?
+[10.assomigliare a] Il preside {assomigliava a|to look like|somigliava a} una tartaruga con la cravatta.
+[4.a fuoco lento] Lo studio, come il ragù, vuole tempo: si cuoce {a fuoco lento|on a low heat|a fuoco basso}.

@@ -1,0 +1,196 @@
+# Giorno 20
+img: piazzaspagna
+minuti: 30
+
+## Grammatica: Avevo già mangiato
+sotto: Il trapassato prossimo, il passato del passato
+
+### Regola
+### Una cosa prima di un'altra
+Quando racconti al passato, e una cosa è successa **prima** di un'altra, per la prima si usa il **trapassato prossimo**: *avevo* o *ero* + participio.
+
+*Quando sono arrivata, il treno **era partito**.* Prima è partito il treno, poi sono arrivata io.
+
+| Prima… | …poi |
+|---|---|
+| ***Avevo dimenticato** le chiavi,* | *così ho dormito da Sara.* |
+| *Non **avevo mangiato** niente,* | *e avevo una fame!* |
+| ***Era piovuto** tutta la notte* | *e le strade erano fiumi.* |
+
+È come «había comido» in spagnolo e «I had eaten» in inglese. La novità è solo l'ausiliare: *essere* o *avere*, come nel passato prossimo, con gli stessi accordi: *Marta **era uscita**, le chiavi le **avevo perse** io*.
+---
+### Le parole che lo chiamano
+- ***già***: *Erano **già** andati via.* (tra l'ausiliare e il participio)
+- ***non… ancora***: *Non **avevo ancora** finito.*
+- ***mai***: la prima volta: *Non **avevo mai** visto la neve.*
+- ***appena***: *Ero **appena** uscita, quando ha chiamato.*
+- ***perché***, quando spieghi che cosa era successo prima: *Piangeva **perché aveva perso** il cane.*
+
+---
+### Quando non serve
+**1. Le azioni sono in fila**, una dopo l'altra: basta il passato prossimo. *Sono entrata, ho acceso la luce e ho gridato.*
+
+**2. Con *dopo che*** il trapassato è elegante, ma con lo stesso soggetto è meglio **dopo + infinito passato**: *Dopo **aver mangiato**, siamo usciti*.
+
+> L'inglese spesso lo salta: «I didn't go because I already saw it». In italiano no: *Non ci sono andata perché **l'avevo già visto***.
+
+### Punti
+prima: È successo **prima** di un'altra cosa passata: **trapassato**, *avevo* o *ero* + participio.
+ess: Trapassato con **essere**: il participio segue il soggetto. *Marta era uscita*.
+gia: Con *già, appena, ancora, mai* il trapassato dice che cosa era o non era successo **fino a quel momento**.
+pro: Prima di *avevo* c'è *lo, la, li, le*: il participio segue quel pronome. *Le chiavi le avevo perse*.
+no: Qui le azioni sono **in fila**, una dopo l'altra: basta il **passato prossimo**.
+
+### Frasi
+[prima] Quando la polizia è arrivata, i ladri {avevano preso|prendere} tutto, anche i gerani.
+[ess] La vicina non ha sentito niente perché {era uscita|uscire}.
+[gia] Quando ho chiamato la banca, qualcuno {aveva già usato|già usare} la mia carta.
+[no] Ho aperto la porta, ho visto il disordine e {ho gridato/ho urlato|(io) gridare}.
+[pro] Le chiavi non erano nella borsa: le {avevo lasciate|(io) lasciare} in macchina.
+[prima] Non ho riconosciuto il ladro perché si {era messo|mettersi} un casco.
+[gia] Prima di quella sera non {avevo mai chiamato|(io) mai chiamare} la polizia.
+[ess] Siamo tornati a casa e il gatto {era scappato|scappare}.
+[prima] Mi sono accorta che {avevo dimenticato|(io) dimenticare} il telefono al bar.
+[no] Il ladro è entrato, ha mangiato una mela e {è andato|andare} via.
+[gia] Quando sono arrivata alla stazione, il treno {era appena partito|appena partire}.
+[pro] La borsa? L'{avevo comprata|(io) comprare} il giorno prima, nuova nuova.
+[ess] I miei {erano andati|andare} a dormire e io parlavo piano.
+[prima] Ho perso il portafoglio che mi {aveva regalato|regalare} mio padre.
+[gia] Alle undici lo sportello {non aveva ancora aperto|non ancora aprire}.
+[no] Ieri mi sono alzata, ho fatto il caffè e {sono uscita/sono uscito|(io) uscire}.
+
+### Riserva
+[prima] Il commissario voleva sapere che cosa {avevamo visto|(noi) vedere}.
+[prima] Avevo sete perché {avevo corso|(io) correre} dietro a quel ragazzo per tre strade.
+[prima] Nessuno mi ha creduta, anche se {avevo detto|(io) dire} la verità.
+[prima] La finestra era aperta: qualcuno {aveva rotto|rompere} il vetro.
+[prima] Dormivo male perché {avevo bevuto|(io) bere} tre caffè.
+[prima] Ho trovato il biglietto che {avevi scritto|(tu) scrivere} due anni fa.
+[prima] La strada era bianca: {aveva nevicato/era nevicato|nevicare} tutta la notte.
+[ess] Le ragazze {erano rimaste|rimanere} sole in casa e hanno chiamato noi.
+[ess] Quando mi sono svegliata, tu {eri già uscito/eri già uscita|già uscire}.
+[ess] Il testimone {era caduto|cadere} dalla bicicletta e non ricordava niente.
+[ess] Sono tornata al bar, ma il cameriere {era andato|andare} via con il mio ombrello.
+[ess] Il prezzo {era salito|salire} ancora, e abbiamo cambiato idea.
+[ess] Mia zia era stanca perché si {era alzata|alzarsi} alle quattro.
+[gia] {Avevamo appena finito|(noi) appena finire} di cenare quando è andata via la luce.
+[gia] {Non avevo mai visto|(io) non mai vedere} mio padre così arrabbiato.
+[gia] L'ispettore {aveva già capito|già capire} tutto, ma ci faceva parlare.
+[gia] A trent'anni {non aveva ancora imparato|non ancora imparare} a cucinare un uovo.
+[gia] {Ero appena arrivata/Ero appena arrivato|(io) appena arrivare} e tutti se ne sono andati: coincidenza?
+[gia] La torta {era già finita|già finire} prima della fine della canzone.
+[pro] Cercavo gli occhiali e li {avevo messi|(io) mettere} in testa.
+[pro] Le prove? Il commissario le {aveva nascoste|nascondere} nel cassetto.
+[pro] La finestra l'{avevamo chiusa|(noi) chiudere} bene, ne sono sicura.
+[pro] I soldi li {aveva contati|contare} due volte, e mancavano dieci euro.
+[pro] Quella storia l'{avevo sentita|(io) sentire} già da mia nonna.
+[pro] Le lettere? Le {avevi spedite|(tu) spedire} all'indirizzo sbagliato.
+[no] Mi ha guardato, ha sorriso e {è scappato|scappare} con la mia borsa.
+[no] Ho denunciato il furto e poi {ho chiamato|(io) chiamare} la banca.
+[no] Siamo scesi dall'autobus e {abbiamo cercato|(noi) cercare} un poliziotto.
+[no] Alle nove hanno chiuso il negozio, alle dieci {è suonato|suonare} l'allarme.
+[no] Ho finito il gelato e {ho buttato|(io) buttare} anche il cucchiaino, d'argento.
+
+### Ripasso
+[19.senso] Ieri {ho saputo|(io) sapere} dal portiere che hanno preso il ladro.
+[19.corso] Mentre {dormivamo|(noi) dormire}, qualcuno ha aperto il garage.
+[19.chiuso] {Ho aspettato|(io) aspettare} in questura per tre ore.
+[18.lto] Chi ha {aperto|aprire} il cassetto dei documenti?
+[17.noogg] In centro i furti {sono aumentati|aumentare} molto, dice il giornale.
+[11.corpo] Il ladro si è messo {le} scarpe di mio marito ed è uscito dalla porta.
+[13.di] Hanno preso qualcosa {di} valore?
+[2.al] Il ladro mi ha seguita fino {al} parcheggio.
+
+## Parole: Una denuncia
+sotto: Quando sparisce il portafoglio
+
+### Elenco
+il furto | theft | nome | L'azione: *subire un furto* = ti hanno rubato qualcosa. Con la violenza si chiama *rapina*.
+il ladro | thief | nome | In spagnolo «ladrón». In italiano *ladrone* è vecchio e un po' da fiaba.
+rubare | to steal | verbo | Rubare **a** qualcuno: *hanno rubato la borsa **a** Sara*. In spagnolo «robar».
+sporgere denuncia | to file a report (with the police) | espressione | Dai Carabinieri o in Questura. Si dice anche *fare denuncia*. Il participio di *sporgere* è *sporto*.
+il portafoglio | wallet | nome | Per i soldi e le carte. *Il portamonete* è quello piccolo per gli spiccioli.
+accorgersi di | to realise, to notice | verbo | *Me ne sono accorta tardi.* In spagnolo «darse cuenta de». «Realizzare» in questo senso è un calco dell'inglese.
+bloccare | to block, to freeze (a card) | verbo | *Bloccare la carta*. Anche una strada, o una persona sul telefono!
+scappare | to run away | verbo | Con *essere*: *è scappato*. *Mi scappa da ridere* = non riesco a trattenermi.
+inseguire | to chase | verbo | Correre dietro a qualcuno per prenderlo.
+lo spavento | fright, scare | nome | *Che spavento!* Il verbo è *spaventarsi*, l'aggettivo *spaventato*.
+smarrire | to lose, to mislay | verbo | *Perdere*, ma nella lingua degli uffici: *ho smarrito il passaporto*.
+il verbale | (police) report, minutes | nome | Il foglio con quello che hai dichiarato: alla fine si *firma*.
+
+### Testo: Lo stemma della Juventus
+@Agente: Buongiorno, mi dica. || Good morning, how can I help you?
+@Signora: Vorrei *sporgere denuncia*. Mi hanno *rubato=rubare* il *portafoglio*. || I'd like to file a report. My wallet has been stolen.
+@Agente: Quando si è *accorta del=accorgersi di* *furto=il furto*? || When did you notice the theft?
+@Signora: Verso le sei. Ero appena scesa dal tram e volevo comprare un gelato. || Around six. I had just got off the tram and wanted to buy an ice cream.
+@Agente: Ha visto il *ladro*? || Did you see the thief?
+@Signora: Sì! Un ragazzo sui vent'anni, con una felpa verde. L'ho anche *inseguito=inseguire*. || Yes! A boy of about twenty, in a green sweatshirt. I even chased him.
+@Agente: L'ha inseguito? Con quei tacchi? || You chased him? In those heels?
+@Signora: Per due isolati. Poi è *scappato=scappare* in metropolitana. || For two blocks. Then he escaped into the underground.
+@Agente: Che cosa c'era nel portafoglio? || What was in the wallet?
+@Signora: Quaranta euro, la carta d'identità, il bancomat. Quello l'avevo già *bloccato=bloccare* ieri, perché credevo di averlo *smarrito=smarrire*. || Forty euros, my identity card, my debit card. I had already blocked that yesterday, because I thought I'd lost it.
+@Agente: Lei è una donna fortunata. Altro? || You're a lucky woman. Anything else?
+@Signora: Una foto di mio marito da giovane. Quella può tenersela. || A photo of my husband when he was young. He can keep that.
+@Agente: Ecco il *verbale*, legga e firmi. E questo è suo? L'hanno portato dieci minuti fa: verde, con lo stemma della Juventus. || Here's the report, read it and sign. And is this yours? Someone brought it in ten minutes ago: green, with the Juventus badge.
+@Signora: È il mio! Che *spavento=lo spavento* per niente! || That's mine! What a scare for nothing!
+@Agente: E dentro ci sono ancora la foto e quarantacinque euro. || And the photo is still inside, with forty-five euros.
+
+### Scelte
+[accorgersi di] Non mi sono ___ che mancava il telefono fino a sera. | accorta | realizzata ; resa ; data conto || *Accorgersi di/che*. «Realizzare» in questo senso è un calco, e *rendersi conto* vuole *conto*: *mi sono resa conto*.
+[rubare] Hanno rubato la bicicletta ___ mio fratello. | a | da ; di ; per || Si ruba qualcosa *a* qualcuno.
+[sporgere denuncia] È andata in questura a ___ denuncia. | sporgere | spingere ; mettere ; sporcare || *Sporgere denuncia* o *fare denuncia*.
+[il verbale] Prima di uscire deve firmare il ___. | verbale | verbo ; vocale ; discorso || *Il verbale* è il documento con quello che hai dichiarato. *Un vocale* è un messaggio sul telefono.
+[scappare] Appena ha visto il vigile, il venditore è ___. | scappato | scaduto ; scampato ; scartato || *Scappato* = andato via di corsa. *Scaduto* è lo yogurt, *scampato* è chi si è salvato.
+[lo spavento] Un topo in cucina! Mi ___ venuto uno spavento… | è | ha ; ho ; sono || *Mi è venuto uno spavento*, come *mi è venuta fame, mi è venuto sonno*.
+[bloccare] Ho perso la carta: devo chiamare per farla ___. | bloccare | frenare ; serrare ; smettere || La carta e il numero di telefono si *bloccano*.
+[smarrire] Si è ___ un gatto rosso, risponde al nome di Garibaldi. | smarrito | mancato ; svanito ; lasciato || Sui cartelli si legge *smarrito*: è la parola formale per «perso».
+[il furto] L'anno scorso la mia vicina ha ___ due furti. | subito | sofferto ; preso ; mancato || Chi è vittima di un furto lo *subisce*. In spagnolo «sufrir», in italiano no.
+[inseguire] Il cane ha ___ il postino fino all'incrocio. | inseguito | proseguito ; seguitato ; conseguito || *Proseguire* = andare avanti; *conseguire* un diploma = ottenerlo.
+
+### Frasi
+[il furto] Il {furto|theft} è successo mentre eravamo tutti a guardare la partita.
+[il ladro] Il {ladro|thief} aveva mangiato metà della parmigiana: è uno del quartiere.
+[rubare] Mi hanno {rubato|to steal} l'ombrello: spero che piova sul ladro.
+[sporgere denuncia] Per avere i documenti nuovi devi prima {sporgere denuncia|to file a report|fare denuncia}.
+[il portafoglio] In metropolitana tengo {il portafoglio|my wallet} nella tasca davanti.
+[accorgersi di] Quando {mi sono accorta/mi sono accorto|to realise} dell'errore, avevo già firmato.
+[bloccare] La neve ha {bloccato|to block} l'autostrada per due giorni.
+[scappare] Il coniglio di mia nipote {è scappato|to run away} dalla gabbia.
+[inseguire] Il gatto {insegue|to chase} la sua ombra per tutto il salotto.
+[lo spavento] Ti sei nascosto dietro la porta? Che {spavento|scare}!
+[smarrire] Ho {smarrito|to lose|perso} il codice fiscale: come faccio ad averne un altro?
+[il verbale] Nel {verbale|report} c'è scritto che il ladro cantava.
+
+### Riserva
+[il furto] Dopo il {furto|theft} abbiamo comprato una porta blindata e un cane.
+[il furto] Sei euro per un cappuccino? È un {furto|theft}!
+[il ladro] Il {ladro|thief} è entrato dal balcone, ed è uscito dalla porta con il televisore.
+[il ladro] L'occasione fa l'uomo {ladro|thief}, dice il proverbio.
+[rubare] Chi ha {rubato|to steal} la marmellata? Hai la bocca rossa!
+[rubare] Posso {rubarti|to steal} un minuto? È una cosa veloce.
+[sporgere denuncia] Il vicino ha {sporto denuncia|to file a report|fatto denuncia} per il rumore: suonavo Chopin.
+[sporgere denuncia] Se non {sporgi denuncia|to file a report|fai denuncia}, l'assicurazione non paga.
+[il portafoglio] Ho trovato {un portafoglio|a wallet} per strada e l'ho portato ai Carabinieri.
+[il portafoglio] Il mio {portafoglio|wallet} è pieno di scontrini e povero di soldi.
+[accorgersi di] Paolo non {si accorge di|to notice} niente: ho i capelli verdi da due giorni.
+[accorgersi di] Il professore {si è accorto|to notice} che dormivo con gli occhi aperti.
+[bloccare] Ho {bloccato|to block} il suo numero e dormo benissimo.
+[bloccare] L'ascensore si {è bloccato|to get stuck} tra il terzo e il quarto piano.
+[scappare] Scusa, devo {scappare|to dash off, to run}: ho il treno fra dieci minuti.
+[scappare] I ladri {sono scappati|to run away} in motorino, senza casco.
+[inseguire] La polizia ha {inseguito|to chase} l'auto fino al porto.
+[inseguire] {Inseguiamo|to chase} l'autobus o aspettiamo il prossimo?
+[lo spavento] Per {lo spavento|the fright} ho versato il caffè sul computer.
+[lo spavento] Dopo quello {spavento|scare} il nonno ha smesso di guidare.
+[smarrire] Se {smarrisci|to lose|perdi} la tessera, ne fanno una nuova in tre giorni.
+[smarrire] Chi ha {smarrito|to lose|perso} un guanto rosso? È in portineria.
+[il verbale] L'agente ha scritto {il verbale|the report} con due dita.
+[il verbale] Ho riletto {il verbale|the report} e ho trovato quattro errori.
+
+### Ripasso
+[19.copiare] Il ladro aveva {copiato|to copy} le nostre chiavi.
+[19.prendere appunti] Il poliziotto {prendeva appunti|to take notes} su un tovagliolo.
+[15.il binario] Mi hanno preso la valigia al {binario|platform} 9.
+[13.la ciotola] Il ladro ha lasciato anche la {ciotola|bowl} del gatto piena: gentile.
+[9.il padrone di casa] Dopo il furto il {padrone di casa|landlord|proprietario} ha cambiato la porta.
+[10.lo sguardo] L'agente mi ha lanciato {uno sguardo|a look} pieno di dubbi.

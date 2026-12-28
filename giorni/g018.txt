@@ -1,0 +1,200 @@
+# Giorno 18
+img: gondola
+minuti: 30
+
+## Grammatica: Scritto, messo, rimasto
+sotto: I participi irregolari, in famiglie
+
+### Regola
+### Si imparano a famiglie
+Quasi tutti i participi irregolari sono di verbi in **-ere**. Non c'è una regola, ma ci sono delle famiglie: se ne sai uno, sai anche gli altri.
+
+| Famiglia | Verbi |
+|---|---|
+| **-tto** | *scrivere, scri**tto***; *leggere, le**tto***; *rompere, ro**tto***; *cuocere, co**tto***; *correggere, corre**tto***; *dire, de**tto***; *fare, fa**tto***; *tradurre, trado**tto*** |
+| **-sto** | *vedere, vi**sto***; *chiedere, chie**sto***; *rispondere, rispo**sto***; *rimanere, rima**sto***; *nascondere, nasco**sto***; *proporre, propo**sto*** |
+| **-nto** | *vincere, vi**nto***; *piangere, pia**nto***; *spingere, spi**nto***; *spegnere, spe**nto***; *dipingere, dipi**nto***; *aggiungere, aggiu**nto*** |
+
+---
+### Le altre famiglie
+| Famiglia | Verbi |
+|---|---|
+| **-so** | *prendere, pre**so***; *chiudere, chiu**so***; *accendere, acce**so***; *spendere, spe**so***; *decidere, deci**so***; *perdere, per**so***; *scendere, sce**so***; *offendere, offe**so***; *correre, cor**so*** |
+| **-sso** | *mettere, me**sso***; *succedere, succe**sso***; *muovere, mo**sso***; *discutere, discu**sso***; *permettere, perme**sso*** |
+| **-lto** | *scegliere, sce**lto***; *togliere, to**lto***; *risolvere, riso**lto***; *raccogliere, racco**lto*** |
+| **-rto** | *aprire, ape**rto***; *offrire, offe**rto***; *coprire, cope**rto***; *soffrire, soffe**rto***; *morire, mo**rto*** |
+
+---
+### Tre da non sbagliare
+- **vivere, vissuto**; **nascere, nato**; **essere, stato**
+- in **-ere**, regolari ma con una **-i-** in più: *conosc**i**uto, piac**i**uto, cresc**i**uto*
+- *bere, **bevuto***; *venire, **venuto***
+
+I composti seguono il verbo base: *sco**perto*** come *coperto*, *pro**messo*** come *messo*, *con**vinto*** come *vinto*, *di**sfatto*** come *fatto*.
+
+> Qualcuno ha due forme: *perso* e *perduto*, *visto* e *veduto*. Oggi si usa la prima.
+
+### Punti
+tto: Famiglia in **-tto**: *scritto, letto, rotto, detto, fatto, corretto, tradotto, cotto*.
+sto: Famiglia in **-sto**: *visto, chiesto, risposto, rimasto, nascosto, proposto*.
+nto: Famiglia in **-nto**: *vinto, pianto, spinto, spento, dipinto, aggiunto*.
+so: Famiglia in **-so** e **-sso**: *preso, chiuso, speso, deciso, perso, sceso*; *messo, successo, discusso*.
+lto: Famiglie in **-lto** e **-rto**: *scelto, tolto, risolto, raccolto*; *aperto, offerto, coperto*.
+uto: Da sapere uno per uno: *vissuto, bevuto, venuto, conosciuto, piaciuto, nato, stato*.
+
+### Frasi
+[so] Dove hai {messo|mettere} le lenzuola pulite?
+[tto] I traslocatori hanno {rotto|rompere} lo specchio: sette anni di guai.
+[sto] Ho {chiesto|chiedere} aiuto a tutti, e all'improvviso tutti avevano la febbre.
+[lto] Alla fine abbiamo {scelto|scegliere} la casa senza ascensore.
+[nto] Chi ha {spento|spegnere} la luce? Sono ancora in bagno!
+[uto] In quella casa ho {vissuto|vivere} gli anni migliori.
+[so] Abbiamo {speso|spendere} tutto per il frigorifero.
+[lto] Ho {aperto|aprire} dodici scatole e non ho trovato una forchetta.
+[tto] Mi hai {detto|dire} «è un trasloco piccolo»: ricordi?
+[sto] Il gatto si è {nascosto|nascondere} dentro il forno.
+[so] Hanno {chiuso|chiudere} il gas, l'acqua e anche il vicino in cantina.
+[nto] I bambini hanno {dipinto|dipingere} il corridoio: con la marmellata.
+[uto] Nel nuovo palazzo ho {conosciuto|conoscere} solo il cane del portiere.
+[lto] Hai {tolto|togliere} le mensole dal muro senza chiedermelo?
+[sto] Sono {rimasta/rimasto|rimanere} fuori: le chiavi erano dentro.
+[tto] Hai {letto|leggere} il contratto prima di firmare, vero?
+
+### Riserva
+[tto] Ho {scritto|scrivere} «fragile» dappertutto, anche su mio marito.
+[tto] Avete {fatto|fare} un lavoro incredibile in due giorni!
+[tto] Chi ha {tradotto|tradurre} le istruzioni dell'armadio? Un poeta?
+[tto] Ho {corretto|correggere} l'indirizzo sulle scatole: era quello vecchio.
+[tto] Abbiamo {cotto|cuocere} la pasta sul balcone, con il fornello da campeggio.
+[tto] La nonna ha {fritto|friggere} le zucchine per tutta la squadra. :: *Friggere, fritto*: come *leggere, letto*.
+[sto] Hai {visto|vedere} quanta polvere c'era dietro il divano?
+[sto] Il proprietario non ha ancora {risposto|rispondere}.
+[sto] Mio cognato ha {proposto|proporre} di fare tutto in bicicletta.
+[sto] Sul muro è {rimasta|rimanere} l'ombra dei quadri.
+[sto] Hanno {posto|porre} una sola condizione: niente batteria dopo le dieci.
+[nto] Siamo in quattro e abbiamo {spinto|spingere} il pianoforte per tre piani.
+[nto] Quando è uscita per l'ultima volta, la mamma ha {pianto|piangere}.
+[nto] Ho {vinto|vincere} io: la camera con il balcone è mia!
+[nto] Hai {aggiunto|aggiungere} il mio nome sul campanello?
+[nto] Alla fine mi ha {convinta/convinto|convincere}: teniamo il divano arancione.
+[so] Ieri è {successo|succedere} di tutto: anche un piccolo incendio.
+[so] Avete {deciso|decidere} chi dorme sul pavimento?
+[so] Ho {perso|perdere} la scatola con le cose importanti.
+[so] Chi ha {acceso|accendere} il riscaldamento a maggio?
+[so] Ne abbiamo {discusso|discutere} per ore, e poi l'armadio non passava dalla porta.
+[so] Mio fratello è {sceso|scendere} a comprare le pizze e non è più tornato.
+[so] Ho {preso|prendere} le misure tre volte, sbagliate.
+[lto] I vicini ci hanno {offerto|offrire} un caffè: che bell'inizio!
+[lto] Abbiamo {risolto|risolvere} il problema con un cuscino e molta fantasia.
+[lto] Ho {coperto|coprire} i mobili con un lenzuolo: sembrano fantasmi.
+[lto] Ho {raccolto|raccogliere} tutte le viti da terra: ne avanza una.
+[lto] In cantina abbiamo {scoperto|scoprire} una scatola di lettere del 1950.
+[uto] Mio nonno è {nato|nascere} in questa cucina.
+[uto] Abbiamo {bevuto|bere} lo spumante nei bicchieri da denti.
+[uto] La casa nuova è {piaciuta|piacere} perfino a mia suocera.
+[uto] Sono {venuti|venire} ad aiutarci in dodici, e hanno mangiato per venti.
+[uto] Dove siete {stati/state|essere} tutto il giorno?
+
+### Ripasso
+[17.ogg] {Abbiamo cambiato|(noi) cambiare} casa tre volte in due anni.
+[17.noogg] I prezzi delle case {sono aumentati|aumentare} da quando cerchiamo.
+[17.ess] La scatola dei bicchieri {è caduta|cadere} dalle scale, con molta musica.
+[17.rif] {Ci siamo trasferiti/Ci siamo trasferite|(noi) trasferirsi} al quinto piano, a piedi.
+[15.plur] Un paio di amici {hanno|avere} detto di sì, poi è sparito anche il paio.
+[12.senza] Avevamo tutti {fame|fame}, e la cucina era ancora in una scatola.
+[14.gran] Servono due {scatoloni|scatole grandi} solo per le scarpe di Luca.
+[6.acc] Le uova sono arrivate {intere|intero}: un miracolo.
+
+## Parole: Il trasloco
+sotto: Impacchettare una vita e portarla al quinto piano
+
+### Elenco
+il trasloco | (house) move, removal | nome | *Fare un trasloco*. Il verbo è *traslocare*. In spagnolo «mudanza».
+lo scatolone | big cardboard box | nome | Una scatola grande di cartone.
+imballare | to pack, to wrap up (for moving) | verbo | Per i mobili e gli oggetti. Una valigia invece si *fa*: *fare le valigie*.
+il nastro adesivo | sticky tape | nome | Nel parlato si dice *lo scotch*, come la marca (e il whisky).
+l'etichetta | label | nome | Sullo scatolone, sulla bottiglia, sul vestito. *L'etichetta* sono anche le buone maniere.
+smontare | to take apart | verbo | Il contrario di *montare* un mobile. *Smontare dal lavoro* = finire il turno.
+spostare | to move (something) | verbo | *Spostare il divano*. *Muovere* è quasi solo per il corpo: *non muovo il braccio*.
+sollevare | to lift | verbo | Alzare qualcosa di pesante. *Mi sento sollevata* = più tranquilla.
+fare a meno di | to do without | espressione | *Non posso fare a meno del caffè.* In spagnolo «prescindir de».
+disfare | to undo, to unpack | verbo | Come *fare*: *disfo* o *disfaccio, disfatto*. *Disfare la valigia*.
+ambientarsi | to settle in | verbo | Sentirsi a casa in un posto nuovo. In spagnolo «adaptarse».
+starci | to fit (in a space) | verbo | *Il divano non ci sta* = lo spazio non basta. *Ci sto!* = d'accordo!
+
+### Testo: Oggetto: siamo vivi
+Ciao Betta, || Hi Betta,
+ti scrivo seduta su uno *scatolone*, perché le sedie sono sotto gli altri quaranta. || I'm writing to you sitting on a big box, because the chairs are under the other forty.
+Il *trasloco* è finito, più o meno. || The move is over, more or less.
+
+Abbiamo cominciato a *imballare* due settimane fa, con ordine: un'*etichetta=l'etichetta* per ogni scatola, «cucina», «libri», «bagno». || We started packing two weeks ago, in an orderly way: a label for each box, «kitchen», «books», «bathroom».
+L'ultima notte scrivevamo solo «cose». || On the last night we were just writing «stuff».
+Abbiamo usato undici rotoli di *nastro adesivo=il nastro adesivo*, uno anche per Paolo, che si era attaccato al tavolo. || We used eleven rolls of sticky tape, one of them on Paolo, who had stuck himself to the table.
+
+L'armadio dell'Ottocento l'abbiamo *smontato=smontare* in salotto e rimontato in salotto, perché in camera non *ci stava=starci*. || We took the nineteenth-century wardrobe apart in the living room and put it back together in the living room, because it didn't fit in the bedroom.
+Per *sollevare* il divano sono arrivati quattro amici, e per *spostarlo=spostare* di venti centimetri siamo rimasti noi due. || Four friends came to lift the sofa, and to move it twenty centimetres it was just the two of us.
+
+Ho *disfatto=disfare* solo la valigia dei vestiti. || I've only unpacked the suitcase with the clothes.
+Ho scoperto che si può *fare a meno di* tutto, tranne che del cavatappi, che infatti non troviamo. || I've found out that you can do without everything except the corkscrew, which of course we can't find.
+Il gatto *si è ambientato=ambientarsi* in dieci minuti: dorme nel lavandino. || The cat settled in within ten minutes: he sleeps in the sink.
+Vieni a trovarci, e porta un cavatappi. || Come and visit us, and bring a corkscrew.
+
+### Scelte
+[starci] Dodici persone in questa cucina non ci ___. | stanno | tengono ; portano ; coprono || *Starci* = avere abbastanza spazio. In spagnolo «no caben».
+[spostare] Mi aiuti a ___ l'armadio più a destra? | spostare | muoversi ; mutare ; trasferirsi || I mobili si *spostano*. *Trasferirsi* lo fa una persona, da una città all'altra.
+[fare a meno di] D'estate non posso fare a ___ del ventilatore. | meno | senza ; più ; parte || *Fare a meno di* qualcosa = vivere senza.
+[disfare] Appena arrivo in albergo ___ la valigia, se no non mi rilasso. | disfo | sfaccio ; smonto ; disfatto || La valigia si *fa* prima di partire e si *disfa* all'arrivo.
+[sollevare] Quando ho saputo che stavate bene mi sono sentita ___. | sollevata | elevata ; alzata ; liberale || *Sollevata* = senza più quel peso. In inglese «relieved».
+[ambientarsi] Nella nuova scuola si è ___ subito: ha già tre amici. | ambientato | arredato ; situato ; climatizzato || *Ambientarsi* in un posto; *climatizzata* è una stanza con l'aria condizionata.
+[lo scatolone] Quanti ___ ci servono per tutti questi libri? | scatoloni | scatolette ; cassetti ; pacchetti || Nella *scatoletta* c'è il tonno, nel *pacchetto* ci sono le caramelle.
+[smontare] Per farlo passare dalla porta bisogna ___ il letto. | smontare | sciogliere ; staccare ; stendere || *Montare* e *smontare*: mettere insieme e dividere in pezzi.
+[il nastro adesivo] Chiudi bene la scatola con il ___ adesivo. | nastro | filo ; laccio ; cerotto || *Il cerotto* va sul dito, *il laccio* sulla scarpa.
+[l'etichetta] Prima di lavarlo guarda ___: forse va a mano. | l'etichetta | il biglietto ; lo scontrino ; il titolo || Le istruzioni per lavare un vestito stanno sull'*etichetta*.
+
+### Frasi
+[il trasloco] Un {trasloco|house move} fa litigare anche le coppie più unite.
+[lo scatolone] Sullo {scatolone|big box|scatola} c'è scritto «non aprire»: aprilo.
+[imballare] Per {imballare|to wrap up} i bicchieri servono molti giornali.
+[il nastro adesivo] Mio padre ripara tutto con {il nastro adesivo|sticky tape|lo scotch}, anche le scarpe.
+[l'etichetta] Sulla bottiglia non c'è {l'etichetta|the label}: vino del nonno, attenzione.
+[smontare] Ha {smontato|to take apart} la bicicletta e adesso ha due biciclette, dice.
+[spostare] Se {spostiamo|to move} il tavolo, entra anche il pianoforte.
+[sollevare] Non {sollevare/sollevate|to lift|alzare/alzate} pesi con la schiena, piega le ginocchia!
+[fare a meno di] Potrei {fare a meno della|to do without} televisione, ma non del forno.
+[disfare] È tornata da un mese e non ha ancora {disfatto|to unpack} la valigia.
+[ambientarsi] Ci ho messo un anno per {ambientarmi|to settle in}, poi non volevo più partire.
+[starci] In quella macchina {ci stiamo|to fit} in cinque, se nessuno respira.
+
+### Riserva
+[il trasloco] Dopo {il trasloco|the move} ho dormito quattordici ore.
+[il trasloco] Per {il trasloco|the move} chiama i miei cugini: costano una cena.
+[lo scatolone] Quello {scatolone|big box} pesa: dentro ci sono i miei diari.
+[lo scatolone] Dopo due anni ho ancora tre {scatoloni|big boxes|scatole} chiusi in garage.
+[imballare] I quadri li {imballo|to pack, to wrap up} io, non toccateli!
+[imballare] Chi ha {imballato|to pack} il telecomando insieme alle padelle?
+[il nastro adesivo] Il {nastro adesivo|sticky tape|scotch} si è attaccato al gatto.
+[il nastro adesivo] Mi passi le forbici e {il nastro adesivo|the sticky tape|lo scotch}?
+[l'etichetta] Le {etichette|labels} si sono staccate: non sappiamo più che cosa c'è dentro.
+[l'etichetta] Mi piace scegliere il vino dall'{etichetta|label}, e di solito sbaglio.
+[smontare] {Smontare|to take apart} è facile, rimontare è un'altra storia.
+[smontare] Da piccolo {smontavo|to take apart} le radio di mio nonno.
+[spostare] Chi ha {spostato|to move} i miei occhiali?
+[spostare] Possiamo {spostare|to move|rimandare} l'appuntamento a giovedì?
+[sollevare] Il nonno {solleva|to lift|alza} ancora i sacchi di patate.
+[sollevare] Dopo l'esame mi sono sentita {sollevata/sollevato|relieved (lifted)}.
+[fare a meno di] Non possiamo {fare a meno di|to do without} te: resta!
+[fare a meno di] Ho {fatto a meno del|to do without} telefono per un giorno intero: che pace.
+[disfare] Il bambino {disfa|to undo} il letto appena lo rifaccio.
+[disfare] {Disfiamo|to unpack} le valigie domani, adesso andiamo a cena.
+[ambientarsi] Le piante {si sono ambientate|to settle in} benissimo sul balcone nuovo.
+[ambientarsi] {Ti sei ambientata/Ti sei ambientato|to settle in} a Trieste, con tutto quel vento?
+[starci] Questi libri non {ci stanno|to fit}: compriamo un altro scaffale o meno libri.
+[starci] La torta non {ci sta|to fit|entra} in frigo: mangiamola!
+
+### Ripasso
+[17.la sdraio] Per ora in salotto abbiamo solo una {sdraio|deckchair}: molto estivo.
+[16.affidabile] Hai trovato un idraulico {affidabile|reliable} nel quartiere nuovo?
+[14.il soffitto] L'armadio tocca {il soffitto|the ceiling}: niente da fare.
+[9.l'affitto] Con quello che paghiamo di {affitto|rent}, potremmo comprare un castello.
+[8.noleggiare] Conviene {noleggiare|to hire|affittare/prendere} un furgone per mezza giornata.
+[2.la ricevuta] Conserva {la ricevuta|the receipt} dei traslocatori: serve per le tasse.

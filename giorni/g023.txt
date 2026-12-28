@@ -1,0 +1,210 @@
+# Giorno 23
+img: cenacolo
+minuti: 30
+
+## Grammatica: Vide, scrisse, nacque
+sotto: Il passato remoto irregolare, con un trucco
+
+### Regola
+### Il trucco: 1, 3, 3
+Quasi tutti i verbi in **-ere** sono irregolari solo in **tre** persone: *io, lui/lei, loro*. Le altre tre sono regolari.
+
+| | prendere | |
+|---|---|---|
+| **io** | ***pres**i* | irregolare, in **-i** |
+| tu | *prendesti* | regolare |
+| **lui, lei** | ***pres**e* | irregolare, in **-e** |
+| noi | *prendemmo* | regolare |
+| voi | *prendeste* | regolare |
+| **loro** | ***pres**ero* | irregolare, in **-ero** |
+
+Impari una forma, *prese*, e le hai tutte e tre. Niente accento: ***prese***, non ~~presé~~.
+---
+### Le famiglie
+| Famiglia | Verbi |
+|---|---|
+| **-se** | *prendere, **prese***; *chiudere, **chiuse***; *decidere, **decise***; *rispondere, **rispose***; *rimanere, **rimase***; *chiedere, **chiese***; *perdere, **perse***; *mettere, **mise***; *ridere, **rise*** |
+| **-sse** | *scrivere, **scrisse***; *leggere, **lesse***; *dire, **disse***; *vivere, **visse***; *correggere, **corresse*** |
+| **-nse, -lse, -rse** | *piangere, **pianse***; *vincere, **vinse***; *spegnere, **spense***; *scegliere, **scelse***; *togliere, **tolse***; *correre, **corse***; *accorgersi, **si accorse*** |
+
+Spesso somigliano al participio: *preso, **prese***; *chiuso, **chiuse***. Ma non sempre: *scritto, **scrisse***.
+---
+### Quelli con la doppia, e gli strani
+| | |
+|---|---|
+| *venire* | ***venni**, venne, vennero* |
+| *volere* | ***volli**, volle, vollero* |
+| *sapere* | ***seppi**, seppe, seppero* |
+| *tenere* | ***tenni**, tenne, tennero* |
+| *cadere* | ***caddi**, cadde, caddero* |
+| *bere* | ***bevvi**, bevve, bevvero* |
+| *conoscere* | ***conobbi**, conobbe, conobbero* |
+| *piacere* | ***piacqui**, piacque, piacquero* |
+| *nascere* | ***nacqui**, nacque, nacquero* |
+| *vedere* | ***vidi**, vide, videro* |
+| *rompere* | ***ruppi**, ruppe, ruppero* |
+
+> Non devi usarli quando parli: basta **riconoscerli** quando leggi, e saperli scrivere in un testo di storia.
+
+### Punti
+se: Famiglia in **-se**: *prese, chiuse, decise, rispose, rimase, mise, chiese*. Plurale: *presero*.
+sse: Famiglia in **-sse**: *scrisse, lesse, disse, visse*. Plurale: *scrissero*.
+nse: Famiglia in **-nse, -lse, -rse**: *pianse, vinse, scelse, tolse, corse*.
+dop: Con la **doppia**: *venne, volle, seppe, tenne, cadde, bevve, conobbe*.
+stra: Gli strani: *nacque, piacque, vide, ruppe*.
+reg: Con *tu, noi, voi* il verbo torna **regolare**: *prendesti, prendemmo, prendeste*.
+
+### Frasi
+[se] La strega {prese|prendere} una mela e la guardò a lungo.
+[dop] Una notte {venne|venire} alla porta un vecchio con un sacco.
+[stra] Il principe {nacque|nascere} con un orecchio solo, e nessuno disse niente.
+[sse] La regina {scrisse|scrivere} una lettera al drago, molto educata.
+[nse] La fanciulla {pianse|piangere} tanto che il fiume salì.
+[se] Il re {chiuse|chiudere} la porta con sette chiavi e perse l'ottava.
+[stra] La principessa {vide|vedere} il rospo e chiamò le guardie.
+[dop] Il lupo {bevve|bere} tutta l'acqua del pozzo e si addormentò.
+[reg] «Tu {promettesti|promettere} di tornare!» gridò la strega.
+[nse] Tra i tre fratelli il re {scelse|scegliere} il più pigro.
+[se] Le sorelle {risposero|rispondere} di no, tutte e dodici.
+[sse] E {vissero|(loro) vivere} felici e contenti.
+[dop] Il gigante {cadde|cadere} dalle scale, e tremò tutta la valle.
+[stra] Alla strega non {piacque|piacere} per niente la musica.
+[reg] Noi {decidemmo|decidere} di non entrare in quel castello.
+[dop] Nessuno {seppe|sapere} mai come si chiamava davvero.
+
+### Riserva
+[se] Il cavaliere {perse|perdere} la battaglia, ma trovò un gatto.
+[se] La bambina {mise|mettere} tre pietre in tasca e partì.
+[se] I due fratelli {rimasero|rimanere} nel bosco fino all'alba.
+[se] Il mago {chiese|chiedere} in cambio una sola cosa: un panino.
+[se] La regina {rise|ridere} per la prima volta dopo cent'anni.
+[se] Al quinto rintocco le candele si {accesero|accendersi} da sole.
+[sse] Il principe {lesse|leggere} il biglietto e diventò bianco.
+[sse] «Non aprite!» {dissero|dire} le voci dietro la porta.
+[sse] La vecchia {visse|vivere} in quella torre centododici anni.
+[sse] I consiglieri {scrissero|scrivere} una legge contro i draghi.
+[sse] Il maestro {corresse|correggere} perfino la lettera del re.
+[nse] Il più piccolo {vinse|vincere} la gara senza correre.
+[nse] Un colpo di vento {spense|spegnere} tutte le candele.
+[nse] Le bambine {corsero|correre} fino al villaggio senza voltarsi.
+[nse] Il cavaliere si {tolse|togliersi} l'elmo: era una donna!
+[nse] Il re si {accorse|accorgersi} dell'errore troppo tardi.
+[dop] Il principe {volle|volere} sposare la fornaia, e fece bene.
+[dop] Al ballo i due si {conobbero|conoscersi} e parlarono di formaggi.
+[dop] La vecchia {tenne|tenere} il segreto fino all'ultimo giorno.
+[dop] Dal cielo {caddero|cadere} rane, chiavi e una scarpa.
+[dop] I fratelli {vennero|venire} a sapere la verità da una gazza.
+[dop] I nani {bevvero|bere} alla salute della sposa.
+[stra] Lo specchio si {ruppe|rompersi} in mille pezzi.
+[stra] I bambini {videro|vedere} una luce in fondo al bosco.
+[stra] Le gemelle {nacquero|nascere} la stessa notte, sotto due stelle diverse.
+[stra] I doni {piacquero|piacere} a tutti, tranne il serpente.
+[reg] Voi {apriste|aprire} la scatola, e ora ecco il risultato!
+[reg] «Perché {scrivesti|(tu) scrivere} il mio nome sul muro?» chiese il fantasma.
+[reg] Noi {vedemmo|vedere} il drago da lontano, e bastò.
+[reg] {Chiedeste|(voi) chiedere} aiuto alla strega? Che coraggio.
+[reg] Io e mia sorella {prendemmo|prendere} la strada più lunga.
+
+### Ripasso
+[22.irr] C'era una volta un re che {ebbe|avere} tre figlie e nessuna pazienza.
+[22.are] I topi {mangiarono|mangiare} la corona: era di marzapane.
+[22.impf] In quel bosco {viveva|vivere} una volpe che sapeva leggere.
+[22.ire] La principessa {dormì|dormire} cent'anni e si svegliò di cattivo umore.
+[21.a] Il drago si mise {a} piangere.
+[20.prima] La strega non trovava la scopa: qualcuno l'{aveva nascosta|nascondere}.
+[14.picc] In fondo al bosco c'era una {casetta/casina|casa piccola} con il tetto di biscotto. :: La *casa piccola* è *casetta* o *casina*.
+[10.prima] Era un {povero|povero} re: ricchissimo, ma solo. :: Prima del nome *povero* = che fa pena.
+
+## Parole: C'era una volta
+sotto: Le parole delle fiabe
+
+### Elenco
+la strega | witch | nome | Al maschile *lo stregone*. *La notte delle streghe* è Halloween; la notte della *Befana* è il 5 gennaio.
+il bosco | wood, forest | nome | Nelle fiabe ci si perde sempre lì. *La foresta* è più grande e più selvaggia.
+la bacchetta magica | magic wand | nome | *Le bacchette* sono anche quelle per mangiare il sushi.
+l'incantesimo | spell | nome | *Fare un incantesimo, spezzare un incantesimo*. In spagnolo «hechizo».
+il drago | dragon | nome | Plurale *i draghi*. *Sei un drago!* = sei bravissimo.
+il mantello | cloak | nome | Quello di Cappuccetto Rosso ha anche il cappuccio.
+la torre | tower | nome | Femminile: *la torre di Pisa*. Il mestiere delle principesse è starci chiuse dentro.
+il coraggio | courage | nome | *Avere il coraggio **di** fare qualcosa*. *Coraggio!* = forza!
+trasformarsi in | to turn into | verbo | *Il rospo si trasformò **in** un principe.*
+furbo | sly, clever | aggettivo | *Furbo come una volpe*. Non è *intelligente*: il furbo sa come cavarsela, non sempre in modo onesto.
+la morale | moral (of a story) | nome | *La morale della favola*. Attenzione: ***il** morale* è l'umore: *ho il morale a terra*.
+all'improvviso | suddenly | avverbio | Anche *d'un tratto, di colpo*. In spagnolo «de repente».
+
+### Testo: Il drago vegetariano
+C'era una volta, in un *bosco=il bosco* molto umido, una *torre=la torre* con dentro una principessa di nome Isotta. || Once upon a time, in a very damp wood, there was a tower with a princess called Isotta inside.
+L'aveva chiusa lì una *strega=la strega*, per una vecchia storia di vicinato. || A witch had locked her in there, over an old quarrel between neighbours.
+Davanti alla porta dormiva un *drago=il drago*. || In front of the door slept a dragon.
+
+Vennero molti cavalieri, videro il drago e si ricordarono di avere un impegno. || Many knights came, saw the dragon and remembered they had an appointment.
+Un giorno arrivò Bice, la figlia del fornaio, con un *mantello* rosso, molto *coraggio=il coraggio* e un cesto. || One day Bice arrived, the baker's daughter, with a red cloak, a lot of courage and a basket.
+*All'improvviso=all'improvviso* il drago aprì un occhio. || Suddenly the dragon opened one eye.
+«Carne?» chiese. «Focaccia» rispose lei. || «Meat?» he asked. «Focaccia,» she replied.
+Il drago pianse di gioia: era vegetariano, e nessuno gliel'aveva mai chiesto. || The dragon wept for joy: he was a vegetarian, and nobody had ever asked him.
+
+La strega vide tutto, prese la *bacchetta magica=la bacchetta magica* e gridò un *incantesimo*. || The witch saw everything, took her magic wand and shouted a spell.
+Ma Bice era *furba=furbo*: aveva unto la bacchetta d'olio. || But Bice was sly: she had rubbed the wand with oil.
+Le scivolò di mano, girò in aria, e la strega *si trasformò in=trasformarsi in* un ombrello. || It slipped out of her hand, spun in the air, and the witch turned into an umbrella.
+
+La *morale*? Prima di combattere un drago, chiedetegli che cosa mangia. || The moral? Before you fight a dragon, ask what he eats.
+
+### Scelte
+[la morale] Dopo l'esame ho ___ morale sotto i piedi. | il | la ; lo ; i || ***Il** morale* è l'umore; ***la** morale* è l'insegnamento di una storia.
+[trasformarsi in] La festa si è trasformata ___ una riunione di condominio. | in | a ; per ; con || *Trasformarsi in*.
+[il coraggio] Nessuno ha il coraggio ___ dire alla zia che la torta è cruda. | di | per ; a ; da || *Avere il coraggio di* + infinito, come *avere paura di*.
+[furbo] È furbo come ___: ha venduto il motorino al vigile. | una volpe | una lepre ; un gufo ; un lupo || *Furbo come una volpe*. La lepre è veloce, il lupo ha fame: *ho una fame da lupi*.
+[l'incantesimo] Solo un bacio può ___ l'incantesimo. | spezzare | tagliare ; strappare ; staccare || Un incantesimo si *spezza* o si *rompe*. Un foglio si *strappa*.
+[la bacchetta magica] Mi dispiace, non ho la ___ magica: ci vuole tempo. | bacchetta | matita ; candela ; spada || *Non ho la bacchetta magica* = non posso risolvere tutto subito.
+[all'improvviso] Stavamo mangiando in giardino, quando ___ improvviso è venuto a piovere. | all' | in ; per ; con || *All'improvviso*, con l'articolo. Anche *d'improvviso* e *d'un tratto*.
+[il bosco] Mio nonno va a ___ funghi nel bosco. | cercare | prendersi ; pescare ; guidare || Si dice *andare a funghi, andare a cercare funghi*.
+[il drago] Con i computer mia nipote è un ___: aggiusta tutto. | drago | mulo ; leone ; pesce || *Essere un drago* = essere bravissimo in qualcosa.
+[la strega] La notte di Halloween è anche la notte delle ___. | streghe | stregate ; stregone ; maghi || Plurale con la *h*: *strega, streghe*.
+
+### Frasi
+[la strega] Mia figlia si è vestita da {strega|witch} e ha spaventato il gatto.
+[il bosco] Nel {bosco|wood} dietro casa crescono i porcini, ma il posto non te lo dico.
+[la bacchetta magica] Se avessi {una bacchetta magica|a magic wand}, farei sparire i piatti sporchi.
+[l'incantesimo] Ho detto {l'incantesimo|the spell} al contrario, e adesso il gatto parla.
+[il drago] Il {drago|dragon} della mensa scolastica è la signora Pina, ma fa una pasta divina.
+[il mantello] Il {mantello|cloak} di Superman, senza ferro da stiro, sarebbe un disastro.
+[la torre] Dalla {torre|tower} si vede il mare, dopo trecento gradini.
+[il coraggio] Ci vuole {coraggio|courage} per assaggiare la sua zuppa.
+[trasformarsi in] A mezzanotte il salotto {si trasforma in|to turn into} una camera da letto.
+[furbo] Il gatto è {furbo|sly}: piange davanti al frigo solo quando passa la nonna.
+[la morale] La {morale|moral}? Non aprire mai la porta a un lupo con la cuffia.
+[all'improvviso] La luce è andata via {all'improvviso|suddenly|di colpo/d'un tratto/improvvisamente}, durante l'ultima scena.
+
+### Riserva
+[la strega] La {strega|witch} della porta accanto fa delle crostate eccezionali.
+[la strega] Una volta bruciavano come {streghe|witches} le donne che sapevano troppo.
+[il bosco] Ci siamo persi nel {bosco|wood} con la mappa in mano.
+[il bosco] In autunno i {boschi|woods} diventano rossi e gialli.
+[la bacchetta magica] Il capo crede che io abbia {una bacchetta magica|a magic wand}.
+[la bacchetta magica] La fata ha dimenticato {la bacchetta magica|her magic wand|la bacchetta} sull'autobus.
+[l'incantesimo] Per rompere {l'incantesimo|the spell} bastava dire «grazie».
+[l'incantesimo] Il libro degli {incantesimi|spells} era pieno di macchie di sugo.
+[il drago] Ho disegnato {un drago|the beast that breathes fire}, ma dicono tutti che è una lucertola.
+[il drago] In cucina sei {un drago|(literally) a dragon}: insegnami!
+[il mantello] Il torero agita {il mantello|the cloak} rosso e io tifo per il toro.
+[il mantello] La nonna aveva {un mantello|a cloak} nero e lungo, da film.
+[la torre] La {torre|tower} pende da secoli, e i turisti fingono di reggerla.
+[la torre] Siamo saliti sulla {torre|tower} e nessuno aveva fiato per la foto.
+[il coraggio] Non ho il {coraggio|courage} di guardare sotto il letto.
+[il coraggio] {Coraggio|(encouragement) come on, chin up|Forza}! Mancano solo dieci minuti.
+[trasformarsi in] In autunno le foglie {si trasformano in|to turn into|diventano} tappeti.
+[trasformarsi in] Appena si siede al volante, mio marito {si trasforma in|to turn into|diventa} un mostro.
+[furbo] Che {furba/furbo|sly}! Hai preso la fetta più grande e hai detto che era per me.
+[furbo] I bambini {furbi|sly} chiedono prima al nonno.
+[la morale] La {morale|moral} della favola: leggi sempre le istruzioni.
+[la morale] Mia madre trova {una morale|a moral} anche nella pubblicità.
+[all'improvviso] Il cane si è fermato {all'improvviso|suddenly|di colpo/d'un tratto/improvvisamente} e io no.
+[all'improvviso] {All'improvviso|suddenly|Di colpo/D'un tratto/Improvvisamente} tutti hanno smesso di parlare e mi hanno guardata.
+
+### Ripasso
+[22.la traversata] Dopo {una traversata|a crossing} di tre anni la principessa toccò terra.
+[22.il soprannome] Per i nani il suo {soprannome|nickname} era «Lunga».
+[20.scappare] La mela d'oro è {scappata|to run away} rotolando giù dalla collina.
+[20.il ladro] Alì Babà e i quaranta {ladroni|thieves|ladri}: contali bene.
+[16.testardo] Il {testardo|stubborn} principe bussò cento volte alla stessa porta.
+[12.la ninna nanna] Con {una ninna nanna|a lullaby} addormentò tutto l'esercito.

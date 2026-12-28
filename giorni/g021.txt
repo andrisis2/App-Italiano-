@@ -1,0 +1,205 @@
+# Giorno 21
+img: montebianco
+minuti: 30
+
+## Grammatica: Sto per uscire, vivo qui da due anni
+sotto: Che cosa sta succedendo, da quanto tempo, che cosa smette
+
+### Regola
+### Stare: due strutture da non confondere
+| Struttura | Significato | Esempio |
+|---|---|---|
+| ***stare* + gerundio** | proprio adesso | ***Sto mangiando**, ti richiamo.* |
+| ***stare per* + infinito** | tra pochissimo | ***Sto per uscire**, sbrigati!* |
+
+Al passato, tutte e due vogliono **solo l'imperfetto**: ***stavo** dormendo, **stavo per** chiamarti*. Mai ~~sono stata lavorando~~: in spagnolo «he estado trabajando» esiste, in italiano si dice *ho lavorato tutto il giorno*.
+
+> In italiano *stare* + gerundio si usa **meno** che in inglese: per i programmi futuri no! «I'm leaving tomorrow» = *Parto domani*, mai ~~sto partendo domani~~.
+---
+### Da quanto tempo?
+Se una cosa è cominciata nel passato e **continua**, l'italiano usa il **presente + da**.
+
+| Spagnolo, inglese | Italiano |
+|---|---|
+| «Llevo dos años viviendo aquí» | ***Vivo** qui **da** due anni.* |
+| «I have known her for years» | *La **conosco da** anni.* |
+
+E al passato, l'**imperfetto + da**: ***Lavoravo** lì **da** un mese quando ha chiuso.*
+
+Se invece è **finita**: passato prossimo + **per**: ***Ho vissuto** lì **per** due anni.*
+---
+### Cominciare, continuare, smettere
+Ogni verbo ha la sua preposizione, e poi vuole l'infinito.
+
+| Con *a* | Con *di* |
+|---|---|
+| *cominciare **a**, iniziare **a*** | *finire **di*** |
+| *continuare **a*** (mai con il gerundio) | *smettere **di*** |
+| *mettersi **a*** (all'improvviso) | |
+| *tornare **a*** (di nuovo) | |
+
+In spagnolo «sigue lloviendo», in italiano *continua **a piovere***.
+
+### Punti
+ger: Proprio adesso, o proprio in quel momento: *stare* + **gerundio**.
+per: Tra pochissimo: *stare **per*** + infinito.
+da: Continua ancora: **presente + da**. *Vivo qui da due anni*. Al passato, imperfetto + *da*.
+finito: Non è *stare* + gerundio: o è un periodo finito (*ho lavorato tutto il giorno*), o è un programma (*parto domani*).
+a: *Cominciare, continuare, mettersi, tornare* vogliono **a** + infinito.
+di: *Finire* e *smettere* vogliono **di** + infinito.
+
+### Frasi
+[ger] Parla piano, il capo sta {telefonando|telefonare}.
+[da] {Lavoro|(io) lavorare} in questo ufficio da sei mesi e non ho ancora capito che cosa facciamo.
+[per] Prendi l'ombrello: sta {per piovere|piovere, tra pochissimo}.
+[a] Alle cinque del pomeriggio tutti cominciano {a} guardare l'orologio.
+[di] Ho smesso {di} bere il caffè della macchinetta, e sono guarita.
+[finito] Ieri {ho lavorato|(io) lavorare} tutto il giorno senza alzarmi dalla sedia.
+[da] {Conosco|(io) conoscere} la mia collega da dieci anni, ma ci diamo ancora del lei.
+[per] Stavo {per spegnere|spegnere, tra pochissimo} il computer quando è arrivata un'e-mail urgente.
+[ger] Che cosa stai {facendo|fare}? Quella è la mia sedia!
+[a] La stampante continua {a} fare quel rumore da elicottero.
+[di] Appena finisco {di} mangiare, scendo e parliamo.
+[finito] {Parto|(io) partire} domani mattina per Ginevra: ti serve qualcosa? :: È un programma: presente semplice, non *sto partendo*.
+[da] Quando è arrivato il direttore, {aspettavamo|(noi) aspettare} da un'ora.
+[a] Durante la riunione Marta si è messa {a} ridere e non si fermava più.
+[ger] Ieri a quest'ora stavamo {festeggiando|festeggiare} la tua promozione.
+[per] Il contratto sta {per scadere|scadere, tra pochissimo}: mancano due giorni.
+
+### Riserva
+[ger] Un attimo, sto {finendo|finire} di scrivere.
+[ger] Il bambino sta {dormendo|dormire}: togliti le scarpe.
+[ger] Perché state {ridendo|ridere}? Ho qualcosa in faccia?
+[ger] Stavo {bevendo|bere} il caffè quando ho visto il mio nome sul giornale.
+[ger] I prezzi stanno {salendo|salire} di nuovo.
+[ger] Non vedi che sto {dicendo|dire} una cosa importante?
+[per] Siediti, il film sta {per cominciare|cominciare, tra pochissimo}.
+[per] Stavo {per cadere|cadere, tra pochissimo}, ma mi ha presa al volo.
+[per] Mia sorella sta {per laurearsi|laurearsi, tra pochissimo}: manca solo la tesi.
+[per] Fate silenzio, la direttrice sta {per arrivare|arrivare, tra pochissimo}.
+[per] Il ghiaccio sta {per finire|finire, tra pochissimo}: chi va a comprarlo?
+[da] I miei {abitano|abitare} in questa casa dal 1985.
+[da] Non {vedo|(io) vedere} mio cugino da anni: sarà ancora biondo?
+[da] {Piove|piovere} da lunedì, i pesci sono contenti.
+[da] {Studiavo|(io) studiare} italiano da un mese quando ho conosciuto Paolo.
+[da] È da ieri che ti {cerco|(io) cercare}: dov'eri?
+[da] {Dormivi|(tu) dormire} da dodici ore, ti ho svegliata io.
+[finito] Il mese prossimo {comincio|(io) cominciare} un corso di teatro.
+[finito] {Ho vissuto|(io) vivere} a Parigi per un anno, poi sono tornata.
+[finito] Sabato {abbiamo dormito|(noi) dormire} fino a mezzogiorno, tutti.
+[finito] Stasera {ceniamo|(noi) cenare} da mia suocera: mangia poco a pranzo.
+[finito] {Ho aspettato|(io) aspettare} la tua telefonata tutta la sera.
+[a] Dopo la malattia è tornato {a} correre, piano piano.
+[a] Continuo {a} sognare la stessa cosa: l'esame di maturità.
+[a] Se inizi {a} lamentarti, me ne vado.
+[a] Il gatto si mette {a} miagolare alle cinque, come una sveglia.
+[a] Il capo ha ricominciato {a} fumare.
+[di] Smettila {di} controllare il telefono ogni due minuti!
+[di] Quando finirai {di} usare la stampante, avvisami.
+[di] Non smetterò mai {di} ringraziarti.
+[di] Ha smesso {di} nevicare e siamo usciti con la slitta.
+[di] Fammi finire {di} parlare, per favore!
+
+### Ripasso
+[20.prima] In ufficio faceva freddo: qualcuno {aveva lasciato|lasciare} aperta la finestra.
+[20.gia] Alle sette {avevo già finito|(io) già finire} tutto, e il capo non ci credeva.
+[19.abit] Nel vecchio ufficio {mangiavamo|(noi) mangiare} sempre insieme.
+[18.so] Avete {deciso|decidere} chi parla per primo alla riunione?
+[17.ess] La mia collega {è diventata|diventare} mamma due volte in un anno: gemelli.
+[16.corto] {Quell'|quello} ufficio in fondo è il mio, quello senza finestre.
+[12.gior] {Il venerdì|venerdì} usciamo un'ora prima, tutte le settimane.
+[1.inf] Penso {di chiedere|chiedere} un aumento: prima però bevo un tè.
+
+## Parole: Una giornata in ufficio
+sotto: Riunioni, scadenze e macchinetta del caffè
+
+### Elenco
+la riunione | meeting | nome | *Essere in riunione, fare una riunione*. Falso amico: «reunion» è *una rimpatriata*.
+la scadenza | deadline; expiry date | nome | *Rispettare la scadenza*. È anche quella dello yogurt. Il verbo è *scadere*.
+gli straordinari | overtime | nome | *Fare gli straordinari*: lavorare più ore del previsto.
+le ferie | annual leave, holidays (from work) | nome | Sempre plurale. *Andare in ferie, prendere due settimane di ferie*. Per la scuola si dice *vacanze*. Falso amico: «feria» in spagnolo è *fiera*.
+la busta paga | payslip | nome | Il foglio con lo stipendio, le ore e le tasse. La *busta* è quella delle lettere.
+timbrare il cartellino | to clock in or out | espressione | All'entrata e all'uscita, anche se oggi il cartellino è una tessera.
+la stampante | printer | nome | Il verbo è *stampare*. Si blocca solo quando hai fretta.
+il buono pasto | meal voucher | nome | Lo dà l'azienda, per pagare il pranzo. Plurale: *i buoni pasto*.
+rimandare | to postpone, to put off | verbo | *Rimandare a domani*. È anche *mandare di nuovo*. In spagnolo «aplazar».
+sbrigare | to get (something) done | verbo | *Sbrigare la posta, le pratiche*. E *sbrigati!* = fai presto!
+essere sotto pressione | to be under pressure | espressione | Come in inglese. Il lavoro può essere *stressante*.
+la macchinetta | vending machine, coffee machine | nome | Quella del caffè in ufficio: ci si decide tutto.
+
+### Testo: Cronaca di un martedì
+8.58. *Timbro il cartellino=timbrare il cartellino* con due minuti di anticipo: record personale. || 8.58. I clock in two minutes early: personal best.
+9.10. Prima tappa, la *macchinetta* del caffè. Ci trovo tutta l'amministrazione e metà dei segreti dell'azienda. || 9.10. First stop, the coffee machine. There I find the whole of admin and half the company's secrets.
+
+10.00. *Riunione=la riunione*. Doveva durare mezz'ora. || 10.00. Meeting. It was supposed to last half an hour.
+Alle 11.45 stiamo ancora decidendo la data della prossima riunione. || At 11.45 we're still choosing the date of the next meeting.
+12.00. La *stampante* sta per morire. Le parliamo con dolcezza. || 12.00. The printer is about to die. We speak to it gently.
+
+13.00. Pranzo con il *buono pasto*: vale otto euro, il panino ne costa nove. || 1 p.m. Lunch with a meal voucher: it's worth eight euros, the sandwich costs nine.
+14.30. Il capo dice che *siamo sotto pressione=essere sotto pressione*, che la *scadenza* è venerdì e che non si può *rimandare*. || 2.30 p.m. The boss says that we're under pressure, that the deadline is Friday, and that it can't be put off.
+Poi annuncia che da domani è in *ferie=le ferie*. || Then he announces that he's on holiday from tomorrow.
+
+16.00. *Sbrigo=sbrigare* trenta e-mail. Ne arrivano quaranta. || 4 p.m. I get through thirty e-mails. Forty more arrive.
+18.30. Faccio gli *straordinari=gli straordinari*, e penso alla *busta paga* per farmi coraggio. || 6.30 p.m. I'm working overtime, and thinking about my payslip to cheer myself up.
+19.15. Sto per spegnere il computer, quando scrive mia suocera: || 7.15 p.m. I'm about to switch off the computer when my mother-in-law writes:
+«Domani riunione di famiglia. Porta il dolce.» || «Family meeting tomorrow. Bring dessert.»
+
+### Scelte
+[la riunione] Non può rispondere, è ___ riunione. | in | a ; di ; su || *Essere in riunione*, senza articolo.
+[le ferie] Quest'anno prendo due settimane di ___ a settembre. | ferie | feria ; feriali ; fiere || *Le ferie* sono i giorni liberi dal lavoro. *I giorni feriali*, al contrario, sono quelli in cui si lavora!
+[gli straordinari] Per finire in tempo abbiamo ___ gli straordinari tutta la settimana. | fatto | lavorato ; tenuto ; messo || Gli straordinari si *fanno*.
+[la scadenza] Se non ___ la scadenza, perdiamo il cliente. | rispettiamo | incontriamo ; prendiamo ; tocchiamo || Una scadenza si *rispetta*. «Meet the deadline» non si traduce con *incontrare*.
+[rimandare] La riunione è rimandata ___ lunedì prossimo. | a | per ; al ; in || *Rimandare a* un altro giorno. *A lunedì*, senza articolo, perché è un lunedì solo.
+[timbrare il cartellino] Chi arriva in ritardo e non ___ il cartellino ha dei problemi. | timbra | stampa ; convalida ; suona || Il cartellino si *timbra*, il biglietto si *timbra* o si *convalida*.
+[sbrigare] Devo ___ due cose e poi sono tutta tua. | sbrigare | sbrigarmi ; affrettare ; correre || *Sbrigare* qualcosa = finirla in fretta. *Sbrigarsi* = fare presto.
+[la stampante] La ___ ha finito la carta, come sempre il lunedì. | stampante | stampa ; stampella ; impronta || *La stampa* sono i giornali, *la stampella* serve a chi si è rotto una gamba.
+[la busta paga] Nella ___ paga di dicembre c'è la tredicesima. | busta | borsa ; bustina ; carta || *La busta paga*. *La bustina* è quella del tè. *La tredicesima* è uno stipendio in più, a Natale.
+[essere sotto pressione] Scusami, sono ___ pressione da settimane. | sotto | in ; con ; dentro || *Essere sotto pressione, sotto esame, sotto stress*.
+
+### Frasi
+[la riunione] Questa {riunione|meeting} poteva essere un'e-mail.
+[la scadenza] La {scadenza|deadline} è domani, e io sto scegliendo il colore del titolo.
+[gli straordinari] Stasera faccio gli {straordinari|overtime}: cenate senza di me.
+[le ferie] In {ferie|annual leave|vacanza} non apro la posta, nemmeno per sbaglio.
+[la busta paga] Sulla {busta paga|payslip} ci sono dodici voci e ne capisco due.
+[timbrare il cartellino] {Timbra il cartellino|to clock in} alle otto e poi va a fare colazione.
+[la stampante] La {stampante|printer} funziona solo se le dai un colpo a destra.
+[il buono pasto] In quel bar accettano {i buoni pasto|meal vouchers}?
+[rimandare] Non {rimandare/rimandate|to put off} a domani quello che puoi far fare a un altro.
+[sbrigare] {Sbrigo|to get done} la posta e poi andiamo a pranzo.
+[essere sotto pressione] Quando {è sotto pressione|to be under pressure}, il mio capo mangia le penne.
+[la macchinetta] Il caffè della {macchinetta|vending machine} sa di plastica e di amicizia.
+
+### Riserva
+[la riunione] Durante {la riunione|the meeting} qualcuno russava con il microfono acceso.
+[la riunione] Facciamo {una riunione|a meeting} per capire perché facciamo tante riunioni.
+[la scadenza] Lavoro bene solo con {la scadenza|the deadline} vicina.
+[la scadenza] Guarda la {scadenza|expiry date} sul barattolo: 2019!
+[gli straordinari] Non ci pagano gli {straordinari|overtime}, ma ci danno una pizza.
+[gli straordinari] Quanti {straordinari|overtime hours} hai fatto questo mese?
+[le ferie] Le {ferie|annual leave} finiscono e la posta è piena.
+[le ferie] Ho ancora cinque giorni di {ferie|annual leave}: Lisbona o divano?
+[la busta paga] Per affittare la casa vogliono vedere tre {buste paga|payslips}.
+[la busta paga] La prima {busta paga|payslip} non si scorda mai, neanche se è piccola.
+[timbrare il cartellino] Ho dimenticato di {timbrare il cartellino|to clock in}: per l'azienda oggi non esisto.
+[timbrare il cartellino] Il nonno {ha timbrato il cartellino|to clock in} per quarant'anni nella stessa fabbrica.
+[la stampante] Abbiamo comprato una {stampante|printer} a colori e stampiamo solo in nero.
+[la stampante] Chi ha rotto la {stampante|printer}? Nessuno, naturalmente.
+[il buono pasto] Con due {buoni pasto|meal vouchers} si fa una piccola spesa.
+[il buono pasto] Mi presti {un buono pasto|a meal voucher}? Ho finito i miei.
+[rimandare] Abbiamo {rimandato|to postpone|spostato} la cena: il cuoco ha l'influenza.
+[rimandare] Il dentista? Lo {rimando|to put off} da due anni.
+[sbrigare] {Sbrigati|(reflexive, imperative) to hurry up}, il film comincia!
+[sbrigare] Mia madre {sbriga|to get done} tutte le pratiche di famiglia.
+[essere sotto pressione] Non le chiedere niente, {è sotto pressione|to be under pressure} per l'esame.
+[essere sotto pressione] Sembra calmo anche quando {è sotto pressione|to be under pressure}.
+[la macchinetta] Alla {macchinetta|coffee machine} ho saputo che cambiamo sede.
+[la macchinetta] La {macchinetta|vending machine} si è mangiata i miei spiccioli.
+
+### Ripasso
+[20.accorgersi di] Nessuno {si è accorto|to notice} che ero in vacanza.
+[20.rubare] Qualcuno mi {ruba|to steal} sempre lo yogurt dal frigo dell'ufficio.
+[18.l'etichetta] Ho messo {un'etichetta|a label} sulla mia tazza, ma la usano tutti.
+[16.chiacchierone] Il collega {chiacchierone|chatterbox} mi racconta la sua dieta.
+[15.lo sciopero] Domani lavoriamo da casa: c'è {sciopero|a strike} dei treni.
+[14.la presa] Sotto la scrivania ci sono sei fili e una {presa|socket} sola.

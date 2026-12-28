@@ -1,0 +1,197 @@
+# Giorno 24
+img: mole
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La terza tappa: raccontare il passato
+
+### Regola
+### Quale passato?
+| Che cosa vuoi dire | Tempo |
+|---|---|
+| un fatto, uno dopo l'altro | *Sono caduta, ho gridato.* |
+| com'era, che cosa succedeva di solito | *Pioveva. Ogni inverno cadevo.* |
+| era successo prima | *Mi faceva male perché **ero caduta**.* |
+| proprio in quel momento | ***Stavo** correndo.* |
+| un attimo prima di | ***Stavo per** chiamarti.* |
+| è cominciato prima e continuava | ***Aspettavo da** due ore.* |
+| un fatto lontano, in un libro | *Il dottore **disse** di no.* |
+
+---
+### Essere o avere, in quattro domande
+1. **È riflessivo?** *Essere*: *mi **sono** fatta male*.
+2. **C'è un oggetto?** *Avere*: *ho finito le medicine, ho salito le scale*.
+3. **Cambia posto o stato?** *Essere*: *sono caduta, sono guarita*.
+4. **È un'attività?** *Avere*: *ho camminato, ho dormito*.
+
+### Il significato che cambia
+*Sapevo* (era nella mia testa), *ho saputo* (me l'hanno detto). *Dovevo* (era un obbligo), *ho dovuto* (e l'ho fatto).
+
+> Una frase tipica ha tre tempi: *Dormivo* (sfondo) *quando **è suonato** il telefono* (fatto): *era Sara, che **aveva perso** le chiavi* (prima).
+
+### Punti
+aus: *Essere* o *avere*? Riflessivo o cambio di posto e di stato: *essere*. Oggetto o attività: *avere*.
+part: Participio irregolare: ricordati la famiglia (*preso, messo, rotto, scelto, aperto, rimasto*).
+impf: **Imperfetto**: sfondo, abitudine, azione in corso, oppure *da due ore*.
+pros: **Passato prossimo**: un fatto, un periodo chiuso, il momento in cui l'hai saputo.
+trap: **Trapassato**: era successo prima dell'altra cosa.
+rem: **Passato remoto**: un fatto lontano, raccontato come in un libro.
+stare: *Stare* + gerundio = proprio adesso; *stare per* + infinito = tra pochissimo; *da* + tempo con il presente.
+
+### Frasi
+[pros] Ieri {sono scivolata/sono scivolato|(io) scivolare} su una buccia di banana, come nei cartoni.
+[impf] Quando è arrivata l'ambulanza, io {cantavo|(io) cantare} per non pensare al dolore.
+[trap] Il dottore ha chiesto se {avevo battuto|(io) battere} la testa.
+[aus] Mi {sono} fatta male mentre facevo yoga.
+[part] Paolo si è {rotto|rompersi} un dito aprendo le ostriche.
+[stare] Siamo qui {da} cinque ore e la macchinetta ha finito i biscotti.
+[impf] Al pronto soccorso {c'erano|esserci} trenta persone e un pappagallo.
+[pros] Solo ieri {ho saputo|(io) sapere} che eri in ospedale: come stai?
+[stare] Zitti, il dottore sta {per entrare|entrare, tra pochissimo}!
+[rem] Nel 1889 il medico {scrisse|scrivere} tre righe e chiuse la cartella.
+[aus] Dopo l'operazione il nonno {ha} dormito venti ore di fila.
+[trap] Non sentivo niente perché mi {avevano fatto|fare} un'iniezione.
+[part] Chi ha {chiesto|chiedere} l'ambulanza? È bastato un cerotto!
+[pros] {Abbiamo aspettato|(noi) aspettare} in corridoio tutta la notte.
+[rem] La ferita {fu|essere} curata con vino e ragnatele: era il Medioevo.
+[impf] Da piccola {cadevo|(io) cadere} sempre dallo stesso muretto.
+
+### Riserva
+[aus] Le sue condizioni {sono} migliorate in una settimana.
+[aus] Quando {siamo} usciti dall'ospedale, nevicava.
+[aus] Ieri il paziente della stanza tre {ha} camminato per la prima volta.
+[aus] {Ho} finito gli antibiotici stamattina.
+[aus] La visita {è} durata quattro minuti.
+[part] Ho {preso|prendere} le medicine con il caffè: male?
+[part] Il dottore ha {letto|leggere} la radiografia e ha riso.
+[part] Mi hanno {messo|mettere} sei punti sul ginocchio.
+[part] Chi ha {scelto|scegliere} questi quadri per la sala d'attesa?
+[part] Sono {rimasta/rimasto|rimanere} ferma un'ora con il termometro in bocca.
+[impf] Mentre mi {visitavano|visitare}, guardavo il soffitto e contavo.
+[impf] L'infermiera {sorrideva|sorridere} sempre, anche alle quattro di notte.
+[impf] {Avevo|(io) avere} la febbre da tre giorni quando ho chiamato il medico.
+[impf] Una volta il medico di famiglia {veniva|venire} a casa con la borsa di pelle.
+[pros] A un certo punto {ho sentito|(io) sentire} un «crac», ed era la sedia.
+[pros] Il medico era in ritardo e {ho dovuto|(io) dovere} aspettare due ore.
+[pros] Mio zio {è stato|essere} in ospedale tre volte in un mese.
+[pros] Mi hanno chiesto il numero di telefono e {ho dato|(io) dare} quello della pizzeria.
+[trap] Mio marito è svenuto, eppure l'iniezione l'{avevano fatta|(loro) fare} a me.
+[trap] Quando la dottoressa è tornata, il paziente {era sparito|sparire}.
+[trap] Non potevo mangiare: {avevo appena preso|(io) appena prendere} lo sciroppo.
+[trap] Il bambino piangeva perché {aveva visto|vedere} l'ago.
+[rem] La regina {si ammalò|ammalarsi} e nessun medico capì perché.
+[rem] Il chirurgo {chiese|chiedere} silenzio e cominciò.
+[rem] Il medico {venne|venire} a cavallo, sotto la pioggia.
+[rem] I parenti {presero|prendere} il vecchio in braccio e lo portarono a casa.
+[rem] «È solo un raffreddore» {disse|dire} il dottore, e si mise il cappello.
+[stare] Che stai {facendo|fare}? Non toccare quella fasciatura!
+[stare] Stavo {per svenire|svenire, tra pochissimo} quando mi hanno dato un bicchiere d'acqua e zucchero.
+[stare] Porta il gesso {da} tre settimane, e ha già quaranta firme.
+[stare] Il paziente sta {dormendo|dormire}, torni più tardi.
+
+### Ripasso
+[21.di] Il medico mi ha detto di smettere {di} saltare dai muretti.
+[16.quant] Il dottore non ha trovato niente {di} grave.
+[15.solo] Mia nonna è venuta in ospedale da {sola|solo}, in autobus.
+[15.sing] Nessuno {sapeva|sapere} dov'era il reparto.
+[11.corpo] Mi fa male {la} schiena quando rido.
+[9.un] Non ho {nessuna|nessuno} allergia, tranne ai lunedì.
+[5.ecc] Due {medici|medico} hanno dato due risposte diverse.
+[2.al] Mi hanno portata {all'} ospedale con la sirena accesa.
+
+## Parole: Al pronto soccorso
+sotto: Cadute, punti e codici colorati
+
+### Elenco
+il pronto soccorso | A&E, emergency room | nome | *Andare **al** pronto soccorso*. Il numero per le emergenze è il 112.
+svenire | to faint | verbo | Come *venire*, con *essere*: *è svenuta, sviene*.
+la caviglia | ankle | nome | *Slogarsi una caviglia* succede con un passo sbagliato. In spagnolo «torcerse el tobillo».
+gonfio | swollen | aggettivo | *Ho le gambe gonfie*. Il verbo: *gonfiare, gonfiarsi*.
+la ferita | wound, cut | nome | *Ferito* è chi ce l'ha. In spagnolo «herida».
+il gesso | plaster cast; chalk | nome | *Avere il gesso, mettere il gesso, ingessare*. È anche quello della lavagna.
+la radiografia | X-ray | nome | *Fare una radiografia*. Nel parlato: *la lastra*.
+i punti | stitches | nome | *Mi hanno messo cinque punti*. Sono anche quelli della partita e del supermercato.
+il cerotto | (sticking) plaster | nome | In spagnolo «tirita». Per i bambini funziona meglio con i dinosauri.
+zoppicare | to limp | verbo | L'aggettivo è *zoppo*.
+le stampelle | crutches | nome | *Camminare con le stampelle*. In spagnolo «muletas».
+fare male | to hurt | espressione | *Mi fa male la testa, mi fanno male i piedi*. *Farsi male*: *mi sono fatta male*.
+
+### Testo: Codice verde
+@Infermiera: Buonasera. Che cosa è successo? || Good evening. What happened?
+@Paziente: Stavo ballando in cucina e sono scivolata. *Mi fa male=fare male* tutto. || I was dancing in the kitchen and I slipped. Everything hurts.
+@Infermiera: «Tutto» non c'è nel computer. Cominciamo dalla *caviglia=la caviglia*? || «Everything» isn't in the computer. Shall we start with the ankle?
+@Paziente: È *gonfia=gonfio* come un melone. *Zoppico=zoppicare*, vede? E poi ho questa *ferita=la ferita* sul gomito. || It's as swollen as a melon. I'm limping, see? And then there's this cut on my elbow.
+@Infermiera: Ha battuto la testa? È *svenuta=svenire*? || Did you hit your head? Did you faint?
+@Paziente: Io no. Mio marito sì, quando ha visto il sangue. || I didn't. My husband did, when he saw the blood.
+@Infermiera: Allergie? Farmaci? || Any allergies? Medication?
+@Paziente: Solo ai gatti. Ne ho tre. || Only to cats. I have three.
+@Infermiera: Codice verde, si sieda. Al *pronto soccorso=il pronto soccorso* stasera c'è molta gente. || Green code, have a seat. There are a lot of people in A&E tonight.
+
+= Quattro ore dopo || Four hours later
+@Dottore: Buone notizie: dalla *radiografia=la radiografia* non risulta niente di rotto. Niente *gesso=il gesso*. || Good news: the X-ray shows nothing broken. No plaster cast.
+@Paziente: E il gomito? || And the elbow?
+@Dottore: Tre *punti=i punti* e un *cerotto=il cerotto*. Per una settimana usi le *stampelle=le stampelle* e tenga la gamba in alto. || Three stitches and a plaster. For a week, use crutches and keep your leg up.
+@Paziente: E ballare? || And dancing?
+@Dottore: Che musica era? || What music was it?
+@Paziente: Raffaella Carrà. || Raffaella Carrà.
+@Dottore: Allora la capisco. Tra un mese, signora. E senza calzini. || Then I understand. In a month's time. And no socks.
+
+### Scelte
+[fare male] Mi ___ male i piedi: togliamo queste scarpe. | fanno | fa ; danno ; sono || Il verbo segue la cosa che fa male: *i piedi **fanno** male*.
+[la caviglia] Sono caduta dal marciapiede e mi sono ___ una caviglia. | slogata | sgonfiata ; svitata ; slegata || *Slogarsi* una caviglia o un polso. Una vite si *svita*, una scarpa si *slega*.
+[svenire] Appena ha visto il sangue, è ___. | svenuto | avvenuto ; scaduto ; divenuto || *Svenire* = perdere i sensi. *Avvenire* = succedere.
+[il pronto soccorso] Con quella tosse non serve andare ___ pronto soccorso. | al | in ; a ; dal || *Al pronto soccorso*, *all'ospedale* o *in ospedale*.
+[i punti] Gli hanno ___ sei punti sul mento. | messo | attaccato ; scritto ; chiuso || I punti si *mettono* e poi si *tolgono*.
+[la radiografia] Per vedere se è rotto bisogna ___ una radiografia. | fare | prendere ; tirare ; scattare || Una radiografia si *fa*. Si *scatta* una fotografia.
+[gonfio] Ho la faccia ___: ieri ho tolto un dente. | gonfia | gonfiabile ; piena ; larga || *Gonfio*: dopo un colpo, un pianto, una notte senza dormire.
+[il gesso] Tra dieci giorni mi ___ il gesso, finalmente! | tolgono | aprono ; cancellano ; perdono || Il gesso si *mette* e si *toglie*.
+[la ferita] Prima di mettere il cerotto devi ___ la ferita. | disinfettare | infettare ; lavorare ; difendere || *Disinfettare* = togliere i germi. *Infettare* è l'opposto!
+[le stampelle] Per un mese ha camminato ___ le stampelle. | con | su ; per ; a || *Camminare con le stampelle, con il bastone*.
+
+### Frasi
+[il pronto soccorso] Al {pronto soccorso|A&E} ho aspettato cinque ore e ho fatto tre amicizie.
+[svenire] Se vedo un ago, {svengo|to faint}: meglio dirlo subito.
+[la caviglia] Con quei tacchi prima o poi ti rompi {una caviglia|an ankle}.
+[gonfio] Ha gli occhi {gonfi|swollen}: ha pianto o ha dormito troppo?
+[la ferita] La {ferita|wound|taglio} sta guarendo bene, non la toccare.
+[il gesso] Sul {gesso|plaster cast} di mia nipote non c'è più posto per firmare.
+[la radiografia] Dalla {radiografia|X-ray|lastra} si vede che ho mangiato una moneta.
+[i punti] Ha tre {punti|stitches} sulla fronte e ne va fiero.
+[il cerotto] Un {cerotto|plaster} e un bacio: a quattro anni si guarisce così.
+[zoppicare] Il cane {zoppica|to limp} solo quando lo guardi.
+[le stampelle] Con le {stampelle|crutches} in autobus ti fanno sedere subito, o quasi.
+[fare male] Non ridere, mi {fa male|to hurt} la pancia!
+
+### Riserva
+[il pronto soccorso] Il sabato sera il {pronto soccorso|A&E} è pieno.
+[il pronto soccorso] Dov'è {il pronto soccorso|the A&E} più vicino?
+[svenire] La sposa {è svenuta|to faint} tra le braccia del prete.
+[svenire] Con questo caldo c'è chi {sviene|to faint} in fila alle poste.
+[la caviglia] Mi si sono gonfiate {le caviglie|my ankles} in aereo.
+[la caviglia] L'acqua gli arrivava alla {caviglia|ankle}, e gridava «aiuto».
+[gonfio] Ho i piedi {gonfi|swollen} e la strada è ancora lunga.
+[gonfio] Dopo il dentista avevo una guancia {gonfia|swollen} e parlavo come un cartone animato.
+[la ferita] È solo {una ferita|a wound|un taglio} piccola, ma lui ha già fatto testamento.
+[la ferita] Le {ferite|wounds} d'amore non le curano al pronto soccorso.
+[il gesso] Con {il gesso|a plaster cast} alla gamba ho letto dodici romanzi.
+[il gesso] La maestra scriveva con {il gesso|the chalk} rosso solo gli errori.
+[la radiografia] Il veterinario ha fatto {una radiografia|an X-ray|una lastra} alla tartaruga.
+[la radiografia] Porti {la radiografia|the X-ray|la lastra} alla prossima visita.
+[i punti] Domani mi tolgono {i punti|the stitches}: vieni con me?
+[i punti] Il dottore ha messo {i punti|the stitches} così bene che non si vede niente.
+[il cerotto] Ho il tallone distrutto: hai {un cerotto|a plaster}?
+[il cerotto] Togli {il cerotto|the plaster} in fretta, fa meno male.
+[zoppicare] {Zoppico|to limp} da ieri, colpa delle scarpe nuove.
+[zoppicare] Il pirata {zoppicava|to limp}, ma ballava benissimo.
+[le stampelle] Ho dimenticato {le stampelle|my crutches} al bar: è un miracolo.
+[le stampelle] Salire le scale con {le stampelle|crutches} è uno sport estremo.
+[fare male] Le scarpe nuove mi {fanno male|to hurt}, ma sono bellissime.
+[fare male] Dove ti {fa male|to hurt}, esattamente?
+
+### Ripasso
+[23.il coraggio] Ci vuole {coraggio|courage} per guardare mentre ti fanno l'iniezione.
+[23.all'improvviso] Il dolore è arrivato {all'improvviso|suddenly|di colpo/d'un tratto/improvvisamente}.
+[21.rimandare] Hanno {rimandato|to postpone|spostato} l'operazione a giugno.
+[8.il livido] Ho {un livido|a bruise} a forma di Sardegna.
+[8.lo scarpone] Mi sono fatta male al piede con {lo scarpone|the ski boot} destro.
+[6.la sala d'attesa] In {sala d'attesa|the waiting room} c'erano riviste del 2009.
