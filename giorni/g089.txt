@@ -1,0 +1,199 @@
+# Giorno 89
+img: spaghetti
+minuti: 30
+
+## Grammatica: Se lo sapevo, venivo
+sotto: L'italiano che si parla
+
+### Regola
+### Due imperfetti al posto di tutto
+L'irrealtà nel passato ha due vestiti:
+
+| scritto, esame | parlato |
+|---|---|
+| *Se l'**avessi saputo**, **sarei venuta**.* | *Se lo **sapevo**, **venivo**.* |
+| ***Avresti potuto** dirmelo!* | ***Potevi** dirmelo!* |
+| ***Avrei dovuto** chiamare.* | ***Dovevo** chiamare.* |
+
+Lo dicono tutti, anche i professori, a tavola. Nello scritto e all'esame: la colonna di sinistra.
+---
+### Gli, ci, e il resto
+- ***Gli*** = *a loro* (ormai accettato anche nello scritto): *Ho visto i ragazzi e **gli** ho detto di venire.* Per *a lei*, invece, scrivi sempre ***le***.
+- ***Averci***: con *lo, la, li, le* è normale dappertutto: *Hai le chiavi? — **Ce le ho**.* Invece *c'ho fame* è solo parlato.
+- ***Volevo*** per chiedere con gentilezza: ***Volevo** un caffè* = *vorrei*.
+- Il **presente** per il futuro vicino: *Domani **parto**.*
+---
+### Piccole parole che fanno sembrare italiani
+| | |
+|---|---|
+| ***magari!*** | mi piacerebbe tanto |
+| ***figurati!*** | di niente; o: ma certo che no |
+| ***dai!*** | coraggio; o: non ci credo |
+| ***boh!*** | non lo so, e non mi agita |
+| ***insomma*** | così così |
+| ***meno male!*** | che fortuna, che sollievo |
+
+### Punti
+imp: Parlato: ***se* + imperfetto, imperfetto**: *se lo sapevo, venivo*.
+form: Scritto: ***se* + congiuntivo trapassato, condizionale passato**.
+pot: ***Potevi, dovevi, bastava*** = *avresti potuto, avresti dovuto, sarebbe bastato*.
+gli: ***Gli*** = a lui, e a loro; ***le*** = a lei.
+averci: ***Ce l'ho, ce le ho***: con *lo, la, li, le*.
+par: *Magari, figurati, dai, boh, insomma, meno male*.
+
+### Frasi
+[imp] Se {sapevo|(io) sapere, come a tavola|avessi saputo} che c'era il tiramisù, non mangiavo la seconda pasta.
+[averci] «Hai l'ombrello?» «Sì, {ce l'ho|averci + l'ombrello}, è a casa.»
+[par] «Sei ricca?» «{Magari|mi piacerebbe tanto}!»
+[form] In un tema: se Colombo avesse girato a destra, non {avrebbe scoperto|scoprire} un bel niente.
+[pot] {Potevi|(tu) potere, come a tavola|avresti potuto} avvisarmi che è una festa in maschera: sono l'unica pecora.
+[gli] Ho visto i tuoi e {gli|a loro, parlato} ho detto che studi. Hanno riso tanto.
+[imp] Se il gatto non {rovesciava|rovesciare, come a tavola|avesse rovesciato} il vino, nessuno ballava.
+[par] «Grazie mille per il divano.» «{Figurati|di niente, fra amici|di niente/prego}! Era per strada.»
+[averci] «Le uova?» «{Ce le ho|(io) averci + le uova}, in tasca. Ce le avevo.»
+[form] In una lettera: se me lo aveste detto, {sarei arrivata/sarei arrivato|(io) arrivare} con un regalo più piccolo del cane.
+[gli] Ho incontrato la tua ex e {le|a lei} ho detto che stai benissimo. Mentire è un'arte.
+[pot] {Dovevo|(io) dovere, come a tavola|avrei dovuto} capirlo quando ha ordinato il cappuccino con la pizza.
+[par] «Quanto costa un cammello?» «{Boh|non lo so}! Chiedi allo zio.»
+[imp] Se non pioveva, {andavamo|(noi) andare, come a tavola|saremmo andati/saremmo andate} al mare. Pioveva, e abbiamo litigato in casa.
+[averci] Il coraggio {ce l'ho|(io) averci + il coraggio}, mi mancano le scarpe giuste.
+[par] «L'esame com'è andato?» «{Insomma|così così}. Il professore piangeva.»
+
+### Riserva
+[imp] Se me lo {dicevi|(tu) dire, come a tavola|avessi detto} prima, non mi vestivo da banana.
+[imp] Se mi svegliavo alle sei, {perdevo|(io) perdere, come a tavola|avrei perso} il sogno del maialino.
+[imp] Se {prendevamo|(noi) prendere, come a tavola|avessimo preso} l'altra strada, adesso eravamo a casa e senza capra.
+[imp] Se non mangiavi l'aglio, ti {baciava|(lei) baciare, come a tavola|avrebbe baciato/avrebbe baciata}. Forse.
+[imp] Se {avevo|(io) avere, come a tavola|avessi avuto} tempo, ti scrivevo una lettera più corta.
+[form] In un articolo: se il re non {fosse scappato|scappare}, il cuoco non sarebbe diventato famoso.
+[form] In un racconto: se avesse guardato in alto, {avrebbe visto|vedere} il pianoforte.
+[form] All'esame: se i treni {fossero stati|essere} puntuali, il romanzo sarebbe finito a pagina dieci.
+[form] In una lettera formale: se avessi ricevuto il Suo invito, {avrei accettato|(io) accettare} con piacere.
+[form] In un tema: se non {avessero inventato|(loro) inventare} la forchetta, saremmo tutti più simpatici.
+[pot] {Bastava|bastare, come a tavola|sarebbe bastato} chiedere: il bagno era dietro la tenda.
+[pot] Non {dovevi|(tu) dovere, come a tavola|avresti dovuto} disturbarti! Che cos'è, un'incudine?
+[pot] {Potevamo|(noi) potere, come a tavola|avremmo potuto} restare amici, ma tu hai cucinato.
+[pot] Me lo {potevate|(voi) potere, come a tavola|avreste potuto} dire che la minestra era per il cane!
+[pot] {Dovevate|(voi) dovere, come a tavola|avreste dovuto} vederlo, in tutù e con i baffi.
+[gli] I vicini si lamentavano, e {gli|a loro, parlato} abbiamo prestato i tappi.
+[gli] A mia suocera {le|a lei} dico sempre la verità, piano, dal terrazzo.
+[gli] Quando gli zii bussano, {gli|a loro, parlato} apre il pappagallo.
+[gli] Se vedi la maestra, chiedi{le|a lei} perché mio figlio parla in latino.
+[gli] I bambini? {Gli|a loro, parlato} ho dato il tamburo dei tuoi. Auguri.
+[averci] «Avete il resto?» «No, non {ce l'abbiamo|averci + il resto}. Vuole una caramella?»
+[averci] La patente {ce l'ha|(lui) averci + la patente}, la macchina no, l'idraulico gliel'ha requisita.
+[averci] «I biglietti?» «{Ce li ha|averci + i biglietti} mio marito.» «E Suo marito?» «Ah.»
+[averci] «Hai fratelli?» «Sì, {ce li ho|(io) averci + i fratelli}, ma li presto volentieri.»
+[averci] «Tuo nonno ha i denti?» «{Ce li ha|averci + i denti}, nel bicchiere.»
+[par] «È passato il controllore?» «Sì.» «E il biglietto?» «{Meno male|che sollievo} che dormivi.»
+[par] «Ti ha offeso?» «{Figurati|ma certo che no}! Lo saluto ancora, con un dito.»
+[par] «Ho vinto alla lotteria!» «Ma {dai|non ci credo}! E io sono la regina.»
+[par] «Ti va una settimana alle Maldive?» «{Magari|mi piacerebbe tanto}! Ho il dentista fino ad agosto.»
+[par] {Meno male|che fortuna} che c'eri tu a tenere la scala. Ah, non c'eri?
+
+### Ripasso
+[88.che] Sei sempre tu che {dici|dire} «ultimo bicchiere».
+[87.rim] Quando ha parlato in dialetto, {siamo rimasti/siamo rimaste|rimanere (noi, passato prossimo)} a bocca aperta.
+[86.s] È {sfortunato|fortunato, contrario} in amore e fortunato a tombola.
+[84.fuori] È venuto {fuori|si è scoperto} che il cognato astemio aveva una vigna.
+[83.pure] Prendi {pure|permesso gentile} l'ultima polpetta. Ecco, l'ha presa davvero.
+[82.qual] {Qualsiasi/Qualunque|non importa quale} proverbio va bene, basta dirlo con il dito alzato.
+[60.cons] Se non avesse assaggiato il peperoncino, {avrebbe finito|(lui) finire} il discorso.
+[37.corti] {Dimmi|(tu) dire + a me} tutto, ma comincia dalla fine.
+
+## Parole: Modi di dire
+sotto: Quello che il dizionario non spiega
+
+### Elenco
+non vedere l'ora di | to look forward to, to be dying to | espressione | *Non vedo l'ora **di** partire.* Ha voglia, non problemi di vista.
+avere la testa fra le nuvole | to have one's head in the clouds | espressione | Di chi mette le chiavi nel frigo.
+cadere dalle nuvole | to be completely taken aback | espressione | Scoprire all'improvviso una cosa che tutti sanno.
+rompere il ghiaccio | to break the ice | espressione | La prima frase, quella difficile.
+prendere due piccioni con una fava | to kill two birds with one stone | espressione | Due risultati con un solo sforzo. I piccioni stanno bene.
+essere al settimo cielo | to be over the moon | espressione | Felicissima. In spagnolo «séptimo cielo», stesso piano.
+in alto mare | a long way from finished | espressione | Un lavoro ancora *in alto mare*: la costa non si vede.
+perdere le staffe | to lose one's temper | espressione | *Le staffe* sono quelle del cavallo.
+piantare in asso | to leave in the lurch, to walk out on | espressione | *Mi ha piantata in asso* = se n'è andato e mi ha lasciata lì.
+avere le mani bucate | to spend money like water | espressione | I soldi passano e vanno.
+fare quattro chiacchiere | to have a chat | espressione | Mai quattro.
+tirarsi la zappa sui piedi | to shoot oneself in the foot | espressione | Farsi del male da soli. *La zappa* serve per l'orto.
+
+### Testo: Il testimone dello sposo
+@Rocco: Allora, il discorso è pronto? || So, is the speech ready?
+@Fausto: È ancora *in alto mare*. || It's still a long way off.
+@Rocco: Mancano dieci minuti! Hai *la testa fra le nuvole=avere la testa fra le nuvole*. || There are ten minutes left! You've got your head in the clouds.
+@Fausto: Volevo cominciare con una battuta, per *rompere il ghiaccio*. || I wanted to start with a joke, to break the ice.
+@Rocco: Quale? || Which one?
+@Fausto: «La sposa ha *le mani bucate=avere le mani bucate*, lo sposo ha i calzini.» || «The bride spends money like water, the groom's got holes in his socks.»
+@Rocco: La madre della sposa *perde le staffe=perdere le staffe*. || The bride's mother will lose her temper.
+@Fausto: Allora racconto di quando Ivan *ha piantato in asso=piantare in asso* la sua ex all'aeroporto. || Then I'll tell the one about when Ivan left his ex in the lurch at the airport.
+@Rocco: Fausto. La sua ex è la sposa. || Fausto. His ex is the bride.
+@Fausto: Ma dai! || You're kidding!
+@Rocco: *Cadi dalle nuvole=cadere dalle nuvole*? Si sono rimessi insieme. Lo sanno anche i camerieri. || How can you not know? They got back together. Even the waiters know.
+@Fausto: Se lo sapevo, stavo zitto: l'ho appena raccontato a sua nonna. || If I'd known, I'd have kept quiet: I've just told her grandmother.
+@Rocco: Ti sei *tirato la zappa sui piedi=tirarsi la zappa sui piedi*. E la nonna? || You've shot yourself in the foot. And the grandmother?
+@Fausto: *Era al settimo cielo=essere al settimo cielo*. Dice che *non vedeva l'ora di=non vedere l'ora di* sapere com'era andata. || She was over the moon. She said she'd been dying to find out what had happened.
+@Rocco: E adesso dov'è? || And where is she now?
+@Fausto: Al microfono. Così *prendiamo due piccioni con una fava=prendere due piccioni con una fava*: il discorso lo fa lei. || At the microphone. So we kill two birds with one stone: she's giving the speech.
+@Rocco: Doveva essere una cosa breve! || It was supposed to be short!
+@Fausto: Ha detto che *fa quattro chiacchiere=fare quattro chiacchiere*. || She said she's just going to have a little chat.
+
+### Scelte
+[non vedere l'ora di] Non vedo l'ora ___ rivederti, porta gli occhiali. | di | per ; a ; da || *Non vedere l'ora **di** + infinito* (o *che* + congiuntivo).
+[perdere le staffe] Al terzo semaforo ha perso le ___. | staffe | stoffe ; stufe ; scarpe || *Perdere le staffe* = arrabbiarsi di colpo.
+[piantare in asso] Mi ha ___ in asso davanti al prete. | piantata | pianificata ; impiantata ; seminata || *Piantare in asso* = abbandonare qualcuno.
+[prendere due piccioni con una fava] Correndo dietro all'autobus dimagrisco: due piccioni con una ___! | fava | fata ; favola ; faccia || La *fava* è un legume, la *fata* ha la bacchetta.
+[essere al settimo cielo] Gli hanno detto di sì: è ___ settimo cielo. | al | nel ; sul ; del || *Essere **al** settimo cielo*.
+[cadere dalle nuvole] «C'è lo sciopero.» E lui ___ dalle nuvole. | cade | scende ; salta ; vola || *Cadere* (o *cascare*) *dalle nuvole* = non saperne niente.
+[in alto mare] Con la tesi sono ancora in ___ mare. | alto | profondo ; largo ; lungo || *In alto mare* = lontano dalla fine.
+[avere le mani bucate] È simpatico ma ha le mani ___: lo stipendio dura una sera. | bucate | rotte ; aperte ; forate || Solo *bucate*: i soldi escono dai buchi.
+[rompere il ghiaccio] Per rompere il ___ ho chiesto a tutti il gruppo sanguigno. | ghiaccio | gelo ; ghiacciolo ; gelato || *Il ghiacciolo* si mangia, *il gelo* resta.
+[tirarsi la zappa sui piedi] Criticando il capo davanti al capo, si è tirato la zappa ___ piedi. | sui | ai ; nei ; dai || *Tirarsi la zappa **sui** piedi*.
+
+### Frasi
+[non vedere l'ora di] Il nonno {non vede l'ora di|to look forward to} compiere cent'anni per dirne quattro al sindaco.
+[avere la testa fra le nuvole] Mio figlio {ha la testa fra le nuvole|to have one's head in the clouds}, e lassù non prende il telefono.
+[cadere dalle nuvole] {È caduta dalle nuvole|(lei) to be completely taken aback (passato prossimo)}: credeva che il marito fosse davvero un idraulico.
+[rompere il ghiaccio] Per {rompere il ghiaccio|to break the ice} ha imitato una foca.
+[prendere due piccioni con una fava] Porto il cane dal barbiere: {prendo due piccioni con una fava|(io) to kill two birds with one stone}.
+[essere al settimo cielo] {Siamo al settimo cielo|(noi) to be over the moon}: l'ascensore funziona!
+[in alto mare] Il trasloco è {in alto mare|a long way from finished}, e il pianoforte pure.
+[perdere le staffe] Mia zia {ha perso le staffe|to lose one's temper (passato prossimo)} per un'oliva.
+[piantare in asso] Il cuoco ci {ha piantati in asso/ha piantato in asso|to leave in the lurch (passato prossimo)} con quaranta ospiti e un uovo.
+[avere le mani bucate] {Hai le mani bucate|(tu) to spend money like water}: un altro fenicottero gonfiabile?
+[fare quattro chiacchiere] Sono sceso a {fare quattro chiacchiere|to have a chat} e sono tornato sindaco.
+[tirarsi la zappa sui piedi] Vendere ombrelli e pregare per il sole: {si tira la zappa sui piedi|(lui) to shoot oneself in the foot}.
+
+### Riserva
+[non vedere l'ora di] {Non vedo l'ora di|(io) to look forward to} togliermi queste scarpe, e anche questi parenti.
+[non vedere l'ora di] I gatti {non vedevano l'ora di|to look forward to} vederci partire.
+[avere la testa fra le nuvole] Il pilota {ha la testa fra le nuvole|to have one's head in the clouds}, per contratto.
+[avere la testa fra le nuvole] Scusa, {ho la testa fra le nuvole|(io) to have one's head in the clouds}: ho salutato il lampione.
+[cadere dalle nuvole] Quando gli hanno chiesto della torta, {è caduto dalle nuvole|to be completely taken aback (passato prossimo)}, con la panna sul naso.
+[cadere dalle nuvole] Non {cadere dalle nuvole|(tu) to act completely taken aback}: la multa è a nome tuo.
+[rompere il ghiaccio] Un complimento al cane {rompe il ghiaccio|to break the ice} più di un cocktail.
+[rompere il ghiaccio] Chi {rompe il ghiaccio|to break the ice}? Io ho già rotto il vaso.
+[prendere due piccioni con una fava] Studia cantando sotto la doccia: {prende due piccioni con una fava|(lei) to kill two birds with one stone}, e l'acqua finisce.
+[prendere due piccioni con una fava] Volevo {prendere due piccioni con una fava|to kill two birds with one stone} e ho perso anche la fava.
+[essere al settimo cielo] La sarta {è al settimo cielo|to be over the moon}: siamo ingrassati tutti.
+[essere al settimo cielo] {Ero al settimo cielo|(io) to be over the moon}, poi ho letto la seconda pagina.
+[in alto mare] Le trattative sul divano sono {in alto mare|a long way from finished}.
+[in alto mare] A Natale il maglione della nonna era ancora {in alto mare|a long way from finished}: una manica sola.
+[perdere le staffe] Il santo {perse le staffe|to lose one's temper (passato remoto)} una sola volta, con una mosca.
+[perdere le staffe] Non {perdere le staffe|(tu) to lose one's temper}, è solo un piede sul tuo piede.
+[piantare in asso] {Mi ha piantata in asso/Mi ha piantato in asso|(lui) to leave in the lurch + me (passato prossimo)} a metà del tango.
+[piantare in asso] Il navigatore ci {pianta in asso|to leave in the lurch} sempre vicino ai tori.
+[avere le mani bucate] Mia madre dice che {ho le mani bucate|(io) to spend money like water}, e poi mi manda a fare la spesa.
+[avere le mani bucate] I re {avevano le mani bucate|to spend money like water}, i popoli le tasche.
+[fare quattro chiacchiere] Il vigile {ha fatto quattro chiacchiere|to have a chat (passato prossimo)} con me e un modulo.
+[fare quattro chiacchiere] Il cimitero è perfetto per {fare quattro chiacchiere|to have a chat}: nessuno interrompe.
+[tirarsi la zappa sui piedi] {Mi sono tirata la zappa sui piedi/Mi sono tirato la zappa sui piedi|(io) to shoot oneself in the foot (passato prossimo)} insegnando a mio figlio a discutere.
+[tirarsi la zappa sui piedi] Il partito {si è tirato la zappa sui piedi|to shoot oneself in the foot (passato prossimo)}, in diretta.
+
+### Ripasso
+[88.respirare] {Respira|(tu) to breathe}, è solo la suocera al citofono.
+[87.l'esito] Tutti conoscono già {l'esito|the outcome}: finisce a tarallucci.
+[82.cavarsela] In dialetto {me la cavo|(io) to manage, to get by}, soprattutto con le parolacce.
+[81.fare un affare] Credevo di {fare un affare|to get a bargain}: era il mio frigorifero.
+[77.acqua in bocca!] Te lo dico, ma {acqua in bocca|mum's the word!}!
+[59.essere al verde] {Sono al verde|(io) to be broke}: il gelato lo guardo.

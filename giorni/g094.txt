@@ -1,0 +1,198 @@
+# Giorno 94
+img: miramare
+minuti: 30
+
+## Grammatica: Pensare in italiano
+sotto: Quello che l'inglese dice in un altro modo
+
+### Regola
+### Il soggetto, i possessivi, l'articolo
+| inglese | italiano |
+|---|---|
+| «**It** is raining. **It** is late.» | *Piove. È tardi.* (niente soggetto) |
+| «Wash **your** hands.» | *Lava**ti le** mani.* |
+| «He put on **his** coat.» | ***Si** è messo **il** cappotto.* |
+| «**Life** is short. I love **cats**.» | ***La** vita è breve. Amo **i** gatti.* |
+| «She's **a** doctor.» | *Fa **il** medico. È medico.* |
+
+---
+### La forma in *-ing*
+- **soggetto o oggetto** → infinito: «Swimming is good for you» = ***Nuotare** fa bene*
+- **dopo una preposizione** → infinito: «without saying anything» = *senza **dire** niente*
+- **«I saw him crying»** → *L'ho visto **piangere***, o ***che piangeva***
+- **«the man sitting there»** → *l'uomo **seduto** lì*, *l'uomo **che** è seduto lì*
+- **«by listening»** → *ascoltando*. Il gerundio si riferisce al soggetto: ***Uscendo**, ho visto Ada* = uscivo **io**.
+---
+### Un verbo inglese, molti italiani
+| | |
+|---|---|
+| «make» | ***fare** un errore, **prendere** una decisione, **rendere** felice* |
+| «take» | ***prendere** l'autobus, **fare** una foto, **fare** una doccia, **portare** via, **sostenere** un esame* |
+| «get» | ***ricevere** una lettera, **diventare** vecchio, **arrivare** a casa, **arrabbiarsi*** |
+| «have» | ***fare** colazione, **avere** fame* |
+
+- «I was told» = ***mi hanno detto***; «I was given» = ***mi hanno dato***
+- «I like it» = *mi piace*; «I miss you» = *mi manchi*
+
+### Punti
+art: L'**articolo** con le cose in generale: *la vita, i gatti*.
+poss: Corpo e vestiti: ***si* + articolo**, senza *suo*.
+ing: «-ing» → **infinito**; «by doing» → gerundio.
+che: «I saw him crying», «sitting» → infinito, *che*, participio.
+verbo: «make, take, get» → *fare, prendere, rendere, diventare*…
+imp: «I was told» → ***mi hanno detto***.
+
+### Frasi
+[ing] {Dormire|«sleeping»} è il mio sport, e sono in nazionale.
+[poss] Il conte si è tolto {il|«his»} parrucchino per salutare la regina.
+[verbo] Il successo l'ha {reso|«made» (participio)} antipatico, il fallimento pure.
+[art] {La|articolo o niente?} pazienza è una virtù che aspetto da un'ora.
+[imp] Mi {hanno detto|«I was told»} di aspettare qui, nel 2019.
+[che] Ho visto tuo marito {ballare/che ballava|«dancing»} con un attaccapanni.
+[verbo] Vorrei {fare|«take»|scattare} una foto al cuoco mentre assaggia e piange.
+[ing] È uscito senza {pagare|«paying»} e ha lasciato la dentiera.
+[art] Amo {i|articolo o niente?} cani, soprattutto quelli degli altri, da lontano.
+[poss] Lavati {le|«your»} mani: hai accarezzato il politico.
+[verbo] Prima di {prendere|«make»} una decisione, mangia: a stomaco vuoto si sposano tutti.
+[imp] Mi {hanno regalato|«I was given» (come regalo)} un cactus: è un messaggio?
+[che] La signora {seduta/che è seduta|«sitting»} in prima fila è la vittima della commedia.
+[ing] Prima di {tradurre|«translating»} un proverbio, siediti.
+[verbo] Dopo i cinquanta mio zio è {diventato|«got», «became» (participio)} vegetariano, tranne il sabato.
+[poss] Il mago si è infilato {la|«his»} mano in tasca e ha trovato un'altra mano.
+
+### Riserva
+[ing] {Viaggiare|«travelling»} con mia madre è un corso di sopravvivenza.
+[ing] Ha imparato l'italiano {ascoltando|«by listening to»} i camionisti, e si sente.
+[ing] Sono stanca di {tradurre|«translating»} i sospiri di mio cognato.
+[ing] {Ridere|«laughing»} allunga la vita, ai funerali la accorcia.
+[ing] Invece di {rispondere|«answering»}, ha aperto un ombrello.
+[poss] Mettiti {il|«your»} cappotto, la suocera ha aperto la finestra.
+[poss] Si è rotta {il|«her»} braccio applaudendo.
+[poss] Il gatto si lecca {la|«its»} zampa e giudica la traduzione.
+[poss] Mi sono tagliata {i|«my»} capelli da sola, si capisce?
+[poss] Chiudi {gli|«your»} occhi e apri la bocca: è solo una lumaca.
+[art] {Gli|articolo o niente?} uomini preferiscono le bionde, i pesci preferiscono la pace.
+[art] {L'|articolo o niente?}amore è cieco, i vicini no.
+[art] Non mangio {la|articolo o niente?} carne, mangio quello che mangia la carne.
+[art] {Il|articolo o niente?} tempo è denaro, e siamo tutti in rosso.
+[art] Studia {la|articolo o niente?} storia per litigare meglio a Natale.
+[che] Li abbiamo sentiti {litigare/che litigavano|«arguing»} in tre lingue, con i gesti in una sola.
+[che] L'uomo {sdraiato/che è sdraiato|«lying»} sul tavolo è il traduttore.
+[che] Ho sentito il pavimento {scricchiolare/che scricchiolava|«creaking»}: è tornato lo zio.
+[che] La ragazza {che|«wearing» = … porta} porta il cappello di piume è allergica alle piume.
+[che] Guardavamo il pane {lievitare/che lievitava|«rising»}, non c'era altro alla tele.
+[verbo] Che cosa ti {rende|«makes»} felice? «Il silenzio, e lo zucchero.»
+[verbo] Abbiamo {fatto|«made» (participio)} un errore di una virgola: ora possediamo un porto.
+[verbo] Quando si {arrabbia|«gets angry»}, passa all'inglese e saluta tutti.
+[verbo] Stamattina ho {fatto|«had» (participio)} colazione con un aggettivo e un biscotto.
+[verbo] Ha {ricevuto|«got» (participio)|preso} una lettera dal suo dizionario: vuole ferie.
+[imp] Ci {hanno chiesto|«we were asked»} di non applaudire l'interprete.
+[imp] Mi {hanno insegnato|«I was taught»} a nuotare con la minaccia dell'anguilla.
+[imp] Gli {hanno offerto|«he was offered»} un lavoro da statua, ma si muove.
+[imp] Mi {hanno rubato|«my bike was stolen»} la bicicletta e hanno lasciato il campanello.
+[imp] Le {hanno promesso|«she was promised»} la luna: è in garage.
+
+### Ripasso
+[93.data] Il romanzo comincia {il|articolo} primo gennaio e finisce il due.
+[92.prega] Si prega {di|preposizione} non correggere l'autore, piange.
+[91.pron] Senza {di|preposizione} lui il testo sarebbe più corto e più vero.
+[89.par] «Traduci anche dal cinese?» «{Magari|mi piacerebbe tanto}! Dal bergamasco, con fatica.»
+[87.ess] Il dizionario {è|essere o stare?} pesante, serve anche per i fiori secchi.
+[87.rim] L'editore {è rimasto|rimanere (passato prossimo)} senza parole, e me ne ha chieste tremila.
+[81.lo] La nota finale {la|la nota} scrivo sempre per prima, con rabbia.
+[66.cui] Il poeta {di cui|preposizione + relativo breve} parlo è vivo, purtroppo per il traduttore.
+
+## Parole: La traduzione
+sotto: Un mestiere fatto di dubbi
+
+### Elenco
+alla lettera | literally, word for word | espressione | *Tradurre alla lettera*. *Prendere alla lettera* = senza capire l'ironia.
+la sfumatura | nuance, shade | nome | Di colore e di significato. Il verbo *sfumare*, con il vino, lo conosci.
+rendere | to render, to convey; to make | verbo | *Rendere l'idea* = farsi capire. *Rendere felice*. Participio *reso*.
+fedele | faithful | aggettivo | A una persona, a un testo, a un forno.
+il registro | register | nome | Formale o informale. E quello della prof, con i voti.
+il gioco di parole | pun, play on words | espressione | *I giochi di parole* fanno piangere i traduttori.
+la bozza | draft, proof | nome | *Correggere le bozze*. Prima versione, piena di fiducia.
+scorrevole | flowing, readable | aggettivo | Un testo che si legge bene. Anche una porta che scorre.
+ambiguo | ambiguous | aggettivo | Con due significati. Plurale *ambigui, ambigue*.
+la nota a piè di pagina | footnote | espressione | Anche solo *la nota*. *A piè di* = in fondo a.
+il committente | client (who commissions work) | nome | Chi chiede il lavoro, lo vuole ieri e lo paga domani.
+il refuso | typo, misprint | nome | Un errore di stampa: *il cane caldo* invece del *pane caldo*.
+
+### Testo: Il gatto nel sacco
+C'è una frase inglese che ogni traduttore incontra, prima o poi, di notte: «It was raining cats and dogs». || There is an English sentence that every translator meets, sooner or later, at night: «It was raining cats and dogs».
+Tradurla *alla lettera* è impossibile: in italiano dal cielo non cadono animali, cade acqua «a catinelle». || Translating it literally is impossible: in Italian no animals fall from the sky, water falls «in basins».
+E se due pagine dopo il protagonista adotta proprio un gatto bagnato? Il *gioco di parole=il gioco di parole* si rompe, e qualcuno deve raccogliere i pezzi. || And what if two pages later the main character adopts, precisely, a wet cat? The pun breaks, and someone has to pick up the pieces.
+
+Tradurre vuol dire scegliere che cosa perdere. || Translating means choosing what to lose.
+Si può essere *fedeli=fedele* alle parole e tradire il tono; si può scrivere un testo *scorrevole* e cancellare una *sfumatura=la sfumatura*. || You can be faithful to the words and betray the tone; you can write a text that flows and erase a nuance.
+Una frase *ambigua=ambiguo*, poi, va *resa=rendere* ambigua, non spiegata. || An ambiguous sentence, moreover, must be rendered ambiguous, not explained.
+C'è chi aggiunge una *nota a piè di pagina=la nota a piè di pagina*: è una bandiera bianca, ma elegante. || Some people add a footnote: it's a white flag, but an elegant one.
+
+E il *registro=il registro*? L'inglese dice «you» a tutti, al re e al cane. || And what about register? English says «you» to everyone, king and dog alike.
+In italiano bisogna decidere in quale capitolo i due innamorati passano dal «Lei» al «tu». || In Italian you have to decide in which chapter the two lovers move from *Lei* to *tu*.
+È una scena d'amore che nell'originale non esiste: la scrive il traduttore. || It's a love scene that doesn't exist in the original: the translator writes it.
+
+Poi arriva il *committente=il committente*, che ha letto la *bozza=la bozza* in ascensore. || Then along comes the client, who has read the draft in the lift.
+Trova un *refuso=il refuso* a pagina nove. Del gatto non dice niente. || They find a typo on page nine. About the cat they say nothing.
+È il complimento più grande. || It's the greatest compliment there is.
+
+### Scelte
+[rendere] Un gesto solo, ma ___ l'idea. | rende | ripete ; prende ; riporta || *Rendere l'idea* = far capire bene.
+[alla lettera] Ha preso l'invito ___ lettera: «Fai come a casa tua», e si è messo in pigiama. | alla | in ; con la ; dalla || *Prendere alla lettera*.
+[fedele] Il cane è fedele ___ padrone, e di più al macellaio. | al | del ; con il ; dal || *Fedele **a***.
+[la bozza] Sto correggendo le ___, e loro correggono me. | bozze | bucce ; bocce ; buste || *Le bozze* sono del libro, *le bucce* della banana, *le bocce* del nonno.
+[scorrevole] La porta ___ non scorre, il romanzo sì. | scorrevole | scorretta ; scortese ; scivolosa || *Una porta scorrevole*, *un testo scorrevole*.
+[la nota a piè di pagina] Il vero assassino è in una nota a ___ di pagina. | piè | piedi ; più ; pie || *A piè di pagina*: *piè* è *piede*, con le forbici.
+[il registro] Con il notaio ha sbagliato ___: «Ehi, bello!» | registro | ripostiglio ; regista ; righello || *Il registro* = il livello, formale o informale.
+[il refuso] Un ___ e il menù promette «cane alla brace». | refuso | rifiuto ; rifugio ; riflesso || *Il refuso* = una lettera sbagliata nella stampa.
+[la sfumatura] Ha i capelli grigi, con una ___ di blu. | sfumatura | sfortuna ; spremuta ; sfilata || *Una sfumatura* = una piccola differenza di colore o di senso.
+[il gioco di parole] È solo un ___ di parole, non chiamare il prete. | gioco | giogo ; scherzo ; gusto || *Un gioco di parole*. *Un giro di parole* è quando non si va al punto.
+
+### Frasi
+[alla lettera] Ha tradotto il menù {alla lettera|literally}: «strozzapreti» ha spaventato il vescovo.
+[la sfumatura] Tra «buono» e «bravo» c'è {una sfumatura|a nuance}, chiedilo alla torta.
+[rendere] In sardo la battuta {rende|to come across, to render} meglio, la pecora annuisce.
+[fedele] Un marito {fedele|faithful} e un cane geloso.
+[il registro] La prof chiude {il registro|the register} e respiriamo.
+[il gioco di parole] Vive di {giochi di parole|puns}, e infatti è magro.
+[la bozza] La prima {bozza|draft} del discorso finiva con «ciao».
+[scorrevole] Il suo italiano è {scorrevole|flowing}, come una scala bagnata.
+[ambiguo] Un sorriso {ambiguo|ambiguous}: o mi ama, o ho il prezzemolo sui denti.
+[la nota a piè di pagina] La sua vita è {una nota a piè di pagina|a footnote}, ma divertente.
+[il committente] Il {committente|client|cliente} vuole un testo breve, emozionante e per ieri.
+[il refuso] Un {refuso|typo} ha trasformato il conte in monte.
+
+### Riserva
+[alla lettera] Non prendermi {alla lettera|literally}: era un complimento al cavallo.
+[alla lettera] Segue la ricetta {alla lettera|to the letter}, anche dove dice «voltare pagina».
+[la sfumatura] Il verde ha cento {sfumature|shades}, mio marito ne vede una: «blu».
+[la sfumatura] Non coglie {la sfumatura|the nuance}: gli ho detto «fai pure» e l'ha fatto.
+[rendere] Per {rendere|to convey} l'idea ha mimato un'aragosta in amore.
+[rendere] Il dialetto {rende|to make} tutto più vicino, anche gli insulti.
+[fedele] Una copia {fedele|faithful} del David, alta come un barattolo.
+[fedele] Sono {fedele|faithful} al mio parrucchiere, non a tutti i suoi consigli.
+[il registro] Cambia {registro|register} quando risponde al telefono: diventa un'altra signora.
+[il registro] In un unico {registro|register}, quello alto, ordina anche le patatine.
+[il gioco di parole] Il titolo è {un gioco di parole|a pun}, e nessuno gioca.
+[il gioco di parole] Ha rovinato il funerale con {un gioco di parole|a pun} bellissimo.
+[la bozza] Questa {bozza|draft} ha più cancellature che amici.
+[la bozza] Leggo {le bozze|the proofs} ad alta voce al criceto, unico critico onesto.
+[scorrevole] Una prosa {scorrevole|flowing} fino al secondo nome russo.
+[scorrevole] Una lettura {scorrevole|readable, smooth}, tranne i capitoli.
+[ambiguo] Le istruzioni sono {ambigue|ambiguous}: ho montato un armadio che vola.
+[ambiguo] Il segnale {ambiguo|ambiguous} indica il paradiso e il parcheggio.
+[la nota a piè di pagina] Litigano nelle {note a piè di pagina|footnotes} da quarant'anni, due professori.
+[la nota a piè di pagina] Se la {nota a piè di pagina|footnote} è più lunga della pagina, scappa.
+[il committente] I {committenti|clients|clienti} spariscono il ventotto e risorgono il due.
+[il committente] La {committente|(female) client|cliente} vuole una traduzione «uguale ma diversa».
+[il refuso] Caccia {i refusi|the typos} come le zanzare: con il giornale.
+[il refuso] Sulla lapide c'è {un refuso|a typo}, il morto non si è lamentato.
+
+### Ripasso
+[93.la percentuale] La {percentuale|percentage} di lettori che legge le note: mia madre.
+[92.entro e non oltre] Tre capitoli {entro e non oltre|no later than} lunedì, e fuori c'è il sole.
+[89.rompere il ghiaccio] Per {rompere il ghiaccio|to break the ice} l'autore ha insultato il traduttore.
+[87.morbido] Un cuscino {morbido|soft} e un vocabolario duro: dormo sul secondo.
+[86.la tastiera] La {tastiera|keyboard} conosce i miei dubbi, ha il punto di domanda consumato.
+[71.il capitolo] Nell'ultimo {capitolo|chapter} si scopre che nessuno ha pagato il traduttore.

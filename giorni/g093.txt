@@ -1,0 +1,193 @@
+# Giorno 93
+img: capri
+minuti: 30
+
+## Grammatica: Mille, duemila, un terzo
+sotto: Numeri, date, percentuali
+
+### Regola
+### I numeri che cambiano
+| | |
+|---|---|
+| ***mille → -mila*** | *mille euro, **duemila** euro, centomila* |
+| ***un milione, un miliardo di*** | *un milione **di** euro, due milion**i di** abitanti*; ma *un milione duecentomila abitanti* |
+| ***uno*** | *ventun**o** → ventun giorni*; il resto non cambia: *quattro case* |
+| ***cento*** | non cambia mai: *duecento case* (in spagnolo «doscient**as**») |
+
+- Più o meno: ***una** decina, **una** ventina, **un** centinaio, **un** migliaio* **di** — plurale: *le decine, **le** centinaia, **le** migliaia*
+- *il **doppio**, il **triplo**, la **metà***; *un **terzo**, due **terzi**, tre **quinti***
+---
+### Percentuali
+Sempre con l'**articolo**: ***il** 20%, **l'**8%, **lo** 0,5%, **l'**80%*. E *per cento* in due parole.
+
+- *Il 60% **degli** italiani **dorme** poco.* Il verbo al singolare va sempre bene (al plurale si sente spesso).
+- *aumentare **del** 5%, diminuire **del** 3%* (di quanto) · *salire **al** 12%* (dove arriva)
+
+In italiano la virgola è per i decimali e il punto per le migliaia: *3,5 — 7.900*.
+---
+### Date
+- ***il** 3 maggio*, ma ***il primo** maggio*. Senza «de»: *il 3 maggio 2026*.
+- ***nel** 1964, **negli** anni **Ottanta**, **nel** Novecento, **dal** 1990 **al** 2005*
+- ***nel** maggio del 1968*, ma ***a** maggio*
+
+### Punti
+mila: ***Mille, -mila; milione, miliardo*** + *di*.
+circa: ***Una decina, un centinaio, migliaia*** + *di*.
+fraz: *Un terzo, due quinti, la metà, il doppio*.
+art: L'**articolo** con le percentuali: *il 20%, l'8%, lo 0,5%*.
+del: *Aumentare **del** 5%, salire **al** 12%*.
+data: *Il primo maggio, nel 1964, negli anni Ottanta*.
+
+### Frasi
+[mila] Il nonno ha nascosto {duemila|2.000 in lettere} euro e non ricorda in quale gallina.
+[art] {L'|articolo}80% dei miei calzini è vedovo.
+[data] La nonna ha buttato via il primo fidanzato {nel|preposizione + articolo} 1964, un giovedì.
+[fraz] Due {terzi|2/3: due…} della torta sono spariti e un terzo di noi arrossisce.
+[del] Il prezzo del pane è salito {del|di quanto? preposizione + articolo} 10%, il pane no.
+[circa] Al matrimonio c'era un {centinaio|circa cento: una parola sola} di invitati e una sedia di troppo.
+[mila] Un milione {di|preposizione} zanzare e io sono l'unica in pantaloncini.
+[data] {Il|articolo} primo aprile tutti i pesci d'Italia hanno mal di schiena.
+[art] {Lo|articolo} 0,5% dei gatti risponde quando lo chiami.
+[fraz] Mangia il {doppio|2 volte tanto} e pesa la metà: è un mistero, o un cane.
+[circa] Una {decina|circa dieci: una parola sola} di piccioni assiste alla riunione dal davanzale.
+[del] La temperatura è scesa {a|dove arriva? preposizione} zero, il termometro ha messo i guanti.
+[data] {Negli|preposizione + articolo} anni Settanta mio padre aveva i capelli e un'opinione.
+[mila] Un regno di {cinquemila|5.000 in lettere} abitanti e un solo parrucchiere, molto informato.
+[art] {Il|articolo} 100% degli intervistati non voleva essere intervistato.
+[circa] {Migliaia|più volte mille: una parola sola} di turisti fotografano un tombino, perché uno ha cominciato.
+
+### Riserva
+[mila] Ha vinto {mille|1.000 in lettere} euro e ha offerto da bere a tremila persone.
+[mila] La sciarpa di mia zia misura {duecento|200 in lettere} metri, e continua.
+[mila] Tre miliardi {di|preposizione} formiche non hanno mai chiesto una riunione.
+[mila] In {ventun/ventuno|21 in lettere} giorni si crea un'abitudine, in un minuto si perde.
+[mila] Quattro {milioni|milione} di spettatori hanno visto cadere il ministro, due volte.
+[mila] Il pianoforte pesa {trecentomila|300.000 in lettere} grammi, detto così sembra poesia.
+[circa] Ho una {ventina|circa venti: una parola sola} di cugini che si chiamano Salvatore.
+[circa] Le {centinaia|centinaio} di lettere d'amore erano tutte dello stesso idraulico.
+[circa] Ci sono {decine|decina} di modi per dire di no, e lui ha detto «forse».
+[circa] Un {migliaio|circa mille: una parola sola} di pecore blocca l'autostrada, e nessuno riesce a contarle: si addormentano.
+[circa] Una trentina {di|preposizione} parenti dorme in salotto, per scelta loro.
+[fraz] Un {quarto|1/4: un…} della pizza è del cane, per contratto.
+[fraz] La {metà|1/2} dei miei piani finisce sul divano, l'altra comincia lì.
+[fraz] Tre {quinti|3/5: tre…} del coro cantano, gli altri aprono la bocca per solidarietà.
+[fraz] Il {triplo|3 volte tanto} della fatica, un terzo della paga: è arte.
+[fraz] Un {decimo|1/10: un…} di secondo, e il gatto era già sul lampadario.
+[art] {L'|articolo}8% della popolazione canta anche fuori dalla doccia.
+[art] {Il|articolo} 33% di noi tre è sempre in ritardo.
+[art] {L'|articolo}11% dei nonni sa usare il telecomando, gli altri lo usano.
+[art] {Il|articolo} 90% del mio frigorifero è speranza.
+[art] Solo {lo|articolo} 0,1% degli autisti ammette di non sapere la strada.
+[del] Le vendite di ombrelli sono aumentate {del|di quanto? preposizione + articolo} 40%, grazie a mia cugina che prevede il tempo.
+[del] La disoccupazione dei gatti è salita {al|dove arriva? preposizione + articolo} 99%.
+[del] L'entusiasmo è diminuito {del|di quanto? preposizione + articolo} 60% dopo la seconda ora.
+[del] Siamo passati dal 2% {al|dove arriva? preposizione + articolo} 4%: è un trionfo, siamo in quattro.
+[del] Il bambino è cresciuto {di|di quanto? preposizione} due centimetri e di dieci domande.
+[data] {Nel|preposizione + articolo} Novecento si viaggiava con la valigia di cartone e la zia.
+[data] Sono nata {il|articolo} 29 febbraio: ho nove anni e la patente.
+[data] {Dal|preposizione + articolo} 1990 al 2005 ha aspettato l'idraulico.
+[data] Tutto cominciò {nel|preposizione + articolo} maggio del 1968, con una bicicletta rubata.
+
+### Ripasso
+[92.ai] In {caso|= se succede} di pareggio, vince il più vecchio, o il più affamato.
+[92.va] I conti {vanno|devono essere: una parola sola} fatti prima, non al dolce.
+[91.locd] A causa {dei|preposizione + articolo} numeri ho perso il sonno, e tre a tombola.
+[90.pres] Secondo un sondaggio, gli italiani {sarebbero|essere, adesso} felici, ma non lo dicono per scaramanzia.
+[85.ta] La {crescita|crescere} dei prezzi è più veloce di mio nipote.
+[82.parec] {Parecchi|parecchio} italiani giocano i numeri dei morti, e i morti non vincono.
+[74.mentre] Nel 1964 si facevano molti figli, {mentre|contrasto fra due frasi|invece/ma/e} oggi si fanno molti gruppi di famiglia sul telefono.
+[47.di] In Italia i gatti sono più dei cani? Più numerosi {dei|preposizione + articolo} cani, e più riposati.
+
+## Parole: L'Italia in cifre
+sotto: Un Paese contato a colazione
+
+### Elenco
+la cifra | figure, digit | nome | *Un numero di tre cifre*. *Costa una cifra!* (parlato) = tantissimo.
+la percentuale | percentage | nome | Femminile. In spagnolo «el porcentaje».
+il tasso | rate; badger | nome | *Il tasso di interesse*. E un animale notturno, senza interessi.
+in media | on average | espressione | *In media due volte al giorno*. *La media* si calcola.
+il sondaggio | survey, opinion poll | nome | Mille persone rispondono per tutti gli altri.
+la popolazione | population | nome | Singolare: *la popolazione **invecchia***.
+il grafico | chart, graph | nome | *Il grafico sale, scende*. Anche chi lavora con le immagini.
+la maggior parte di | most | espressione | *La maggior parte **degli** italiani*. *La maggioranza* vota.
+diminuire | to decrease | verbo | Con *-isc-*: *diminuisce*. Il contrario: *aumentare*.
+la natalità | birth rate | nome | *Il tasso di natalità*. Al plurale non serve, purtroppo.
+la previsione | forecast, prediction | nome | *Le previsioni* sono quelle del tempo; *una previsione*, di chiunque.
+pari a | equal to | espressione | *Un numero pari a zero*. *Pari* è anche il 2, il 4, il 6.
+
+### Testo: Contiamoci
+Siamo poco meno di cinquantanove milioni, distribuiti su un territorio di circa trecentomila chilometri quadrati, in gran parte in salita. || There are just under fifty-nine million of us, spread over a territory of about three hundred thousand square kilometres, much of it uphill.
+Le *cifre=la cifra* ufficiali sono dell'Istat, che ci conta con pazienza dal 1926. || The official figures come from Istat, which has been patiently counting us since 1926.
+
+La *popolazione=la popolazione* *diminuisce=diminuire* poco, ma invecchia molto. || The population is falling only a little, but ageing a lot.
+Nel 1964 nacquero più di un milione di bambini; nel 2025, circa 355mila. || In 1964 more than a million babies were born; in 2025, about 355,000.
+Il *tasso=il tasso* di *natalità=la natalità* è fra i più bassi del mondo: un *grafico=il grafico* che somiglia a uno scivolo. || The birth rate is among the lowest in the world: a graph that looks like a slide.
+In compenso si vive *in media* più di ottantatré anni. || On the other hand, people live on average for more than eighty-three years.
+
+*La maggior parte dei=la maggior parte di* Comuni, che sono quasi 7.900, è piccola. || Most of the municipalities, of which there are nearly 7,900, are small.
+Il meno popolato, Morterone, in Lombardia, ha una trentina di abitanti: a un *sondaggio=il sondaggio* rispondono tutti, e si sa chi ha detto che cosa. || The least populated, Morterone, in Lombardy, has about thirty inhabitants: everyone answers a survey, and everyone knows who said what.
+
+Poi ci sono le tazzine: circa ottocento l'anno a testa, una quantità *pari a* due al giorno e qualche ripensamento. || Then there are the cups of coffee: around eight hundred a year each, an amount equal to two a day and a few second thoughts.
+
+Nessuna *percentuale=la percentuale* dice, però, quanti italiani parlano con le mani al telefono. || No percentage, however, tells us how many Italians talk with their hands on the phone.
+La mia *previsione=la previsione*: tutti. || My prediction: all of them.
+
+### Scelte
+[la maggior parte di] La maggior parte ___ gente dorme, io conto le crepe. | della | di ; dalla ; alla || *La maggior parte **della** gente, **degli** italiani*.
+[il tasso] Il ___ di disoccupazione è sceso, quello nel mio giardino scava. | tasso | tassa ; tasto ; taxi || *La tassa* si paga; *il tasso* sale, scende o scava.
+[in media] Dorme ___ media sei ore, quasi tutte in riunione. | in | a ; di ; per || *In media*, senza articolo.
+[il sondaggio] Secondo un ___, nove dentisti su dieci odiano il decimo. | sondaggio | saggio ; sfondo ; soggiorno || *Il saggio* è uno studio, o un vecchio con la barba.
+[pari a] La sua altezza è pari ___ sua pazienza: un metro e trenta. | alla | dalla ; con la ; della || *Pari **a***.
+[diminuire] Le mucche ___, i formaggi no: qualcuno mente. | diminuiscono | diminuite ; diminuisce ; diminuirebbe || *Diminuire*, con *-isc-*.
+[la cifra] Ho pagato una ___ astronomica per un cavolfiore. | cifra | cerca ; figura ; firma || *Una cifra astronomica* = altissima. *Fare una brutta figura* è gratis.
+[il grafico] Nel ___ la mia energia scende dopo pranzo e non risale. | grafico | grafica ; graffio ; graffito || *La grafica* è l'arte, *il grafico* è il disegno dei dati.
+[la previsione] Le mie ___ si avverano sempre, soprattutto quelle di ieri. | previsioni | prevenzioni ; provviste ; provvigioni || *La prevenzione* evita i problemi, *le provviste* si mangiano.
+[la popolazione] La popolazione ___, i tavoli di briscola sono pieni. | invecchia | invecchiano ; sono invecchiati ; invecchiavano || *La popolazione, la gente, la famiglia*: verbo **singolare**.
+
+### Frasi
+[la cifra] Un codice di sei {cifre|digits}: il compleanno del gatto.
+[la percentuale] Una piccola {percentuale|percentage} di me vorrebbe alzarsi.
+[il tasso] Il {tasso|rate} di umidità è tale che la carta da parati nuota.
+[in media] {In media|on average} perdo un guanto al mese, sempre il sinistro.
+[il sondaggio] Nel {sondaggio|survey} ha votato per sé, con tre baffi diversi.
+[la popolazione] D'estate la {popolazione|population} dell'isola è di venti persone e quattromila teli.
+[il grafico] Il {grafico|chart} dei miei amori: una montagna russa senza cintura.
+[la maggior parte di] {La maggior parte dei|most + of the} pesci non sa nuotare in compagnia.
+[diminuire] I capelli {diminuiscono|to decrease}, gli shampoo aumentano.
+[la natalità] La {natalità|birth rate} dei conigli non conosce crisi.
+[la previsione] Una {previsione|prediction} del 1970: oggi avremmo guidato tutti elicotteri.
+[pari a] Il suo coraggio è {pari a|equal to} zero, ma urla forte.
+
+### Riserva
+[la cifra] Ha scritto la {cifra|figure} su un tovagliolo e il tovagliolo è svenuto.
+[la cifra] La {cifra|figure} era giusta, il conto era di un altro tavolo.
+[la percentuale] In che {percentuale|percentage} sei arrabbiata? «Centoventi.»
+[la percentuale] Il cameriere prende {una percentuale|a percentage} sulle bugie dette al tavolo.
+[il tasso] Un {tasso|badger} attraversa la strada con più dignità di noi.
+[il tasso] Con questo {tasso|rate} di interesse compro la casa a rate fino al 2094.
+[in media] Un bambino fa {in media|on average} trecento domande, il mio prima di colazione.
+[in media] {In media|on average} siamo alti uguali: lui due metri, io uno e venti.
+[il sondaggio] Hanno fatto {un sondaggio|a survey} fra i polli sul Natale.
+[il sondaggio] I {sondaggi|polls} mi danno favorito, li ha fatti mia madre.
+[la popolazione] Metà della {popolazione|population} era in piazza, l'altra metà alla finestra.
+[la popolazione] Le {popolazioni|peoples, populations} nomadi non hanno cantine, beate loro.
+[il grafico] Il {grafico|chart} a torta è l'unico che capisco.
+[il grafico] Nel {grafico|chart} la linea rossa sono i soldi, quella che manca.
+[la maggior parte di] Passa {la maggior parte del|most + of the} tempo a cercare il tempo.
+[la maggior parte di] {La maggior parte delle|most + of the} rane non è mai stata un principe.
+[diminuire] Il rumore {diminuisce|to decrease}, quindi i bambini hanno trovato le forbici.
+[diminuire] {Abbiamo diminuito|to decrease} lo zucchero, e anche i sorrisi.
+[la natalità] In paese {la natalità|the birth rate} è salita: sono arrivati i tre gemelli di Nives.
+[la natalità] Un convegno sulla {natalità|birth rate}, novanta esperti e nessun passeggino.
+[la previsione] La {previsione|forecast} più sicura: il telefono suonerà nella vasca.
+[la previsione] Contro ogni {previsione|prediction} la tartaruga ha chiesto il bis.
+[pari a] Una velocità {pari a|equal to} quella di mio zio verso il buffet.
+[pari a] Ha un ego {pari a|equal to} quello di tre tenori.
+
+### Ripasso
+[92.la graduatoria] Nella {graduatoria|ranking} dei Paesi per caffè bevuto vincono i finlandesi.
+[91.la fatica] Faccio {fatica|effort} a credere ai numeri tondi.
+[83.la pianura] Quasi metà degli abitanti vive in {pianura|plain}, dove si parcheggia meglio.
+[82.l'anziano] Gli {anziani|elderly people} sono tanti e ballano tutti il sabato.
+[75.l'aumento] L'{aumento|increase} dei prezzi si vede dal prosciutto: è trasparente.
+[62.l'opinione] Su dieci italiani, undici hanno {un'opinione|an opinion} sulla nazionale.

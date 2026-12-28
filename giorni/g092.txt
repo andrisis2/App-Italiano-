@@ -1,0 +1,209 @@
+# Giorno 92
+img: sassi
+minuti: 30
+
+## Grammatica: Gli aventi diritto
+sotto: Capire l'italiano degli uffici
+
+### Regola
+### Il participio presente
+Finisce in ***-ante, -ente*** e nei documenti vale una frase con *che*:
+
+| ufficio | italiano normale |
+|---|---|
+| *gli **aventi** diritto* | *quelli **che hanno** diritto* |
+| *un modulo **contenente** i dati* | *che contiene* |
+| *una legge **riguardante** gli affitti* | *che riguarda* |
+| *la commissione **esaminante*** | *che esamina* |
+
+*-are → -**ante*** (*riguardante, partecipante*), *-ere, -ire → -**ente*** (*contenente, proveniente, avente*). Si accorda solo al plurale: *-i*.
+---
+### Le formule
+| | |
+|---|---|
+| ***ai fini di / del*** | per, allo scopo di |
+| ***ai sensi di / della*** legge | secondo quello che dice la legge |
+| ***in caso di*** | se succede |
+| ***a decorrere da / dal*** | a partire da |
+| ***entro*** il 3 maggio | non più tardi del 3 maggio |
+| ***previo, previa*** + nome | solo dopo: *previa prenotazione* |
+
+---
+### Ordini senza dare ordini
+- ***si prega di*** + infinito · ***è vietato*** / ***è fatto divieto di*** + infinito
+- ***la domanda va presentata*** = deve essere presentata
+- ***qualora*** + congiuntivo = *se*: ***qualora** il richiedente **fosse** assente*
+- ***il sottoscritto, la sottoscritta*** = io che firmo · ***il suddetto*** = quello nominato prima
+
+### Punti
+ente: Participio presente: *avente, contenente, riguardante*.
+ai: ***Ai fini di, ai sensi di, in caso di, a decorrere da***.
+qual: ***Qualora*** + congiuntivo imperfetto (o presente).
+va: ***Va, vanno*** + participio = deve essere, devono essere.
+prega: ***Si prega di, è vietato*** + infinito.
+prev: ***Previo, previa***; *il sottoscritto; il suddetto*: accordo.
+
+### Frasi
+[ente] Una lettera {contenente|= che contiene} solo un pelo di gatto è stata protocollata.
+[va] La domanda {va|deve essere: una parola sola} presentata in tre copie, e la quarta in ginocchio.
+[qual] Qualora il cittadino {fosse|essere|sia} vivo, è pregato di dimostrarlo.
+[ai] Ai {fini|= allo scopo} del punteggio, il sorriso non vale.
+[prega] Si prega {di|preposizione} non dare da mangiare agli impiegati.
+[prev] Si entra solo {previa|previo} prenotazione e una certa fede.
+[ente] Gli {aventi|= quelli che hanno} diritto si mettano a sinistra, gli altri si mettano comodi.
+[va] I moduli {vanno|devono essere: una parola sola} compilati in stampatello, anche le emozioni.
+[ai] In {caso|= se succede} di incendio, prendere un numero.
+[qual] Qualora la fila {superasse|superare|superi} il ponte, si sconsiglia di voltarsi.
+[prev] La {sottoscritta|io che firmo: è Maria Bo} Maria Bo dichiara di essere stanca.
+[ente] Un cartello {riguardante|= che riguarda} i cartelli vieta altri cartelli.
+[prega] È {vietato|proibito} fotografare il direttore mentre lavora: non succede mai.
+[ai] A {decorrere|= a partire} da lunedì, lo sportello sarà una pianta.
+[prev] Il {suddetto|nominato prima} cane abbaia dalle 7 alle 7.
+[va] La marca da bollo {va|deve essere: una parola sola} leccata con discrezione.
+
+### Riserva
+[ente] Un treno {proveniente|= che proviene} dal passato è fermo al binario tre.
+[ente] I {partecipanti|quelli che partecipano} alla gara di pazienza sono già in coda.
+[ente] Una scatola {contenente|= che contiene} timbri scaduti è stata dichiarata monumento.
+[ente] Il documento {attestante|= che attesta, certifica} l'esistenza del documento costa sedici euro.
+[ente] Le norme {riguardanti|= che riguardano} i piccioni non sono state lette dai piccioni.
+[ai] Ai {sensi|= secondo} dell'articolo 12, mia suocera può entrare senza bussare.
+[ai] In {caso|= se succede} di smarrimento del bambino, conservare lo scontrino.
+[ai] Ai {fini|= allo scopo} della pensione contano gli anni, non le rughe.
+[ai] A {decorrere|= a partire} dal primo aprile il pesce è obbligatorio.
+[ai] In {caso|= se succede} di assenza dell'impiegato, rivolgersi alla sua giacca.
+[qual] Qualora il richiedente {avesse|avere|abbia} più di due teste, alleghi due fototessere.
+[qual] Qualora la penna non {scrivesse|scrivere|scriva}, il cittadino usi la memoria.
+[qual] Qualora {piovesse|piovere|piova}, la cerimonia si terrà sotto il sindaco.
+[qual] Qualora non {ricevessimo|(noi) ricevere|riceviamo} risposta, scriveremo di nuovo, con più aggettivi.
+[qual] Qualora i dati {risultassero|risultare|risultino} veri, la pratica si ferma per sorpresa.
+[va] Le firme {vanno|devono essere: una parola sola} messe tutte uguali, si raccomanda di provare a casa.
+[va] Il pagamento {va|deve essere: una parola sola} effettuato prima di sapere quanto.
+[va] Le lamentele {vanno|devono essere: una parola sola} scritte su carta e poi mangiate.
+[va] Questo foglio {va|deve essere: una parola sola} conservato fino alla fine del mondo, più cinque anni.
+[va] I reclami {vanno|devono essere: una parola sola} inviati all'ufficio che li ha causati.
+[prega] Si {prega|chiede con gentilezza: pregare} la gentile clientela di non sedersi sul notaio.
+[prega] È {vietato|proibito} entrare con idee proprie.
+[prega] È fatto {divieto|proibizione, un nome} di sospirare davanti allo sportello.
+[prega] Si prega di {attendere|aspettare, parola da ufficio|aspettare} seduti, le sedie arriveranno.
+[prega] Si prega {di|preposizione} spegnere il telefono e la speranza.
+[prev] Il {sottoscritto|io che firmo: è Ugo Mei} Ugo Mei chiede scusa al Comune e alla fontana.
+[prev] La {suddetta|suddetto} fontana accetta le scuse ma non i jeans.
+[prev] Le piscine sono aperte {previo|previa} controllo dei piedi.
+[prev] I {suddetti|suddetto} testimoni non ricordano di essere testimoni.
+[prev] Il cane può entrare {previa|previo} autorizzazione del gatto.
+
+### Ripasso
+[91.loca] Lo sportello giusto è accanto {a|preposizione} quello chiuso, ed è chiuso.
+[91.pron] Prima {di|preposizione} me ci sono quaranta persone e una nascita.
+[90.pass] Il modulo {sarebbe stato visto|vedere, passivo, ieri} l'ultima volta nel 1987.
+[89.form] In una lettera formale: se mi aveste risposto, {avrei smesso|(io) smettere} di scrivervi poesie.
+[86.in] È {impossibile|possibile, contrario} parlare con il direttore: è una leggenda.
+[82.ogn] Ogni ufficio {ha|avere} un cactus che conosce la verità.
+[76.rig] {Per quanto riguarda|introduco l'argomento (tre parole)|quanto a/riguardo a} il timbro, è in ferie.
+[68.no] Sono stata {chiamata|chiamare} per sbaglio, e sono entrata lo stesso.
+
+## Parole: Burocrazia
+sotto: Un bando, e la vita di Teodoro
+
+### Elenco
+il bando | public notice, call for applications | nome | *Partecipare a un bando*. *Bando alle chiacchiere!* = basta parlare.
+il requisito | requirement | nome | *Avere i requisiti, essere in possesso dei requisiti*.
+la graduatoria | ranking, list of results | nome | *Primo, seconda, trecentesimo in graduatoria*.
+entro e non oltre | no later than | espressione | *Entro e non oltre le ore 12*. Come *entro*, ma con gli occhiali.
+l'ente | public body, organisation | nome | *Un ente pubblico, un ente locale*: il Comune, la Regione.
+idoneo | suitable, eligible | aggettivo | *Dichiarato idoneo* = va bene. Il contrario: *inidoneo*.
+prorogare | to extend (a deadline) | verbo | Il nome: *la proroga*. La parola più amata d'Italia.
+in vigore | in force | espressione | *Entrare in vigore* = cominciare a valere, di una legge.
+escludere | to exclude | verbo | Participio *escluso*. Come *chiudere, chiuso*.
+la firma | signature | nome | *Firmare qui, qui, qui e qui.* In spagnolo è uguale.
+il concorso | public competition, contest | nome | *Vincere un concorso* = avere un posto fisso. Quasi un matrimonio.
+usufruire di | to make use of, to benefit from | verbo | *Usufruire **di** uno sconto*. Con *-isc-*: *usufruisco*.
+
+### Testo: Bando per un posto di guardiano del faro
+*Bando=il bando* di *concorso=il concorso* pubblico per un posto a tempo indeterminato. || Notice of a public competition for one permanent position.
+
+= Art. 1. Chi può partecipare || Art. 1. Who may take part
+Possono presentare domanda i cittadini aventi i seguenti *requisiti=il requisito*: || Applications may be submitted by citizens meeting the following requirements:
+- maggiore età; || legal age;
+- buona vista, o buoni occhiali; || good eyesight, or good glasses;
+- capacità di stare soli, certificata da un ex coniuge. || ability to be alone, certified by a former spouse.
+
+= Art. 2. La domanda || Art. 2. The application
+La domanda va inviata all'*ente=l'ente* gestore *entro e non oltre* il 31 marzo. || The application must be sent to the managing body no later than 31 March.
+Le domande prive di *firma=la firma* saranno *escluse=escludere*. Quelle con troppe firme, pure. || Applications without a signature will be excluded. So will those with too many signatures.
+
+= Art. 3. La prova || Art. 3. The test
+I candidati *idonei=idoneo* passeranno una notte sul faro. || Eligible candidates will spend one night in the lighthouse.
+In caso di nebbia, si prega di suonare il corno; in caso di nostalgia, anche. || In case of fog, please sound the horn; in case of homesickness, likewise.
+
+= Art. 4. I vantaggi || Art. 4. Benefits
+Il vincitore *usufruirà di=usufruire di* un alloggio con vista e di trenta giorni di ferie, da passare altrove. || The winner will enjoy accommodation with a view and thirty days' holiday, to be spent elsewhere.
+Il presente regolamento entra *in vigore* oggi. || These rules come into force today.
+
+= Avviso || Notice
+Il termine è *prorogato=prorogare* al 30 aprile: è arrivata una sola domanda, quella di Teodoro. || The deadline is extended to 30 April: only one application has arrived, Teodoro's.
+
+= Secondo avviso || Second notice
+Si pubblica la *graduatoria=la graduatoria*: 1. Teodoro. || The final list is hereby published: 1. Teodoro.
+Alla voce «motivazione» aveva scritto: «Mi piace accendere la luce per qualcuno che non conosco». || Under «motivation» he had written: «I like turning on the light for someone I don't know».
+
+### Scelte
+[in vigore] La legge entra in ___ domani, il buon senso non si sa. | vigore | valore ; virtù ; funzioni || *In vigore* = che vale. *In virtù di* = grazie a.
+[la firma] Metta una ___ qui, e qui dica una preghiera. | firma | ferma ; forma ; fiamma || *Mettere una firma* = firmare.
+[prorogare] Hanno ___ la scadenza: festeggiamo e non facciamo niente. | prorogato | provocato ; promosso ; pronunciato || *Prorogare una scadenza* = spostarla più avanti.
+[usufruire di] Gli over 65 usufruiscono ___ uno sconto e di molti consigli. | di | da ; a ; con || *Usufruire **di***, come *godere di, approfittare di*.
+[il bando] Bando alle ___! Chi porta il pollo? | chiacchiere | castagne ; ciabatte ; regole || Modo di dire: *Bando alle chiacchiere!*
+[il requisito] Avete tutti i ___, tranne l'età, il titolo e la voglia. | requisiti | richiami ; ricorsi ; rifiuti || *Il requisito* = quello che serve per partecipare.
+[la graduatoria] È terzo ___ graduatoria, e i primi due sono parenti. | in | alla ; di ; su || *Primo **in** graduatoria, in classifica*.
+[il concorso] Ha ___ il concorso e la famiglia ha pianto per tre giorni. | vinto | guadagnato ; giocato ; battuto || *Vincere un concorso*. *Guadagnare* è per i soldi.
+[escludere] Nessuno ___, nemmeno zio Ciro. | escluso | esclusivo ; concluso ; esposto || *Nessuno escluso* = proprio tutti. *Esclusivo* è un club caro.
+[entro e non oltre] Consegnare entro e non ___ le dodici, ora di Greenwich. | oltre | altro ; dopo ; più || *Entro e non oltre* = al massimo.
+
+### Frasi
+[il bando] Il {bando|call for applications} per i poeti è stato scritto da un ragioniere, e si vede.
+[il requisito] L'unico {requisito|requirement} per la mia torta: avere fame.
+[la graduatoria] Nella {graduatoria|ranking} dei preferiti della nonna sono dopo il cane.
+[entro e non oltre] Restituire il bambino {entro e non oltre|no later than} le sette.
+[l'ente] Un {ente|public body} si occupa dei tombini, un altro di chi ci cade.
+[idoneo] Dichiarato {idoneo|suitable} al matrimonio, dopo visita della suocera.
+[prorogare] {Abbiamo prorogato|to extend (a deadline)} la dieta fino a settembre.
+[in vigore] La regola del silenzio è {in vigore|in force}: lo grida la maestra.
+[escludere] Non {escludo|to exclude} niente, disse il detective guardando il barboncino.
+[la firma] La {firma|signature} del re occupa tutta la pagina, la legge è sul retro.
+[il concorso] Al {concorso|contest} di bellezza per zucche ha vinto mio cugino, per errore.
+[usufruire di] {Usufruisce di|to make use of} tutti gli sconti, anche di quelli sul dentista degli altri.
+
+### Riserva
+[il bando] È uscito {il bando|the call for applications}: cercano un astronauta con la patente del muletto.
+[il bando] Al {bando|call for applications} hanno risposto in seimila, per un posto e mezzo.
+[il requisito] Tra {i requisiti|the requirements} c'è scritto «bella presenza», e il mulo è stato assunto.
+[il requisito] Non ho {i requisiti|the requirements}, ma ho una lettera di mia madre.
+[la graduatoria] La {graduatoria|ranking} è uscita, lui è rientrato.
+[la graduatoria] Ultimo in {graduatoria|ranking} e primo al buffet.
+[entro e non oltre] La cena va mangiata {entro e non oltre|no later than} le otto, ordine del nonno.
+[entro e non oltre] {Entro e non oltre|no later than} venerdì deve tornarmi l'ispirazione.
+[l'ente] L'{ente|public body} per la semplificazione ha pubblicato novecento pagine.
+[l'ente] Tre {enti|public bodies} litigano per una panchina, che intanto marcisce.
+[idoneo] Il pavimento è {idoneo|suitable} al ballo, i ballerini meno.
+[idoneo] Sono {idonee|suitable} tutte le candidate, tranne quella che ha morso il presidente.
+[prorogare] Il sole {proroga|to extend} l'estate, i professori no.
+[prorogare] La mostra è stata {prorogata|to extend}: non trovano la porta per portare fuori la balena.
+[in vigore] È ancora {in vigore|in force} una legge del 1700 sui maiali in chiesa.
+[in vigore] Quando entrano {in vigore|in force} i saldi, cadono i governi.
+[escludere] La giuria {ha escluso|to exclude} il soufflé per eccesso di orgoglio.
+[escludere] {Escluso|to exclude (participio)} il lunedì, è una settimana perfetta.
+[la firma] Riconosco {la firma|the signature}, è quella del gatto: inchiostro e pesce.
+[la firma] Raccogliamo {firme|signatures} contro le raccolte di firme.
+[il concorso] Ha fatto dodici {concorsi|public competitions}: ormai la salutano per nome.
+[il concorso] Dopo {il concorso|the public competition} ha dormito quattro giorni, al sicuro.
+[usufruire di] I piccioni {usufruiscono della|to make use of + la} statua dal 1890.
+[usufruire di] Posso {usufruire di|to make use of} un permesso per guardare la neve?
+
+### Ripasso
+[91.il timbro] Il {timbro|stamp} più importante è quello che non si legge.
+[90.il giudice] Il {giudice|judge} ha dato ragione al modulo.
+[89.in alto mare] La mia pratica è {in alto mare|a long way from finished}, la vedo dal molo.
+[86.scaricare] Il modulo si può {scaricare|to download}, ma solo in presenza.
+[48.valido] Il documento è {valido|valid}, la fotografia no: sorrideva.
+[2.la marca da bollo] La {marca da bollo|revenue stamp} costa più della casa.

@@ -1,8 +1,9 @@
 # «Un giorno alla volta»: a che punto siamo
 
-**Scritti e pubblicati: i giorni da 1 a 88** (le prime undici tappe). Il programma completo, 96 giorni in 12 tappe, è in
-`PROGRAMMA.md`; i titoli delle tappe che si leggono nell'app sono in `tappe.txt` (l'ultimo numero è il totale dei giorni).
-Si scrive e si pubblica **una tappa alla volta**: finché mancano giorni, l'app dice «i prossimi arrivano presto».
+**Il percorso è completo: tutti i 96 giorni, in 12 tappe, sono scritti e pubblicati.** Il programma è in `PROGRAMMA.md`; i
+titoli delle tappe che si leggono nell'app sono in `tappe.txt` (l'ultimo numero è il totale dei giorni).
+Per correggere un giorno si cambia il suo `gNNN.txt`; se un giorno si volesse allungare il percorso, si aggiungono i file
+e si aggiorna `tappe.txt`: finché mancano giorni, l'app dice «i prossimi arrivano presto».
 
 ## Che cosa è stato chiesto
 Per chi impara (livello B2, spagnolo e inglese alle spalle):
