@@ -1,0 +1,206 @@
+# Giorno 69
+img: plebiscito
+minuti: 30
+
+## Grammatica: Fare tagliare, lasciare parlare
+sotto: *Fare* e *lasciare* + infinito
+
+### Regola
+### Fare + infinito
+***Fare* + infinito** = provocare un'azione, o chiedere a un altro di farla. L'infinito perde spesso la *-e*: ***far** ridere*.
+
+- *Mi **fai ridere**.* (tu sei la causa)
+- ***Faccio riparare** la macchina.* (la ripara un altro) In inglese «I have the car repaired».
+
+Tra *fare* e l'infinito non entra quasi niente: ***Faccio dormire** il bambino*, non ~~faccio il bambino dormire~~.
+---
+### Chi fa l'azione: *a* o *da*
+| | |
+|---|---|
+| Un solo oggetto | *Faccio studiare **Ugo**.* → ***Lo** faccio studiare.* |
+| Due: chi e che cosa | *Faccio studiare storia **a Ugo**.* → ***Gli** faccio studiare storia.* |
+| Per non confondere | *Faccio scrivere la lettera **da** Ugo.* |
+
+I pronomi vanno **prima** di *fare*: ***Glielo** faccio leggere.* Con imperativo, infinito e gerundio, dopo: *Fa**mmelo** vedere!*
+---
+### Farsi + infinito
+***Farsi*** = far fare qualcosa per sé, o sul proprio corpo:
+
+- ***Mi faccio tagliare** i capelli **da** Gino.*
+- *Ieri **mi sono fatta tagliare** i capelli.* (con *essere*)
+
+In spagnolo «me corté el pelo»; in italiano *mi sono tagliata i capelli* = da sola, con le forbici della cucina. O quasi.
+---
+### Lasciare
+*Lasciare* = permettere. Due costruzioni:
+
+- ***Lascia parlare** la nonna.* / *Lasciala parlare.*
+- ***Lascia che** la nonna **parli**.* (congiuntivo)
+
+> ***Lascia stare! Lascia perdere!*** = non farlo, non vale la pena. ***Far vedere*** = mostrare; ***far sapere*** = informare: *Fammi sapere!*
+
+### Punti
+fare: *Fare* + **infinito**: *mi fa ridere, faccio riparare la bici*.
+chi: Due oggetti: la persona con ***a*** (*gli, le*), o con ***da*** per non confondere.
+farsi: *Farsi* + infinito, al passato con *essere*: *mi sono fatta tagliare i capelli*.
+pron: I pronomi vanno con *fare* o *lasciare*, non con l'infinito: *lo faccio entrare*.
+lasc: *Lasciare* + infinito = permettere.
+che: *Lasciare che* + **congiuntivo**.
+
+### Frasi
+[fare] Quel taglio mi {fa sembrare|fare + sembrare} un carciofo.
+[farsi] Ieri {mi sono fatta/mi sono fatto|(io) farsi (passato prossimo)} tagliare la frangia: oggi porto il cappello.
+[pron] La signora ha freddo: {falla|(tu) fare + la signora} sedere lontano dalla porta.
+[chi] Ho fatto assaggiare la torta {al/dal|preposizione + articolo} barbiere, e mi ha tagliato meglio.
+[lasc] {Lascia|(tu) lasciare} parlare il cliente, ma non per tre ore.
+[che] Lascia che i capelli {crescano|crescere}, prima o poi si calmano.
+[fare] Il rumore del rasoio {fa scappare|fare + scappare} il cane e mio marito.
+[farsi] Mio nonno si fa tagliare i baffi solo {da|preposizione} Gino, dal 1961.
+[chi] A mia figlia {le ho|a lei + (io) avere} fatto scegliere il colore: verde rana.
+[pron] La foto della modella? Non {gliela|a lui + la foto} faccio vedere, poi si deprime.
+[lasc] Non mi {ha lasciato/ha lasciata|lasciare (lei, passato prossimo)} finire la frase e aveva già tagliato.
+[che] Non lasciare che lo zio {tocchi|toccare} le forbici!
+[fare] Dopo il disastro {hanno fatto|(loro) fare (passato prossimo)} venire il collega bravo.
+[farsi] Le gemelle {si sono fatte|farsi (passato prossimo)} fare lo stesso taglio, adesso nemmeno la madre è sicura.
+[pron] Se il bambino piange, {lascialo|(tu) lasciare + il bambino} giocare con i bigodini.
+[fare] Con due storie il barbiere {fa addormentare|fare + addormentare} tutti.
+
+### Riserva
+[fare] Le cipolle {fanno piangere|fare + piangere} me, i miei capelli fanno piangere lui.
+[fare] {Ho fatto riparare|fare + riparare (io, passato prossimo)} l'asciugacapelli da un elettricista triste.
+[fare] Mi {fai|(tu) fare} vedere come sto dietro? Anzi, no.
+[fare] Questo shampoo {fa crescere|fare + crescere} tutto, anche i dubbi.
+[fare] {Facciamo|(noi) fare} pagare meno a chi ha meno capelli, è giustizia.
+[chi] Fai portare la borsa {a/da|preposizione} tuo cugino, così serve a qualcosa.
+[chi] {Gli|a lui} ho fatto promettere di non parlare di calcio durante il taglio.
+[chi] La maestra fa ripetere la poesia {agli/dagli|preposizione + articolo} alunni, anche la domenica.
+[chi] Mi sono fatta consigliare {dalla|preposizione + articolo} signora con i capelli viola. Eccomi.
+[chi] Ha fatto firmare il contratto {alla/dalla|preposizione + articolo} suocera, che credeva fosse un autografo.
+[farsi] {Fatti|(tu, imperativo) farsi} aiutare, da sola dietro non ci arrivi.
+[farsi] Mia madre {si è fatta|farsi (passato prossimo)} accompagnare da tre amiche e hanno litigato sul biondo.
+[farsi] Non {mi faccio|(io) farsi} toccare le sopracciglia da nessuno, dopo Rimini.
+[farsi] Vi {siete fatti/siete fatte|farsi (voi, passato prossimo)} convincere? Quattro parrucche?
+[farsi] Il cane {si lascia|lasciarsi} pettinare solo se c'è l'opera alla radio.
+[pron] Lo specchio? {Me lo|a me + lo specchio} fa vedere solo alla fine, è una tattica.
+[pron] I clienti nervosi {li|i clienti} fa ridere con una barzelletta sui calvi.
+[pron] La nonna vuole entrare: {lasciala|(tu) lasciare + la nonna} passare, ha l'ombrello.
+[pron] Il conto non {glielo|a lei + il conto} faccio pagare: le ho tagliato un orecchio, quasi.
+[pron] Se hai notizie, {fammi|(tu) fare + a me} sapere. Se sono brutte, fallo sapere a lui.
+[lasc] I genitori mi {lasciavano|(loro) lasciare, sempre} scegliere il taglio, e lo si vede nelle foto.
+[lasc] {Lasciate|(voi) lasciare} riposare la tinta, e anche la parrucchiera.
+[lasc] Non {lasciare|(tu) lasciare} asciugare i capelli al vento: arriva mezzo bosco.
+[lasc] Lascia {stare|= non toccare} i riccioli, sono venuti così.
+[lasc] Lasciamo {perdere|= non parliamone più}: il blu non era la mia stagione.
+[che] Lasciate che la signora {scelga|scegliere} da sola, sbaglia benissimo.
+[che] Lascio che il gatto {dorma|dormire} nel cesto degli asciugamani puliti.
+[che] Lasciava che tutti gli {dessero|dare} consigli e poi faceva di testa sua.
+[che] Lasciamo che il tempo {faccia|fare} il suo lavoro, costa meno del parrucchiere.
+[che] Non ha lasciato che noi {vedessimo|vedere} il risultato: è uscito con un sacchetto in testa.
+[fare] Il vento {ha fatto volare|fare + volare (passato prossimo)} la parrucca del notaio fin sul campanile.
+
+### Ripasso
+[68.and] I capelli secchi {vanno|andare} lavati meno, e amati di più.
+[68.no] Mi {hanno|avere (loro)} detto che il grigio è elegante. Me l'ha detto un grigio.
+[67.cisi] Dal barbiere {ci si|si + rilassarsi: … rilassa} rilassa e si parla male del governo.
+[66.cio] Non sempre {quello che/ciò che/quel che|la cosa che} chiedi è quello che esce dal salone.
+[65.cui] La rivista {su cui|preposizione + relativo} ho visto il taglio è del 1992.
+[64.des] Mi guarda come se {avessi|(io) avere} un nido in testa.
+[55.ho] Il mio barbiere ha due figli che {sono|essere} calvi: pessima pubblicità.
+[36.att] I capelli? {Tagliameli|(tu) tagliare + a me + i capelli} poco, e senza filosofia.
+
+## Parole: Dal parrucchiere
+sotto: «Solo due dita, per favore»
+
+### Elenco
+il parrucchiere | hairdresser | nome | *La parrucchiera*. Per la barba: *il barbiere*. In spagnolo «peluquero».
+spuntare | to trim; to pop up | verbo | *Spuntare i capelli* = solo le punte. *Spuntare* = apparire: *È spuntato il sole.*
+la piega | (hair) set, blow-dry; fold | nome | *Taglio e piega*. *Non fare una piega* = restare calmissimi.
+tingere | to dye | verbo | *Mi sono tinta i capelli*. Participio *tinto*. Il colore è *la tinta*.
+la ricrescita | roots (of dyed hair) | nome | Due centimetri di verità.
+il phon | hairdryer | nome | Si pronuncia *fon*. Anche *l'asciugacapelli*.
+asciugare | to dry | verbo | *Asciugarsi i capelli, le mani*. Da qui *l'asciugamano*.
+pettinare | to comb | verbo | *Pettinarsi*. *Il pettine* è lo strumento. Il contrario è *spettinato*.
+le forbici | scissors | nome | Quasi sempre plurale, come in inglese. In spagnolo «tijeras».
+la ciocca | lock (of hair) | nome | Un gruppo di capelli. *Una ciocca bianca*.
+la treccia | plait, braid | nome | *Farsi le trecce*. C'è anche la treccia di mozzarella, e di aglio.
+arruffato | ruffled, dishevelled | aggettivo | I capelli al mattino, il gatto dopo il bagno.
+
+### Testo: Solo due dita
+@Parrucchiera: Allora, cosa facciamo? || So, what are we doing?
+@Cliente: Vorrei *spuntare* un po'. Solo due dita. || I'd like a little trim. Just two fingers' worth.
+@Parrucchiera: Mie o Sue? || Mine or yours?
+@Cliente: Come, scusi? || I beg your pardon?
+@Parrucchiera: Le dita. Io ho le mani grandi. L'ultimo *parrucchiere=il parrucchiere* chi era? || The fingers. I've got big hands. Who was your last hairdresser?
+@Cliente: Mia sorella, con le *forbici=le forbici* del pollo. || My sister, with the poultry scissors.
+@Parrucchiera: Si vede. E la *ricrescita=la ricrescita*? La lasciamo parlare o la facciamo tacere? || It shows. And the roots? Shall we let them speak, or shut them up?
+@Cliente: Mi farei *tingere* solo una *ciocca=la ciocca*. Rossa. || I'd have just one lock dyed. Red.
+@Parrucchiera: È innamorata o ha cambiato lavoro? || Are you in love, or have you changed jobs?
+@Cliente: Si capisce così tanto? || Is it that obvious?
+@Parrucchiera: Trent'anni di mestiere. Chi si fa una *treccia=la treccia* ha un matrimonio, chi taglia corto ha un ex. || Thirty years in the trade. If they want a plait there's a wedding, if they cut it short there's an ex.
+
+Un'ora dopo. || An hour later.
+@Parrucchiera: Ecco. La *asciugo=asciugare* con il *phon=il phon* e facciamo la *piega=la piega*. || There. I'll dry you with the hairdryer and we'll style it.
+@Cliente: Ma sono cortissimi! || But it's really short!
+@Parrucchiera: Lasci che si abituino. E si *pettini=pettinare* con le mani: *arruffata=arruffato* sta benissimo. || Let it settle. And comb it with your fingers: you look wonderful dishevelled.
+@Cliente: Avevo detto due dita. || I said two fingers' worth.
+@Parrucchiera: E infatti gliene ho lasciate due. || And that's exactly what I've left you.
+
+### Scelte
+[la piega] Taglio e ___: quaranta euro. | piega | piego ; pieghe ; spiega || *Taglio e piega*, al singolare.
+[asciugare] Mi asciugo ___ capelli al sole. | i | miei ; ai ; gli || Con il corpo l'articolo, non *miei*: il *mi* basta già.
+[spuntare] Dopo la pioggia sono ___ i funghi. | spuntati | sputati ; spostati ; spenti || *Spuntare* = apparire. *Sputare* non si fa.
+[tingere] Ha i capelli ___ di blu. | tinti | tinta ; tenti ; tinto || *Tingere → tinto*, e si accorda: *i capelli tinti*.
+[le forbici] Mi presti ___ forbici? | le | la ; i ; gli || *Le forbici*, femminile plurale. Si dice anche *un paio di forbici*.
+[pettinare] Ha i denti ___: gli serve l'apparecchio, non un pettine. | storti | arruffati ; ricci ; spettinati || I capelli sono *ricci, arruffati, spettinati*; i denti *storti*.
+[arruffato] Si è svegliato con i capelli tutti ___. | arruffati | arrabbiati ; affumicati ; affrettati || *Affumicato* è il salmone.
+[la ciocca] Le cadeva una ___ di capelli sugli occhi. | ciocca | chiocciola ; brocca ; sciocca || *La chiocciola* è l'animale, o @. *Sciocca* = un po' stupida.
+[il parrucchiere] Domani vado ___ parrucchiere. | dal | al ; nel ; del || Persone: *da* + articolo.
+[la treccia] Me ne vado con una ___ d'aglio e nessun rimpianto. | treccia | treno ; traccia ; freccia || *Una treccia* di capelli, d'aglio, di pane. *La traccia* è un segno, *la freccia* vola.
+
+### Frasi
+[il parrucchiere] Dal {parrucchiere|hairdresser} si entra depressi e si esce poveri.
+[spuntare] Mi {ha spuntato|to trim} anche l'autostima.
+[la piega] Non ha fatto {una piega|a fold (= she didn't bat an eyelid)}, ma il lampadario era caduto.
+[tingere] {Ha tinto|to dye} il cane di rosa, per il matrimonio.
+[la ricrescita] La {ricrescita|roots (of dyed hair)} dice la verità ogni quattro settimane.
+[il phon] Con {il phon|the hairdryer|l'asciugacapelli} acceso canta senza vergogna.
+[asciugare] {Asciugati|(tu) to dry (yourself)} bene, o il cuscino diventa un lago.
+[pettinare] La nonna {pettina|to comb} le frange del tappeto, una a una.
+[le forbici] Hai preso {le forbici|the scissors} buone per tagliare la pizza?
+[la ciocca] Nel medaglione teneva {una ciocca|a lock} di capelli, e una di gatto.
+[la treccia] La sua {treccia|plait} è così lunga che la chiude nella portiera.
+[arruffato] È arrivato {arruffato|dishevelled} e con una scarpa sola: buongiorno, professore.
+
+### Riserva
+[il parrucchiere] Il {parrucchiere|hairdresser} sa più segreti del prete, e parla.
+[il parrucchiere] Ha cambiato {parrucchiere|hairdresser} e non sa come dirglielo.
+[spuntare] {È spuntato|to pop up} un fiore nella grondaia, e nessuno osa pulirla.
+[spuntare] Il bambino {si è spuntato|to trim (oneself)} le ciglia, per simmetria.
+[la piega] Con questa umidità {la piega|the blow-dry} dura il tempo di un saluto.
+[la piega] La camicia ha {una piega|a fold}, la sua giornata altre cento.
+[tingere] Se {tingi|to dye} i pantaloni in lavatrice, avrai anche il bucato viola.
+[tingere] Mio nonno {si tinge|to dye (one's own)} i baffi, il gatto lo guarda perplesso.
+[la ricrescita] Nascondo {la ricrescita|the roots (of dyed hair)} con un cappello, e il cappello con dignità.
+[la ricrescita] Ha una {ricrescita|roots (of dyed hair)} di sei mesi e un'autostima di sei anni.
+[il phon] Ha asciugato i gamberi con {il phon|the hairdryer|l'asciugacapelli}. È la sua ricetta.
+[il phon] Il {phon|hairdryer|asciugacapelli} dell'albergo soffia come una vecchia zia.
+[asciugare] {Asciugo|to dry} i piatti, i bicchieri e le lacrime di tutti.
+[asciugare] In inverno i panni non {si asciugano|to dry}, meditano.
+[pettinare] {Pettinati|(tu) to comb (your hair)}, viene il fotografo. E togli il pigiama.
+[pettinare] Per {pettinare|to comb} quel cavallo ci vogliono due scale.
+[le forbici] Le {forbici|scissors} non si trovano mai, i nastri sempre.
+[le forbici] Con {le forbici|the scissors} e tre lenzuola ha fatto un sipario.
+[la ciocca] Si arriccia {una ciocca|a lock (of hair)} al dito quando dice bugie.
+[la ciocca] Le {ciocche|locks (of hair)} rosse sono rimaste sul pavimento, come autunno.
+[la treccia] Mi faccio {le trecce|plaits} per non dovermi pettinare fino a sabato.
+[la treccia] Ha comprato {una treccia|a plait} di mozzarella e l'ha finita in ascensore.
+[arruffato] Il passero {arruffato|ruffled} aspetta le briciole dal medico in pausa.
+[arruffato] I suoi pensieri sono più {arruffati|dishevelled} dei suoi capelli.
+
+### Ripasso
+[68.la vernice] Lo smalto o {la vernice|varnish, paint}? Leggi l'etichetta prima.
+[66.il cliente] Il primo {cliente|customer} della giornata è sempre il più spettinato.
+[57.riderci sopra] Se il taglio è brutto, {ridici sopra|(tu) to laugh it off}: ricrescono.
+[54.di moda] I baffi sono tornati {di moda|in fashion}, mia zia è contenta.
+[48.la fototessera] Nella {fototessera|passport photo} ho i capelli di un'altra.
+[10.calvo] Mio zio {calvo|bald} ha tre spazzole, per ricordo.

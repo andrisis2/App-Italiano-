@@ -1,0 +1,204 @@
+# Giorno 70
+img: pizza
+minuti: 30
+
+## Grammatica: Uscendo, pur sapendo
+sotto: Il gerundio da solo
+
+### Regola
+### A che serve
+Senza *stare*, il gerundio risponde a una domanda: ***quando? come? perché? a quale condizione?***
+
+| | |
+|---|---|
+| quando | ***Uscendo** ho incontrato Ida.* (= mentre uscivo) |
+| come | *Si impara **sbagliando**.* |
+| perché | ***Avendo** fame, ho mangiato tutto.* |
+| se | ***Correndo**, arrivi in tempo.* |
+
+Chi fa le due azioni è **la stessa persona**: *Uscendo ho incontrato Ida* = **io** uscivo. Se usciva Ida: *ho incontrato Ida **che usciva***.
+---
+### Pur, passato, pronomi
+- ***Pur* + gerundio** = anche se: ***Pur sapendo** tutto, ha taciuto.*
+- **Passato**, per una cosa di prima: *avendo mangiato, essendo uscita*: ***Essendo arrivata** tardi, non ho trovato pane.* Con *essere* il participio si accorda.
+- I pronomi si attaccano: *facendo**lo**, alzando**mi**, avendo**la** vista*.
+---
+### Dove lo spagnolo e l'inglese ingannano
+| No | Sì |
+|---|---|
+| ~~ho visto un uomo correndo~~ (lui correva) | *ho visto un uomo **che correva*** |
+| ~~una scatola contenendo libri~~ | *una scatola **che contiene** libri* |
+| ~~nuotando fa bene~~ «swimming is good» | ***nuotare** fa bene* |
+| ~~prima di uscendo~~ «before leaving» | *prima di **uscire*** |
+| ~~continua parlando~~ «sigue hablando» | *continua **a parlare*** |
+
+> Con *vedere, sentire* c'è anche l'infinito: *L'ho visto **correre**, l'ho sentita **cantare***.
+
+### Punti
+tempo: Quando, mentre: *uscendo ho visto…*
+modo: Come, o a quale condizione: *sbagliando si impara*.
+causa: Perché: *avendo fame, ho mangiato*.
+pur: *Pur* + gerundio = anche se.
+pass: Prima: *avendo mangiato, essendo uscita*.
+no: Soggetto diverso o nome: ***che** correva*; dopo una preposizione, o come soggetto: **infinito**.
+
+### Frasi
+[modo] Il pane si fa {impastando|impastare}, aspettando e non guardando il telefono.
+[tempo] {Aprendo|aprire} il forno, ho perso le sopracciglia.
+[causa] {Avendo|avere} solo farina e coraggio, ha inventato una focaccia.
+[pur] Pur {seguendo|seguire} la ricetta, mi è venuto un mattone.
+[pass] {Avendo dimenticato|dimenticare (al passato)} il sale, abbiamo chiamato la pizza «dietetica».
+[no] Ho visto il pizzaiolo {che lanciava|lanciare (lui)} l'impasto fino al lampadario.
+[no] {Mangiare|mangiare} la crosta e lasciare il resto: ecco i miei figli.
+[modo] {Aggiungendo|aggiungere} troppa acqua, si ottiene una zuppa con ambizioni.
+[tempo] {Tornando|tornare} dal forno, ho mangiato metà del filone.
+[pur] Pur non {avendo|avere} un forno, il nonno faceva la pizza sulla stufa.
+[causa] {Essendo|essere} napoletano, piange davanti all'ananas.
+[no] Prima di {infornare|infornare}, togli il gatto dalla teglia.
+[pass] {Essendo arrivati|arrivare (noi, al passato)} alle nove, abbiamo trovato solo grissini.
+[modo] L'impasto si prende con le mani umide, {toccandolo|toccare + l'impasto} appena.
+[no] In fila c'era una signora {che cantava|cantare (lei)} l'inno al pane.
+[tempo] Mi sono bruciata la lingua {assaggiando|assaggiare} il sugo per la nona volta.
+
+### Riserva
+[tempo] {Scendendo|scendere} le scale, sentivo già la pizza del vicino.
+[tempo] Si è addormentato {aspettando|aspettare} che il pane crescesse.
+[tempo] {Tagliando|tagliare} la pagnotta, ha trovato l'anello di sua madre.
+[tempo] {Passando|passare} davanti al forno, il cane rallenta sempre.
+[tempo] {Cercando|cercare} il lievito ho trovato i Natali del 2015.
+[modo] {Cambiando|cambiare} farina, cambi tutto, tranne tuo marito.
+[modo] Si diventa fornai {svegliandosi|svegliarsi} alle tre e sorridendo alle sei.
+[modo] {Soffiando|soffiare} sul fuoco si è fatto le guance nere.
+[modo] {Mettendo|mettere} un bicchiere d'acqua nel forno, la crosta viene meglio.
+[modo] Mia nonna misurava tutto {usando|usare} una tazza senza manico.
+[causa] {Sapendo|sapere} che venivi, ho comprato la pizza e nascosto la mia.
+[causa] Non {trovando|trovare} il mattarello, ha usato una bottiglia di Barolo.
+[causa] {Avendo|avere} paura del forno, cucina con un casco.
+[causa] {Volendo|volere} fare in fretta, ha messo il lievito di tutta la settimana.
+[causa] {Essendo|essere} domenica, il pane era di ieri e il fornaio al mare.
+[pur] Pur {essendo|essere} a dieta, difende sempre l'ultima fetta.
+[pur] Pur {vivendo|vivere} da sola, compra pane per dodici.
+[pur] Pur {sapendo|sapere} che scotta, ci riprova ogni volta.
+[pur] Pur {abitando|abitare} sopra una pizzeria, ordina il sushi.
+[pur] Pur {piangendo|piangere}, la cipolla l'ho tagliata tutta.
+[pass] {Avendo mangiato|mangiare (al passato)} sei fette, ha chiesto se c'era un dolce leggero.
+[pass] {Essendo cresciuta|crescere (lei, al passato)} in un forno, distingue le farine dal rumore.
+[pass] {Avendo perso|perdere (al passato)} la scommessa, ha servito la pizza vestito da pomodoro.
+[pass] Pur {avendo studiato|studiare (al passato)} chimica, ha fatto esplodere il lievito.
+[pass] {Essendosi svegliata|svegliarsi (lei, al passato)} tardi, ha trovato l'impasto in salotto.
+[no] Il bambino continua {a mangiare|preposizione + mangiare} la mollica e a costruire palline.
+[no] Ho fotografato un piccione {che rubava|rubare (lui)} un tramezzino a un avvocato.
+[no] {Impastare|impastare} fa bene alle braccia e malissimo al pavimento.
+[no] Dopo mezz'ora senza {parlare|parlare}, il fornaio ha detto: «È lui». Era il pane.
+[no] C'è un cartello {che dice|dire (lui)}: «Oggi pane di ieri, domani pane di oggi».
+[tempo] {Uscendo|uscire}, prendi la pala. No, quella del pane.
+
+### Ripasso
+[69.lasc] {Lascia|(tu) lasciare} riposare l'impasto: ha lavorato più di te.
+[69.pron] Se la pizza è cruda, {falla|(tu) fare + la pizza} cuocere altri due minuti.
+[68.ven] In questo forno il pane {viene|venire} cotto a legna da tre secoli.
+[67.sing] Di notte {si impasta|si + impastare}, di giorno si vende, la sera si sogna.
+[65.sog] C'è un profumo {che} sveglia tutta la strada alle cinque.
+[62.inf] Non so quanta acqua {mettere|mettere}, la nonna scrive «quanto basta».
+[56.pres] È importante che l'acqua non {sia|essere} bollente, altrimenti il lievito muore.
+[13.part] Metti {dell'|un po' di: preposizione + articolo} olio, non una piscina.
+
+## Parole: Pane e pizza
+sotto: Acqua, farina e nessuna fretta
+
+### Elenco
+la farina | flour | nome | Al Sud e nei proverbi: *Non è farina del tuo sacco* = l'idea non è tua.
+il lievito | yeast | nome | *Il lievito di birra*, *il lievito madre*, che si nutre come un animale.
+impastare | to knead | verbo | *Impastare il pane* = lavorarlo con le mani.
+l'impasto | dough | nome | Quello che ottieni *impastando*. Quello per la crostata è *la frolla*.
+lievitare | to rise (dough; prices) | verbo | *Il pane lievita.* E anche: *I prezzi sono lievitati.*
+stendere | to roll out, to spread out | verbo | *Stendere la pizza*, *stendere i panni*. Participio *steso*.
+infornare | to put in the oven | verbo | Il contrario è *sfornare*: *appena sfornato* = fresco di forno.
+la crosta | crust | nome | Del pane, del formaggio, di una ferita.
+la mollica | crumb, soft inside of bread | nome | Il bianco dentro il pane. *Le briciole* cadono a terra.
+croccante | crunchy, crispy | aggettivo | Il contrario di *molle*. *Il croccante* è anche un dolce di mandorle.
+tiepido | lukewarm | aggettivo | Tra caldo e freddo: l'acqua, un applauso, un ex.
+il canovaccio | tea towel, kitchen cloth | nome | Lo strofinaccio di cucina, e anche la trama del teatro improvvisato.
+
+### Testo: Pizza in teglia per chi non ha fretta
+= Ingredienti || Ingredients
+- 500 grammi di *farina=la farina* || 500 grams of flour
+- 350 grammi d'acqua *tiepida=tiepido* || 350 grams of lukewarm water
+- 3 grammi di *lievito=il lievito* di birra fresco (sì, solo tre) || 3 grams of fresh yeast (yes, just three)
+- 10 grammi di sale, olio, un film lungo || 10 grams of salt, oil, one long film
+
+= La sera prima || The evening before
+Sciogli il lievito nell'acqua e versala sulla farina, mescolando con un cucchiaio. || Dissolve the yeast in the water and pour it over the flour, stirring with a spoon.
+Aggiungi il sale per ultimo e *impasta=impastare* dieci minuti. || Add the salt last and knead for ten minutes.
+All'inizio l'*impasto=l'impasto* si attacca a tutto, anche alla tua pazienza. Non aggiungere farina! || At first the dough sticks to everything, your patience included. Don't add flour!
+Coprilo con un *canovaccio=il canovaccio* e lascialo *lievitare* in frigorifero tutta la notte. || Cover it with a tea towel and leave it to rise in the fridge overnight.
+Pur dormendo, starai cucinando. || Even while asleep, you'll be cooking.
+
+= Il giorno dopo || The next day
+Tiralo fuori tre ore prima e *stendilo=stendere* nella teglia con le dita, senza mattarello. || Take it out three hours beforehand and spread it in the tin with your fingers, without a rolling pin.
+Premi piano: le bolle sono tue amiche. || Press gently: the bubbles are your friends.
+*Inforna=infornare* a 250 gradi con pomodoro e olio; la mozzarella solo negli ultimi cinque minuti. || Bake at 250 degrees with tomato and oil; the mozzarella goes on only for the last five minutes.
+
+= Come capire se è venuta bene || How to tell if it's worked
+Sotto deve essere *croccante*, dentro la *mollica=la mollica* deve avere i buchi. || It should be crispy underneath, and the inside should have holes in it.
+Se qualcuno lascia la *crosta=la crosta* nel piatto, non invitarlo più. || If anyone leaves the crust on their plate, don't invite them again.
+
+### Scelte
+[la farina] Bella idea, ma non è farina del tuo ___. | sacco | mulino ; forno ; pane || *Non è farina del tuo sacco* = l'hai copiata.
+[lievitare] In un anno gli affitti sono ___ del dieci per cento. | lievitati | levati ; impastati ; livellati || *Lievitare* = crescere, anche per i prezzi.
+[stendere] Prima di infornare la pizza, ___ con le mani. | stendila | estendila ; attendila ; intendila || *Attendere* = aspettare; *stendere* = rendere largo e sottile.
+[la crosta] Al parmigiano non si butta la ___: va nel minestrone. | crosta | costola ; crostata ; costa || *La crostata* è un dolce, *la costola* un osso, *la costa* è sul mare.
+[infornare] Pane appena ___, ancora caldo. | sfornato | sformato ; sfogato ; sfinito || *Sfornato* = uscito dal forno. *Lo sformato* è un piatto di verdure.
+[tiepido] Il pubblico ha fatto un applauso ___: tre persone, una era la madre. | tiepido | fresco ; umido ; temperato || *Un applauso tiepido* = senza entusiasmo.
+[croccante] Le patatine erano ___, si sentivano fino al sesto piano. | croccanti | crostate ; crude ; crocette || *Croccante* si mangia. Il pavimento vecchio, invece, *scricchiola*.
+[il lievito] Il ___ madre si nutre ogni giorno, come un criceto. | lievito | livido ; lieto ; limite || *Il lievito madre*, maschile nonostante la *madre*. *Il livido* è blu.
+[la mollica] Il gatto mangia la mollica e lascia la ___. | crosta | buccia ; scorza ; pelle || Il pane ha *la crosta*, il limone *la scorza*, la mela *la buccia*.
+[il canovaccio] Copri l'impasto con un canovaccio ___ e aspetta. | umido | umile ; umano ; ruvido || *Umido* = un po' bagnato. *Umile* = modesto.
+
+### Frasi
+[la farina] La {farina|flour} era dappertutto, anche nelle orecchie del cane.
+[il lievito] Ha dato un nome al {lievito|yeast} e non al figlio.
+[impastare] {Impasto|to knead} pensando al mio capo, viene morbidissimo.
+[l'impasto] L'{impasto|dough} è uscito dalla ciotola e sta guardando la televisione.
+[lievitare] Il conto {è lievitato|to rise} mentre ero in bagno.
+[stendere] {Hai steso|to spread out} la pasta o l'hai solo spaventata?
+[infornare] {Inforniamo|to put in the oven} alle otto, mangiamo alle otto e tre.
+[la crosta] Sotto {la crosta|the crust} dura c'è un uomo dolce, dice sua moglie. Molto sotto.
+[la mollica] Con {la mollica|the soft part of the bread} faceva statuine di tutti i parenti.
+[croccante] Un biscotto {croccante|crunchy} nel silenzio della biblioteca.
+[tiepido] Il caffè era {tiepido|lukewarm}, come la sua dichiarazione.
+[il canovaccio] Il {canovaccio|tea towel|strofinaccio} con la ricetta stampata non si può lavare, dice.
+
+### Riserva
+[la farina] Quanta {farina|flour}? «Quella che chiede lui», risponde la nonna.
+[la farina] Un velo di {farina|flour} e il tavolo sembra Cortina.
+[il lievito] Senza {lievito|yeast} la torta è rimasta un'idea.
+[il lievito] Il {lievito|yeast} è vivo: abbassa la voce.
+[impastare] {Impastavano|to knead} cantando, e il pane veniva intonato.
+[impastare] Se {impasti|to knead} con gli anelli, qualcuno trova una sorpresa.
+[l'impasto] Parla all'{impasto|dough}, ma lui non risponde fino a domani.
+[l'impasto] L'{impasto|dough} era così duro che l'abbiamo usato come fermaporta.
+[lievitare] Il pane {lievita|to rise}, il cane aspetta, io leggo.
+[lievitare] In vacanza i prezzi {lievitano|to rise} più del pane.
+[stendere] {Stendi|(tu) to spread out} una coperta sul prato, porto le formiche.
+[stendere] La vicina {ha steso|to hang out} i panni sulla mia antenna.
+[infornare] Ha {infornato|to put in the oven} la teglia con il timer dentro.
+[infornare] Prima di {infornare|to put in the oven} il pollo, togli la plastica. Dico davvero.
+[la crosta] Litigano per {la crosta|the crust} bruciata delle lasagne, è la parte migliore.
+[la crosta] Al ginocchio si è formata {una crosta|a crust, scab}: non toccarla. L'hai toccata.
+[la mollica] Pollicino usava {la mollica|the bread crumb}, io uso il telefono e mi perdo uguale.
+[la mollica] La pasta con {la mollica|breadcrumbs} era il piatto di chi non aveva il formaggio.
+[croccante] Le foglie {croccanti|crunchy} sotto i piedi: ecco l'autunno.
+[croccante] L'insalata è {croccante|crunchy}, forse è la sabbia.
+[tiepido] Un sole {tiepido|lukewarm} e già tutti in costume.
+[tiepido] Lava il maglione in acqua {tiepida|lukewarm}, o lo regali a una bambola.
+[il canovaccio] Ha salutato la nave con {un canovaccio|a tea towel|uno strofinaccio}, piangendo.
+[il canovaccio] Il {canovaccio|tea towel|strofinaccio} ha preso fuoco e la nonna non ha fatto una piega.
+
+### Ripasso
+[69.asciugare] {Asciuga|(tu) to dry} bene il basilico, con dolcezza, come un neonato.
+[67.farcito] La pizza {farcita|stuffed|ripiena} pesava quanto il cameriere.
+[65.l'assemblea] All'{assemblea|meeting} dei fornai si è discusso di una rosetta.
+[61.la vigilia] La {vigilia|eve} della gara di pizza non ha dormito nessuno, nemmeno la mozzarella.
+[59.gratis] Il pane di ieri è {gratis|free} per chi racconta una storia.
+[32.salato] Era così {salato|salty} che ha bevuto anche il vaso dei fiori.
