@@ -1,0 +1,217 @@
+# Giorno 4
+img: lasagne
+minuti: 30
+
+## Grammatica: Il problema, la mano, il latte
+sotto: Il genere dei nomi quando la finale inganna
+
+### Regola
+### La finale che inganna
+Di solito **-o** è maschile e **-a** è femminile. Ma attenzione a questi:
+
+- **maschili in -a** (vengono dal greco): *il problema, il sistema, il tema, il clima, il panorama, il programma, il dramma, il pigiama, il pianeta*. Al plurale: **-i** (*i problemi, i temi*).
+- **femminili in -o**: *la mano, la radio*, e le parole accorciate *la foto, la moto, l'auto* (= fotografia, motocicletta, automobile).
+
+L'aggettivo segue il **genere**, non la finale: *un problema seri**o***, *le mani fredd**e***, *una foto moss**a***.
+
+> *Cinema* è maschile: è accorciato da *cinematografo*.
+---
+### Diverso dallo spagnolo
+Molti nomi si assomigliano, ma cambiano genere. Questi vanno imparati con l'articolo.
+
+| Maschile in italiano | Femminile in italiano |
+|---|---|
+| *il latte, il sale, il miele* | *l'estate, l'aria, l'arte* |
+| *il sangue, il naso, il fiore* | *l'origine, l'oasi, la domenica* |
+| *il conto, il dubbio, il segnale* | *la valle, la polvere, la fine* |
+
+I nomi in **-i** che vengono dal greco sono **femminili**: *l'analisi, la crisi, la tesi, l'ipotesi*. In spagnolo «el análisis» è maschile, in italiano *l'analisi è chiar**a***.
+---
+### I nomi in -e, e quelli doppi
+| Quasi sempre maschili | Femminili |
+|---|---|
+| **-ore**: *il colore, il fiore, l'errore* | **-zione, -sione**: *la stazione, la decisione* |
+| **-ale, -ile**: *il giornale, il fucile* | **-tà, -tù**: *la città, la gioventù* |
+| **-one**: *il sapone, il limone* | **-trice, -tudine**: *l'attrice, l'abitudine* |
+
+> Le eccezioni da ricordare: *la canzone*, *la capitale*, *la cattedrale*, *la finale* di una gara.
+
+**Due generi, due significati**
+
+- *la fine* = l'ultimo momento; *il fine* = lo scopo
+- *la tavola* = dove si mangia; *il tavolo* = il mobile, in casa o al ristorante
+- *la capitale* = la città; *il capitale* = i soldi
+
+E con **-ista, -ante, -ente** e *collega* decide la persona: *il collega, la collega*; *il dentista, la dentista*.
+
+### Punti
+a: Viene dal greco e finisce in **-a**, ma è **maschile**: *il problema, un tema difficile, molti programmi*.
+o: *Mano, radio, foto, moto, auto* sono **femminili**, anche se finiscono in *-o*.
+sp: Il genere non è quello dello spagnolo: questo nome si impara con il suo articolo.
+fin: La finale aiuta: **-ore**, **-one**, **-ale** sono quasi sempre maschili; **-zione**, **-tà** e i nomi greci in **-i** (*analisi, crisi*) sono femminili.
+dop: Qui il genere cambia il significato, oppure dipende dalla persona: *la fine* e *il fine*, *il collega* e *la collega*.
+
+### Frasi
+[a] Dal terrazzo di mia zia c'è un panorama {bellissimo|bellissimo}, soprattutto al tramonto.
+[sp] Hai finito {il} latte? Domani mattina non so che cosa bere.
+[o] Marta ha sempre le mani {fredde|freddo}, anche d'agosto.
+[fin] Il medico dice che le tue analisi sono {perfette|perfetto}. :: *Analisi* è femminile e non cambia al plurale: *l'analisi, le analisi*.
+[sp] Questo miele è {buonissimo|buonissimo}: lo fa mio suocero.
+[a] Tuo fratello ha un sistema tutto {suo|suo} per lavare i piatti.
+[dop] {La} fine del film non mi è piaciuta: troppo triste.
+[o] Nella foto {vecchia|vecchio} si vede la nonna con la bicicletta.
+[sp] La cameriera ci ha portato {il} conto prima del caffè.
+[fin] Alla fine ha preso la decisione {giusta|giusto}, ed è rimasta a Torino.
+[sp] L'estate {scorsa|scorso} siamo stati due settimane in Calabria. :: *L'estate* è femminile: *l'estate scorsa*, come *la domenica scorsa*.
+[a] I programmi di stasera sono {noiosi|noioso}: guardiamo un film?
+[dop] Giulia è {una} collega di mio marito: lavorano insieme da anni.
+[sp] Ho {un} dubbio: era giovedì o venerdì l'appuntamento?
+[o] La radio era {accesa|acceso}, ma in casa non c'era nessuno.
+[sp] La domenica è {dedicata|dedicato} alla famiglia: si pranza tutti insieme.
+
+### Riserva
+[a] Dormi ancora con quel pigiama {rosso|rosso} con gli orsi?
+[a] Il clima qui è {umido|umido}: i panni non si asciugano mai.
+[a] Hanno discusso per ore di un tema molto {delicato|delicato}.
+[a] Per lei perdere il treno è {un} dramma, per me no.
+[a] Conosco già {tutti|tutto} i problemi di questa casa: il tetto, i tubi e il vicino.
+[a] Marte è un pianeta {freddo|freddo} e pieno di polvere.
+[a] Alla fine del corso ti danno un diploma {finto|finto}, da appendere in cucina. :: *Il diploma* viene dal greco: maschile.
+[o] La tua moto è {parcheggiata|parcheggiato} davanti al garage del vicino.
+[o] Le foto del matrimonio sono venute {mosse|mosso}: il fotografo aveva bevuto. :: *Foto* non cambia al plurale: *la foto, le foto*.
+[o] L'auto {nuova|nuovo} di Paolo non entra nel garage.
+[o] Si è fatto male alla mano {destra|destro} e non può scrivere.
+[o] Accendi {la} radio, c'è la partita!
+[sp] Passami {il} sale, per favore: la minestra non sa di niente.
+[sp] Il sangue è {rosso|rosso}, ma nei film di una volta sembrava nero.
+[sp] Questi fiori sono {bellissimi|bellissimo}: chi te li ha mandati?
+[sp] L'aria di montagna è più {pulita|pulito}, ma io ho sempre freddo.
+[sp] Mia cugina ha {il} naso di suo padre, purtroppo.
+[sp] Sotto il letto c'è tanta di quella polvere {grigia|grigio} che ci si può scrivere. :: In spagnolo «el polvo», in italiano *la polvere*.
+[sp] Da qui si vede tutta {la} valle, fino al lago.
+[sp] L'arte {moderna|moderno} non la capisco, ma mi diverte.
+[sp] Non ho capito {il} segnale: potevamo girare a destra o no?
+[sp] L'origine del nome è {misteriosa|misterioso}: nessuno la conosce.
+[fin] Ha sempre un forte dolore alla schiena: è un dolore {vecchio|vecchio}, di quando giocava a tennis.
+[fin] La tua ipotesi è {strana|strano}, ma potrebbe essere vera.
+[fin] Adesso la crisi è {finita|finito}, ma i prezzi non sono scesi.
+[fin] La stazione è {vicina|vicino}: ci arrivi a piedi in cinque minuti.
+[fin] Hai fatto {un} errore solo in tutto il compito: brava!
+[fin] La tesi di mia sorella è {lunghissima|lunghissimo}: trecento pagine sui funghi.
+[fin] È una città {rumorosa|rumoroso}, ma non la cambierei mai.
+[dop] In questa ricerca {il} fine è capire perché dormiamo poco. :: *Il fine* = lo scopo.
+[dop] Bambini, {a} tavola! La pasta è pronta. :: *A tavola* = a mangiare, senza articolo.
+[dop] Ho prenotato {un} tavolo per quattro, vicino alla finestra. :: Al ristorante si prenota *un tavolo*.
+[dop] Roma è {la} capitale d'Italia dal 1871.
+[dop] La mia dentista è molto {brava|bravo}: con lei non ho paura.
+
+### Ripasso
+[1.op] Credo che il latte {sia|essere} finito: vado a comprarlo.
+[1.inf] Penso {di aver capito/di avere capito/d'aver capito|capire} la ricetta, ma provo prima da sola.
+[1.ind] Secondo me il ragù {è|essere} più buono il giorno dopo.
+[2.al] Oggi non cucino: ci vediamo {al} ristorante alle otto.
+[2.in] Mio padre passa la domenica {in} cucina con la radio accesa.
+[3.pro] Le cipolle le ho {tagliate|tagliare} io: guarda come piango.
+[3.piac] A mia suocera {sono piaciute|piacere} molto le mie lasagne, o almeno così dice.
+[3.av] Ieri le mie zie hanno {preparato|preparare} i tortellini per tutti.
+
+## Parole: Ai fornelli
+sotto: I verbi e gli oggetti della cucina, con una ricetta vera
+
+### Elenco
+tritare | to chop finely, to mince | verbo | Tagliare in pezzi piccolissimi. La carne *tritata* è la carne macinata.
+soffriggere | to fry gently | verbo | Friggere piano, in poco olio. Quello che si prepara così è *il soffritto*: cipolla, carota e sedano.
+rosolare | to brown | verbo | Cuocere finché fuori diventa dorato. Non è bruciare!
+sfumare | to deglaze with wine | verbo | Aggiungere il vino alla carne calda e lasciarlo evaporare: *sfumare con il vino bianco*.
+mescolare | to stir, to mix | verbo | Si *mescola* il sugo con il cucchiaio di legno. In spagnolo «mezclar».
+a fuoco lento | on a low heat | espressione | Il contrario è *a fuoco vivo*. Il fuoco si *alza* e si *abbassa*.
+il coperchio | lid | nome | Si mette sopra la pentola. Una cosa chiusa è *coperta*.
+la pentola | pot, saucepan | nome | È alta: ci si cuoce la pasta. Quella bassa, per friggere, è *la padella*.
+assaggiare | to taste, to try | verbo | Mettere in bocca un po' di cibo per sentire com'è. In spagnolo «probar».
+un pizzico di | a pinch of | espressione | Quello che prendi con due dita: *un pizzico di sale*.
+scolare | to drain | verbo | Togliere l'acqua alla pasta. Si fa con *lo scolapasta*.
+condire | to dress, to season | verbo | Aggiungere olio, sale o sugo: *condire l'insalata, condire la pasta*.
+
+### Testo: Il ragù della domenica
+Per quattro persone, con tre ore di pazienza. || Serves four, with three hours of patience.
+
+= Gli ingredienti || Ingredients
+- 400 grammi di carne di manzo macinata e 150 di pancetta || 400 grams of minced beef and 150 of pancetta
+- una carota, una costa di sedano, mezza cipolla || a carrot, a stick of celery, half an onion
+- un bicchiere di vino, 200 grammi di passata di pomodoro || a glass of wine, 200 grams of tomato passata
+- mezzo bicchiere di latte, un po' di brodo caldo || half a glass of milk, a little hot stock
+- 400 grammi di tagliatelle || 400 grams of tagliatelle
+
+= Come si fa || Method
+*Tritate=tritare* la cipolla, la carota e il sedano, poi *soffriggete=soffriggere* tutto con la pancetta in una *pentola* larga. || Finely chop the onion, carrot and celery, then gently fry everything with the pancetta in a wide pot.
+Aggiungete la carne e fatela *rosolare* bene: deve cantare, non bollire. || Add the meat and let it brown well: it should sizzle, not boil.
+
+A questo punto *sfumate=sfumare* con il vino e aspettate che l'odore di alcol sparisca. || At this point deglaze with the wine and wait for the smell of alcohol to disappear.
+Unite la passata, *un pizzico di* sale e un mestolo di brodo. || Add the passata, a pinch of salt and a ladle of stock.
+Mettete il *coperchio* e lasciate cuocere *a fuoco lento* per almeno due ore. || Put the lid on and let it cook on a low heat for at least two hours.
+Ogni tanto *mescolate=mescolare*, e se il ragù è troppo asciutto aggiungete altro brodo. || Stir now and then, and if the ragù is too dry add more stock.
+
+Alla fine versate il latte: toglie l'acidità del pomodoro. || At the end pour in the milk: it takes away the acidity of the tomato.
+*Assaggiate=assaggiare* prima di aggiungere altro sale. || Taste it before adding more salt.
+*Scolate=scolare* le tagliatelle al dente, *conditele=condire* subito e portatele in tavola. || Drain the tagliatelle al dente, dress them straight away and bring them to the table.
+E se qualcuno chiede gli spaghetti alla bolognese, sorridete: a Bologna nessuno li ha mai cucinati volentieri. || And if someone asks for spaghetti bolognese, smile: in Bologna nobody has ever been happy to cook them.
+
+### Scelte
+[a fuoco lento] Appena l'acqua bolle, ___ il fuoco e aspetta dieci minuti. | abbassa | scendi ; diminuisci ; riduci || Il fuoco si *alza* e si *abbassa*, come il volume della radio. *Scendere* si usa per le persone e per i prezzi.
+[sfumare] Quando la carne è ben calda, ___ con un bicchiere di vino bianco. | sfuma | affumica ; spegni ; evapora || *Sfumare con il vino* è l'espressione dei cuochi. *Affumicare* è cuocere o conservare con il fumo, come il salmone; *evapora* il vino, non tu.
+[un pizzico di] Nell'impasto dei biscotti metti sempre un ___ di sale. | pizzico | pizzo ; spicchio ; morso || Il sale si prende a *pizzichi*. Lo *spicchio* è d'aglio o d'arancia, il *morso* si dà a un panino, il *pizzo* è un tessuto.
+[assaggiare] Vieni qui e ___ il sugo: secondo te manca qualcosa? | assaggia | prova ; saggia ; gusta || Il cibo si *assaggia*. «Prova il sugo» è un calco dello spagnolo «probar»: in italiano si *prova* un vestito.
+[scolare] Se non ___ la pasta adesso, diventa colla. | scoli | asciughi ; sgoccioli ; svuoti || La pasta si *scola*. Si *asciugano* i piatti, si *svuota* una bottiglia.
+[condire] L'insalata si ___ all'ultimo momento, se no diventa molle. | condisce | veste ; versa ; sparge || In inglese l'insalata si veste («to dress»), in italiano si *condisce*.
+[il coperchio] Metti il ___ sulla pentola, così l'acqua bolle prima. | coperchio | tappo ; coperta ; cappello || La pentola ha il *coperchio*, la bottiglia ha il *tappo*, il letto ha la *coperta*.
+[la pentola] Le uova al burro si fanno in ___, non in pentola. | padella | teglia ; scodella ; caffettiera || In *padella* si frigge, nella *teglia* si cuoce in forno, nella *scodella* si mangia la minestra.
+[rosolare] Le patate sono pronte quando sono ben ___ fuori e morbide dentro. | rosolate | arrossite ; bruciate ; bollite || *Rosolato* = dorato fuori. *Arrossire* lo fanno le persone, per la vergogna.
+[soffriggere] Per il sugo si parte sempre dal ___: cipolla, carota e sedano nell'olio. | soffritto | fritto ; frittura ; sofferto || Il *soffritto* è la base di quasi tutti i sughi. La *frittura* è un piatto, per esempio di pesce.
+
+### Frasi
+[tritare] Per il ragù {trita/tritate|to chop finely} bene la cipolla: i pezzi grossi non mi piacciono.
+[soffriggere] Prima metti l'olio, poi fai {soffriggere|to fry gently|friggere} l'aglio per un minuto, senza bruciarlo.
+[rosolare] La carne va fatta {rosolare|to brown} da tutte e due le parti prima di metterla in forno.
+[sfumare] Il vino è già aperto: lo uso per {sfumare|to deglaze} l'arrosto.
+[mescolare] Se non {mescoli|to stir|giri} il risotto, si attacca alla pentola.
+[a fuoco lento] Il sugo di mia nonna cuoce {a fuoco lento|on a low heat|a fuoco basso} per tutta la mattina.
+[il coperchio] Dove hai messo il {coperchio|lid} di questa pentola? Il sugo bolle e schizza dappertutto.
+[la pentola] Riempi d'acqua la {pentola|pot} grande: siamo in otto a mangiare la pasta.
+[assaggiare] Non hai mai {assaggiato|to taste|provato} la polenta? Allora stasera la faccio.
+[un pizzico di] Nel cioccolato caldo io metto {un pizzico di|a pinch of} peperoncino.
+[scolare] Quando suona il timer, {scola/scolate|to drain} la pasta: otto minuti bastano.
+[condire] Mio marito {condisce|to dress} l'insalata con tanto di quell'aceto che piangiamo tutti.
+
+### Riserva
+[tritare] Per le polpette di domani ci vuole la carne {tritata|to mince|macinata}, non quella a pezzi.
+[tritare] Sto {tritando|to chop finely} il prezzemolo: non farmi ridere, che mi taglio.
+[soffriggere] Mentre la cipolla {soffrigge|to fry gently|frigge}, taglia il pomodoro.
+[soffriggere] Ho {soffritto|to fry gently|fritto} l'aglio troppo a lungo e adesso il sugo è amaro.
+[rosolare] Ho {rosolato|to brown} le patate con il rosmarino: senti che profumo!
+[rosolare] Prima si {rosola|to brown} la carne, poi si aggiunge il pomodoro.
+[sfumare] Se non hai il vino, puoi {sfumare|to deglaze} con un po' di brodo.
+[sfumare] Ho {sfumato|to deglaze} il risotto con lo spumante di Capodanno: buonissimo!
+[mescolare] Sono dieci minuti che {mescolo|to stir|giro} la polenta: mi fa male il braccio.
+[mescolare] Metti lo zucchero nel caffè e {mescola/mescolate|to stir|gira/girate}: non berlo così!
+[a fuoco lento] La polenta si cuoce {a fuoco lento|on a low heat|a fuoco basso}, e ci vuole quasi un'ora.
+[a fuoco lento] Copri la pentola e lascia tutto {a fuoco lento|on a low heat|a fuoco basso}, poi torna a tavola con noi.
+[il coperchio] Togli {il coperchio|the lid}, se no l'acqua esce dalla pentola!
+[il coperchio] In questa cucina ci sono dieci pentole e tre {coperchi|lids}.
+[la pentola] Attenta, {la pentola|the pot} scotta: prendi lo strofinaccio!
+[la pentola] A Natale mia nonna usa tutte le {pentole|pots} che ha, e poi le lavo io.
+[assaggiare] Posso {assaggiare|to taste|provare} il tuo gelato? Solo un cucchiaino.
+[assaggiare] Mia figlia non {assaggia|to taste|prova} mai niente di verde.
+[un pizzico di] Alla fine aggiungi {un pizzico di|a pinch of} pepe, non di più.
+[un pizzico di] In ogni famiglia ci vuole {un pizzico di|a pinch of} follia.
+[scolare] Hai {scolato|to drain} i fagioli? Nella scatola c'è troppa acqua.
+[scolare] La pasta va {scolata|to drain} un minuto prima, e poi si finisce in padella.
+[condire] L'insalata è già {condita|to dress}: non mettere altro sale!
+[condire] Mia madre {condiva|to season} la pasta con burro e salvia quando eravamo malati.
+
+### Ripasso
+[1.sparecchiare] Io ho cucinato per tre ore: adesso {sparecchiate/sparecchia|to clear the table} voi!
+[1.fare la scarpetta] Con un ragù così, {fare la scarpetta|to mop up the sauce with bread} è un dovere.
+[1.dare una mano] Mi {dai una mano/date una mano|to lend a hand} a sbucciare le patate?
+[2.la ricevuta] Ho riportato la pentola al negozio, ma senza {ricevuta|receipt|scontrino} non l'hanno cambiata.
+[3.permaloso] Il cuoco è {permaloso|touchy}: non dirgli mai che manca il sale.
+[1.rimanerci male] Se non mangi i suoi tortellini, la nonna {ci rimane male/ci rimarrà male|to be hurt|ci resta male/ci resterà male}.

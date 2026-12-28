@@ -1,0 +1,209 @@
+# Giorno 5
+img: piazza
+minuti: 30
+
+## Grammatica: Amici, laghi, arance
+sotto: I plurali in -co, -go, -cia, -gia, -io
+
+### Regola
+### -co e -go: conta l'accento
+Se l'accento è sulla sillaba **subito prima** di *-co, -go*, il suono resta duro: **-chi, -ghi**. Se l'accento è **più indietro**, il suono diventa dolce: **-ci, -gi**.
+
+| Accento vicino: duro | Accento lontano: dolce |
+|---|---|
+| *tedésco, tedes**chi*** | *mèdico, medi**ci*** |
+| *parco, par**chi*** | *simpàtico, simpati**ci*** |
+| *lago, la**ghi*** | *psicòlogo, psicolo**gi*** |
+
+**Eccezioni famose**
+
+- dolci: *amico, ami**ci***; *nemico, nemi**ci***; *greco, gre**ci***; *porco, por**ci***
+- duri: *càrico, cari**chi***; *incàrico, incari**chi***; *diàlogo, dialo**ghi***; *catàlogo, catalo**ghi***; *òbbligo, obbli**ghi***
+
+> I nomi in **-logo**: le persone fanno *-logi* (*gli psicologi, gli archeologi*), le cose fanno *-loghi* (*i dialoghi, i cataloghi*).
+---
+### Il femminile è facile, tranne -cia e -gia
+**-ca** e **-ga** fanno sempre **-che, -ghe**: *amiche, simpatiche, tedesche, colleghe, lunghe*. Quindi *gli amici* ma *le ami**che***, *simpatici* ma *simpati**che***.
+
+Con **-cia, -gia** guarda che cosa c'è prima:
+
+| Vocale + -cia, -gia: resta la i | Consonante + -cia, -gia: la i va via |
+|---|---|
+| *camicia, camic**ie*** | *arancia, aranc**e*** |
+| *ciliegia, cilieg**ie*** | *spiaggia, spiagg**e*** |
+| *valigia, valig**ie*** | *faccia, facc**e*** |
+
+Se la **i** ha l'accento, non va mai via: *farmacìa, farmacie*; *bugìa, bugie*.
+---
+### -io: una i o due?
+Di solito resta **una** sola *i*: *negozio, negoz**i***; *figlio, figl**i***; *vecchio, vecch**i***; *bacio, bac**i***; *esempio, esemp**i***.
+
+Ma se la **i** ha l'accento, sono **due**: *zìo, z**ii***; *pendìo, pend**ii***; *addìo, add**ii***.
+
+> Gli aggettivi seguono le stesse regole dei nomi: *stanchi, larghi, fantastici, greci; stanche, larghe, fantastiche, greche; grigi, grigie; marci, marce*.
+
+### Punti
+duro: L'accento è subito prima di *-co, -go*: il suono resta duro, **-chi, -ghi** (*parchi, laghi, stanchi*).
+dolce: L'accento è lontano da *-co, -go*: il suono diventa dolce, **-ci, -gi** (*medici, simpatici, psicologi*).
+ecc: È un'eccezione da sapere: *amici, nemici, greci, porci*; ma *carichi, incarichi, dialoghi, cataloghi, obblighi*.
+fem: Il femminile in *-ca, -ga* fa sempre **-che, -ghe**: *amiche, simpatiche, lunghe*.
+cia: Vocale prima di *-cia, -gia*: resta la *i* (*camicie, valigie*). Consonante prima: la *i* va via (*arance, spiagge*).
+io: Di solito una sola *i* (*negozi, vecchi*). Due solo se la *i* ha l'accento: *zii, addii*.
+
+### Frasi
+[dolce] I {medici|medico} del pronto soccorso lavorano anche a Natale.
+[cia] Un chilo di {arance|arancia}, per favore, ma dolci!
+[duro] In Trentino ci sono quasi trecento {laghi|lago}: noi ne abbiamo visti due.
+[ecc] A cena vengono gli {amici|amico} di Paolo, quelli della partita.
+[fem] Le mie {amiche|amica} di Napoli arrivano con il treno delle nove.
+[io] Quest'estate i miei {zii|zio} festeggiano cinquant'anni di matrimonio.
+[cia] In valigia ho messo sei {camicie|camicia} e nessun paio di calze.
+[duro] I turisti {tedeschi|tedesco} erano già in spiaggia alle sette.
+[dolce] I tuoi genitori sono proprio {simpatici|simpatico}!
+[io] D'agosto tutti i {negozi|negozio} del quartiere sono chiusi.
+[ecc] I film hanno belle immagini, ma {dialoghi|dialogo} noiosissimi. :: *Diàlogo*: l'accento è lontano, ma è una cosa: *dialoghi*.
+[fem] Queste strade sono troppo {lunghe|lungo} per farle a piedi con il caldo.
+[cia] Le {spiagge|spiaggia} più belle non hanno il parcheggio.
+[dolce] Da quando il bambino non dorme, parlano con due {psicologi|psicologo}. :: *Psicòlogo* è una persona: *psicologi*.
+[io] I miei stivali {vecchi|vecchio} sono più comodi di quelli nuovi.
+[duro] Dopo il trasloco eravamo tutti {stanchi|stanco} morti.
+
+### Riserva
+[duro] In questo quartiere ci sono due {parchi|parco} e nemmeno un bar.
+[duro] I {boschi|bosco} dietro casa sono pieni di funghi.
+[duro] Gli {alberghi|albergo} vicino alla stazione costano meno, ma si dorme male.
+[duro] Con i capelli {bianchi|bianco} mio padre sembra un attore.
+[duro] Raccogliere i {funghi|fungo} è bello, mangiarli a caso no.
+[duro] Questi pantaloni sono troppo {larghi|largo}: hai una cintura?
+[dolce] Gli zaini sono {pratici|pratico}, ma con il vestito elegante stanno male.
+[dolce] I miei vicini sono {antipatici|antipatico}: non salutano mai.
+[dolce] In Italia i {politici|politico} parlano molto anche in televisione.
+[dolce] Gli {asparagi|asparago} li mangio volentieri con le uova. :: *Aspàrago*: l'accento è lontano.
+[dolce] Gli {archeologi|archeologo} hanno trovato una casa romana sotto il supermercato.
+[dolce] Siete stati {fantastici|fantastico}: grazie dell'aiuto!
+[ecc] Due miei compagni di corso sono {greci|greco}, di Atene.
+[ecc] Non siamo {nemici|nemico}: abbiamo solo idee diverse.
+[ecc] Siete arrivati {carichi|carico} di borse: avete comprato tutto il mercato? :: *Càrico* fa *carichi*, anche se l'accento è lontano.
+[ecc] Ho guardato tutti i {cataloghi|catalogo}, ma un divano così non c'è.
+[ecc] Chi affitta una casa ha dei diritti e degli {obblighi|obbligo}.
+[ecc] Al lavoro mi hanno dato due {incarichi|incarico} nuovi, ma lo stesso stipendio.
+[fem] Le {biblioteche|biblioteca} del centro restano aperte fino alle dieci.
+[fem] Le tue cugine sono {simpatiche|simpatico}, ma parlano tutte insieme.
+[fem] Le {tasche|tasca} dei jeans da donna sono sempre finte.
+[fem] A luglio le {banche|banca} chiudono alle quattro.
+[fem] Le regole sono {pratiche|pratico}, non solo teoriche.
+[cia] Le {ciliegie|ciliegia} sono come le bugie: una tira l'altra. :: *Ciliegia*: prima di *-gia* c'è una vocale, e la *i* resta.
+[cia] Ho due {valigie|valigia} e un treno fra cinque minuti: mi aiuti?
+[cia] In quella foto avete tutti delle {facce|faccia} strane.
+[cia] Dopo ferragosto cominciano le {piogge|pioggia}. :: *Pioggia*: prima di *-gia* c'è una consonante.
+[cia] In centro ci sono tre {farmacie|farmacia}, tutte sulla stessa strada. :: *Farmacìa* ha l'accento sulla *i*: resta.
+[cia] Butta via queste mele: sono {marce|marcio}. :: *Marcia*: prima di *-cia* c'è una consonante, e la *i* va via.
+[io] Ho comprato due {orologi|orologio} uguali: uno per me e uno per mia sorella.
+[io] Ti mando tanti {baci|bacio} da Palermo.
+[io] Mi puoi fare degli {esempi|esempio}? Così non capisco.
+[io] Odio gli {addii|addio} alla stazione: piango sempre. :: *Addìo* ha l'accento sulla *i*: due *i*.
+[io] Nei bagni della stazione gli {specchi|specchio} sono sempre troppo in alto.
+
+### Ripasso
+[4.sp] Al mercato {il} latte fresco costa meno che al supermercato.
+[4.a] Con i broccoli c'è un problema {serio|serio}: in casa li mangio solo io.
+[4.o] Non toccare la frutta con le mani {sporche|sporco}!
+[4.fin] Le ultime analisi sono {buone|buono}, ma devo mangiare più verdura.
+[3.pro] Le fragole? Le ho {finite|finire} stamattina.
+[2.al] Il sabato mattina andiamo {al} mercato di piazza Vittorio.
+[1.op] Mi sembra che i pomodori {siano|essere} ancora verdi.
+[1.ind] Forse il fruttivendolo {ha|avere} le castagne: chiediamo.
+
+## Parole: Al mercato
+sotto: Fare la spesa tra i banchi, senza supermercato
+
+### Elenco
+la bancarella | market stall | nome | Il tavolo del venditore, all'aperto. Dentro un mercato coperto si dice *il banco*.
+il fruttivendolo | greengrocer | nome | Vende frutta e verdura. Si va *dal* fruttivendolo.
+maturo | ripe | aggettivo | Pronto da mangiare. Il contrario è *acerbo*. Anche una persona è *matura* o *immatura*.
+acerbo | unripe | aggettivo | Non ancora maturo: *un'uva acerba*. In spagnolo si dice «verde».
+sbucciare | to peel | verbo | Togliere *la buccia*: *sbucciare una mela*. Ci si può anche *sbucciare* un ginocchio!
+il nocciolo | stone, pit | nome | Quello duro dentro la pesca e la ciliegia. Quelli piccoli della mela sono *i semi*.
+lo sconto | discount | nome | *Mi fa uno sconto?* Lo sconto si *fa*, si *chiede* e si *ottiene*.
+il resto | change (money back) | nome | I soldi che ti ridanno. Le monete sono *gli spiccioli*.
+gli spiccioli | small change, coins | nome | Quasi sempre al plurale: *non ho spiccioli*.
+fare la fila | to queue | espressione | In spagnolo «hacer cola»: anche in italiano esiste *fare la coda*.
+in offerta | on special offer | espressione | *Le zucchine sono in offerta*. Non è lo stesso di *in vendita*.
+un etto | a hundred grams | nome | Cento grammi: l'unità dei salumi. *Due etti di prosciutto*.
+
+### Testo: Signora, senta che profumo!
+Sabato mattina, mercato di quartiere: tra una *bancarella* e l'altra non si passa. || Saturday morning, a local market: you can hardly get through between one stall and the next.
+
+@Fruttivendolo: Buongiorno! A chi tocca? || Good morning! Who's next?
+@Cliente: A me, credo. Sto *facendo la fila=fare la fila* da dieci minuti. || Me, I think. I've been queuing for ten minutes.
+@Fruttivendolo: Dica pure, signora: sono qui per lei, il suo *fruttivendolo* di fiducia! || Go ahead, madam: here I am, your trusted greengrocer!
+@Cliente: Vorrei delle pesche, ma *mature=maturo*. L'altra volta erano così *acerbe=acerbo* che le ho usate come palline da tennis. || I'd like some peaches, but ripe ones. Last time they were so unripe that I used them as tennis balls.
+@Fruttivendolo: Signora, senta che profumo! Queste non deve neanche *sbucciarle=sbucciare*, e il *nocciolo* si stacca da solo. || Madam, just smell that! You don't even need to peel these, and the stone comes away by itself.
+@Cliente: Va bene, un chilo. E le zucchine quanto vengono? || All right, a kilo. And how much are the courgettes?
+@Fruttivendolo: Oggi sono *in offerta*: due euro al chilo. Se ne prende due chili, le faccio anche uno *sconto*. || They're on special offer today: two euros a kilo. If you take two kilos, I'll give you a discount as well.
+@Cliente: Due chili? Ma in casa siamo in due! Mi dia piuttosto *un etto* di olive. || Two kilos? But there are only two of us at home! Give me a hundred grams of olives instead.
+@Fruttivendolo: Ecco fatto. Sono sette euro e venti. || Here you are. That's seven euros twenty.
+@Cliente: Ho solo cinquanta euro, mi dispiace. || I've only got fifty euros, I'm sorry.
+@Fruttivendolo: Mi vuole rovinare la giornata! Non ha venti centesimi di *spiccioli*? || You want to ruin my day! Haven't you got twenty cents in change?
+@Cliente: Aspetti... Sì, eccoli. || Wait... Yes, here they are.
+@Fruttivendolo: Perfetto. Quarantatré euro di *resto*, e il prezzemolo glielo regalo io. || Perfect. Forty-three euros change, and the parsley is on me.
+
+### Scelte
+[lo sconto] Se compro tutti e due i maglioni, mi ___ uno sconto? | fa | tira ; mette ; paga || Lo sconto si *fa*: *mi fa uno sconto?* è la frase da sapere al mercato.
+[il resto] Ho pagato con venti euro, ma il cassiere si è dimenticato di darmi il ___. | resto | cambio ; restante ; ritorno || I soldi che tornano indietro sono *il resto*. *Il cambio* è quello tra euro e dollari.
+[gli spiccioli] Per il carrello della spesa ci vuole una moneta: hai ___? | spiccioli | sciolti ; briciole ; pezzetti || Le monete piccole sono *gli spiccioli*. Le *briciole* sono di pane.
+[acerbo] Questa pera è ___: lasciala sul tavolo qualche giorno. | acerba | cruda ; amara ; immatura || La frutta non pronta è *acerba*. *Crudo* è quello che non è cotto, *immatura* è una persona.
+[in offerta] Il prosciutto oggi è ___ offerta: prendiamone due confezioni. | in | a ; per ; di || Si dice *in offerta*, come *in saldo* e *in vendita*.
+[fare la fila] Alla posta ho ___ la fila per un'ora. | fatto | tenuto ; preso ; seguito || La fila si *fa*.
+[un etto] Mi dia due ___ di mortadella, tagliata sottile. | etti | grammi ; fette ; litri || Al banco dei salumi si parla in *etti*: due etti sono duecento grammi.
+[il nocciolo] Attento al ___ della pesca: ti rompi un dente! | nocciolo | seme ; osso ; guscio || La pesca ha il *nocciolo*. In spagnolo si dice «hueso», ma in italiano gli *ossi* li ha la carne; il *guscio* è della noce e dell'uovo.
+[sbucciare] Prima di metterle nella torta, devi ___ le mele. | sbucciare | sgusciare ; spogliare ; svestire || Dalla *buccia* viene *sbucciare*. *Sgusciare* si fa con le uova, le noci e i gamberi.
+[la bancarella] Ho comprato questi orecchini su una ___ del mercatino. | bancarella | panchina ; banca ; bancone || Sulla *panchina* ci si siede al parco; il *bancone* è quello del bar.
+
+### Frasi
+[la bancarella] Quella {bancarella|market stall} vende solo formaggi di capra.
+[il fruttivendolo] Le mele del {fruttivendolo|greengrocer} sotto casa sono più care, ma sanno di mela.
+[maturo] Il melone è {maturo|ripe}: si sente dal profumo.
+[acerbo] Chi ha comprato quest'uva? È così {acerba|unripe} che mi si chiudono gli occhi.
+[sbucciare] Mio padre {sbuccia|to peel} l'arancia in un colpo solo, con il coltello.
+[il nocciolo] Non dare la pesca al cane: il {nocciolo|stone, pit} è pericoloso.
+[lo sconto] Era l'ultimo cestino, così mi hanno fatto {uno sconto|a discount} di due euro.
+[il resto] Tenga pure {il resto|the change}, grazie: buona giornata!
+[gli spiccioli] Nella giacca ho trovato una caramella e tre euro in {spiccioli|small change|monete}.
+[fare la fila] Per entrare in quel museo {si fa la fila/fai la fila/bisogna fare la fila|to queue|si fa la coda/fai la coda/bisogna fare la coda} per ore, anche d'inverno.
+[in offerta] Ho preso l'olio perché era {in offerta|on special offer|in sconto/scontato}: tre litri al prezzo di due.
+[un etto] Per la pasta bastano {un etto|a hundred grams|cento grammi} di pancetta e due uova. :: Un *etto* di pasta a testa è la regola, ma non per tutti.
+
+### Riserva
+[la bancarella] Le {bancarelle|market stalls} chiudono all'una: sbrighiamoci!
+[la bancarella] Mio cugino ha una {bancarella|market stall} di libri usati vicino al fiume.
+[il fruttivendolo] Vado un attimo dal {fruttivendolo|greengrocer}: ti serve qualcosa oltre alle carote?
+[il fruttivendolo] I {fruttivendoli|greengrocers} del mercato gridano dalle sei di mattina.
+[maturo] Le banane sono troppo {mature|ripe}: ci faccio una torta.
+[maturo] Aspetta che i fichi siano {maturi|ripe}, prima di raccoglierli.
+[acerbo] Questi pomodori sono ancora {acerbi|unripe|verdi}: mettili al sole.
+[acerbo] Non mangiare le prugne {acerbe|unripe|verdi}: ti viene mal di pancia.
+[sbucciare] Mi {sbucci|to peel} una mela, mentre finisco di cucinare?
+[sbucciare] Ho {sbucciato|to peel} due chili di patate e siamo solo in quattro.
+[il nocciolo] Da bambini facevamo la gara a chi sputava più lontano {i noccioli|the stones, the pits} delle ciliegie.
+[il nocciolo] L'avocado ha {un nocciolo|a stone, a pit} enorme: ne mangi solo metà.
+[lo sconto] Con la tessera della biblioteca al cinema hai {uno sconto|a discount} del venti per cento.
+[lo sconto] Se chiedi {uno sconto|a discount} con gentilezza, a volte te lo fanno.
+[il resto] Conta sempre {il resto|the change} prima di uscire dal negozio.
+[il resto] Mi ha dato cinque euro di {resto|change} in meno: torno indietro.
+[gli spiccioli] Non ha {spiccioli|small change|monete}? Allora il caffè me lo paga domani.
+[gli spiccioli] Mia nonna teneva gli {spiccioli|coins} in un vaso, per il gelato dei nipoti.
+[fare la fila] Non mi piace {fare la fila|to queue|fare la coda}: vado al mercato all'alba.
+[fare la fila] Ieri {abbiamo fatto la fila|to queue|abbiamo fatto la coda} per mezz'ora, e il pane era finito.
+[in offerta] Le fragole {in offerta|on special offer} di solito sono quelle di ieri.
+[in offerta] Questa settimana i detersivi sono {in offerta|on special offer|in sconto/scontati}, ma non abbiamo più posto in casa.
+[un etto] Mi dà {un etto|a hundred grams|cento grammi} e mezzo di prosciutto crudo, per favore?
+[un etto] Ne volevo {un etto|a hundred grams|cento grammi} e me ne ha dati tre: succede sempre.
+
+### Ripasso
+[4.assaggiare] Al mercato ti fanno {assaggiare|to taste|provare} il formaggio prima di comprarlo.
+[4.condire] I pomodori buoni si {condiscono|to dress} solo con olio e sale.
+[4.un pizzico di] La macedonia è più buona con {un pizzico di|a pinch of} cannella.
+[3.dare per scontato] Non {dare per scontato/date per scontato|to take for granted} che la frutta cara sia più buona.
+[2.scadere] Guarda sempre quando {scade|to expire} lo yogurt, prima di metterlo nel carrello.
+[1.gli avanzi] Con {gli avanzi|leftovers} del pollo stasera facciamo un'insalata.

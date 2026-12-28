@@ -1,14 +1,24 @@
-# A che punto è «Un giorno alla volta»
+# «Un giorno alla volta»: a che punto siamo
 
-**Giorni 1–3: scritti e provati. Sono giorni di prova**: prima di scrivere il quarto si aspettano i commenti di chi
-li usa (che cosa è facile, difficile, inutile), e il formato può cambiare.
+**Scritti e pubblicati: i giorni da 1 a 8** (la prima tappa). Il programma completo, 96 giorni in 12 tappe, è in
+`PROGRAMMA.md`; i titoli delle tappe che si leggono nell'app sono in `tappe.txt` (l'ultimo numero è il totale dei giorni).
+Si scrive e si pubblica **una tappa alla volta**: finché mancano giorni, l'app dice «i prossimi arrivano presto».
 
 ## Che cosa è stato chiesto
-Per chi parla bene spagnolo, inglese e russo e ha già un B2, con errori «di base» presi dallo spagnolo.
-- Ogni giorno due piccole sezioni: **grammatica** (una regola + tanti esercizi) e **parole** (elenco → testo → scelte
-  difficili → frasi da completare). Circa 30 minuti: 20 frasi di grammatica, 10–12 parole, e «altre 10» per chi ne vuole.
-- Grammatica **senza opzioni**. Niente domande sul testo. Niente storie di città nel percorso di ogni giorno.
-- **Una frase risolta non torna mai.** Una sbagliata torna finché non è giusta, e poi arrivano frasi nuove sullo stesso punto.
-- L'interfaccia vecchia resta in inglese, quella nuova è in italiano; niente traduzioni in russo.
-- Punti deboli: congiuntivo, preposizioni (in / a, con e senza articolo), accordo, tempi, connettivi.
-- Scopi: la vita di ogni giorno, lo studio e il lavoro in Italia.
+Per chi impara (livello B2, spagnolo e inglese alle spalle):
+- la vita in una famiglia italiana, l'università (traduzione), il lavoro in Italia; alla fine del percorso si arriva
+  vicino al **C1**, con una base solida per prepararsi a un esame.
+- I primi tre giorni sono piaciuti così come sono: **stesso sistema, stessa difficoltà** (può salire piano piano).
+- **Tutti gli argomenti di grammatica**, anche quelli che si sanno già più o meno: la regola principale **e le eccezioni**.
+  Punti deboli: accordo e finali difficili, congiuntivo, preposizioni con e senza articolo, tempi del passato.
+- Un argomento diverso ogni giorno, o uno che nasce dal precedente; i più difficili tornano più volte.
+- Il numero dei giorni è libero: né pochi né troppi, non deve durare anni.
+- Testi di vita vera, di tipi diversi: ricette di piatti famosi, dialoghi in Questura e all'anagrafe, visite mediche,
+  la settimana bianca, e così via. I temi possono tornare sotto un altro aspetto.
+- Niente storie di città, niente domande di comprensione, niente opzioni nella grammatica, niente frasi ripetute.
+
+## Come si controlla un giorno nuovo
+1. `python3 tools/build_giorni.py`: nessun avviso.
+2. Nel browser: ogni risposta è accettata, ogni parola dei testi si traduce (se no va in `lessico`), una giornata si gioca
+   dall'inizio alla fine senza ripetizioni.
+3. Le opzioni sbagliate delle «Scelte» devono essere sbagliate davvero; i fatti vanno controllati.

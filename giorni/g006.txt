@@ -1,0 +1,210 @@
+# Giorno 6
+img: ostia
+minuti: 30
+
+## Grammatica: Le uova, le dita, le crisi
+sotto: I plurali che cambiano genere, e quelli che non cambiano affatto
+
+### Regola
+### Maschile al singolare, femminile al plurale
+Alcuni nomi maschili in *-o* hanno un plurale **femminile in -a**. Sono quasi tutti parti del corpo o quantità.
+
+| Il corpo | Le altre cose |
+|---|---|
+| *il braccio, le bracc**ia*** | *l'uovo, le uov**a*** |
+| *il dito, le dit**a*** | *il lenzuolo, le lenzuol**a*** |
+| *il ginocchio, le ginocch**ia*** | *il paio, le pa**ia*** |
+| *il labbro, le labbr**a*** | *il centinaio, le centina**ia*** |
+| *il ciglio, le cigl**ia*** | *il migliaio, le miglia**ia*** |
+| *l'osso, le oss**a*** | *il grido, le grid**a*** |
+
+Tutto quello che va con il nome diventa femminile plurale: *le uova fresch**e***, *due dita rott**e***, *le mie bracci**a***.
+
+> Con due significati: *le ossa* del corpo, ma *gli ossi* per il cane; *le mura* della città, ma *i muri* di casa.
+---
+### I nomi che non cambiano mai
+Al plurale cambia solo l'articolo.
+
+- con l'accento sull'ultima lettera: *la città, le città*; *il caffè, i caffè*; *un'università, due università*
+- i nomi greci in **-i**: *la crisi, le crisi*; *l'analisi, le analisi*; *l'ipotesi, le ipotesi*
+- le parole straniere: *il film, i film*; *lo sport, gli sport*; *il bar, i bar* (niente «films»!)
+- le parole accorciate: *la foto, le foto*; *l'auto, le auto*; *il cinema, i cinema*
+- **-ie**: *la serie, le serie*; *la specie, le specie*. Ma *la moglie, le mog**li***!
+- i soldi: *un euro, cento euro*
+---
+### Irregolari, e quelli con un numero solo
+| Singolare | Plurale |
+|---|---|
+| *l'uomo* | *gli **uomini*** |
+| *il dio* | *gli **dei*** |
+| *il tempio* | *i **templi*** |
+| *l'ala, l'arma* | *le **ali**, le **armi*** |
+
+**Solo singolare.** *La gente, la roba, la frutta, l'uva*: il verbo va al singolare. *La gente è stanca.*
+
+**Solo plurale.** *I pantaloni, gli occhiali, le forbici, i soldi, le ferie*: *dove **sono** le forbici?* Per contarli: *un paio di pantaloni, due paia di occhiali*.
+
+### Punti
+ia: Al singolare è maschile, al plurale è **femminile in -a**: *il braccio, le braccia*; *l'uovo, le uova*; *il paio, due paia*.
+acc: *Uova, dita, braccia, lenzuola* sono femminili plurali: anche l'aggettivo e il participio finiscono in **-e**.
+inv: Questo nome **non cambia**: accento finale, parola straniera, parola accorciata, nome greco in *-i* o nome in *-ie*.
+irr: È un plurale irregolare, da sapere a memoria: *uomini, dei, templi, ali, armi, mogli*.
+num: *Gente, roba, frutta, uva* vogliono il singolare; *pantaloni, forbici, occhiali, soldi* vogliono il plurale.
+
+### Frasi
+[ia] Per la carbonara servono quattro {uova|uovo} e tanto pecorino.
+[inv] Ieri sera abbiamo bevuto tre {caffè|caffè} e adesso nessuno dorme.
+[acc] Le tue lenzuola sono {asciutte|asciutto}: le tolgo dal terrazzo?
+[irr] In quell'ufficio lavorano dieci {uomini|uomo} e una donna sola.
+[num] La gente {parla|parlare} troppo forte in treno. :: *La gente* è singolare, anche se sono tante persone. In spagnolo è uguale; l'inglese «people» inganna.
+[ia] Mia nonna conta ancora sulle {dita|dito}.
+[inv] Le ultime due {crisi|crisi} economiche hanno chiuso metà dei negozi.
+[ia] Cadendo con i pattini mi sono sbucciata le {ginocchia|ginocchio}.
+[num] Le forbici {sono|essere} nel cassetto, sotto le candele.
+[acc] Aveva le braccia {lunghe|lungo} come un portiere.
+[irr] Gli {dei|dio} greci litigavano come una famiglia qualsiasi.
+[ia] Ho comprato due {paia|paio} di scarpe e ne metto sempre uno solo.
+[inv] In questa strada c'erano due {cinema|cinema}: adesso sono supermercati.
+[ia] D'inverno ho sempre le {labbra|labbro} secche.
+[acc] Le uova {sode|sodo} si mangiano anche fredde, in gita.
+[irr] Alla festa le {mogli|moglie} parlavano di politica e i mariti di pannolini.
+
+### Riserva
+[ia] Mi fanno male tutte le {ossa|osso}: ho preso l'influenza.
+[ia] Apri le {braccia|braccio} e respira.
+[ia] Alla manifestazione c'erano {migliaia|migliaio} di studenti.
+[ia] Si è messa il mascara sulle {ciglia|ciglio} e ha pianto dieci minuti dopo.
+[ia] Dal cortile arrivavano le {grida|grido} dei bambini.
+[ia] Cambio le {lenzuola|lenzuolo} ogni domenica.
+[ia] Ho ricevuto {centinaia|centinaio} di messaggi e nessuna telefonata.
+[ia] Ferrara è una città chiusa dentro le sue {mura|muro}. :: *Le mura* sono quelle di una città.
+[ia] I {muri|muro} della cucina sono da dipingere. :: Quelli di casa sono *i muri*.
+[acc] Le mie dita sono {gelate|gelato}: hai dei guanti?
+[acc] Compro solo uova {fresche|fresco}, dal contadino.
+[acc] Con le labbra {rosse|rosso} sembri un'attrice degli anni Cinquanta.
+[acc] Dopo la partita aveva le ginocchia {gonfie|gonfio}.
+[acc] Le ossa dei bambini sono ancora {morbide|morbido}, per questo si rompono poco.
+[acc] Dormire tra le lenzuola {pulite|pulito} è una delle gioie della vita.
+[inv] Su questa piattaforma ci sono troppe {serie|serie} e troppo poco tempo.
+[inv] Ho tre {foto|foto} tue da piccola: vuoi vederle?
+[inv] In Italia ci sono quasi cento {università|università}.
+[inv] Al festival ho visto sei {film|film} in due giorni.
+[inv] Il biglietto costa dodici {euro|euro}, ma per gli studenti sette.
+[inv] In questo parco vivono trenta {specie|specie} di uccelli.
+[inv] Nel quartiere ci sono cinque {bar|bar}, e mio padre li conosce tutti.
+[inv] Le tue {ipotesi|ipotesi} sono due, e sono sbagliate tutte e due.
+[irr] Ad Agrigento ci sono i {templi|tempio} greci meglio conservati d'Italia.
+[irr] Il piccione aveva le {ali|ala} bagnate e non volava più.
+[irr] In questo aeroporto cercano le {armi|arma} anche nel dentifricio.
+[irr] Nel palazzo abitano quattro {uomini|uomo} soli e undici gatti.
+[irr] Nelle fiabe le {mogli|moglie} dei pescatori vogliono sempre di più.
+[num] La roba sporca {va|andare} nel cesto, non per terra!
+[num] I miei soldi {finiscono|finire} sempre il venti del mese.
+[num] I tuoi occhiali {erano|essere} in frigorifero, accanto al burro.
+[num] La frutta di stagione {costa|costare} meno ed è più buona.
+[num] Questi pantaloni mi {stanno|stare} stretti da quando vivo in Italia.
+
+### Ripasso
+[5.dolce] Tutti i {medici|medico} mi dicono di dormire di più.
+[5.cia] Le {farmacie|farmacia} di notte hanno una croce verde accesa.
+[5.fem] Ha le gambe {lunghe|lungo} e corre come il vento.
+[5.duro] Avete gli occhi {stanchi|stanco}: spegnete il computer.
+[4.sp] {Il} naso chiuso mi fa parlare come un cartone animato.
+[4.o] Mi fa male la mano {sinistra|sinistro} da quando scrivo al computer.
+[1.op] Penso che il bambino {abbia|avere} la febbre: è tutto rosso.
+[3.pro] Le analisi le ho {ritirate|ritirare} ieri: tutto bene.
+
+## Parole: Dal medico
+sotto: Una visita, dalla sala d'attesa alla ricetta
+
+### Elenco
+il medico di base | family doctor, GP | nome | Il medico che ti segue sempre, quello che si sceglie alla ASL. Si va *dal* medico.
+la sala d'attesa | waiting room | nome | Dove si aspetta. Si chiede: *chi è l'ultimo?*
+starnutire | to sneeze | verbo | *Etciù!* A chi starnutisce si dice *salute!*
+la tosse | cough | nome | Il verbo è *tossire*. È femminile, come in spagnolo.
+il mal di gola | sore throat | nome | Come *mal di testa, mal di pancia, mal di denti*. Con il verbo: *mi fa male la gola*.
+contagioso | contagious | aggettivo | Una malattia che passa agli altri. Il verbo: *contagiare*.
+la pressione | blood pressure | nome | Si *misura*: può essere *alta* o *bassa*. In Italia, d'estate, tutti hanno «la pressione bassa».
+gli esami del sangue | blood tests | nome | Si *fanno*. Si dice anche *le analisi del sangue*.
+a stomaco vuoto | on an empty stomach | espressione | Senza aver mangiato. Il contrario: *a stomaco pieno*.
+la ricetta | prescription (and also: recipe) | nome | Il foglio del medico per la farmacia. Il verbo del medico è *prescrivere*.
+stare a riposo | to rest, to take it easy | espressione | Non lavorare e non fare sport: *tre giorni a riposo*.
+guarire | to recover, to get better | verbo | Come *finire*: *guarisco*. Con *essere*: *sono guarita*. In spagnolo «curarse».
+
+### Testo: Apra la bocca e dica «aaa»
+Nella *sala d'attesa* ci sono otto persone, e tutte e otto tossiscono. || There are eight people in the waiting room, and all eight are coughing.
+Dopo un'ora tocca a lei. || After an hour it's her turn.
+
+@Dottoressa: Buongiorno, si accomodi. Che cosa succede? || Good morning, have a seat. What's the matter?
+@Paziente: Buongiorno. Ho *mal di gola=il mal di gola* da tre giorni, e di notte la *tosse* non mi fa dormire. || Good morning. I've had a sore throat for three days, and the cough keeps me awake at night.
+@Dottoressa: Febbre? || Any fever?
+@Paziente: Ieri sera trentotto e due. E *starnutisco=starnutire* in continuazione, anche adesso. Mi scusi! || Thirty-eight point two last night. And I keep sneezing, even now. Sorry!
+@Dottoressa: Salute! Apra la bocca e dica «aaa». Sì, è molto rossa. Adesso le misuro la *pressione*. || Bless you! Open your mouth and say «ah». Yes, it's very red. Now I'll take your blood pressure.
+@Paziente: È grave? || Is it serious?
+@Dottoressa: No, è solo un'influenza, ma è *contagiosa=contagioso*: niente baci e niente università. || No, it's just the flu, but it's contagious: no kissing and no university.
+@Paziente: Ho un esame lunedì! || I've got an exam on Monday!
+@Dottoressa: Allora *stia a riposo=stare a riposo* fino a domenica, e vedrà che *guarisce=guarire* in tempo. Le faccio la *ricetta* per uno sciroppo. || Then rest until Sunday, and you'll see, you'll recover in time. I'll write you a prescription for a syrup.
+@Paziente: Lo prendo prima di mangiare? || Do I take it before eating?
+@Dottoressa: No, mai *a stomaco vuoto*. E visto che è qui, facciamo anche gli *esami del sangue*: gli ultimi sono di tre anni fa. || No, never on an empty stomach. And since you're here, let's do some blood tests too: your last ones are from three years ago.
+@Paziente: Grazie. Lei è il primo *medico di base* che mi ascolta davvero. || Thank you. You're the first GP who really listens to me.
+@Dottoressa: E lei è la prima paziente che oggi ha solo una malattia. || And you're the first patient today with only one illness.
+
+### Scelte
+[la ricetta] Senza ___ medica questo antibiotico non glielo posso vendere. | ricetta | prescritta ; carta ; nota || La *ricetta* è il foglio del medico (in spagnolo «receta»): la stessa parola delle lasagne.
+[la pressione] Il medico mi ha ___ la pressione: è un po' bassa. | misurato | preso le misure ; pesato ; calcolato || La pressione e la febbre si *misurano*. Si *prendono le misure* a una stanza o a un vestito.
+[a stomaco vuoto] Per l'esame devo venire ___ stomaco vuoto? | a | in ; con ; di || Si dice *a stomaco vuoto* e *a stomaco pieno*, come *a piedi nudi*.
+[gli esami del sangue] Ogni anno mio padre ___ gli esami del sangue. | fa | prende ; tiene ; dà || Gli esami medici si *fanno*. Quelli dell'università si *danno* o si *fanno*!
+[il mal di gola] Dopo il concerto avevo ___ di gola per tutto quel gridare. | mal | male ; dolore ; cattivo || *Mal di gola*, *mal di testa*, *mal di mare*: sempre *mal*, senza *-e*.
+[starnutire] Il polline mi fa ___ tutto il giorno. | starnutire | sbadigliare ; soffiare ; russare || Si *sbadiglia* per il sonno e si *russa* dormendo; il naso si *soffia*.
+[guarire] Con tre giorni di letto sono ___ dall'influenza. | guarita | curata ; recuperata ; migliorato || *Guarire da* una malattia. «Mi sono recuperata» è spagnolo. Il medico *cura*, il malato *guarisce*.
+[contagioso] La varicella è molto ___: tieni a casa il bambino. | contagiosa | malata ; ammalata ; attaccata || È *contagiosa* la malattia, è *malata* la persona.
+[la sala d'attesa] Si accomodi in sala ___: il dottore arriva subito. | d'attesa | di aspettare ; di pazienza ; di stare || *L'attesa* è il nome di *aspettare*, e la sala si chiama così.
+[il medico di base] Per il certificato devi andare ___ medico di base. | dal | al ; nel ; sul || Con le persone si usa *da*: *dal medico, dal dentista, da Paola*. In spagnolo «al médico».
+
+### Frasi
+[il medico di base] Appena arrivi in una città nuova, scegli un {medico di base|GP|medico di famiglia}.
+[la sala d'attesa] In {sala d'attesa|waiting room|sala d'aspetto} ci sono solo riviste del 2015.
+[starnutire] Quando mio padre {starnutisce|to sneeze}, trema tutto il palazzo.
+[la tosse] Per {la tosse|the cough} la nonna fa bollire il latte con il miele.
+[il mal di gola] Il gelato fa passare {il mal di gola|a sore throat}: è medicina, non golosità.
+[contagioso] Ridere è {contagioso|contagious}, per fortuna.
+[la pressione] Con questo caldo mi scende la {pressione|blood pressure}: mi siedo un attimo.
+[gli esami del sangue] Per {gli esami del sangue|blood tests|le analisi del sangue} bisogna essere in ospedale alle sette e mezza.
+[a stomaco vuoto] Non bere il vino {a stomaco vuoto|on an empty stomach}: ti gira subito la testa.
+[la ricetta] Il medico manda la {ricetta|prescription} per e-mail, e in farmacia basta il codice.
+[stare a riposo] Dopo l'operazione deve {stare a riposo|to rest|riposare/riposarsi} per due settimane.
+[guarire] Appena {guarisco|to recover|sto meglio/sto bene}, torniamo in palestra insieme.
+
+### Riserva
+[il medico di base] Il nostro {medico di base|GP|medico di famiglia} va in pensione: ci mancherà molto.
+[il medico di base] Prima parla con il tuo {medico di base|GP|medico di famiglia}, poi con internet.
+[la sala d'attesa] La {sala d'attesa|waiting room|sala d'aspetto} del dentista ha un acquario, per calmarci.
+[la sala d'attesa] Ci siamo conosciuti in una {sala d'attesa|waiting room|sala d'aspetto}: tutti e due con la febbre.
+[starnutire] Ho {starnutito|to sneeze} dieci volte: qui c'è un gatto!
+[starnutire] Se devi {starnutire|to sneeze}, girati dall'altra parte.
+[la tosse] Smetti di fumare e vedrai che ti passa {la tosse|the cough}.
+[la tosse] Al concerto, nel silenzio, a qualcuno viene sempre {la tosse|a cough}.
+[il mal di gola] Ho {mal di gola|a sore throat|male alla gola}: stasera non canto.
+[il mal di gola] Contro {il mal di gola|a sore throat} mia zia consiglia il limone, contro tutto il resto anche.
+[contagioso] Non ti preoccupare, non sono più {contagiosa|contagious}: possiamo vederci.
+[contagioso] Il raffreddore è {contagioso|contagious} soprattutto nei primi giorni.
+[la pressione] Mio nonno ha la {pressione|blood pressure} alta e deve mangiare senza sale.
+[la pressione] In farmacia ti misurano la {pressione|blood pressure} in due minuti.
+[gli esami del sangue] Dagli {esami del sangue|blood tests} si vede che le manca il ferro. :: Anche *dalle analisi del sangue*.
+[gli esami del sangue] Odio gli aghi: per {gli esami del sangue|the blood tests|le analisi del sangue} chiudo gli occhi.
+[a stomaco vuoto] È uscita di casa {a stomaco vuoto|on an empty stomach} e alle undici mangiava la penna.
+[a stomaco vuoto] Andare a fare la spesa {a stomaco vuoto|on an empty stomach} costa il doppio.
+[la ricetta] Ho perso la {ricetta|prescription}: devo tornare dal medico.
+[la ricetta] Per le vitamine non serve la {ricetta|prescription}: si comprano e basta.
+[stare a riposo] Il ginocchio è ancora gonfio: {stai a riposo/sta' a riposo|to rest|riposa/riposati} fino a domenica.
+[stare a riposo] Mio marito, quando deve {stare a riposo|to rest|riposare/riposarsi}, ripara il tetto.
+[guarire] Mio zio è {guarito|to recover} e ha già ricominciato a lamentarsi.
+[guarire] Un raffreddore {guarisce|to get better|passa} in sette giorni con le medicine, in una settimana senza.
+
+### Ripasso
+[5.il resto] In farmacia mi hanno dato {il resto|the change} tutto in monete.
+[5.fare la fila] In ospedale {si fa la fila/bisogna fare la fila|to queue|si fa la coda/bisogna fare la coda} anche per prendere il numero.
+[4.assaggiare] Con il naso chiuso puoi {assaggiare|to taste|provare} tutto: non senti niente.
+[2.compilare] Prima della visita {compili/compila/compilate|to fill in} questo modulo, per favore.
+[2.fissare un appuntamento] Vorrei {fissare un appuntamento|to make an appointment|prendere un appuntamento/un appuntamento} con la dottoressa per giovedì.
+[1.viziare] Quando ho la febbre, mia madre mi {vizia|to spoil} con il brodo.

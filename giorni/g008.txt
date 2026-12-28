@@ -1,0 +1,204 @@
+# Giorno 8
+img: dolomiti
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: I giorni da 1 a 7, mescolati e senza preavviso
+
+### Regola
+### Che cosa hai visto finora
+Oggi niente regole nuove: le frasi mescolano tutto quello che hai studiato. Rileggi questi punti, poi via.
+
+**Il nome**
+
+- *-a* maschile: *il problem**a** seri**o***; *-o* femminile: *la man**o** fredd**a***
+- l'accento decide: *tedes**chi*** ma *medi**ci***; e poi *amici, greci, carichi, dialoghi*
+- *camic**ie*** ma *spiagg**e***; *negozi* ma *zii*
+- *le uova, le braccia, due paia*; *le crisi, i film, le città*
+
+**L'aggettivo**
+
+- in *-e*: plurale **-i** per tutti, *le scarpe verd**i***
+- in *-ista*: *egoist**i***, *egoist**e***
+- *rosa, viola, blu*: mai
+---
+### E i verbi?
+| Se dici… | …ci vuole |
+|---|---|
+| *credo, penso, mi sembra* + *che* | il congiuntivo: *credo che **sia*** |
+| una persona sola | *di* + infinito: *credo **di essere*** |
+| *so che, secondo me, forse* | l'indicativo: *forse **è*** |
+
+**In o a?** *In Italia, a Torino, al mare, in montagna, in banca, al bar, in ufficio*. E con un dettaglio torna l'articolo: *nell'ufficio **di Marta***.
+
+**Il participio.** Con *essere* segue il soggetto: *siamo parti**te***. Con *avere* segue solo *lo, la, li, le* prima del verbo: *le ho vis**te***; ma *le ho scritt**o*** (a lei).
+
+> *Mi è piaciuta la torta, mi sono piaciuti i biscotti*: decide la cosa che piace.
+
+### Punti
+gen: Il genere del nome non è quello che sembra: *il problema, la mano, il latte, l'analisi*.
+plu: Attenzione al plurale: *-chi* o *-ci*, *-gie* o *-ge*, *le uova*, *le crisi*, *gli uomini*.
+agg: La finale dell'aggettivo: *-e* fa **-i**, *-ista* fa *-isti* e *-iste*, *rosa* e *blu* non cambiano.
+con: Un'opinione con *che* vuole il congiuntivo; la stessa persona vuole *di* + infinito; un fatto sicuro e *secondo me* vogliono l'indicativo.
+par: Il participio: con *essere* segue il soggetto, con *avere* segue solo *lo, la, li, le*.
+pre: *In* o *a*, con o senza articolo: *in montagna, al mare, in banca, al bar*; con un dettaglio, l'articolo.
+
+### Frasi
+[gen] Il clima di montagna è {secco|secco}, ma la mattina si gela.
+[plu] I maestri di sci sono quasi tutti {simpatici|simpatico}, e abbronzatissimi.
+[con] Credo che la seggiovia {chiuda|chiudere} alle quattro.
+[par] Le guide le abbiamo {pagate|pagare} in anticipo.
+[pre] D'inverno andiamo {in} montagna ogni volta che possiamo.
+[agg] Le piste {nere|nero} sono per i più bravi, o per i più pazzi.
+[plu] Ho portato tre {paia|paio} di calze di lana.
+[par] Marta è {caduta|cadere} due volte prima di arrivare alla fila.
+[con] Penso {di prendere/di fare|prendere} una lezione: l'ultima volta è stato un disastro. :: La stessa persona: *di* + infinito.
+[gen] {La} valle è tutta bianca, sembra una cartolina.
+[agg] Ha una tuta {rosa|rosa} e un casco giallo: impossibile perderla.
+[plu] Gli {alberghi|albergo} vicino alle piste costano il triplo.
+[pre] Ci vediamo {al} bar in fondo alla pista.
+[con] Secondo me domani {nevica/nevicherà|nevicare}: guarda che nuvole.
+[par] Mi sono {piaciuti|piacere} molto i canederli del rifugio.
+[agg] Le discese più {facili|facile} sono piene di bambini velocissimi.
+
+### Riserva
+[gen] Al rifugio il sistema è {semplice|semplice}: chi arriva prima, si siede.
+[gen] La radio del rifugio era {vecchia|vecchio} e prendeva una stazione sola.
+[gen] Con tutta quella neve l'aria era {fredda|freddo} e pulita.
+[gen] Il panorama dalla cima è {stupendo|stupendo}, se non hai paura.
+[gen] Attento alla mano {destra|destro}: tieni male il bastone.
+[gen] Mettiamo {il} miele nel tè, che scalda.
+[plu] Di notte i {boschi|bosco} intorno all'albergo fanno un po' paura.
+[plu] Dopo la discesa mi tremavano le {ginocchia|ginocchio}.
+[plu] Ho le {dita|dito} congelate, non sento più niente.
+[plu] Le {valigie|valigia} sono ancora in macchina, sotto la neve.
+[plu] Gli {amici|amico} di Trento ci hanno insegnato a sciare.
+[plu] Siete arrivati {carichi|carico} di sci e di speranze.
+[plu] Le {facce|faccia} dei principianti si riconoscono subito.
+[agg] Le giacche {blu|blu} sono tutte uguali: la mia qual è?
+[agg] Le maestre sono {pazienti|paziente}, ma fino a un certo punto.
+[agg] Due sciatori {egoisti|egoista} hanno occupato tutta la panca.
+[agg] Le mie amiche sono {ottimiste|ottimista}: partono senza guardare il meteo.
+[agg] I guanti e la sciarpa sono {bagnati|bagnato}: mettili sulla stufa.
+[agg] Ho sciato con dei pantaloni {verde scuro|verde scuro} degli anni Novanta.
+[con] Mi sembra che lo skipass {costi|costare} più dell'albergo.
+[con] So che tuo fratello {scia|sciare} benissimo: può insegnarmi?
+[con] Immagino che voi {siate|essere} già stanchi, dopo due discese.
+[con] Credo {di avere/d'avere|avere} la febbre: resto in camera.
+[con] Penso che ieri i ragazzi {siano tornati|tornare} tardi, a giudicare dalle facce.
+[par] Gli sci li ho {lasciati|lasciare} fuori dal rifugio, insieme a duecento altri.
+[par] Le zie sono {rimaste|rimanere} a valle a giocare a carte.
+[par] Ho incontrato la maestra e le ho {chiesto|chiedere} un consiglio. :: *Le* = a lei: il participio non cambia.
+[par] La cioccolata calda l'abbiamo {bevuta|bere} sul terrazzo, al sole.
+[par] Vi è {piaciuta|piacere} la settimana in montagna?
+[pre] La settimana prossima siamo {a} Cortina.
+[pre] Lascia i documenti {in} macchina, tanto non servono.
+[pre] Preferisco andare {al} mare anche a gennaio.
+[pre] Abbiamo dormito {nell'} albergo di suo zio, praticamente gratis. :: C'è un dettaglio, *di suo zio*: torna l'articolo.
+
+### Ripasso
+[7.e] Le giornate {grigie|grigio} in montagna non esistono: o c'è il sole o nevica.
+[6.acc] Per le uova {strapazzate|strapazzato} ci vuole un po' di burro.
+[4.dop] Alla {fine} della vacanza nessuno voleva partire.
+[3.che] Le foto che ho {fatto/fatte|fare} dalla cima sono tutte storte.
+[2.al] A mezzogiorno mangiamo {al} ristorante del rifugio.
+[5.io] Non buttare gli stivali {vecchi|vecchio}: per la neve vanno benissimo.
+[1.ind] È chiaro che voi {siete|essere} nati con gli sci ai piedi.
+[3.ess] Le ragazze sono {scese|scendere} per prime, senza aspettarci.
+
+## Parole: La settimana bianca
+sotto: Sciare in montagna, cadere e raccontarlo
+
+### Elenco
+la settimana bianca | skiing holiday | nome | Una settimana sulla neve, di solito a febbraio.
+la pista | ski run | nome | Dal più facile al più difficile: *blu, rossa, nera*. *La pista* è anche quella da ballo.
+la seggiovia | chairlift | nome | Ha i sedili aperti. Quella chiusa e grande è *la funivia*, quella piccola *l'ovovia*.
+noleggiare | to rent, to hire (things) | verbo | Sci, biciclette, macchine si *noleggiano*; le case si *affittano*. Il nome è *il noleggio*.
+lo scarpone | ski boot, hiking boot | nome | Quasi sempre al plurale: *gli scarponi da sci*.
+la discesa | descent, downhill slope | nome | Il contrario è *la salita*. *In discesa* tutto è più facile.
+frenare | to brake | verbo | Fermarsi piano. In macchina c'è *il freno*.
+il principiante | beginner | nome | Chi comincia. Va bene per uomini e donne: *una principiante*.
+il rifugio | mountain hut | nome | In montagna: ci si mangia e, a volte, ci si dorme.
+la nebbia | fog | nome | In spagnolo «niebla». Famosa quella della pianura Padana.
+la valanga | avalanche | nome | Anche in senso figurato: *una valanga di messaggi*.
+il livido | bruise | nome | Il segno blu di un colpo: *sono piena di lividi*. In spagnolo «moretón».
+
+### Testo: La mia prima settimana bianca
+La famiglia del mio ragazzo scia da quattro generazioni. || My boyfriend's family has been skiing for four generations.
+Io, la neve, l'avevo vista soprattutto nei film. || As for me, I had mostly seen snow in films.
+«Vieni con noi in *settimana bianca=la settimana bianca*, è facilissimo!» mi hanno detto. || «Come skiing with us, it's really easy!» they told me.
+
+Il primo giorno abbiamo *noleggiato=noleggiare* sci e *scarponi=lo scarpone*. || On the first day we hired skis and boots.
+Con quelli ai piedi si cammina come astronauti, ma con meno eleganza. || With those on your feet you walk like an astronaut, but less elegantly.
+Poi mi hanno iscritta al corso per *principianti=il principiante*: io e undici bambini di cinque anni. || Then they signed me up for the beginners' course: me and eleven children aged five.
+Loro cadevano ridendo; io cadevo e basta. || They fell over laughing; I just fell over.
+
+Il terzo giorno sapevo già *frenare*, più o meno. || By the third day I could already brake, more or less.
+Così ho preso la *seggiovia* fino in cima, da sola. || So I took the chairlift to the top, on my own.
+Appena sono arrivata, è scesa la *nebbia*: non vedevo neanche i miei sci. || As soon as I got there, the fog came down: I couldn't even see my own skis.
+La *pista* doveva essere blu. Era rossa. || The run was supposed to be blue. It was red.
+La *discesa* è durata un'ora e quaranta, e metà l'ho fatta seduta. || The descent took an hour and forty minutes, and I did half of it sitting down.
+
+Quando sono entrata nel *rifugio*, la famiglia era lì con la cioccolata calda. || When I walked into the mountain hut, the family was there with hot chocolate.
+«Pensavamo a una *valanga*!» ha detto mia suocera, e mi ha abbracciata. || «We thought it was an avalanche!» said my mother-in-law, and she hugged me.
+Avevo *lividi=il livido* dappertutto, e un'idea fissa: tornare l'anno dopo. || I had bruises everywhere, and one fixed idea: to come back the following year.
+
+### Scelte
+[noleggiare] Per tre giorni conviene ___ gli sci, non comprarli. | noleggiare | prestare ; alloggiare ; impegnare || Gli oggetti si *noleggiano*. *Prestare* è dare qualcosa a qualcuno, gratis.
+[la pista] È caduta sulla ___ nera, quella dei campioni. | pista | strada ; traccia ; corsa || Sugli sci si scende lungo una *pista*.
+[la nebbia] C'era una nebbia così ___ che non si vedeva la strada. | fitta | grassa ; stretta ; dura || La nebbia è *fitta*, come il bosco. In inglese «thick».
+[frenare] Se vai troppo veloce, ___ con tutti e due gli sci. | frena | ferma ; para ; blocca || *Frenare* = andare più piano. «Parare» lo fa il portiere: *ha parato il rigore*.
+[il rifugio] La sera siamo arrivati al ___: zuppa, grappa e letti a castello. | rifugio | riparo ; nascondiglio ; ricovero || In montagna si dorme in *rifugio*. *Il riparo* è un posto dove non prendi la pioggia.
+[il livido] Sono scivolata sul ghiaccio e adesso ho un ___ enorme sulla gamba. | livido | nero ; taglio ; graffio || Con una caduta sulla schiena o sulla gamba viene *un livido*. *Un graffio* te lo fa il gatto.
+[la valanga] Dopo il mio post ho ricevuto una ___ di messaggi. | valanga | nevicata ; pioggerella ; nebbia || *Una valanga di* = moltissimi, in senso figurato.
+[la discesa] La strada è tutta in ___: puoi non pedalare. | discesa | calata ; bassa ; scesa || Si dice *in discesa* e *in salita*.
+[il principiante] È un corso per ___: nessuno sa ancora niente. | principianti | primi ; principi ; iniziali || *I principianti* cominciano. *I princìpi* sono idee, *i prìncipi* hanno una corona.
+[la seggiovia] In ___ fa freddo, ma la vista è meravigliosa. | seggiovia | seggiola ; sedia ; ferrovia || La *seggiovia* porta su gli sciatori, la *ferrovia* i treni.
+
+### Frasi
+[la settimana bianca] A scuola, a febbraio, metà classe è in {settimana bianca|skiing holiday}.
+[la pista] La {pista|ski run} è chiusa: troppo ghiaccio.
+[la seggiovia] La {seggiovia|chairlift} si è fermata a metà, e noi con lei.
+[noleggiare] A Roma abbiamo {noleggiato|to hire|preso/affittato} due biciclette per un giorno.
+[lo scarpone] Gli {scarponi|ski boots} nuovi mi fanno male al piede sinistro.
+[la discesa] Dopo la salita c'è sempre una {discesa|descent}: lo dice mio nonno, e non parla di sci.
+[frenare] La macchina davanti ha {frenato|to brake} all'improvviso.
+[il principiante] È la fortuna del {principiante|beginner}: ha vinto alla prima partita.
+[il rifugio] Al {rifugio|mountain hut} si arriva solo a piedi: due ore di cammino.
+[la nebbia] A Milano, d'inverno, c'è spesso la {nebbia|fog}, ma meno di una volta.
+[la valanga] Dopo la {valanga|avalanche} la strada è rimasta chiusa due giorni.
+[il livido] Il {livido|bruise} prima è blu, poi verde, poi giallo: un arcobaleno.
+
+### Riserva
+[la settimana bianca] Quest'anno niente {settimana bianca|skiing holiday}: abbiamo speso tutto per il tetto.
+[la settimana bianca] In {settimana bianca|skiing holiday} mio padre non scia: mangia.
+[la pista] Sulla {pista|run} blu ci sono più bambini che neve.
+[la pista] Al matrimonio la nonna non è mai uscita dalla {pista|dance floor} da ballo.
+[la seggiovia] Ho perso un guanto dalla {seggiovia|chairlift}: è ancora lì sotto.
+[la seggiovia] La {seggiovia|chairlift} chiude alle quattro: dopo si scende a piedi.
+[noleggiare] In Sardegna conviene {noleggiare|to hire|affittare/prendere} una macchina: gli autobus sono pochi.
+[noleggiare] Dove si {noleggiano|to hire|affittano/prendono} gli sci in questo paese?
+[lo scarpone] Per quel sentiero servono gli {scarponi|hiking boots}, non le scarpe da ginnastica.
+[lo scarpone] Ho dimenticato gli {scarponi|ski boots} fuori: adesso sono due blocchi di ghiaccio.
+[la discesa] In {discesa|downhill} vado forte, in salita spingo la bicicletta.
+[la discesa] L'ultima {discesa|descent} della giornata è sempre la più pericolosa: si è stanchi.
+[frenare] Sul bagnato bisogna {frenare|to brake} molto prima.
+[frenare] {Frena/Frenate|to brake}! C'è un gatto in mezzo alla strada!
+[il principiante] Per essere {una principiante|a beginner}, cucina benissimo.
+[il principiante] Il corso per {principianti|beginners} è il martedì, quello avanzato il giovedì.
+[il rifugio] Il {rifugio|mountain hut} apre a giugno, quando la neve se ne va.
+[il rifugio] Nel {rifugio|mountain hut} si dorme in otto in una stanza, e in sette russano.
+[la nebbia] L'aereo non è partito per la {nebbia|fog}, quella vera della pianura.
+[la nebbia] Con {la nebbia|the fog} guida piano e accendi le luci.
+[la valanga] Oggi non si scia: c'è pericolo di {valanghe|avalanches}.
+[la valanga] A settembre arriva sempre una {valanga|avalanche} di bollette.
+[il livido] Ti sei fatta male? Hai {un livido|a bruise} sul braccio.
+[il livido] Gioca a rugby: ha più {lividi|bruises} che amici.
+
+### Ripasso
+[7.la taglia] La tuta da sci è di mio cognato: tre {taglie|sizes} più grande.
+[7.stretto] Con gli scarponi così {stretti|tight} dopo un'ora non ti senti più i piedi.
+[6.stare a riposo] Dopo la caduta il medico mi ha detto di {stare a riposo|to rest|riposare/riposarmi}.
+[6.a stomaco vuoto] Non si va a sciare {a stomaco vuoto|on an empty stomach}!
+[5.sbucciare] Sono caduta e mi sono {sbucciata|to graze (to peel)} un ginocchio.
+[2.scadere] Lo skipass {scade|to expire} domenica: usiamolo!
