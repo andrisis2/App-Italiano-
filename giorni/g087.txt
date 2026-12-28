@@ -1,0 +1,196 @@
+# Giorno 87
+img: pesto
+minuti: 30
+
+## Grammatica: Essere, stare, esserci
+sotto: Dove lo spagnolo divide in un altro modo
+
+### Regola
+### Essere: quasi tutto
+In spagnolo «estar» per gli stati e i luoghi. In italiano quasi sempre ***essere***:
+
+| spagnolo | italiano |
+|---|---|
+| «estoy cansada» | ***sono** stanca* |
+| «está en Roma» | ***è** a Roma* |
+| «está cerrado» | ***è** chiuso* |
+| «está rico» | ***è** buono* |
+| «está muerto» | ***è** morto* |
+---
+### Stare: poche cose precise
+- **Salute e aspetto**: *Come **stai**? **Sto** male. Questo cappello ti **sta** bene.*
+- **Restare**: ***Sto** a casa stasera. **Sta'** qui!* E, al Sud, anche per *essere*.
+- **Con certi aggettivi**, soprattutto ordini: ***stare** zitto, attento, fermo, tranquillo, in piedi, seduto*
+- ***stare* + gerundio** (in questo momento), ***stare per* + infinito** (fra pochissimo)
+- *Mi **sta** simpatico / antipatico; **sta** a te decidere; non **sto** nella pelle*
+- ***Starci*** = c'è spazio, o sono d'accordo: *Non **ci sta**. **Ci stai**?*
+---
+### Esserci e rimanere
+- ***C'è, ci sono*** = «hay», **con l'accordo**: *C'**è** un gatto. **Ci sono** due gatti.* Al passato: *c'**è stato**, ci **sono state***.
+- Anche con persone precise: ***C'è** Marta?* = è in casa?
+- ***Rimanere, restare***: *Sono **rimasta** a casa.* E «quedarse» per le sorprese: ***rimanere** sorpresa, male, senza parole, incinta*.
+
+> *Essere bravo* (a scuola, al lavoro), *essere buono* (di cuore, di sapore), *stare buono* (non fare rumore).
+
+### Punti
+ess: «Estar» + stato, luogo, sapore → ***essere***.
+stare: Salute, *bene/male* e *stare zitto, attento, fermo, in piedi* → ***stare***.
+per: ***Stare per*** + infinito; ***stare*** + gerundio.
+ce: ***C'è, ci sono***, anche al passato, con l'accordo.
+rim: ***Rimanere, restare***: *rimanere sorpresa, a casa, senza parole*.
+sta: Modi di dire: *mi sta simpatico, ci sta, sta a te*.
+
+### Frasi
+[ess] La zuppa {è|essere o stare?} fredda, il cameriere pure.
+[stare] {Sta'/Stai|(tu) essere o stare?, imperativo} attento: quella non è acqua.
+[ce] In questa frase {ci sono|«hay», plurale} tre errori e una balena.
+[per] Zitti, il pappagallo {sta per|= fra pochissimo parla} parlare. Ha detto «no comment».
+[rim] Quando ha visto il conto {è rimasto|rimanere (passato prossimo)} senza parole, e senza macchina.
+[sta] Quel signore mi {sta|essere o stare?} antipatico da quando ha salutato il mio cane e non me.
+[ess] Il museo {è|essere o stare?} chiuso, la guida è aperta a proposte.
+[stare] «Come {sta|essere o stare?} Suo marito?» «Seduto.»
+[ce] Ieri alla festa {c'è stato|«hubo», singolare} un malinteso con un'aragosta.
+[per] Non disturbarlo: {sta facendo|fare, in questo momento} finta di lavorare.
+[sta] Nella valigia non {ci sta|= c'è spazio} più niente, nemmeno un sospetto.
+[ess] {Siamo|(noi) essere o stare?} stanchi morti, ma il DJ ha vent'anni.
+[rim] {Rimani|(tu) rimanere} a cena? Tanto hai già il tovagliolo.
+[stare] Con quella giacca {stai|(tu) essere o stare?} benissimo. È mia.
+[ce] Pronto, {c'è|= è in casa?} Olga? No? Meglio, le devo dei soldi.
+[sta] Decidi tu, {sta|essere o stare?} a te: pizza o pizza?
+
+### Riserva
+[ess] Il mio dizionario {è|essere o stare?|sta} sotto la gamba del tavolo, ed è utilissimo.
+[ess] Le lasagne {erano|essere o stare?, imperfetto} così buone che ho applaudito.
+[ess] Tuo zio {è|essere o stare?} arrabbiato con il semaforo.
+[ess] {Sei|(tu) essere o stare?} sicura che si dica così? Hanno riso tutti.
+[ess] Dove {sono|essere o stare?|stanno} le chiavi? Nel frigo, vicino agli occhiali.
+[stare] {State|(voi) essere o stare?, imperativo} fermi, è solo un'ape. Con gli amici.
+[stare] Il paziente {sta|essere o stare?} meglio, ha già insultato il cuoco.
+[stare] Non riesce a {stare|essere o stare?} zitto nemmeno sott'acqua.
+[stare] Ieri {sono stata/sono stato|stare (io, passato prossimo)} male: avevo tradotto il menù da sola.
+[stare] Sull'autobus {stiamo|(noi) essere o stare?} in piedi, le borse sono sedute.
+[per] {Stavo per|= un attimo dopo, al passato (io)} sposarmi, poi ho capito che cosa aveva detto.
+[per] Che cosa {stai cercando|cercare, in questo momento (tu)} nel mio piumone?
+[per] Il treno {sta per|= fra pochissimo parte} partire, e noi salutiamo quello sbagliato.
+[per] La torta {sta bruciando|bruciare, in questo momento}, ma il discorso è bellissimo.
+[per] {Stavano per|= un attimo dopo, al passato (loro)} chiudere, e lui ha ordinato la fonduta.
+[ce] Nel suo italiano {ci sono|«hay», plurale} parole che non esistono, e sono le migliori.
+[ce] In questo albergo {c'è|«hay», singolare} un fantasma, colazione inclusa.
+[ce] Una volta qui {c'erano|«había», plurale} due cinema e un elefante.
+[ce] Ultimamente {ci sono state|«ha habido», plurale femminile} molte proteste, tutte di mia zia.
+[ce] Domani {ci sarà|«habrá», singolare} vento, legate la nonna.
+[rim] {Siamo rimasti/Siamo rimaste|rimanere (noi, passato prossimo)} chiusi in ascensore con un coro.
+[rim] {Sono rimasta/Sono rimasto|rimanere (io, passato prossimo)} male: credevo che «salire» volesse dire «uscire».
+[rim] Se {rimani|(tu) rimanere} ancora al sole, ti servono con il limone.
+[rim] Della torta {è rimasta|rimanere (passato prossimo)} solo la candelina, un po' leccata.
+[rim] La prof {è rimasta|rimanere (passato prossimo)} sorpresa: avevo capito tutto, al contrario.
+[sta] Andiamo a ballare con le capre, ci {stai|(tu) = sei d'accordo?}?
+[sta] La tua amica mi {sta|essere o stare?} simpatica, parla poco e porta il vino.
+[sta] I biscotti sono buonissimi, non {sto|(io) = sono troppo contenta} nella pelle!
+[sta] In quella Cinquecento ci {stanno|= c'è spazio per} quattro adulti o sei cugini.
+[sta] Se {sta|essere o stare?} a me decidere, dormiamo.
+
+### Ripasso
+[86.in] Il suo accento è {inimitabile|imitabile, contrario}, per fortuna.
+[86.ri] {Ripeti|ripetere (tu)}, ma con la bocca vuota.
+[85.ta] La {risposta|rispondere} giusta era «prego», non «di nada».
+[83.prop] Non volevo {proprio|davvero} dire quello, volevo dire «burro».
+[79.neanche] Non ho capito io e {neanche/nemmeno/neppure|anche + no} l'interprete, che piangeva.
+[77.che] La guida dice {che} il castello è chiuso perché il re dorme.
+[62.ind] Non so perché tutti {ridano/ridono|ridere} quando dico «sono calda».
+[21.per] Sbrigati, {stiamo per|= fra pochissimo (noi)} chiudere.
+
+## Parole: Falsi amici
+sotto: Parole uguali, vite diverse
+
+### Elenco
+l'esito | outcome, result | nome | Buono o cattivo! «Éxito» = *il successo*. *L'esito dell'esame*.
+subire | to undergo, to suffer | verbo | *Subire un'operazione, un'ingiustizia*. Per «subir» si dice *salire*, e «salir» è *uscire*.
+eventualmente | possibly, if necessary | avverbio | «Eventually» = *alla fine, prima o poi*. *Eventualmente* = se serve.
+attualmente | currently, at present | avverbio | «Actually» = *in realtà*. *Attualmente* = adesso.
+la fattoria | farm | nome | «Factory» = *la fabbrica*. Le galline sono in fattoria.
+il topo | mouse, rat | nome | In spagnolo «topo» è *la talpa*, che scava. Il *topo* ama il formaggio.
+l'aceto | vinegar | nome | «Aceite» è *l'olio*! In insalata è una differenza importante.
+largo | wide | aggettivo | «Largo» spagnolo = *lungo*. *Largo* = «ancho».
+i confetti | sugared almonds | nome | Dolci di mandorla per i matrimoni. Quelli di carta sono *i coriandoli*.
+l'educazione | manners, upbringing | nome | *Che maleducato!* La scuola è *l'istruzione*.
+accomodarsi | to take a seat, to come in | verbo | *Si accomodi!* = si sieda, entri. Con «accommodation» (*l'alloggio*) non c'entra.
+morbido | soft | aggettivo | Un cuscino, un maglione. «Morbid» = *morboso*.
+
+### Testo: Vocabolario di una settimana difficile
+Pilar era arrivata a Modena convinta di sapere l'italiano: «È spagnolo cantato». || Pilar had arrived in Modena convinced she knew Italian: «It's Spanish, sung».
+
+Il lunedì chiese in un ristorante l'*aceto=l'aceto* per friggere le uova. Il cuoco uscì a guardarla. || On Monday, in a restaurant, she asked for vinegar to fry her eggs in. The chef came out to look at her.
+Il martedì, davanti a un cartello con scritto «Vendita diretta in *fattoria=la fattoria*», pensò a una fabbrica. Le aprì una mucca. || On Tuesday, seeing a sign saying «Direct sales at the farm», she thought of a factory. A cow opened the door to her.
+
+Il mercoledì il medico le parlò dell'*esito=l'esito* degli esami. «Un éxito!» gridò lei, e lo abbracciò. || On Wednesday the doctor talked to her about the result of her tests. «A success!» she shouted, and hugged him.
+«*Si accomodi=accomodarsi*» rispose lui. Pilar si guardò la camicia e la mise in ordine. || «Please take a seat,» he replied. Pilar looked at her shirt and tidied it.
+
+Il giovedì comprò dei pantaloni: «Li vorrei più *larghi=largo*». La commessa portò una taglia 54. || On Thursday she bought trousers: «I'd like them wider». The assistant brought a size 54.
+Il venerdì urlò che c'era un *topo=il topo* in giardino. Era una talpa. Il gatto, *attualmente* disoccupato, non si mosse. || On Friday she screamed that there was a mouse in the garden. It was a mole. The cat, currently out of work, didn't move.
+
+Il sabato, al matrimonio di una collega, lanciò in aria i *confetti=i confetti*. || On Saturday, at a colleague's wedding, she threw the sugared almonds in the air.
+Sono di mandorla. La suocera *subì=subire* il colpo con grande *educazione=l'educazione*. || They're made of almond. The mother-in-law took the blow with great good manners.
+
+La domenica Pilar si sdraiò sul divano, che almeno era *morbido* in tutte le lingue. || On Sunday Pilar lay down on the sofa, which at least was soft in every language.
+«Come va l'italiano?» scrisse la madre. || «How's the Italian going?» wrote her mother.
+«Benissimo» rispose. «*Eventualmente=eventualmente* torno a scuola.» || «Very well,» she replied. «I may go back to school, if need be.»
+
+### Scelte
+[l'esito] Aspetto l'esito ___ esame con le dita incrociate. | dell' | al ; di ; con l' || *L'esito **di** un esame*: può essere anche pessimo.
+[subire] Il ponte ha ___ molti danni, ma si passa a piedi, uno alla volta. | subito | salito ; soffiato ; salvato || *Subire un danno, un'operazione*. *Subito* è anche «immediatamente».
+[l'educazione] È buona ___ salutare quando si entra. | educazione | istruzione ; educata ; formazione || *Buona educazione* = buone maniere.
+[accomodarsi] Prego, si ___, il dottore arriva subito. | accomodi | accomoda ; accomodate ; accomodare || Con il *Lei* serve il congiuntivo: *si accomodi*.
+[morbido] Che maglione ___! È di cachemire o è un gatto? | morbido | molle ; morboso ; mordente || *Molle* è una cosa che dovrebbe essere dura: un biscotto vecchio.
+[eventualmente] Vado a piedi alla stazione; ___, se piove, mi porti tu. | eventualmente | finalmente ; inevitabilmente ; abitualmente || *Eventualmente* = se serve, se è possibile.
+[i confetti] Al matrimonio ci hanno dato un sacchetto di ___ bianchi. | confetti | confettura ; coriandoli ; conforti || *La confettura* è una marmellata.
+[il topo] Quando il gatto non c'è, i ___ ballano. | topi | tappi ; talpe ; tipi || Proverbio: *Quando il gatto non c'è, i topi ballano*.
+[la fattoria] In ___ ci sono sei mucche, un asino e un ingegnere stanco. | fattoria | fabbrica ; fattura ; fattorino || *Il fattorino* porta i pacchi e le pizze.
+
+### Frasi
+[l'esito] L'{esito|outcome} della partita: tre ombrelli rotti e un fidanzamento.
+[subire] Il muro {ha subito|to suffer} i miei esperimenti con il viola.
+[eventualmente] Portate un maglione ed {eventualmente|if necessary|possibilmente} una barca.
+[attualmente] {Attualmente|currently|Adesso} vive in un faro con due oche.
+[la fattoria] Alla {fattoria|farm} il gallo canta alle quattro, il fattore gli lancia una scarpa.
+[il topo] Un {topo|mouse} educato: mangia solo i bordi.
+[l'aceto] Con {l'aceto|vinegar} si puliscono i vetri e si rovinano le amicizie.
+[largo] Il letto è {largo|wide}, il cane di più.
+[i confetti] Ha perso un dente con {i confetti|the sugared almonds} della cugina.
+[l'educazione] Senza {educazione|manners}, ma con stile, si è servito per primo. Due volte.
+[accomodarsi] {Accomodatevi|(voi) to take a seat}, il pavimento è pulito e le sedie no.
+[morbido] Il pane è {morbido|soft}, la nonna gli parla mentre lievita.
+
+### Riserva
+[l'esito] Dell'{esito|outcome} dell'esame parla solo il cane, scodinzolando.
+[l'esito] La cena ha avuto {un esito|an outcome} imprevisto: siamo tutti fidanzati.
+[subire] {Subiamo|to suffer} la tromba del vicino da due inverni.
+[subire] Non {subire|(tu) to suffer passively}, reagisci: compra un tamburo.
+[eventualmente] Se manca il pane, {eventualmente|if necessary} usiamo le ciabatte. Quelle da mangiare.
+[eventualmente] {Eventualmente|if necessary|possibly} dormo in vasca, sono corta.
+[attualmente] Il ministero è {attualmente|currently|adesso} chiuso per inventario di ministri.
+[attualmente] {Attualmente|currently|Adesso} fa il pirata, prima era notaio.
+[la fattoria] Sogna {una fattoria|a farm} con vista sul centro commerciale.
+[la fattoria] I bambini in {fattoria|farm} hanno scoperto che il latte non nasce in scatola.
+[il topo] Il {topo|mouse} di campagna saluta, quello di città fotografa.
+[il topo] Ha paura dei {topi|mice}, ma sposa un avvocato.
+[l'aceto] Questo vino è già {aceto|vinegar}, ma con un bel nome.
+[l'aceto] Olio, sale, {aceto|vinegar} e una bugia sul prezzo.
+[largo] Un sorriso così {largo|wide} non passa dalla porta.
+[largo] Porta i pantaloni {larghi|wide} da quando li ha comprati per crescere.
+[i confetti] I {confetti|sugared almonds} rosa per la bambina, rossi per la laurea, verdi di vecchiaia.
+[i confetti] Lo zio mette {i confetti|the sugared almonds} in tasca «per il viaggio», abita sopra.
+[l'educazione] L'{educazione|manners} non costa niente, eppure c'è chi aspetta i saldi.
+[l'educazione] Ha ricevuto {un'educazione|an upbringing} severa e un cavallo.
+[accomodarsi] «Si {accomodi|to come in, to take a seat}», disse il dentista, e chiuse a chiave.
+[accomodarsi] Il gatto {si è accomodato|to take a seat} sul mio cappotto, sul mio posto, sulla mia vita.
+[morbido] La luce {morbida|soft} nasconde le rughe e il pollo bruciato.
+[morbido] Atterraggio {morbido|soft}: siamo finiti nel fieno.
+
+### Ripasso
+[86.scaricare] {Ha scaricato|to download} un traduttore, e il traduttore ha chiesto aiuto.
+[78.fare una domanda] {Ho fatto una domanda|to ask a question} in dialetto senza saperlo.
+[77.curioso] Era {curiosa|curious} di sapere perché ridevano: aveva salutato il sindaco con «ciao, bello».
+[61.la sorpresa] Che {sorpresa|surprise}: «gamba» non si mangia con la maionese.
+[57.la gaffe] La {gaffe|faux pas} migliore l'ha fatta l'interprete.
+[57.imbarazzante] È {imbarazzante|embarrassing}, ma nessuno è incinta.

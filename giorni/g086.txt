@@ -1,0 +1,206 @@
+# Giorno 86
+img: lecce
+minuti: 30
+
+## Grammatica: Sbloccare, rifare, illeggibile
+sotto: I prefissi
+
+### Regola
+### Il contrario: s-, dis-, in-
+| | |
+|---|---|
+| ***s-*** | *bloccare → **s**bloccare, comodo → **s**comodo, fortunato → **s**fortunato* |
+| ***dis-*** | *fare → **dis**fare, attento → **dis**attento, onesto → **dis**onesto* |
+| ***in-*** | *utile → **in**utile, capace → **in**capace* |
+
+*In-* cambia davanti a certe lettere:
+
+- **l** → ***il-***: *leggibile → **ill**eggibile*
+- **m, p, b** → ***im-***: *possibile → **imp**ossibile, bevibile → **imb**evibile*
+- **r** → ***ir-***: *reale → **irr**eale*
+---
+### Di nuovo: ri-, re-
+***Ri-*** = un'altra volta, o indietro: *rifare, rileggere, rivedere, riaccendere, ridare*.
+
+Attenzione: molti verbi con *ri-* hanno un significato loro: *ricordare, riuscire* (= farcela), *ritirare, rimanere*.
+
+Il verbo si coniuga come quello semplice: *rifare → **rifaccio**, **rifatto**; disfare → disfaccio, disfatto*.
+---
+### Troppo, prima, contro
+- ***stra-***, ***super-***, ***iper-***: *stracotto, strapieno, superveloce*
+- ***pre-***: *prevedere, preavviso*; ***anti-***: *antifurto, antipatico*
+- ***sotto-, sopra-/sovra-***: *sottovalutare, sovraccarico*
+
+> *S-* non è sempre un contrario: in *sbagliare, svegliare, sporgere* il verbo senza *s-* non esiste, o vuol dire altro.
+
+### Punti
+s: Contrario con ***s-***: *sbloccare, scomodo*.
+dis: Contrario con ***dis-***: *disfare, disonesto*.
+in: Contrario con ***in-, il-, im-, ir-***: guarda la lettera dopo.
+ri: Di nuovo: ***ri-***: *rifare, riaccendere*.
+stra: ***Stra-, super-*** = moltissimo.
+pre: ***Pre-, anti-, sotto-***: prima, contro, troppo poco.
+
+### Frasi
+[s] Per {sbloccare|bloccare, contrario} il telefono serve la mia faccia, ma non quella del mattino.
+[in] Il manuale è {illeggibile|leggibile, contrario}: l'ha tradotto un tostapane.
+[ri] Ho spento e {riacceso|accendere, di nuovo} il computer: è la mia unica laurea.
+[dis] Il gatto è {disubbidiente|ubbidiente, contrario}, soprattutto alla stampante.
+[in] È {impossibile|possibile, contrario} parlare con lui, è sempre in aereo. Come modalità.
+[stra] La memoria è {strapiena|piena, moltissimo}: undicimila foto della stessa nuvola.
+[s] Questa sedia da ufficio è {scomoda|comoda, contrario} ma costa quanto un dentista.
+[ri] {Rileggi|(tu) leggere, di nuovo} il messaggio prima di mandarlo a tua suocera.
+[dis] Il wifi in soggiorno è {discontinuo|continuo, contrario}, come l'amore di Ugo.
+[in] La sua grafia digitale è {irriconoscibile|riconoscibile, contrario}, firma con un coniglio.
+[pre] L'{antifurto|contro il furto: una parola sola} suona ogni volta che rientro: non mi crede.
+[s] Hanno {scollegato|collegare, contrario} il forno e la nonna ha perso il segnale.
+[ri] Se cade la linea, {richiamo|(io) chiamare, di nuovo}, se cade il telefono, piango.
+[in] Senza occhiali sono {incapace|capace, contrario} di trovare gli occhiali.
+[stra] È una connessione {superveloce|veloce, con super-}: litighiamo in tempo reale.
+[pre] Avevano {previsto|vedere, prima (participio)} tutto, tranne la capra nella sala server.
+
+### Riserva
+[s] {Sconsiglio|(io) consigliare, contrario} a tutti di aprire quel file, tranne a mio cognato.
+[s] È un ragazzo {sfortunato|fortunato, contrario}: ha vinto un corso di informatica.
+[s] Dopo l'aggiornamento il telefono è {scontento|contento, contrario} di me.
+[s] {Svita|(tu) avvitare, contrario} il coperchio: dentro ci sono polvere, un grillo e la garanzia.
+[s] Ha {sconnesso/disconnesso|connettere, contrario (participio)} tutto e finalmente ha sentito gli uccelli.
+[dis] Un video gli insegna a {disfare|fare, contrario} la valigia, mai a farla.
+[dis] Sono così {disordinata|ordinata, contrario} che il computer mi ha chiesto un'altra padrona.
+[dis] È {disonesto|onesto, contrario} dire «ho letto le condizioni».
+[dis] È stato {disattento|attento, contrario} un secondo e ha comprato una gru.
+[dis] Il robot è {disoccupato|occupato = con un lavoro, contrario}: ha già pulito tutto lunedì.
+[in] Un pulsante {inutile|utile, contrario} ma rosso: lo premono tutti.
+[in] Il caffè della macchinetta è {imbevibile|bevibile, contrario}, però parla sei lingue.
+[in] È un robot {impaziente|paziente, contrario}: risponde prima della domanda.
+[in] Il tuo profilo è {irreale|reale, contrario}: sorridi in tutte le foto.
+[in] Ha un segnale {instabile|stabile, contrario}: salta quando passa il tram.
+[ri] {Rifaccio|(io) fare, di nuovo} la foto: avevi gli occhi chiusi e il gatto no.
+[ri] Dopo tre giorni senza telefono ha {riscoperto|scoprire, di nuovo (participio)} sua moglie: simpatica.
+[ri] Ho {riscritto|scrivere, di nuovo (participio)} la password così spesso che ora è una poesia.
+[ri] {Ripartiamo|(noi) partire, di nuovo} da zero: dov'è il tasto di accensione?
+[ri] Mi hanno {rispedito|spedire, di nuovo o indietro (participio)} il pacco con dentro il corriere.
+[stra] Il cellulare di mio nonno è {stravecchio|vecchio, moltissimo}, ma ci pianta i chiodi.
+[stra] Siamo {straconvinti|convinti, moltissimo} che la stampante ci odi.
+[stra] Quel gioco è {strafamoso|famoso, moltissimo}, lo conosce anche il parroco, livello nove.
+[stra] Il negozio era {strapieno|pieno, moltissimo} di gente che guardava e di telefoni che ascoltavano.
+[stra] Dopo dieci ore di schermo ero {stracotta/stracotto|cotta, moltissimo} come un brasato.
+[pre] Mai {sottovalutare|valutare, troppo poco} una zia con il wifi.
+[pre] Ci hanno avvisati con un {preavviso|avviso, prima} di tre minuti: addio, corrente.
+[pre] Quell'assistente vocale è {antipatico|simpatico, contrario con anti-}: corregge i congiuntivi.
+[pre] Le password le conserva nel {sottoscala|sotto la scala: una parola sola}, in un vaso.
+[pre] Ha comprato un {antivirus|contro i virus: una parola sola} e adesso starnutisce lui.
+
+### Ripasso
+[85.breve] L'{acquisto|acquistare} del robot è stato votato in famiglia, il cane era contrario.
+[85.zione] La {spiegazione|spiegare} del nonno: «Schiaccia tutto finché ride».
+[84.via] Non buttare {via|lontano} i vecchi cavi: nessuno sa perché, ma non farlo.
+[83.anc] Non ho {ancora|fino a adesso no} capito dove finiscono le foto cancellate.
+[80.ver] Dice che lavora al computer, {in realtà|la verità è diversa|veramente/invece} pota un bonsai virtuale.
+[74.inv] {Invece di|= al posto di} rispondere, manda la faccina che pensa.
+[66.cui] La password {con cui|preposizione + relativo breve} entro è il nome del pesce, tutti lo sanno.
+[37.neg] {Non toccare|(tu) non toccare} lo schermo con il gelato!
+
+## Parole: La tecnologia
+sotto: Hai provato a spegnere e riaccendere?
+
+### Elenco
+la tastiera | keyboard | nome | Del computer e del pianoforte. *Il tasto* è uno solo.
+il caricabatterie | charger | nome | Uguale al plurale. Ce n'è sempre uno in meno delle persone.
+scaricare | to download; to unload; to run down | verbo | Il contrario di *caricare*: un file, un camion. *Il telefono è scarico.*
+aggiornare | to update | verbo | *Aggiornare il sistema*. *Tenersi aggiornati* = leggere le notizie.
+navigare | to browse, to sail | verbo | In mare o in rete. *Il navigatore* ti porta nel campo sbagliato.
+salvare | to save (a file; a life) | verbo | *Salvare un documento, un naufrago*. I soldi si *risparmiano*.
+il dispositivo | device | nome | Un telefono, un tablet, un orologio che ti giudica.
+la cartella | folder; schoolbag | nome | Sul computer, e una volta sulle spalle. *La cartella clinica* è del medico.
+la connessione | connection | nome | *La connessione è lenta*. Il verbo: *connettersi*.
+impostare | to set up, to configure | verbo | *Le impostazioni* = la pagina dove non si trova mai niente. Anche *impostare una lettera* = metterla nella buca.
+dipendente da | addicted to, dependent on | aggettivo | *Dipendente **dal** telefono*. Come nome: *un dipendente* = uno che lavora per una ditta.
+la rete | network; net; goal | nome | Internet, quella dei pescatori, e il gol: *Rete!*
+
+### Testo: Una giornata senza schermo
+Tredici volte l'ora: tanto spesso una persona guarda il telefono, secondo la persona che guardava me. || Thirteen times an hour: that's how often a person looks at their phone, according to the person who was watching me.
+Così ho deciso. Un giorno intero senza *dispositivi=il dispositivo*. Ecco com'è andata. || So I made up my mind. One whole day without devices. Here's how it went.
+
+= Ore 7 || 7 a.m.
+Non suona la sveglia, perché la sveglia era il telefono. Mi alzo alle dieci. || The alarm doesn't ring, because the alarm was the phone. I get up at ten.
+
+= Ore 11 || 11 a.m.
+Voglio scrivere una lettera. Con la penna: la mia mano cerca la *tastiera=la tastiera* e il tasto per tornare indietro. || I want to write a letter. By hand: my fingers look for the keyboard and the undo key.
+La grafia è illeggibile, come se l'avesse fatta un ragno. || My handwriting is illegible, as if a spider had done it.
+
+= Ore 14 || 2 p.m.
+Mi perdo. Senza il navigatore devo chiedere a un essere umano. || I get lost. Without satnav I have to ask a human being.
+L'essere umano mi racconta di suo figlio, *dipendente dal=dipendente da* videogiochi, e mi offre un caffè. || The human being tells me about their son, who's addicted to video games, and buys me a coffee.
+
+= Ore 17 || 5 p.m.
+Nessuna *connessione=la connessione*, nessuna *cartella=la cartella* da *salvare*, niente da *scaricare* e niente da *aggiornare*. || No connection, no folder to save, nothing to download and nothing to update.
+Guardo una formica per venti minuti. Ha un carattere impossibile. || I watch an ant for twenty minutes. It has an impossible temper.
+
+= Ore 21 || 9 p.m.
+Leggo. Non *navigo=navigare*: affondo, ed è bellissimo. || I read. I don't surf: I sink, and it's wonderful.
+
+= Il giorno dopo || The next day
+Ritrovo il *caricabatterie=il caricabatterie*, riaccendo tutto: duecento messaggi, nessuno importante. || I dig out the charger and switch everything back on: two hundred messages, none of them important.
+Ho *impostato=impostare* un limite di un'ora al giorno. || I've set a limit of one hour a day.
+Poi sono entrata in *rete=la rete* per raccontarlo a tutti. || Then I went online to tell everyone about it.
+
+### Scelte
+[salvare] Prima di chiudere, ricordati di ___ il documento. | salvare | risparmiare ; mantenere ; guardare || *Salvare* un file. *Risparmiare* è per i soldi. «Guardar» è spagnolo!
+[scaricare] Il telefono è ___, parla in fretta! | scarico | vuoto ; scarso ; scaricatore || *Scarico* = senza batteria. *Lo scaricatore* lavora al porto.
+[dipendente da] Mio figlio è dipendente ___ videogiochi, io dal cioccolato. | dai | ai ; dei ; coi || *Dipendente **da***, *indipendente **da***.
+[la rete] Palla al centro, tiro... ___! | rete | retta ; rata ; ratto || *Rete!* = gol. *La rata* si paga ogni mese.
+[navigare] Passa le notti a navigare ___ internet, di giorno affonda. | su | a ; di ; al || *Navigare su internet, in rete*.
+[il dispositivo] Spegnete tutti i dispositivi ___, compreso il nonno. | elettronici | elettrizzati ; eletti ; elettorali || *Elettorale* è del voto. *Elettrizzato* = pieno di entusiasmo.
+[la tastiera] Premi un ___ qualsiasi. Non quello! | tasto | testo ; gusto ; tastiera || *La tastiera* ha tanti *tasti*.
+[impostare] Hai ___ la sveglia? Domani si parte alle quattro. | impostato | imposto ; imparato ; importato || *Imposto* viene da *imporre*. *Le imposte* sono tasse, o finestre.
+[la cartella] Ho perso la cartella «Foto»: era nella ___ «Cose». | cartella | cartina ; carta ; cartolina || *La cartina* è una mappa, *la cartolina* arriva dal mare.
+[aggiornare] Mi tieni ___ sul matrimonio? Voglio i dettagli. | aggiornata | giornaliera ; aggiunta ; aggiustata || *Tenere aggiornato qualcuno* = dargli le ultime notizie.
+
+### Frasi
+[la tastiera] Tra i tasti della {tastiera|keyboard} vivono i miei ultimi dodici pranzi.
+[il caricabatterie] Chi ha preso {il caricabatterie|the charger}? Silenzio. Il cane guarda altrove.
+[scaricare] {Ho scaricato|to download} un'applicazione per usare meno applicazioni.
+[aggiornare] Il frigorifero {si aggiorna|to update} di notte, sento che ride.
+[navigare] {Naviga|to browse, to sail} in rete da vent'anni e soffre ancora il mare.
+[salvare] {Hai salvato|to save} il lavoro? Questo silenzio non mi piace.
+[il dispositivo] Il {dispositivo|device} più intelligente della casa è il cucchiaio.
+[la cartella] In una {cartella|folder} chiamata «tasse» nasconde le foto di quando era biondo.
+[la connessione] La {connessione|connection} è buona solo nel pollaio.
+[impostare] {Ha impostato|to set} il telefono in finlandese e adesso vive così.
+[dipendente da] È {dipendente dal|addicted to} caffè, il caffè sta bene.
+[la rete] Il ragno controlla {la rete|the net, web} ogni mattina, come mio cugino.
+
+### Riserva
+[la tastiera] Il gatto ha dormito sulla {tastiera|keyboard} e ha comprato una barca.
+[la tastiera] Pulisce {la tastiera|the keyboard} con il pennello da barba.
+[il caricabatterie] In vacanza dimentica i figli ma mai {il caricabatterie|the charger}.
+[il caricabatterie] Abbiamo nove {caricabatterie|chargers} e nessuno va bene.
+[scaricare] {Scaricavano|to unload} i camion cantando, i frigoriferi in coro.
+[scaricare] La batteria {si scarica|to run down} proprio quando dico «ti amo».
+[aggiornare] La nonna {aggiorna|to update} il quaderno delle nascite, dei morti e dei debiti.
+[aggiornare] {Aggiornami|(tu) to update + me} quando la capra partorisce.
+[navigare] {Navigavano|to sail} seguendo le stelle, oggi ci perdiamo al centro commerciale.
+[navigare] Chi {naviga|to sail} senza meta trova sempre un'isola, o la pubblicità.
+[salvare] Un bagnino {ha salvato|to save} il materassino, il turista nuotava benissimo.
+[salvare] {Salva|(tu) to save} due posti in prima fila, porto i pomodori.
+[il dispositivo] Questo {dispositivo|device} misura il sonno, svegliandoti per dirtelo.
+[il dispositivo] Tutti {i dispositivi|the devices} sono connessi, tranne i miei figli.
+[la cartella] Nella {cartella|schoolbag} di mio padre c'erano un libro, una rana e il pane.
+[la cartella] La {cartella|folder} è vuota, come promesso dal consulente.
+[la connessione] Senza {connessione|connection} abbiamo giocato a carte, e ho perso la casa.
+[la connessione] Durante la videochiamata è caduta {la connessione|the connection}, proprio sul nome dell'amante.
+[impostare] {Imposta|(tu) to set} il timer: le uova non perdonano.
+[impostare] Il forno era {impostato|to set} su «luna di miele».
+[dipendente da] La città è {dipendente dal|dependent on} turismo e dal gelato.
+[dipendente da] Sono {dipendenti dai|addicted to} saldi, li ho visti tremare a gennaio.
+[la rete] Il portiere guarda {la rete|the net}: c'è un buco, ed è il suo futuro.
+[la rete] Nella {rete|net} dei pescatori: tre triglie e un telefono che suona.
+
+### Ripasso
+[85.il genio] Un {genio|genius} dell'informatica che non sa aprire l'ombrello.
+[82.al passo coi tempi] Il mio telefono non è {al passo coi tempi|up to date}: ha i tasti.
+[79.risolvere] {Ho risolto|to solve} il problema togliendo la spina.
+[77.origliare] Il telefono {origlia|to eavesdrop}: ho detto «gatto» e mi vende croccantini.
+[72.l'operatore] L'{operatore|(call-centre) agent} mi ha chiesto se il computer respira.
+[33.lo schermo] Lo {schermo|screen} è rotto, ma si vede ancora mia zia.
