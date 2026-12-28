@@ -1,0 +1,199 @@
+# Giorno 79
+img: cannolo
+minuti: 30
+
+## Grammatica: Mica, neanche, affatto
+sotto: Tutti i modi di dire no
+
+### Regola
+### La doppia negazione è obbligatoria
+Se *niente, nessuno, mai, neanche* vengono **dopo** il verbo, prima serve ***non***:
+
+- ***Non** ho visto **nessuno**.* — ***Nessuno** mi ha visto.* (prima del verbo: senza *non*)
+- ***Non** mangio **mai**.* — ***Non** c'è **niente**.*
+
+Come in spagnolo. In inglese no: «I haven't seen anybody».
+
+*Nessuno* è sempre **singolare**: *nessun amico, nessuna amica*, e segue l'articolo *un*: *nessun**o** studente*.
+---
+### Neanche, nemmeno, neppure
+Sono uguali: «not even» e «tampoco».
+
+- ***Non** ha salutato **neanche** me.* — ***Neanche** Ugo lo sa.*
+- *Non mi piace. — **Neanche a me**.* / *Non vengo. — **Neanch'io**.* (non ~~anche io no~~)
+
+*Non solo… ma anche*; *né… né*: ***Non** bevo **né** vino **né** birra.*
+---
+### Mica, affatto, per niente, più
+| | |
+|---|---|
+| ***mica*** (parlato) | smentisco quello che pensi: ***Non** sono **mica** arrabbiata.* |
+| ***Mica** hai visto le chiavi?* | domanda gentile, spero di sì |
+| ***affatto, per niente*** | zero: *Non è **affatto** vero. Non mi piace **per niente**.* |
+| ***non… più*** | «ya no», «no longer»: *Non lavora **più** qui.* |
+| ***non… ancora*** | «todavía no»: *Non è **ancora** arrivato.* |
+
+> ***Affatto*** da solo è ambiguo: *Ti disturbo? — **Affatto!*** = no, per niente. Ma *è affatto diverso* (antico) = del tutto. ***Niente affatto!*** non lascia dubbi.
+
+### Punti
+doppia: *Non* + verbo + ***niente, nessuno, mai***; prima del verbo, senza *non*.
+ness: ***Nessuno*** si comporta come *uno*: *nessun reclamo, nessuna risposta*; sempre singolare.
+neanche: ***Neanche, nemmeno, neppure***: *neanch'io, neanche a me*.
+ne: ***Né… né***.
+mica: ***Mica*** = non è come pensi; ***affatto, per niente*** = zero.
+piu: ***Non… più*** = prima sì, adesso no; ***non… ancora*** = fino a adesso no.
+
+### Frasi
+[doppia] La lavatrice ballava, ma {nessuno|non una persona} l'aveva invitata.
+[ness] Ho mandato sei lettere e {nessuna|nessuno} risposta è arrivata, nemmeno sbagliata.
+[neanche] Il manuale non lo capisce {neanche/nemmeno/neppure|= perfino lui no} chi l'ha scritto.
+[ne] Non voglio {né} scuse né buoni sconto, voglio il quarto piede del tavolo.
+[mica] Non sono {mica|smentisco quello che pensi|affatto/per niente} venuta a litigare, sono venuta a vincere.
+[piu] L'ombrello funzionava ieri, oggi non si apre {più|prima sì, adesso no}.
+[doppia] Al servizio clienti non risponde {mai|zero volte}: è una leggenda.
+[neanche] «Io non pago.» «{Neanch'io/Nemmeno io/Neanche io/Neppure io/Nemmeno|io + anche + no}.» «Ma Lei è il direttore!»
+[mica] «È soddisfatta?» «Niente {affatto|zero|male}: il frullatore frulla solo se stesso.»
+[piu] Ho ordinato la lampada a marzo e non è {ancora|fino a adesso no|mai} arrivata, vivo a candele.
+[ness] Non c'è {nessun|nessuno} problema, signora: ce ne sono quattro.
+[ne] Il pacco non conteneva né le scarpe {né} il gatto. Dov'è il gatto?
+[doppia] Il commesso mi ha guardata e non ha detto {niente/nulla|zero cose}: ha capito.
+[mica] {Mica|domanda gentile, spero di sì} avete visto il pezzo che manca? È grande come una porta.
+[neanche] «A me questo divano non piace.» «{Neanche/Nemmeno/Neppure|anche + no} a me, ma ci siamo già seduti.»
+[piu] Dopo il terzo reclamo, il tecnico non viene {più|prima sì, adesso no} da solo: porta la madre.
+
+### Riserva
+[doppia] Non ho {mai|zero volte} visto un ferro da stiro con tanta personalità.
+[doppia] {Nessuno|non una persona} legge la garanzia, e la garanzia lo sa.
+[doppia] Dentro la scatola non c'era {niente/nulla|zero cose}, tranne un biglietto: «Buona fortuna».
+[doppia] Quel cane non ascolta {nessuno|zero persone}, solo il frigorifero.
+[doppia] {Niente/Nulla|zero cose} è più triste di un gommone bucato a giugno.
+[ness] {Nessun|nessuno} cliente è uscito felice, uno è uscito senza pantaloni.
+[ness] Non avevo {nessuno|nessuno} scontrino, solo il ricordo.
+[ness] Il direttore non ha dato {nessuna|nessuno} spiegazione, ha dato una caramella.
+[ness] {Nessuna|nessuno} sedia regge mio zio, tranne quella del parroco.
+[ness] Non accettiamo {nessun|nessuno} cambio, soprattutto dei mariti.
+[neanche] Non hanno chiesto {neanche/nemmeno/neppure|= perfino quello no} scusa al mio cactus.
+[neanche] {Neanche/Nemmeno/Neppure|= perfino lui no} il gatto vuole la cuccia che ho comprato.
+[neanche] «Non ho più lo scontrino.» «{Neanch'io/Nemmeno io/Neanche io/Neppure io|io + anche + no}, e lavoro qui.»
+[neanche] Non lo cambio {neanche/nemmeno/neppure|= perfino così no} se piange.
+[neanche] Se non ti piace il viola, non ti piacerà {neanche/nemmeno/neppure|anche + no} il bagno.
+[ne] Quel telefono non chiama {né} riceve: medita.
+[ne] {Né} mio marito né il muro mi hanno dato ragione.
+[ne] Non era né blu {né} verde, era una delusione.
+[ne] Il forno non è {né} elettrico né a gas, è rotto.
+[ne] Non rispondono né al telefono, né alle mail, {né} ai tamburi.
+[mica] Non è {mica|smentisco quello che pensi|affatto/per niente} colpa mia se il tostapane lancia.
+[mica] «Le dispiace aspettare?» «Per {niente|zero cose|nulla}, ho portato la tenda.»
+[mica] Non vorrà {mica|smentisco quello che pensi} dire che il cane è compreso nel prezzo?
+[mica] Le istruzioni in finlandese non mi hanno aiutata {affatto/per niente|zero}, erano poetiche.
+[mica] Non sono {mica|smentisco quello che pensi|affatto/per niente} nata ieri: l'altro ieri, forse.
+[piu] Non compro {più|prima sì, adesso no} niente dopo mezzanotte. L'aspirapolvere mi guarda.
+[piu] Il negozio dove l'ho preso non esiste {più|prima sì, adesso no}: c'è un sushi, molto gentile.
+[piu] Non ho {ancora|fino a adesso no|mai} finito di montarlo e il bambino va già all'università.
+[piu] Non si sono {ancora|fino a adesso no|mai} accorti che la maglietta è al contrario.
+[piu] Lei non è {più|prima sì, adesso no} una cliente, ormai è una di famiglia.
+
+### Ripasso
+[78.fut] «Arriverà domani.» Avevano detto che {sarebbe arrivato|(lui) arrivare} il giorno dopo. Quale?
+[78.impf] «Non è rotto, è timido.» Il commesso ha detto che il frigorifero non {era|essere} rotto, ma timido.
+[77.stesso] La ditta dice {di aver spedito/di avere spedito|di + spedire, prima} il pacco, ma non dove.
+[76.pert] Il prodotto è esploso; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} non lo consigliamo.
+[74.epp] Il trapano è nuovo, {eppure|è strano|ma/però/tuttavia} fa il verso della mucca.
+[69.farsi] {Mi sono fatta/Mi sono fatto|(io) farsi (passato prossimo)} sostituire la sedia: adesso ne ho due rotte.
+[61.vorr] Vorrei che qualcuno mi {ridesse|ridare} i soldi, o almeno la fiducia.
+[36.glie] Lo scontrino? {Gliel'ho|a Lei + lo scontrino + (io) avere} già dato, l'ha mangiato.
+
+## Parole: Il reclamo
+sotto: «Vorrei parlare con il responsabile»
+
+### Elenco
+il reclamo | complaint | nome | *Fare un reclamo, presentare un reclamo*. *Reclamare* è il verbo.
+difettoso | faulty, defective | aggettivo | Da *difetto*. In spagnolo «defectuoso».
+la garanzia | guarantee, warranty | nome | *Essere in garanzia*. Finisce sempre il giorno prima.
+sostituire | to replace | verbo | Con *-isc-*: *sostituisco*. *Sostituire A **con** B*.
+il responsabile | manager, person in charge | nome | Come aggettivo lo conosci già. *Vorrei parlare con il responsabile!*
+funzionare | to work (of a thing) | verbo | Una macchina *funziona*, una persona *lavora*. In inglese «work» fa tutto.
+essere stufo di | to be fed up with | espressione | *Sono stufa **di** aspettare*. *La stufa*, invece, riscalda.
+lamentarsi di | to complain about | verbo | *Si lamenta **del** servizio **con** il direttore.*
+la consegna | delivery | nome | *Consegnare* un pacco, un compito. *Consegna a domicilio*.
+pretendere | to demand, to expect | verbo | *Pretendo le scuse!* Falso amico: «to pretend» = *fare finta*. Participio *preteso*.
+la pazienza | patience | nome | *Perdere la pazienza*. *Pazienza!* = non fa niente, va bene così.
+risolvere | to solve | verbo | *Risolvere un problema*. Participio *risolto*.
+
+### Testo: La lavatrice innamorata
+@Cliente: Buongiorno. Vorrei fare un *reclamo=il reclamo*. || Good morning. I'd like to make a complaint.
+@Commesso: Prego. Che cosa non *funziona=funzionare*? || Go ahead. What isn't working?
+@Cliente: La lavatrice. Durante la centrifuga attraversa il bagno e si appoggia alla porta della vicina. || The washing machine. During the spin it crosses the bathroom and leans on the neighbour's door.
+@Commesso: Forse è *difettosa=difettoso*. O socievole. || Perhaps it's faulty. Or sociable.
+@Cliente: Non mi prenda in giro. La *consegna=la consegna* è arrivata con tre settimane di ritardo e non l'ha montata nessuno. || Don't make fun of me. The delivery came three weeks late and nobody installed it.
+@Commesso: E chi l'ha montata? || So who installed it?
+@Cliente: Mio cognato. Che non è mica un tecnico, è un tenore. || My brother-in-law. Who isn't a technician, by the way, he's a tenor.
+@Commesso: Ah. Allora la *garanzia=la garanzia* non vale. || Ah. Then the warranty isn't valid.
+@Cliente: Come, non vale? *Sono stufa di=essere stufo di* sentire scuse! *Pretendo=pretendere* di parlare con il *responsabile=il responsabile*. || What do you mean, not valid? I'm fed up with hearing excuses! I demand to speak to the manager.
+@Responsabile: Eccomi. Chi *si lamenta=lamentarsi di*? || Here I am. Who's complaining?
+@Cliente: Io. E anche la vicina. || I am. And so is my neighbour.
+@Responsabile: Signora, un po' di *pazienza=la pazienza*. Ha tolto i blocchi da dietro? || Madam, a little patience. Did you take off the transport bolts at the back?
+@Cliente: Quali blocchi? || What bolts?
+@Responsabile: *Risolto=risolvere*. Non serve *sostituirla=sostituire*: basta un cacciavite. || Solved. There's no need to replace it: a screwdriver will do.
+@Cliente: E alla vicina che cosa dico? || And what do I tell my neighbour?
+@Responsabile: Che era solo una fase. || That it was just a phase.
+
+### Scelte
+[funzionare] L'ascensore non ___ da Natale. | funziona | lavora ; agisce ; opera || Le macchine *funzionano*, le persone *lavorano*.
+[essere stufo di] Sono stufa ___ tuoi scherzi! | dei | per ; con ; ai || *Essere stufo **di***.
+[lamentarsi di] Si lamenta sempre ___ rumore, e suona la tromba. | del | sul ; dal ; al || *Lamentarsi **di*** qualcosa ***con*** qualcuno.
+[la pazienza] Ho perso ___ e anche il parcheggio. | la pazienza | il paziente ; la pace ; il passo || *Il paziente* è dal medico.
+[la garanzia] Il telefono è ancora ___ garanzia. | in | a ; di ; con || *Essere in garanzia*.
+[sostituire] Mi hanno sostituito la lampada rotta ___ una più rotta. | con | per ; a ; da || *Sostituire A **con** B*. Non *per*, come in spagnolo.
+[risolvere] Il problema si è ___ da solo: è scappato. | risolto | risoluto ; rivolto ; assolto || *Risoluto* = deciso. *Assolto* = dichiarato innocente.
+[il reclamo] Vorrei ___ un reclamo contro questa sedia. | fare | dare ; mettere ; dire || *Fare un reclamo*, o *presentare un reclamo*.
+[la consegna] La consegna ___ domicilio costa sei euro, l'odio è gratis. | a | in ; al ; di || *Consegna a domicilio*, senza articolo.
+[pretendere] Quando chiedo aiuto in cucina, lui ___ di dormire: russa malissimo. | fa finta | pretende ; attende ; intende || Falso amico! «To pretend» = *fare finta di*. *Pretendere* = volere qualcosa come un diritto.
+
+### Frasi
+[il reclamo] Il mio {reclamo|complaint} è in rima, così lo leggono.
+[difettoso] Un orologio {difettoso|faulty} ha ragione due volte al giorno.
+[la garanzia] La {garanzia|warranty} copre tutto, tranne quello che succede.
+[sostituire] {Hanno sostituito|to replace} il pollo con un altro pollo, identico e più offeso.
+[il responsabile] Il {responsabile|manager} è in ferie, in riunione e in bagno.
+[funzionare] La radio {funziona|to work} solo se la insulti.
+[essere stufo di] {Sono stufa di/Sono stufo di|to be fed up with} trovare rane negli stivali.
+[lamentarsi di] {Si lamenta del|to complain about} caldo con la sciarpa al collo.
+[la consegna] Per {la consegna|the delivery} aspettate tra le otto e venerdì.
+[pretendere] Il gatto {pretende|to demand} la cena alle cinque, con le posate.
+[la pazienza] Ci vuole {pazienza|patience}, disse la lumaca alla fermata.
+[risolvere] Chi {risolve|to solve} questo cruciverba vince un altro cruciverba.
+
+### Riserva
+[il reclamo] L'ufficio {reclami|complaints} è chiuso, mandate un piccione.
+[il reclamo] Ho fatto {un reclamo|a complaint} al mare: troppo sale.
+[difettoso] Mi hanno venduto un cucù {difettoso|faulty}: dice «boh».
+[difettoso] Le scale mobili {difettose|faulty} si chiamano scale.
+[la garanzia] La mia schiena non è più in {garanzia|warranty}.
+[la garanzia] Con {la garanzia|the guarantee} di dieci anni, il materasso vivrà più del canarino.
+[sostituire] Oggi {sostituisco|(io) to replace} il maestro, e i bambini lo sanno.
+[sostituire] Nessuno può {sostituire|to replace} la nonna, infatti la tombola è finita male.
+[il responsabile] «Chi è {il responsabile|the person in charge}?» Tutti hanno indicato la pianta.
+[il responsabile] La {responsabile|(female) manager} ascolta, annuisce e mangia una mela.
+[funzionare] Le diete {funzionano|to work} benissimo sulla carta.
+[funzionare] Se non {funziona|to work}, spegni, riaccendi, piangi, riaccendi.
+[essere stufo di] La statua {è stufa di|to be fed up with} fare la statua.
+[essere stufo di] {Siamo stufi di/Siamo stufe di|to be fed up with} minestra, dissero i gemelli allo zio cuoco.
+[lamentarsi di] Non {lamentarti del/ti lamentare del|(tu) to complain about} freddo, dormi sul frigorifero.
+[lamentarsi di] I turisti {si lamentano delle|to complain about} rovine: sono rotte.
+[la consegna] La {consegna|delivery} è gratuita, il ritiro del pianoforte vecchio no.
+[la consegna] Alla {consegna|handing in} dei compiti mancava solo il mio, e il gatto era sazio.
+[pretendere] Non {pretendo|to expect, to demand} la luna: mi basta il parcheggio.
+[pretendere] La cliente {ha preteso|to demand} le scuse anche dalla lavatrice.
+[la pazienza] «{Pazienza|Never mind}!» dice, e rompe un altro piatto.
+[la pazienza] Il pescatore ha {la pazienza|the patience}, il pesce ha l'orologio.
+[risolvere] {Abbiamo risolto|to solve} il caso: il ladro di calzini era la lavatrice.
+[risolvere] Un tè non {risolve|to solve} niente, ma almeno scalda.
+
+### Ripasso
+[78.fare una domanda] Posso {fare una domanda|to ask a question}? Perché ci sono sei viti in più?
+[77.farsi gli affari propri] Il commesso si {fa gli affari propri/fa gli affari suoi|to mind one's own business}, dietro il cartello.
+[72.restare in attesa] {Restiamo in attesa|to wait, to hold} dal giorno in cui è nato mio figlio.
+[66.il marchio] Il {marchio|brand} è italiano, la vite è marziana.
+[46.aggiustare] Mio nonno {aggiusta|to repair} tutto con lo spago e le parolacce.
+[7.lo scontrino] Senza {scontrino|receipt} non cambio niente, nemmeno idea.

@@ -1,0 +1,200 @@
+# Giorno 73
+img: ribollita
+minuti: 30
+
+## Grammatica: Siccome, poiché, perciò
+sotto: Dire perché, e che cosa succede dopo
+
+### Regola
+### La causa: prima o dopo?
+| | |
+|---|---|
+| Causa **prima** della frase principale | ***Siccome** ho fame, mangio.* Anche *poiché, dato che, visto che*. |
+| Causa **dopo** | *Mangio **perché** ho fame.* |
+
+Non si comincia con *perché* per spiegare: ~~Perché ho fame, mangio~~. In spagnolo «como tengo hambre, como»: in italiano *come* **no** → ***siccome***.
+
+*Poiché* è più scritto, *siccome* più parlato. Verbo all'**indicativo**.
+---
+### Causa + nome
+- ***A causa di*** (cose brutte): *A causa **del** freddo…*
+- ***Grazie a*** (cose belle): *Grazie **alla** nonna…*
+- ***Per***: *Ho pianto **per** la gioia.*
+- ***Dato, visto*** + nome, con l'**accordo**: ***Data l'ora**, **visti i prezzi**, **viste le circostanze***.
+
+Anche ***per* + infinito passato**: *Sta male **per aver mangiato** troppo.*
+---
+### La conseguenza
+- ***Perciò, quindi, dunque, così, per questo***: *Ho fame, **quindi** mangio.* Attenzione all'accento: *perciò*.
+- ***Tanto, così, talmente… che***: *Ho mangiato **così** tanto **che** non mi alzo.*
+- ***Troppo… per*** + infinito: *È **troppo** buono **per** lasciarlo.*
+
+> «Por eso» = ***per questo***. «Entonces» = ***allora, quindi***.
+
+### Punti
+sicc: Causa **prima**: ***siccome, poiché, dato che, visto che***.
+per: Causa **dopo**: ***perché***.
+caus: ***A causa di*** + nome (brutto), ***grazie a*** + nome (bello).
+dato: ***Dato, visto*** + nome: si accordano: *data l'ora, visti i prezzi*.
+perc: Conseguenza: ***perciò, quindi, così, per questo***.
+tanto: ***Così / tanto… che***; ***troppo… per*** + infinito.
+
+### Frasi
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} il dottore ha vietato i dolci, li mangio al buio.
+[per] Mia nonna vive bene {perché|causa, dopo|poiché/siccome/dato che/visto che} cammina, ride e non legge le etichette.
+[caus] {A causa del|causa brutta + il|per colpa del/per via del} peperone della cena ho sognato un drago fino alle cinque.
+[dato] {Vista|visto} la quantità di aglio, stasera nessun vampiro e nessun fidanzato.
+[perc] Le carote fanno bene agli occhi, {perciò/quindi/dunque/per questo/così|conseguenza|allora} il coniglio non porta gli occhiali.
+[tanto] Il minestrone era così denso {che} il cucchiaio stava in piedi da solo.
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} l'insalata mi mette tristezza, ci aggiungo un pollo.
+[caus] {Grazie alla|causa bella + la} dieta della vicina, sono ingrassata solo io.
+[dato] {Dati|dato} i risultati, il nutrizionista ha chiesto un nutrizionista.
+[tanto] Quel broccolo è troppo bello {per} mangiarlo: gli ho dato un nome.
+[per] Non compro patatine {perché|causa, dopo|poiché/siccome/dato che/visto che} poi le finisco in macchina, da ferma.
+[perc] Ho saltato la colazione, {perciò/quindi/dunque/per questo/così|conseguenza|allora} a mezzogiorno ho morso il tavolo.
+[caus] È tornato in forma {grazie ai|causa bella + i} sei piani senza ascensore.
+[dato] {Viste|visto} le analisi, il medico mi ha tolto il sale e il sorriso.
+[tanto] Ha bevuto {così|… che} tanta acqua che quando cammina fa rumore.
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} le mandorle saziano, ne ha mangiate un chilo per sicurezza.
+
+### Riserva
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} piove, la corsa la faccio con gli occhi.
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} il frigorifero era vuoto, abbiamo cenato con le idee.
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} il cavolo puzza, lo cucino quando litigo con i vicini.
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} mio zio è vegetariano, il pesce lo chiama «verdura veloce».
+[sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} non digerisco la cipolla, mi invitano sempre a mangiare la zuppa di cipolle.
+[per] Il nonno mastica ogni boccone trenta volte {perché|causa, dopo|poiché/siccome/dato che/visto che} così evita di parlare.
+[per] Ho comprato la frutta {perché|causa, dopo|poiché/siccome/dato che/visto che} sta bene con le tende.
+[per] Il cuoco è magro {perché|causa, dopo|poiché/siccome/dato che/visto che} conosce la cucina.
+[per] Metto il cioccolato in alto {perché|causa, dopo|poiché/siccome/dato che/visto che} almeno faccio ginnastica.
+[per] Mia figlia non mangia piselli {perché|causa, dopo|poiché/siccome/dato che/visto che} «la guardano».
+[caus] {A causa dello|causa brutta + lo|per colpa dello/per via dello} zucchero, il bambino ha dipinto il cane.
+[caus] {A causa della|causa brutta + la|per colpa della/per via della} nebbia abbiamo raccolto patate al posto dei funghi.
+[caus] {Grazie all'|causa bella + l'} olio di mia zia anche il pane secco diventa una festa.
+[caus] La gara di torte è finita male {a causa delle|causa brutta + le|per colpa delle/per via delle} vespe.
+[caus] {Grazie agli|causa bella + gli} spinaci non ho più forza di prima, ma ho i denti verdi.
+[dato] {Data|dato} la situazione del frigo, ordiniamo.
+[dato] {Visti|visto} i prezzi delle ciliegie, le compro una alla volta.
+[dato] {Dato|dato} il caldo, il gelato conta come pranzo.
+[dato] {Viste|visto} le zanzare, ceniamo in macchina con i finestrini chiusi.
+[dato] {Data|dato} l'età, il formaggio va trattato con il «Lei».
+[perc] Il caffè non mi fa dormire, {perciò/quindi/dunque/per questo/così|conseguenza|allora} lo bevo in ufficio, senza risultati.
+[perc] La zucca pesava venti chili, {perciò/quindi/dunque/per questo/così|conseguenza|allora} l'abbiamo mangiata fino ad aprile.
+[perc] Odio la palestra, {perciò/quindi/dunque/per questo/così|conseguenza|allora} porto su la spesa due volte.
+[perc] Non c'era più yogurt, {perciò/quindi/dunque/per questo/così|conseguenza|allora} ho parlato con mio marito.
+[perc] Il pesce mi guardava, {perciò/quindi/dunque/per questo/così|conseguenza|allora} ho ordinato la pizza.
+[tanto] La zuppa scottava tanto {che} abbiamo parlato di politica.
+[tanto] Sono {troppo|= più del giusto} stanca per cucinare e troppo affamata per ordinare.
+[tanto] Il limone era così aspro {che} ho visto i miei antenati.
+[tanto] Queste lasagne sono troppo leggere {per} essere di mia suocera.
+[tanto] Prende {così|… che} tanti integratori che non ha più posto per il cibo.
+
+### Ripasso
+[72.cui] Mangia {quello che/ciò che/quel che|la cosa che} vuole e pesa quanto un'idea.
+[72.corte] {Finite|finire} le verdure, il bambino ha chiesto un premio Nobel.
+[71.dopo] Dopo {aver mangiato/avere mangiato|mangiare} sano per tre giorni, ha abbracciato un salame.
+[70.modo] Si dimagrisce {ridendo|ridere}, ma molto lentamente.
+[69.fare] Il finocchio {fa digerire|fare + digerire}, il conto no.
+[67.plur] In questa mensa {si servono|si + servire} due primi e nessuna speranza.
+[58.ind] È vero che le mele {fanno|fare} bene, soprattutto dentro una torta.
+[31.di] Nel frigo c'è qualcosa {di} verde che ieri non era verde.
+
+## Parole: Mangiare sano
+sotto: Il broccolo e altri amici difficili
+
+### Elenco
+i legumi | pulses, legumes | nome | Fagioli, lenticchie, ceci. Falso amico: in francese «légumes» sono le verdure.
+integrale | wholemeal; full | aggettivo | *Pane integrale*. *La versione integrale di un film* = completa.
+la porzione | portion, serving | nome | *Una porzione abbondante*. Quella della nonna vale per tre.
+nutriente | nourishing | aggettivo | *Nutrire* è il verbo. Le uova, il latte, un buon consiglio.
+saltare un pasto | to skip a meal | espressione | *Saltare* anche la corda, la cena, una lezione.
+lo spuntino | snack | nome | *Fare uno spuntino*. Quello dei bambini al pomeriggio è *la merenda*.
+digerire | to digest | verbo | *Non lo digerisco* si dice anche di una persona.
+di stagione | in season | espressione | *Frutta di stagione*. A gennaio le fragole vengono da lontano, e lo sanno.
+fritto | fried | aggettivo | Da *friggere*. *Sono fritto!* = sono nei guai.
+fare bene a | to be good for | espressione | *Fa bene **alla** salute*. Il contrario: *fare male a*.
+biologico | organic; biological | aggettivo | *Verdura biologica*, o *bio*. Non «organico», come in inglese.
+la carenza | deficiency, lack | nome | *Una carenza **di** ferro, di affetto, di parcheggi*.
+
+### Testo: Cinque regole che la nonna conosceva già
+La scienza ha studiato per anni la nostra tavola ed è arrivata a una conclusione: aveva ragione tua nonna. || Science has studied our table for years and reached a conclusion: your grandmother was right.
+
+= Uno || One
+Non *saltare i pasti=saltare un pasto*. Chi non pranza, alle sei mangia anche la sedia. || Don't skip meals. If you don't have lunch, by six you'll be eating the chair too.
+Meglio uno *spuntino=lo spuntino*: un frutto, due noci, un pezzo di pane *integrale*. || A snack is better: a piece of fruit, two walnuts, a slice of wholemeal bread.
+
+= Due || Two
+I *legumi=i legumi* *fanno bene=fare bene a* a tutti: al cuore, al portafoglio e alla terra. || Pulses are good for everyone and everything: the heart, the wallet and the earth.
+Sono così *nutrienti=nutriente* che si chiamavano «la carne dei poveri». || They're so nourishing that they used to be called «the poor man's meat».
+
+= Tre || Three
+Compra frutta *di stagione*. *Biologica=biologico* se puoi, storta se la trovi: il sapore non guarda l'aspetto. || Buy fruit in season. Organic if you can, wonky if you find it: flavour doesn't care about looks.
+
+= Quattro || Four
+Guarda la *porzione=la porzione*, non solo il piatto. || Look at the portion, not just the dish.
+Il *fritto* non è un peccato: è un giorno di festa. Siccome la festa è una, il fritto pure. || Fried food isn't a sin: it's a holiday. And since there's only one holiday, one fry-up will do.
+
+= Cinque || Five
+Mangia con qualcuno. Si *digerisce=digerire* meglio, a meno che non si parli di eredità. || Eat with someone. You digest better, unless you're talking about inheritance.
+
+E gli integratori? Servono se c'è una *carenza=la carenza*, e questo lo decide il medico, non il cugino in palestra. || And supplements? They're useful if there's a deficiency, and that's for the doctor to decide, not your cousin at the gym.
+
+### Scelte
+[fare bene a] Camminare fa bene ___ salute. | alla | la ; per la ; della || *Fare bene **a***.
+[fritto] Se mia madre scopre il vaso rotto, sono ___! | fritto | arrosto ; bollito ; crudo || *Essere fritti* = essere nei guai. Bolliti si è solo di stanchezza.
+[integrale] Preferisco il pane ___ a quello bianco. | integrale | intero ; integrato ; interno || *Integrale* = fatto con tutto il grano. *Intero* = non tagliato, come il latte *intero*.
+[digerire] Quel collega proprio non lo ___! | digerisco | mastico ; ingoio ; cucino || *Non digerire* qualcuno = non sopportarlo.
+[saltare un pasto] Chi ___ i pasti poi mangia il doppio. | salta | perde ; scappa ; taglia || *Saltare un pasto*. Il treno invece si *perde*.
+[la carenza] Ha una carenza ___ ferro e di pazienza. | di | in ; del ; a || *Una carenza **di***, senza articolo.
+[di stagione] Compra solo verdura di ___. | stagione | tempo ; mese ; stazione || *Di stagione*: la frutta, e il raffreddore.
+[lo spuntino] Alle undici ___ uno spuntino e una telefonata. | faccio | do ; metto ; tengo || *Fare uno spuntino, fare colazione, fare merenda*.
+[la porzione] Le ___ qui sono abbondanti: portati un amico. | porzioni | pozioni ; proporzioni ; posizioni || *La pozione* è della strega, *la porzione* del cuoco.
+[biologico] Le uova ___ costano di più, e la gallina lo sa. | biologiche | organiche ; biologhe ; logiche || Non ~~organico~~ per il cibo. *La biologa* studia, non fa le uova.
+
+### Frasi
+[i legumi] I {legumi|pulses} costano poco e parlano molto, dopo.
+[integrale] Il riso {integrale|wholemeal, brown} cuoce così piano che finisci un romanzo.
+[la porzione] Una {porzione|portion} di lasagne per la signora, due per la sua coscienza.
+[nutriente] Una colazione {nutriente|nourishing}: uova, pane, e tre notizie buone.
+[saltare un pasto] Se {salti un pasto|to skip a meal}, mia suocera chiama i carabinieri.
+[lo spuntino] Lo {spuntino|snack} di mezzanotte non esiste, se nessuno accende la luce.
+[digerire] Per {digerire|to digest} quel cinghiale ci vogliono due settimane e un amaro.
+[di stagione] I carciofi sono {di stagione|in season}, i sandali no.
+[fritto] {Fritta|fried} è buona anche una ciabatta, dicono in Toscana.
+[fare bene a] Il mare {fa bene ai|to be good for} polmoni e malissimo ai telefoni.
+[biologico] Il miele {biologico|organic} viene da api che non rispondono alle mail.
+[la carenza] Ha {una carenza|a deficiency} di ferro, ma non di opinioni.
+
+### Riserva
+[i legumi] Una zuppa di {legumi|pulses} e la finestra aperta.
+[i legumi] I {legumi|pulses} secchi si mettono in acqua la sera, come i pensieri.
+[integrale] Vuole la pasta {integrale|wholemeal} e poi il tiramisù doppio.
+[integrale] Ho visto la versione {integrale|full} del film: cinque ore di mucche.
+[la porzione] La {porzione|portion} era così piccola che ho cercato gli occhiali.
+[la porzione] Due {porzioni|portions} di patatine, una per me e una per la tristezza.
+[nutriente] Il latte di asina è {nutriente|nourishing}, l'asina è scettica.
+[nutriente] I ceci sono {nutrienti|nourishing} e rotolano sotto il frigo.
+[saltare un pasto] {Ho saltato un pasto|to skip a meal} solo una volta: ero sotto anestesia.
+[saltare un pasto] Mai {saltare un pasto|to skip a meal} prima di un matrimonio, il prete parla molto.
+[lo spuntino] Uno {spuntino|snack} leggero: due arancini.
+[lo spuntino] Ha fatto {uno spuntino|a snack} con le croste del formaggio e il gatto l'ha guardato con rispetto.
+[digerire] {Ho digerito|to digest} tutto, tranne quella frase.
+[digerire] Mio padre {digerisce|to digest} anche i chiodi, mia madre nemmeno le scuse.
+[di stagione] Il raffreddore è {di stagione|in season}, offro io.
+[di stagione] Il fruttivendolo ha solo cose {di stagione|in season}: a febbraio, silenzio.
+[fritto] Pesce {fritto|fried}, un tavolo sul molo, i gabbiani troppo vicini.
+[fritto] Se il capo legge questa mail siamo {fritti|fried (= done for)}.
+[fare bene a] Quella vacanza {ha fatto bene a|to be good for} tutti, soprattutto a chi è rimasto a casa.
+[fare bene a] Cantare {fa bene al|to be good for} cuore, ma chiudi la porta.
+[biologico] Coltiva pomodori {biologici|organic} sul balcone, ne ha tre, si chiamano tutti Ugo.
+[biologico] Con il vino {biologico|organic} il mal di testa è naturale.
+[la carenza] C'è {carenza|lack} di medici e abbondanza di consigli.
+[la carenza] La {carenza|lack} di sonno lo fa salutare gli alberi.
+
+### Ripasso
+[72.il consumo] Il {consumo|consumption} di verdura in casa nostra è affidato al criceto.
+[70.croccante] Un finocchio {croccante|crunchy} e la giornata riparte, con rumore.
+[67.ingrassare] {Sono ingrassato/Sono ingrassata|to put on weight} solo guardando la vetrina.
+[59.arrivare a fine mese] Con quattro figli affamati non {arriviamo a fine mese|to make ends meet}, arriviamo al dieci.
+[30.la dieta] La {dieta|diet} comincia lunedì, e lunedì è festa.
+[6.a stomaco vuoto] Mai fare la spesa {a stomaco vuoto|on an empty stomach}: ho comprato un'oca.

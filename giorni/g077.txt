@@ -1,0 +1,197 @@
+# Giorno 77
+img: spritz
+minuti: 30
+
+## Grammatica: Dice che, digli di
+sotto: Riportare le parole degli altri, al presente
+
+### Regola
+### Quattro modi di riferire
+| Ha detto… | Riferisco |
+|---|---|
+| «Sono stanca.» | *Dice **che è** stanca.* |
+| «Vieni!» | *Dice **di venire**.* / *Dice **che venga**.* |
+| «Vieni?» | *Chiede **se vengo**.* |
+| «Dove abiti?» | *Chiede **dove abito**.* |
+
+«Me dijo que viniera»: in italiano, più semplice, ***mi ha detto di venire***.
+
+*Dire **che*** = informo. *Dire **di*** = ordino, consiglio, prego. Anche *chiedere, consigliare, proibire, ordinare **di***.
+---
+### Cambiano le persone
+Mentre riferisco, chi parla è un altro:
+
+*Ida: «**Ho** perso le **mie** chiavi, **mi** aiuti?»* → *Ida dice che **ha** perso le **sue** chiavi e chiede se **la** aiuto.*
+
+- *questo → **quello***, *qui → **lì***, *venire → **andare***: solo se il luogo è cambiato.
+
+---
+### Dire *di sì*, stessa persona, *dicono che*
+- *Dice **di sì**, dice **di no**, spero **di sì**, credo **di no***. Con *di*!
+- Stesso soggetto, anche l'infinito: *Dice **di essere** stanca* = *dice che (lei) è stanca*. *Dice **di aver** pagato.*
+- ***Dicono che*** + congiuntivo o indicativo: *Dicono che **sia** ricca* (non lo so, lo dicono).
+
+> ***Secondo me, secondo lei***: *Secondo Ida, il gatto è innocente.* Più corto di tutti.
+
+### Punti
+che: Informazione: *dice **che** + indicativo*.
+di: Ordine o consiglio: *dice, chiede, consiglia **di*** + infinito.
+se: Domanda sì/no: *chiede **se***; altre domande: *chiede **dove, chi, perché***.
+pers: Cambiano le persone: *mio → suo, mi → la, ho → ha*.
+si: *Dice **di sì**, spero **di no***.
+stesso: Stesso soggetto: *dice **di essere**, dice **di aver** pagato*.
+
+### Frasi
+[che] La portinaia dice {che} il terzo piano ha un amante. Tutto il piano?
+[di] Mia zia mi dice sempre {di} non raccontare niente, e poi racconta tutto lei.
+[se] La Pina vuole sapere {se} ti sposi, con chi, e perché non con suo nipote.
+[pers] Ugo: «Ho perso la mia parrucca». Ugo dice che {ha perso|(lui) perdere, prima} la sua parrucca.
+[si] «È vero che ha tre mogli?» «Lui dice {di} no, le mogli dicono di sì.»
+[stesso] Il barista dice di {aver visto/avere visto|vedere, prima} tutto, ma era girato di spalle.
+[di] Dille {di} venire subito: qui si parla di lei.
+[che] Raccontano {che} il sindaco balla in cantina, da solo e benissimo.
+[pers] Rita: «Il mio cane non morde». Rita dice che il {suo|aggettivo possessivo} cane non morde. Guarda la mia gamba.
+[se] Mi ha chiesto {perché|la ragione} porto sempre gli occhiali scuri: perché passa lei.
+[si] Il matrimonio è annullato? Spero di {no|il contrario di «sì»}: ho già comprato il cappello.
+[stesso] Sostiene {di essere|di + essere} una contessa, ma stira benissimo.
+[di] Il parroco consiglia {di} non credere alle voci, tranne alla sua.
+[che] Secondo me hanno litigato: lei dice {che} lui russa, lui dice che lei canta.
+[pers] La vicina: «Tu mi devi un uovo!» La vicina dice che io {le devo|(io) dovere + a lei} un uovo.
+[se] Chiedile {se} è incinta. Anzi no, chiedile come sta.
+
+### Riserva
+[che] Il parrucchiere giura {che} il biondo è naturale, di qualcun altro.
+[che] Mia suocera ripete {che} non si immischia, e intanto prende appunti.
+[che] Tutti sanno {che} l'avvocato ha comprato due anelli, uguali.
+[che] Le gemelle dicono {che} non sono state loro, in coro.
+[che] Ti scrivo per dirti {che} la notizia è vera, e che non te l'ho detto io.
+[di] Il medico le ha proibito {di} parlare per tre giorni: il quartiere è preoccupato.
+[di] Mi ha pregato {di} tenere il segreto: l'ho tenuto dieci minuti, un record.
+[di] Dite al nonno {di} abbassare la voce, sta parlando della signora seduta accanto.
+[di] Le hanno chiesto {di} non cantare al funerale, e lei ha capito «di cantare».
+[di] Ordina al cane {di} sedersi, e si siedono tutti gli ospiti.
+[se] La postina chiede {se} la lettera era una dichiarazione o una multa.
+[se] Vogliono sapere {quanto|la quantità} ho pagato la borsa: ho detto la metà.
+[se] Domanda a tua cugina {se} viene da sola o con quel tipo delle anguille.
+[se] Nessuno mi chiede mai {come|in che modo} sto, solo con chi.
+[se] Si chiedono tutti {dove|il luogo} va ogni giovedì con quella valigia.
+[pers] Lia: «Non sopporto mia cognata». Lia dice che non sopporta {sua|aggettivo possessivo} cognata, che è mia sorella.
+[pers] Nino: «Mi piacciono le lumache». Nino dice che {gli piacciono|a lui + piacere} le lumache. Vive.
+[pers] I vicini: «Vendiamo la casa». I vicini dicono che {vendono|(loro) vendere} la casa. Finalmente.
+[pers] Anna: «Mi hanno rubato i nani». Anna dice che {le hanno|a lei + avere (loro)} rubato i nani.
+[pers] Lui: «Vi vedo sempre alla finestra». Lui dice che {ci|noi} vede sempre alla finestra. Quindi guarda.
+[si] «Hanno divorziato?» «Il giornalaio crede di {sì|il contrario di «no»}, il fornaio di no.»
+[si] Le ho chiesto se la torta era sua e ha risposto {di} sì, ma aveva lo scontrino in mano.
+[si] Se ti chiedono se c'ero, tu di' {di} no.
+[si] «Lo sanno tutti?» «Temo di {sì|il contrario di «no»}, c'era mia zia.»
+[si] Ha detto di {no|il contrario di «sì»} tre volte e di sì una, ma al prete.
+[stesso] Dice di {non sapere|non + sapere} niente: ne parla da due ore.
+[stesso] La signora afferma di {essere uscita|uscire (lei), prima} solo per il cane. Non ha un cane.
+[stesso] Mio cognato racconta di {aver pescato/avere pescato|pescare, prima} un tonno, in piscina.
+[stesso] Lo zio pretende {di avere|di + avere} ragione anche nel sonno.
+[stesso] Prometto {di non dire|di + non + dire} niente a nessuno, tranne alla Carla.
+
+### Ripasso
+[76.ord] {Innanzitutto/Prima di tutto/In primo luogo|primo punto} non l'ha detto a me, l'ha detto alla parete.
+[75.app] «È un segreto!» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}, raccontami.»
+[74.mentre] Lei parla, {mentre|contrasto fra due frasi|invece/ma/e} lui conta le olive.
+[73.per] Lo so {perché|causa, dopo|poiché/siccome/dato che/visto che} l'ho letto sulle labbra, attraverso il binocolo.
+[67.pron] Di quella storia {se ne|di quella storia + si} parla da Pasqua.
+[65.cui] La signora {di cui|preposizione + relativo} parlavamo è dietro di te.
+[62.dub] Dubito che il notaio {abbia|avere} davvero un coccodrillo.
+[44.irr] {Di'/Dì|(tu) dire, imperativo} la verità: l'hai detto anche al macellaio?
+
+## Parole: Pettegolezzi
+sotto: Io non dico niente, però…
+
+### Elenco
+spettegolare | to gossip | verbo | *Il pettegolezzo* lo conosci già. Chi lo fa è *pettegolo, pettegola*.
+la voce | rumour; voice | nome | *Corre voce che…* + congiuntivo. *Voci di corridoio* = pettegolezzi d'ufficio.
+il segreto di Pulcinella | open secret | espressione | Un segreto che sanno tutti. Pulcinella è la maschera di Napoli.
+l'amante | lover | nome | *L'amante* di una persona sposata. Senza scandalo: *amante della musica*.
+acqua in bocca! | keep it to yourself! | espressione | Letteralmente: tieni l'acqua in bocca, così non parli.
+farsi gli affari propri | to mind one's own business | espressione | *Fatti gli affari tuoi!* Più forte: *i fatti tuoi*.
+sparlare di | to speak ill of | verbo | *Sparlare **di** qualcuno*, di solito quando è appena uscito.
+separarsi | to separate, to split up | verbo | *Si sono separati.* Il nome: *la separazione*. Poi viene *il divorzio*.
+curioso | curious; nosy | aggettivo | *Sono curiosa **di** sapere*. *La curiosità*.
+lo scandalo | scandal | nome | *Fare scandalo*. In un paese basta un cappello.
+origliare | to eavesdrop | verbo | Ascoltare di nascosto, con l'orecchio sulla porta.
+inventarsi | to make up | verbo | *Si è inventato tutto.* Con *si* è più da bugiardo che da inventore.
+
+### Testo: Al bar, ore 10:40
+@Loredana: Io non *spettegolo=spettegolare*, lo sai. Però siediti. || I don't gossip, you know that. But sit down.
+@Mirella: Dimmi che è sul farmacista. || Tell me it's about the chemist.
+@Loredana: Corre *voce=la voce* che *si separino=separarsi*. || Rumour has it they're splitting up.
+@Mirella: No! E chi te l'ha detto? || No! Who told you?
+@Loredana: La Gina. Dice che lui dorme sul divano e che lei ha comprato una valigia. || Gina. She says he's sleeping on the sofa and that she's bought a suitcase.
+@Mirella: Allora c'è un'*amante=l'amante*! || Then there's a lover!
+@Loredana: *Acqua in bocca=acqua in bocca!*! Pare che sia la maestra di tango. || Not a word! Apparently it's the tango teacher.
+@Mirella: Che *scandalo=lo scandalo*. E tu come lo sai? || What a scandal. And how do you know?
+@Loredana: Non *origliavo=origliare*, eh. Passavo, e la porta era sottile. || I wasn't eavesdropping, mind. I was walking past, and the door was thin.
+@Mirella: Non è bello *sparlare di* chi non c'è. || It isn't nice to speak ill of someone who isn't here.
+@Loredana: Giusto. Aspettiamo che arrivi e poi continuiamo. || You're right. Let's wait till he gets here and then carry on.
+@Farmacista: Buongiorno, signore. *Curiose=curioso*? || Good morning, ladies. Curious?
+@Mirella: Noi? Ci *facciamo gli affari nostri=farsi gli affari propri*. || Us? We mind our own business.
+@Farmacista: Allora ve lo dico io: per i nostri trent'anni prendiamo lezioni di tango e andiamo a Buenos Aires. Il divano è per la schiena. || Then I'll tell you myself: for our thirtieth anniversary we're taking tango lessons and going to Buenos Aires. The sofa is for my back.
+@Loredana: Lo dicevo io! Gina *si inventa=inventarsi* tutto. || Just what I said! Gina makes everything up.
+@Farmacista: La Gina? Ma se in paese è il *segreto di Pulcinella=il segreto di Pulcinella*! || Gina? But the whole village knows!
+
+### Scelte
+[la voce] Corre ___ che il circo cerchi un contabile. | voce | parola ; suono ; gola || *Corre voce che* + congiuntivo.
+[farsi gli affari propri] Fatti gli affari ___! | tuoi | propri ; tua ; miei || Con il *tu*: *fatti gli affari **tuoi***. *Propri* solo con *ognuno, chi, si*.
+[acqua in bocca!] Acqua in ___, è una sorpresa! | bocca | gola ; lingua ; denti || *Acqua in bocca!* = non dirlo a nessuno.
+[sparlare di] Sparla sempre ___ colleghi, soprattutto alla macchinetta. | dei | ai ; con i ; sui || *Sparlare **di***.
+[lo scandalo] Il suo cappello ha ___ scandalo. | fatto | messo ; preso ; detto || *Fare scandalo*, o *dare scandalo* nella lingua della parrocchia.
+[inventarsi] Non è vero, te lo sei ___! | inventato | scoperto ; trovato ; costruito || *Inventarsi* una scusa. *Scoprire* = trovare qualcosa che c'era già.
+[il segreto di Pulcinella] Lo sanno tutti: è il segreto di ___. | Pulcinella | Pinocchio ; Arlecchino ; Colombina || *Arlecchino* e *Colombina* sono altre maschere, *Pinocchio* dice bugie, non segreti.
+[curioso] Sono curiosa ___ vedere la sua faccia. | di | a ; per ; da || *Curioso **di*** + infinito.
+[separarsi] Dopo vent'anni si sono ___: lui tiene il cane, lei il telecomando. | separati | sparati ; spariti ; preparati || *Sparati* fa male, *spariti* fa mistero.
+[l'amante] È un grande ___ della musica, soprattutto se suona un altro. | amante | amabile ; amato ; innamorato || *Amante **della** musica*, *innamorato **della** cantante*.
+
+### Frasi
+[spettegolare] Il cane ascolta, il pappagallo {spettegola|to gossip}.
+[la voce] Corre {voce|rumour} che la statua abbia mosso un piede.
+[il segreto di Pulcinella] La festa a sorpresa è {il segreto di Pulcinella|an open secret}: ha già scelto lui la torta.
+[l'amante] Nell'armadio non c'era {l'amante|the lover}, c'era l'idraulico. In smoking.
+[acqua in bocca!] Il regalo è un'oca: {acqua in bocca|keep it to yourself}!
+[farsi gli affari propri] {Fatti gli affari tuoi|(tu, imperative) to mind one's own business}, disse, e poi mi raccontò i suoi.
+[sparlare di] {Sparlano di|to speak ill of} tutti, con grande giustizia.
+[separarsi] {Si sono separati|to split up} il pepe e il sale: erano una coppia storica, in ceramica.
+[curioso] È così {curiosa|nosy} che sa anche che cosa sogno.
+[lo scandalo] Uno {scandalo|scandal} in canonica: la perpetua ha tinto i capelli. :: *La perpetua* è la domestica del prete, dai *Promessi sposi* di Manzoni.
+[origliare] Per {origliare|to eavesdrop} usa un bicchiere, e poi ci beve.
+[inventarsi] {Si è inventata/Si inventa|to make up} una nonna malata per ogni lunedì.
+
+### Riserva
+[spettegolare] {Spettegolano|to gossip} anche le tazzine, tintinnando.
+[spettegolare] Invece di {spettegolare|to gossip}, aiutami a guardare dalla finestra.
+[la voce] Le {voci|rumours} girano più veloci dell'autobus.
+[la voce] Una {voce|rumour} di corridoio dice che il corridoio sarà chiuso.
+[il segreto di Pulcinella] Che lui porti la parrucca è {il segreto di Pulcinella|an open secret}, volava ieri in piazza.
+[il segreto di Pulcinella] La ricetta della zia? {Il segreto di Pulcinella|An open secret}: è sulla scatola.
+[l'amante] Un vero {amante|lover} del formaggio non chiede mai «quanto».
+[l'amante] Nei film francesi {l'amante|the lover} fuma e non trova mai la camicia.
+[acqua in bocca!] Mi raccomando, {acqua in bocca|keep it to yourself}: la giuria sono io.
+[acqua in bocca!] «{Acqua in bocca|Keep it to yourself}», disse il sub.
+[farsi gli affari propri] Chi {si fa gli affari propri|to mind one's own business} campa cent'anni, ma si annoia.
+[farsi gli affari propri] In ascensore tutti {si fanno gli affari propri|to mind one's own business}, guardando le scarpe altrui.
+[sparlare di] Non {sparlare di|(tu) to speak ill of} mia sorella: quello è un mio diritto.
+[sparlare di] Appena esco, {sparlano di|to speak ill of} me: ho lasciato il telefono sul tavolo, registra.
+[separarsi] Prima di {separarsi|to split up} hanno diviso i libri, i piatti e gli amici.
+[separarsi] I miei calzini {si separano|to split up} sempre in lavatrice.
+[curioso] Il gatto {curioso|curious} ora sa che cos'è un forno. Era spento.
+[curioso] Sono {curiosa|curious} di sapere chi ha invitato il fantasma.
+[lo scandalo] Ai tempi della nonna un ginocchio era già {uno scandalo|a scandal}.
+[lo scandalo] Il giornale cercava {uno scandalo|a scandal}, ha trovato una sagra.
+[origliare] {Origliava|to eavesdrop} così spesso che aveva la porta disegnata sulla guancia.
+[origliare] Chi {origlia|to eavesdrop} sente sempre la metà sbagliata.
+[inventarsi] {Ti sei inventato/Ti sei inventata|(tu) to make up} tutto, compreso il finale con l'elicottero.
+[inventarsi] Non sapendo la risposta, {si inventa|to make up} un filosofo.
+
+### Ripasso
+[76.frequentare] Lo so chi {frequenta|to see regularly} tuo cugino: il frigorifero di mia madre.
+[74.interrompere] {Mi interrompe|to interrupt + me} sempre sul più bello, cioè sui nomi.
+[69.tingere] {Si è tinta|to dye (her hair)} di nero e il paese ha chiamato un medico.
+[65.il pianerottolo] La vera informazione nasce sul {pianerottolo|landing}.
+[62.la bufala] Era {una bufala|a hoax}, ma raccontata così bene che ho pianto.
+[39.geloso di] È {geloso della|jealous of} bicicletta di lei, giustamente.

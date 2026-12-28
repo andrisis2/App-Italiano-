@@ -1,0 +1,200 @@
+# Giorno 76
+img: pisa
+minuti: 30
+
+## Grammatica: Innanzitutto, inoltre, pertanto
+sotto: Le parole del testo scritto
+
+### Regola
+### Mettere in ordine
+| | |
+|---|---|
+| cominciare | ***Innanzitutto***, *prima di tutto, in primo luogo* |
+| aggiungere | ***Inoltre***, *in secondo luogo, per di più* (spesso in peggio) |
+| finire | ***Infine*** (l'ultimo punto), ***in conclusione, insomma*** (riassumo) |
+
+*Infine* ≠ *alla fine*: ***Infine***, *aggiungo che…* (ultimo punto) / ***Alla fine*** *ho detto sì* (dopo molto tempo).
+
+*Insomma* da solo, come risposta: *Come stai? — **Insomma**…* = così così.
+---
+### Due lati, un argomento
+- ***Da un lato… dall'altro***; *da una parte… dall'altra*: *Da un lato mi piace, **dall'altro** costa troppo.*
+- ***Per quanto riguarda*** + nome; ***riguardo a, quanto a***: ***Per quanto riguarda** gli esami, …; **quanto agli** esami, …*
+- ***Ad esempio, per esempio***; *in particolare; soprattutto*.
+---
+### La conseguenza seria
+***Pertanto, di conseguenza*** = quindi, ma con la giacca:
+
+*Il corso è pieno; **pertanto** le iscrizioni sono chiuse.*
+
+| Parlato | Scritto |
+|---|---|
+| *quindi, allora* | ***pertanto, di conseguenza*** |
+| *ma, però* | ***tuttavia*** |
+| *anche* | ***inoltre*** |
+| *cioè* | ***ovvero*** |
+
+> In un tema ne basta uno per paragrafo. Con uno per frase sembra la lettera di un avvocato.
+
+### Punti
+ord: Primo punto: ***innanzitutto, prima di tutto, in primo luogo***.
+inol: Aggiungo: ***inoltre, per di più***.
+pert: Conseguenza scritta: ***pertanto, di conseguenza***.
+fine: ***Infine*** = ultimo punto; ***alla fine*** = dopo tanto tempo; ***insomma*** = riassumo.
+lati: ***Da un lato… dall'altro***.
+rig: ***Per quanto riguarda, quanto a*** + argomento.
+
+### Frasi
+[ord] {Innanzitutto/Prima di tutto/In primo luogo|primo punto} ringrazio la mia caffettiera; il relatore viene dopo.
+[inol] La stanza è piccola, umida e {inoltre/per di più|aggiungo|anche} abitata.
+[pert] L'aula è allagata; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} la lezione di oceanografia si terrà sul posto.
+[fine] Ho cambiato tre facoltà e {alla fine|dopo tanto tempo|finalmente/infine} ho aperto un vivaio.
+[lati] Da un lato vorrei studiare, {dall'altro/dall'altro lato|secondo lato|dall'altra/dall'altra parte} c'è il letto.
+[rig] {Per quanto riguarda|introduco l'argomento (tre parole)|quanto a/riguardo a} gli esami, ne parliamo dopo l'aperitivo.
+[ord] Perché dovreste assumermi? {Innanzitutto/Prima di tutto/In primo luogo|primo punto} perché sono già qui.
+[fine] «Com'è andato l'esame?» «{Insomma|così così}... il professore piangeva.»
+[inol] Il coinquilino suona l'oboe; {inoltre/per di più|aggiungo|anche} lo suona male.
+[pert] Il candidato ha risposto in versi; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} la commissione ha applaudito e l'ha bocciato.
+[lati] {Da un lato|primo lato|da una parte} la tesi è lunga, dall'altro non dice niente.
+[rig] {Quanto al|quanto + a + articolo} professore, nessuno lo vede dal 2011.
+[fine] {Infine|ultimo punto|per finire/in conclusione}, un'ultima raccomandazione: spegnete i telefoni e svegliate il vicino.
+[inol] Ha perso gli appunti e {per di più/inoltre|aggiungo, in peggio|anche} li aveva solo lui.
+[ord] In un tema {innanzitutto/prima di tutto/in primo luogo|primo punto} si legge il titolo. Sembra facile.
+[pert] La mensa ha finito la pasta; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} si temono disordini.
+
+### Riserva
+[ord] {Innanzitutto/Prima di tutto/In primo luogo|primo punto} mi presento: sono quella che ha chiuso il rettore in ascensore.
+[ord] Che cosa portare a un esame? {Innanzitutto/Prima di tutto/In primo luogo|primo punto} una penna, poi un santo.
+[ord] Vorrei {innanzitutto/prima di tutto/in primo luogo|primo punto} scusarmi per l'odore: era un esperimento.
+[ord] {Innanzitutto/Prima di tutto/In primo luogo|primo punto} non è vero, e poi non c'ero.
+[ord] La filosofia insegna {innanzitutto/prima di tutto/in primo luogo|primo punto} a perdere il treno pensando.
+[inol] Il corso è gratuito e {inoltre/per di più|aggiungo|anche} c'è il riscaldamento.
+[inol] Era in ritardo, senza libro e {per di più/inoltre|aggiungo, in peggio|anche} nell'aula sbagliata.
+[inol] Studia arabo e chimica; {inoltre/per di più|aggiungo|anche} fa il pagliaccio il sabato.
+[inol] Il regolamento vieta di dormire; {inoltre/per di più|aggiungo|anche} vieta di svegliare chi dorme.
+[inol] La biblioteca è aperta fino a mezzanotte; {inoltre/per di più|aggiungo|anche} la custode porta le castagne.
+[pert] Lo scheletro è stato rubato; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} il corso di anatomia userà il bidello.
+[pert] Il professore è in sciopero; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} l'esame lo fate tra voi.
+[pert] Le domande sono arrivate in ritardo; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} non saranno lette, nemmeno quelle belle.
+[pert] Nessuno ha consegnato il lavoro; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} siete tutti pari.
+[pert] La fotocopiatrice ha preso fuoco; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} si torna alla memoria.
+[fine] Dopo nove anni {alla fine|dopo tanto tempo|finalmente/infine} ha trovato la segreteria.
+[fine] Ringrazio la famiglia, gli amici e, {infine|ultimo punto|per finire/in conclusione}, il distributore di merendine.
+[fine] Piove, il treno è fermo, ho perso le chiavi: {insomma|riassumo|in breve/in conclusione/quindi}, una giornata normale.
+[fine] {Alla fine|dopo tanto tempo|finalmente/infine} il professore ha sorriso, ma guardava fuori.
+[fine] Non studia, non lavora, non cucina: {insomma|riassumo|in breve/in conclusione/quindi}, è in formissima.
+[lati] Da un lato capisco Kant, {dall'altro/dall'altro lato|secondo lato|dall'altra/dall'altra parte} non capisco dove l'ho messo.
+[lati] {Da un lato|primo lato|da una parte} mi mancherà questa casa, dall'altro finalmente avrò un armadio.
+[lati] Da un lato c'è la passione, {dall'altro/dall'altro lato|secondo lato|dall'altra/dall'altra parte} l'affitto.
+[lati] Da una parte vuole andare via di casa, {dall'altra/dall'altra parte|seconda parte} chi gli stira le camicie?
+[lati] {Da una parte|prima parte|da un lato} l'esame è scritto, dall'altra la mia calligrafia è orale.
+[rig] {Per quanto riguarda|introduco l'argomento (tre parole)|quanto a/riguardo a} il cane, può seguire le lezioni ma non fare domande.
+[rig] {Quanto alla|quanto + a + articolo} festa di laurea, mia madre ha invitato la provincia.
+[rig] {Per quanto riguarda|introduco l'argomento (tre parole)|quanto a/riguardo a} le dispense, ne esiste una sola copia, e ha le ali.
+[rig] {Quanto ai|quanto + a + articolo} fantasmi della facoltà, hanno già dato tutti gli esami.
+[rig] {Per quanto riguarda|introduco l'argomento (tre parole)|quanto a/riguardo a} il parcheggio, vi consigliamo la preghiera.
+
+### Ripasso
+[75.real] Dice che studia di notte. {In realtà|la verità è diversa|veramente/invece} parla con il frigorifero.
+[75.inf] È una matricola: {infatti|conferma|difatti} arriva puntuale.
+[74.ma] Non è una bocciatura, {ma/bensì|correzione} un secondo invito.
+[73.tanto] La lezione era così noiosa {che} si è addormentato anche lo scheletro.
+[71.per] Credo di {aver sbagliato/avere sbagliato|sbagliare, prima} aula: qui ballano.
+[70.pass] {Avendo studiato|studiare (al passato)} solo il primo capitolo, ha parlato un'ora del primo capitolo.
+[68.no] {Mi è stata|a me + essere (passato prossimo)} chiesta una definizione, e ho dato un parere.
+[53.pres] Spero che la commissione {abbia|avere} già pranzato.
+
+## Parole: L'università
+sotto: Anni bellissimi, visti da lontano
+
+### Elenco
+iscriversi a | to enrol in, to sign up for | verbo | *Iscriversi **all'**università, **a** un corso*. Il nome: *l'iscrizione*.
+frequentare | to attend; to see (people) regularly | verbo | *Frequentare un corso*. *Si frequentano* = escono insieme.
+l'aula | classroom, lecture hall | nome | *L'aula magna* è quella delle cerimonie. Plurale *le aule*.
+la facoltà | faculty, school (university) | nome | Uguale al plurale. Anche una capacità: *la facoltà di scegliere*.
+la borsa di studio | scholarship, grant | nome | *Vincere una borsa di studio*. Non ha manici.
+la tesi | thesis, dissertation | nome | Uguale al plurale. *Scrivere la tesi, discutere la tesi*.
+il relatore | thesis supervisor; speaker | nome | *La relatrice*. Una persona difficile da trovare.
+fuori sede | (student) living away from home | espressione | *Uno studente fuori sede* vive lontano da casa, con la pasta della mamma.
+la matricola | first-year student; student number | nome | Femminile anche per un ragazzo.
+approfondire | to go deeper into | verbo | *Approfondire un argomento*. Da *profondo*.
+mantenersi | to support oneself (financially) | verbo | *Si mantiene lavorando.* E: *mantenersi in forma*.
+l'ateneo | university | nome | La parola dei giornali. Viene da Atena, che non pagava le tasse.
+
+### Testo: Tema: «Serve ancora l'università?»
+Molti si chiedono se abbia ancora senso *iscriversi=iscriversi a* a un corso di laurea. || Many people wonder whether it still makes sense to enrol on a degree course.
+A mio parere la domanda è sbagliata, e cercherò di spiegare perché. || In my opinion the question is the wrong one, and I'll try to explain why.
+
+Innanzitutto, l'università non è una fabbrica di lavoratori. || First of all, the university isn't a factory for workers.
+Chi *frequenta=frequentare* una *facoltà=la facoltà* impara a leggere un problema da più lati: una cosa che nessuna macchina fa al posto nostro. || Anyone who attends a faculty learns to read a problem from several sides: something no machine does in our place.
+
+Inoltre, nelle *aule=l'aula* si incontrano persone che altrimenti non incontreremmo mai. || Moreover, in lecture halls we meet people we would otherwise never meet.
+Una *matricola=la matricola* di Matera e una di Bolzano dividono lo stesso *relatore=il relatore*, e spesso lo stesso frigorifero. || A first-year from Matera and one from Bolzano share the same supervisor, and often the same fridge.
+
+È vero, da un lato studiare costa. || It's true that, on the one hand, studying is expensive.
+Per quanto riguarda gli studenti *fuori sede*, l'affitto pesa più dei libri, e non tutti hanno una *borsa di studio=la borsa di studio* o riescono a *mantenersi*. || As for students living away from home, rent weighs more than books, and not everyone has a grant or manages to support themselves.
+Dall'altro, un paese che risparmia sullo studio lo paga dopo, e più caro. || On the other, a country that saves on education pays for it later, and at a higher price.
+
+Pertanto non chiederei agli *atenei=l'ateneo* di essere utili domani mattina. Chiederei loro tempo per *approfondire*. || I therefore wouldn't ask universities to be useful tomorrow morning. I would ask them for time to go deeper.
+
+In conclusione: serve? Una *tesi=la tesi* non insegna un mestiere, ma insegna a finire una cosa difficile. E di cose difficili, là fuori, ce ne sono tante. || In conclusion: is it worth it? A thesis doesn't teach you a trade, but it teaches you to finish something difficult. And out there, there are plenty of difficult things.
+
+### Scelte
+[iscriversi a] Mi sono iscritta ___ un corso di apicoltura. | a | in ; per ; con || *Iscriversi **a***.
+[frequentare] Quei due si ___ da un mese, ma lei non lo sa. | frequentano | fermano ; frenano ; affrontano || *Frequentarsi* = uscire insieme.
+[la tesi] Domani ___ la tesi davanti alla commissione e a mia nonna. | discuto | discorro ; disegno ; distruggo || *Discutere la tesi* = presentarla all'esame di laurea.
+[la borsa di studio] Ha ___ una borsa di studio per Vienna. | vinto | battuto ; convinto ; scommesso || *Vincere una borsa di studio, un concorso*.
+[approfondire] L'argomento è interessante, vorrei ___. | approfondirlo | affondarlo ; sprofondarlo ; fondarlo || Le navi *affondano*, le città si *fondano*.
+[la matricola] Marco è ___ matricola di Lettere. | una | un ; uno ; il || *La matricola* è femminile, anche se ha la barba.
+[mantenersi] Nuota per mantenersi ___ forma. | in | di ; a ; nella || *Mantenersi in forma, essere in forma*.
+[fuori sede] Gli studenti fuori ___ tornano la domenica con le lasagne. | sede | sedia ; sete ; casa || *Fuori sede*, invariabile. *Fuori sede* cucina male e telefona molto.
+[il relatore] Il mio ___ risponde alle mail una volta all'anno, a Ferragosto. | relatore | relativo ; relazione ; relitto || *La relazione* è un testo, o un amore. *Il relitto* è una nave in fondo al mare.
+[l'aula] La cerimonia si tiene ___ magna. | in aula | in sala ; in classe ; in stanza || *L'aula magna*, dal latino: la più grande.
+
+### Frasi
+[iscriversi a] {Mi sono iscritta a/Mi sono iscritto a|to enrol in} Medicina e svengo davanti al ketchup.
+[frequentare] Non {frequento|to attend} più quel corso: il professore frequenta mia madre.
+[l'aula] Nell'{aula|lecture hall} tre c'è un piccione che ha già preso la laurea.
+[la facoltà] Ha cambiato {facoltà|faculty} per amore, poi ha cambiato amore.
+[la borsa di studio] Senza {la borsa di studio|the scholarship} avrebbe studiato i menù.
+[la tesi] La {tesi|thesis} ha duecento pagine e un'idea, a pagina novanta.
+[il relatore] Il {relatore|(thesis) supervisor} ha letto solo i ringraziamenti, e mancava lui.
+[fuori sede] Uno studente {fuori sede|living away from home} riconosce la pasta scaduta al tatto.
+[la matricola] Una {matricola|first-year student} ha chiesto dov'era il preside: qui c'è il rettore.
+[approfondire] Vorrei {approfondire|to go deeper into} il tema del sonno, personalmente.
+[mantenersi] {Si manteneva|to support oneself} suonando il liuto ai semafori.
+[l'ateneo] L'{ateneo|university} compie otto secoli, l'ascensore nove.
+
+### Riserva
+[iscriversi a] {Si è iscritto a|to sign up for} un corso di silenzio e ne parla sempre.
+[iscriversi a] Prima di {iscriverti al|to enrol in} corso, chiedi se il professore è vivo.
+[frequentare] Chi {frequenta|to attend} le lezioni alle otto merita una statua.
+[frequentare] {Frequentiamo|to frequent} lo stesso bar da vent'anni e non sappiamo i nomi.
+[l'aula] Le {aule|classrooms} sono gelate, si studia in guanti.
+[l'aula] In quell'{aula|lecture hall} si sente l'eco dei bocciati.
+[la facoltà] La {facoltà|faculty} di Lettere non risponde alle lettere.
+[la facoltà] Mio cugino ha {la facoltà|the ability} di addormentarsi in piedi.
+[la borsa di studio] Ha speso {la borsa di studio|the grant} in chitarre, per ricerca.
+[la borsa di studio] Le {borse di studio|scholarships} arrivano a luglio, la fame a ottobre.
+[la tesi] Dopo {la tesi|the thesis} ha dormito tre giorni e ha parlato in note a piè di pagina.
+[la tesi] Le due {tesi|theses} erano identiche, i gemelli pure.
+[il relatore] Il {relatore|supervisor} dice «interessante»: scappa.
+[il relatore] La {relatrice|(female) supervisor} corregge con la matita e consola con i biscotti.
+[fuori sede] Quando ero {fuori sede|living away from home}, il pacco di mia madre pesava più di me.
+[fuori sede] In casa siamo quattro ragazze {fuori sede|living away from home} e un frullatore.
+[la matricola] Le {matricole|first-year students} si riconoscono dagli occhi e dalla mappa.
+[la matricola] Il mio numero di {matricola|student number} lo so meglio del compleanno di mio padre.
+[approfondire] Non {approfondiamo|to go deeper into}, che è quasi ora di pranzo.
+[approfondire] {Ha approfondito|to go deeper into} l'argomento fino a trovare il petrolio.
+[mantenersi] A ottant'anni {si mantiene|to keep oneself} in forma litigando.
+[mantenersi] Per {mantenersi|to support oneself} portava a spasso undici cani, o loro lei.
+[l'ateneo] L'{ateneo|university} ha più uffici che studenti, dice la targa.
+[l'ateneo] Due {atenei|universities} si contendono uno scheletro famoso.
+
+### Ripasso
+[75.indispensabile] Per l'esame orale il dizionario è {indispensabile|essential}, la giacca aiuta.
+[74.il dibattito] Il {dibattito|debate} in classe è durato più del Medioevo.
+[71.sottolineare] {Sottolinea|to underline} con quattro colori e poi studia sul libro degli altri.
+[71.la biblioteca] In {biblioteca|library} ci si innamora piano, per non disturbare.
+[38.laurearsi] {Si è laureata|to graduate} in fisica e il telecomando non lo capisce lo stesso.
+[42.il tirocinio] Durante {il tirocinio|the internship} ha imparato a fare fotocopie in tre lingue.

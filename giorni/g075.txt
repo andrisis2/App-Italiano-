@@ -1,0 +1,192 @@
+# Giorno 75
+img: farinata
+minuti: 30
+
+## Grammatica: Infatti, in effetti, in realtà
+sotto: Confermare, ammettere, smascherare
+
+### Regola
+### Tre parole che sembrano «in fact»
+| | |
+|---|---|
+| ***infatti*** | **conferma** e spiega: *Ho freddo: **infatti** tremo.* |
+| ***in effetti*** | **ammetto**: *Sembrava caro. **In effetti**, lo era.* |
+| ***in realtà*** | la verità è **diversa**: *Sembra ricco. **In realtà** è al verde.* |
+
+> Il falso amico: «in fact, actually» quasi sempre = ***in realtà***, e quasi mai *infatti*. *Actually, I'm Spanish* = ***In realtà** sono spagnola* (non russa, come credevi).
+
+E *attualmente*? = **adesso**, come lo spagnolo «actualmente».
+---
+### Spiegare meglio
+- ***Cioè*** = voglio dire: *Vengo dopodomani, **cioè** giovedì.*
+- ***Ovvero, ossia*** = cioè, nello scritto.
+- ***Appunto*** = proprio quello che dicevo: *— È chiuso. — **Appunto**, te l'avevo detto!*
+---
+### Aggiungere un perché
+- ***Del resto, d'altronde*** = un altro motivo, che chiude la discussione: *Non viene. **Del resto**, non viene mai.*
+- ***Tanto*** (parlato) = non cambia niente: *Lascia perdere, **tanto** non ascolta.*
+
+*Tanto* sta all'inizio della frase, e ha un'aria un po' rassegnata.
+
+### Punti
+inf: ***Infatti*** conferma quello che ho appena detto.
+eff: ***In effetti***: ammetto, è vero.
+real: ***In realtà***: la verità è diversa.
+cioe: ***Cioè*** (*ossia, ovvero*): lo dico meglio.
+app: ***Appunto***: proprio quello che dicevo.
+resto: ***Del resto, d'altronde***: un altro motivo; ***tanto***: non cambia niente.
+
+### Frasi
+[inf] Mio marito è risparmiatore: {infatti/difatti|conferma} ricicla anche le barzellette.
+[real] Dice che è un investimento. {In realtà|la verità è diversa|veramente/a dire il vero/invece} è una barca.
+[eff] Dicevi che il divano era troppo grande. {In effetti/Effettivamente|lo ammetto}, ora il salotto è in corridoio.
+[cioe] Abbiamo un piccolo problema, {cioè/ossia/ovvero|lo dico meglio} abbiamo finito i soldi.
+[app] «Ma sono solo le scarpe che hai già!» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}, così non litigano con le altre.»
+[resto] Lascia la luce accesa, {tanto|non cambia niente|comunque} la bolletta è già arrivata.
+[inf] La nonna non butta niente: {infatti/difatti|conferma} abbiamo ancora il pesce rosso del '98. In cornice.
+[real] Sembra un salvadanaio, ma {in realtà|la verità è diversa|veramente/a dire il vero/invece} è una suocera di ceramica.
+[eff] Mi hai detto di non comprare al mercato alle sei di sera. {In effetti/Effettivamente|lo ammetto}, il polpo camminava ancora.
+[cioe] Ci vediamo il giorno di paga, {cioè/ossia/ovvero|lo dico meglio} l'unico giorno in cui offro io.
+[resto] Non ha comprato niente. {Del resto/D'altronde|un altro motivo|dopotutto/in fondo/comunque}, il negozio era una banca.
+[inf] I prezzi salgono: {infatti/difatti|conferma} il salumiere usa le pinzette.
+[real] Credevano tutti che fosse povero, {in realtà|la verità è diversa|veramente/a dire il vero/invece} dormiva su un materasso pieno di banconote.
+[app] «Costa troppo.» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}! Facciamolo pagare a tuo fratello.»
+[resto] Non contare gli spiccioli, {tanto|non cambia niente|comunque} mancano sempre due euro.
+[eff] «Con quei soldi si andava a Parigi.» «{In effetti/Effettivamente|lo ammetto} sì, ma il tostapane fischia.»
+
+### Riserva
+[inf] Fa molta attenzione alle spese: {infatti/difatti|conferma} respira solo la mattina.
+[inf] Mio zio adora gli sconti, {infatti/difatti|conferma} ha tre lavatrici e nessun bagno.
+[inf] È venerdì diciassette, {infatti/difatti|conferma} si è rotto anche il cavatappi.
+[inf] La casa consuma poco, {infatti/difatti|conferma} ci vediamo il fiato.
+[inf] Il bambino capisce già l'economia: {infatti/difatti|conferma} affitta i suoi giocattoli.
+[real] In vetrina sembrava blu, {in realtà|la verità è diversa|veramente/a dire il vero/invece} è un accappatoio.
+[real] Si è presentato come esperto di finanza. {In realtà|la verità è diversa|veramente/a dire il vero/invece} aveva solo la cravatta.
+[real] Non sono arrabbiata per i soldi. {In realtà|la verità è diversa|veramente/a dire il vero/invece} sono arrabbiata per il colore.
+[real] Tutti pensano che il gatto sia nostro, {in realtà|la verità è diversa|veramente/a dire il vero/invece} siamo noi i suoi.
+[real] Offerta: tre al prezzo di due! {In realtà|la verità è diversa|veramente/a dire il vero/invece} ne volevo una.
+[eff] Ripensandoci, {in effetti/effettivamente|lo ammetto} un pianoforte per il compleanno del criceto era troppo.
+[eff] «Quella lampada è orribile.» «{In effetti/Effettivamente|lo ammetto} la tengo sempre spenta.»
+[eff] Tutti dicono che spendo troppo in formaggi. {In effetti/Effettivamente|lo ammetto}, il frigo ha una stanza sua.
+[eff] Non credevo al mercatino, ma {in effetti/effettivamente|lo ammetto} per tre euro ho trovato un cavallo a dondolo.
+[eff] «Sei sicuro di aver chiuso il gas?» «{In effetti/Effettivamente|lo ammetto}... torniamo indietro.»
+[cioe] È un vino giovane, {cioè/ossia/ovvero|lo dico meglio} aceto con delle speranze.
+[cioe] Il conto lo pago io, {cioè/ossia/ovvero|lo dico meglio} con la tua carta.
+[cioe] Siamo una famiglia normale, {cioè/ossia/ovvero|lo dico meglio} urliamo solo a tavola.
+[cioe] Ha chiesto un prestito al parente più ricco, {cioè/ossia/ovvero|lo dico meglio} al cane, che ha ereditato.
+[cioe] Il preventivo è indicativo, {cioè/ossia/ovvero|lo dico meglio} moltiplicalo per due.
+[app] «Ma se compri tutto non risparmi!» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}: io non risparmio, io vivo.»
+[app] «Allora il problema sei tu.» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}, lo dico da anni e nessuno mi ascolta.»
+[app] «È domenica, la banca è chiusa.» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}, per questo sono così tranquillo.»
+[app] «Piove, e l'ombrello è bucato.» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}: ne serviva uno nuovo, non un cappello.»
+[app] «Tua madre l'aveva detto.» «{Appunto|proprio quello che dicevo|infatti/esatto/ecco}. Ecco perché ho fatto il contrario.»
+[resto] Non aspettare i saldi, {tanto|non cambia niente|comunque} la tua taglia non c'è mai.
+[resto] Ha venduto la macchina. {Del resto/D'altronde|un altro motivo|dopotutto/in fondo/comunque}, non aveva la patente.
+[resto] Mangia pure l'ultimo cioccolatino, {tanto|non cambia niente|comunque} è di plastica.
+[resto] Viviamo con poco. {Del resto/D'altronde|un altro motivo|dopotutto/in fondo/comunque}, il gatto ha gusti semplici.
+[resto] Non mi ha invitata a cena. {Del resto/D'altronde|un altro motivo|dopotutto/in fondo/comunque}, l'ultima volta ho portato la fisarmonica.
+
+### Ripasso
+[74.anzi] Non è avaro, {anzi|al contrario}: regala consigli.
+[74.inv] {Invece di|= al posto di} aggiustare la sedia, abbiamo smesso di invitare gente.
+[73.caus] {Grazie ai|causa bella + i} saldi ho risparmiato cento euro spendendone trecento.
+[72.si] Con questi prezzi {si comprano|si + comprare} due pesche e si fotografa la terza.
+[71.part] {Pagato|pagare} l'affitto, restano otto euro e la dignità.
+[66.chi] {Chi} trova un portafoglio trova un amico, per un'ora.
+[59.cons] Se i sassi fossero soldi, il mio giardino {sarebbe|essere} una banca.
+[35.quant] «Quanti debiti hai?» «{Ne} ho pochi, ma affezionati.»
+
+## Parole: L'economia di casa
+sotto: Il ministro delle Finanze è mia madre
+
+### Elenco
+il bilancio | budget, balance | nome | *Il bilancio familiare*. *Fare un bilancio* = vedere che cosa è andato bene e male.
+l'aumento | rise, increase | nome | *Un aumento **di** stipendio, l'aumento **dei** prezzi*. Il verbo: *aumentare*.
+calare | to drop, to go down | verbo | *I prezzi calano*, *cala il sole*, *cala il sipario*. Con *essere*.
+il debito | debt | nome | *Avere debiti **con** qualcuno*. *Essere in debito* = dover ringraziare.
+le entrate | income, revenue | nome | I soldi che entrano. Quelli che scappano sono *le uscite*.
+il potere d'acquisto | purchasing power | nome | Quanto puoi comprare con i tuoi soldi.
+l'inflazione | inflation | nome | Quando tutto cresce, tranne lo stipendio.
+ammontare a | to amount to | verbo | *La spesa ammonta **a** cento euro.* La lingua dei conti.
+la tassa | tax | nome | *Pagare le tasse*. Falso amico: «taza» è *la tazza*.
+superfluo | superfluous, unnecessary | aggettivo | Quello di cui puoi fare a meno, in teoria.
+fare i conti | to do the accounts, to reckon | espressione | *Fare i conti **con*** = affrontare: *fare i conti con la realtà*.
+indispensabile | essential | aggettivo | Il contrario di *superfluo*. Il caffè, per esempio.
+
+### Testo: Dove vanno a finire i soldi?
+Ogni famiglia italiana ha un ministro delle Finanze. Spesso porta il grembiule. || Every Italian family has a Finance Minister. Often wearing an apron.
+La sera del trenta, tolti i piatti, si *fanno i conti=fare i conti*. || On the evening of the 30th, once the plates have been cleared, the accounts are done.
+
+Le *entrate=le entrate* si contano in un minuto. Le uscite, in effetti, richiedono un caffè. || The income is counted in a minute. The outgoings, admittedly, call for a coffee.
+La spesa di marzo *ammonta=ammontare a* a seicento euro, di cui quaranta per qualcosa che nessuno confessa. || March's shopping amounts to six hundred euros, forty of which went on something nobody will confess to.
+
+Con l'*aumento=l'aumento* dei prezzi il *potere d'acquisto=il potere d'acquisto* *cala=calare*. || As prices rise, purchasing power falls.
+L'*inflazione=l'inflazione* non bussa: si siede a tavola e mangia prima di te. || Inflation doesn't knock: it sits down at the table and eats before you do.
+Come difendersi? Il metodo classico è quello delle buste: una per l'affitto, una per le *tasse=la tassa*, una per gli imprevisti. || How do you defend yourself? The classic method is envelopes: one for rent, one for taxes, one for the unexpected.
+L'ultima è sempre vuota, perché gli imprevisti sono puntuali. || The last one is always empty, because the unexpected is always on time.
+
+Poi c'è la grande domanda: che cosa è *indispensabile* e che cosa è *superfluo*? || Then there's the big question: what is essential and what is unnecessary?
+I libri, dice lui. Le scarpe, dice lei. Il cane non dice niente, cioè guarda la ciotola. || Books, he says. Shoes, she says. The dog says nothing; that is, he looks at his bowl.
+
+Alla fine il *bilancio=il bilancio* è in pari e i *debiti=il debito* sono due: uno con la banca, uno con la zia. || In the end the budget balances and there are two debts: one with the bank, one with auntie.
+La zia, in realtà, è la più severa delle due. || Auntie, in reality, is the stricter of the two.
+
+### Scelte
+[fare i conti] Prima o poi dovrai fare i conti ___ la realtà. | con | a ; di ; per || *Fare i conti con* = affrontare.
+[l'aumento] Ho chiesto un aumento ___ stipendio e ho avuto una pianta. | di | allo ; in ; dallo || *Un aumento di stipendio*, senza articolo.
+[calare] Il sole ___ dietro la collina, e cala anche il silenzio. | cala | scala ; crolla ; inciampa || *Cala il sole, cala la sera, cala il sipario*. Un palazzo *crolla*.
+[ammontare a] I danni ___ a tremila euro. | ammontano | montano ; tramontano ; sormontano || *Tramontare* è del sole, *ammontare* dei conti.
+[il debito] Ti devo un favore, sono in ___ con te. | debito | debole ; dubbio ; difetto || *Essere in debito con qualcuno*.
+[le entrate] Le ___ superano le uscite: è un sogno, svegliami. | entrate | porte ; ingressi ; arrivi || *Entrate e uscite* sono i soldi; *l'ingresso* è la porta, o il biglietto.
+[la tassa] Vorrei una ___ di tè, grazie. | tazza | tassa ; tasca ; tassì || *La tazza* si beve, *la tassa* si paga. Una consonante, due destini.
+[superfluo] La crema per i peli ___ brucia come l'inferno. | superflui | superfici ; superiori ; superati || *Peli superflui*: ecco dove lo leggerai più spesso.
+[il bilancio] A fine anno si fa sempre un ___: tre viaggi, due amori, un incendio. | bilancio | bilancia ; equilibrio ; bidone || *La bilancia* pesa le mele.
+[indispensabile] Il tuo aiuto è stato ___: senza di te sarei ancora sul tetto. | indispensabile | disponibile ; indispettito ; dispendioso || *Dispendioso* = che costa troppo. *Indispettito* = offeso.
+
+### Frasi
+[il bilancio] Il {bilancio|budget} del mese: rosso, come il vino che l'ha causato.
+[l'aumento] Dopo {l'aumento|the increase} del pane, la nonna guarda i piccioni con invidia.
+[calare] La temperatura {cala|to drop}, i pinguini sorridono.
+[il debito] Ha pagato {il debito|the debt} con dodici galline e delle scuse.
+[le entrate] Le nostre {entrate|income}: due stipendi e i premi di mia zia a carte.
+[il potere d'acquisto] Il {potere d'acquisto|purchasing power} di un euro: mezza pallina di gelato.
+[l'inflazione] Con {l'inflazione|inflation} anche il topolino dei denti è fallito.
+[ammontare a] Il conto {ammonta a|to amount to} novanta euro, sorriso escluso.
+[la tassa] C'è {una tassa|a tax} sui rifiuti, una sull'acqua, e respira piano.
+[superfluo] Ha tagliato le spese {superflue|unnecessary}, cioè le mie.
+[fare i conti] Mio nonno {fa i conti|to do the accounts} con i fagioli, e non sbaglia mai.
+[indispensabile] Per fare il pesto il basilico è {indispensabile|essential}, la fretta no.
+
+### Riserva
+[il bilancio] Ha fatto {un bilancio|an assessment, a balance} della sua vita sul traghetto, tra due isole.
+[il bilancio] Il {bilancio|budget} del circo dipende dall'appetito dell'elefante.
+[l'aumento] Chiede {un aumento|a rise} da quando i dinosauri lavoravano qui.
+[l'aumento] L'{aumento|increase} del caffè è stato annunciato a tutti, con le candele accese.
+[calare] {È calata|to go down} la notte, e nessuno trovava le ciabatte.
+[calare] I prezzi {sono calati|to drop} proprio il giorno dopo il mio acquisto.
+[il debito] Quel ragazzo è pieno di {debiti|debts} e di braccialetti.
+[il debito] Un {debito|debt} di gioco: le deve tre mesi di piatti lavati.
+[le entrate] Se {le entrate|the income} fossero come le uscite, sarei un sultano.
+[le entrate] Le {entrate|revenue} della lotteria hanno pagato metà campanile, senza campane.
+[il potere d'acquisto] Il {potere d'acquisto|purchasing power} dei bambini si misura in figurine.
+[il potere d'acquisto] È sceso {il potere d'acquisto|purchasing power}, sono salite le minestre.
+[l'inflazione] Mio padre parla d'{inflazione|inflation} davanti a ogni zucchina.
+[l'inflazione] Negli anni di forte {inflazione|inflation} si comprava tutto subito, anche due incudini.
+[ammontare a] Le tue bugie {ammontano a|to amount to} sette, e siamo al primo caffè.
+[ammontare a] La colletta {ammontava a|to amount to} dodici euro e un bottone.
+[la tassa] Paga {le tasse|taxes} con dolore e la palestra con leggerezza.
+[la tassa] Nel Settecento in Inghilterra c'era {una tassa|a tax} sulle finestre. :: Vero: molti le murarono.
+[superfluo] Ogni parola in più era {superflua|unnecessary}, quindi ha cantato.
+[superfluo] Il {superfluo|unnecessary (things)} riempie tre armadi e mezzo garage.
+[fare i conti] {Facciamo i conti|(noi) to do the accounts}: chi ha preso il tartufo?
+[fare i conti] Chi rompe il vaso della nonna deve {fare i conti|to reckon} con lei.
+[indispensabile] Si crede {indispensabile|essential}, come il manico dell'ombrello.
+[indispensabile] In campeggio sono {indispensabili|essential} tre cose, e le abbiamo dimenticate tutte.
+
+### Ripasso
+[74.la promessa] La {promessa|promise} era: «Solo un gelato». Siamo usciti con la gelatiera.
+[73.lo spuntino] Uno {spuntino|snack} in aeroporto costa quanto il volo.
+[72.il rimborso] Le hanno dato {un rimborso|a refund} e lei ha chiesto uno sconto sul rimborso.
+[59.risparmiare] Per {risparmiare|to save} legge le riviste dal dentista, sana come un pesce.
+[59.mettere da parte] {Mettiamo da parte|to put aside} un euro al giorno e poi arriva il veterinario.
+[42.lo stipendio] Lo {stipendio|salary} dura quanto un gelato al sole.

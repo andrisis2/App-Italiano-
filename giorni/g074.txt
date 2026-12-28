@@ -1,0 +1,193 @@
+# Giorno 74
+img: sanmarco
+minuti: 30
+
+## Grammatica: Però, anzi, eppure, invece
+sotto: Dire il contrario con precisione
+
+### Regola
+### Ma, però, bensì
+- ***Ma*** sta sempre all'inizio: *È bello, **ma** è caro.*
+- ***Però*** si muove: *È caro, **però** è bello. È caro; mi piace, **però**.*
+- Dopo una negazione, per correggere, lo spagnolo usa «sino». In italiano ***ma***, o ***bensì*** nello scritto: *Non è rosso, **ma** blu. Non un errore, **bensì** una scelta.*
+
+*Ma però* si sente, ma non si scrive.
+---
+### Invece, mentre, anzi
+| | |
+|---|---|
+| ***invece*** | due cose diverse: *Io lavoro, lui **invece** dorme.* |
+| ***invece di*** + infinito | *Canta **invece di** studiare.* |
+| ***mentre*** | «whereas», unisce due frasi: *Io lavoro, **mentre** lui dorme.* |
+| ***anzi*** | correggo, o rilancio: *Non è brutto, **anzi**! Vengo alle otto, **anzi**, alle nove.* |
+
+*Anzi* non è lo spagnolo «antes» (= *prima*), ma quasi «al contrario» o «es más».
+---
+### Eppure, comunque, tuttavia
+- ***Eppure*** = è strano, ma è così: *Ha studiato, **eppure** non sa niente.* Attenzione: non *e pure* (= e anche).
+- ***Tuttavia*** = però, scritto e serio. Falso amico: «todavía» = *ancora*!
+- ***Comunque*** = in ogni caso: *Piove, ma esco **comunque**.* Nel parlato chiude il discorso: ***Comunque**, a domani.*
+- ***Lo stesso*** = comunque: *Vengo **lo stesso**.*
+
+### Punti
+ma: Correzione dopo *non*: ***ma, bensì***, lo spagnolo «sino».
+anzi: ***Anzi***: correggo o rilancio.
+inv: ***Invece*** = contrasto; ***invece di*** + infinito.
+mentre: ***Mentre*** = contrasto fra due frasi complete.
+epp: ***Eppure*** = strano, ma è così; ***tuttavia*** nello scritto serio.
+com: ***Comunque, lo stesso*** = in ogni caso.
+
+### Frasi
+[ma] Non ha perso le elezioni, {ma/bensì|correzione} la voce, il cappotto e la moglie.
+[anzi] Non mi annoiano i comizi, {anzi|al contrario}: ci dormo benissimo.
+[inv] Il sindaco parla {invece di|= al posto di} rispondere, e lo fa per ore.
+[mentre] Lui promette ponti, {mentre|contrasto fra due frasi|invece/ma/e} il fiume si è spostato.
+[epp] Ha promesso le stesse cose nel 1998, {eppure|è strano|ma/però/tuttavia} lo applaudono.
+[com] Nessuno l'ha invitato al dibattito, ma lui è venuto {comunque/lo stesso|in ogni caso|ugualmente/uguale}, con la sedia.
+[ma] Non serve un eroe, {ma/bensì|correzione} qualcuno che ripari l'autobus.
+[inv] La sinistra ha applaudito; la destra, {invece|contrasto|però/ma}, cercava gli occhiali.
+[anzi] Parlerò due minuti, {anzi|mi correggo}, tre ore.
+[mentre] Mio padre vota con il cuore, {mentre|contrasto fra due frasi|invece/ma/e} mia madre vota con la lista della spesa.
+[epp] È sicuro che la strada c'è, {eppure|è strano|ma/però/tuttavia} ci pascolano le mucche.
+[com] Non capisco niente di economia. Voto {comunque/lo stesso|in ogni caso|ugualmente/uguale}.
+[inv] {Invece di|= al posto di} litigare in televisione, potrebbero litigare a casa come tutti.
+[anzi] Quel candidato non è disonesto, {anzi|al contrario}: restituisce anche i soldi che non ha preso.
+[ma] Il problema non sono i giovani, {ma/bensì|correzione} le sedie, che sono poche.
+[mentre] Il bilancio diminuisce, {mentre|contrasto fra due frasi|invece/ma/e} gli uffici aumentano. Miracolo.
+
+### Riserva
+[ma] Non è un discorso, {ma/bensì|correzione} una ninna nanna.
+[ma] Non vuole un aumento, {ma/bensì|correzione} una statua.
+[ma] La colpa non è di uno solo, {ma/bensì|correzione} di tutti, quindi di nessuno.
+[ma] Non abbiamo votato per rabbia, {ma/bensì|correzione} per curiosità.
+[ma] Non cercava voti, {ma/bensì|correzione} il bagno: gli hanno dato il microfono.
+[anzi] Non sono contraria al parco, {anzi|al contrario}, porto l'altalena.
+[anzi] Ci vediamo in piazza, {anzi|mi correggo}, al bar: in piazza c'è lui.
+[anzi] Il ministro non è arrabbiato, {anzi|al contrario}: ha rotto il vaso per allegria.
+[anzi] È un'idea buona, {anzi|di più}: è la mia.
+[anzi] Mio zio non odia la politica, {anzi|al contrario}, la cucina con le cipolle ogni domenica.
+[inv] Mi aspettavo un programma, {invece|contrasto|però/ma} ho ricevuto un calendario con la sua faccia.
+[inv] {Invece di|= al posto di} tagliare le tasse ha tagliato un nastro.
+[inv] Il giovane candidato suda; il vecchio, {invece|contrasto|però/ma}, vende sigari.
+[inv] Hanno piantato bandiere {invece di|= al posto di} alberi.
+[inv] Tu credi ai sondaggi, io {invece|contrasto|però/ma} credo al barista.
+[mentre] Il governo cade, {mentre|contrasto fra due frasi|invece/ma/e} il prezzo del caffè resta su.
+[mentre] In centro inaugurano fontane, {mentre|contrasto fra due frasi|invece/ma/e} in periferia l'acqua è una leggenda.
+[mentre] Una volta i manifesti si incollavano di notte, {mentre|contrasto fra due frasi|invece/ma/e} oggi ti trovano loro, sul telefono.
+[mentre] Il primo candidato urla, {mentre|contrasto fra due frasi|invece/ma/e} il secondo sorride, ed è peggio.
+[mentre] Io non ricordo la mia password, {mentre|contrasto fra due frasi|invece/ma/e} lui ricorda ogni insulto dal 1987.
+[epp] Nessuno l'ha votato, {eppure|è strano|ma/però/tuttavia} ha vinto. Aveva sei cugini scrutatori. :: Lo *scrutatore* conta i voti.
+[epp] La legge esiste da vent'anni, {eppure|è strano|ma/però/tuttavia} nessuno l'ha mai incontrata.
+[epp] Il teatro era vuoto, {eppure|è strano|ma/però/tuttavia} qualcuno tossiva.
+[epp] Si odiano, {eppure|è strano|ma/però/tuttavia} vanno in vacanza insieme dal 2004.
+[epp] Sembrava una vittoria facile, {eppure|è strano|ma/però/tuttavia} ha perso contro un cavallo.
+[com] La seduta è finita da un'ora, ma il vicesindaco parla {lo stesso/comunque|in ogni caso|ugualmente/uguale}.
+[com] Hai torto. Ti voglio bene {lo stesso/comunque|in ogni caso|ugualmente/uguale}, purtroppo.
+[com] Pioveva, il palco affondava, e abbiamo cantato l'inno {lo stesso/comunque|in ogni caso|ugualmente/uguale}.
+[com] Sì, forse, vedremo. {Comunque|in ogni caso|ugualmente/uguale}, il parcheggio era mio.
+[com] Anche senza voti farò il presidente {lo stesso/comunque|in ogni caso|ugualmente/uguale}, del condominio.
+
+### Ripasso
+[73.sicc] {Siccome/Poiché/Dato che/Visto che|causa, prima} il comizio era all'aperto, i piccioni hanno votato subito.
+[73.dato] {Visti|visto} i candidati, mia nonna si candida.
+[72.rel] La piazza {in cui/dove|preposizione + relativo, o una parola sola} parlava era quella sbagliata.
+[70.pur] Pur {perdendo|perdere} sempre, festeggia sempre.
+[68.comp] Il discorso {è stato scritto|scrivere (passivo, passato prossimo)} da suo figlio, sei anni.
+[61.vorr] Vorrei che qualcuno {spegnesse|spegnere} quel megafono.
+[50.imp] È impossibile che tutti {abbiano|avere} ragione, soprattutto alla radio.
+[46.prob] A quest'ora i consiglieri {saranno|essere (probabilità)} già al ristorante.
+
+## Parole: La politica
+sotto: Un dibattito in un paese di novecento abitanti
+
+### Elenco
+le elezioni | election(s) | nome | Quasi sempre plurale. *Andare alle urne* = andare a votare.
+il candidato | candidate | nome | *La candidata*. *Candidarsi* a sindaco, o a un lavoro.
+il partito | (political) party | nome | Falso amico: una festa è *una festa*. *Un buon partito* = una persona ricca da sposare.
+eleggere | to elect | verbo | Come *leggere*: *eletto*. *È stata eletta sindaca.*
+il sindaco | mayor | nome | *La sindaca*. In spagnolo «alcalde». Il *sindacato*, invece, difende i lavoratori.
+la campagna elettorale | election campaign | nome | Non si coltiva niente, tranne le speranze.
+la promessa | promise | nome | *Fare una promessa, mantenere una promessa*.
+il dibattito | debate | nome | Due *t*. *Dibattere* un tema.
+il cittadino | citizen | nome | *La cittadina* è una donna, o una piccola città.
+la legge | law | nome | *Approvare una legge*. *Studiare legge* = giurisprudenza.
+astenersi | to abstain | verbo | *Mi astengo* = non voto né sì né no. Come *tenere*.
+interrompere | to interrupt | verbo | *Non mi interrompa!* Participio *interrotto*.
+
+### Testo: Dibattito a Borgo Secco
+@Moderatrice: Buonasera. Tra una settimana le *elezioni=le elezioni*. Due minuti a testa, *candidati=il candidato*. Signor Olmi? || Good evening. The election is a week away. Two minutes each, candidates. Mr Olmi?
+@Olmi: *Cittadini=il cittadino*! Se mi *eleggete=eleggere*, Borgo Secco avrà l'aeroporto. || Citizens! If you elect me, Borgo Secco will have an airport.
+@Signora Tosi: Non abbiamo nemmeno l'autobus. || We haven't even got a bus.
+@Olmi: Non mi *interrompa=interrompere*! Il mio *partito=il partito*, anzi, il mio movimento, anzi, io... || Don't interrupt me! My party, or rather, my movement, or rather, I...
+@Moderatrice: Tempo. Signora Tosi, Lei è *sindaca=il sindaco* da dieci anni. || Time's up. Ms Tosi, you've been mayor for ten years.
+@Signora Tosi: Io non faccio *promesse=la promessa*, bensì panchine. Ne ho messe quaranta. || I don't make promises, I make benches. I've installed forty.
+@Olmi: Quaranta panchine e novecento abitanti! La gente è stanca! || Forty benches and nine hundred inhabitants! People are tired!
+@Signora Tosi: Infatti si siede. || Exactly, and so they sit down.
+@Voce dal pubblico: E la *legge=la legge* sui cani? || What about the law on dogs?
+@Olmi: Sono contrario. || I'm against it.
+@Voce dal pubblico: Non esiste ancora. || It doesn't exist yet.
+@Olmi: Sono contrario comunque. || I'm against it anyway.
+@Moderatrice: Ultima domanda. Questa *campagna elettorale=la campagna elettorale* è costata molto? || Last question. Has this election campaign been expensive?
+@Signora Tosi: Sei euro di pennarelli. || Six euros' worth of felt-tips.
+@Olmi: *Mi astengo=astenersi*. || I abstain.
+@Moderatrice: Chiudiamo qui il *dibattito=il dibattito*. C'è la porchetta, che mette d'accordo tutti. || We'll end the debate here. There's roast pork, which everyone agrees on.
+
+### Scelte
+[la promessa] Ha fatto una promessa e l'ha ___: niente più discorsi. | mantenuta | tenuta ; trattenuta ; contenuta || *Mantenere una promessa*. *Contenere* è delle scatole.
+[la legge] Il parlamento ha ___ la legge a mezzanotte. | approvato | provato ; comprovato ; appropriato || *Provare* un vestito, *approvare* una legge.
+[il partito] Sposalo, è un buon ___! | partito | parte ; partita ; reparto || *Un buon partito* = ricco e libero.
+[eleggere] È stata ___ con tre voti di differenza. | eletta | detta ; letta ; diletta || *Eleggere → eletto*, come *leggere → letto*.
+[le elezioni] Domenica si va alle ___. | urne | unghie ; aule ; urla || *L'urna* è la scatola dei voti. *Le unghie* sono sulle dita.
+[astenersi] Dodici sì, tre no e un ___: dormiva. | astenuto | assente ; sostenuto ; attenuto || *L'astenuto* c'è, ma non sceglie. *L'assente* non c'è.
+[il sindaco] Il ___ difende i lavoratori e organizza gli scioperi. | sindacato | sindaco ; assessore ; deputato || *Il sindaco* governa la città, *il sindacato* difende chi lavora.
+[interrompere] La partita è stata ___ per nebbia. | interrotta | rotta ; corrotta ; dirotta || *Corrotto* = che prende soldi per favori.
+[il cittadino] Ha la doppia ___: può perdere due mondiali. | cittadinanza | cittadina ; città ; cittadella || *La cittadinanza* è del cittadino. *Una cittadina* è una piccola città.
+[la campagna elettorale] È ___ campagna elettorale: abbraccia tutti. | in | a ; nella ; di || *Essere in campagna elettorale*, *in vacanza*.
+
+### Frasi
+[le elezioni] Dopo {le elezioni|the election} i manifesti restano, i sorrisi no.
+[il candidato] Il {candidato|candidate} ha baciato quaranta bambini e un nano da giardino.
+[il partito] Ha fondato {un partito|a (political) party} con il suo barbiere, hanno già litigato.
+[eleggere] {Hanno eletto|to elect} una capra come mascotte, con larga maggioranza.
+[il sindaco] Il {sindaco|mayor} taglia nastri, torte e, se serve, la corda.
+[la campagna elettorale] In {campagna elettorale|election campaign} offrono caffè perfino al mio pappagallo.
+[la promessa] Una {promessa|promise} è una promessa: domani ti restituisco il trapano.
+[il dibattito] Il {dibattito|debate} è finito a torte in faccia, vinte dalla crema.
+[il cittadino] Un {cittadino|citizen} modello: saluta anche i semafori.
+[la legge] Una vecchia {legge|law} vieta di ballare con le galline.
+[astenersi] {Mi astengo|to abstain}: sono amico di tutti e due, e di tutte e due le mogli.
+[interrompere] Non {interrompermi/mi interrompere|(tu) to interrupt (+ me)}, sto perdendo il filo da sola.
+
+### Riserva
+[le elezioni] Alle {elezioni|election} scolastiche ha vinto chi prometteva la pizza.
+[le elezioni] Perdere tre {elezioni|elections} di fila è un talento.
+[il candidato] L'unico {candidato|candidate} ha perso: ci vuole impegno.
+[il candidato] La {candidata|(female) candidate} parla poco, il paese è sotto shock.
+[il partito] Il {partito|(political) party} del silenzio non ha detto niente nemmeno stavolta.
+[il partito] Si è diviso {il partito|the (political) party}, poi il tavolo, poi il panino.
+[eleggere] Se mi {eleggete|(voi) to elect}, metto il mare.
+[eleggere] È stata {eletta|to elect} rappresentante di classe da una classe di due.
+[il sindaco] La {sindaca|(female) mayor} gira in bicicletta e nessuno trova più scuse.
+[il sindaco] Il {sindaco|mayor} ha dato le chiavi della città a uno che le ha perse.
+[la campagna elettorale] Fine della {campagna elettorale|election campaign}: tornano le buche.
+[la campagna elettorale] Durante {la campagna elettorale|the election campaign} tutti mangiano il formaggio di tutti.
+[la promessa] Le {promesse|promises} fatte in ascensore finiscono al piano terra.
+[la promessa] Ha mantenuto {la promessa|the promise}: si è tagliato i baffi, metà.
+[il dibattito] Durante {il dibattito|the debate} il cane ha avuto l'applauso più lungo.
+[il dibattito] Un {dibattito|debate} serissimo sul gusto dei ghiaccioli.
+[il cittadino] I {cittadini|citizens} pagano, i cittadini si lamentano, i cittadini poi abbracciano il vigile.
+[il cittadino] Cara {cittadina|(female) citizen}, il suo gatto non può votare.
+[la legge] Studia {legge|law} per vincere contro la madre.
+[la legge] La {legge|law} è uguale per tutti, il parcheggio no.
+[astenersi] In famiglia, sul nome del bambino, {si è astenuto|to abstain} solo il bambino.
+[astenersi] È meglio {astenersi|to abstain} che votare per il dolce sbagliato.
+[interrompere] Il gallo {ha interrotto|to interrupt} il minuto di silenzio.
+[interrompere] Scusi se La {interrompo|to interrupt}: il Suo pantalone brucia.
+
+### Ripasso
+[73.i legumi] Il ministro propone una tassa sui {legumi|pulses}: proteste e rumori.
+[65.votare a favore] Tutti {hanno votato a favore|to vote in favour} della pausa.
+[62.smentire] Il portavoce {ha smentito|to deny} se stesso alle dieci e alle undici.
+[58.il quotidiano] Il {quotidiano|daily newspaper} locale ha due pagine, una è il meteo.
+[51.dimettersi] {Si è dimesso|to resign} per passare più tempo con il suo cactus.
+[44.la richiesta] La {richiesta|request} dei bambini è chiara: più altalene, meno ministri.

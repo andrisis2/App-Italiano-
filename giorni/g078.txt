@@ -1,0 +1,201 @@
+# Giorno 78
+img: olio
+minuti: 30
+
+## Grammatica: Ha detto che sarebbe venuto
+sotto: Il discorso indiretto al passato
+
+### Regola
+### Quando *dice* diventa *ha detto*
+Se il verbo principale è al passato, tutto scivola indietro di un passo:
+
+| Parole vere | Dopo *ha detto che* |
+|---|---|
+| presente: «**Sono** stanca» | imperfetto: *…che **era** stanca* |
+| passato: «**Ho perso** il treno» | trapassato: *…che **aveva perso** il treno* |
+| futuro: «**Verrò**» | condizionale **passato**: *…che **sarebbe venuta*** |
+| imperativo: «**Vieni!**» | *…**di venire*** |
+| imperfetto: «**Ero** a casa» | non cambia: *…che **era** a casa* |
+
+Lo spagnolo dice «dijo que **vendría**», l'inglese «she **would** come»: in italiano il condizionale è **passato**: *sarebbe venuta*.
+---
+### Cambiano anche le parole del tempo
+| | |
+|---|---|
+| *oggi* | *quel giorno* |
+| *ieri* | *il giorno prima* |
+| *domani* | *il giorno dopo* |
+| *adesso* | *in quel momento, allora* |
+| *fra un'ora* | *un'ora dopo* |
+| *un mese fa* | *un mese prima* |
+| *questo, qui* | *quello, lì* |
+
+Solo se il giorno è davvero cambiato: *Mi ha detto poco fa che **domani** piove* va benissimo.
+---
+### Domande e ipotesi
+- «Chi è?» → *Ha chiesto chi **era** / **fosse**.* (congiuntivo, più curato)
+- «Hai mangiato?» → *Ha chiesto **se avevo** / **avessi mangiato**.*
+- «Se posso, vengo» → *Ha detto che, **se poteva, veniva*** (parlato) / ***se avesse potuto, sarebbe venuto***.
+
+> Se la cosa è vera anche adesso, il presente resta: *Galileo disse che la Terra **gira**.*
+
+### Punti
+impf: Presente → **imperfetto**: *ha detto che era stanca*.
+trap: Passato → **trapassato**: *ha detto che aveva perso il treno*.
+fut: Futuro → **condizionale passato**: *ha detto che sarebbe venuta*.
+imp: Imperativo → *di* + infinito.
+dom: Domande: *ha chiesto se, chi, dove* + imperfetto o congiuntivo.
+temp: *Ieri* → *il giorno prima*, *domani* → *il giorno dopo*.
+
+### Frasi
+[impf] «Vivo in una botte.» Il filosofo ha detto che {viveva|(lui) vivere} in una botte.
+[trap] «Ho mangiato il copione.» L'attrice ha confessato che {aveva mangiato|(lei) mangiare} il copione.
+[fut] «Scriverò un altro libro.» Lo scrittore minacciò che {avrebbe scritto|(lui) scrivere} un altro libro.
+[imp] «Spenga quel telefono!» La cantante mi ha detto {di spegnere|spegnere} il telefono.
+[dom] «Ha paura dei piccioni?» Gli ho chiesto se {aveva/avesse|(lui) avere} paura dei piccioni.
+[temp] «Domani parto per Marte.» Disse che il giorno {dopo/seguente/successivo|domani, visto da lontano} sarebbe partito per Marte.
+[fut] «Non canterò mai più.» Nel 1998 dichiarò che non {avrebbe cantato|(lei) cantare} mai più. Canta stasera.
+[impf] «Non ho un parrucchiere, ho un nemico.» Ha spiegato che non {aveva|(lei) avere} un parrucchiere, ma un nemico.
+[trap] «Sono nata in ascensore.» Ha raccontato che {era nata|(lei) nascere} in ascensore, tra due piani.
+[dom] «Dove tiene l'Oscar?» Le abbiamo chiesto dove {teneva/tenesse|(lei) tenere} l'Oscar: in bagno.
+[imp] «Non scriva questa cosa!» Mi ha pregato {di non scrivere|non scrivere} questa cosa. Eccola.
+[temp] «Ieri ho visto un ufo.» Disse che il giorno {prima/precedente|ieri, visto da lontano} aveva visto un ufo.
+[fut] «Tornerò con un cavallo.» Aveva promesso che {sarebbe tornato|(lui) tornare} con un cavallo: è tornato con un asino e una scusa.
+[trap] «Mi hanno rubato il finale.» Il regista ha gridato che gli {avevano rubato|(loro) rubare} il finale.
+[impf] «Dormo tre ore per notte.» Ci ha detto che {dormiva|(lui) dormire} tre ore per notte, sbadigliando.
+[dom] «Chi è quella signora?» Mi ha chiesto chi {era/fosse|essere} quella signora: era sua moglie.
+
+### Riserva
+[impf] «Mangio solo cose bianche.» Il pittore ha detto che {mangiava|(lui) mangiare} solo cose bianche.
+[impf] «I critici mi amano.» Ha dichiarato che i critici lo {amavano|amare}, e noi abbiamo riso.
+[impf] «Parlo con le piante.» La ballerina ammise che {parlava|(lei) parlare} con le piante, e loro applaudivano.
+[impf] «Non so nuotare.» Il campione mi ha confidato che non {sapeva|(lui) sapere} nuotare: in piscina camminava.
+[impf] «Siamo solo amici.» Hanno detto che {erano|(loro) essere} solo amici, tenendosi per mano.
+[trap] «Ho perso la voce a Verona.» Raccontò che {aveva perso|(lui) perdere} la voce a Verona, vicino al bar.
+[trap] «Mia madre mi ha iscritto al concorso.» Spiegò che sua madre lo {aveva iscritto|iscrivere} al concorso, di nascosto.
+[trap] «Non ho mai letto il libro.» Il protagonista del film ha ammesso che non {aveva mai letto|(lui) mai leggere} il libro.
+[trap] «Siamo arrivati in cammello.» Dissero che {erano arrivati|(loro) arrivare} in cammello, e c'era odore.
+[trap] «Ho sposato il mio dentista.» Ha rivelato che {aveva sposato|(lei) sposare} il suo dentista: sorrideva molto.
+[fut] «Smetterò di fumare.» Giurò che {avrebbe smesso|(lui) smettere} di fumare, cercando l'accendino.
+[fut] «Il film uscirà a maggio.» Avevano detto che il film {sarebbe uscito|uscire} a maggio, non di quale secolo.
+[fut] «Vi inviterò tutti.» Disse che ci {avrebbe invitati/avrebbe invitate/avrebbe invitato|(lei) invitare} tutti: eravamo in due.
+[fut] «Diventerete famosi.» Un'indovina ci disse che {saremmo diventati|(noi) diventare} famosi, e ci rubò l'ombrello.
+[fut] «Pioverà.» Il nonno disse che {avrebbe piovuto/sarebbe piovuto|piovere}, guardando il ginocchio.
+[imp] «Si sieda sul pianoforte!» Il fotografo mi ha detto {di sedermi|sedersi} sul pianoforte. Era un giocattolo.
+[imp] «Fatemi una domanda intelligente!» Ci ha chiesto {di fargli|fare + a lui} una domanda intelligente. Silenzio.
+[imp] «Non guardi in camera!» Le hanno detto {di non guardare|non guardare} in camera, e ha guardato la nonna.
+[imp] «Portatemi un tè e un avvocato.» Ordinò {di portargli|portare + a lui} un tè e un avvocato.
+[imp] «Chiudi quella finestra.» Mi ha detto {di chiudere|chiudere} la finestra: entravano i fan.
+[dom] «Ha mai pianto in scena?» Le ho domandato se {aveva mai pianto/avesse mai pianto|(lei) mai piangere} in scena: sì, per le scarpe.
+[dom] «Quanti anni ha?» Gli chiesero quanti anni {aveva/avesse|(lui) avere} e lui guardò l'agente.
+[dom] «Perché ride?» Mi chiese perché {ridevo/ridessi|(io) ridere}: aveva i baffi al contrario.
+[dom] «Le piace il Suo nome?» Le chiesi se le {piaceva/piacesse|piacere} il suo nome d'arte: «Preferivo Concetta».
+[dom] «Che cosa ha in tasca?» Volevamo sapere che cosa {aveva/avesse|(lui) avere} in tasca: un criceto.
+[temp] «Oggi non rispondo.» Disse che {quel|oggi, visto da lontano: … giorno} giorno non rispondeva.
+[temp] «Un anno fa ero povero.» Raccontò che un anno {prima|fa, visto da lontano} era povero, e che gli mancava.
+[temp] «Domani ricomincio.» Ripeteva che il giorno {dopo/seguente/successivo|domani, visto da lontano} avrebbe ricominciato, ogni giorno.
+[temp] «Ieri ho licenziato l'autista.» Spiegò che il giorno {prima/precedente|ieri, visto da lontano} aveva licenziato l'autista: era venuta in tram.
+[temp] «Fra un'ora vi raggiungo.» Promise che ci avrebbe raggiunti un'ora {dopo|fra, visto da lontano}. Era il 2009.
+
+### Ripasso
+[77.pers] La diva: «Odio le mie foto». La diva dice che odia le {sue|aggettivo possessivo} foto, e ce ne firma dieci.
+[77.di] L'agente ci ha chiesto {di} non fare domande sul naso.
+[76.lati] Da un lato vuole la pace, {dall'altro/dall'altro lato|secondo lato|dall'altra/dall'altra parte} il paparazzo sotto casa.
+[72.pass] L'intervista {va|andare} pubblicata oggi, prima che cambi idea.
+[70.no] C'era una guardia {che contava|contare (lui)} i nostri biscotti.
+[61.come] Rispondeva come se {fosse|essere} davanti a un giudice.
+[57.dopo] Eravamo sicuri che l'attore {sarebbe scappato|scappare, dopo} dalla finestra.
+[43.pres] {Vorrei|(io) volere, con gentilezza} chiederLe del pinguino, se non è un problema.
+
+## Parole: L'intervista
+sotto: Domande semplici a gente complicata
+
+### Elenco
+intervistare | to interview | verbo | *Fare un'intervista **a** qualcuno*. Per un lavoro, invece, è *un colloquio*.
+il successo | success | nome | *Avere successo*. Participio di *succedere*: *che cosa è successo?* Falso amico: «suceso».
+debuttare | to make one's debut | verbo | *Ha debuttato a teatro.* Il nome: *il debutto*.
+la carriera artistica | artistic career | nome | Spesso comincia in cucina, davanti alla nonna.
+dichiarare | to state, to declare | verbo | Alla stampa, al fisco, alla dogana: *Niente da dichiarare?*
+il palcoscenico | stage | nome | Anche *il palco*. Lo *scenario* è un'altra cosa.
+modesto | modest | aggettivo | Il contrario di *presuntuoso*.
+presuntuoso | conceited, arrogant | aggettivo | Chi si crede il migliore. Il nome: *la presunzione*.
+la celebrità | celebrity, fame | nome | La fama, e la persona famosa. Uguale al plurale.
+rivelare | to reveal | verbo | *Rivelare un segreto*. *Rilevare* è un altro verbo!
+l'esordio | debut, beginning | nome | Come *il debutto*: *gli esordi* sono i primi anni.
+fare una domanda | to ask a question | espressione | Mai ~~chiedere una domanda~~! In inglese «to ask a question».
+
+### Testo: «Il coniglio era più bravo di me»
+Aldo Ferri, il mago più vecchio d'Italia, ci ha ricevuti in cucina. Ha detto che il salotto era occupato: dalle colombe. || Aldo Ferri, the oldest magician in Italy, received us in the kitchen. He said the living room was taken: by the doves.
+*Ha debuttato=debuttare* a sedici anni su un *palcoscenico=il palcoscenico* di cassette della frutta. || He made his debut at sixteen on a stage made of fruit crates.
+Gli *esordi=l'esordio*, ha raccontato, erano stati difficili: la prima sera aveva fatto sparire l'orologio del sindaco e non era più riuscito a trovarlo. || His early days, he told us, had been difficult: on the first night he had made the mayor's watch disappear and had never managed to find it again.
+
+Quando l'*abbiamo intervistato=intervistare*, ci ha avvertiti che non avrebbe *rivelato=rivelare* nessun trucco. || When we interviewed him, he warned us he wouldn't reveal any tricks.
+Gli *abbiamo fatto una domanda=fare una domanda* semplice: qual è il segreto del *successo=il successo*? || We asked him a simple question: what is the secret of success?
+Ha risposto che non lo sapeva, e che di solito lo sapeva il coniglio. || He replied that he didn't know, and that it was usually the rabbit who knew.
+
+*Modesto=modesto*? Forse. Ma ci ha anche *dichiarato=dichiarare* che nessuno, dopo di lui, aveva capito le colombe. || Modest? Perhaps. But he also told us that nobody after him had understood doves.
+*Presuntuoso=presuntuoso*? «Alla mia età si dice "preciso"». || Conceited? «At my age the word is "precise"».
+
+Sulla *celebrità=la celebrità* ha le idee chiare: una volta un bambino gli aveva chiesto un autografo e poi ci aveva incartato la merenda. || On fame he has clear ideas: a child had once asked him for an autograph and then wrapped his snack in it.
+Quanto alla *carriera artistica=la carriera artistica*, ha promesso che avrebbe smesso a cento anni. Ne ha centouno. || As for his artistic career, he promised he would stop at a hundred. He's a hundred and one.
+Uscendo, mi sono accorta che non avevo più l'orologio. || On my way out, I realised I no longer had my watch.
+
+### Scelte
+[fare una domanda] Posso ___ una domanda personale? | farLe | chiederLe ; dirLe ; metterLe || *Fare una domanda*, *chiedere una cosa*.
+[rivelare] Ha ___ il finale davanti a tutti: mostro. | rivelato | rilevato ; rinviato ; ricevuto || *Rilevare* = misurare, notare. Bastano due lettere scambiate.
+[il successo] Il disco ha ___ successo solo in Finlandia. | avuto | fatto ; successo ; preso || *Avere successo*, senza articolo.
+[dichiarare] Alla dogana: «Ha qualcosa da ___?» «Un prosciutto e tanto amore.» | dichiarare | chiarire ; schiarire ; declamare || *Niente da dichiarare?*
+[debuttare] Ha debuttato ___ teatro a sei anni, nel ruolo di un cespuglio. | a | nel ; in ; al || *A teatro*, senza articolo.
+[presuntuoso] È così ___ che si manda i fiori da solo. | presuntuoso | presunto ; presente ; prezioso || *Presunto* = supposto: *il presunto colpevole*.
+[il palcoscenico] Gli attori salgono ___ palcoscenico, i critici scendono al bar. | sul | nel ; al ; dal || *Salire sul palco*.
+[la celebrità] A scuola è una ___: ha mangiato un gessetto. | celebrità | celebrazione ; celebre ; cerebrale || *La celebrazione* è una festa solenne.
+[l'esordio] Agli ___ cantava solo per le mucche. | esordi | esodi ; esempi ; esami || *Agli esordi* = all'inizio della carriera. *L'esodo* è quello di agosto in autostrada.
+[modesto] Ha una casa ___: due stanze e un balcone per i gerani. | modesta | modica ; mondana ; molesta || *Modesto* anche per le cose: semplice, senza lusso.
+
+### Frasi
+[intervistare] {Hanno intervistato|to interview} il cane del testimone: più preciso del testimone.
+[il successo] Dopo {il successo|the success} della prima, la seconda era vuota.
+[debuttare] {Ha debuttato|to make one's debut} alla radio come starnuto.
+[la carriera artistica] La sua {carriera artistica|artistic career} è durata un sabato.
+[dichiarare] Il ministro {ha dichiarato|to state} di non avere dichiarazioni.
+[il palcoscenico] È caduta dal {palcoscenico|stage|palco} e il pubblico ha chiesto il bis.
+[modesto] Sono {modesta/modesto|modest}, la più modesta del continente.
+[presuntuoso] Un gallo {presuntuoso|conceited} crede di far sorgere il sole.
+[la celebrità] In paese è {una celebrità|a celebrity}: una volta ha parcheggiato bene.
+[rivelare] Il testamento {rivela|to reveal} tre fratelli, due debiti e un canguro.
+[l'esordio] All'{esordio|debut|debutto} in porta ha preso nove gol e un raffreddore.
+[fare una domanda] {Ho fatto una domanda|to ask a question} sola, ha risposto per quaranta minuti.
+
+### Riserva
+[intervistare] Se mi {intervistano|to interview}, metto il cappello con la piuma.
+[intervistare] {Ha intervistato|to interview} se stesso allo specchio e si è contraddetto.
+[il successo] Le frittelle hanno avuto {successo|success}, il discorso meno.
+[il successo] Dietro ogni {successo|success} c'è una zia sorpresa.
+[debuttare] Domani {debutto|to make one's debut} come testimone: ho le mani gelate.
+[debuttare] Prima di {debuttare|to make one's debut} ha vomitato nel cappello del mago.
+[la carriera artistica] Ha lasciato {la carriera artistica|the artistic career} per allevare lama, che applaudono meno.
+[la carriera artistica] Per {la carriera artistica|the artistic career} serviva un nome: ne ha presi sei.
+[dichiarare] {Dichiaro|(io) to declare} aperto il buffet!
+[dichiarare] Si inginocchiò per {dichiararsi|to declare (one's love)} e trovò una moneta.
+[il palcoscenico] Sul {palcoscenico|stage|palco} nevica, in platea si suda.
+[il palcoscenico] Il topo attraversa {il palcoscenico|the stage|il palco} ogni sera, puntuale, al terzo atto.
+[modesto] Un pranzo {modesto|modest}: solo undici portate.
+[modesto] È troppo {modesto|modest} per dirti che ha vinto, quindi porta la medaglia.
+[presuntuoso] Non sono {presuntuosa/presuntuoso|conceited}, lo dice anche il mio fan club.
+[presuntuoso] Che {presuntuosi|conceited}! Si salutano in terza persona.
+[la celebrità] Le {celebrità|celebrities} entrano dal retro, e il retro ora è affollato.
+[la celebrità] La {celebrità|fame} dura un quarto d'ora, il soprannome tutta la vita.
+[rivelare] Non {rivelare|(tu) to reveal} a nessuno dove tengo le castagne.
+[rivelare] Lo sbadiglio {ha rivelato|to reveal} un dente d'oro e la cena.
+[l'esordio] Gli {esordi|early days} del gruppo: tre tamburi e una denuncia.
+[l'esordio] Un {esordio|debut|debutto} così, a ottantadue anni, è un incoraggiamento.
+[fare una domanda] Se {fai una domanda|(tu) to ask a question} sciocca, almeno falla forte.
+[fare una domanda] I bambini {fanno domande|to ask questions} che i filosofi evitano.
+
+### Ripasso
+[77.inventarsi] {Si è inventato|to make up} una laurea in vulcani.
+[76.approfondire] Il giornalista voleva {approfondire|to go deeper into}, l'attore voleva la merenda.
+[75.superfluo] Ogni domanda sull'età è {superflua|unnecessary}.
+[69.arruffato] È uscita {arruffata|dishevelled} dalla roulotte, sorridendo ai fotografi sbagliati.
+[58.il giornalista] Il {giornalista|journalist} ha perso gli appunti e ha scritto il meglio.
+[47.recitare] Non {recita|to act} mai, dice: è proprio così antipatico.

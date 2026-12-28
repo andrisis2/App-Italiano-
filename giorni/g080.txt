@@ -1,0 +1,193 @@
+# Giorno 80
+img: galleria
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La decima tappa: i connettivi
+
+### Regola
+### Causa e conseguenza
+| | Prima | Dopo |
+|---|---|---|
+| causa | *siccome, poiché, dato che* | *perché* |
+| con un nome | *a causa di, grazie a; data l'ora* | |
+| conseguenza | | *quindi, perciò; pertanto* (scritto) |
+
+---
+### Contrasto e verità
+- ***invece*** (due cose diverse), ***mentre*** (due frasi), ***anzi*** (al contrario, di più), ***eppure*** (strano)
+- ***infatti*** (conferma), ***in effetti*** (ammetto), ***in realtà*** (la verità è diversa)
+- ***innanzitutto, inoltre, infine***: in ordine
+---
+### Riferire e negare
+| | |
+|---|---|
+| «Vengo.» | *Ha detto che **veniva**.* |
+| «Sono venuta.» | *…che **era venuta**.* |
+| «Verrò.» | *…che **sarebbe venuta**.* |
+| «Vieni!» | *…**di venire**.* |
+
+***Non** è **mica** vero. **Non** c'è **nessuno**. **Neanch'io**. **Né** questo **né** quello.*
+
+> Prova a leggere un testo coprendo i connettivi: se si capisce lo stesso, erano troppi. Se non si capisce, erano giusti.
+
+### Punti
+caus: Causa: *siccome* prima, *perché* dopo; *a causa di, grazie a* + nome.
+cons: Conseguenza: *quindi, perciò, pertanto*; *così… che*.
+contr: Contrasto: *invece, mentre, anzi, eppure, ma* dopo *non*.
+ver: *Infatti* conferma, *in effetti* ammette, *in realtà* smentisce.
+ind: Discorso indiretto: *che era, che aveva, che sarebbe, di fare*.
+neg: *Non… mai, nessuno, più, né, mica; neanche*.
+
+### Frasi
+[caus] {Siccome/Poiché/Dato che/Visto che|causa, prima} il vestito non entrava, è uscita la sarta.
+[contr] La modella sorride, {mentre|contrasto fra due frasi|invece/ma/e} le scarpe la mordono.
+[ver] Sembra seta, {in realtà|la verità è diversa|veramente/invece} è la tenda della doccia.
+[ind] «Il giallo tornerà.» Lo stilista aveva detto che il giallo {sarebbe tornato|tornare}: è tornato, e nessuno gli ha aperto.
+[neg] Non mi metto {né} il verde né il viola: sembro una melanzana triste.
+[cons] Il cappello era così largo {che} pioveva sui vicini.
+[contr] Non è vecchio, {ma/bensì|correzione} «vintage», e costa il triplo.
+[ver] Mia zia adora i leopardi: {infatti/difatti|conferma} ne ha quattro, tutti pantaloni.
+[neg] «Io non capisco questa collezione.» «{Neanch'io/Nemmeno io/Neanche io/Neppure io|io + anche + no}, e l'ho disegnata.»
+[caus] {A causa del|causa brutta + il|per colpa del/per via del} vento, la sfilata è finita nel lago.
+[ind] «Non mangio da ieri.» La modella confessò che non mangiava dal giorno {prima/precedente|ieri, visto da lontano}, guardando il mio panino.
+[contr] I pantaloni sono tornati larghi, {eppure|è strano|ma/però/tuttavia} io non ci entro.
+[cons] La cerniera si è rotta; {pertanto/di conseguenza|conseguenza, scritto|quindi/perciò/dunque} il discorso è stato tenuto da seduti.
+[ver] «Non è un po' corta?» «{In effetti/Effettivamente|lo ammetto} è una sciarpa.»
+[neg] Non ho {mica|smentisco quello che pensi|affatto/per niente} duecento paia di scarpe: centonovanta.
+[ind] «Compri quella blu!» Il commesso mi ha consigliato {di comprare|comprare} quella blu, dello stesso colore della sua faccia.
+
+### Riserva
+[caus] Ha comprato il cappotto {perché|causa, dopo|poiché/siccome/dato che/visto che} si sentiva solo. Il cappotto.
+[caus] {Grazie ai|causa bella + i} tacchi ho visto il concerto, e perso le caviglie.
+[caus] {Visti|visto} i prezzi, ho provato tutto e comprato l'aria.
+[caus] {Siccome/Poiché/Dato che/Visto che|causa, prima} lo specchio era cattivo, abbiamo cambiato negozio.
+[caus] {Data|dato} la temperatura, la sposa ha detto sì in piumino.
+[cons] I bottoni erano finti, {quindi/perciò/dunque/per questo/così|conseguenza|allora} ho aperto la camicia con i denti.
+[cons] Indossava {così/tanto|… che} tanti gioielli che suonava camminando.
+[cons] Le scarpe erano troppo belle {per} camminarci: si è fatto portare.
+[cons] La lana si restringe, {quindi/perciò/dunque/per questo/così|conseguenza|allora} ora il maglione è del chihuahua.
+[cons] Era vestita così bene {che} l'hanno scambiata per una vetrina.
+[contr] {Invece di|= al posto di} stirare, dice che è «lino vissuto».
+[contr] Quella giacca non mi sta male, {anzi|al contrario}: è lei che non sta bene con me.
+[contr] A mia madre piace il beige, a me {invece|contrasto|però/ma} piace vivere.
+[contr] Non cerca la moda, {ma/bensì|correzione} l'altra scarpa.
+[contr] Il prezzo sale, {mentre|contrasto fra due frasi|invece/ma/e} la gonna scende, o viceversa.
+[ver] Dicono che il nero snellisca. {In realtà|la verità è diversa|veramente/invece} si vedono solo i peli del gatto.
+[ver] Il nonno è elegantissimo, {infatti/difatti|conferma} lo salutano anche i manichini.
+[ver] «Quel cappello ti sta male.» «{In effetti/Effettivamente|lo ammetto} è una lampada.»
+[ver] Credevamo fosse un critico di moda, {in realtà|la verità è diversa|veramente/invece} cercava il bagno.
+[ver] Non segue le tendenze: {infatti/difatti|conferma} porta il mantello.
+[ind] «Ho cucito tutto a mano.» Lo stilista giurò che {aveva cucito|(lui) cucire} tutto a mano, con l'etichetta attaccata.
+[ind] «Che taglia porta?» La commessa le chiese che taglia {portava/portasse|(lei) portare}, e calò il gelo.
+[ind] «Non toccate il velluto!» Ci hanno ordinato {di non toccare|non toccare} il velluto: l'abbiamo leccato.
+[ind] «Sono allergica alla lana.» La pecora disse che {era|(lei) essere} allergica alla lana. Era un cartone animato.
+[ind] «Vi manderò un invito.» Disse che ci {avrebbe mandato|(lui) mandare} un invito, e mandò un catalogo.
+[neg] Non si veste {mai|zero volte} di rosso, per non spaventare il toro del vicino.
+[neg] In camerino non c'era {nessuno|zero persone}, ma le tende respiravano.
+[neg] Quel cappotto non lo metto {più|prima sì, adesso no|mai}: ci dorme il gatto.
+[neg] Non ha comprato {niente/nulla|zero cose}, e ha tre borse.
+[neg] {Nessun|nessuno} vestito ha tasche abbastanza grandi per i miei biscotti.
+
+### Ripasso
+[79.piu] I bottoni non sono {ancora|fino a adesso no|mai} arrivati: si chiude con le mollette.
+[77.si] «Va di moda il viola?» «Spero di {no|il contrario di «sì»}, ho appena dipinto la macchina di verde.»
+[71.pronp] La gonna? Dopo {averla provata|provare + la gonna}, l'ha comprata alla sorella.
+[69.fare] Quel modello mi {fa sembrare|fare + sembrare} un divano.
+[66.ilcui] È una stilista {le cui|articolo + cui} idee hanno più pieghe delle gonne.
+[60.se] Se {avessi saputo|(io) sapere, prima} dei saldi, avrei dormito davanti alla porta.
+[56.pres] Sembra che le spalline {stiano|stare} per tornare. Si salvi chi può.
+[9.quel] Mi piacciono {quegli|quello} stivali, ma i miei piedi votano no.
+
+## Parole: La moda
+sotto: La storia d'Italia in dieci bottoni
+
+### Elenco
+lo stilista | fashion designer | nome | *La stilista*. Non *il designer*, che spesso disegna sedie.
+la sfilata | fashion show, parade | nome | *Sfilare* = camminare davanti a tutti. Anche dei soldati, o del carnevale.
+indossare | to wear, to put on | verbo | *Indossa un cappotto.* Più elegante di *portare*.
+il tessuto | fabric | nome | La stoffa: seta, lana, lino, cotone.
+il lusso | luxury | nome | *Un albergo **di** lusso*. *Un lusso* = qualcosa che non posso permettermi.
+elegante | elegant, smart | aggettivo | Si dice anche di una soluzione.
+permettersi | to afford | verbo | *Non me lo posso permettere.* In spagnolo «permitirse».
+la sarta | dressmaker, seamstress | nome | *Il sarto, la sartoria*. *Fatto su misura* = solo per te.
+sfoggiare | to show off (clothes, skills) | verbo | *Sfoggiare un cappello nuovo, il proprio inglese*.
+passare di moda | to go out of fashion | espressione | Con *essere*: *È passato di moda.* Poi torna, basta non buttare niente.
+la cerniera | zip | nome | Anche *la zip*, *la lampo*. Si inceppa sempre alle spalle.
+il velluto | velvet; corduroy | nome | *Velluto a coste*, il pantalone dei professori.
+
+### Testo: Come l'Italia si mise il vestito buono
+Fino alla metà del Novecento la moda parlava francese. || Until the middle of the twentieth century, fashion spoke French.
+Una signora italiana che voleva essere *elegante* portava alla *sarta=la sarta* un giornale di Parigi e diceva: «Così, ma con meno stoffa». || An Italian lady who wanted to be elegant would take a Paris magazine to her dressmaker and say: «Like this, but with less fabric».
+
+Poi, il 12 febbraio 1951, a Firenze, un uomo d'affari di nome Giovanni Battista Giorgini organizzò una *sfilata=la sfilata* in casa sua. || Then, on 12 February 1951, in Florence, a businessman named Giovanni Battista Giorgini organised a fashion show in his own home.
+Aveva invitato alcuni compratori americani, che erano appena stati a Parigi ed erano stanchi. || He had invited some American buyers, who had just been to Paris and were tired.
+Videro *tessuti=il tessuto* bellissimi e prezzi più bassi, e si svegliarono. || They saw beautiful fabrics and lower prices, and woke up.
+
+L'anno dopo le sfilate si spostarono nella Sala Bianca di Palazzo Pitti. || The following year the shows moved to the Sala Bianca in Palazzo Pitti.
+Negli anni Settanta Milano prese il posto di Firenze, e gli *stilisti=lo stilista* diventarono famosi come i calciatori. || In the seventies Milan took Florence's place, and designers became as famous as footballers.
+
+E noi, che il *lusso=il lusso* non possiamo *permettercelo=permettersi*? || And what about those of us who can't afford luxury?
+Abbiamo l'armadio della nonna. || We have grandma's wardrobe.
+Il *velluto=il velluto* *passa di moda=passare di moda* e ritorna, la *cerniera=la cerniera* si cambia, il cappotto si gira. || Velvet goes out of fashion and comes back, a zip can be replaced, a coat can be turned.
+Basta *indossarlo=indossare* con l'aria di chi *sfoggia=sfoggiare* un segreto. || You just have to wear it like someone showing off a secret.
+
+### Scelte
+[permettersi] Non posso ___ quella borsa: costa come un dente. | permettermi | promettermi ; permettere ; concedere || *Permettersi* qualcosa = avere abbastanza soldi.
+[la sarta] Il vestito è fatto ___ misura. | su | a ; in ; di || *Fatto su misura*. *A misura di bambino* = adatto ai bambini.
+[passare di moda] Le spalline sono ___ di moda nel '91. | passate | andate ; uscite ; scadute || *Passare di moda*. Il contrario è *tornare di moda*.
+[il lusso] Dormire otto ore è un ___! | lusso | lucido ; flusso ; lesso || *Un lusso* = una cosa rara e cara. *Un flusso* scorre.
+[indossare] La sposa ___ l'abito della bisnonna. | indossava | svestiva ; sfilava ; calzava || *Indossare un abito, calzare le scarpe*. *Sfilare* = camminare in passerella.
+[la sfilata] La modella è inciampata in ___, e hanno applaudito. | passerella | passeggiata ; passaggio ; passatempo || *La passerella* è la strada delle modelle.
+[il velluto] Ha una voce di ___, e la usa per ordinare la pizza. | velluto | spugna ; lana ; feltro || *Una voce di velluto*, *camminare sul velluto*.
+[la cerniera] Mi si è ___ la cerniera, aiuto! | inceppata | inciampata ; inclinata ; incantata || *Incepparsi* = bloccarsi. *Inciampare* succede ai piedi.
+[elegante] È venuto in giacca e ___ a una festa in piscina. | cravatta | costume ; cintura ; camicia || *In giacca e cravatta* = vestito elegante.
+[sfoggiare] ___ il suo francese con i camerieri di Rimini. | Sfoggia | Sfoglia ; Sfoga ; Sfugge || *Sfogliare* un libro, *sfogarsi* con un amico, *sfoggiare* un cappello.
+
+### Frasi
+[lo stilista] Lo {stilista|fashion designer} veste tutti di bianco e mangia solo sugo.
+[la sfilata] Alla {sfilata|fashion show} il cane ha rubato la scena, e un guanto.
+[indossare] {Indossava|to wear|Portava} un cappello così alto che salutava i balconi.
+[il tessuto] Questo {tessuto|fabric} non si stira, si convince.
+[il lusso] Il vero {lusso|luxury} è una sedia comoda e nessuno che chiami.
+[elegante] Una risposta {elegante|elegant}: ha chiuso la porta piano.
+[permettersi] {Mi sono permessa/Mi sono permesso|to afford} due ciliegie, era il mio compleanno.
+[la sarta] La {sarta|dressmaker} conosce le nostre misure e le nostre bugie.
+[sfoggiare] {Sfoggia|to show off} il gesso firmato da tutta la squadra.
+[passare di moda] La gentilezza non {passa di moda|to go out of fashion}, diceva, spingendo.
+[la cerniera] Con {la cerniera|the zip} aperta ha salutato il vescovo.
+[il velluto] Sul divano di {velluto|velvet} dormono due gatti e una causa di divorzio.
+
+### Riserva
+[lo stilista] La {stilista|(female) fashion designer} ha tagliato le maniche, poi il bilancio, poi la corda.
+[lo stilista] Tutti {gli stilisti|the fashion designers} si vestono di nero, come i corvi, e gracchiano.
+[la sfilata] Durante {la sfilata|the fashion show} la nonna lavorava a maglia, e hanno copiato lei.
+[la sfilata] Una {sfilata|parade} di carri, di maschere e di bambini addormentati.
+[indossare] {Indossate|(voi) to put on|Mettete/Portate} il casco, arriva mia zia in motorino.
+[indossare] Il fantasma {indossa|to wear|porta} lenzuola di marca.
+[il tessuto] Il {tessuto|fabric} era a righe, il muro a righe: non la trovavamo più.
+[il tessuto] Con gli avanzi di {tessuto|fabric} ha vestito tutte le galline.
+[il lusso] Un albergo di {lusso|luxury}: tre cuscini, e nessuno sa a cosa servano.
+[il lusso] Non è {un lusso|a luxury}, disse, comprando il terzo violino.
+[elegante] Come fa a essere {elegante|elegant} anche in ciabatte?
+[elegante] Due signore {eleganti|elegant} litigano per l'ultimo cavolfiore.
+[permettersi] Non {possiamo permetterci/ci possiamo permettere|(noi) can + to afford} il mare: abbiamo dipinto il soffitto di blu.
+[permettersi] Chi {si permette|to afford} un tartufo intero ha un segreto.
+[la sarta] Ha sposato {la sarta|the dressmaker} per un orlo.
+[la sarta] Il {sarto|tailor} ha pianto vedendo la mia zip.
+[sfoggiare] Il pavone {sfoggia|to show off} la coda, mio cugino la moto.
+[sfoggiare] {Ha sfoggiato|to show off} tre lauree al buffet, e nessuna forchetta.
+[passare di moda] {Sono passati di moda|to go out of fashion} i cappelli, sono rimaste le teste.
+[passare di moda] Quando le zampe d'elefante {passano di moda|to go out of fashion}, lui le compra.
+[la cerniera] La {cerniera|zip} della tenda si è rotta e un cervo ci ha guardati dormire.
+[la cerniera] Cambiare {una cerniera|a zip} costa più del vestito, ma il vestito ha una storia.
+[il velluto] In giacca di {velluto|corduroy} sembra uno che sa il latino.
+[il velluto] Le tende di {velluto|velvet} nascondevano un complice e molta polvere.
+
+### Ripasso
+[79.la pazienza] Per i bottoni ci vuole {pazienza|patience}, per le asole un santo.
+[79.sostituire] {Sostituisci|(tu) to replace} la cravatta con un sorriso, e metti la cravatta.
+[78.il successo] Il gilet all'uncinetto ha avuto {successo|success} tra le capre.
+[69.le forbici] Dove sono {le forbici|the scissors}? «Nella torta», ha risposto la sarta.
+[18.l'etichetta] Ha lasciato {l'etichetta|the label} per far vedere il prezzo.
+[7.la taglia] La {taglia|size} è giusta, sono io che sono sbagliata.
