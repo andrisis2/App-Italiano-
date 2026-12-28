@@ -20,8 +20,9 @@ illustrazioni **realistiche ad acquarello leggero** di monumenti, paesaggi e pia
 sotto la testata o sulla scheda del ripasso: non rimetterli.
 
 Dal 27/12/2026 il percorso di ogni giorno è **«Un giorno alla volta»** (sorgenti in `giorni/`, vedi
-sotto): grammatica + parole, **senza** storie di città. I contenuti nuovi vanno lì. Per ora ci sono
-**tre giorni di prova**: prima di scriverne altri, leggere **`giorni/STATO.md`** (che cosa è stato chiesto).
+sotto): grammatica + parole, **senza** storie di città. I contenuti nuovi vanno lì. Il programma è di
+**96 giorni in 12 tappe** e si pubblica una tappa alla volta: prima di scrivere, leggere **`giorni/STATO.md`**
+(a che punto siamo, che cosa è stato chiesto) e `giorni/PROGRAMMA.md`.
 Il corso precedente, «Un anno in Italia» (sorgenti in `corso/`), è completo e resta nella scheda Theory.
 
 ## File

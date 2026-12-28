@@ -1500,6 +1500,11 @@
   .st-p>p{margin:0}
   .st-p>p[lang]{font-size:18px;line-height:1.68;color:var(--text)}
   .st-text>.st-p:first-child>p[lang]::first-letter{font-family:var(--serif)}
+  .st-chi{display:block;margin-bottom:1px;font-size:13px;font-weight:800;color:var(--accent2-ink)}
+  .st-tit>p[lang]{font-family:var(--serif);font-size:19px;font-weight:700}
+  .st-li{position:relative;padding-left:18px}
+  .st-li::before{content:"";position:absolute;left:3px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+  .st-li+.st-li{margin-top:-8px}
   .st-en{display:none;font-size:14px;line-height:1.55;color:var(--muted);margin-top:6px!important;padding-left:11px;border-left:3px solid var(--line2)}
   .st-text.show-en .st-en{display:block}
   .st-s{border-radius:6px;transition:background .2s;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -1781,6 +1786,19 @@
   .gv-giorni .on{border-color:var(--accent);color:var(--accent-ink);box-shadow:0 0 0 3px var(--accent-soft)}
   .gv-giorni .i{width:16px;height:16px;color:var(--good);stroke-width:3}
   .gv-due{display:grid;gap:14px}
+  .gv-tappa{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .gv-tappa small,.gv-tutti summary small{display:block;font-size:12.5px;font-weight:700;color:var(--text2)}
+  .gv-tappa b{display:block;font-family:var(--serif);font-size:19px;line-height:1.25}
+  .gv-tappa .btn{flex:0 0 auto}
+  .gv-tutti{display:flex;flex-direction:column;gap:10px;padding:4px 2px 16px}
+  .gv-tutti details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 14px}
+  .gv-tutti summary{padding:12px 0;cursor:pointer;list-style:none}
+  .gv-tutti summary::-webkit-details-marker{display:none}
+  .gv-tutti summary b{display:block;font-family:var(--serif);font-size:18px;line-height:1.3}
+  .gv-tutti summary em{display:block;font-style:normal;font-size:13.5px;line-height:1.4;color:var(--muted)}
+  .gv-tutti .gv-passo{margin-bottom:8px}
+  .gv-tutti .gv-ic{font-weight:800}
+  .gv-tutti details[open]{padding-bottom:6px}
   .gv-kick{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent2-ink)}
   .gv-parte.gr .gv-kick{color:var(--accent-ink)}
   .gv-parte h2,.gv-testa h2,.gv-titolo{margin:4px 0 0;font-family:var(--serif);font-size:24px;font-weight:700;line-height:1.22;letter-spacing:-.1px}
@@ -2444,7 +2462,7 @@ function gerundio(v){
 // fare, stare and their compounds) and -ire verbs not in the irregular list.
 // -ere verbs are too irregular (passato remoto, participle): only those in
 // knowledge.json are conjugated.
-const IRE_NO_ISC = new Set(['dormire','sentire','partire','aprire','offrire','soffrire','coprire','scoprire','seguire','servire','vestire','fuggire','bollire','avvertire','divertire','convertire','consentire','acconsentire','mentire','pentire','riaprire','ricoprire','inseguire','conseguire','proseguire','investire','rivestire','travestire','assentire','risentire','presentire','sovvertire','ripartire','rifuggire','sfuggire','invertire','pervertire','riempire','dissentire','riconvertire','applaudire','tossire']);
+const IRE_NO_ISC = new Set(['dormire','sentire','partire','aprire','offrire','soffrire','coprire','scoprire','seguire','servire','vestire','fuggire','bollire','avvertire','divertire','convertire','consentire','acconsentire','mentire','pentire','riaprire','ricoprire','inseguire','conseguire','proseguire','investire','rivestire','travestire','assentire','risentire','presentire','sovvertire','ripartire','rifuggire','sfuggire','invertire','pervertire','riempire','dissentire','riconvertire','applaudire']);
 const IRE_IRREG = /^(ri|con|sov|a|di|inter|pre|pro|sopra|s|per|av)?(venire|uscire|dire|salire|morire|udire|cucire|apparire|comparire|scomparire|parire|riuscire)$/;
 const IRE_PP_ERTO = {aprire:'aperto', coprire:'coperto', offrire:'offerto', soffrire:'sofferto', scoprire:'scoperto', riaprire:'riaperto', ricoprire:'ricoperto', riscoprire:'riscoperto'};
 const AUX_ESSERE = new Set(['arrivare','entrare','tornare','ritornare','restare','diventare','partire','ripartire','andare','venire','uscire','riuscire','salire','scendere','sembrare','costare','durare','bastare','mancare','riuscire','nascere','morire','cadere','succedere','accadere','capitare','crescere','dimagrire','ingrassare','invecchiare','guarire','fuggire','scappare','sparire','apparire','scomparire','emergere','esplodere','affondare','annegare','piacere','dispiacere','occorrere','servire','esistere','dipendere','rimanere','stare','essere','evadere','svenire','sbocciare','impazzire','arrossire','ammalarsi','inciampare','atterrare','decollare','sfociare','appassire','avanzare','affiorare','cascare','emigrare','immigrare','ingiallire','marcire','spuntare','garbare','precipitare','distare']);
@@ -2552,7 +2570,7 @@ function indiceForme(){
       _addForma(m, it, Object.assign({}, base, {nota: g ? `noun, ${GENERE_EN[g]} ${v.np ? 'plural' : 'singular'}` : 'noun'}));
       const pl = pluraleDi(v);
       if(pl && pl!==it) _addForma(m, pl, Object.assign({}, base, {nota:`plural of «${it}»`}));
-      if(g==='mf' && /a$/.test(it)) _addForma(m, it.slice(0,-1)+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`}));
+      if(g==='mf' && /a$/.test(it)) _addForma(m, it.slice(0,-1).replace(/[cg]$/, '$&h')+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`}));
       return;
     }
     if(pos==='adjective'){
@@ -2561,7 +2579,7 @@ function indiceForme(){
         _addForma(m, s+'a', Object.assign({}, base, {nota:`feminine of «${it}»`}));
         const ci = /(ic|iac)o$/.test(it) && !/^(antico|carico|scarico|ubriaco|opaco)$/.test(it) || /^(greco|amico|nemico)$/.test(it);
         _addForma(m, /io$/.test(it) ? s : s+(h && !ci ? 'hi' : 'i'), Object.assign({}, base, {nota:`masculine plural of «${it}»`}));
-        _addForma(m, /[cg]io$/.test(it) ? s.slice(0,-1)+'e' : s+h+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`})); }
+        _addForma(m, /[^aeiou][cg]io$/.test(it) ? s.slice(0,-1)+'e' : /[cg]io$/.test(it) ? s+'e' : s+h+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`})); }
       else if(/(ist|dalmat|belg|entusiast|idiot|ipocrit|cosmopolit|cid)a$/.test(it)){ const s = it.slice(0,-1), h = /[cg]$/.test(s) ? 'h' : '';
         _addForma(m, s+'i', Object.assign({}, base, {nota:`masculine plural of «${it}»`}));
         _addForma(m, s+h+'e', Object.assign({}, base, {nota:`feminine plural of «${it}»`})); }
@@ -8623,9 +8641,14 @@ function testoStoria(host, righe, g, o){              // o = {gl, parole}: a tex
   const parole = o ? o.parole : new Map(((giornoC(g)||{}).parole||[]).filter(p=>p.f).map(p=>[normApo(p.f).toLowerCase(), p]));
   const frasi = [];                         // [span of the sentence]
   let P = null;
+  // r[3]: '=' a small title, '-' an item of a list, otherwise the name of who is speaking
   righe.forEach((r, k)=>{
-    if(!P || r[2]){ P = $(`<div class="st-p"><p lang="it"></p><p class="st-en"></p></div>`); wrap.appendChild(P); }
-    const it = P.children[0], en = P.children[1];
+    if(!P || r[2]){
+      P = $(`<div class="st-p"><p lang="it"></p><p class="st-en"></p></div>`); wrap.appendChild(P);
+      if(r[3]) P.classList.add(r[3] === '=' ? 'st-tit' : r[3] === '-' ? 'st-li' : 'st-batt');
+      if(r[3] && !/^[=-]$/.test(r[3])){ const c = $(`<b class="st-chi"></b>`); c.textContent = r[3]; P.prepend(c); }
+    }
+    const it = P.querySelector('p[lang]'), en = P.querySelector('.st-en');
     if(it.childNodes.length){ it.append(' '); en.append(' '); }
     const s = $(`<span class="st-s"></span>`), puro = nudo(r[0]);
     let prev;
@@ -8659,6 +8682,7 @@ function barraStoria(righe, T, host, L){
   const paintTr = ()=>{ T.wrap.classList.toggle('show-en', showEn); trBtn.innerHTML = `${ic('eye')} ${showEn ? L.nascondi : L.mostra}`; };
   trBtn.onclick = ()=>{ showEn = !showEn; setSetting('storiaEn', showEn); paintTr(); };
   paintTr();
+  const voci = [...new Set(righe.map(r=>r[3]).filter(x=>x && !/^[=-]$/.test(x)))];         // a dialogue: two voices
   let tok = 0, playing = false;
   const mark = k => T.frasi.forEach((s,i)=>s.classList.toggle('playing', i===k));
   const paintPlay = ()=>{ playBtn.innerHTML = playing ? `${ic('stop')} ${L.ferma}` : `${ic('play')} ${L.ascolta}`; };
@@ -8672,7 +8696,7 @@ function barraStoria(righe, T, host, L){
       mark(k);
       const rc = T.frasi[k].getBoundingClientRect();
       if(rc.top < 90 || rc.bottom > window.innerHeight - 60) T.frasi[k].scrollIntoView({block:'center', behavior:'smooth'});
-      speakAs(nudo(righe[k][0]), 'A', ()=>{ if(my !== tok) return; k++; setTimeout(step, righe[k] && righe[k][2] ? 700 : 380); }, rate);
+      speakAs(nudo(righe[k][0]), righe[k][3] && voci.indexOf(righe[k][3]) % 2 === 1 ? 'B' : 'A', ()=>{ if(my !== tok) return; k++; setTimeout(step, righe[k] && righe[k][2] ? 700 : 380); }, rate);
     };
     step();
   }
@@ -9889,17 +9913,18 @@ function traguardiCorso(){
 // The rule of the exercises: a sentence solved once never comes back; a wrong
 // one returns until it is solved, then a NEW sentence on the same point arrives.
 // =====================================================================
-let GIORNI = null;                                   // {tutti:[…], frase:Map(id → sentence), gloss:Map}
-const GIORNI_KEY = "italiano_giorni_v1", GIORNI_SESS_KEY = "italiano_giorni_sess_v1", N_ANNO = 365;
+let GIORNI = null;                                   // {tutti:[…], frase:Map(id → sentence), gloss:Map, tappe:[{da, a, t, s}], previsti}
+const GIORNI_KEY = "italiano_giorni_v1", GIORNI_SESS_KEY = "italiano_giorni_sess_v1";
 function integraGiorni(dati){
   const frase = new Map(), gloss = new Map();
   dati.giorni.forEach(d=>{
     ['gr','pa'].forEach(t=>['frasi','riserva','ripasso','scelte'].forEach(k=>(d[t][k]||[]).forEach(e=>{ e.g = d.g; e.t = t; e.scelta = k === 'scelte'; frase.set(e.id, e); })));
     d.pa.parole.forEach(p=>{ const w = parolaSola(p); if(!/\s/.test(w)) gloss.set(w.toLowerCase(), p.en); });
   });
-  if(dati.giorni.length) GIORNI = {tutti:dati.giorni, frase, gloss};
+  if(dati.giorni.length) GIORNI = {tutti:dati.giorni, frase, gloss, tappe:dati.meta.tappe||[], previsti:Math.max(dati.meta.previsti||0, dati.giorni.length)};
 }
 const giornata = g => GIORNI && GIORNI.tutti[g-1];
+const tappaDi = g => GIORNI.tappe.findIndex(t=>g >= t.da && g <= t.a);          // the days go by stages of eight
 function giorniStato(){
   let s = null;
   try{ s = JSON.parse(localStorage.getItem(GIORNI_KEY)||'null'); }catch(e){}
@@ -10001,7 +10026,10 @@ function valutaRisposta(e, scritto){
     const A = normWrite(r).split(' '), B = s.split(' ');
     if(A.length !== B.length) return false;
     const div = A.map((w, i)=>i).filter(i=>A[i] !== B[i]);
-    return div.length === 1 && A[div[0]].length >= 4 && unaLettera(A[div[0]], B[div[0]]) && !analizzaParola(B[div[0]], {}).an.length;
+    if(div.length !== 1) return false;
+    const x = A[div[0]], y = B[div[0]];
+    if(e.t === 'gr' && x.slice(0, -3) === y.slice(0, x.length - 3)) return false;          // grammar: a wrong ending is the mistake, not a slip
+    return x.length >= 4 && unaLettera(x, y) && !analizzaParola(y, {}).an.length;
   })) return 'battitura';
   return 'ko';
 }
@@ -10213,7 +10241,7 @@ function fineFrasiGiorno(stage, g, tipo, S){
     <h2>${finito ? `Giorno ${g} completato!` : pct >= 90 ? 'Ottimo lavoro!' : pct >= 60 ? 'Bel lavoro!' : 'Un passo alla volta'}</h2>
     <p class="muted" style="margin:0">${S.primo === 1 ? 'Una frase giusta' : `${S.primo} frasi giuste`} al primo colpo su ${n}.${S.ko.length ? ' Quelle sbagliate le hai risolte tutte.' : ''}</p></div>`;
   haptic(true); if(finito || pct >= 80) confetti(stage.querySelector('.done'));
-  if(finito && !giornata(g+1)) stage.appendChild(fineProva());
+  if(finito && !giornata(g+1)) stage.appendChild(fineGiorni());
   if(S.ko.length){
     const c = $(`<div class="pcard gv-ricorda"><h3>${ic('bulb')} Da ricordare</h3></div>`), gruppi = new Map();
     S.ko.map(id=>GIORNI.frase.get(id)).filter(Boolean).forEach(e=>{ const k = chiavePunto(e); if(!gruppi.has(k)) gruppi.set(k, []); gruppi.get(k).push(e); });
@@ -10229,8 +10257,10 @@ function fineFrasiGiorno(stage, g, tipo, S){
   piedeFrasi(stage, g, tipo, finito);
   window.scrollTo(0, 0);
 }
-function fineProva(){
-  return $(`<div class="gv-nota ok"><b>I giorni di prova finiscono qui.</b><br>Che cosa ti è piaciuto? Che cosa era troppo facile, troppo difficile o inutile? Gli altri giorni si scrivono a partire dalle tue risposte.</div>`);
+function fineGiorni(){
+  return GIORNI.tutti.length < GIORNI.previsti
+    ? $(`<div class="gv-nota ok"><b>Per ora i giorni finiscono qui.</b><br>I prossimi arrivano presto: sono ${GIORNI.previsti} in tutto. Intanto puoi fare le «altre frasi» dei giorni passati.</div>`)
+    : $(`<div class="gv-nota ok"><b>Hai finito tutto il percorso!</b><br>Le «altre frasi» che non hai ancora visto ti aspettano nei giorni passati.</div>`);
 }
 
 // ---------- rule, words, text ----------
@@ -10290,10 +10320,10 @@ function runElencoGiorno(g){
 function runTestoGiorno(g){
   const P = giornata(g).pa, stage = header(`Giorno ${g} · Il testo`, {narrow:true});
   // «*forma=parola*»: the form in the text and the word of the day it belongs to
-  const forme = new Map(), righe = P.testo.map(([it, en, a])=>[it.replace(/\*([^*=]+)(?:=([^*]+))?\*/g, (_, f, w)=>{
+  const forme = new Map(), righe = P.testo.map(([it, en, a, r3])=>[it.replace(/\*([^*=]+)(?:=([^*]+))?\*/g, (_, f, w)=>{
     const p = P.parole.find(x=>x.it === (w||f) || parolaSola(x) === (w||f));
     if(p) forme.set(normApo(f).toLowerCase(), {it:p.it, en:p.en, t:({verbo:'v', nome:'m', aggettivo:'agg', avverbio:'avv'})[p.t] || 'espr', nota:p.n.replace(/\*/g, '')});
-    return `*${f}*`; }), en, a]);
+    return `*${f}*`; }), en, a, r3]);
   const h = $(`<h2 class="gv-titolo" lang="it"></h2>`); h.textContent = P.testoTitolo; stage.appendChild(h);
   const corpo = $(`<div class="pcard st-card"></div>`), T = testoStoria(corpo, righe, g, {gl:GIORNI.gloss, parole:forme});
   stage.appendChild(barraStoria(righe, T, corpo, {piano:'Piano', nascondi:'Nascondi l\'inglese', mostra:'Mostra l\'inglese', ferma:'Ferma', ascolta:'Ascolta'}));
@@ -10303,17 +10333,41 @@ function runTestoGiorno(g){
   b.onclick = ()=>{ stopSpeech(); segnaPassoGiorno(g, 'testo'); sostituisci(()=>runFrasiGiorno(g, 'scelte')); }; stage.appendChild(b);
 }
 
+// all the days, stage by stage: what each one is about
+function elencoGiorni(ora){
+  const box = $(`<div class="gv-tutti" lang="it"></div>`);
+  GIORNI.tappe.forEach((t, k)=>{
+    const L = GIORNI.tutti.filter(d=>d.g >= t.da && d.g <= t.a), n = L.filter(d=>giornoFatto(d.g)).length;
+    const s = $(`<details${ora >= t.da && ora <= t.a ? ' open' : ''}><summary><span><small>Tappa ${k+1} · ${L.length ? `${n} su ${t.a - t.da + 1}` : 'in arrivo'}</small><b></b><em></em></span></summary></details>`);
+    s.querySelector('b').textContent = t.t; s.querySelector('em').textContent = t.s;
+    L.forEach(d=>{
+      const b = $(`<button type="button" class="gv-passo${d.g === ora ? ' ora' : ''}"><span class="gv-ic">${giornoFatto(d.g) ? ic('check') : d.g}</span><span><b></b><small></small></span></button>`);
+      if(giornoFatto(d.g)) b.classList.add('fatto');
+      b.querySelector('b').textContent = d.gr.titolo; b.querySelector('small').textContent = d.pa.titolo;
+      b.onclick = ()=>{ sheetChiudi(); if(d.g !== ora) sostituisci(()=>runGiornata(d.g)); }; s.appendChild(b);
+    });
+    box.appendChild(s);
+  });
+  return box;
+}
+
 // ---------- the day ----------
 function runGiornata(g){
   if(!GIORNI){ const st = header('Un giorno alla volta'); return emptyDone(st, '📡', 'Non riesco a caricare i giorni', 'Controlla la connessione e riprova.'); }
   g = Math.max(1, Math.min(GIORNI.tutti.length, g || giornoDiOggi()));
   const d = giornata(g), fatti = fattiGiorno(g), next = prossimoDi(g), stage = header('Un giorno alla volta');
   const fila = $(`<div class="gv-giorni" role="group" aria-label="I giorni"></div>`);
-  GIORNI.tutti.forEach(x=>{
+  const nt = tappaDi(g), tp = GIORNI.tappe[nt];
+  if(tp){
+    const h = $(`<div class="gv-tappa"><div><small>Tappa ${nt+1} di ${GIORNI.tappe.length}</small><b></b></div><button class="btn soft sm" type="button">${ic('list')} Tutti i giorni</button></div>`);
+    h.querySelector('b').textContent = tp.t; h.querySelector('button').onclick = ()=>sheetApri('Tutti i giorni', ()=>elencoGiorni(g)); stage.appendChild(h);
+  }
+  GIORNI.tutti.filter(x=>!tp || tappaDi(x.g) === nt).forEach(x=>{
     const b = $(`<button type="button" class="${x.g === g ? 'on' : ''}${giornoFatto(x.g) ? ' fatto' : ''}"${x.g === g ? ' aria-current="true"' : ''}><small>Giorno</small><b>${x.g}</b>${giornoFatto(x.g) ? ic('check') : ''}</button>`);
     b.onclick = ()=>{ if(x.g !== g) sostituisci(()=>runGiornata(x.g)); }; fila.appendChild(b);
   });
   stage.appendChild(fila);
+  requestAnimationFrame(()=>{ const on = fila.querySelector('.on'); if(on) fila.scrollLeft = on.offsetLeft - (fila.clientWidth - on.offsetWidth)/2; });
   const sess = p => { const s = giorniSess(g + '.' + p); return s ? `${s.fatte} su ${s.tot}` : ''; };
   const nRip = t => Math.min((d[t].ripasso||[]).length, t === 'gr' ? 4 : 3);
   const cosa = {regola:'Tre minuti, con gli esempi', grammatica:`${d.gr.frasi.length + nRip('gr')} frasi, senza opzioni`, parole:`${d.pa.parole.length} parole con le note`, testo:d.pa.testoTitolo,
@@ -10324,7 +10378,7 @@ function runGiornata(g){
   } else if(giornata(g+1)){
     const b = $(`<button class="btn primary block" type="button">Giorno ${g} completato: vai al giorno ${g+1} →</button>`);
     b.onclick = ()=>sostituisci(()=>runGiornata(g+1)); stage.appendChild(b);
-  } else stage.appendChild(fineProva());
+  } else stage.appendChild(fineGiorni());
   const griglia = $(`<div class="gv-due"></div>`); stage.appendChild(griglia);
   [['gr','Grammatica'], ['pa','Parole']].forEach(([t, nome])=>{
     const c = $(`<section class="pcard gv-parte ${t}"><div class="gv-kick">${nome}</div><h2 lang="it"></h2><p></p><div class="gv-passi"></div></section>`);
@@ -10353,9 +10407,9 @@ function makeGiorniHero(){
     <div class="h-body"><div class="h-kick"></div><div class="h-title"></div><div class="h-sub"></div><div class="h-actions"><span class="h-btn">${ic('play')} ${tutti ? 'Rivedi i giorni' : f || giorniSess(g + '.grammatica') ? 'Continua' : 'Comincia'}</span>${streak ? `<span class="chip-streak">${ic('flame')} ${streak === 1 ? '1 giorno' : streak + ' giorni'} di fila</span>` : ''}</div></div>
     <div class="pring">${ringSVG(tutti ? 1 : f/k)}<div class="lab">${tutti ? ic('check') : `<b>${f}</b><small>su ${k}</small>`}</div></div></button>`);
   el.querySelector('.ch-img img').loading = 'eager';
-  el.querySelector('.h-kick').textContent = tutti ? 'Un giorno alla volta' : `Giorno ${g} di ${N_ANNO}`;
-  el.querySelector('.h-title').textContent = tutti ? 'Giorni di prova finiti!' : d.gr.titolo;
-  el.querySelector('.h-sub').textContent = tutti ? 'Racconta com\'è andata: gli altri giorni nascono da lì.' : `Grammatica, e poi parole: ${d.pa.titolo}. Circa ${d.minuti} minuti.`;
+  el.querySelector('.h-kick').textContent = tutti ? 'Un giorno alla volta' : `Giorno ${g} di ${GIORNI.previsti}`;
+  el.querySelector('.h-title').textContent = !tutti ? d.gr.titolo : n < GIORNI.previsti ? 'Per ora hai finito!' : 'Hai finito il percorso!';
+  el.querySelector('.h-sub').textContent = tutti ? (n < GIORNI.previsti ? 'I prossimi giorni arrivano presto.' : `${n} giorni di grammatica e parole: complimenti.`) : `Grammatica, e poi parole: ${d.pa.titolo}. Circa ${d.minuti} minuti.`;
   el.onclick = ()=>start('giorni');
   requestAnimationFrame(()=>requestAnimationFrame(()=>{ const c = el.querySelector('.val'); if(c) c.style.strokeDashoffset = c.dataset.off; }));
   return el;

@@ -82,11 +82,21 @@ def leggi(fn):
     P['testo'], nuovo = [], True
     for n, r in blocchi.get('pa.testo', []):
         if not r.strip(): nuovo = True; continue
+        # «@Nome: battuta» in un dialogo, «= titoletto», «- voce di un elenco»
+        m = re.match(r'@([^:]+):\s+(.+)$|([=-])\s+(.+)$', r); tipo = None
+        if m: tipo, r, nuovo = m.group(1) or m.group(3), m.group(2) or m.group(4), True
         it, sep, en = r.partition(' || ')
         if not sep: avviso(f, n, 'manca la traduzione dopo ||')
-        P['testo'].append([it.strip(), en.strip(), 1 if nuovo else 0]); nuovo = False
+        P['testo'].append([it.strip(), en.strip(), 1 if nuovo else 0, *([tipo] if tipo else [])]); nuovo = tipo in ('=', '-')
     P['scelte'] = [e for e in (scelta(f, n, r) for n, r in B('pa.scelte')) if e]
     return d
+
+def tappe():
+    L = []
+    for r in open(os.path.join(SRC, 'tappe.txt'), encoding='utf-8'):
+        m = re.match(r'(\d+)-(\d+) \| (.+?) \| (.+)$', r.strip())
+        if m: L.append({'da': int(m.group(1)), 'a': int(m.group(2)), 't': m.group(3), 's': m.group(4)})
+    return L
 
 def senza_articolo(w): return re.sub(r"^((il|lo|la|i|gli|le) |l')", '', w)
 def nudo(s): return re.sub(r'\*([^*=]+)(?:=[^*]+)?\*', r'\1', s)
@@ -146,6 +156,7 @@ def ortografia(giorni):
                     if t is P and 's' in e: en.setdefault(e['s'], f)
         # nelle note le parole straniere stanno fra «»
         T += [re.sub(r'«[^»]*»|~~.*?~~|\*\*-\w+\*\*|\*-\w+\*', ' ', re.sub(r'\*\*-\w+\*\*|\*-\w+\*', ' ', x)).replace('*', '') for x in note]
+        T = [re.sub(r'(?<!\w)-\w+', '', s) for s in T]                     # le finali: -co, -zione
         for s in T:
             for rx, msg in ACCENTI:
                 m = re.search(rx, s)
@@ -155,20 +166,23 @@ def ortografia(giorni):
                 for i, p in enumerate(pz):
                     if not ((i < len(pz) - 1 or tk.endswith("'")) and p.lower() in ELISE): it.setdefault(p, f)
         for x in [r[1] for r in P['testo']] + [p['en'] for p in P['parole']]: en.setdefault(x, f)
-    for w in sorted(hunspell(list(it), 'it_IT')):
+    dubbie = hunspell(list(it), 'it_IT'); liscia = lambda w: w.translate(str.maketrans('àèéìòóù', 'aeeioou'))
+    storte = hunspell([liscia(w) for w in dubbie], 'it_IT')              # «mèdico»: l'accento scritto per far capire dove cade
+    for w in sorted(w for w in dubbie if liscia(w) in storte or not re.search('[àèéìòóù].', w)):
         if w.lower() not in ok and not w[0].isupper(): avviso(it[w], 0, f'«{w}» non è nel dizionario italiano')
     pe = {}
     for s, f in en.items():
         for tk in TOKEN.findall(s.replace('’', "'")): pe.setdefault(tk.strip("'"), f)
-    for w in sorted(hunspell(list(pe), 'en_GB') - {'ragù', 'Sportello', 'Amico'}): avviso(pe[w], 0, f'«{w}» non è nel dizionario inglese')
+    for w in sorted(hunspell(list(pe), 'en_GB') - {'ragù', 'Sportello', 'Amico', 'dente', 'passata', 'deglaze'}): avviso(pe[w], 0, f'«{w}» non è nel dizionario inglese')
 
 def main():
     giorni = sorted((d for d in map(leggi, glob.glob(os.path.join(SRC, 'g[0-9]*.txt'))) if d), key=lambda d: d['g'])
     controlla(giorni); ortografia(giorni)
-    corpo = {'meta': {'aggiornato': datetime.date.today().isoformat(), 'giorni': len(giorni)}, 'giorni': giorni}
+    T = tappe()
+    corpo = {'meta': {'aggiornato': datetime.date.today().isoformat(), 'giorni': len(giorni), 'previsti': T[-1]['a'], 'tappe': T}, 'giorni': giorni}
     if os.path.exists(OUT):                                 # se non è cambiato niente resta anche la data
         prima = json.load(open(OUT, encoding='utf-8'))
-        if prima.get('giorni') == giorni: corpo['meta'] = prima['meta']
+        if prima.get('giorni') == giorni and prima['meta'].get('tappe') == T: corpo['meta'] = prima['meta']
     with open(OUT, 'w', encoding='utf-8') as h: json.dump(corpo, h, ensure_ascii=False, separators=(',', ':'))
     for d in giorni:
         G, P = d['gr'], d['pa']; c = lambda t: ' + '.join(str(len(t[k])) for k in ('frasi', 'ripasso', 'riserva'))

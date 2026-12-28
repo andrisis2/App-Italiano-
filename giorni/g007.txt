@@ -1,0 +1,202 @@
+# Giorno 7
+img: galleria
+minuti: 30
+
+## Grammatica: Verdi, rosa, egoisti
+sotto: Le finali degli aggettivi: quattro, tre, due o una sola
+
+### Regola
+### Quante finali?
+Prima di pensare al nome, guarda **come finisce l'aggettivo al maschile singolare**.
+
+| Finali | Esempio | Maschile | Femminile |
+|---|---|---|---|
+| quattro | *rosso* | *rosso, rossi* | *rossa, rosse* |
+| **due** | *verde* | *verde, verd**i*** | *verde, verd**i*** |
+| **tre** | *egoista* | *egoista, egoist**i*** | *egoista, egoist**e*** |
+| **una** | *rosa* | *rosa* | *rosa* |
+
+L'errore più comune: ~~le scarpe verde~~. Un aggettivo in **-e** al plurale fa sempre **-i**, anche con un nome femminile in *-e*: *le scarpe verd**i***, *le ragazze gentil**i***.
+---
+### Quelli che non cambiano mai
+- alcuni colori: *rosa, viola, blu, beige* (ma *arancione* fa *arancioni* e *marrone* fa *marroni*)
+- i colori con due parole: *una gonna verde chiaro, i pantaloni grigio scuro, gli occhi verde acqua*
+- le parole straniere: *chic, single*: *due amiche single*
+- *pari* e *dispari*: *i numeri dispari*
+
+> *Verde* cambia, *verde chiaro* no: *le tende verd**i***, ma *le tende verde chiaro*.
+---
+### Due nomi, un aggettivo
+Se i nomi sono **un maschile e un femminile**, l'aggettivo va al **maschile plurale**: *una giacca e un cappello **neri***. Se sono tutti femminili: *una gonna e una camicia **nere***.
+
+**In -ista e in -cida, -ota**: tre finali. *Un uomo ottimista, due uomini ottimist**i***; *una donna ottimista, due donne ottimist**e***. Così anche *belga, belgi, belghe* e *idiota, idioti, idiote*.
+
+> Con *Lei* di cortesia l'aggettivo segue la persona vera: a un uomo si dice *Lei è molto gentile, signore: è stato **chiaro***.
+
+### Punti
+e: Gli aggettivi in **-e** hanno due finali: *-e* al singolare, **-i** al plurale, anche al femminile: *le scarpe verdi*.
+ista: Tre finali: *egoista* per lui e per lei, *egoisti* per loro uomini, **egoiste** per loro donne.
+inv: Non cambia mai: *rosa, viola, blu, beige*, i colori con due parole (*verde chiaro*), le parole straniere, *pari* e *dispari*.
+mix: Un nome maschile e uno femminile insieme: l'aggettivo va al **maschile plurale**.
+o: Quattro finali: *-o, -a, -i, -e*. Guarda bene il genere del nome, non la sua finale.
+
+### Frasi
+[e] Ho comprato due gonne {verdi|verde} e adesso non ho niente che ci sta bene.
+[inv] Le scarpe {viola|viola} erano scontate, e si capisce perché.
+[ista] Le mie sorelle sono {egoiste|egoista}: hanno finito il gelato senza dirmi niente.
+[mix] Porta un cappotto e una sciarpa {neri|nero}, come in un film francese.
+[e] Le commesse sono state {gentili|gentile}, ma non avevano la mia taglia.
+[inv] Mia madre ha gli occhi {verde chiaro|verde chiaro} e io marroni: che ingiustizia.
+[o] Hai le mani {gelate|gelato}: dove sono i guanti?
+[ista] I miei nonni sono {ottimisti|ottimista}: a ottant'anni piantano alberi.
+[e] Le valigie sono {pesanti|pesante}: prendiamo un taxi.
+[inv] I calzini {blu|blu} non si mettono con i sandali. Anzi, nessun calzino.
+[o] Il problema è {risolto|risolto}: ho trovato lo scontrino.
+[mix] La giacca e i pantaloni sono {perfetti|perfetto}, ma la cravatta no.
+[e] Al mercato vendono delle sciarpe {leggere|leggero} come l'aria. :: *Leggero* ha quattro finali.
+[ista] Tua cugina è {pessimista|pessimista}: porta l'ombrello anche ad agosto.
+[inv] Due mie colleghe {single|single} vanno in vacanza insieme.
+[e] Queste magliette sono troppo {grandi|grande} per il bambino.
+
+### Riserva
+[e] Le strade di sera sono {tristi|triste}, quando i negozi chiudono.
+[e] Le tue idee sono {interessanti|interessante}, ma costano troppo.
+[e] Le lezioni più {difficili|difficile} sono quelle del lunedì mattina.
+[e] Le tende {marroni|marrone} rendono la stanza buia.
+[e] Non mi piacciono le persone {arroganti|arrogante}.
+[e] Le zie sono {felici|felice}: finalmente un matrimonio!
+[e] Le uova sono {fragili|fragile}: mettile sopra, non sotto le bottiglie.
+[e] Queste scarpe sono {eleganti|elegante}, ma dopo un'ora fanno male.
+[ista] Le squadre {femministe|femminista} hanno organizzato una corsa in centro.
+[ista] I colleghi di Marta sono un po' {razzisti|razzista}, e lei cambia lavoro.
+[ista] Che bambine {altruiste|altruista}: hanno diviso la merenda con tutti!
+[ista] I giornalisti {belgi|belga} hanno fatto le domande migliori.
+[ista] Le cioccolate {belghe|belga} sono famose in tutto il mondo.
+[ista] Ragazzi, siete {realisti|realista}: con questi soldi non si compra una casa.
+[inv] Ha dipinto le pareti {rosa|rosa}, e adesso sembra di vivere in una torta.
+[inv] Mi servono dei pantaloni {grigio scuro|grigio scuro} per la cerimonia.
+[inv] I numeri {dispari|dispari} sono da questa parte della strada.
+[inv] Le tovaglie {beige|beige} si sporcano solo a guardarle.
+[inv] Ha tre camicie {azzurro chiaro|azzurro chiaro}, tutte uguali.
+[inv] Sono due feste molto {chic|chic}: non venire in tuta.
+[mix] Ho trovato un vestito e una borsa {bellissimi|bellissimo} in saldo.
+[mix] Il pane e la focaccia sono {finiti|finito}: siete arrivati tardi.
+[mix] Marta e Paolo sono {stanchi|stanco} dopo tre ore di negozi.
+[mix] La cintura e le scarpe sono {nuove|nuovo}: si vede? :: Due nomi femminili: femminile plurale.
+[mix] Le zie e lo zio sono {arrivati|arrivare} con i regali.
+[mix] La maglia e il cappello sono {rossi|rosso}: sembri un semaforo.
+[o] Le lenzuola sono {bagnate|bagnato}: ha piovuto tutta la notte.
+[o] La mia auto è {vecchia|vecchio}, ma non mi ha mai lasciata a piedi.
+[o] Il pigiama è {macchiato|macchiato} di cioccolato: chi è stato?
+[o] Le braccia sono {scottate|scottato} dal sole: hai messo la crema?
+[o] Quelle foto sono {bellissime|bellissimo}: le hai fatte tu?
+[o] La mano era {sporca|sporco} di vernice, e adesso anche il muro.
+
+### Ripasso
+[6.ia] Ho tre {paia|paio} di jeans e ne metto sempre uno.
+[6.inv] In centro ci sono due {bar|bar} aperti anche la notte di Natale.
+[6.num] Questi pantaloni {sono|essere} da accorciare.
+[6.irr] Il reparto per {uomini|uomo} è al secondo piano.
+[5.duro] Ti stanno {larghi|largo} questi jeans: prendi una taglia in meno.
+[5.cia] Per il colloquio ho stirato due {camicie|camicia}, per sicurezza.
+[2.in] Lavora {in} un negozio di scarpe, vicino alla stazione.
+[3.piac] Ti {sono piaciute|piacere} le scarpe che ho scelto?
+
+## Parole: Comprare vestiti
+sotto: Camerini, taglie e saldi
+
+### Elenco
+la taglia | size (clothes) | nome | Per i vestiti: *che taglia porti?* Per le scarpe si dice *il numero*.
+il camerino | fitting room | nome | Dove si provano i vestiti. Anche quello degli attori a teatro.
+la commessa | shop assistant | nome | L'uomo è *il commesso*. In spagnolo «dependienta».
+stare bene a | to suit | espressione | Il vestito *sta bene* a te: *ti sta bene*. In spagnolo «te queda bien».
+stretto | tight | aggettivo | Il contrario è *largo*. *Mi va stretto* = è troppo piccolo per me.
+abbinare | to match, to pair | verbo | Mettere insieme cose che stanno bene: *abbinare la borsa alle scarpe*.
+i saldi | sales | nome | Sempre al plurale: due volte l'anno, in inverno e in estate. *È in saldo*.
+lo scontrino | receipt | nome | Il foglietto del negozio, serve per cambiare la merce. Per un pagamento o una fattura si dice *la ricevuta*.
+la gonna | skirt | nome | *Una gonna lunga, corta, a pieghe*. In spagnolo «falda»: in italiano *la falda* è un'altra cosa!
+la manica | sleeve | nome | *A maniche corte, a maniche lunghe*. La Manica con la maiuscola è il mare tra Francia e Inghilterra.
+accorciare | to shorten | verbo | Fare più corto. Il contrario è *allungare*.
+la tinta unita | plain, solid colour | nome | Un solo colore, senza disegni: *una camicia in tinta unita*. Se no è *a righe*, *a quadri*, *a fiori*.
+
+### Testo: Ti sta benissimo
+Primo giorno di *saldi=i saldi*, tre del pomeriggio, trenta gradi e due amiche. || First day of the sales, three in the afternoon, thirty degrees and two friends.
+
+@Commessa: Buongiorno! Vi serve aiuto? || Good afternoon! Do you need any help?
+@Marta: Sì, cerco una *gonna* per un matrimonio. Non troppo elegante, non troppo sportiva, non troppo cara. || Yes, I'm looking for a skirt for a wedding. Not too elegant, not too casual, not too expensive.
+@Commessa: Che *taglia* porta? || What size are you?
+@Marta: La quarantadue. O la quarantaquattro, dipende dal pranzo. || Forty-two. Or forty-four, depending on lunch.
+@Commessa: Provi questa a fiori. Il *camerino* è in fondo a sinistra. || Try this flowery one. The fitting room is at the end on the left.
+
+Cinque minuti dopo. || Five minutes later.
+
+@Marta: È un po' *stretta=stretto*, e troppo lunga. || It's a bit tight, and too long.
+@Giulia: Ma no, ti *sta benissimo=stare bene a*! Basta *accorciarla=accorciare* di due dita. || No, it looks great on you! You just need to shorten it by a couple of fingers.
+@Marta: E che cosa ci metto sopra? || And what do I wear on top?
+@Commessa: La può *abbinare* a questa camicetta in *tinta unita*, con le *maniche=la manica* corte. || You can match it with this plain blouse, with short sleeves.
+@Marta: È carina... Quanto costa? || It's pretty... How much is it?
+@Commessa: La camicetta è della nuova collezione: centoventi euro. || The blouse is from the new collection: a hundred and twenty euros.
+@Marta: Allora prendo solo la gonna. Se cambio idea, posso riportarla? || Then I'll just take the skirt. If I change my mind, can I bring it back?
+@Commessa: Certo, entro trenta giorni, ma con lo *scontrino*. || Of course, within thirty days, but with the receipt.
+@Giulia: Allora lo tengo io, perché tu perdi tutto. || Then I'll keep it, because you lose everything.
+La *commessa* ha riso: anche lei ha un'amica così. || The shop assistant laughed: she has a friend like that too.
+
+### Scelte
+[stare bene a] Il rosso ti ___ benissimo: dovresti metterlo più spesso. | sta | rimane ; cade ; va bene || *Ti sta bene* = sei bella con quel colore. *Mi va bene* si dice della misura, o di una proposta: «per me va bene».
+[la taglia] Bello questo maglione, ma non c'è la mia ___. | taglia | misura del corpo ; grandezza ; statura || I vestiti hanno la *taglia*. *La statura* è quanto sei alto.
+[stretto] Queste scarpe mi vanno ___: mi fanno male le dita. | strette | piccolo ; chiuse ; brevi || *Mi va stretto, mi vanno strette*: l'aggettivo segue le scarpe.
+[i saldi] Ho aspettato i ___ per comprare il cappotto a metà prezzo. | saldi | risparmi ; svendite ; scontati || I *saldi* sono quelli ufficiali, d'inverno e d'estate. *La svendita* è femminile: *le svendite*.
+[abbinare] Non so mai che cosa ___ a questa gonna a fiori. | abbinare | mescolare ; accoppiare ; raggiungere || Si *abbina* una cosa *a* un'altra: la borsa alle scarpe, il vino al pesce. In spagnolo «combinar con».
+[la tinta unita] La cravatta è a righe, quindi la camicia deve essere in tinta ___. | unita | unica ; sola ; liscia || *In tinta unita*: senza disegni. In spagnolo «liso».
+[la manica] D'estate mio padre porta sempre camicie a ___ corte. | maniche | mani ; braccia ; maniglie || *Le maniche* sono della camicia, *le maniglie* della porta.
+[il camerino] Posso provarlo? Dov'è il ___? | camerino | guardaroba ; armadietto ; spogliatoio || In un negozio c'è il *camerino*. Lo *spogliatoio* è quello della palestra e della piscina.
+[lo scontrino] Per cambiarlo ci serve lo ___ del negozio. | scontrino | biglietto ; scontro ; sconto || *Lo scontrino* del negozio e del bar. *Lo sconto* è un prezzo più basso, *lo scontro* un incidente.
+[accorciare] I pantaloni sono lunghi: li porto dalla sarta a farli ___. | accorciare | abbreviare ; tagliuzzare ; restringere || Un vestito lungo si *accorcia*, uno largo si *restringe*, una parola si *abbrevia*.
+
+### Frasi
+[la taglia] Mio marito non sa mai che {taglia|size} porto, e mi regala libri.
+[il camerino] Davanti al {camerino|fitting room} ci sono sempre tre fidanzati annoiati.
+[la commessa] La {commessa|shop assistant} mi seguiva dappertutto: sono uscita senza comprare niente.
+[stare bene a] Quel cappello non ti {sta bene|to suit|dona}: sembri un fungo.
+[stretto] I vestiti troppo {stretti|tight} non sono comodi neanche per respirare.
+[abbinare] È daltonico, e {abbina|to match} il verde al viola senza problemi.
+[i saldi] A gennaio, con i {saldi|sales}, il centro è pieno come a Natale.
+[lo scontrino] Ho buttato {lo scontrino|the receipt|la ricevuta} e adesso il maglione me lo tengo.
+[la gonna] In bicicletta con {la gonna|a skirt} lunga? Attenta alla ruota!
+[la manica] La camicia ha una macchia sulla {manica|sleeve} sinistra.
+[accorciare] Mia suocera mi {accorcia|to shorten} i pantaloni gratis, ma poi mi racconta la sua vita.
+[la tinta unita] Il divano è a fiori, quindi prendiamo le tende in {tinta unita|a plain colour}.
+
+### Riserva
+[la taglia] Porto la {taglia|size} media, ma le maniche sono sempre corte.
+[la taglia] Le {taglie|sizes} italiane sono diverse da quelle inglesi: provalo prima.
+[il camerino] Le luci del {camerino|fitting room} non perdonano nessuno.
+[il camerino] Si possono portare solo tre capi in {camerino|the fitting room}.
+[la commessa] Ho chiesto alla {commessa|shop assistant} se c'era in blu.
+[la commessa] D'estate faccio la {commessa|shop assistant} in un negozio di costumi.
+[stare bene a] Prova la giacca blu: secondo me ti {sta bene|to suit|dona}.
+[stare bene a] A Giulia {sta bene|to suit} tutto, anche un sacco di patate.
+[stretto] Dopo Natale la gonna mi va {stretta|tight}: colpa del panettone.
+[stretto] I pantaloni {stretti|tight} sono tornati di moda, purtroppo.
+[abbinare] Posso {abbinare|to match} la borsa alle scarpe, o è troppo?
+[abbinare] Con il pesce si {abbina|to pair} di solito un vino bianco.
+[i saldi] I {saldi|sales} invernali cominciano ai primi di gennaio.
+[i saldi] Con i {saldi|sales} ho speso il doppio: ho risparmiato tantissimo.
+[lo scontrino] Al bar prima si paga, poi si dà {lo scontrino|the receipt} al barista.
+[lo scontrino] Tieni {lo scontrino|the receipt|la ricevuta}: se la radio si rompe, la cambiano.
+[la gonna] La {gonna|skirt} a pieghe della scuola la odiavamo tutte.
+[la gonna] Mia nonna non ha mai portato i pantaloni: solo {gonne|skirts}.
+[la manica] Metti qualcosa a {maniche|sleeves} lunghe: stasera ci sono le zanzare.
+[la manica] Tirati su le {maniche|sleeves} e aiutami a lavare i piatti.
+[accorciare] Per favore, me la può {accorciare|to shorten} di tre centimetri?
+[accorciare] D'inverno le giornate si {accorciano|to get shorter}, e io vado a letto alle nove.
+[la tinta unita] Preferisco i vestiti in {tinta unita|a plain colour}: le righe mi allargano.
+[la tinta unita] Ha venti magliette, tutte in {tinta unita|a plain colour}, tutte nere.
+
+### Ripasso
+[5.lo sconto] La giacca ha una macchia piccolissima: mi fa {uno sconto|a discount}?
+[5.in offerta] Due magliette {in offerta|on special offer|in saldo/scontate} a dieci euro: ne ho prese sei.
+[6.la ricetta] Per le calze elastiche serve {la ricetta|the prescription} del medico.
+[1.fare complimenti] Prendi pure il mio maglione, non {fare complimenti|to stand on ceremony}!
+[3.rinfacciare] Mi ha {rinfacciato|to throw in someone's face} quel vestito per anni.
+[4.il coperchio] Ha un cappello che sembra {un coperchio|a lid}.

@@ -20,6 +20,7 @@ sotto: una riga che dice di che cosa si parla
 sotto: …
 ### Elenco                       (parola | inglese | tipo | nota in italiano)
 ### Testo: Titolo                (frase con *parola* o *forma=parola* || traduzione; riga vuota = paragrafo)
+                               («@Nome: battuta» = dialogo · «= titoletto» · «- voce» = elenco, per le ricette)
 ### Scelte                       ([parola] frase con ___ | giusta | sbagliata ; sbagliata ; sbagliata || perché)
 ### Frasi / ### Riserva / ### Ripasso     ([parola] …; ripasso = [1.viziare])
 ```
@@ -44,4 +45,6 @@ sotto: …
    testo e come suggerimento nelle frasi del lessico. Lo spagnolo fra «virgolette».
 7. Se una risposta diversa è giusta, si scrive: o fra le risposte (`/`) o fra le «valide ma non cercate» (terzo campo).
 8. Una parola nuova si introduce una volta sola. I fatti (documenti, date, prezzi) si controllano.
-9. Le parole dei testi e delle frasi che l'app non sa tradurre vanno in `lessico` (`knowledge.json`).
+9. **Il testo cambia tipo** secondo il tema: articolo, racconto, dialogo allo sportello o dal medico, ricetta vera,
+   e-mail, annuncio, diario, recensione. Dev'essere vita vera, con un po' di umorismo, e servire a qualcosa.
+10. Le parole dei testi e delle frasi che l'app non sa tradurre vanno in `lessico` (`knowledge.json`).
