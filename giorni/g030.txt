@@ -1,0 +1,207 @@
+# Giorno 30
+img: campo
+minuti: 30
+
+## Grammatica: Cercare di, decidere di
+sotto: I verbi che vogliono di
+
+### Regola
+### La famiglia di «di»
+Ieri *a*, oggi **di**. L'idea comune: **decidere, dire, pensare, finire**.
+
+| Gruppo | Verbi |
+|---|---|
+| decidere, provare | *decidere, scegliere, cercare, tentare, evitare **di** correre* |
+| pensare, credere, sperare | *pensare, credere, sperare, temere **di** sbagliare* |
+| dire, promettere, chiedere | *dire, promettere, ammettere, chiedere **di** uscire* |
+| dire a qualcuno di fare | *dire, chiedere, ordinare, consigliare, permettere, vietare **a** Sara **di** uscire* |
+| finire | *finire, smettere **di** piovere* |
+| ricordare | *ricordarsi, dimenticare, accorgersi **di** avere fame* |
+| emozioni | *essere felice, avere paura, vergognarsi, non vedere l'ora **di** partire* |
+
+---
+### Due tranelli
+**1. *Cercare di* e *provare a*** hanno quasi lo stesso significato, ma due preposizioni: *cerco **di** capire, provo **a** capire*.
+
+**2. Consigliare a qualcuno di fare.** Due preposizioni, due lavori:
+
+*Ho chiesto **a** Marta **di** venire. **Le** ho chiesto **di** venire.*
+
+In spagnolo c'è il congiuntivo: «le pedí **que viniera**». In italiano basta **di + infinito**.
+---
+### Con un nome
+Alcuni vogliono *di* anche davanti a un nome:
+
+- *avere bisogno **di**, avere voglia **di**, avere paura **di***
+- *fidarsi **di**, innamorarsi **di**, occuparsi **di**, lamentarsi **di**, dimenticarsi **di**, accorgersi **di***
+- *parlare **di**, ridere **di**, vivere **di***
+
+In spagnolo «enamorarse de», «ocuparse de» aiutano. Ma *sognare **con*** no: *ho sognato mia nonna*, e *sogno **di** partire*.
+
+> *Essere* + aggettivo + infinito, senza soggetto, non vuole niente: *è bello viaggiare, è difficile smettere*. Con una persona sì: *sono contenta **di** viaggiare*.
+
+### Punti
+di: Decidere, pensare, promettere, finire, ricordarsi: **di** + infinito.
+aqual: Dire, chiedere, consigliare **a** qualcuno **di** fare. La persona con *a*, l'azione con *di*.
+nome: *Avere bisogno, fidarsi, innamorarsi, occuparsi, lamentarsi* + **di** + nome: attenzione all'articolo.
+emo: Un'emozione o uno stato + **di** + infinito: *sono felice di, non vedo l'ora di*.
+acon: Qui la famiglia è quella di **a**: *provare, riuscire, imparare, aiutare*.
+zero: *È bello, è difficile, basta, bisogna*: l'infinito va da solo.
+
+### Frasi
+[di] Quest'anno cerco {di} arrivare in orario, almeno ai funerali.
+[aqual] Ho chiesto a mio marito {di} ricordarmi i buoni propositi: non li ricorda.
+[nome] Ho bisogno {di} una settimana senza buoni consigli.
+[emo] Non vedo l'ora {di} cominciare la dieta, lunedì prossimo.
+[acon] Ho provato {a} meditare e mi sono addormentata.
+[zero] È difficile {smettere|smettere} quando il cioccolato è così vicino.
+[di] Ha promesso {di} non comprare più scarpe: queste sono sandali.
+[aqual] Il medico ha consigliato {a} mio zio di mangiare meno, e lui ha cambiato medico.
+[nome] Mi sono innamorata {dell'} idea di correre, non della corsa.
+[di] Evita {di} pesarti la domenica.
+[emo] Ho paura {di} diventare una persona che beve succo di sedano.
+[aqual] {Le|a lei, a Marta} ho detto di dormire di più, e si è addormentata al volante del carrello.
+[acon] Mia sorella è riuscita {a} non guardare il telefono per un'ora: dormiva.
+[di] Ho dimenticato {di} festeggiare il primo mese senza zucchero.
+[zero] Bisogna {avere|avere} pazienza, soprattutto con sé stessi.
+[nome] Non lamentarti {dei} vicini: anche loro hanno una lista su di noi.
+
+### Riserva
+[di] Hai deciso {di} imparare il cinese in tre mesi? Buona fortuna.
+[di] Ricordati {di} bere, di respirare e di pagare la luce.
+[di] Credevo {di} avere una volontà di ferro: era di burro.
+[di] Ho finito {di} scrivere la lista e sono già stanca.
+[di] Spero {di} non trovare questo foglio a dicembre.
+[di] Ammetti {di} aver nascosto i biscotti!
+[di] Tenta {di} sorridere ai colleghi prima delle nove.
+[aqual] Il mio capo non ci permette {di} dormire in ufficio, che tiranno.
+[aqual] Ho vietato {ai} miei figli di chiamarmi mentre faccio yoga.
+[aqual] {Gli|a lui, a Paolo} ho chiesto di cucinare più verdure, e ha fritto le zucchine.
+[aqual] La psicologa mi ha detto {di} tenere un diario.
+[aqual] Consiglio {a} tutti di cominciare con un solo proposito.
+[aqual] Ha ordinato {al} cane di correre, e il cane l'ha guardato con pietà.
+[nome] Chi si occupa {delle} piante mentre faccio il digiuno?
+[nome] Hai voglia {di} un gelato o di un rimorso?
+[nome] Mi sono dimenticata {del} corso di ceramica, già pagato.
+[nome] Non fidarti {delle} persone che si alzano alle cinque sorridendo.
+[nome] Parliamo {di} soldi o di cose allegre?
+[emo] Sono orgogliosa {di} aver resistito due giorni.
+[emo] Si vergogna {di} ballare, però canta per strada.
+[emo] Saresti contento {di} vivere senza internet?
+[emo] Sono stanca {di} ricominciare ogni gennaio.
+[acon] Imparerò {a} dire di no. Va bene, domani.
+[acon] Chi mi aiuta {a} finire la torta, così domani comincio?
+[acon] Mi sto abituando {a} bere il caffè amaro, piangendo.
+[acon] Ha rinunciato {a} fumare in casa, adesso fuma sul balcone del vicino.
+[zero] È bello {svegliarsi|svegliarsi} presto, se poi puoi tornare a letto.
+[zero] Basta {cambiare|cambiare} una sola abitudine, dicono i libri.
+[zero] Non è necessario {correre|correre}: puoi anche camminare con aria decisa.
+[zero] Preferisco {fallire|fallire} con gli amici che vincere da sola.
+
+### Ripasso
+[29.modo] Mi sono decisa {a} buttare la bilancia.
+[29.nome] Ho rinunciato {allo} zucchero per undici ore.
+[29.agg] Sono pronta {a} cambiare vita, dopo il caffè.
+[28.entro] Voglio leggere dodici libri {entro||per} dicembre.
+[28.da] Non mangio carne {da} due mesi, e sogno i prosciutti.
+[27.mat] Ho comprato un quaderno {di/in} carta riciclata per i miei propositi.
+[21.finito] Lunedì {comincio|(io) cominciare} un corso di nuoto. :: Un programma: basta il presente.
+[13.ogni] Ogni {anno|anni} scrivo la stessa lista, con una penna diversa.
+
+## Parole: Buoni propositi
+sotto: Le abitudini, e come si perdono
+
+### Elenco
+il proposito | intention, resolution | nome | *I buoni propositi* di gennaio. *A proposito* serve per cambiare argomento.
+l'abitudine | habit | nome | Femminile. *Prendere l'abitudine **di***, *perdere l'abitudine*. In spagnolo «costumbre»: in italiano *il costume* è quello da bagno.
+la dieta | diet | nome | *Essere **a** dieta, mettersi **a** dieta*.
+rinunciare a | to give up (doing something) | verbo | *Rinuncio **al** dolce*. Falso amico: lasciare un lavoro si dice *dare le dimissioni*.
+il risparmio | saving | nome | Il verbo è *risparmiare*: *risparmio cento euro al mese*. In spagnolo «ahorro».
+volontario | volunteer | nome | *Fare volontariato, fare il volontario*. Come aggettivo = fatto apposta.
+sgridare | to tell off | verbo | Quello che fanno le mamme. In spagnolo «regañar».
+resistere a | to resist | verbo | *Non so resistere **ai** dolci.* Participio: *resistito*.
+la forza di volontà | willpower | espressione | *Ci vuole forza di volontà*. In spagnolo «fuerza de voluntad».
+fallire | to fail | verbo | *Il progetto è fallito, l'azienda è fallita*. Un esame invece *non si passa*. 
+migliorare | to improve | verbo | *Il mio italiano **è** migliorato. **Ho** migliorato il mio italiano.*
+tenere duro | to hang in there | espressione | Resistere, non arrendersi. *Tieni duro!*
+
+### Testo: Lista (definitiva) per l'anno nuovo
+= Versione del 31 dicembre || 31 December version
+- Mettersi a *dieta=la dieta*. Quella seria. || Go on a diet. A serious one.
+- Prendere l'*abitudine=l'abitudine* di camminare: diecimila passi al giorno. || Get into the habit of walking: ten thousand steps a day.
+- *Risparmio=il risparmio*: duecento euro al mese. || Saving: two hundred euros a month.
+- *Rinunciare=rinunciare a* al telefono dopo le dieci di sera. || Give up the phone after ten at night.
+- Fare la *volontaria=volontario* al canile. || Volunteer at the dogs' home.
+- Non *sgridare* più i bambini per le calze sul pavimento. || Stop telling the children off for leaving socks on the floor.
+- Avere *forza di volontà=la forza di volontà*. || Have willpower.
+
+= Versione del 20 gennaio || 20 January version
+- Dieta: ho *resistito=resistere a* al tiramisù per sei giorni. Il settimo era il mio compleanno, circa. || Diet: I resisted tiramisu for six days. The seventh was my birthday, more or less.
+- Passi: quattromila. Ma con le borse. || Steps: four thousand. But with bags.
+- Risparmio: ho speso duecento euro per le scarpe da camminata. || Saving: I spent two hundred euros on walking shoes.
+- Telefono: *fallito=fallire*. Sto scrivendo questa lista sul telefono. Sono le due. || Phone: failed. I'm writing this list on my phone. It's two in the morning.
+- Canile: fatto! Risultato: adesso abbiamo un cane. || Dogs' home: done! Result: we now have a dog.
+- Calze: ora le ruba il cane, quindi i bambini le mettono a posto. *Migliorato=migliorare* molto. || Socks: the dog steals them now, so the children put them away. Much improved.
+
+Conclusione: *tenere duro*, e cambiare *proposito=il proposito*. || Conclusion: hang in there, and change your resolution.
+Per esempio: accarezzare il cane ogni giorno. Finora, mai saltato una volta. || For example: stroke the dog every day. So far, haven't missed once.
+
+### Scelte
+[la dieta] Niente pane, grazie, sono ___ dieta. | a | in ; di ; alla || *Essere a dieta, mettersi a dieta*.
+[l'abitudine] Ho ___ l'abitudine di leggere prima di dormire. | preso | tirato ; fatto ; messo || Un'abitudine si *prende* e si *perde*.
+[resistere a] Non riesco a resistere ___ profumo del pane. | al | il ; del ; dal || *Resistere a* qualcosa.
+[tenere duro] ___ duro, mancano solo due settimane alle ferie! | Tieni | Prendi ; Stai ; Metti || *Tenere duro* è fisso.
+[la forza di volontà] Per alzarsi alle cinque ci ___ molta forza di volontà. | vuole | mette ; tiene ; deve || *Ci vuole* + singolare, *ci vogliono* + plurale.
+[fallire] La sua azienda è ___ dopo due anni. | fallita | falsa ; bocciata ; mancata || Un'azienda *fallisce*, uno studente è *bocciato*.
+[il proposito] A ___, hai chiamato l'idraulico? | proposito | proposta ; propositi ; scopo || *A proposito* serve per introdurre una cosa che ti è venuta in mente.
+[sgridare] La maestra mi ha ___ perché ridevo. | sgridata | gridata ; strillata ; litigata || *Sgridare* qualcuno; si *grida **a*** qualcuno e si *litiga **con*** qualcuno.
+[il risparmio] Con i ___ di dieci anni si è comprata una barca. | risparmi | risparmiati ; ritardi ; avanzi || *I risparmi* sono i soldi messi da parte. *Gli avanzi* sono quelli del pranzo.
+[migliorare] Il tempo sta ___: togli il cappotto. | migliorando | aggiustando ; miglioramento ; meglio || Il tempo e la salute *migliorano* o *peggiorano*.
+
+### Frasi
+[il proposito] Il mio unico {proposito|resolution}: finire i propositi dell'anno scorso.
+[l'abitudine] Ha la brutta {abitudine|habit} di parlare con la bocca piena.
+[la dieta] La {dieta|diet} comincia lunedì, senza dire quale.
+[rinunciare a] {Rinuncio alla|to give up} macchina, ma solo quando c'è il sole.
+[il risparmio] Tengo i {risparmi|savings} in un barattolo con scritto «lenticchie».
+[volontario] Mia zia fa la {volontaria|volunteer} in ospedale, e racconta barzellette.
+[sgridare] Mia madre mi {sgrida|to tell off} ancora, e ho quarantadue anni.
+[resistere a] Chi può {resistere a|to resist} un cucciolo con le orecchie così?
+[la forza di volontà] Ho una grande {forza di volontà|willpower}: la uso per non usarla.
+[fallire] Il mio esperimento con il lievito è {fallito|to fail}, ma il soffitto è bianco.
+[migliorare] Il suo italiano è {migliorato|to improve} da quando litiga in italiano.
+[tenere duro] {Tieni duro|(imperative) to hang in there}, l'inverno finisce anche quest'anno.
+
+### Riserva
+[il proposito] A {proposito|(a …) by the way} di torte: ne è rimasta?
+[il proposito] I buoni {propositi|resolutions} di gennaio scadono a febbraio, come lo yogurt.
+[l'abitudine] Perdere {un'abitudine|a habit} è più difficile che perdere le chiavi.
+[l'abitudine] Per {abitudine|habit} ho preso la strada del vecchio ufficio.
+[la dieta] A {dieta|a diet} si sogna solo di mangiare.
+[la dieta] La {dieta|diet} mediterranea è fatta di verdure, e di mia suocera che insiste.
+[rinunciare a] Non {rinuncio al|to give up} mio caffè, chiedimi tutto il resto.
+[rinunciare a] {Ha rinunciato a|to give up} un ottimo stipendio per aprire una libreria.
+[il risparmio] Che {risparmio|saving}! Ho comprato tre cose inutili al prezzo di due.
+[il risparmio] Tutti i nostri {risparmi|savings} sono finiti nel tetto.
+[volontario] Dopo l'alluvione arrivarono centinaia di {volontari|volunteers} con gli stivali.
+[volontario] Cerco {un volontario|a volunteer} per assaggiare la mia zuppa.
+[sgridare] Non {sgridare|to tell off} il cane: il divano era già rotto.
+[sgridare] Il nonno non ci {sgridava|to tell off} mai, ci guardava e basta.
+[resistere a] {Ho resistito alla|to resist} tentazione per ben quattro minuti.
+[resistere a] Queste piante {resistono al|to resist} freddo e alle mie cure.
+[la forza di volontà] Con {la forza di volontà|willpower} ha imparato a suonare la tromba, purtroppo per noi.
+[la forza di volontà] Ci vuole {forza di volontà|willpower} per lasciare l'ultima fetta.
+[fallire] Se {falliamo|to fail}, almeno avremo una bella storia.
+[fallire] Il piano perfetto {è fallito|to fail} per colpa di un gatto.
+[migliorare] Per {migliorare|to improve} la pronuncia parlo con la radio.
+[migliorare] La pasta al forno {migliora|to improve} il giorno dopo.
+[tenere duro] Ho {tenuto duro|to hang in there} fino al dolce, poi ho ceduto.
+[tenere duro] Se {tenete duro|to hang in there} ancora un mese, avrete il diploma.
+
+### Ripasso
+[29.la palestra] La {palestra|gym} mi ha mandato gli auguri: sono una cliente ideale.
+[29.arrendersi] Non {mi arrendo|to give up}: ricomincio domani.
+[28.la scusa] Ogni {scusa|excuse} è buona per non correre: oggi c'è troppo sole.
+[21.rimandare] La dieta è {rimandata|to postpone} a dopo le feste.
+[18.fare a meno di] Posso {fare a meno di|to do without} tutto, tranne che delle patatine.
+[13.goloso] Una persona {golosa|who loves sweet food} non apre una pasticceria.

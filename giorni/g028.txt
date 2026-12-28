@@ -1,0 +1,202 @@
+# Giorno 28
+img: portofino
+minuti: 30
+
+## Grammatica: Per, da, fa, tra, entro
+sotto: Quanto tempo, da quando, tra quanto
+
+### Regola
+### Una linea del tempo
+| | Quando | Esempio |
+|---|---|---|
+| **fa** | nel passato, dopo il tempo | *Sono arrivata tre anni **fa**.* |
+| **da** | da allora fino a oggi | *Vivo qui **da** tre anni.* |
+| **per** | una durata chiusa | *Ho vissuto lì **per** tre anni.* |
+| **tra / fra** | nel futuro | *Torno **tra** tre giorni.* |
+| **entro** | non più tardi di | *Finisci **entro** venerdì.* |
+| **in** | quanto ci metti | *Ho letto il libro **in** un giorno.* |
+| **fino a** | il punto finale | *Resto **fino a** domenica.* |
+
+In inglese «in three days» può essere *tra tre giorni* (il futuro) o *in tre giorni* (quanto ci metto): in italiano sono due cose diverse.
+---
+### Tranelli
+**Tra** e **fra** sono uguali: si sceglie il suono: ***fra** tre giorni, **tra** fratelli*.
+
+**Fa** viene dopo il tempo e vuole un verbo al passato: *l'ho visto due ore **fa***. In spagnolo «hace dos horas» viene prima.
+
+**Per** con una durata si può togliere: *Ho aspettato (per) un'ora*. In frasi negative si usa **da**: *Non lo vedo **da** un'ora*.
+
+**Prima** e **dopo**: *due giorni **prima**, due giorni **dopo*** quando parti da un momento del passato: *Arrivò il 3 e ripartì **due giorni dopo***.
+---
+### Durante, mentre, appena, finché
+- ***durante*** + nome: *durante la cena*
+- ***mentre*** + verbo: *mentre cenavamo*
+- ***appena*** + verbo: *appena arrivi, chiamami*
+- ***prima di / dopo*** + nome: *prima **della** cena, dopo la cena*
+
+> *Entro* mette un limite: *entro le otto* = alle otto o prima. *Alle otto* = proprio alle otto. *Fino alle otto* = continua, e alle otto finisce.
+
+### Punti
+fa: Un momento nel passato, contato da adesso: tempo + **fa**.
+da: È cominciato e **continua** (o *non succede da*): **da**.
+per: Una durata **chiusa**, o decisa prima: **per**.
+tra: Un momento nel **futuro**, contato da adesso: **tra** o **fra**.
+entro: Il **limite**: non più tardi di quel momento: **entro**.
+in: **Quanto ci metti** a finire: **in**.
+fino: Il punto dove **finisce**: *fino a*.
+dur: ***Durante*** vuole un nome, ***mentre*** vuole un verbo.
+
+### Frasi
+[fa] Il film è cominciato un'ora {fa}: dove sei?
+[tra] Arrivo {tra/fra} cinque minuti, dice da venti.
+[da] Ti aspetto davanti al cinema {da} mezz'ora.
+[entro] Devi rispondere all'invito {entro||per} giovedì.
+[per] Abbiamo parlato al telefono {per} due ore e poi ci siamo visti.
+[in] Si è vestita {in} tre minuti: un miracolo della natura.
+[fino] Il negozio è aperto {fino alle|fino a} sette e mezza.
+[dur] {Durante|durante o mentre?} la cena non ha mai guardato il telefono.
+[dur] {Mentre|durante o mentre?} parcheggiavo, lui è andato via.
+[fa] Qualche anno {fa} un ritardo così era un divorzio.
+[da] Non vedo Dario {da} quando si è sposato.
+[tra] Il film comincia {tra/fra} dieci minuti e tu cerchi le scarpe.
+[entro] Se non arrivo {entro||per/prima delle} le nove, cominciate senza di me.
+[in] Il tram ci porta in centro {in} un quarto d'ora.
+[per] Si sono frequentati {per} sei mesi, poi lei ha conosciuto sua madre.
+[fino] Resto {fino a|fino a} domenica, poi torno alla vita vera.
+
+### Riserva
+[fa] L'ho incontrato due settimane {fa} dal fruttivendolo.
+[fa] Molto tempo {fa} le persone si aspettavano senza telefono.
+[fa] Quanto tempo {fa} hai mandato il messaggio?
+[fa] Un attimo {fa} era qui, con il gelato in mano.
+[tra] {Tra/Fra} un mese ridiamo di tutto questo.
+[tra] Ci vediamo {tra/fra} una settimana, stesso posto e stessa ora.
+[tra] {Tra/Fra} poco piove: entriamo?
+[tra] Il prossimo autobus passa {tra/fra} quaranta minuti.
+[da] Non mangio {da} ieri sera, sbrighiamoci.
+[da] Siamo amiche {dalle|da} elementari.
+[da] È {da} un'ora che giro intorno alla piazza.
+[da] Porta lo stesso profumo {dal|da} 1998.
+[per] Ti ho aspettata {per} quaranta minuti sotto la statua sbagliata.
+[per] Parte {per} sei mesi e porta una borsa sola.
+[per] Mia madre ha conservato i biglietti del treno {per} cinquant'anni.
+[per] Restiamo {per} una notte o due?
+[entro] Il regalo deve arrivare {entro||per} sabato, se no canto io.
+[entro] Le iscrizioni si chiudono: bisogna decidere {entro||per} stasera.
+[entro] Bisogna disdire {entro} ventiquattro ore, altrimenti si paga lo stesso.
+[entro] Pagate {entro||per} la fine del mese, dice la lettera.
+[in] Ha letto il romanzo {in} una notte sola.
+[in] {In} dieci anni non è mai arrivato puntuale.
+[in] A piedi ci arrivi {in} venti minuti, con i tacchi in quaranta.
+[fino] Abbiamo ballato {fino alle|fino a} quattro.
+[fino] {Fino a|fino a} ieri non sapevo nemmeno il suo nome.
+[fino] Ha tenuto il segreto {fino al|fino a} matrimonio.
+[dur] {Mentre|durante o mentre?} ti aspettavo, ho finito il cruciverba.
+[dur] {Durante|durante o mentre?} il viaggio non ha detto una parola.
+[dur] Si è addormentato {durante|durante o mentre?} il primo tempo.
+[dur] Il telefono è squillato {mentre|durante o mentre?} ero nella doccia.
+
+### Ripasso
+[27.fun] Si è presentato con le scarpe {da} calcio.
+[27.mis] Dopo un'attesa {di} tre ore, ho ordinato anche per lui.
+[26.pers] Ci vediamo {da} me alle otto.
+[25.dist] Il bar è {a} cento metri dalla stazione.
+[21.per] Stavo {per andare|andare, tra pochissimo} via quando l'ho visto correre.
+[20.gia] Alle nove {avevo già mangiato|(io) già mangiare} due cestini di pane.
+[17.noogg] {Sono passate|passare} due ore, e il mio gelato non esiste più.
+[4.sp] Ci sono due {alberghi|albergo} con lo stesso nome: ecco perché.
+
+## Parole: Appuntamenti e ritardi
+sotto: Chi aspetta, chi arriva e chi non si presenta
+
+### Elenco
+puntuale | punctual, on time | aggettivo | L'avverbio è *puntualmente*. *In punto* si usa con l'ora: *alle otto in punto*.
+fare tardi | to be late, to stay out late | espressione | *Ho fatto tardi al lavoro* = sono uscita dopo il previsto. *Ieri abbiamo fatto tardi*: siamo andati a letto tardi.
+dare buca a | to stand (someone) up | espressione | Non presentarsi a un appuntamento. In spagnolo «dejar plantado».
+disdire | to cancel | verbo | *Disdire un appuntamento*. Come *dire*: *disdico, disdetto*. «Cancellare» va bene per i voli.
+l'impegno | commitment, engagement | nome | *Ho un impegno* = devo fare qualcosa. Anche lo sforzo: *studia con impegno*. In spagnolo «compromiso»: in italiano *compromesso* è un accordo.
+avvisare | to let (someone) know, to warn | verbo | *Avvisami se fai tardi.* Vuole *lo, la*: *l'ho avvisata*.
+approfittare di | to take advantage of | verbo | *Approfitto **del** bel tempo.* Se si parla di una persona, è una cosa brutta.
+nel frattempo | in the meantime | connettivo | *Tu parcheggi, io nel frattempo ordino.* Anche *intanto*.
+squillare | to ring (phone) | verbo | Il telefono *squilla*, la campana *suona*.
+avere fretta | to be in a hurry | espressione | *Di fretta, in fretta* = velocemente. In spagnolo «tener prisa».
+la scusa | excuse; apology | nome | *Inventare una scusa*. Al plurale, *chiedere scusa, fare le proprie scuse*.
+perdere tempo | to waste time | espressione | In inglese «waste»: in italiano il tempo si *perde*. Il contrario è *guadagnare tempo*.
+
+### Testo: Sotto l'orologio
+Alle otto in punto sono sotto l'orologio della stazione. || At eight o'clock sharp I'm under the station clock.
+Io sono una persona *puntuale*: è un difetto che in Italia si paga in ore. || I am a punctual person: it's a fault that in Italy you pay for in hours.
+
+Alle 8.10 penso: ha trovato traffico. || At 8.10 I think: he's got stuck in traffic.
+Alle 8.20: ha avuto un *impegno=l'impegno* improvviso, e tra un attimo mi *avvisa=avvisare*. || At 8.20: something has suddenly come up, and he'll let me know in a moment.
+Alle 8.30 mi *squilla=squillare* il telefono: è l'offerta di un gestore telefonico. || At 8.30 my phone rings: it's a phone company with an offer.
+*Nel frattempo=nel frattempo* *approfitto dell'=approfittare di* attesa per studiare gli orari dei treni: ora so che per Ancona ce n'è uno alle 21.12. || In the meantime I take advantage of the wait to study the train timetable: I now know there's one to Ancona at 21.12.
+
+Alle 8.45 comincio a offendermi. || At 8.45 I start taking offence.
+Mi *ha dato buca=dare buca a*! Poteva almeno *disdire*. || He's stood me up! He could at least have cancelled.
+Preparo mentalmente un discorso di tre minuti, con la parola «rispetto» ripetuta quattro volte. || In my head I prepare a three-minute speech, with the word «respect» in it four times.
+Alle 8.50 lo vedo correre, spettinato, con un mazzo di fiori senza fiori. || At 8.50 I see him running, his hair a mess, with a bunch of flowers without flowers.
+
+«Scusa, *ho fatto tardi=fare tardi*! *Avevo fretta=avere fretta* e ho preso il tram al contrario.» || «Sorry, I'm late! I was in a hurry and took the tram in the wrong direction.»
+Come *scusa=la scusa* è troppo stupida per essere falsa. || As an excuse it's too silly to be made up.
+«Non *perdiamo tempo=perdere tempo*» gli dico. «Tra venti minuti c'è un treno per Ancona.» || «Let's not waste time,» I tell him. «There's a train to Ancona in twenty minutes.»
+
+### Scelte
+[puntuale] La riunione comincia alle nove ___ punto. | in | a ; di ; nel || *Alle nove in punto*.
+[dare buca a] L'ho aspettata un'ora: mi ha ___ buca! | dato | fatto ; messo ; lasciato || *Dare buca a* qualcuno.
+[avere fretta] Mangia piano, non ___ fretta! | abbiamo | siamo ; prendiamo ; stiamo || *Avere fretta*, come *avere fame*. Però *essere di fretta*.
+[approfittare di] Approfitto ___ sole per stendere i panni. | del | il ; al ; dal || *Approfittare di*. In spagnolo «aprovechar» non ha preposizione.
+[disdire] Non posso venire dal dottore: devo ___ l'appuntamento. | disdire | smentire ; disfare ; disporre || *Disdire* un appuntamento o un contratto. *Smentire* = dire che una notizia è falsa.
+[perdere tempo] Smettila di ___ tempo e comincia. | perdere | mancare ; smarrire ; finire || Il tempo si *perde* o si *spreca*.
+[la scusa] Ogni volta si ___ una scusa diversa. | inventa | scopre ; fa ; disegna || Le scuse si *inventano*, o si *trovano*.
+[l'impegno] Sabato non posso, ho un altro ___. | impegno | compromesso ; impiego ; ingegno || *Compromesso* è quando tutti cedono un po'. *Impiego* = lavoro.
+[avvisare] Se arrivi tardi, ___ almeno tua madre. | avvisa | annuncia ; racconta ; notifica || *Avvisare* e *avvertire* qualcuno, senza *a*.
+[squillare] Il telefono è ___ in piena notte. | squillato | strillato ; gridato ; bussato || Il telefono *squilla*, un bambino *strilla*, alla porta si *bussa*.
+
+### Frasi
+[puntuale] Il gatto è {puntuale|punctual}: alle sei vuole la cena.
+[fare tardi] Ieri {abbiamo fatto tardi|to stay out late} e oggi non distinguo il sale dallo zucchero.
+[dare buca a] L'idraulico mi {ha dato buca|to stand up} per la terza volta.
+[disdire] Ho {disdetto|to cancel|annullato/cancellato} la palestra: non mi ha riconosciuta nessuno.
+[l'impegno] Mi dispiace, ho già {un impegno|an engagement}: con il divano.
+[avvisare] {Avvisami|(imperative, me) to let know|Avvertimi} quando arrivi a casa.
+[approfittare di] {Approfitto dei|to take advantage of} saldi per comprare cose inutili.
+[nel frattempo] Tu metti la tavola, io {nel frattempo|in the meantime|intanto} apro il vino.
+[squillare] Durante il concerto è {squillato|to ring|suonato} un telefono: quello del pianista.
+[avere fretta] Chi {ha fretta|to be in a hurry} sceglie sempre la fila sbagliata.
+[la scusa] «Il cane ha mangiato i compiti»: {una scusa|an excuse} classica.
+[perdere tempo] {Perdo tempo|to waste time} con stile: ho una playlist apposta.
+
+### Riserva
+[puntuale] Mia suocera è {puntuale|punctual} solo quando non sono pronta.
+[puntuale] I treni svizzeri sono così {puntuali|punctual} che fanno paura.
+[fare tardi] Non aspettarmi, stasera {faccio tardi|to stay out late}.
+[fare tardi] Per scegliere la camicia abbiamo {fatto tardi|to be late} a teatro.
+[dare buca a] Se mi {dai buca|to stand up} un'altra volta, vado con tuo fratello.
+[dare buca a] Il cantante {ha dato buca a|to stand up} tremila persone.
+[disdire] Come si {disdice|to cancel|annulla/cancella} questo abbonamento? Ci provo da marzo.
+[disdire] {Disdiciamo|to cancel|Annulliamo/Cancelliamo} la cena, il cuoco sono io e ho la febbre.
+[l'impegno] Ha studiato con {impegno|effort, commitment}, e si vede.
+[l'impegno] Tra {impegni|engagements} e riunioni non ho mangiato.
+[avvisare] Nessuno mi {ha avvisata/ha avvisato|to let know|ha avvertita/ha avvertito}: sono l'unica vestita da zebra.
+[avvisare] Il cartello {avvisa|to warn|avverte} che il cane ha fame.
+[approfittare di] Non {approfittare della|to take advantage of} sua pazienza.
+[approfittare di] {Abbiamo approfittato del|to take advantage of} silenzio per dormire dodici ore.
+[nel frattempo] Il pane cuoce; {nel frattempo|in the meantime|intanto} prepariamo il sugo.
+[nel frattempo] È tornato dopo vent'anni: {nel frattempo|in the meantime|intanto} lei era diventata sindaca.
+[squillare] Il telefono {squilla|to ring|suona} e tutti toccano la propria tasca.
+[squillare] Quando {squillava|to ring|suonava} il telefono di casa, correvamo in tre.
+[avere fretta] Scusa, {ho fretta|to be in a hurry}: mi racconti tutto domani?
+[avere fretta] Il ragù non {ha fretta|to be in a hurry}, tu nemmeno.
+[la scusa] Ha chiesto {scusa|(apology) sorry} con una torta, ed è stato perdonato.
+[la scusa] Finite {le scuse|the excuses}: domani si va in palestra.
+[perdere tempo] Non {perdere tempo|to waste time} con chi non sa ridere.
+[perdere tempo] Abbiamo {perso tempo|to waste time} a cercare gli occhiali: li avevo addosso.
+
+### Ripasso
+[27.pregiato] Per farsi perdonare ha portato un vino {pregiato|fine, valuable}.
+[25.la benzina] Siamo arrivati tardi perché avevamo finito {la benzina|petrol}.
+[20.accorgersi di] Non {mi sono accorta/mi sono accorto|to realise} dell'ora.
+[15.in ritardo] Il treno era {in ritardo|late}, quindi io, per una volta, no.
+[7.abbinare] Per il primo appuntamento ha {abbinato|to match} la cravatta ai calzini.
+[3.prendersela] Non {prendertela/te la prendere|to take offence}, il traffico era davvero terribile.

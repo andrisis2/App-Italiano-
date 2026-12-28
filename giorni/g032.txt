@@ -1,0 +1,201 @@
+# Giorno 32
+img: bistecca
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La quarta tappa: le preposizioni
+
+### Regola
+### Una mappa delle preposizioni
+| | Il suo mestiere principale |
+|---|---|
+| **a** | città, distanza, ore, modo: *a Roma, a due passi, alle otto, a mano* |
+| **in** | Paesi, mezzi, stato, quanto ci metti: *in Italia, in treno, in piedi, in un'ora* |
+| **da** | partenza, persona, funzione, da quanto: *da Napoli, dal medico, da tavola, da ieri* |
+| **di** | materiale, contenuto, di chi, quanto: *di legno, di vino, di Anna, di due ore* |
+| **per** | durata chiusa, scopo, destinazione: *per un mese, per te, per Milano* |
+| **su** | sopra, argomento, *contare su* |
+| **tra** | in mezzo, nel futuro: *tra noi, tra un'ora* |
+
+---
+### Il verbo decide
+| **a** + infinito | **di** + infinito | niente |
+|---|---|---|
+| *provare, riuscire, imparare* | *cercare, decidere, finire* | *volere, sapere, preferire* |
+| *cominciare, continuare* | *smettere, sperare, promettere* | *bisogna, basta, è bello* |
+| *aiutare qualcuno **a*** | *chiedere a qualcuno **di*** | *lasciare, fare* |
+
+E davanti alle persone: *aspetto **Anna**, telefono **ad** Anna, mi fido **di** Anna, conto **su** Anna, litigo **con** Anna, dipendo **da** Anna*.
+---
+### Coppie da non confondere
+- *una tazza **da** tè* (vuota) / *una tazza **di** tè* (piena)
+- ***tra** un'ora* (futuro) / ***in** un'ora* (quanto ci metto)
+- ***per** due anni* (finito) / ***da** due anni* (continua)
+- *sono **di** Bari* (ci sono nata) / *vengo **da** Bari* (parto da lì)
+- *vado **in** un ristorante* / *vado **al** ristorante* / *vado **da** Mario*
+
+### Punti
+luogo: Dove? *A* con le città, *in* con i Paesi, *da* con le persone, *al* e *in* con i posti.
+tempo: Quando? *Fa* nel passato, *da* se continua, *per* se è chiuso, *tra* nel futuro, *entro* per il limite, *in* per quanto ci metti.
+dida: *Di* per il materiale e il contenuto, *da* per la funzione e il valore.
+modo: Come? *A* per il modo e il tipo (*al forno, a mano*), *in* per lo stato (*in piedi*).
+inf: Verbo + preposizione + infinito: *provare **a***, *cercare **di***, *sapere* niente.
+verbo: La preposizione che il verbo vuole davanti a un nome: *telefonare a, contare su, dipendere da*.
+
+### Frasi
+[luogo] Stasera mangiamo {da} Gino, il tavolo vicino al bagno è nostro.
+[modo] Per me gli spaghetti {allo} scoglio, senza scogli.
+[tempo] Il cameriere ha detto «arrivo» mezz'ora {fa}.
+[dida] Mi porta un bicchiere {da} vino pulito? Questo ha il rossetto di qualcuno.
+[inf] Ho provato {a} chiamare il cameriere con lo sguardo.
+[verbo] Il prezzo dipende {dal} peso del pesce, e dalla faccia del cliente.
+[tempo] Il tavolo si libera {tra/fra} dieci minuti, forse.
+[dida] Vorrei mezzo litro {di} vino della casa.
+[inf] Abbiamo deciso {di} dividere il conto, e l'amicizia.
+[modo] Oggi c'è solo posto {in} piedi, al bancone.
+[verbo] Chiedi {alla} signora se il pesce è fresco: guarda i suoi occhi, non quelli del pesce.
+[luogo] In vacanza {a} Napoli ho mangiato sette pizze in cinque giorni.
+[tempo] Il cuoco lavora qui {da} trent'anni e non ha mai sorriso.
+[inf] Non so {scegliere|scegliere}: prendo quello che prendi tu.
+[dida] È un menù {da} quaranta euro, bevande escluse.
+[verbo] Il gatto del ristorante aspetta {i|l'articolo, e forse una preposizione} clienti generosi.
+
+### Riserva
+[luogo] Il ristorante migliore è {in} un vicolo senza nome.
+[luogo] Andiamo {al} ristorante o ordiniamo una pizza?
+[luogo] Il cuoco viene {dalla} Calabria, il pepe pure.
+[luogo] Dopo cena passiamo {dai} miei per il caffè.
+[luogo] Questa ricetta l'ho mangiata solo {in} Umbria.
+[tempo] {In} cinque minuti ha finito gli gnocchi, i suoi e i miei.
+[tempo] La cucina chiude {alle} undici, ma il cuoco va via prima.
+[tempo] Si può disdire {entro||per} le sei, dopo si paga.
+[tempo] Abbiamo mangiato in quel posto {per} anni, poi hanno cambiato cuoco.
+[tempo] Non venivo qui {dalla} laurea di mia cugina.
+[dida] Che bella tovaglia {di} lino! Attento al sugo.
+[dida] Ho rovesciato una tazza {di} caffè sulla giacca di uno sconosciuto.
+[dida] Mancano i coltelli {da} pesce, usi le mani.
+[dida] Il menù {di} pesce o quello di carne?
+[dida] Un gelato {da} asporto, per favore: lo mangio piangendo in macchina.
+[modo] La bistecca la vuole {al} sangue o ben cotta?
+[modo] Si paga solo {in} contanti, dice il cartello, scritto in quattro lingue.
+[modo] Il cuoco va {a} occhio, senza bilancia.
+[modo] Mangiamo {in} fretta, il film comincia alle nove.
+[modo] Per me patate {al} forno, per lui la verdura.
+[inf] Il cameriere continua {a} portare pane, e io continuo a mangiarlo.
+[inf] Mi sono dimenticata {di} dire che sono vegetariana.
+[inf] Vorrei {prenotare|prenotare} un tavolo per due, lontano dal karaoke.
+[inf] Mio figlio ha imparato {a} usare la forchetta, a modo suo.
+[inf] Il medico mi ha detto {di} mangiare leggero: ho preso due antipasti.
+[verbo] Non mi fido {dei} ristoranti con le foto dei piatti.
+[verbo] Ho pensato {al} dolce per tutta la cena.
+[verbo] Contiamo {sul} tuo gusto: ordina per tutti.
+[verbo] Il cuoco si è arrabbiato {con} chi ha chiesto il ketchup.
+[verbo] La zuppa è piaciuta {a} tutti, il conto a nessuno.
+
+### Ripasso
+[31.di] Ti ricordi {del} ristorante con le rane nel menù?
+[30.zero] È bello {mangiare|mangiare} quando cucina un altro.
+[27.da] Il cuoco è uscito {dalla} cucina piangendo: cipolle, ha detto.
+[24.part] Avete {scelto|scegliere} o vi do ancora un minuto?
+[22.irr] Nel 1891 un cuoco {fece|fare} una pizza per la regina, dice la leggenda.
+[16.molto] Le porzioni sono {molto|molto} piccole, i piatti molto grandi.
+[13.qual] C'è qualche {tavolo|tavoli} libero fuori?
+[9.bel] Che {bel|bello} posto! Peccato per la musica.
+
+## Parole: Al ristorante
+sotto: Prenotare, ordinare e scoprire che cos'è il coperto
+
+### Elenco
+prenotare | to book | verbo | *Vorrei prenotare un tavolo per due.* Il nome: *la prenotazione*. In spagnolo «reservar».
+il coperto | cover charge | nome | Quello che paghi per il pane, la tovaglia, il posto. Non è la mancia.
+la mancia | tip | nome | *Lasciare la mancia*. In Italia non è obbligatoria. In spagnolo «propina».
+l'antipasto | starter | nome | Poi *il primo* (pasta, riso, zuppa), *il secondo* (carne o pesce), *il contorno*, *il dolce*.
+il contorno | side dish | nome | Le verdure e le patate: si ordinano a parte.
+crudo | raw | aggettivo | Il contrario è *cotto*. *Il prosciutto crudo*. Falso amico: «crude» è *volgare*.
+essere allergico a | to be allergic to | espressione | *Sono allergica **alle** noci.* La differenza con *intollerante* è importante per il cuoco.
+consigliare | to recommend | verbo | *Che cosa mi consiglia?* In spagnolo «recomendar»: *raccomandare* esiste, ma è più forte.
+sazio | full (not hungry) | aggettivo | *Sono sazia*, o *sono piena*. In spagnolo «lleno».
+il conto | bill | nome | *Il conto, per favore!* Non *la conta*, e non *la bolletta*, che è quella della luce.
+il piatto del giorno | dish of the day | espressione | Quello che non è scritto nel menù.
+salato | salty; savoury; expensive | aggettivo | *La zuppa è salata.* *Un conto salato* è molto alto.
+
+### Testo: Il tavolo sette
+@Cameriere: Buonasera! Avete *prenotato=prenotare*? || Good evening! Have you booked?
+@Cliente: Sì, per due, a nome Riva. || Yes, for two, under the name Riva.
+@Cameriere: Prego, il tavolo sette. Come *antipasto=l'antipasto* abbiamo alici marinate, *crudo* di gamberi… || This way, table seven. As a starter we have marinated anchovies, raw prawns…
+@Cliente: Io *sono allergica ai=essere allergico a* crostacei. || I'm allergic to shellfish.
+@Cameriere: Allora niente gamberi, e lo dico subito in cucina. Il *piatto del giorno=il piatto del giorno* è il baccalà. || No prawns then, and I'll tell the kitchen straight away. The dish of the day is salt cod.
+@Cliente: Com'è? || What's it like?
+@Cameriere: È di mia madre. || It's my mother's.
+@Cliente: Allora il baccalà. E come *contorno=il contorno*? || The salt cod, then. And as a side dish?
+@Cameriere: Le *consiglio=consigliare* le cicorie. Amare come il mio ex suocero, ma buone. || I recommend the chicory. Bitter as my former father-in-law, but good.
+
+= Un'ora dopo || An hour later
+@Cameriere: Tutto bene? Un dolce? || Everything all right? Dessert?
+@Cliente: No, grazie, sono *sazia=sazio*. Il baccalà era un po' *salato*, ma non lo dica a sua madre. || No, thank you, I'm full. The cod was a little salty, but don't tell your mother.
+@Cameriere: È dietro di lei. || She's behind you.
+@Cliente: …Era perfetto. Prendo anche il dolce. || …It was perfect. I'll have dessert too.
+@Cameriere: Ottima scelta. || Excellent choice.
+@Cliente: E il *conto=il conto*, per favore. Che cos'è «*coperto=il coperto*, cinque euro»? || And the bill, please. What's «cover charge, five euros»?
+@Cameriere: Il pane, la tovaglia e il diritto di criticare mia madre. || The bread, the tablecloth and the right to criticise my mother.
+@Cliente: Allora le lascio anche la *mancia=la mancia*. || Then I'll leave you a tip as well.
+
+### Scelte
+[prenotare] Vorrei prenotare un tavolo ___ quattro, per sabato. | per | di ; a ; da || *Un tavolo per quattro*, e *a nome Riva*.
+[il conto] Ci ___ il conto, per favore? | porta | prende ; paga ; mette || Il conto si *chiede*, si *porta* e, ahimè, si *paga*.
+[salato] Che cena! Buonissima, ma il conto era ___. | salato | salito ; condito ; pepe || *Un conto salato* = molto alto.
+[essere allergico a] Sono allergico ___ polline, ad aprile piango sempre. | al | del ; dal ; nel || *Allergico a*, come *la mia allergia **al** polline*.
+[la mancia] Il servizio era ottimo: ___ la mancia? | lasciamo | tiriamo ; diciamo ; perdiamo || La mancia si *lascia* o si *dà*.
+[crudo] La pasta è ancora ___, lasciala due minuti. | cruda | crudele ; croccante ; grezza || *Crudele* è chi butta la pasta scotta. Anzi, no.
+[il contorno] Come ___ prendo gli spinaci. | contorno | contratto ; contesto ; contorni || *Come contorno, come antipasto, come primo*: senza articolo.
+[consigliare] Che vino ci ___ con il pesce? | consiglia | conviene ; consulta ; suggerita || *Consigliare* qualcosa **a** qualcuno. *Consultare* un medico, un dizionario.
+[sazio] Non posso più mangiare niente, sono ___. | sazia | satura ; soda ; stufa || *Stufa* = stanca di qualcosa. *Soda* è un uovo cotto dieci minuti.
+[il piatto del giorno] Che cosa c'è oggi come ___ del giorno? | piatto | pianto ; portata ; ricetta || *Il piatto del giorno*. In spagnolo c'è «el menú del día».
+
+### Frasi
+[prenotare] Ha {prenotato|to book} un tavolo romantico e ha portato sua madre.
+[il coperto] Senza {coperto|cover charge}, il conto sarebbe solo caro.
+[la mancia] Ho lasciato {una mancia|a tip} e il cameriere mi ha accompagnata fino alla porta.
+[l'antipasto] Dopo {l'antipasto|the starter} di mia zia nessuno ha più fame.
+[il contorno] Le patatine sono {un contorno|a side dish}, non una religione.
+[crudo] Il sushi è pesce {crudo|raw}, e mio nonno lo chiama «non finito».
+[essere allergico a] {Sono allergica alle/Sono allergico alle|to be allergic to} fragole e alle riunioni.
+[consigliare] Il cameriere ci {ha consigliato|to recommend} il ristorante di fronte.
+[sazio] Mio nipote è {sazio|full} finché non arriva il dolce.
+[il conto] Hanno litigato per pagare {il conto|the bill}, poi ho pagato io.
+[il piatto del giorno] Il {piatto del giorno|dish of the day} è quello che è avanzato ieri.
+[salato] Il mare è {salato|salty}, ma la tua minestra di più.
+
+### Riserva
+[prenotare] Avete {prenotato|to book}? No? Allora c'è posto a novembre.
+[prenotare] Se non {prenoti|to book} oggi, sabato mangiamo un panino.
+[il coperto] Il {coperto|cover charge} si paga anche se non tocchi il pane.
+[il coperto] A Roma il {coperto|cover charge} è vietato, ma il pane costa. :: Nel Lazio una legge regionale vieta il coperto: si può far pagare il pane.
+[la mancia] In Giappone {la mancia|a tip} è quasi un'offesa.
+[la mancia] Il nonno mi dava {la mancia|(literally) a tip} ogni domenica.
+[l'antipasto] Di {antipasto|a starter} prendo la bruschetta.
+[l'antipasto] Gli {antipasti|starters} erano sette: li ho contati piangendo di gioia.
+[il contorno] I {contorni|side dishes} si ordinano a parte.
+[il contorno] Per {contorno|a side dish}, zucchine: è tutta estate che mangiamo zucchine.
+[crudo] Preferisci il prosciutto cotto o {crudo|raw}?
+[crudo] Le cipolle {crude|raw} e gli appuntamenti non vanno d'accordo.
+[essere allergico a] Mio marito {è allergico al|to be allergic to} ferro da stiro, dice.
+[essere allergico a] Se {sei allergica alle/sei allergico alle|to be allergic to} noci, non toccare il pesto.
+[consigliare] Che cosa mi {consigli|to recommend}? Ho fame e dieci euro.
+[consigliare] Il medico le {ha consigliato|to recommend} il mare, e lei gli ha mandato una cartolina.
+[sazio] Non sono ancora {sazia/sazio|full}: c'è altro?
+[sazio] Dopo otto portate gli ospiti erano {sazi|full} e muti.
+[il conto] Il {conto|bill} lo ha pagato uno sconosciuto: esistono ancora.
+[il conto] Dividiamo {il conto|the bill} o facciamo a braccio di ferro?
+[il piatto del giorno] Qual è {il piatto del giorno|the dish of the day}? Il cameriere ha guardato in alto.
+[il piatto del giorno] Prendo {il piatto del giorno|the dish of the day}, senza domande.
+[salato] Alla fine è arrivato un conto {salato|(very high) salty} per due insalate.
+[salato] Preferisco le torte {salate|savoury} a quelle dolci.
+
+### Ripasso
+[31.la bugia] «È freschissimo» era {una bugia|a lie}.
+[30.resistere a] Non {ho resistito al|to resist} carrello dei dolci.
+[29.la gara] Hanno fatto {una gara|a competition} a chi mangiava più peperoncino.
+[28.puntuale] Il cuoco è {puntuale|punctual}, i clienti no.
+[24.fare male] Mi {fa male|to hurt} la pancia, ma ne è valsa la pena.
+[1.fare il bis] {Facciamo il bis|to have a second helping} o facciamo finta di niente?
