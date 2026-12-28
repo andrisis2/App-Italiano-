@@ -153,3 +153,6 @@ centocinquant
 influencer
 leopardato
 spritz
+chiederLe
+farLe
+over

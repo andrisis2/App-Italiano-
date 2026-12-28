@@ -1,0 +1,198 @@
+# Giorno 66
+img: langhe
+minuti: 30
+
+## Grammatica: Il quale, il cui, chi, ciò che
+sotto: I pronomi relativi, seconda parte
+
+### Regola
+### Il quale
+*Il quale, la quale, i quali, le quali* = *che* o *cui*, ma più formale. Si accorda, quindi è più chiaro:
+
+*La sorella di Paolo, **la quale** vive a Oslo…* (è lei che vive a Oslo, non Paolo)
+
+Con le preposizioni si unisce: *di cui* = ***del** quale, **della** quale*; *a cui* = ***al** quale*; *in cui* = ***nel** quale*; *su cui* = ***sul** quale*.
+
+- *L'azienda **per la quale** lavoro. I soci **con i quali** ho cominciato.*
+
+---
+### Il cui: possesso
+È lo spagnolo «cuyo», l'inglese «whose». Funziona così: **articolo della cosa posseduta + *cui* + cosa**:
+
+- *Un socio **il cui fratello** è notaio* (il fratello del socio)
+- *Una signora **le cui scarpe** costano più del negozio* (le scarpe)
+
+*Cui* non cambia mai, cambia l'**articolo**. In spagnolo «cuyas zapatillas»: cambia «cuyo».
+
+Con preposizione: *l'uomo **nella cui** casa viviamo*.
+---
+### Chi e ciò che
+- ***Chi*** = la persona che, le persone che. Verbo **singolare**: ***Chi dorme** non piglia pesci.* In spagnolo «quien, el que».
+- ***Quello che, ciò che*** = la cosa che, le cose che: *Non capisco **quello che** dici.* In spagnolo «lo que».
+- ***Tutto quello che***, non ~~tutto che~~: *Ti do **tutto quello che** ho.*
+- *…, **il che*** = e questo fatto: *Ha detto sì subito, **il che** mi preoccupa.*
+
+> ***Quello che*** (cose, una persona precisa) e ***chi*** (chiunque): ***chi** viene tardi, **quello che** hai comprato*.
+
+### Punti
+quale: *Il quale, la quale, i quali, le quali*, con la preposizione unita: *del quale, alla quale*.
+ilcui: *Il cui, la cui, i cui, le cui* + nome = di lui, di lei: l'articolo è quello della **cosa posseduta**.
+chi: *Chi* = la persona che, + verbo **singolare**.
+cio: *Quello che, ciò che* = la cosa che. *Tutto quello che*.
+ilche: *Il che* = e questo fatto.
+cui: Preposizione + *cui*, come ieri.
+
+### Frasi
+[ilcui] È un'imprenditrice {la cui|articolo + cui} nonna vendeva ghiaccio.
+[chi] {Chi} apre un ristorante non dorme più di sabato.
+[cio] Non ho capito {quello che/ciò che/quel che|la cosa che} ha detto il commercialista, ma ho pianto.
+[quale] La banca {alla quale|preposizione + articolo + quale} ho chiesto il prestito ha chiesto il gatto in garanzia.
+[ilche] Il primo giorno abbiamo venduto tutto, {il che|e questo fatto} non è più successo.
+[ilcui] Ho un socio {i cui|articolo + cui} consigli costano più degli errori.
+[quale] I clienti {con i quali|preposizione + articolo + quale} parlo di più comprano di meno.
+[cio] Ha investito tutto {quello che/ciò che/quel che|la cosa che} aveva in un carretto di granite.
+[chi] Non assumo {chi} arriva in ritardo al colloquio, tranne mia figlia.
+[cui] L'idea {da cui|preposizione + relativo breve} è nato tutto era scritta su un tovagliolo.
+[ilcui] È un negozio {le cui|articolo + cui} vetrine fanno piangere i gioiellieri.
+[quale] Le ragioni {per le quali|preposizione + articolo + quale} ha chiuso sono due: i conti e la suocera.
+[ilche] Il postino ha ordinato sei torte, {il che|e questo fatto} mi sembra strano.
+[chi] C'è {chi} sogna il mare e chi sogna la partita IVA.
+[cio] {Quello che/Ciò che/Quel che|La cosa che} mi manca è il tempo di contare i soldi che non ho.
+[cui] Gli amici {su cui|preposizione + relativo breve} contavo sono diventati concorrenti.
+
+### Riserva
+[ilcui] Cerco un forno {il cui|articolo + cui} pane non finisca alle otto.
+[ilcui] Una bottega {il cui|articolo + cui} proprietario ha novant'anni e nessuna fretta.
+[ilcui] È un prodotto {la cui|articolo + cui} etichetta è più lunga della vita del formaggio.
+[ilcui] Conosco due fratelli {i cui|articolo + cui} negozi si guardano e non si salutano.
+[ilcui] Un'azienda {le cui|articolo + cui} origini sono in un garage pieno di galline.
+[ilcui] La signora {il cui|articolo + cui} cane ha mangiato la fattura vuole un duplicato.
+[chi] {Chi} non risica non rosica, dice mio nonno, che non ha mai rischiato. :: *Risicare* = rischiare. È un proverbio antico.
+[chi] Ringrazio {chi} mi ha prestato i soldi e chi non me li ha chiesti indietro.
+[chi] Per {chi} lavora da casa, il pigiama è una divisa.
+[chi] {Chi} cerca trova, ma il commercialista cerca meglio.
+[chi] Premio speciale a {chi} porta un cliente vivo.
+[cio] Fai {quello che/ciò che/quel che|la cosa che} ti piace, e poi lava i piatti.
+[cio] Non è tutto oro {quello che/ciò che/quel che|la cosa che} luccica, specialmente in vetrina.
+[cio] Il notaio legge ad alta voce tutto {quello che/ciò che/quel che|la cosa che} non voglio sentire.
+[cio] {Quello che/Ciò che/Quel che|La cosa che} vendiamo non serve a niente, per questo piace.
+[cio] Ti ricordi {quello che/ciò che/quel che|la cosa che} diceva papà? «Mai mettersi in società con i parenti.»
+[quale] Il tavolo {sul quale|preposizione + articolo + quale} abbiamo firmato ha ceduto subito dopo.
+[quale] La fiera {alla quale|preposizione + articolo + quale} abbiamo partecipato era per cavalli.
+[quale] Gli errori {dai quali|preposizione + articolo + quale} ho imparato di più sono quelli di mio fratello.
+[quale] Il quartiere {nel quale|preposizione + articolo + quale} ha aperto era pieno di gelaterie, e ha aperto una gelateria.
+[quale] La zia di Ugo, {la quale|relativo formale, con l'articolo} capisce di vini, ha detto solo «mah».
+[quale] Le persone {delle quali|preposizione + articolo + quale} mi fido si contano sulle dita di una zampa.
+[ilche] Non ha chiesto uno sconto, {il che|e questo fatto} è sospetto.
+[ilche] Lavora con la moglie da trent'anni, {il che|e questo fatto} merita una medaglia.
+[ilche] Hanno detto «ci pensiamo», {il che|e questo fatto} vuol dire no.
+[ilche] Le api producono più miele di noi, {il che|e questo fatto} è umiliante.
+[cui] Il furgone {con cui|preposizione + relativo breve} facciamo le consegne parte solo in discesa.
+[cui] La cliente {a cui|preposizione + relativo breve} ho venduto il tavolo vuole anche la stanza.
+[cui] Il giorno {in cui|preposizione + relativo breve} abbiamo aperto, nevicava dentro.
+[cui] Le uova {di cui|preposizione + relativo breve} andiamo più fieri sono quelle storte.
+[ilcui] È un caffè {i cui|articolo + cui} tavolini hanno visto dieci governi.
+
+### Ripasso
+[65.ogg] Il cliente {che} ho sognato pagava in anticipo.
+[65.tra] Vendiamo di tutto, {tra cui/fra cui|preposizione + relativo} cose che non sappiamo che cosa siano.
+[64.ip3] Se avessi saputo delle tasse, {avrei fatto|(io) fare} la monaca.
+[61.almeno] Se solo il sito {funzionasse|funzionare}! Le ordinazioni arrivano per piccione.
+[60.posto] Al posto suo {avrei venduto|(io) vendere} tutto e comprato una capra.
+[56.pass] Sembra che il commercialista {sia scappato|scappare, prima} con i miei scontrini.
+[52.ben] Benché il negozio {sia|essere} minuscolo, ci si perdono tutti.
+[43.fut] Il geometra ha detto che i lavori {sarebbero finiti|finire} a marzo. Era vago sull'anno.
+
+## Parole: Mettersi in proprio
+sotto: Quando il capo sei tu, e pure il fattorino
+
+### Elenco
+mettersi in proprio | to start one's own business | espressione | Lavorare per sé stessi. *Mi sono messa in proprio.*
+l'impresa | business, company; feat | nome | *Una piccola impresa*. *È un'impresa!* = è difficilissimo. Chi la crea: *l'imprenditore, l'imprenditrice*.
+il socio | (business) partner; member | nome | *Il partner* è in amore, *il socio* negli affari. *La socia*.
+il cliente | customer, client | nome | *Il cliente ha sempre ragione*, dice il cliente.
+la fattura | invoice | nome | *Fare la fattura*, *fatturare*. Al Sud è anche una magia cattiva.
+la partita IVA | VAT number, self-employed status | nome | *Aprire la partita IVA* = lavorare da indipendente. Con il calcio non c'entra.
+il commercialista | accountant | nome | *Il commercialista, la commercialista*. Il tuo confessore, ma con i numeri.
+il guadagno | earnings, profit | nome | Il verbo è *guadagnare*. In spagnolo «ganancia».
+in perdita | at a loss | espressione | *L'azienda è in perdita.* Il contrario è *in attivo*.
+il marchio | brand, trademark | nome | *Un marchio famoso*. In inglese «brand», e lo dicono anche in Italia.
+rischiare | to risk | verbo | *Rischiare tutto, rischiare **di** perdere*. Il nome: *il rischio*.
+all'ingrosso | wholesale | espressione | Il contrario è *al dettaglio*, cioè nel negozio.
+
+### Testo: Saponi da sogno
+Ex insegnante di chimica, Marisa Fanti fa saponi a forma di cibo. Ne vende trentamila l'anno. || A former chemistry teacher, Marisa Fanti makes soaps shaped like food. She sells thirty thousand a year.
+@Intervistatrice: Quando ha deciso di *mettersi in proprio*? || When did you decide to start your own business?
+@Marisa: Il giorno in cui un alunno ha mangiato un mio esperimento, il che non succede tutti i giorni. || The day a pupil ate one of my experiments, which doesn't happen every day.
+@Intervistatrice: L'inizio com'è stato? || What was the beginning like?
+@Marisa: Ho aperto la *partita IVA=la partita IVA*, ho trovato un *commercialista=il commercialista* e ho perso il sonno. || I registered as self-employed, found an accountant and lost sleep.
+Per due anni siamo stati *in perdita*. Il mio *socio=il socio*, mio cugino, pagava i fornitori con le melanzane. || For two years we ran at a loss. My partner, my cousin, paid the suppliers in aubergines.
+@Intervistatrice: E poi? || And then?
+@Marisa: Un albergo ci ha chiesto duemila saponi a forma di cornetto. La prima vera *fattura=la fattura*! L'ho incorniciata. || A hotel asked us for two thousand croissant-shaped soaps. The first real invoice! I framed it.
+Oggi vendiamo *all'ingrosso* e il *marchio=il marchio* è registrato. || Today we sell wholesale and the brand is registered.
+@Intervistatrice: Il *cliente=il cliente* più strano? || Your strangest customer?
+@Marisa: Quello che ha condito l'insalata con una nostra mozzarella. Ha detto: un po' forte. || The one who dressed his salad with one of our mozzarellas. He said: a bit strong.
+@Intervistatrice: Il *guadagno=il guadagno* è buono? || Are the earnings good?
+@Marisa: È quello che guadagnavo a scuola, ma dormo la metà. || It's what I used to earn at school, but I sleep half as much.
+@Intervistatrice: Un consiglio a chi comincia? || Any advice for people starting out?
+@Marisa: *Rischi=rischiare*, ma non la casa. Un'*impresa=l'impresa* si ricomincia, la suocera in salotto è per sempre. || Take risks, but not with your house. You can start a business again; a mother-in-law in the living room is for ever.
+
+### Scelte
+[rischiare] Così rischi ___ perdere tutto. | di | a ; per ; da || *Rischiare di* + infinito.
+[la partita IVA] Per lavorare da indipendente bisogna ___ la partita IVA. | aprire | giocare ; vincere ; accendere || *Aprire la partita IVA*. Si *gioca* solo l'altra partita.
+[mettersi in proprio] Ha lasciato lo studio e si è ___ in proprio. | messa | fatta ; presa ; portata || *Mettersi in proprio*.
+[all'ingrosso] Compriamo ___ ingrosso, quindi ho quattrocento mestoli. | all' | in ; dall' ; nell' || *All'ingrosso*, *al dettaglio*.
+[l'impresa] Trovare parcheggio qui è ___! | un'impresa | un'azienda ; un'impronta ; un'imposta || *È un'impresa!* = è difficilissimo. *Un'azienda* è solo quella che lavora.
+[il cliente] È un cliente ___: viene ogni giorno dal 1980. | abituale | abitudine ; abitato ; quotidiana || *Un cliente abituale, affezionato*.
+[la fattura] Scusi, mi può ___ la fattura? | fare | dire ; mettere ; tenere || *Fare la fattura*, *emettere una fattura* nella lingua degli uffici.
+[in perdita] Quest'anno abbiamo chiuso ___ perdita. | in | a ; di ; con || *Chiudere in perdita* o *in attivo*.
+[il socio] Mio fratello ed io siamo ___ in affari. | soci | sociali ; associazioni ; socievoli || *Socievole* = che ama la compagnia. *Sociale* = della società.
+[il commercialista] Le tasse le ___ il commercialista, io piango e basta. | calcola | calca ; calza ; colma || *Calzare* = portare le scarpe; *colmare* = riempire fino all'orlo.
+
+### Frasi
+[mettersi in proprio] {Si è messo in proprio|to start one's own business} e adesso si dà del Lei allo specchio.
+[l'impresa] La nostra {impresa|business|azienda} ha un solo dipendente: io, di malumore.
+[il socio] Il mio {socio|business partner} mette le idee, io metto tutto il resto.
+[il cliente] Il {cliente|customer} ha provato ventidue sedie e poi è rimasto in piedi.
+[la fattura] Ho ricevuto {una fattura|an invoice} per un pianoforte che non ho.
+[la partita IVA] Con {la partita IVA|the VAT number (self-employed status)} non esistono più i lunedì, sono tutti lunedì.
+[il commercialista] Il {commercialista|accountant} parla piano, come i chirurghi.
+[il guadagno] Il {guadagno|profit} della giornata: tre euro e un complimento.
+[in perdita] Il bar è {in perdita|at a loss} perché il padrone offre sempre.
+[il marchio] Il {marchio|brand} è famoso, le scarpe fanno male lo stesso.
+[rischiare] {Abbiamo rischiato|to risk} la multa, ma il tramonto era lì.
+[all'ingrosso] Compra il caffè {all'ingrosso|wholesale} e dorme al dettaglio.
+
+### Riserva
+[mettersi in proprio] Prima di {metterti in proprio|to start one's own business}, chiedi a chi ci è riuscito e a chi piange.
+[mettersi in proprio] {Ci siamo messi in proprio/Ci siamo messe in proprio|to start one's own business} con un forno e due debiti.
+[l'impresa] Far addormentare quei tre gemelli è {un'impresa|a feat}.
+[l'impresa] Dirige {un'impresa|a company|un'azienda} di pulizie e a casa non trova il pavimento.
+[il socio] Cercasi {socio|business partner} con soldi, pazienza e furgone.
+[il socio] I due {soci|business partners} si parlano solo attraverso il cane.
+[il cliente] I {clienti|customers} entrano per il caldo e comprano per vergogna.
+[il cliente] Una {cliente|(female) customer} ha lasciato il marito in negozio, passa domani.
+[la fattura] Le {fatture|invoices} arrivano da sole, i pagamenti vanno accompagnati.
+[la fattura] Con questa {fattura|invoice} ci faccio un aeroplanino.
+[la partita IVA] Ha aperto {la partita IVA|the VAT number} e chiuso il cassetto dei sogni.
+[la partita IVA] La sua {partita IVA|VAT number} è più lunga della sua carriera.
+[il commercialista] Il mio {commercialista|accountant} ama i numeri, i numeri non amano me.
+[il commercialista] La {commercialista|(female) accountant} ha chiesto gli scontrini: erano nella lavatrice.
+[il guadagno] Il {guadagno|profit} è poco, ma le storie sono tante.
+[il guadagno] I {guadagni|earnings} dell'estate finiscono con le castagne.
+[in perdita] Lavoriamo {in perdita|at a loss}, ma con stile.
+[in perdita] Il circo era {in perdita|at a loss} e hanno venduto il leone. A chi?
+[il marchio] Ha registrato {il marchio|the trademark} prima di avere il prodotto.
+[il marchio] Un {marchio|brand} storico: lo portava già il cavallo di mio bisnonno.
+[rischiare] Chi non {rischia|to risk} non fa figuracce, e che noia.
+[rischiare] {Ha rischiato|to risk} di vincere: si è fermata a salutare il pubblico.
+[all'ingrosso] Vendono fiori {all'ingrosso|wholesale}, alle quattro del mattino.
+[all'ingrosso] Mia zia dà consigli {all'ingrosso|wholesale}, a scatole.
+
+### Ripasso
+[65.la ristrutturazione] La {ristrutturazione|renovation} del negozio l'ha fatta mio suocero, bendato.
+[59.l'investimento] Il miglior {investimento|investment} è stato la macchina del caffè.
+[54.di moda] Le calze col gorgonzola disegnato sono {di moda|in fashion}, inspiegabilmente.
+[51.l'ambizione] Aveva {l'ambizione|the ambition} di diventare grande, e i sandali piccoli.
+[51.gestire] {Gestisce|to run} una libreria, un gatto e quattro clienti.
+[42.la concorrenza] La {concorrenza|competition} ha copiato le vetrine, ma non le ragnatele.

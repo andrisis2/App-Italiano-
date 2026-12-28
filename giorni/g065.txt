@@ -1,0 +1,200 @@
+# Giorno 65
+img: bergamo
+minuti: 30
+
+## Grammatica: Che o cui
+sotto: I pronomi relativi, prima parte
+
+### Regola
+### Che: senza preposizione
+***Che*** vale per persone e cose, soggetto e oggetto, e non cambia mai:
+
+- *La signora **che** abita al terzo piano.* (soggetto)
+- *Il vaso **che** hai rotto.* (oggetto)
+
+In spagnolo «la señora **a la que** vi»: in italiano l'oggetto non ha *a*: *la signora **che** ho visto*.
+
+In inglese puoi toglierlo («the vase you broke»), in italiano **mai**: *il vaso **che** hai rotto*.
+---
+### Cui: dopo una preposizione
+| Verbo | Relativo |
+|---|---|
+| *parlo **di** una persona* | *la persona **di cui** parlo* |
+| *abito **in** una casa* | *la casa **in cui** abito* |
+| *esco **con** un amico* | *l'amico **con cui** esco* |
+| *penso **a** un problema* | *il problema **a cui** penso* |
+| *vengo **da** un paese* | *il paese **da cui** vengo* |
+| *litigo **per** un motivo* | *il motivo **per cui** litigo* |
+| *ho votato **tra** due nomi* | *due nomi, **tra cui** il mio* |
+
+La preposizione è quella del **verbo**. E non resta mai in fondo, come in inglese: ~~la persona che parlo di~~.
+---
+### Dove, quando
+- Un posto: *la casa **in cui** / **dove** abito*
+- Un tempo: *il giorno **in cui** ci siamo visti*. In spagnolo «el día que»: in italiano è ***in cui*** (nel parlato, anche *che*).
+- *Il modo **in cui** parli*; *la ragione **per cui** sono qui*.
+
+> Errore del parlato: ~~la ragazza che ci ho parlato~~. Si capisce, ma scrivi *la ragazza **con cui** ho parlato*.
+
+### Punti
+sog: *Che* soggetto: *la signora **che** abita qui*.
+ogg: *Che* oggetto, anche per una persona: *la signora **che** ho visto*, senza *a*.
+cui: Il verbo vuole una preposizione: preposizione + ***cui***.
+a: *Pensare a, parlare a, rispondere a, assistere a* → ***a cui***.
+tempo: Tempo, modo, motivo: *il giorno **in cui**, il modo **in cui**, il motivo **per cui***.
+tra: *Tra cui* = una parte di loro: *sei persone, **tra cui** mia madre*.
+
+### Frasi
+[sog] La signora {che} abita sopra di me ha comprato una batteria.
+[cui] L'inquilino {di cui|preposizione + relativo} tutti si lamentano è il presidente.
+[ogg] Il vaso {che} avete rotto era brutto, ma era mio.
+[tempo] Il giorno {in cui|preposizione + relativo} si è rotto l'ascensore ho conosciuto tutti.
+[cui] La vicina {con cui|preposizione + relativo} divido il balcone divide anche le mie fragole.
+[a] La lettera {a cui|preposizione + relativo} nessuno ha risposto parla del bidone.
+[tempo] Il motivo {per cui|preposizione + relativo} litigano è un tappetino.
+[tra] Hanno votato no in cinque, {tra cui/fra cui|preposizione + relativo} mio marito.
+[ogg] L'amministratore {che} abbiamo eletto si è già dimesso.
+[cui] La scala {da cui|preposizione + relativo} è caduto il signor Pino è stata multata.
+[sog] C'è un odore {che} viene dal garage, e canta.
+[cui] Il palazzo {in cui/dove|preposizione + relativo, o una parola sola} vivo ha cent'anni e mille opinioni.
+[a] Le regole {a cui|preposizione + relativo} teniamo di più sono quelle degli altri.
+[tempo] Non mi piace il modo {in cui|preposizione + relativo} saluta: sembra una multa.
+[cui] La persona {per cui|preposizione + relativo} ho firmato la petizione non abita nemmeno qui.
+[sog] I cani {che} abbaiano di notte hanno i padroni che dormono.
+
+### Riserva
+[sog] Il ragazzo {che} suona il trombone ha promesso di cambiare: suonerà la tromba.
+[sog] Le finestre {che} danno sul cortile sanno tutto di tutti.
+[sog] Chi è quel signore {che} innaffia le piante di plastica?
+[sog] C'è una colomba {che} dorme sul mio motorino.
+[sog] Vorrei un vicino {che} non cucini cavoli a colazione.
+[ogg] La bicicletta {che} ho lasciato nell'atrio adesso ha un fiocco.
+[ogg] Il signore {che} ho salutato non era il portiere, era un ladro gentile.
+[ogg] Le chiavi {che} mi hai dato aprono il pollaio.
+[ogg] Il rumore {che} senti è mio suocero che pensa.
+[ogg] I bambini {che} hai sgridato sono i miei. Grazie.
+[cui] La cantina {in cui/dove|preposizione + relativo, o una parola sola} teniamo il vino è sempre più vuota.
+[cui] L'ombrello {con cui|preposizione + relativo} batte sul soffitto è della nonna.
+[cui] Il paese {da cui|preposizione + relativo} viene il portiere ha un solo semaforo.
+[cui] Il cane {di cui|preposizione + relativo} hai paura ha paura di te.
+[cui] La sedia {su cui|preposizione + relativo} ti sei seduto l'aveva appena dipinta.
+[a] L'inquilina {a cui|preposizione + relativo} ho prestato lo zucchero mi ha reso il sale.
+[a] La riunione {a cui|preposizione + relativo} abbiamo partecipato è durata quanto un volo per Tokyo.
+[a] È un problema {a cui|preposizione + relativo} nessuno aveva pensato: due matrimoni, un ascensore.
+[a] Il vicino {a cui|preposizione + relativo} somigli ha novant'anni, ma li porta bene.
+[a] La signora {a cui|preposizione + relativo} abbiamo chiesto silenzio ha cantato più forte.
+[tempo] Nell'estate {in cui|preposizione + relativo} mancò l'acqua, si lavavano tutti dal barista.
+[tempo] La ragione {per cui|preposizione + relativo} non apro la porta è che sono in pigiama.
+[tempo] Nel momento {in cui|preposizione + relativo} si parla dei soldi, tutti guardano il lampadario.
+[tempo] Ricordi l'anno {in cui|preposizione + relativo} la capra salì al sesto piano?
+[tempo] Ti spiego il modo {in cui|preposizione + relativo} si apre il portone: con la spalla.
+[tra] Ci sono venti appartamenti, {tra cui/fra cui|preposizione + relativo} uno con i fantasmi.
+[tra] Ha sei gatti, {tra cui/fra cui|preposizione + relativo} uno che risponde al citofono.
+[tra] Mancavano molti condomini, {tra cui/fra cui|preposizione + relativo} quelli che non pagano.
+[tra] Ho trovato tante cose nel cortile, {tra cui/fra cui|preposizione + relativo} la tua dentiera, credo.
+[tra] Hanno proposto tre colori, {tra cui/fra cui|preposizione + relativo} il viola.
+[cui] Il balcone {da cui|preposizione + relativo} si vede il mare è anche quello da cui si sente il bar.
+
+### Ripasso
+[64.ip2] Se i muri {parlassero|parlare}, qui direbbero «abbassate la televisione».
+[64.des] Cammina come se {avesse|avere} gli zoccoli. Li ha.
+[63.anche] Anche se il cartello {dice|dire} «vietato», la signora stende.
+[62.dim] Dimmi chi {ha lasciato|lasciare, prima} un pesce nell'ascensore.
+[59.modi] E se {dipingessimo|(noi) dipingere} le scale di giallo?
+[55.cerco] Cerchiamo un amministratore che {risponda|rispondere} al telefono.
+[50.giud] È giusto che anche il gatto {paghi|pagare} le spese?
+[35.quant] Di riunioni {ne} bastava una, invece siamo alla quarta.
+
+## Parole: Il condominio
+sotto: L'assemblea, ovvero il teatro italiano
+
+### Elenco
+il condominio | block of flats, apartment building | nome | Il palazzo, e anche tutti quelli che ci abitano e litigano. Chi ci abita è *un condomino*.
+l'amministratore | building manager; administrator | nome | Tiene i conti del palazzo. *Amministrare*.
+l'assemblea | meeting, assembly | nome | *Assemblea di condominio, assemblea di classe*.
+il pianerottolo | landing (on stairs) | nome | Dove ci si saluta, o ci si evita.
+il citofono | entryphone, intercom | nome | *Suonare al citofono*. «Chi è?» «Io.»
+la portineria | porter's lodge | nome | Il posto del portiere, che sa tutto.
+il ballatoio | long shared balcony, gallery | nome | Il balcone comune delle case vecchie del Nord, *le case di ringhiera*.
+votare a favore | to vote in favour | espressione | Il contrario è *votare contro*. *Astenersi* = né l'uno né l'altro.
+il regolamento | rules, regulations | nome | *Il regolamento di condominio*: nessuno l'ha letto, tutti lo citano.
+la ristrutturazione | renovation | nome | *Ristrutturare casa*. Falso amico: «restructuring» è di un'azienda.
+essere d'accordo su | to agree on | espressione | *Siamo d'accordo **su** tutto. Sono d'accordo **con** te.*
+la maggioranza | majority | nome | Il contrario è *la minoranza*. *A maggioranza* = con più voti a favore.
+
+### Testo: Verbale di un'assemblea (quasi) tranquilla
+@Amministratore: Buonasera. Siamo in undici su venti: l'*assemblea=l'assemblea* è valida. || Good evening. There are eleven of us out of twenty: the meeting is valid.
+@Signora Pia: Dodici. C'è anche mio marito, dorme. || Twelve. My husband's here too, he's asleep.
+@Amministratore: Primo punto: la *ristrutturazione=la ristrutturazione* della facciata, di cui parliamo dal 2015. || First item: the renovation of the façade, which we've been talking about since 2015.
+@Signor Berti: Il preventivo che ci ha mandato l'*amministratore=l'amministratore* è un romanzo dell'orrore. || The quote the building manager sent us is a horror story.
+@Signora Pia: E il colore? Rosa no. || And the colour? Not pink.
+@Amministratore: Secondo punto: le biciclette sul *pianerottolo=il pianerottolo*. Il *regolamento=il regolamento* le vieta. || Second item: the bicycles on the landing. The rules forbid them.
+@Signor Berti: Il regolamento vieta anche i cani, e qui c'è un pony. || The rules forbid dogs too, and there's a pony here.
+@Ragazza del quinto piano: È un alano. || It's a Great Dane.
+@Amministratore: Terzo punto: qualcuno la notte suona al *citofono=il citofono* e scappa. || Third item: someone rings the entryphone at night and runs away.
+@Signora Pia: In *portineria=la portineria* dicono che è un adulto. || At the porter's lodge they say it's an adult.
+@Signor Berti: Chi lo dice? || Who says so?
+@Signora Pia: Io, dal *ballatoio=il ballatoio* vedo tutto. Era un signore con i Suoi baffi. || I do: from my gallery I see everything. It was a gentleman with your moustache.
+@Amministratore: Votiamo la facciata. Chi *vota a favore=votare a favore*? Otto. *Maggioranza=la maggioranza*! || Let's vote on the façade. Who's in favour? Eight. A majority!
+@Signora Pia: E il colore? || And the colour?
+@Amministratore: *Siamo d'accordo su=essere d'accordo su* un punto, signora. Il *condominio=il condominio* è stanco. Del colore parliamo nel 2035. || We agree on one point, madam. The building is tired. We'll talk about the colour in 2035.
+
+### Scelte
+[votare a favore] Chi vota ___ favore alzi la mano. L'altra mano. | a | in ; di ; per || *A favore **di***, *contro* senza preposizione.
+[essere d'accordo su] Siamo d'accordo ___ prezzo, non sul cane. | sul | al ; del ; con il || *D'accordo **su** una cosa, **con** una persona*.
+[il citofono] Hanno ___ al citofono: sarà la pizza. | suonato | cantato ; toccato ; picchiato || *Suonare **al** citofono, **al** campanello*; *bussare **alla** porta*.
+[il regolamento] Il regolamento ___ di stendere i panni in facciata. | vieta | evita ; evade ; vota || *Vietare* = proibire. *Evitare* = cercare di non fare.
+[la ristrutturazione] La casa è bella ma da ___. | ristrutturare | restringere ; ricostituire ; rifiutare || *Restringere* succede ai maglioni in lavatrice.
+[la maggioranza] La proposta è passata ___ maggioranza. | a | in ; di ; per || *A maggioranza, all'unanimità* = tutti a favore.
+[l'amministratore] L'amministratore ___ i conti del palazzo. | tiene | porta ; mantiene ; prende || *Tenere i conti* = scrivere entrate e uscite.
+[il condominio] Le spese del riscaldamento le paga tutto il ___. | condominio | condomino ; domicilio ; dominio || *Il condominio* è il palazzo, *il condomino* è la persona. Cambia una *i*.
+[il pianerottolo] Ci siamo incontrati ___ pianerottolo, in pigiama tutti e due. | sul | nel ; al ; dal || *Sul pianerottolo*, *per le scale*, *in ascensore*.
+[l'assemblea] L'assemblea si ___ il primo martedì del mese. | riunisce | raggiunge ; aggiunge ; unisce || *Riunirsi* = trovarsi tutti insieme.
+
+### Frasi
+[il condominio] Nel nostro {condominio|apartment building} ci sono tre cori e nessun cantante.
+[l'amministratore] L'{amministratore|building manager} risponde solo agli anni bisestili.
+[l'assemblea] All'{assemblea|meeting|riunione} si è parlato quattro ore di uno zerbino.
+[il pianerottolo] Sul {pianerottolo|landing} c'è una sedia dove riposa il gatto di tutti.
+[il citofono] Al {citofono|entryphone} una voce ha detto «sono io», ma non ero io.
+[la portineria] In {portineria|porter's lodge} si trovano pacchi, chiavi e pettegolezzi freschi.
+[il ballatoio] Dal {ballatoio|shared gallery} la nonna salutava anche i treni.
+[votare a favore] {Ho votato a favore|to vote in favour} del giardino e contro i nani.
+[il regolamento] Secondo {il regolamento|the rules} non si può ridere dopo le undici.
+[la ristrutturazione] Durante {la ristrutturazione|the renovation} abbiamo vissuto in sei nel bagno.
+[essere d'accordo su] Finalmente {siamo d'accordo su|to agree on} una cosa: il vino era buono.
+[la maggioranza] La {maggioranza|majority} dormiva, quindi ha vinto il cane.
+
+### Riserva
+[il condominio] Il {condominio|apartment building} ha votato per il silenzio, urlando.
+[il condominio] Quando c'è una partita, tutto {il condominio|the building} grida nello stesso momento.
+[l'amministratore] Il nuovo {amministratore|building manager} porta i pasticcini, ecco perché piace.
+[l'amministratore] Scrivi all'{amministratore|building manager} che piove in ascensore.
+[l'assemblea] Durante l'{assemblea|meeting|riunione} qualcuno ha fatto la maglia, letteralmente un maglione.
+[l'assemblea] Alle {assemblee|meetings|riunioni} vince chi ha più fiato.
+[il pianerottolo] Il {pianerottolo|landing} profuma di sugo già alle nove.
+[il pianerottolo] Le due vicine parlano sul {pianerottolo|landing} dal pomeriggio di ieri.
+[il citofono] Al {citofono|entryphone} non funziona la voce, quindi facciamo i gesti.
+[il citofono] Sul {citofono|entryphone} c'è ancora il nome di chi ci abitava nel 1970.
+[la portineria] Hanno chiuso {la portineria|the porter's lodge} e nessuno sa più niente di nessuno.
+[la portineria] Lascia il pacco in {portineria|porter's lodge}, lo aprono comunque.
+[il ballatoio] Sul {ballatoio|shared gallery} si cenava tutti insieme, ognuno con la sua pentola.
+[il ballatoio] I gerani del {ballatoio|shared gallery} li bagna chi passa.
+[votare a favore] Se {voti a favore|to vote in favour}, ti presto il trapano.
+[votare a favore] Anche la nonna {ha votato a favore|to vote in favour}, credeva di prenotare la tombola.
+[il regolamento] Il {regolamento|rules (singular)} ha duecento articoli, sei sono sulle briciole.
+[il regolamento] Ha appeso {il regolamento|the rules} accanto al letto, come un santo.
+[la ristrutturazione] La {ristrutturazione|renovation} doveva durare un mese: il bambino ora va a scuola.
+[la ristrutturazione] Con {la ristrutturazione|the renovation} abbiamo trovato una porta che non porta da nessuna parte.
+[essere d'accordo su] Non {sono d'accordo su|to agree on} niente, ma cenano insieme ogni venerdì.
+[essere d'accordo su] {Eravamo d'accordo su|to agree on} tutto, poi qualcuno ha detto «viola».
+[la maggioranza] Con una {maggioranza|majority} di un voto hanno tenuto la fontana.
+[la maggioranza] La {maggioranza|majority} dei condomini saluta, la minoranza abbaia.
+
+### Ripasso
+[63.straniero] L'inquilino {straniero|foreign} è l'unico che conosce il regolamento.
+[60.il danno] L'acqua ha fatto {danni|damage (plural)} fino al garage.
+[59.la spesa] La {spesa|expense} per la luce delle scale si divide in venti.
+[46.allagare] La vasca del quinto {ha allagato|to flood} il quarto, il terzo e il matrimonio del secondo.
+[42.licenziare] Hanno {licenziato|to dismiss} il giardiniere: tagliava anche i fiori.
+[9.le spese condominiali] Nelle {spese condominiali|service charges} c'è una voce «varie» che varia molto.

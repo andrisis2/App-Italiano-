@@ -1,0 +1,192 @@
+# Giorno 67
+img: cassata
+minuti: 30
+
+## Grammatica: Si mangia, si mangiano, ci si alza
+sotto: Il *si* impersonale
+
+### Regola
+### Uno, nessuno, tutti
+***Si*** + terza persona = la gente, tutti, noi in generale. In spagnolo «se come», in inglese «you eat, people eat».
+
+**Se c'è un oggetto, il verbo si accorda con l'oggetto:**
+
+- *A Natale **si mangia** il panettone.*
+- *A Natale **si mangiano** i tortellini.*
+
+**Se non c'è**: singolare. *Qui **si dorme** bene.*
+---
+### Tre trappole
+**1. Aggettivi al plurale.** Con *essere, diventare, sentirsi* il verbo è singolare, ma l'aggettivo è maschile **plurale**:
+
+*Quando **si è stanchi**, **si diventa nervosi**.* In spagnolo «cuando se está cansado», singolare!
+
+**2. Riflessivi: *ci si*.** *Si si alza* non esiste: ***ci si alza*** tardi, ***ci si diverte***.
+
+**3. Passato con *essere*.** *Ieri **si è mangiato** bene. **Si sono aperti** i regali.* Con i verbi che hanno già *essere*, il participio è plurale: ***si è partiti** presto*.
+---
+### I pronomi
+*Lo, la, li, le* vanno **prima** di *si*: *Il panettone? **Lo si taglia** così.* Invece *ne* va **dopo**, e *si* diventa *se*: ***Se ne parla***.
+
+> Al posto di *si* c'è anche ***uno***: *Se **uno** ha fame, mangia.* E ***la gente***, singolare. In Toscana ***noi si va***: bello, ma non copiarlo.
+
+### Punti
+sing: Nessun oggetto, o oggetto singolare: *si dorme, si mangia il dolce*.
+plur: Oggetto **plurale**: *si mangi**ano** i dolci*.
+agg: *Si è* + aggettivo **plurale**: *si è stanch**i***.
+cisi: Riflessivi: ***ci si** alza, ci si diverte*.
+pass: Passato con *essere*: *si è mangiato bene, si sono aperti i regali*.
+pron: *Lo si fa, la si apre*; ma *se ne parla*.
+
+### Frasi
+[plur] Il 24 dicembre {si mangiano|si + mangiare} sette pesci diversi e poi si tace.
+[sing] A casa mia non {si apre|si + aprire} nessun regalo prima di mezzanotte. Teoricamente.
+[agg] Quando si è {piccoli|piccolo}, la notte di Natale dura un mese.
+[cisi] Il 26 {ci si alza|si + alzarsi} solo per aprire il frigorifero.
+[pass] L'anno scorso {si è bevuto|si + bere} troppo e si è cantato peggio.
+[pron] Il torrone è duro: {lo si|il torrone + si} rompe con il martello di papà.
+[plur] Da noi {si invitano|si + invitare} anche i vicini che non si sopportano.
+[sing] {Si litiga|si + litigare} sempre per il telecomando e mai per i piatti.
+[agg] Dopo il terzo dolce si diventa {filosofi|filosofo}.
+[cisi] Con la tombola {ci si annoia|si + annoiarsi} per tradizione.
+[pass] Alla fine {si sono trovati|si + trovare} tre regali senza nome, e li ha presi lo zio.
+[pron] Dello zio che russa in chiesa {se ne|dello zio + si} parla ancora.
+[sing] In certe regioni {si festeggia|si + festeggiare} la Befana, una vecchia con la scopa e le scarpe rotte.
+[plur] Quanti soldi {si spendono|si + spendere} per calzini con le renne!
+[cisi] A mezzanotte {ci si bacia|si + baciarsi}, anche con chi non si conosce.
+[agg] Non si è mai {pronti|pronto} per la domanda: «E il fidanzato?»
+
+### Riserva
+[sing] In questa casa {si entra|si + entrare} con un dolce in mano o non si entra.
+[sing] Il 25 {si pranza|si + pranzare} all'una e si finisce per cena.
+[sing] {Si dice|si + dire} che a mezzanotte gli animali parlino: il cane ha chiesto un osso.
+[sing] Come {si scrive|si + scrivere} «auguri» senza sembrare un biglietto della banca?
+[sing] Dopo le feste {si torna|si + tornare} in palestra, a guardare gli altri.
+[plur] Le lenticchie {si mangiano|si + mangiare} a Capodanno: portano soldi, o gas.
+[plur] Nel presepe napoletano {si vedono|si + vedere} anche pizzaioli e calciatori.
+[plur] Le luci {si accendono|si + accendere} l'8 dicembre e si spengono quando si trova la scala.
+[plur] I regali brutti {si riciclano|si + riciclare} con la carta dell'anno prima.
+[plur] Da qui {si sentono|si + sentire} le campane e la suocera.
+[agg] Quando si è {ospiti|ospite}, si mangia tutto e si sorride.
+[agg] Dopo il cenone si è troppo {pieni|pieno} per pensare al futuro.
+[agg] A Natale si è tutti più {buoni|buono}, fino alla fila del parcheggio.
+[agg] Più si diventa {vecchi|vecchio}, più si crede a Babbo Natale.
+[agg] Non si è {tristi|triste} se c'è il pandoro.
+[cisi] In famiglia {ci si abbraccia|si + abbracciarsi} forte, poi ci si pesta i piedi.
+[cisi] {Ci si sveglia|si + svegliarsi} con l'odore del brodo e si capisce tutto.
+[cisi] A Natale {ci si ricorda|si + ricordarsi} di zii che non esistono più, e di qualche debito.
+[cisi] Prima di mezzanotte {ci si mette|si + mettersi} qualcosa di rosso. Sotto.
+[cisi] Con i cugini {ci si diverte|si + divertirsi} molto, i vasi un po' meno.
+[pass] Ieri {si è giocato|si + giocare} a carte fino alle quattro e la nonna ha vinto la macchina.
+[pass] A Santo Stefano {si sono mangiati|si + mangiare} gli avanzi degli avanzi.
+[pass] {Si è parlato|si + parlare} di tutto, tranne che del testamento.
+[pass] Quest'anno {si sono spesi|si + spendere} duecento euro in carta da regalo.
+[pass] Quella notte {si è dormito|si + dormire} in undici in tre letti.
+[pron] La stella cometa? {La si|la stella + si} mette in cima, se il gatto permette.
+[pron] I nomi della tombola napoletana? {Li si|i nomi + si} impara dalla nonna, con i gesti.
+[pron] Di regali così {se ne|di regali + si} vedono pochi, per fortuna.
+[pron] Le castagne? {Le si|le castagne + si} taglia prima, altrimenti scoppiano.
+[pron] Del pranzo del '98 {se ne|del pranzo + si} parla solo con l'avvocato.
+
+### Ripasso
+[66.chi] {Chi} arriva tardi al pranzo di Natale mangia con il cane.
+[66.ilcui] Ho una zia {il cui|articolo + cui} capitone è scappato due volte dalla vasca. :: Il *capitone* è una grossa anguilla che si mangia alla vigilia.
+[65.a] Il presepe {a cui|preposizione + relativo} manca il bambino aspetta mezzanotte. :: Per tradizione il Bambino si mette solo a mezzanotte.
+[63.quando] Quando {suoneranno/suonano|suonare} le campane, baciate qualcuno.
+[61.mag] Magari {nevicasse|nevicare}! E invece venti gradi e zanzare.
+[52.prima] Nascondi i biscotti prima che {torni|tornare} Babbo Natale, cioè papà.
+[39.pl] Per il presepe ci {mancano|mancare} due pecore e un re.
+[25.tempo] {A} Natale siamo in venti, a Pasqua in venticinque: si aggiunge il parroco.
+
+## Parole: Il Natale
+sotto: Dal capitone alla Befana
+
+### Elenco
+il presepe | nativity scene | nome | Con pastori, pecore, e spesso un laghetto fatto con uno specchio. In spagnolo «belén, nacimiento».
+Babbo Natale | Father Christmas, Santa Claus | nome | *Babbo* è *papà* in Toscana.
+la Befana | the Befana (old lady who brings gifts on 6 January) | nome | Da *Epifania*. Porta dolci ai buoni e carbone ai cattivi.
+la calza | stocking, sock | nome | *La calza della Befana*. *Le calze* sono lunghe, *i calzini* corti.
+il pacco | parcel, package | nome | *Fare un pacco regalo*. *Tirare un pacco* = non venire a un appuntamento.
+addobbare | to decorate (for a party, for Christmas) | verbo | *Addobbare l'albero*. *Gli addobbi* sono palline, luci, stelle.
+la pallina | (Christmas) bauble; small ball | nome | *Pallina* anche di gelato, o da tennis.
+credere a | to believe in | verbo | *Credere **a** Babbo Natale*, ma *credere **in** Dio*. *Non ci credo!*
+la messa | mass (church) | nome | *Andare **a** messa*, senza articolo.
+ingrassare | to put on weight | verbo | *Sono ingrassata di due chili.* Il contrario è *dimagrire*. Tutti e due con *essere*.
+farcito | stuffed, filled | aggettivo | *Un panettone farcito alla crema*. Per il pollo: *ripieno*.
+l'Epifania | Epiphany | nome | *L'Epifania tutte le feste porta via*: il 6 gennaio finisce tutto.
+
+### Testo: Tre settimane, istruzioni per l'uso
+In Italia il Natale non è un giorno: è una stagione. || In Italy Christmas isn't a day: it's a season.
+*Si addobba=addobbare* l'albero l'8 dicembre, e il 9 il gatto ha già rotto sei *palline=la pallina*. || The tree is decorated on 8 December, and by the 9th the cat has already broken six baubles.
+Il *presepe=il presepe* divide le famiglie: c'è chi ci mette la neve e chi ricorda che Betlemme non è a Cortina. || The nativity scene divides families: some people put snow on it, and others point out that Bethlehem isn't in Cortina.
+
+La sera della vigilia si cena di pesce e poi si va a *messa=la messa*, o si dice di andarci. || On Christmas Eve people have fish for dinner and then go to mass, or say they're going.
+*Babbo Natale* passa di notte. Chi *ci crede=credere a* dorme; chi non ci crede monta la bicicletta fino alle tre. || Father Christmas comes by night. Those who believe in him sleep; those who don't are putting the bicycle together until three.
+
+Il 25 ci si siede a tavola all'una. || On the 25th everyone sits down to eat at one.
+Alle cinque arriva il panettone, liscio o *farcito*: esistono due partiti, e non si parlano. || At five the panettone arrives, plain or filled: there are two parties, and they don't speak.
+Sotto l'albero restano la carta e un *pacco=il pacco* senza nome. || Under the tree are the paper and one parcel with no name.
+
+*Si ingrassa=ingrassare*? Certo. Ma non se ne parla fino all'*Epifania=l'Epifania*. || Do people put on weight? Of course. But no one mentions it until Epiphany.
+Il 6 gennaio la *Befana=la Befana*, che ha più anni di Babbo Natale e nessun aiutante, riempie le *calze=la calza* di dolci. || On 6 January the Befana, who is older than Father Christmas and has no helpers, fills the stockings with sweets.
+Ai cattivi porta carbone. È di zucchero: in Italia anche il castigo si mangia. || To the naughty ones she brings coal. It's made of sugar: in Italy even punishment is edible.
+
+### Scelte
+[credere a] Mio figlio crede ancora ___ Babbo Natale. Ha trent'anni. | a | in ; di ; con || *Credere a* qualcuno o a una storia; *credere **in** Dio, in un'idea, in te*.
+[la messa] Il nonno va ___ messa e la nonna va a controllare. | a | alla ; in ; per || *Andare a messa*, *a scuola*, *a teatro*: senza articolo.
+[il pacco] Mi può fare un pacco ___? È per mia suocera. | regalo | regalato ; donato ; festivo || *Un pacco regalo* = con carta e fiocco.
+[ingrassare] Durante le feste ___ ingrassato di tre chili. | sono | ho ; mi sono ; mi ho || *Ingrassare, dimagrire, crescere*: con *essere*. In spagnolo «he engordado».
+[la Befana] Ai bambini cattivi la Befana porta il ___. | carbone | cartone ; carbonio ; mattone || *Il carbone* è nero. *Il cartone* è una scatola, o Topolino.
+[addobbare] Abbiamo ___ l'albero con i peperoncini. | addobbato | addossato ; adottato ; addormentato || *Adottare* un cane, *addormentare* un bambino, *addobbare* un albero.
+[farcito] Il panettone lo vuoi ___ o classico? | farcito | compilato ; condito ; pieno || *Farcito* per i dolci e i panini. *Compilato* è un modulo, *condita* l'insalata.
+[la calza] La notte del 5 si ___ la calza al camino. | appende | dipende ; prende ; spende || *Appendere*: participio *appeso*.
+[l'Epifania] L'Epifania tutte le feste ___ via. | porta | mette ; leva ; tira || È un proverbio in rima: *Epifania… via*.
+[il presepe] Da noi si ___ il presepe con il muschio vero. | fa | prende ; dà ; tiene || *Fare il presepe, fare l'albero*.
+
+### Frasi
+[il presepe] Nel {presepe|nativity scene} di mia zia c'è anche un dinosauro, dietro i Magi.
+[Babbo Natale] Ho visto {Babbo Natale|Father Christmas} fumare dietro il supermercato.
+[la Befana] La {Befana|Befana (old lady with gifts)} arriva sulla scopa, parcheggia dove vuole.
+[la calza] La mia {calza|stocking} aveva un buco: i dolci li ha presi mio fratello.
+[il pacco] Il {pacco|parcel} fa «miao»: non credo sia un maglione.
+[addobbare] {Hanno addobbato|to decorate} la rotonda, e nessuno guarda più la strada.
+[la pallina] Una {pallina|bauble} rotola sempre sotto il divano, dal 1994.
+[credere a] Da piccola {credevo alla|to believe in} fata dei denti, al topolino e allo sconto.
+[la messa] La {messa|mass} di mezzanotte finisce all'una, il pettegolezzo alle due.
+[ingrassare] Il tacchino {è ingrassato|to put on weight} e guarda il calendario con sospetto.
+[farcito] Vorrei un cornetto {farcito|filled} con qualcosa che non sia tristezza.
+[l'Epifania] Dopo {l'Epifania|Epiphany} l'albero resta fino a marzo, per pigrizia.
+
+### Riserva
+[il presepe] Ha rubato una pecora dal {presepe|nativity scene} per darla alle Barbie.
+[il presepe] Ogni anno nel {presepe|nativity scene} compare un pastore nuovo, vestito da idraulico.
+[Babbo Natale] Caro {Babbo Natale|Father Christmas}, sono stata buona, ho i testimoni.
+[Babbo Natale] Lo zio fa {Babbo Natale|Father Christmas} con le ciabatte, e tutti fingono.
+[la Befana] Attenta a dire che sembri {la Befana|the Befana (old witch)}: non è un complimento.
+[la Befana] La {Befana|Befana (old lady with gifts)} non ha renne, ha le ginocchia.
+[la calza] Per avere più dolci ha appeso {la calza|the stocking} del nonno, misura 47.
+[la calza] Si è bucata {la calza|the stocking} proprio sull'alluce.
+[il pacco] Ti ho mandato {un pacco|a parcel}: se si muove, dagli da bere.
+[il pacco] Il corriere ha lanciato {il pacco|the parcel} oltre il muro, erano bicchieri.
+[addobbare] {Addobbiamo|to decorate} anche il cactus, per giustizia.
+[addobbare] Se {addobbi|to decorate} il cane, almeno chiedigli il permesso.
+[la pallina] Due {palline|scoops} di gelato, una di limone e una di coraggio.
+[la pallina] Il gatto gioca con {una pallina|a (small) ball}, il cane con il gatto.
+[credere a] Non {credere a|to believe} chi dice «mangio solo un'insalata».
+[credere a] I vicini {credono agli|to believe in} extraterrestri, e uno di loro lo sembra.
+[la messa] A {messa|mass} canta più forte chi conosce meno le parole.
+[la messa] Il prete ha accorciato {la messa|mass}, c'era la partita.
+[ingrassare] Con l'aria di montagna {ingrasso|to put on weight}, sarà la polenta.
+[ingrassare] Il criceto {ingrassa|to put on weight}, la ruota protesta.
+[farcito] Per l'aperitivo ho preparato le olive {farcite|stuffed|ripiene} con le mandorle.
+[farcito] Nel panino {farcito|filled} c'era di tutto, anche un biglietto dell'autobus.
+[l'Epifania] Il giorno dell'{Epifania|Epiphany} si mettono a dieta tutti, dopo pranzo.
+[l'Epifania] Tra Natale e {l'Epifania|Epiphany} nessuno sa che giorno sia.
+
+### Ripasso
+[66.il cliente] Il {cliente|customer} vuole un regalo «per una che ha tutto»: un armadio.
+[61.la tradizione] Per {tradizione|tradition} mio padre brucia l'arrosto e incolpa il forno.
+[59.essere al verde] Il 27 dicembre {siamo al verde|to be broke}, ma con quattro sciarpe.
+[57.scambiare per] {Ha scambiato|to mistake} il parroco per Babbo Natale e gli ha chiesto un pony.
+[49.la paghetta] Con {la paghetta|the pocket money} ha comprato al padre una cravatta con i ravioli.
+[36.incartare] {Incarta|to wrap} i regali come se fossero feriti.

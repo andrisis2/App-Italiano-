@@ -1,0 +1,203 @@
+# Giorno 68
+img: monreale
+minuti: 30
+
+## Grammatica: È stato fatto, va fatto
+sotto: Il passivo, con essere, venire e andare
+
+### Regola
+### Essere + participio
+Il complemento diventa soggetto, e chi fa l'azione arriva con ***da***:
+
+*Il ladro ha rubato il quadro → Il quadro **è stato rubato dal** ladro.*
+
+| Tempo | |
+|---|---|
+| presente | *è rubato* |
+| imperfetto | *era rubato* |
+| passato prossimo | *è **stato** rubato* |
+| passato remoto | *fu rubato* |
+| futuro | *sarà rubato* |
+| congiuntivo | *sia rubato, sia stato rubato* |
+
+Il participio **si accorda**, e anche *stato*: *Le tele **sono state rubate***.
+---
+### Venire + participio
+Nei tempi **semplici** si può usare ***venire***: mostra l'**azione**, non il risultato.
+
+- *La porta **è** chiusa.* (com'è adesso)
+- *La porta **viene** chiusa alle sei.* (qualcuno la chiude)
+
+Mai nei tempi composti: ~~è venuto rubato~~.
+---
+### Andare + participio
+***Va fatto*** = **deve essere** fatto:
+
+- *Il quadro **va restaurato**.* — *Le opere **non vanno toccate**.*
+
+Solo nei tempi semplici: *va, andava, andrà, andrebbe*. Con *perdere, distruggere* significa invece che è successo: *I documenti **sono andati perduti***.
+
+> **Attenzione**: in inglese «I was told, I was given a book». In italiano la persona con *a* non può diventare soggetto: ~~sono stato detto~~. Si dice *mi hanno detto, mi è stato detto, mi hanno dato un libro*.
+
+### Punti
+ess: *Essere* + participio che si accorda: *le tele sono protette*.
+comp: Nei tempi composti: *è **stato** rubato, sono **state** rubate*.
+ven: *Venire* + participio: l'azione, solo nei tempi semplici: *viene chiuso alle sei*.
+and: *Andare* + participio = **deve essere**: *va restaurato, vanno protette*.
+da: Chi fa l'azione: ***da***: *dal pittore, dalla regina*.
+no: Mai con una persona indiretta: *mi hanno detto, mi è stato detto*.
+
+### Frasi
+[comp] La Gioconda {è stata rubata|rubare (passivo, passato prossimo)} nel 1911, e la gente andava a vedere il muro vuoto.
+[and] Quella tela {va|andare} pulita con un pennello, non con lo sputo. Anche se funziona.
+[da] L'affresco fu dipinto {da|preposizione} un monaco con il mal di schiena.
+[ven] Ogni sera le statue {vengono|venire} spolverate da una signora che le chiama per nome.
+[ess] I colori sono {protetti|proteggere} da un vetro spesso come il mio dizionario.
+[no] Mi {è stato|essere (passato prossimo)} detto di non respirare vicino al quadro.
+[comp] Le campane {sono state fuse|fondere (passivo, passato prossimo)} per fare i cannoni, e poi i cannoni per fare le campane.
+[and] Le opere non {vanno|andare} fotografate con il flash, né con lo zio davanti.
+[da] La statua è stata trovata {da|preposizione} due pescatori che cercavano le cozze.
+[ven] Il museo {viene|venire} aperto alle nove, se il custode trova le chiavi.
+[ess] Nel 1600 questa cappella era {dimenticata|dimenticare} da tutti, tranne dai pipistrelli.
+[comp] Il restauro {è stato finito|finire (passivo, passato prossimo)} ieri: ora il santo ha tre orecchie.
+[and] I fondi {vanno|andare} trovati subito, il soffitto non aspetta.
+[no] {Mi hanno|a me + avere (loro)} dato una mascherina e una lente, e ho starnutito.
+[da] Il muro è stato rovinato {dall'|preposizione + articolo} umidità e dagli innamorati con il pennarello.
+[ven] Questi pigmenti {venivano|venire (imperfetto)} fatti con pietre, uova e pazienza.
+
+### Riserva
+[ess] Molte chiese sono {costruite|costruire} sopra templi antichi, e i templi non hanno protestato.
+[ess] Quel quadro è {firmato|firmare} sul retro, con una macchia di vino.
+[ess] Le colonne erano {coperte|coprire} di edera e di dichiarazioni d'amore.
+[ess] La sala sarà {illuminata|illuminare} solo da candele, portate gli occhiali.
+[ess] Credo che questi mosaici siano {fatti|fare} con vetro e oro.
+[comp] La pala d'altare {è stata venduta|vendere (passivo, passato prossimo)} a un barbiere nel 1880.
+[comp] I due angeli {sono stati separati|separare (passivo, passato prossimo)}: uno è a Londra, l'altro è offeso.
+[comp] Il naso della statua {è stato rifatto|rifare (passivo, passato prossimo)} tre volte, sempre più bello.
+[comp] Le lettere del pittore {sono state scoperte|scoprire (passivo, passato prossimo)} dentro un materasso.
+[comp] Sembra che la tela {sia stata tagliata|tagliare (passivo, congiuntivo passato)} per farla entrare in salotto.
+[ven] In laboratorio ogni crepa {viene|venire} studiata come un crimine.
+[ven] Le spugne {vengono|venire} cambiate ogni ora, i restauratori ogni sera.
+[ven] Domani la facciata {verrà|venire (futuro)} liberata dai ponteggi, dopo undici anni.
+[ven] Nel Medioevo i santi {venivano|venire (imperfetto)} dipinti con i vestiti dei vicini di casa.
+[ven] La torre {viene|venire} misurata ogni notte: pende, ma con educazione.
+[and] Una tela del Quattrocento {va|andare} trattata come una suocera: con dolcezza e da lontano.
+[and] La cornice {andrebbe|andare (condizionale)} cambiata, ma chi lo dice al direttore?
+[and] I mosaici {vanno|andare} lavati con acqua distillata, non con quella della fontana.
+[and] Il certificato {andava|andare (imperfetto)} firmato ieri, e ieri il notaio pescava.
+[and] Gli affreschi {vanno|andare} salvati prima dell'inverno.
+[da] Il castello è stato comprato {da|preposizione} una cantante che non sale le scale.
+[da] Il ritratto fu ordinato {dalla|preposizione + articolo} regina, che poi pianse.
+[da] Siamo stati accolti {dal|preposizione + articolo} direttore, dal gatto e dalla polvere.
+[da] La vernice è stata mangiata {dai|preposizione + articolo} topi, che ora brillano.
+[da] La cupola fu progettata {da|preposizione} Brunelleschi, che non spiegò a nessuno come.
+[no] Alla restauratrice {hanno chiesto|(loro) chiedere (passato prossimo)} di aggiungere un gatto: ha detto no.
+[no] {Mi è stata|a me + essere (passato prossimo)} data una spugna, e nessuna istruzione.
+[no] Non {ci hanno|a noi + avere (loro)} detto che il santo era ancora fresco.
+[no] Le {hanno|avere (loro)} offerto un posto agli Uffizi, e lei ha paura dei turisti.
+[no] {Gli è stato|a lui + essere (passato prossimo)} insegnato a dipingere da una zia cieca.
+[no] Vi {è stato|essere (passato prossimo)} spiegato che non si tocca? Anche con il gomito.
+
+### Ripasso
+[67.plur] In questo laboratorio {si riparano|si + riparare} angeli e cornici.
+[67.agg] Quando si è {stanchi|stanco}, si dipinge fuori dal bordo.
+[66.quale] La tecnica {con la quale|preposizione + articolo + quale} lavora è di suo nonno.
+[65.cui] Il quadro {di cui|preposizione + relativo} parli è una finestra.
+[62.prima] Dubito che quel Leonardo {l'abbia dipinto|dipingere, prima + il quadro} Leonardo.
+[55.sup] È il restauro più lungo che si {sia|essere} mai visto: cominciato da suo nonno.
+[33.att] I pennelli {li ho lavati|(io) lavare (passato prossimo) + i pennelli} io, l'acqua è ancora blu.
+[12.gen] {L'|articolo} arte non si mangia, ma questo limone dipinto quasi.
+
+## Parole: L'arte e il restauro
+sotto: Mani ferme e tanta pazienza
+
+### Elenco
+il restauro | restoration | nome | Il verbo è *restaurare*, chi lo fa è *il restauratore, la restauratrice*.
+danneggiare | to damage | verbo | *Il terremoto ha danneggiato la chiesa.* Da *danno*.
+la crepa | crack | nome | Nel muro, nella tela, nel matrimonio.
+la vernice | varnish, paint | nome | *Vernice fresca!* = non sederti su quella panchina.
+la tela | canvas; cloth | nome | *Olio su tela*. *La tela del ragno* = la ragnatela.
+risalire a | to date back to | verbo | *La chiesa risale **al** Trecento.* Ausiliare *essere*.
+il patrimonio | heritage; wealth | nome | *Il patrimonio culturale*. E *costa un patrimonio* = costa moltissimo.
+conservare | to preserve, to keep | verbo | *Conservare un quadro, una lettera, il formaggio*. *I conservanti* sono nel cibo.
+la polvere | dust | nome | *Togliere la polvere = spolverare*. *Caffè in polvere*.
+fragile | fragile | aggettivo | Sui pacchi, e sulle persone.
+il capitale | capital (money) | nome | Attenzione: ***il** capitale* sono i soldi, ***la** capitale* è Roma.
+la facciata | façade, front | nome | *Rifare la facciata*. *È solo facciata* = è solo apparenza.
+
+### Testo: Il santo con i baffi
+Nella chiesa di un paese di duecento abitanti c'era un san Rocco del Seicento, *danneggiato=danneggiare* dall'umidità e coperto di *polvere=la polvere*. || In the church of a village of two hundred people there was a seventeenth-century Saint Roch, damaged by damp and covered in dust.
+Il *restauro=il restauro* costava ventimila euro. Il *capitale=il capitale* della parrocchia era una lotteria. || The restoration cost twenty thousand euros. The parish's capital was a raffle.
+
+Fu scelta la soluzione economica: il quadro venne affidato a Nando, che dipingeva barche. || The cheap option was chosen: the painting was entrusted to Nando, who painted boats.
+Nando chiuse ogni *crepa=la crepa*, passò una mano di *vernice=la vernice* e, già che c'era, aggiunse i baffi. || Nando filled in every crack, applied a coat of varnish and, while he was at it, added a moustache.
+
+La notizia arrivò in città. La soprintendente vide la *tela=la tela* e dovette sedersi. || The news reached the city. The heritage inspector saw the canvas and had to sit down.
+«Il *patrimonio=il patrimonio* va *conservato=conservare*, non truccato» disse. || «Heritage must be preserved, not made up,» she said.
+Un'opera così *fragile* andava toccata solo da mani esperte. || Such a fragile work should only have been touched by expert hands.
+
+Ma quando i baffi furono tolti, sotto ne apparve un altro paio. || But when the moustache was removed, another pair appeared underneath.
+*Risalivano=risalire a* al 1640. Nando, senza saperlo, aveva avuto ragione. || It dated back to 1640. Nando, without knowing it, had been right.
+
+Oggi i pullman si fermano davanti alla *facciata=la facciata*, e san Rocco sorride sotto tutti e due. || Today the coaches stop in front of the façade, and Saint Roch smiles beneath both.
+A Nando è stata offerta una mostra. Ha chiesto se poteva portare le barche. || Nando has been offered an exhibition. He asked if he could bring the boats.
+
+### Scelte
+[risalire a] Il castello risale ___ Medioevo. | al | dal ; nel ; del || *Risalire a* = essere di quell'epoca.
+[la vernice] Attenti, vernice ___! | fresca | fredda ; umida ; nuova || *Vernice fresca* = non è ancora asciutta.
+[il patrimonio] Quell'orologio costa un ___! | patrimonio | matrimonio ; petrolio ; pasticcio || *Costare un patrimonio, una fortuna*. Anche un matrimonio costa, ma non si dice così.
+[il capitale] ___ capitale della ditta è di diecimila euro. | Il | La ; Lo ; L' || ***Il** capitale* = i soldi; ***la** capitale* = la città.
+[la polvere] Devo ___ la polvere dai libri della nonna. | togliere | tagliare ; uscire ; levarsi || *Togliere la polvere*, o *spolverare i libri*.
+[danneggiare] Il temporale ha ___ gravemente il tetto. | danneggiato | dannato ; ferito ; ammalato || Le persone si *feriscono*, le cose si *danneggiano*.
+[la facciata] La sua allegria è solo ___. | facciata | faccia ; cornice ; tetto || *È solo facciata* = fuori è così, dentro no.
+[conservare] Si ___ in frigorifero dopo l'apertura. | conserva | osserva ; riserva ; serve || *Conservare in frigo*, *in luogo fresco e asciutto*.
+[fragile] Sul pacco c'è scritto «___» e il corriere l'ha lanciato. | fragile | debole ; rotto ; delicata || Per i pacchi si scrive *fragile*.
+[la tela] È un olio ___ tela del 1650. | su | di ; in ; per || *Olio su tela, disegno su carta*.
+
+### Frasi
+[il restauro] Dopo {il restauro|the restoration} la Madonna sembra appena tornata dalle vacanze.
+[danneggiare] Un piccione {ha danneggiato|to damage} l'opera, o l'ha completata.
+[la crepa] Dalla {crepa|crack} nel muro entra la musica dei vicini.
+[la vernice] La panchina aveva {la vernice|the paint} fresca, ora ce l'ho io.
+[la tela] Dietro {la tela|the canvas} c'era scritto: «Pagatemi».
+[risalire a] Questo panettone {risale a|to date back to} tre Natali fa.
+[il patrimonio] Le ricette di mia nonna sono {patrimonio|heritage} dell'umanità, dice lei.
+[conservare] {Conserva|to keep} tutti i biglietti del tram, in ordine alfabetico.
+[la polvere] Sotto il letto c'è abbastanza {polvere|dust} per fare un altro gatto.
+[fragile] La pace in famiglia è {fragile|fragile} come il servizio buono.
+[il capitale] Con un {capitale|capital} di trenta euro ha aperto un impero di limonate.
+[la facciata] Hanno dipinto {la facciata|the façade} di rosa: i piccioni si sono trasferiti.
+
+### Riserva
+[il restauro] I {restauri|restorations} finiscono sempre l'anno prossimo.
+[il restauro] La statua è via per {restauro|restoration}, al suo posto c'è Mario.
+[danneggiare] Se {danneggi|to damage} il libro della biblioteca, la signora ti guarda per sempre.
+[danneggiare] L'umidità {danneggia|to damage} i muri e i capelli.
+[la crepa] Ha nascosto {la crepa|the crack} con un poster di delfini.
+[la crepa] Le {crepe|cracks} nel ghiaccio parlano: torna indietro.
+[la vernice] Un po' di {vernice|paint} blu e la vecchia sedia ringiovanisce, io no.
+[la vernice] La nonna ha buttato {la vernice|the varnish}: credeva fosse sciroppo.
+[la tela] Il ragno rifà {la tela|the web} ogni mattina, senza lamentarsi.
+[la tela] Su quella {tela|canvas} enorme c'è un puntino solo. Prezzo a richiesta.
+[risalire a] Le ultime notizie di mio cugino {risalgono a|to date back to} Pasqua.
+[risalire a] La lite {risale al|to date back to} matrimonio del 1987.
+[il patrimonio] Ha speso {un patrimonio|a fortune} in cappelli e ha una testa sola.
+[il patrimonio] Il {patrimonio|wealth} dello zio era un francobollo, ma che francobollo.
+[conservare] {Conservate|(voi) to keep} lo scontrino, il pantalone non durerà.
+[conservare] Le acciughe {si conservano|to keep, to be preserved} sotto sale, le zie sotto lacca.
+[la polvere] Appena tolgo {la polvere|the dust}, lei ritorna con gli amici.
+[la polvere] Ha soffiato via {la polvere|the dust} dalla fisarmonica: scappate.
+[fragile] Attento, sono {fragile|fragile}: ho dormito tre ore.
+[fragile] I ricordi {fragili|fragile} si tengono in scatole di latta.
+[il capitale] Senza {capitale|capital} si comincia piccoli, con capitale si fallisce in grande.
+[il capitale] Ha investito tutto {il capitale|the capital} in ombrelli, e poi quattro mesi di sole.
+[la facciata] Dietro quella {facciata|façade} elegante c'è un solo bagno per nove.
+[la facciata] L'edera ha coperto {la facciata|the façade} e il numero civico.
+
+### Ripasso
+[67.addobbare] {Hanno addobbato|to decorate} l'impalcatura con le luci di Natale.
+[66.in perdita] Il museo è {in perdita|at a loss}, il bar del museo è ricchissimo.
+[60.per un pelo] La statua ha mancato il vescovo {per un pelo|by a hair's breadth}.
+[55.il pennello] Con {un pennello|a brush} di tre peli ha rifatto le ciglia della Madonna.
+[53.l'indizio] L'unico {indizio|clue} sull'autore è un'impronta di sugo.
+[41.gelare] Nella chiesa si {gela|to freeze}, anche i santi hanno la sciarpa.

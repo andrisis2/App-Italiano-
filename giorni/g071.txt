@@ -1,0 +1,202 @@
+# Giorno 71
+img: moka
+minuti: 30
+
+## Grammatica: Dopo aver letto, finita la cena
+sotto: Infinito passato e participio da solo
+
+### Regola
+### L'infinito passato
+*Avere* o *essere* + participio: ***aver letto, essere uscita***. Per una cosa **già successa**:
+
+- ***Dopo aver letto** il libro, l'ho regalato.* Mai ~~dopo leggere~~, come «después de leer».
+- ***Dopo essere uscita**, ha riletto il messaggio.* (*essere*: accordo)
+- *Scusa **per non averti chiamato**.* — *Grazie **di essere venuti**.*
+- *Credo **di averlo** già **visto**.*
+
+Con *prima di* e *senza*, invece, basta l'infinito semplice: ***prima di leggere**, **senza parlare***. Ma: *è uscito **senza aver pagato***.
+
+Due persone diverse? Niente infinito: ***dopo che** lui ha letto, l'ho letto anch'io*.
+---
+### Il participio da solo
+***Finita la cena**, siamo usciti* = dopo che la cena è finita. È elegante e breve:
+
+- Con *avere*: si accorda con l'**oggetto**: ***Letta la lettera**, scoppiò a ridere.*
+- Con *essere*: si accorda con il **soggetto**: ***Arrivata** a casa, ho aperto il libro.*
+- *Appena* e *una volta* aiutano: ***Appena arrivata, una volta finito** il lavoro…*
+- I pronomi si attaccano: ***Vistolo**, è scappata.*
+
+> Formule: ***detto fatto, tutto sommato, dato che, visto che, a parte gli scherzi, detto questo***.
+---
+### L'infinito dopo un nome o un aggettivo
+| | |
+|---|---|
+| ***da** + infinito* | *un libro **da leggere**, facile **da capire*** |
+| ***a** + infinito* | *sono stata la prima **ad arrivare**, pronta **a partire*** |
+| ***di** + infinito* | *la voglia **di leggere**, stanca **di aspettare*** |
+
+*È facile capire*, senza *da*, quando non c'è un nome prima: *È facile **capire** questo libro* / *Questo libro è facile **da capire***.
+
+### Punti
+dopo: *Dopo* + infinito **passato**: *dopo aver letto, dopo essere uscita*.
+per: *Scusa per, grazie di, credo di* + infinito **passato** se è già successo.
+part: Participio da solo: si accorda con l'oggetto, o con il soggetto se vuole *essere*.
+pronp: I pronomi si attaccano: *vistolo, dopo averla letta*.
+prima: *Prima di, senza* + infinito semplice.
+nome: Dopo nomi e aggettivi: ***da** leggere, il primo **ad** arrivare, voglia **di** leggere*.
+
+### Frasi
+[dopo] Dopo {aver letto/avere letto|leggere} quel giallo, sospetto anche del mio pesce.
+[part] {Finito|finire} il libro, l'ho ricominciato: non avevo capito chi era Mario.
+[per] Scusa per {aver sottolineato/avere sottolineato|sottolineare} il tuo libro. A penna. Rossa.
+[nome] È un libro facile {da} aprire e difficile da chiudere.
+[prima] È uscito dalla libreria senza {comprare|comprare} niente: chiamate un medico.
+[dopo] Dopo {essere arrivata|arrivare (lei)} a pagina dieci, dormiva già.
+[part] {Chiusa|chiudere} la biblioteca, i personaggi escono a fumare.
+[pronp] Ho perso il romanzo dopo {averlo finito|finire + il romanzo}, per fortuna.
+[nome] Mia zia è sempre la prima {a/ad} dire come finisce.
+[per] Credo di {aver prestato/avere prestato|prestare, prima} quel libro a uno che ora vive in Cile.
+[part] {Lette|leggere} le ultime parole, ha pianto e ha chiesto la pizza.
+[prima] Prima di {prestare|prestare} un libro, scrivici il tuo nome, l'indirizzo e una minaccia.
+[pronp] L'autore era al bar. {Salutatolo|salutare (participio) + l'autore}, gli ho chiesto un autografo: era il barista.
+[nome] Non ho più voglia {di} aspettare il film, leggo il libro.
+[dopo] Dopo {essersi seduti|sedersi (loro)}, hanno aperto lo stesso libro alla stessa pagina.
+[per] Grazie di {essere venuti/essere venute|venire (voi)} alla presentazione, tutti e tre.
+
+### Riserva
+[dopo] Dopo {aver scritto/avere scritto|scrivere} il primo capitolo, ha dormito due anni.
+[dopo] Dopo {essere caduto|cadere (lui)} dalla scala della biblioteca, legge solo gli scaffali bassi.
+[dopo] Dopo {aver visto/avere visto|vedere} il film, difende il libro come una madre.
+[dopo] Dopo {esserci innamorate/esserci innamorati|innamorarsi (noi)} dello stesso personaggio, non ci parliamo più.
+[dopo] Dopo {aver comprato/avere comprato|comprare} quaranta libri, ha comprato finalmente uno scaffale. Ci tiene le scarpe.
+[per] Mi pento di {aver letto/avere letto|leggere, prima} l'ultima pagina per prima.
+[per] È stata premiata per {aver scritto/avere scritto|scrivere, prima} la poesia più corta: «Ah».
+[per] Si vanta di {non aver mai finito/non avere mai finito|non + mai + finire, prima} un russo. Un romanzo russo.
+[per] Pensavamo di {aver capito/avere capito|capire, prima} il finale, poi c'erano altre cento pagine.
+[per] Ti ringrazio di {avermi svegliata/avermi svegliato|svegliare, prima + me} prima della fine della conferenza.
+[part] {Spenta|spegnere} la luce, ha continuato a leggere con la torcia del telefono.
+[part] {Partiti|partire} gli ospiti, il nonno è uscito dall'armadio con il suo romanzo.
+[part] Una volta {trovati|trovare} gli occhiali, ha perso il libro.
+[part] {Tornata|tornare (lei)} dalle vacanze, aveva più sabbia che pagine.
+[part] {Bevuto|bere} il tè, la scrittrice uccide sempre qualcuno. Sulla carta.
+[pronp] La lettera? Dopo {averla letta|leggere + la lettera}, l'ha mangiata.
+[pronp] I fumetti li ha regalati dopo {averli imparati|imparare + i fumetti} a memoria.
+[pronp] Cercava la chiave da giorni. {Trovatala|trovare (participio) + la chiave}, ha dimenticato che cosa apriva.
+[pronp] Le tue poesie? Credo di {averle usate|usare, prima + le poesie} per accendere il camino. Per errore.
+[pronp] Dopo {avergli parlato|parlare + a lui}, lo scrittore mi è sembrato più corto.
+[prima] Non giudicare un libro prima di {averlo aperto/aprirlo|aprire + il libro}.
+[prima] Legge camminando, senza {guardare|guardare} né i pali né i gradini.
+[prima] Prima di {diventare|diventare} famosa, scriveva gli oroscopi e indovinava.
+[prima] Ha riso per tutta la lettura senza {capire|capire} che era una tragedia.
+[prima] Lavati le mani prima di {toccare|toccare} quel manoscritto, sai di acciuga.
+[nome] Ho una montagna di libri {da} leggere e un gatto da spostare.
+[nome] Sei stato l'unico {a/ad} ridere al funerale del protagonista.
+[nome] È un autore difficile {da} capire, soprattutto quando parla.
+[nome] Ha il coraggio {di} chiudere un libro noioso: la ammiro.
+[nome] Siamo pronti {a} tutto, anche a una trilogia.
+[nome] I suoi libri sono belli {da} vedere, li ha ordinati per colore.
+
+### Ripasso
+[70.pur] Pur non {sapendo|sapere} il russo, piange nei punti giusti.
+[70.no] Ho incontrato un uomo {che leggeva|leggere (lui)} in bicicletta. Brevemente.
+[69.fare] Quel libro mi {ha fatto piangere|fare + piangere (passato prossimo)} in metropolitana, e mi hanno dato un euro.
+[68.da] La poesia fu scritta {da|preposizione} un gatto? No, da un poeta molto pigro.
+[66.ilcui] È un autore {i cui|articolo + cui} personaggi mangiano sempre.
+[57.dopo] Speravo che il romanzo {sarebbe finito|finire, dopo} bene. Ingenua: era russo.
+[54.reg] Non credo che la nonna {legga|leggere} solo libri di cucina.
+[50.non] So che il libro {è|essere} lungo, ma anche l'inverno.
+
+## Parole: I libri
+sotto: Comprare libri e leggerli sono due passatempi diversi
+
+### Elenco
+il romanzo | novel | nome | Falso amico: «novel» non è *la novella*, che è un racconto breve.
+la scrittrice | (woman) writer | nome | *Lo scrittore, la scrittrice*.
+il capitolo | chapter | nome | *Un capitolo chiuso* = una storia finita.
+il protagonista | main character | nome | *Il protagonista, la protagonista*. Gli altri sono *personaggi*.
+divorare | to devour | verbo | *Divorare un libro, un panino*. In spagnolo «devorar».
+la copertina | cover | nome | *Non giudicare un libro dalla copertina*. La *coperta* è quella del letto.
+il segnalibro | bookmark | nome | Un biglietto del treno, uno scontrino, una fetta di prosciutto.
+avvincente | gripping | aggettivo | Un libro che non riesci a chiudere.
+sottolineare | to underline; to stress | verbo | *Sottolineare una frase*. *Vorrei sottolineare che…* = dire con forza.
+ambientato | set (in a place, a time) | aggettivo | *Un romanzo ambientato **a** Trieste, **nel** Settecento*.
+il lettore | reader | nome | *La lettrice*. Anche una macchina: *il lettore DVD*.
+la biblioteca | library | nome | Falso amico! In *libreria* si compra, in *biblioteca* si prende in prestito.
+
+### Testo: La lavandaia di Trieste ★★★★☆
+Finito il libro alle tre di notte, ho aperto il frigorifero e ho pianto davanti a uno yogurt. || Having finished the book at three in the morning, I opened the fridge and cried in front of a yoghurt.
+Questo è il mio giudizio. Il resto è un dettaglio. || That is my verdict. The rest is detail.
+
+Il primo *romanzo=il romanzo* di Livia Morandin è *ambientato* in un lavatoio, nel 1913. || Livia Morandin's first novel is set in a wash house, in 1913.
+La *protagonista=il protagonista*, Zora, lava le lenzuola dei ricchi e, leggendo le macchie, scopre tutto. || The main character, Zora, washes rich people's sheets and, by reading the stains, discovers everything.
+Dopo aver trovato una lettera in una tasca, dovrà scegliere tra il silenzio e la verità. || After finding a letter in a pocket, she'll have to choose between silence and truth.
+
+Che cosa funziona? La lingua, pulita come un lenzuolo. || What works? The language, clean as a sheet.
+La *scrittrice=la scrittrice* non spiega mai, e il *lettore=il lettore* ringrazia. *Ho sottolineato=sottolineare* mezzo libro. || The writer never explains, and the reader is grateful. I underlined half the book.
+
+Che cosa non funziona? Il *capitolo=il capitolo* sette: trenta pagine sul sapone. || What doesn't work? Chapter seven: thirty pages on soap.
+E la *copertina=la copertina*, con una donna di spalle. Un'altra. || And the cover, with a woman seen from behind. Another one.
+
+Storia *avvincente*, da leggere in vasca. || A gripping story, to be read in the bath.
+L'*ho divorato=divorare* in due sere, senza *segnalibro=il segnalibro*: non mi è servito. || I devoured it in two evenings, without a bookmark: I didn't need one.
+L'ho preso in *biblioteca=la biblioteca*, e adesso lo compro. Non c'è complimento più grande. || I borrowed it from the library, and now I'm buying it. There's no greater compliment.
+
+### Scelte
+[la biblioteca] Ho ___ il libro in biblioteca. | preso in prestito | prestato ; comprato ; imprestato || In *biblioteca* si *prende in prestito*. *Prestare* = dare.
+[ambientato] Un film ambientato ___ Medioevo. | nel | al ; in ; del || *Ambientato **nel** Medioevo, **a** Trieste, **in** Sicilia*.
+[la copertina] Non giudicare un libro dalla ___! | copertina | coperta ; copertura ; coperto || *La coperta* sul letto, *la copertura* del telefono, *il coperto* al ristorante.
+[sottolineare] Vorrei ___ che non è colpa mia. | sottolineare | sottovalutare ; sottomettere ; sotterrare || *Sottolineare* = dire con forza. *Sottovalutare* = dare poca importanza.
+[il capitolo] Con lui è un capitolo ___. Buttata anche la spazzola. | chiuso | finale ; spento ; terminale || *Un capitolo chiuso*.
+[il protagonista] Nel film il protagonista è un ___ con tre dita. | personaggio | personale ; persone ; personalità || *Un personaggio* è in un libro. *La persona* è vera e femminile.
+[divorare] Ho ___ il libro in una notte. | divorato | diviso ; divorziato ; deviato || *Divorziare* capita ai mariti, non ai libri.
+[il romanzo] Ha scritto un romanzo ___, pieno di baci. | rosa | rosso ; rosato ; romano || *Romanzo rosa* = d'amore. *Giallo* = con un delitto. *Nero* o *noir* = ancora più scuro.
+[avvincente] La storia è così ___ che ho saltato la cena. | avvincente | vincente ; avvilente ; vincolante || *Avvincente* ti lega alla pagina. *Vincente* = che vince.
+[il lettore] Il giornale ha perso metà dei ___. | lettori | letti ; leggii ; lettere || *Il lettore, la lettrice*.
+
+### Frasi
+[il romanzo] Sta scrivendo {un romanzo|a novel} dal 1999, è arrivata alla dedica.
+[la scrittrice] La {scrittrice|(woman) writer} firma le copie con la sinistra, per sorpresa.
+[il capitolo] Nell'ultimo {capitolo|chapter} muore solo la pianta.
+[il protagonista] Il {protagonista|main character} non ha nome, ma ha fame.
+[divorare] I tarli {hanno divorato|to devour} l'enciclopedia fino alla M.
+[la copertina] Sulla {copertina|cover} c'è un faro, dentro nemmeno un mare.
+[il segnalibro] Usa una sardina come {segnalibro|bookmark}: vietato l'ingresso in biblioteca.
+[avvincente] Il manuale della lavatrice è meno {avvincente|gripping} del previsto.
+[sottolineare] {Sottolinea|to underline} tutto, quindi non sottolinea niente.
+[ambientato] Un giallo {ambientato|set} in un convento, con dodici suore e un alibi.
+[il lettore] Ogni {lettore|reader} trova il suo libro, a volte in treno, dimenticato.
+[la biblioteca] In {biblioteca|library} il silenzio è gratis, come il riscaldamento.
+
+### Riserva
+[il romanzo] La sua vita è {un romanzo|a novel}, purtroppo a puntate.
+[il romanzo] Ho comprato {un romanzo|a novel} di mille pagine per alzare il monitor.
+[la scrittrice] La mia vicina è {scrittrice|(woman) writer}: finisco sempre nei suoi libri, e muoio.
+[la scrittrice] Le {scrittrici|(women) writers} dell'Ottocento firmavano spesso con un nome da uomo.
+[il capitolo] Un {capitolo|chapter} e poi dormo. Sono le quattro.
+[il capitolo] Nel primo {capitolo|chapter} piove, nel secondo pure, nel terzo affogano.
+[il protagonista] Tutti amano {il protagonista|the main character}, io preferisco il suo mulo.
+[il protagonista] La {protagonista|main character} ha la mia età e il triplo dell'energia.
+[divorare] {Divora|to devour} fumetti e biscotti, nello stesso letto.
+[divorare] Le capre {divorano|to devour} il giardino e poi chiedono il bis.
+[la copertina] Ha scelto il libro per {la copertina|the cover} e il marito per i calzini.
+[la copertina] Il gatto è finito sulla {copertina|cover} di una rivista, ora non saluta.
+[il segnalibro] La nonna mi ha fatto {un segnalibro|a bookmark} all'uncinetto, più grande del libro.
+[il segnalibro] Ho trovato {un segnalibro|a bookmark} con scritto: «Fermati, è l'assassino».
+[avvincente] Una partita {avvincente|gripping}: zero a zero, ma che nuvole.
+[avvincente] Con la sua voce anche l'elenco del telefono è {avvincente|gripping}.
+[sottolineare] Vorrei {sottolineare|to stress} che la torta l'ho portata io.
+[sottolineare] {Ha sottolineato|to underline} «ti amo» con la penna rossa, da insegnante.
+[ambientato] È una commedia {ambientata|set} in un ascensore, dura quattro piani.
+[ambientato] I suoi sogni sono tutti {ambientati|set} alla stazione di Bologna.
+[il lettore] I {lettori|readers} hanno scritto in cento: «Non uccida il cane».
+[il lettore] Un {lettore|reader} attento ha trovato sei errori e un pelo.
+[la biblioteca] La {biblioteca|library} del nonno profuma di pipa e di segreti.
+[la biblioteca] Devo restituire un libro alla {biblioteca|library}: ha trentadue anni di ritardo.
+
+### Ripasso
+[69.la treccia] Rapunzel aveva {una treccia|a plait}, io ho un citofono.
+[66.rischiare] {Ha rischiato|to risk} tutto per salvare i libri dall'alluvione, e ha salvato le ricette.
+[62.condividere] {Condividiamo|to share} il libro: tu leggi le pagine pari, io le dispari.
+[58.il titolo] Il {titolo|title} è bellissimo, peccato che dopo ci sia il libro.
+[53.il colpevole] Il {colpevole|culprit} è il traduttore, sempre.
+[47.la trama] La {trama|plot} si riassume così: lei parte, lui resta, il cane decide.

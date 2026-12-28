@@ -1,0 +1,195 @@
+# Giorno 72
+img: venaria
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: La nona tappa: le frasi lunghe
+
+### Regola
+### I relativi, in quattro righe
+| | |
+|---|---|
+| ***che*** | senza preposizione: *il contratto **che** ho firmato* |
+| preposizione + ***cui*** (o *il quale*) | *il motivo **per cui** chiamo* |
+| ***il cui, la cui, i cui, le cui*** | possesso: *una ditta **la cui** sede è a Lodi* |
+| ***chi, quello che, il che*** | chiunque · la cosa che · e questo |
+
+---
+### Quando non dici chi
+- ***Si*** *paga la bolletta, **si** pag**ano** le bollette, **ci si** arrabbia, **si è** stanch**i***
+- ***È stato** pagato, **viene** pagato, **va** pagato* (= deve)
+- ***Fare** + infinito*: *faccio **controllare** il contatore, mi sono fatta **richiamare***
+---
+### Le frasi corte
+| Lunga | Corta |
+|---|---|
+| *mentre uscivo* | ***uscendo*** |
+| *anche se lo so* | ***pur sapendolo*** |
+| *dopo che ho letto* | ***dopo aver letto*** |
+| *dopo che ho letto la lettera* | ***letta la lettera*** |
+| *siccome ero arrivata tardi* | ***essendo arrivata** tardi* |
+
+> Funzionano solo con **lo stesso soggetto**. L'unica che ne accetta due è il participio: ***Partito lui**, siamo stati meglio.*
+
+### Punti
+rel: *Che* senza preposizione; preposizione + *cui*.
+cui: *Il cui, la cui, i cui, le cui*; *chi, quello che, il che*.
+si: *Si* + verbo che si accorda; *ci si*; aggettivo plurale.
+pass: *È stato fatto, viene fatto, va fatto*.
+fare: *Fare, farsi, lasciare* + **infinito**.
+corte: Gerundio, *dopo aver…*, participio da solo.
+
+### Frasi
+[rel] Il numero {che} ho chiamato è quello di una pizzeria, ma sono stati gentilissimi.
+[si] Con questa voce registrata {ci si|si + addormentarsi: … addormenta} addormenta subito.
+[pass] La lettera {va|andare} spedita entro venerdì, o entro il venerdì dopo, dipende.
+[cui] Ho un contratto {le cui|articolo + cui} pagine scritte in piccolo parlano di mia madre.
+[fare] Ho {fatto controllare|fare + controllare (participio + infinito)} il contatore: girava per amore.
+[corte] Dopo {aver aspettato/avere aspettato|aspettare} quaranta minuti, so a memoria Vivaldi.
+[rel] La signorina {con cui|preposizione + relativo} ho parlato si chiamava «premi due».
+[pass] Le bollette {sono state|essere (passato prossimo)} mandate al vecchio indirizzo, dove vive un tacchino.
+[corte] Pur {pagando|pagare} ogni mese, risulto morta dal 2019.
+[si] In questa casa {si pagano|si + pagare} più bollette che caffè.
+[cui] {Chi} firma senza leggere merita il materasso che arriva.
+[fare] {Lasciatemi|(voi) lasciare + me} parlare con una persona vera, con un cuore e un cognome.
+[corte] {Firmati|firmare} i documenti, abbiamo festeggiato al buio: non c'era la luce.
+[cui] Mi hanno richiamata dopo due minuti, {il che|e questo fatto} mi ha quasi commossa.
+[pass] In questo ufficio il cliente {viene|venire} accolto da una pianta di plastica.
+[fare] Mi sono {fatta/fatto|fare} mandare tutto per iscritto, anche le scuse.
+
+### Riserva
+[rel] L'offerta {di cui|preposizione + relativo} parlava non esiste, ma la voce era bella.
+[rel] La ditta {a cui|preposizione + relativo} ho scritto risponde solo in poesia.
+[rel] Il signore {che} legge i contatori conosce tutti i cani per nome.
+[rel] Il motivo {per cui|preposizione + relativo} telefono? Dopo un'ora non me lo ricordo.
+[rel] Il giorno {in cui|preposizione + relativo} hanno tagliato la luce, abbiamo scoperto le stelle.
+[cui] È un'azienda {il cui|articolo + cui} numero verde è sempre rosso.
+[cui] Non trovo {quello che/ciò che/quel che|la cosa che} cercavo, però ho trovato la garanzia del tostapane.
+[cui] Ho un vicino {la cui|articolo + cui} bolletta è di sei euro: vive con le candele o con noi?
+[cui] Ringrazio {chi} ha inventato il tasto «parla con un operatore», ovunque sia nascosto.
+[cui] Hanno rimborsato tutto e subito, {il che|e questo fatto} non è normale.
+[si] Quando si è {arrabbiati|arrabbiato}, si parla benissimo la lingua degli altri.
+[si] I contratti {si leggono|si + leggere} due volte: prima e dopo il disastro.
+[si] {Si parla|si + parlare} con una macchina, si litiga con una macchina, si chiede scusa a una macchina.
+[si] Ieri {si è risparmiato|si + risparmiare} sul gas: insalata, gelato e tre maglioni.
+[si] Al buio {ci si conosce|si + conoscersi} meglio, o si inciampa di più.
+[pass] Il reclamo {è stato|essere (passato prossimo)} ricevuto, letto e usato per un aereo di carta.
+[pass] Le domande {vengono|venire} esaminate in ordine di simpatia.
+[pass] I vecchi apparecchi {vanno|andare} restituiti nella scatola originale, che nessuno ha mai.
+[pass] Domani la linea {verrà|venire (futuro)} riparata, così dicevano anche a Pasqua.
+[pass] Il tecnico {è stato morso|mordere (passivo, passato prossimo)} dal criceto, che ora è una leggenda.
+[fare] Il tecnico mi ha {fatto spostare|fare + spostare (participio + infinito)} il frigorifero e poi ha detto «non è qui».
+[fare] {Fatti|(tu, imperativo) farsi} dare il nome di chi risponde, e il segno zodiacale.
+[fare] Quella musichetta {fa impazzire|fare + impazzire} anche il pappagallo.
+[fare] Non {lasciare|(tu) lasciare} vincere la voce registrata: premi zero e resisti.
+[fare] Gli {hanno fatto|(loro) fare (passato prossimo)} firmare una cosa e adesso ha tre linee e un'enciclopedia.
+[corte] {Avendo cambiato|cambiare (al passato)} gestore quattro volte, conosce tutti gli operatori.
+[corte] {Leggendo|leggere} bene, ho capito che pago la luce del campanile.
+[corte] Dopo {essermi lamentata/essermi lamentato|lamentarsi (io)} ho ricevuto un ombrello.
+[corte] {Arrivata|arrivare} la bolletta, il nonno ha spento anche il gatto.
+[corte] Pur {essendo|essere} gentile, l'operatore non sa dove sia la Sardegna.
+
+### Ripasso
+[71.nome] Sono stata l'unica {a/ad} leggere le condizioni, e ora ho paura.
+[70.modo] {Chiudendo|chiudere} le finestre si risparmia, dicono dal mare.
+[69.che] Lasci che Le {spieghi|(io) spiegare} l'offerta. Non ho scelta, è registrata.
+[67.pron] Il gas? {Lo si|il gas + si} chiude prima di partire, poi si torna indietro a controllare.
+[62.ind] Mi chiedo dove {finiscano/finiscono|finire} tutti i miei reclami.
+[60.cons] Se avessi letto bene, {non avrei comprato|non + (io) comprare} una lavastoviglie a pedali.
+[48.fut] Quando avrò finito di compilare, {sarò|(io) essere} in pensione.
+[39.manc] Mi {sono bastate|bastare (passato prossimo)} due bollette per amare le candele.
+
+## Parole: Bollette e contratti
+sotto: Per parlare con un operatore, prema nove
+
+### Elenco
+il contratto | contract | nome | *Firmare un contratto*. Da leggere, soprattutto quando è scritto in piccolo.
+il gestore | (phone, energy) provider | nome | *Cambiare gestore*. Viene da *gestire*.
+il consumo | consumption | nome | *I consumi di luce e gas*. Il verbo è *consumare*.
+il contatore | meter | nome | Conta la luce, il gas, l'acqua. *Leggere il contatore*.
+la penale | penalty (fee) | nome | I soldi che paghi se lasci un contratto prima della fine.
+la disdetta | cancellation (of a contract) | nome | *Dare la disdetta* = chiudere il contratto. Viene da *disdire*.
+l'operatore | operator, call-centre agent | nome | *Parlare con un operatore*: il sogno di tutti.
+restare in attesa | to hold (on the phone) | espressione | *Resti in attesa per non perdere la priorità acquisita.* Lo sanno tutti a memoria.
+il rimborso | refund | nome | *Chiedere un rimborso, essere rimborsati*.
+la clausola | clause | nome | La riga piccola che cambia tutto.
+la tariffa | rate, tariff | nome | *La tariffa notturna* costa meno.
+attivare | to activate | verbo | *Attivare un servizio, una carta*. Il contrario è *disattivare*.
+
+### Testo: La Sua chiamata è importante per noi
+@Voce registrata: Per una nuova offerta, prema uno. Per *attivare* un servizio, prema due. Per piangere, *resti in attesa=restare in attesa*. || For a new offer, press one. To activate a service, press two. To cry, please hold.
+@Cliente: Ha detto «piangere»? || Did it say «cry»?
+
+Trentotto minuti di Vivaldi. || Thirty-eight minutes of Vivaldi.
+@Operatore: Buongiorno, sono Fulvio. Posso avere il codice cliente? || Good morning, my name is Fulvio. May I have your customer number?
+@Cliente: Un *operatore=l'operatore* umano! Aspetti, mi siedo. Vorrei dare la *disdetta=la disdetta*. || A human agent! Wait, let me sit down. I'd like to cancel my contract.
+@Operatore: Mi dispiace molto. Posso chiederLe il motivo per cui ci lascia? || I'm very sorry. May I ask why you're leaving us?
+@Cliente: Vivo sola con un canarino e il mio *consumo=il consumo* è quello di uno stadio. || I live alone with a canary and my consumption is that of a stadium.
+@Operatore: Ha fatto leggere il *contatore=il contatore*? || Have you had the meter read?
+@Cliente: Sì. È quello del mio vicino, che coltiva orchidee. Il mio è spento. || Yes. It's my neighbour's, and he grows orchids. Mine is off.
+@Operatore: Capisco. Però nel *contratto=il contratto*, *clausola=la clausola* ventisei, c'è una *penale=la penale* di novanta euro. || I see. However, in the contract, clause twenty-six, there's a penalty of ninety euros.
+@Cliente: E nella mia clausola c'è un avvocato. || And in my clause there's a lawyer.
+@Operatore: Un attimo. Ecco: possiamo farLe avere un *rimborso=il rimborso* di quattrocento euro e una nuova *tariffa=la tariffa*. || One moment. Here we are: we can get you a refund of four hundred euros and a new rate.
+@Cliente: E il canarino? || And the canary?
+@Operatore: Luce gratis fino a Natale. Resta con noi? || Free electricity until Christmas. Will you stay with us?
+@Cliente: Fulvio, Lei è il miglior *gestore=il gestore* che io abbia mai avuto. || Fulvio, you're the best provider I've ever had.
+
+### Scelte
+[restare in attesa] La preghiamo di restare ___ attesa. | in | a ; nell' ; di || *Restare in attesa, in linea*: senza articolo.
+[la disdetta] Per chiudere il contratto bisogna ___ la disdetta. | dare | mettere ; prendere ; tenere || *Dare la disdetta*, un mese prima.
+[il contatore] È passato il tecnico a leggere il ___ del gas. | contatore | contante ; contabile ; contagocce || *I contanti* sono i soldi, *il contabile* tiene i conti.
+[la tariffa] Lava di notte: la tariffa è più ___. | bassa | corta ; piccola ; povera || *Un prezzo basso, una tariffa bassa, uno stipendio basso*.
+[il rimborso] Ha ___ un rimborso perché il divano aveva tre gambe. | chiesto | pregato ; risposto ; convinto || *Chiedere un rimborso*. *Pregare* qualcuno **di** fare qualcosa.
+[la penale] Se disdici prima, paghi una ___. | penale | pena ; penna ; penisola || *La penale* sono soldi; *la pena* è la prigione, o la compassione.
+[il contratto] Il contratto ___ a dicembre: ricordati di rinnovarlo. | scade | cade ; scappa ; scende || *Scadere*: i contratti, i documenti, lo yogurt.
+[attivare] La carta è nuova, bisogna ancora ___. | attivarla | attirarla ; attuarla ; arrivarla || *Attirare* l'attenzione, *attuare* un piano, *attivare* una carta.
+[il gestore] Con il nuovo ___ risparmio, ma il telefono prende solo sul balcone. | gestore | gesto ; digestivo ; gestante || *Il gesto* si fa con le mani. *Il digestivo* si beve.
+[il consumo] Per ridurre i ___, spegni la luce quando esci. | consumi | consumati ; costumi ; consensi || *Ridurre i consumi*. *I costumi* sono le tradizioni, o quelli da bagno.
+
+### Frasi
+[il contratto] Il {contratto|contract} dice «per sempre», mio marito no.
+[il gestore] Ha cambiato {gestore|(energy) provider} e la lampada fa la stessa luce.
+[il consumo] Il {consumo|consumption} di caffè in ufficio è salito con le riunioni.
+[il contatore] Il {contatore|meter} corre, noi siamo fermi al buio.
+[la penale] Per uscire dalla palestra c'è {una penale|a penalty}, per entrarci basta una colpa.
+[la disdetta] Ho mandato {la disdetta|the cancellation} per posta, a cavallo, ed è arrivata prima.
+[l'operatore] L'{operatore|(call-centre) agent} mi ha raccontato il suo divorzio, ho risolto io.
+[restare in attesa] {Sono rimasta in attesa/Sono rimasto in attesa|to hold (on the phone)} così a lungo che ho finito un maglione.
+[il rimborso] Il {rimborso|refund} è arrivato: tre euro e nove centesimi di giustizia.
+[la clausola] In fondo c'è {una clausola|a clause} sui diritti del pappagallo.
+[la tariffa] Con {la tariffa|the rate} notturna la nonna stira all'una.
+[attivare] {Hanno attivato|to activate} l'allarme e nessuno conosce il codice.
+
+### Riserva
+[il contratto] Senza {contratto|contract} non dormo, con il contratto nemmeno.
+[il contratto] Ha firmato {il contratto|the contract} con la penna del fratello, che ora è il proprietario.
+[il gestore] Il {gestore|provider} mi scrive più di mia madre.
+[il gestore] Ogni {gestore|provider} promette il cielo e poi non c'è campo.
+[il consumo] Il nostro {consumo|consumption} d'acqua dipende dal numero di adolescenti.
+[il consumo] Bisogna ridurre {i consumi|consumption (plural)}, ma chi lo dice al forno?
+[il contatore] Il {contatore|meter} è dietro il quadro, dietro l'armadio, dietro la zia.
+[il contatore] Leggi {il contatore|the meter} e scrivi il numero, non un commento.
+[la penale] La {penale|penalty} costa più del telefono, il telefono più della macchina.
+[la penale] Ha pagato {la penale|the penalty} con le monetine, contandole ad alta voce.
+[la disdetta] Dopo {la disdetta|the cancellation} ti chiamano tutti, nessuno prima.
+[la disdetta] Il coro ha ricevuto {la disdetta|the cancellation} della sala: canterà in ascensore.
+[l'operatore] «Parlo con {un operatore|an agent}?» «No, con la sorella, lui è in bagno.»
+[l'operatore] Gli {operatori|agents} hanno la voce calda e le mani legate.
+[restare in attesa] {Restate in attesa|(voi) to hold}: siete i primi quarantesimi.
+[restare in attesa] Il gatto {resta in attesa|to wait, to hold} davanti al frigo, senza musica.
+[il rimborso] Voglio {un rimborso|a refund}: il mago era visibile.
+[il rimborso] Le hanno dato {il rimborso|the refund} in buoni per l'acquario.
+[la clausola] La {clausola|clause} nove annulla le altre otto, e se stessa.
+[la clausola] Nel testamento c'è {una clausola|a clause}: la casa a chi sopporta il gallo.
+[la tariffa] La {tariffa|rate} del taxi sale mentre l'autista racconta.
+[la tariffa] Per gli over novanta c'è {una tariffa|a rate} speciale, il nonno si finge vecchio.
+[attivare] Prima {attiva|(tu) to activate} la carta, poi piangi alla cassa.
+[attivare] Il sensore {si attiva|to activate, to go off} con ogni zanzara.
+
+### Ripasso
+[71.sottolineare] {Ho sottolineato|to underline} le righe strane: tutto giallo.
+[66.la fattura] La {fattura|invoice} è intestata a un certo «Gentile».
+[65.il regolamento] Il {regolamento|rules (singular)} dice che i fantasmi pagano la metà.
+[64.bruciare] {È bruciata|to burn} la lampadina, e con lei la nostra ultima speranza.
+[59.la bolletta] La {bolletta|bill (gas, electricity)} del gas profuma di minaccia.
+[44.sollecitare] {Ho sollecitato|to chase up} una risposta tre volte, alla quarta cantando.
