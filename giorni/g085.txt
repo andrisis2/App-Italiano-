@@ -1,0 +1,195 @@
+# Giorno 85
+img: sanpietro
+minuti: 30
+
+## Grammatica: Bellezza, scelta, crescita
+sotto: Fare un nome da un verbo o da un aggettivo
+
+### Regola
+### Dagli aggettivi
+| | |
+|---|---|
+| ***-ezza*** | *bello → **bellezza**, triste → tristezza, dolce → dolcezza* |
+| ***-ità*** | *felice → **felicità**, capace → capacità, vero → verità* (plurale uguale) |
+| ***-anza, -enza*** | *elegante → eleganz**a**, paziente → pazienz**a*** |
+| ***-ia*** | *allegro → allegr**ia**, geloso → gelos**ia*** |
+
+Tutti **femminili**. In spagnolo «belleza, felicidad, elegancia».
+---
+### Dai verbi: con un suffisso
+| | |
+|---|---|
+| ***-zione, -sione*** (f.) | *costruire → **la costruzione**, decidere → la decisione, discutere → la discussione* |
+| ***-mento*** (m.) | *cambiare → **il cambiamento**, insegnare → l'insegnamento* |
+| ***-ura*** (f.) | *leggere → **la lettura**, scrivere → la scrittura, chiudere → la chiusura* |
+
+---
+### Dai verbi: corti corti
+- **Come il participio**, al femminile: *la **scelta**, la **scoperta**, la **nascita**, la **crescita**, la **perdita**, la **vendita**, la **risposta**, la **promessa***
+- **Senza niente**, spesso maschili: *arrivare → **l'arrivo**, ritornare → il ritorno, acquistare → l'acquisto, iniziare → l'inizio*; femminili: *la **prova**, la **conferma**, la **modifica***
+
+> Il genere cambia dallo spagnolo: «la sangre, la leche, la sal, la miel» = ***il** sangue, **il** latte, **il** sale, **il** miele*; e «la flor» = ***il** fiore*. I nomi in *-ore* sono maschili.
+
+### Punti
+ezza: ***-ezza, -ità***: *bellezza, felicità*.
+anza: ***-anza, -enza, -ia***: *eleganza, pazienza, allegria*.
+zione: ***-zione, -sione***, femminili: *la costruzione, la decisione*.
+mento: ***-mento***, maschile: *il cambiamento*; ***-ura***, femminile: *la lettura*.
+ta: Come il participio: *la scelta, la nascita, la perdita*.
+breve: Cortissimi: *l'arrivo, il ritorno, l'acquisto*.
+
+### Frasi
+[ezza] La {bellezza|bello} della statua ha fatto cadere il vassoio a tre camerieri.
+[zione] La {costruzione|costruire} della cupola è durata più di molti papi.
+[ta] La {scelta|scegliere} del marmo ha richiesto due anni e un mulo filosofo.
+[mento] Il {cambiamento|cambiare} di stile si vede dal naso: prima piatto, poi arrogante.
+[breve] All'{arrivo|arrivare} del duca tutti hanno nascosto i conti.
+[anza] L'{eleganza|elegante} del cavaliere finisce alle ginocchia: sotto, è fango.
+[ta] Dopo la {nascita|nascere} del terzo figlio, il pittore ha finito gli angeli da copiare.
+[ezza] La {tristezza|triste} della Madonna era vera: il pittore non pagava la modella.
+[zione] La {decisione|decidere} di dipingere il soffitto l'ha presa chi non doveva salirci.
+[mento] La {lettura|leggere} delle sue lettere richiede pazienza e una lente.
+[breve] Il {ritorno|ritornare} dell'artista fu festeggiato, soprattutto dai creditori.
+[anza] La {gelosia|geloso} tra i due scultori ha prodotto dodici capolavori e un dente rotto.
+[ta] La {scoperta|scoprire} della prospettiva fece venire il mal di mare al vescovo.
+[ezza] Con molta {velocità|veloce} e poca vernice ha finito il Giudizio, tranne i cattivi.
+[breve] L'{acquisto|acquistare} di tutto quel blu costò quanto una casa, vista cielo.
+[mento] Alla {chiusura|chiudere} della bottega restava sempre un santo senza mani.
+
+### Riserva
+[ezza] La sua {debolezza|debole} erano i cardinali con le guance rosse.
+[ezza] Guardate la {dolcezza|dolce} di quelle mani, e pensate che era un macellaio.
+[ezza] La {verità|vero} è che la Gioconda aveva fame.
+[ezza] La {curiosità|curioso} portò il ragazzo sul tetto, l'oca lo riportò giù.
+[ezza] La {ricchezza|ricco} del duca stava tutta nella barba, piena di perle.
+[anza] La {pazienza|paziente} del modello finì quando finì il pane.
+[anza] Che {allegria|allegro} in quel quadro: ridono anche i cavalli.
+[anza] Con {prudenza|prudente} e senza corda, è salito sulla cupola.
+[anza] L'{importanza|importante} di un banchiere si misurava in velluto.
+[anza] La sua {assenza|assente} al banchetto fu notata: cucinava lui.
+[zione] La {discussione|discutere} sul prezzo dell'affresco è durata più dell'affresco.
+[zione] L'{invenzione|inventare} del paracadute c'era già sulla carta: mancava il coraggioso.
+[zione] Per la {correzione|correggere} del naso è bastato un colpo, di tosse.
+[zione] La {spiegazione|spiegare} del quadro è più lunga del ponte.
+[zione] La {traduzione|tradurre} del motto è: «Chi paga, compare».
+[mento] L'{insegnamento|insegnare} del maestro era semplice: macina il blu e taci.
+[mento] Con un {movimento|muovere} del mantello ha rovesciato tre secoli di storia.
+[mento] La sua {scrittura|scrivere} andava da destra a sinistra, come i suoi pagamenti.
+[mento] Il {pagamento|pagare} arrivò: due capponi e una benedizione.
+[mento] La {rottura|rompere} del braccio della statua ha reso famosa la statua.
+[ta] La {perdita|perdere} del cappello lo rese umile per un pomeriggio.
+[ta] La {vendita|vendere} dell'altare fu veloce, quella del campanile creò sospetti.
+[ta] La {crescita|crescere} della città si vede dal numero delle oche.
+[ta] La {caduta|cadere} dal ponteggio gli diede un'idea: la gravità.
+[ta] Nessuna {risposta|rispondere} dal papa: forse non gli piaceva il verde.
+[breve] L'{inizio|iniziare} del lavoro era previsto per l'alba, quale non si sa.
+[breve] Dopo una {prova|provare} di volo dal fienile, l'inventore è passato alla pittura.
+[breve] Il {disegno|disegnare} era perfetto, ma sul prosciutto.
+[breve] L'{incontro|incontrare} tra i due geni è durato poco: tutti e due parlavano.
+[breve] Alla {fine|finire} dell'opera mancava solo il tetto.
+
+### Ripasso
+[84.giu] Il papa ha fatto buttare {giù|a terra} il muro perché gli copriva il sole.
+[83.add] Dipingeva sempre, {perfino/persino/addirittura|non me l'aspettavo|anche} durante la messa.
+[82.altr] Copiava le opere {altrui|di altri} così bene che gli altri copiavano lui.
+[81.che] È di notte {che} lo scultore parlava con la pietra.
+[78.dom] «Quando avrai finito?» Il papa gli chiedeva sempre quando {avrebbe finito|(lui) finire}, e lui rispondeva: «Quando potrò».
+[70.tempo] {Scavando|scavare} per un pozzo, hanno trovato un dio senza testa.
+[68.comp] Le due porte {sono state fatte|fare (passivo, passato prossimo)} in ventisette anni, e il primo giorno hanno cigolato.
+[55.sup] È il blocco più grande che lo scultore {abbia|avere} mai visto.
+
+## Parole: Il Rinascimento
+sotto: Un gigante, un naso e molto marmo
+
+### Elenco
+il mecenate | patron (of the arts) | nome | Un ricco che paga gli artisti. Da *Mecenate*, amico dell'imperatore Augusto.
+commissionare | to commission | verbo | *Commissionare un ritratto **a** un pittore*. Il nome: *la commissione*, che è anche quella dell'esame.
+lo scultore | sculptor | nome | *La scultrice, la scultura*. In spagnolo «escultor».
+il marmo | marble | nome | *Freddo come il marmo*. Il più famoso è quello di Carrara.
+scolpire | to sculpt, to carve | verbo | Con *-isc-*: *scolpisco*. *Scolpito nella memoria*.
+l'apprendista | apprentice | nome | *L'apprendista, gli apprendisti, le apprendiste*. Macina i colori e guarda.
+il genio | genius | nome | *È un genio!* Plurale *i geni*. Anche quello della lampada.
+il banchiere | banker | nome | Come i Medici. Chi lavora allo sportello è *il bancario*.
+la cupola | dome | nome | Il tetto rotondo. Quella di Brunelleschi pesa come un paese.
+la rivalità | rivalry | nome | *Il rivale, la rivale*. Uguale al plurale.
+il secolo | century | nome | *Nel Quattrocento* = nel quindicesimo secolo. *Non ti vedo da un secolo!*
+lo scalpello | chisel | nome | Lo strumento dello scultore, insieme al martello.
+
+### Testo: Il naso del Gigante
+Per quasi quarant'anni un blocco di *marmo=il marmo* alto più di cinque metri restò abbandonato in un cortile. || For almost forty years a block of marble over five metres tall lay abandoned in a courtyard.
+Due *scultori=lo scultore* lo avevano cominciato e si erano arresi: era stretto, rovinato, impossibile. La gente lo chiamava «il Gigante». || Two sculptors had started on it and given up: it was narrow, spoilt, impossible. People called it «the Giant».
+
+Nel 1501 il lavoro fu *commissionato=commissionare* a un ragazzo di ventisei anni, che si chiamava Michelangelo. || In 1501 the work was commissioned from a young man of twenty-six, whose name was Michelangelo.
+Fece costruire una parete di legno intorno alla pietra e lavorò, da solo, per più di due anni. || He had a wooden wall built around the stone and worked, alone, for more than two years.
+Nessuno poteva entrare: né *mecenati=il mecenate*, né *banchieri=il banchiere*, né *apprendisti=l'apprendista* curiosi. || Nobody could go in: neither patrons, nor bankers, nor curious apprentices.
+
+Quando l'opera fu quasi finita, arrivò Pier Soderini, che governava la città. || When the work was almost finished, along came Pier Soderini, who governed the city.
+Guardò, rimase senza parole, poi le ritrovò: «Il naso è un po' grosso». || He looked, was lost for words, then found them again: «The nose is a bit big».
+Michelangelo salì con lo *scalpello=lo scalpello* e, di nascosto, con un po' di polvere in mano. || Michelangelo went up with his chisel and, secretly, with a little dust in his hand.
+Fece finta di *scolpire* e lasciò cadere la polvere, piano. || He pretended to carve and let the dust fall, slowly.
+«E adesso?» «Adesso sì! Gli avete dato la vita!» || «And now?» «Now, yes! You've given him life!»
+
+Così, almeno, racconta Vasari. || So, at least, Vasari tells us.
+Un *genio=il genio*, a volte, è uno che sa quando non toccare niente. || Sometimes a genius is someone who knows when not to touch anything.
+Per portare il David in piazza ci vollero quaranta uomini e quattro giorni. Qualcuno, di notte, gli tirò dei sassi: la *rivalità=la rivalità* politica esisteva già. || It took forty men and four days to bring the David to the square. Some people threw stones at it by night: political rivalry already existed.
+Sono passati cinque *secoli=il secolo*. All'ombra della *cupola=la cupola*, del naso non si è lamentato più nessuno. || Five centuries have gone by. In the shadow of the dome, nobody has complained about the nose again.
+
+### Scelte
+[il secolo] Il Cinquecento è il ___ secolo. | sedicesimo | quindicesimo ; cinquecentesimo ; cinquantesimo || *Il Cinquecento* va dal 1500 al 1599: è il sedicesimo secolo, come in inglese.
+[commissionare] Hanno commissionato il ritratto ___ un pittore miope. | a | da ; di ; per || *Commissionare qualcosa **a** qualcuno*.
+[il banchiere] Mio zio lavora allo sportello: è un ___, non un ricco. | bancario | banchiere ; banchetto ; bancone || *Il banchiere* ha la banca, *il bancario* ci lavora.
+[scolpire] Quella frase mi è rimasta ___ nella memoria. | scolpita | colpita ; scoperta ; scalpita || *Scolpito nella memoria* = impossibile da dimenticare.
+[il genio] Lampada, fumo, ed ecco ___! | il genio | l'ingegno ; il gene ; l'ingenuo || *Il gene* è del DNA. *L'ingenuo* crede a tutto.
+[il marmo] È rimasto freddo come il ___. | marmo | mattone ; mantello ; maglione || *Freddo come il marmo*, o *come il ghiaccio*.
+[la rivalità] Tra i due forni c'è una vecchia ___: il pane è ottimo. | rivalità | rivale ; rivolta ; vitalità || *Il rivale* è la persona, *la rivolta* è del popolo.
+[l'apprendista] L'___ macinava i colori e mangiava il maestro con gli occhi. | apprendista | apprensivo ; apparente ; assistito || *Apprensivo* = che si preoccupa sempre.
+[lo scultore] La ___ ha finito il busto, ora cerca la testa. | scultrice | scultura ; statua ; scultore || *-tore, -trice*: *scultore, scultrice; attore, attrice*.
+[la cupola] La cupola della chiesa ___ da venti chilometri. | si vede | vede ; si guarda ; vedono || *Si vede* = è visibile.
+
+### Frasi
+[il mecenate] Cerco {un mecenate|a patron} per il mio talento: dormire.
+[commissionare] {Ha commissionato|to commission} una statua di se stesso, più alto.
+[lo scultore] Lo {scultore|sculptor} vede un cavallo nel sasso, io vedo un sasso.
+[il marmo] Il tavolo di {marmo|marble} è bellissimo e non passa dalla porta.
+[scolpire] {Scolpisce|to carve} anatre nel sapone, e si lavano da sole.
+[l'apprendista] L'{apprendista|apprentice} ha dipinto il piede migliore del quadro: il sinistro.
+[il genio] È {un genio|a genius}, ma non trova la porta del bagno.
+[il banchiere] Il {banchiere|banker} si fece dipingere accanto ai santi, un po' più grande.
+[la cupola] Sotto {la cupola|the dome} si sente anche il pensiero del vicino.
+[la rivalità] La {rivalità|rivalry} tra i due barbieri ha lasciato calvo il paese.
+[il secolo] In quel {secolo|century} si lavavano poco e dipingevano divinamente.
+[lo scalpello] Con {lo scalpello|the chisel} in mano e il dito nel cerotto.
+
+### Riserva
+[il mecenate] Il {mecenate|patron} pagava bene e capiva poco: l'ideale.
+[il mecenate] I {mecenati|patrons} di oggi si chiamano sponsor e vogliono il cappellino.
+[commissionare] Il re {commissionò|to commission} un letto a forma di regno.
+[commissionare] Mi {hanno commissionato|to commission} una torta a forma di tribunale.
+[lo scultore] Due {scultori|sculptors} e un solo blocco: è finita a cubetti.
+[lo scultore] La {scultrice|(woman) sculptor} parla con il legno, il legno scricchiola di sì.
+[il marmo] Cade un vaso di {marmo|marble}, e si rompe il pavimento.
+[il marmo] Le scale di {marmo|marble} hanno visto più scivoloni che regine.
+[scolpire] {Hanno scolpito|to carve} il suo nome sulla panchina, sbagliato.
+[scolpire] Il mare {scolpisce|to carve} gli scogli, gratis e senza fretta.
+[l'apprendista] L'{apprendista|apprentice} del mago ha fatto sparire il mago.
+[l'apprendista] Gli {apprendisti|apprentices} dormivano sotto i tavoli, sopra i pennelli.
+[il genio] I {geni|geniuses} si riconoscono dai calzini diversi.
+[il genio] Che colpo di {genio|genius}: l'ombrello trasparente.
+[il banchiere] Il {banchiere|banker} sorride solo il lunedì, quando paghiamo.
+[il banchiere] I {banchieri|bankers} compravano indulgenze come noi le patatine.
+[la cupola] I piccioni conoscono {la cupola|the dome} meglio degli architetti.
+[la cupola] Ha fatto {una cupola|a dome} di panna montata, senza impalcature.
+[la rivalità] La {rivalità|rivalry} tra fratelli comincia dalla fetta più grande.
+[la rivalità] Le {rivalità|rivalries} del quartiere si decidono a bocce.
+[il secolo] È mezzo {secolo|century} che aspetto quel mestolo.
+[il secolo] Non ti chiamo da {un secolo|a century (ages)}, e tu sei mia madre!
+[lo scalpello] Ha aperto le noci con {lo scalpello|the chisel} del nonno.
+[lo scalpello] Senti {gli scalpelli|the chisels}? Non è arte, è il vicino in bagno.
+
+### Ripasso
+[84.la macchia] Leonardo consigliava di guardare le {macchie|stains} sui muri per trovare idee. :: Vero: lo scrive nel suo trattato sulla pittura.
+[82.la generazione] Per tre {generazioni|generations} hanno dipinto lo stesso limone.
+[76.il relatore] Il {relatore|(thesis) supervisor} assomiglia al Mosè, anche nel carattere.
+[68.la crepa] Una {crepa|crack} attraversa il paradiso, proprio sopra il benefattore.
+[55.il ritratto] Nel {ritratto|portrait} ha il collo di un cigno, dal vivo di un toro.
+[27.la bottega] Nella {bottega|workshop} si entrava a dieci anni e si usciva con la barba.

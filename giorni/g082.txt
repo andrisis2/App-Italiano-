@@ -1,0 +1,195 @@
+# Giorno 82
+img: pastiera
+minuti: 30
+
+## Grammatica: Ognuno, qualsiasi, altrui
+sotto: Le parole che non dicono chi
+
+### Regola
+### Ognuno e qualsiasi
+- ***Ognuno, ciascuno*** = tutte le persone, una per una. **Singolare**: ***Ognuno ha** i suoi difetti.* — *ognuno **di** noi*
+- Davanti a un nome: ***ogni*** (invariabile), ***ciascun*** (come *un*): *ogni giorno, ciascun ospite, ciascun**a** famiglia*.
+- ***Qualsiasi, qualunque*** = non importa quale. Nome **singolare**: ***qualsiasi** giorno*.
+- Dopo il nome = banale: *una persona **qualsiasi***. Prima di un verbo, congiuntivo: ***qualunque** cosa **dica***.
+
+Una persona non importa chi = ***chiunque***.
+---
+### Altri, altrui, certi, tali
+| | |
+|---|---|
+| ***altrui*** | di altri. Invariabile, dopo il nome: *i problemi **altrui*** |
+| ***gli altri, un altro*** | *Gli **altri** ridono.* «Otro café» = ***un altro** caffè* (con *un*!) |
+| ***l'un l'altro*** | a vicenda: *Si aiutano **l'un l'altro**.* |
+| ***un certo, un tale*** | una persona che non conosco: *Ti cerca **un certo** Pino.* |
+| ***certi*** | alcuni, che so io: ***Certi** giorni non parlo.* |
+
+---
+### Quanti, più o meno
+- ***Parecchio*** = abbastanza molto: *parecch**i** amici, parecchi**e** volte*
+- ***Diversi, vari*** **prima** del nome = molti: ***diverse** persone*; **dopo** = non uguali: *persone **diverse***
+- ***Entrambi, entrambe*** = tutti e due, tutte e due: ***entrambi i** nonni, **entrambe le** nonne*, con l'articolo
+- ***Nessuno dei due***; ***alcuni… altri***.
+
+### Punti
+ogn: ***Ognuno, ciascuno, ogni***: sempre **singolare**.
+qual: ***Qualsiasi, qualunque*** + nome singolare (+ congiuntivo); ***chiunque*** da solo.
+altr: ***Altrui***, invariabile; ***gli altri, un altro; l'un l'altro***.
+cert: ***Un certo, un tale***; ***certi, certe*** = alcuni.
+parec: ***Parecchi, diversi, vari*** + nome: accordo.
+entr: ***Entrambi i, entrambe le***; ***nessuno dei due***.
+
+### Frasi
+[ogn] A tavola ognuno {ha|avere} il suo posto, e il nonno li ha tutti.
+[qual] Mia nonna risponde al telefono a {qualsiasi/qualunque|non importa quale} ora, anche dal passato.
+[altr] I giovani copiano i compiti {altrui|di altri}, i vecchi le medicine.
+[cert] Ha chiamato {un certo/un tale|uno che non conosco} Osvaldo: dice che è tuo padre.
+[parec] Mio zio ha {parecchi|parecchio} capelli, ma in una scatola.
+[entr] {Entrambe|entrambi} le nonne sostengono che la ricetta è loro.
+[ogn] {Ognuno/Ciascuno|tutti, uno per uno} di noi ha un cugino che non si nomina.
+[qual] Mettiti un vestito {qualsiasi/qualunque|non importa quale}: è solo il matrimonio di tua sorella.
+[altr] Vuoi {un altro|«otro»} caffè? È l'undicesimo.
+[cert] {Certe|certo} domeniche non si parla: si digerisce.
+[entr] «Preferisci il mare o la montagna?» «{Nessuno|zero} dei due, preferisco il corridoio.»
+[parec] Te l'ho detto {parecchie|parecchio} volte: il telefono si tiene con lo schermo verso di te, nonno.
+[altr] I gemelli si coprono l'un l'{altro}, e la madre punisce il cane.
+[qual] {Qualunque/Qualsiasi|non importa quale} cosa tu dica, lei ha già quarant'anni di risposte pronte.
+[ogn] {Ogni|tutti i} generazione crede di avere inventato la notte.
+[cert] {Certi|certo} giovani si alzano a mezzogiorno, certi nonni vanno già a dormire.
+
+### Riserva
+[ogn] Ciascuno {porta|portare} qualcosa: io porto la fame.
+[ogn] {Ciascuna/Ogni|ciascuno, o la forma invariabile} famiglia ha la sua lasagna e la sua guerra.
+[ogn] Ognuno {pensa|pensare} che i propri figli siano geni, fino alla pagella.
+[ogn] {Ognuna/Ciascuna|tutte, una per una} delle mie zie ha un segreto, e tutte me lo raccontano.
+[ogn] Il nonno dà un nome a {ogni|tutte le} gallina, e poi non mangia più pollo.
+[qual] Con quel pigiama ti possono invitare in {qualsiasi/qualunque|non importa quale} ospedale.
+[qual] {Chiunque|non importa chi} può imparare a usare la lavatrice, papà, coraggio.
+[qual] {Qualunque/Qualsiasi|non importa quale} sia l'argomento, finisce con la guerra o con le ginocchia.
+[qual] Era un giovedì {qualsiasi/qualunque|= normale, banale}, poi è entrato il cavallo.
+[qual] A {qualsiasi/qualunque|non importa quale} domanda mio nipote risponde «boh».
+[altr] Non si legge la posta {altrui|di altri}, si legge solo la busta, contro luce.
+[altr] È facile dormire sui guai {altrui|di altri}.
+[altr] Gli {altri|altro} nonni raccontano favole, il mio racconta le tasse.
+[altr] Si sono guardate l'una l'{altra|altro} e hanno detto insieme: «Sei invecchiata».
+[altr] Se rompi anche questo, ne compriamo {un altro|«otro»}, di gomma.
+[cert] In casa c'è {un certo/un tale|uno che non conosco} Kevin che dice di essere il tuo fidanzato.
+[cert] {Certe|certo} canzoni del nonno non si possono cantare davanti al prete.
+[cert] Un {tale|uno che non conosco} mi ha chiesto se ero mia madre.
+[cert] {Certi|certo} giorni mi sento vecchia, poi incontro la mia classe.
+[cert] Ha {certe|certo} idee, la bisnonna: vuole un tatuaggio.
+[parec] Ci sono {parecchie|parecchio} foto di papà con i capelli lunghi, e lui nega.
+[parec] {Diversi|diverso (= molti)} ragazzi hanno chiesto alla nonna lezioni di briscola.
+[parec] In questa casa hanno vissuto {varie|vario} generazioni e un solo aspirapolvere.
+[parec] Mio padre ha guadagnato {parecchio|= abbastanza molto|molto/abbastanza/tanto} vendendo la mia batteria.
+[parec] Dopo {diverse|diverso (= molte)} ore di spiegazioni, il nonno ha mandato un cuore al notaio.
+[entr] {Entrambi|entrambi} i nipoti vogliono il cappello, nessuno vuole il debito.
+[entr] Hanno ragione {tutte e due/entrambe|«both»: la mamma e la nonna}, la mamma e la nonna, ed è un dramma.
+[entr] Né lui né lei: {nessuno|zero} dei due sa cucinare un uovo.
+[entr] Il bisnonno e la bisnonna: {entrambi/tutti e due|«both»} ballavano, con altri.
+[entr] Con {entrambe|entrambi} le mani occupate, ha risposto al telefono con il naso.
+
+### Ripasso
+[81.lo] I consigli {li|i consigli} do volentieri, l'esempio meno.
+[81.che] È dai nonni {che} s'impara a dormire seduti.
+[79.neanche] Mio figlio non sa stirare, {neanche/nemmeno/neppure|anche + no} mio padre: è una dinastia.
+[77.pers] Il nonno: «Ai miei tempi». Il nonno comincia sempre con «ai {suoi|aggettivo possessivo} tempi».
+[74.mentre] Mia figlia dorme fino a mezzogiorno, {mentre|contrasto fra due frasi|invece/ma/e} mia madre ha già litigato con tre persone.
+[64.pass] Pensavo che la nonna non {sapesse|sapere} mandare messaggi: mi ha bloccata.
+[55.unque] Dovunque {vada|(io) andare}, trovo qualcuno che conosceva mio nonno.
+[13.ogni] Mia zia compie quarant'anni ogni {anno|anni o anno?}.
+
+## Parole: Generazioni
+sotto: Ai miei tempi la musica era musica
+
+### Elenco
+la generazione | generation | nome | *Di generazione in generazione* passano le case e i nasi.
+il coetaneo | person of the same age, peer | nome | *Siamo coetanei* = abbiamo la stessa età.
+maggiorenne | of age, adult (18+) | aggettivo | Chi ha compiuto diciotto anni. Il contrario: *minorenne*.
+invecchiare | to grow old, to age | verbo | Con *essere*: *Sono invecchiata bene*. Come il vino, dicono al vino.
+la saggezza | wisdom | nome | *Il dente del giudizio* arriva, la saggezza non sempre. Aggettivo: *saggio*.
+l'anziano | elderly person | nome | Più gentile di *vecchio*. In spagnolo «anciano».
+la gioventù | youth | nome | L'età, e tutti i giovani insieme. Uguale al plurale.
+il divario | gap | nome | *Il divario tra le generazioni, tra Nord e Sud*.
+cavarsela | to manage, to get by | verbo | *Me la cavo* = non sono bravissima, ma sopravvivo. Come *farcela*.
+precario | precarious, temporary (job) | aggettivo | *Un lavoro precario* finisce tra sei mesi. Anche l'equilibrio.
+comprensivo | understanding | aggettivo | Una persona che ti capisce. Il prezzo che include tutto: *comprensivo **di***.
+al passo coi tempi | up to date, with the times | espressione | *Stare al passo coi tempi* = non restare indietro.
+
+### Testo: Ognuno pensa di essere stato giovane meglio
+«Ai miei tempi…»: la frase è vecchia almeno quanto le piramidi. || «In my day…»: the phrase is at least as old as the pyramids.
+Ogni *generazione=la generazione* la eredita, la disprezza e, verso i quarant'anni, la usa. || Every generation inherits it, despises it and, at about forty, uses it.
+
+Gli *anziani=l'anziano* dicono che i ragazzi vivono nel telefono. || Older people say that young people live in their phones.
+I ragazzi rispondono che i nonni mandano dodici buongiorno al giorno, tutti con le rose. || Young people reply that their grandparents send twelve good mornings a day, all with roses.
+Entrambi hanno ragione. || Both are right.
+
+Il vero *divario=il divario* non è nella musica: è nella busta paga. || The real gap isn't in music: it's in the pay packet.
+A venticinque anni il nonno aveva una casa, due figli e un'Alfa Romeo. || At twenty-five grandad had a house, two children and an Alfa Romeo.
+Il nipote, *maggiorenne* da un pezzo, ha un contratto *precario*, tre coinquilini e un cactus. || His grandson, long since of age, has a temporary contract, three flatmates and a cactus.
+
+Eppure *se la cavano=cavarsela*, tutti e due. || And yet they get by, both of them.
+Il nipote insegna al nonno a stare *al passo coi tempi*; il nonno gli insegna a fare il nodo alla cravatta e ad aspettare. || The grandson teaches his grandfather to keep up with the times; the grandfather teaches him to tie a tie, and to wait.
+La *saggezza=la saggezza*, forse, è questa: sapere che cosa non si sa. || Perhaps this is wisdom: knowing what you don't know.
+
+*Invecchiare=invecchiare* è l'unico modo che conosciamo per non morire giovani, e la *gioventù=la gioventù* passa comunque. || Growing old is the only way we know not to die young, and youth passes anyway.
+Conviene essere *comprensivi=comprensivo* con i *coetanei=il coetaneo* altrui: prima o poi saranno i nostri. || It's worth being understanding with other people's peers: sooner or later they'll be ours.
+
+### Scelte
+[al passo coi tempi] La nonna sta ___ passo coi tempi: ha tre profili falsi. | al | in ; sul ; di || *Stare al passo coi tempi*.
+[cavarsela] «Come va con il tedesco?» «Me la ___, ordino il pane e ricevo una bicicletta.» | cavo | scavo ; cado ; calo || *Me la cavo, te la cavi, se la cava*. *Scavare* è fare un buco.
+[invecchiare] Negli ultimi anni ___ molto, dice lo specchio. | sono invecchiata | ho invecchiato ; mi sono invecchiata ; ero invecchiando || *Invecchiare, ingrassare, crescere*: con *essere*.
+[precario] Ha un lavoro ___: ogni sei mesi saluta tutti. | precario | previsto ; prezioso ; preciso || *Precario* = non sicuro, che può finire.
+[maggiorenne] A diciotto anni si diventa ___ e si continua a chiedere la macchina. | maggiorenni | maggiori ; massimi ; maggioranza || *Maggiorenne* dai diciotto; *il fratello maggiore* anche a nove.
+[il coetaneo] Siamo ___: tutti e due del 1990, uno portato meglio. | coetanei | eterni ; colleghi ; coinquilini || *Coetanei* = con la stessa età.
+[la generazione] Il nasone si tramanda ___ generazione in generazione. | di | da ; per ; a || *Di generazione in generazione, di padre in figlio*.
+[la saggezza] Un proverbio pieno di ___: «Mai discutere con chi ha fame». | saggezza | saggio ; assaggio ; salvezza || *Un saggio* è una persona, o un libro serio. *Un assaggio* è un boccone.
+[comprensivo] Il prezzo è comprensivo ___ colazione e di sermone. | di | con ; a ; per || *Comprensivo **di*** = che include. *Comprensivo **con*** = gentile.
+[il divario] Il ___ tra ricchi e poveri cresce più in fretta dei miei pomodori. | divario | divieto ; diario ; divano || *Il divieto* è di sosta, *il diario* è segreto.
+
+### Frasi
+[la generazione] Tre {generazioni|generations} su un divano, e un solo telecomando.
+[il coetaneo] Al parco il nonno cerca {coetanei|people of the same age} per giocare a bocce e lamentarsi.
+[maggiorenne] Quando sarai {maggiorenne|of age} potrai guidare; il cane no, mai.
+[invecchiare] Il formaggio {invecchia|to age} meglio di certi attori.
+[la saggezza] La {saggezza|wisdom} arriva quando non hai più i denti per usarla.
+[l'anziano] Un {anziano|elderly man} mi ha ceduto il posto sull'autobus: ci sono rimasta male.
+[la gioventù] In {gioventù|youth} ha ballato sui tavoli, oggi li apparecchia.
+[il divario] Tra i miei due calzini c'è {un divario|a gap} di dieci anni.
+[cavarsela] {Se la cava|to manage, to get by} con i numeri, conta fino a mille quando è arrabbiato.
+[precario] In equilibrio {precario|precarious} sulla sedia, cambia la lampadina e canta.
+[comprensivo] Un capo {comprensivo|understanding}: piange anche lui il lunedì.
+[al passo coi tempi] Per stare {al passo coi tempi|up to date} il prete ha messo le confessioni online. Quasi.
+
+### Riserva
+[la generazione] La mia {generazione|generation} riavvolgeva le cassette con la matita.
+[la generazione] È un orologio che passa di {generazione|generation} in generazione, fermo.
+[il coetaneo] Preferisce i gatti ai suoi {coetanei|peers}, soprattutto alle feste.
+[il coetaneo] Mio figlio e il frigorifero sono {coetanei|of the same age}, e fanno lo stesso rumore.
+[maggiorenne] È {maggiorenne|of age} e si fa ancora tagliare la carne.
+[maggiorenne] Solo i {maggiorenni|adults (over 18)} possono votare la torta.
+[invecchiare] {Siamo invecchiati/Siamo invecchiate|to grow old} insieme, io e questa poltrona.
+[invecchiare] Dicono che ridere {invecchi|to age} la pelle: ho cent'anni, allora.
+[la saggezza] Con grande {saggezza|wisdom} ha mangiato prima di andare dalla suocera.
+[la saggezza] Cerco {la saggezza|wisdom} nei libri e trovo segnalibri.
+[l'anziano] Gli {anziani|elderly people} del paese prevedono la pioggia con le ginocchia.
+[l'anziano] Corso di computer per {anziani|elderly people}: l'insegnante ha undici anni.
+[la gioventù] La {gioventù|youth} si alza tardi, la vecchiaia non dorme proprio.
+[la gioventù] Ha speso {la gioventù|his youth} in un ufficio senza finestre e ora dipinge finestre.
+[il divario] Il {divario|gap} tra la foto del panino e il panino.
+[il divario] Bisogna ridurre {il divario|the gap}, disse il ministro, dal terzo piano della villa.
+[cavarsela] Non preoccuparti per me, {me la cavo|(io) to manage}: ho tre uova e un accendino.
+[cavarsela] {Ve la siete cavata|(voi) to get by (passato prossimo)} con una multa e un livido.
+[precario] Un ponte {precario|precarious}, dodici capre e nessuna fretta.
+[precario] Sono {precaria|on a temporary contract} da nove anni, ormai è una tradizione.
+[comprensivo] Sii {comprensiva/comprensivo|understanding}: è il suo primo soufflé.
+[comprensivo] Trenta euro, prezzo {comprensivo|inclusive} di gita, pranzo e canzoni.
+[al passo coi tempi] Il museo è {al passo coi tempi|up to date}: il dinosauro ha un profilo.
+[al passo coi tempi] Non riesco a stare {al passo coi tempi|up to date}, cammino con i tacchi.
+
+### Ripasso
+[81.la soffitta] In {soffitta|attic} c'è ancora il bikini della bisnonna.
+[80.passare di moda] I consigli della mamma non {passano di moda|to go out of fashion}.
+[76.mantenersi] A trent'anni {si mantiene|to support oneself} da solo, tranne il cibo, la casa e il telefono.
+[68.il patrimonio] Il {patrimonio|wealth, heritage} di famiglia: una pentola e molti proverbi.
+[49.ubbidire a] Il nonno {ubbidisce a|to obey} una sola persona, che ha tre anni.
+[30.l'abitudine] Ha {l'abitudine|the habit} di salutare i ritratti.

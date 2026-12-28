@@ -1,0 +1,195 @@
+# Giorno 88
+img: procida
+minuti: 30
+
+## Grammatica: Tutto insieme
+sotto: L'undicesima tappa: le sfumature
+
+### Regola
+### Mettere in rilievo
+| | |
+|---|---|
+| cosa + pronome | *La medicina **la** prendo io. Di pazienza **ne** ho poca. In ospedale non **ci** torno.* |
+| pronome + cosa | ***Lo** vuoi, un caffè?* |
+| *è… che* | *È lui **che** russa. Sono io che **ho** chiamato.* |
+
+---
+### Le parole piccole
+- ***ognuno, ogni, qualsiasi*** + singolare · ***parecchi, diversi, certi*** + plurale · ***altrui***
+- ***ormai*** (non si torna indietro), ***ancora*** (continua), ***già*** (prima del previsto), ***appena*** (un momento fa)
+- ***perfino*** (non me l'aspettavo), ***proprio*** (davvero)
+- verbo + ***via, su, giù, fuori, avanti, addosso***
+---
+### Costruire parole
+| | |
+|---|---|
+| aggettivo → nome | *debole → debol**ezza**, felice → felic**ità*** |
+| verbo → nome | *guarire → guari**gione**, curare → la cur**a**, cadere → la cadut**a**, operare → l'opera**zione*** |
+| contrario | ***s**comodo, **dis**attento, **im**paziente, **ir**reale, **ill**eggibile* |
+| di nuovo | ***ri**fare, **ri**vedere* |
+
+***Sono** stanca, **sto** male, **c'è** un medico?*
+
+### Punti
+ril: Cosa + pronome, pronome + cosa: *la medicina **la** prendo, **lo** vuoi, un caffè?*
+che: ***È… che***: il verbo segue la persona.
+ind: *Ognuno, ogni, qualsiasi* + singolare; *parecchi, diversi, entrambi* + plurale.
+avv: *Ormai, ancora, già, appena, perfino, proprio*; e *via, su, giù, fuori, addosso*.
+parole: Prefissi e suffissi: *debolezza, impaziente, rifare*.
+stare: *Essere, stare, esserci, rimanere*.
+
+### Frasi
+[ril] La minestra dell'ospedale {la|la minestra} mangia solo chi ha perso il gusto.
+[che] Sono io che {ho|avere} il gesso, ma è mio marito che si lamenta.
+[ind] {Ogni|tutti i} mattina passa un dottore diverso, e tutti chiedono della stessa gamba.
+[avv] Dormivo da due minuti ed è {già|prima del previsto} arrivata l'infermiera a chiedermi se dormivo.
+[parole] È un paziente {impaziente|paziente, contrario}: ha già firmato per uscire, da solo, tre volte.
+[stare] «Come {sta|essere o stare?} oggi?» «Sdraiata, grazie.»
+[ril] Di arance {ne|di arance} ho ricevute quaranta chili: apro un chiosco.
+[avv] Non riesco a mandare {giù|in basso, in gola} la pillola: è grande come un tram.
+[stare] Nella stanza accanto {c'è|«hay», singolare} uno che canta l'Aida nel sonno.
+[ind] {Parecchi|parecchio} parenti sono venuti per me e sono rimasti per il distributore.
+[parole] La mia {debolezza|debole} sono i budini alla vaniglia, il giovedì.
+[che] È di notte {che} gli ospedali parlano: bip, bip, ciabatte.
+[avv] {Ormai|non si torna indietro} il camice l'ho messo, anche se è aperto dietro.
+[ril] {Lo|il giornale} vuole, il giornale? È di aprile, ma le parole crociate sono libere.
+[parole] La scrittura del medico è {illeggibile|leggibile, contrario}: ho ordinato una pizza.
+[stare] {Stia|essere o stare?, imperativo con il Lei} fermo, signore, è solo un termometro.
+
+### Riserva
+[ril] Le flebo {le|le flebo} cambia Nino, che fischia sempre la stessa canzone.
+[ril] In questa sala d'aspetto {ci|in questa sala} ho letto tutto «Guerra e pace», e un volantino.
+[ril] {Li|i fiori} metto dove, i fiori? Il vaso è occupato dai denti.
+[ril] Di chirurghi così bassi non {ne|di chirurghi} avevo mai visti: opera sullo sgabello.
+[ril] Al ginocchio nuovo {ci|al ginocchio} tengo, lo porto a ballare sabato.
+[che] È stata la caposala {che} ha trovato il canarino sotto il letto.
+[che] Siete voi che {avete|avere} portato le lasagne? Siate benedetti, tornate alle otto.
+[che] Chi è {che} russa? Il chirurgo.
+[che] Sei tu che {ti sei tolto/ti sei tolta|togliersi (passato prossimo)} il cerotto, adesso non piangere.
+[che] È per il gelato {che} mi sono fatta togliere le tonsille, a quarant'anni.
+[ind] Ognuno {racconta|raccontare} la sua operazione, e vince sempre la signora Rosa.
+[ind] A {qualsiasi/qualunque|non importa quale} domanda il primario risponde: «Vediamo».
+[ind] {Entrambe|entrambi} le stampelle sono sinistre, giro in tondo.
+[ind] Qui si vive dei dolci {altrui|di altri}.
+[ind] {Certe|certo} notti il corridoio profuma di caffè, e guariamo tutti.
+[avv] Si è alzato {appena|un momento fa}, ed è già in cucina a dare consigli.
+[avv] La cicatrice si vede {ancora|continua}, ma lui dice che era uno squalo.
+[avv] Hanno operato {perfino/persino/addirittura|non me l'aspettavo|anche} l'orsacchiotto, con l'anestesia.
+[avv] Mi portano {via|lontano} il vassoio prima che trovi il pollo.
+[avv] È venuto {fuori|si è scoperto} che la gamba rotta era l'altra. Quella del letto.
+[parole] {Rifacciamo|(noi) fare, di nuovo} la radiografia: il paziente sorrideva.
+[parole] La {caduta|cadere} è stata breve, il racconto dura da martedì.
+[parole] Il letto è {scomodo|comodo, contrario}, ma si alza, si abbassa e fa il caffè.
+[parole] La {felicità|felice} è un'infermiera che dice «domani a casa».
+[parole] Era {disattento|attento, contrario} e ha salutato il paziente sbagliato, che è guarito.
+[stare] {Sono rimasta/Sono rimasto|rimanere (io, passato prossimo)} in osservazione, e ho osservato tutti.
+[stare] La sala operatoria {è|essere o stare?|sta} al terzo piano, il coraggio al bar.
+[stare] {Ci sono state|«ha habido», plurale femminile} due nascite e un litigio sul nome.
+[stare] Il chirurgo {sta per|= fra pochissimo entra} entrare: nascondete il salame.
+[stare] Il camice verde mi {sta|essere o stare?} bene, lo porto via.
+
+### Ripasso
+[87.sta] Il vicino di letto mi {sta|essere o stare?} simpatico: è sordo e io canto.
+[86.dis] Il ladro {disonesto|onesto, contrario} finge un infarto, quello onesto pure.
+[84.su] Un brodo tira {su|il morale} più di tre dottori.
+[79.ne] Non sente {né} caldo né freddo, ma sente il carrello dei dolci.
+[78.fut] «Uscirà lunedì.» Avevano detto che {sarei uscita/sarei uscito|(io) uscire} lunedì: non quale.
+[73.caus] {Grazie alle|causa bella + le} infermiere so tutto di tutti.
+[69.farsi] {Mi sono fatta/Mi sono fatto|(io) farsi (passato prossimo)} portare la chitarra, e mi hanno dimesso subito.
+[56.pres] È importante che i parenti non {siedano|sedere, o sedersi senza «si»} sulla gamba ingessata.
+
+## Parole: In ospedale
+sotto: Orario di visita: dalle due alle lasagne
+
+### Elenco
+ricoverare | to admit to hospital | verbo | *È stato ricoverato in ospedale.* Il nome: *il ricovero*.
+l'infermiere | nurse | nome | *L'infermiera*. *Il caposala, la caposala* comanda tutti.
+l'intervento | operation; intervention | nome | *Un intervento chirurgico* = un'operazione. E un discorso in pubblico.
+la barella | stretcher | nome | Un letto con le ruote.
+il reparto | ward; department | nome | *Il reparto maternità*, ma anche *il reparto giocattoli*.
+dimettere | to discharge (from hospital) | verbo | *Mi dimettono domani.* Diverso da *dimettersi* dal lavoro!
+la flebo | drip | nome | Uguale al plurale: *le flebo*. Abbreviazione di *fleboclisi*.
+il chirurgo | surgeon | nome | *La chirurga*. Plurale *i chirurghi*. In spagnolo «cirujano».
+la convalescenza | convalescence, recovery | nome | Il periodo in cui sei guarito, ma ancora ti portano il tè.
+l'orario di visita | visiting hours | espressione | Rispettato da tutti, tranne le nonne.
+la cicatrice | scar | nome | Il ricordo di un gatto, o di un'idea.
+respirare | to breathe | verbo | *Respiri. Non respiri. Respiri!* Il nome lo conosci già.
+
+### Testo: Stanza 12, letto vicino alla finestra
+@Infermiera: Buongiorno, signor Dante! Oggi La *dimettiamo=dimettere*. || Good morning, Mr Dante! We're discharging you today.
+@Dante: Di già? Ma se mi *avete ricoverato=ricoverare* ieri. || Already? But you only admitted me yesterday.
+@Infermiera: Dodici giorni fa. L'*intervento=l'intervento* è andato benissimo. || Twelve days ago. The operation went very well.
+@Dante: Il *chirurgo=il chirurgo* che cosa dice? || What does the surgeon say?
+@Infermiera: Che la *cicatrice=la cicatrice* è bella e che Lei, sotto anestesia, ha cantato. || That the scar is lovely and that, under anaesthetic, you sang.
+@Dante: Bene? || Well?
+@Infermiera: La *barella=la barella* ballava. Adesso Le tolgo la *flebo=la flebo*. *Respiri=respirare*. || The stretcher was dancing. Now I'll take out your drip. Breathe in.
+@Dante: Infermiera, posso restare fino a domani? Oggi c'è il budino. || Nurse, may I stay until tomorrow? It's pudding day.
+@Infermiera: Il letto serve, il *reparto=il reparto* è pieno. || We need the bed, the ward is full.
+@Dante: È che a casa la minestra la mangio da solo. || It's just that at home I eat my soup alone.
+@Infermiera: E sua figlia? || What about your daughter?
+@Dante: Viene la domenica. Qui invece, nell'*orario di visita=l'orario di visita*, parlo con i parenti di tutti. || She comes on Sundays. Here, on the other hand, at visiting time I talk to everybody's relatives.
+@Infermiera: Facciamo così. Durante la *convalescenza=la convalescenza* deve camminare, giusto? || Let's do this. During your recovery you have to walk, right?
+@Dante: Mezz'ora al giorno. || Half an hour a day.
+@Infermiera: L'ospedale è a quindici minuti da casa Sua. Il giovedì c'è il budino. || The hospital is fifteen minutes from your house. Thursday is pudding day.
+
+E l'*infermiere=l'infermiere* della notte, che non parlava mai, gli mise in tasca due cucchiaini. || And the night nurse, who never spoke, slipped two teaspoons into his pocket.
+
+### Scelte
+[ricoverare] L'hanno ricoverata ___ ospedale per un'indigestione di fragole. | in | a ; per ; dell' || *In ospedale*, senza articolo.
+[l'intervento] L'intervento è ___ bene, adesso tocca ai parenti. | andato | stato ; passato ; venuto || *Andare bene, andare male*.
+[dimettere] Il primario mi ha ___ con una stretta di mano. | dimesso | dimenticato ; smesso ; promesso || *Dimettere → dimesso*. *Dimettersi* invece è lasciare il lavoro.
+[la barella] L'hanno portato via ___ barella, salutava come un papa. | in | a ; di ; per || *In barella, in ambulanza*.
+[il reparto] Scusi, il reparto ___? Quale piano? | maternità | materno ; materna ; madre || *Il reparto maternità*, senza preposizione. *La scuola materna* è per i piccoli.
+[la cicatrice] Mi è ___ una piccola cicatrice sul gomito. | rimasta | tenuta ; stata ; messa || *Mi è rimasta una cicatrice*: *rimanere* + a qualcuno.
+[l'orario di visita] L'orario di visita è dalle due ___ quattro. | alle | a ; fino ; le || *Dalle due alle quattro*. O *dalle due **fino alle** quattro*.
+[respirare] Faccia un bel ___ e non guardi l'ago. | respiro | respirare ; spirito ; sospetto || *Fare un respiro*, *trattenere il respiro*.
+[la convalescenza] È ___ convalescenza da un mese e ha finito tutte le serie. | in | a ; di ; nella || *Essere in convalescenza*.
+[il chirurgo] Il chirurgo l'ha ___ al ginocchio, quello giusto. | operato | lavorato ; adoperato ; aperto || *Operare qualcuno **al** ginocchio, **al** cuore*.
+
+### Frasi
+[ricoverare] {Hanno ricoverato|to admit to hospital} il clown per un colpo di tosse: ridono tutti e tre i piani.
+[l'infermiere] L'{infermiere|nurse} trova la vena al buio, e anche i miei cioccolatini.
+[l'intervento] Dopo {l'intervento|the operation|l'operazione} ha chiesto una sola cosa: il risultato della partita.
+[la barella] Due {barelle|stretchers} in corridoio, e una gara che nessuno ammette.
+[il reparto] Tutto {il reparto|the ward} aspetta la nonna di Ivo e le sue polpette.
+[dimettere] Mi {hanno dimessa/hanno dimesso|to discharge}: il pigiama, invece, resta a loro.
+[la flebo] Balla con {la flebo|the drip} come se fosse una dama.
+[il chirurgo] Il {chirurgo|surgeon} cuce benissimo, gli ho dato anche i pantaloni.
+[la convalescenza] Una lunga {convalescenza|recovery}, tre gialli e un nipote al giorno.
+[l'orario di visita] Fuori dall'{orario di visita|visiting hours} mia zia entra vestita da pianta.
+[la cicatrice] Ogni {cicatrice|scar} ha due versioni: quella vera e quella con l'orso.
+[respirare] {Respira|(tu) to breathe}, è solo un modulo.
+
+### Riserva
+[ricoverare] Se mi {ricoverano|to admit to hospital}, portatemi il cuscino, il caffè e un avvocato.
+[ricoverare] È stato {ricoverato|to admit to hospital} con un cucchiaio nello stomaco, e il gelato?
+[l'infermiere] L'{infermiera|(female) nurse} dice «non fa male» con un occhio chiuso.
+[l'infermiere] Gli {infermieri|nurses} camminano dodici chilometri a notte, senza medaglia.
+[l'intervento] Il suo {intervento|speech (at a meeting)} al convegno ha addormentato anche il microfono.
+[l'intervento] Un piccolo {intervento|operation|operazione} al naso, un grande cambiamento nei selfie.
+[la barella] Mi hanno messa in {barella|stretcher} e il soffitto è molto interessante.
+[la barella] La {barella|stretcher} ha una ruota che gira da sola, siamo in farmacia.
+[il reparto] Nel {reparto|department} surgelati ho trovato mio marito, pensieroso.
+[il reparto] Il {reparto|ward} dei bambini ha i pesci sui muri e un dottore con il naso rosso.
+[dimettere] Domani {dimettono|to discharge} il signor Pino, abbiamo comprato lo spumante.
+[dimettere] Prima di {dimettermi|to discharge + me} vogliono sapere dove ho nascosto il gatto.
+[la flebo] La {flebo|drip} fa plin plin e io conto i pesci.
+[la flebo] Con due {flebo|drips} e un cappello è uscito a fumare: l'ha trovato il cappellano.
+[il chirurgo] La {chirurga|(female) surgeon} canta prima di tagliare, mai durante.
+[il chirurgo] I {chirurghi|surgeons} parlano di vela, e il mio ginocchio ascolta.
+[la convalescenza] In {convalescenza|convalescence} ha imparato il violino, i vicini l'esilio.
+[la convalescenza] La {convalescenza|recovery} è finita quando è finito il cioccolato.
+[l'orario di visita] L'{orario di visita|visiting hours} finisce alle otto, la zia alle nove e mezza.
+[l'orario di visita] Durante {l'orario di visita|visiting hours} siamo in diciotto intorno a un alluce.
+[la cicatrice] Il pirata ha {una cicatrice|a scar} disegnata, si scioglie con la pioggia.
+[la cicatrice] Le {cicatrici|scars} sulle ginocchia: ecco la mia vera biografia.
+[respirare] Quassù {si respira|to breathe} così bene che gira la testa.
+[respirare] Il pesce {respira|to breathe} sott'acqua, il nonno sotto il giornale.
+
+### Ripasso
+[87.accomodarsi] {Si accomodi|(Lei) to take a seat}, la sedia è l'unica cosa gratis.
+[87.subire] {Ha subito|to undergo} un'operazione e quattro barzellette dell'anestesista.
+[82.cavarsela] {Se l'è cavata|to manage, to get by (lui, passato prossimo)} con tre punti e una storia.
+[64.le gocce] Dieci {gocce|drops} e il dolore si siede.
+[24.i punti] Mi hanno messo sette {punti|stitches}, uno per ogni gradino.
+[39.il battito] Il {battito|heartbeat} accelera: è entrata lei, o il conto.

@@ -1,0 +1,199 @@
+# Giorno 81
+img: lucca
+minuti: 30
+
+## Grammatica: Il pane lo prendo io
+sotto: Spostare le parole per dare peso
+
+### Regola
+### Prima l'argomento, poi il pronome
+Nel parlato l'italiano mette spesso davanti la cosa di cui si parla, e la **riprende con un pronome**:
+
+| Neutro | Con enfasi |
+|---|---|
+| *Compro io il pane.* | ***Il pane lo** compro io.* |
+| *Ho pochi soldi.* | ***Di soldi ne** ho pochi.* |
+| *Non torno in quel bar.* | ***In quel bar** non **ci** torno.* |
+
+Al passato si accorda: *Le chiavi **le** ho pers**e** io.* Come in spagnolo: «el pan lo compro yo».
+
+Con *a* il pronome si sente, ma nello scritto si evita: *A me **mi** piace* → *A me piace*.
+---
+### Il pronome prima, la cosa dopo
+Anche al contrario: ***Lo** vuoi, **un caffè**? **La** sai, **l'ultima**? **Ne** hai, **di soldi**?*
+
+È il modo più naturale di offrire e di chiedere.
+---
+### È lui che…
+***Essere* + persona o cosa + *che***:
+
+- ***Sono io che** ho rotto il vaso.* Il verbo si accorda: *sono **io** che **ho**, siete **voi** che **avete***.
+- ***È** a Pisa **che** l'ho conosciuto. **È** per questo **che** chiamo.*
+
+In spagnolo «fue en Pisa **donde**, es por eso **por lo que**»: in italiano **sempre *che***.
+
+- Domande: ***Com'è che** non parli? **Chi è che** suona?*
+- Per presentare: ***C'è** un signore **che** ti cerca.*
+
+### Punti
+lo: La cosa davanti, ripresa da ***lo, la, li, le***: *il pane lo compro io*.
+ne: Quantità o *di*: ripresa con ***ne***: *di soldi ne ho pochi*.
+ci: Luogo o *a, in, su*: ripresa con ***ci***: *in quel bar non ci torno*.
+dopo: Il pronome prima, la cosa dopo: *lo vuoi, un caffè?*
+che: ***È… che***: *è a Pisa che l'ho conosciuto*, sempre *che*.
+io: *Sono io che **ho**, siete voi che **avete***: il verbo segue la persona.
+
+### Frasi
+[lo] Quel divano {lo|il divano} voleva già mia nonna, nel 1970.
+[ne] Di lampade brutte {ne|di lampade} ho viste tante, ma questa ha i denti.
+[ci] A quel mercatino non {ci|a quel mercatino} vado più senza guardia del corpo.
+[dopo] {Lo|il cappello} vuoi, questo cappello? Ha fatto solo due guerre.
+[che] È al terzo banco {che} vendono i quadri con gli occhi che ti seguono.
+[io] Sei tu che {hai|avere} comprato una vasca senza misurare la porta.
+[lo] Le sedie {le ho prese|(io) prendere (passato prossimo) + le sedie} io, il tavolo è scappato con un altro.
+[dopo] {Ne|di spiccioli} hai, di spiccioli? Il signore non fa sconti, fa sospiri.
+[che] È per la cornice {che} ho comprato il quadro: il quadro è mio cugino a cavallo.
+[ci] Su quella poltrona {ci|su quella poltrona} è morto un notaio, quindi costa di più.
+[io] Siamo noi che {abbiamo|avere} venduto la culla, e poi sono arrivati i gemelli.
+[ne] Di quell'orologio {ne|di quell'orologio} parlano tutti: fa le ore a caso.
+[lo] La radio non {l'ho mai accesa|(io) mai accendere (passato prossimo) + la radio}: parla da sola.
+[che] Chi è {che} compra mezza bicicletta?
+[ci] Al prezzo {ci|al prezzo} penso io, tu distrai il venditore con il cane.
+[dopo] {La|la storia} sai, la storia dell'armadio con il doppio fondo?
+
+### Riserva
+[lo] I piatti {li|i piatti} lavo io, i bicchieri li rompi tu.
+[lo] Questa giacca {l'ho pagata|(io) pagare (passato prossimo) + la giacca} due euro e un complimento.
+[lo] Il pappagallo impagliato {lo|il pappagallo} mettiamo in camera degli ospiti, così restano poco.
+[lo] Le lettere d'amore nel cassetto {le ha lette|(lei) leggere (passato prossimo) + le lettere} tutte mia madre, con gli occhiali.
+[lo] I libri {li|i libri} compra lui, lo scaffale non lo compra nessuno.
+[ne] Di pazienza {ne|di pazienza} ho poca, e l'ho già usata con la suocera.
+[ne] Di quel vaso {ne|di quel vaso} esistono due copie: una è in un museo, l'altra tiene la porta.
+[ne] Di affari così {ne|di affari} fai uno nella vita: una volta basta.
+[ne] Di domande {ne|di domande} fa tante, di acquisti nessuno.
+[ne] Di tazze spaiate {ne|di tazze} abbiamo trentuno, facciamo una mostra?
+[ci] In quella soffitta {ci|in quella soffitta} vive qualcuno: ho trovato una pantofola calda.
+[ci] Con questo catenaccio {ci|con questo catenaccio} chiudevano il convento, adesso ci chiudo i biscotti.
+[ci] Ai fantasmi non {ci|ai fantasmi} credo, però il baule lo apri tu.
+[ci] Nella valigia {ci|nella valigia} ho trovato un biglietto per Trieste, solo andata.
+[ci] A contrattare non {ci|a contrattare} riesco: chiedo scusa e pago il doppio.
+[dopo] {Li|i guanti} vuoi provare, i guanti? Sono tutti e due destri.
+[dopo] Non {ci|in quel negozio} entro, in quel negozio: compro sempre un cigno.
+[dopo] {Le|le etichette} leggi mai, le etichette? Dice «Made in cantina».
+[dopo] Quanto {lo|il mappamondo} fa, il mappamondo? Ci sono ancora sei imperi.
+[dopo] {Ne|di grammofoni} vende tanti, di grammofoni? «Uno. È sempre lui, torna.»
+[che] È sotto la pioggia {che} si fanno gli affari migliori: siamo in tre.
+[che] Com'è {che} questa bambola ha cambiato posto?
+[che] C'è un signore {che} vuole vendere la moglie. Ah no, la moto.
+[che] È a mio zio {che} devi chiedere, ha comprato lui la ghigliottina.
+[che] È così {che} si riconosce il legno vero: si bussa, e risponde.
+[io] Sono io che {devo|dovere} ringraziare Lei, quel pianoforte mi odiava.
+[io] Siete voi che {volevate|volere, un momento fa} la statua, adesso portatela al quarto piano.
+[io] Non sono io che {sono|essere} in ritardo, è l'orologio che è in vendita.
+[io] Sei tu che {ti sei seduta/ti sei seduto|sedersi (passato prossimo)} sulla fisarmonica, l'abbiamo sentita tutti.
+[io] Sono loro che {hanno|avere} l'etichetta del prezzo sulla schiena.
+
+### Ripasso
+[80.contr] Non è rotto, {ma/bensì|correzione} «vissuto», dice il cartellino.
+[79.mica] Non vorrà {mica|smentisco quello che pensi} venti euro per una scarpa sola?
+[78.trap] «L'ho comprato a Parigi.» Il venditore ha giurato che l'{aveva comprato|(lui) comprare} a Parigi. Provincia di Lodi.
+[77.se] Chiedigli {se} il coccodrillo è compreso nel tappeto.
+[75.real] Sembra un Van Gogh. {In realtà|la verità è diversa|veramente/invece} è un Gino, 1983.
+[68.da] Questa lettera è stata scritta {da|preposizione} un sergente innamorato della cuoca.
+[66.ilcui] Vendo un letto {il cui|articolo + cui} cigolio sveglia tre province.
+[59.cons] Se questo specchio parlasse, {costerebbe|costare} molto di più.
+
+## Parole: L'usato
+sotto: Una mattina al mercatino
+
+### Elenco
+di seconda mano | second-hand | espressione | *Una bici di seconda mano*. Anche *usato*: *Compro solo usato*.
+il mercatino | flea market, small market | nome | *Il mercatino dell'usato*, *di Natale*, *delle pulci*.
+contrattare | to haggle | verbo | Offri la metà, sospira, fai due passi, aspetta la voce.
+fare un affare | to get a bargain, to strike a deal | espressione | *È un affare!* Ma: *Non sono affari tuoi*.
+la soffitta | attic | nome | Sotto il tetto. *La cantina* è sotto terra.
+il collezionista | collector | nome | *Collezionare* francobolli, scuse, gatti.
+il graffio | scratch | nome | Sul tavolo o sul braccio, di solito per lo stesso gatto.
+le cianfrusaglie | junk, knick-knacks | nome | Cose inutili di cui non riesci a liberarti.
+il valore | value | nome | *Un oggetto di valore, senza valore*. Il plurale *i valori* sono anche quelli morali.
+ingombrante | bulky | aggettivo | Occupa troppo spazio: un pianoforte, un ego. *I rifiuti ingombranti*.
+l'antiquario | antique dealer | nome | *Il negozio di antiquariato* vende cose antiche, a prezzi modernissimi.
+autentico | authentic, genuine | aggettivo | Il contrario di *falso*.
+
+### Testo: Il gatto è compreso?
+@Cliente: Buongiorno. Quanto viene la lampada con il gatto? || Good morning. How much is the lamp with the cat?
+@Venditore: Ottanta. È un pezzo da *antiquario=l'antiquario*. || Eighty. It's a piece worthy of an antique dealer.
+@Cliente: Ha un *graffio=il graffio*. || It's got a scratch.
+@Venditore: È *autentico*. Dell'epoca. || It's genuine. From the period.
+@Cliente: Di quale epoca? || Which period?
+@Venditore: Di martedì. Signora, qui non vendiamo *cianfrusaglie=le cianfrusaglie*. Questa viene dalla *soffitta=la soffitta* di una contessa. || Tuesday's. Madam, we don't sell junk here. This comes from a countess's attic.
+@Cliente: Trenta. || Thirty.
+@Venditore: Trenta! La contessa la sente e piange. Settanta, e Le do anche il *mercatino=il mercatino* intero. || Thirty! The countess can hear you and she's crying. Seventy, and I'll throw in the whole market.
+@Cliente: Trentacinque. È *ingombrante*, abito al quinto piano senza ascensore. || Thirty-five. It's bulky, and I live on the fifth floor with no lift.
+@Venditore: Lei sa *contrattare*. Di clienti così ne vedo pochi. || You know how to haggle. I don't see many customers like you.
+@Cliente: E io di lampade così ne vedo troppe. Quaranta, ed è l'ultima parola. || And I see too many lamps like this. Forty, and that's my final word.
+@Venditore: È un *collezionista=il collezionista* che me la chiede da un mese. A sessanta. || There's a collector who's been asking me for it for a month. At sixty.
+@Cliente: E dov'è? || And where is he?
+@Venditore: … Quaranta. Ha *fatto un affare=fare un affare*. || … Forty. You've got a bargain.
+@Cliente: Tutto *di seconda mano*, qui, anche i collezionisti. Il gatto è compreso? || Everything's second-hand here, even the collectors. Is the cat included?
+@Venditore: Il gatto no. È l'unica cosa di *valore=il valore*, ed è lui che decide i prezzi. || Not the cat. He's the only thing of value, and he's the one who sets the prices.
+
+### Scelte
+[di seconda mano] Ho comprato una macchina di seconda ___: ha i sedili a fiori. | mano | fila ; vita ; volta || *Di seconda mano* = già usato da un altro.
+[fare un affare] A due euro è un ___! | affare | affitto ; affanno ; affetto || *Un affare* = una cosa comprata bene.
+[ingombrante] Il pianoforte va nei ___ ingombranti. | rifiuti | rifiniti ; rifugi ; rimedi || *I rifiuti ingombranti* li ritira il Comune.
+[il valore] È un oggetto ___ valore, lo tengo in frigo. | di | del ; in ; a || *Oggetto di valore*, senza articolo.
+[contrattare] È inutile contrattare ___ prezzo: la nonna non ascolta. | sul | del ; con il ; dal || *Contrattare **sul** prezzo **con** il venditore*.
+[il graffio] Il gatto mi ha ___: volevo fargli il bagno. | graffiato | grattato ; grattugiato ; gratificato || *Grattare* dà sollievo, *grattugiare* è per il formaggio.
+[la soffitta] In ___ fa caldo d'estate, freddo d'inverno e paura sempre. | soffitta | soffitto ; soffio ; sofà || *Il soffitto* è sopra la testa, *la soffitta* è sopra il soffitto.
+[autentico] La firma è ___, l'autore no. | autentica | autista ; autonoma ; automatica || *Autentico* = vero, non copiato.
+[il collezionista] È un ___ di tappi: ne ha seimila e nessuna bottiglia. | collezionista | collega ; collettivo ; colletto || *Il colletto* è quello della camicia.
+[le cianfrusaglie] Butta via queste ___! Non quella, quella è di mia madre. | cianfrusaglie | chiacchiere ; ciabatte ; castagne || *Le chiacchiere* non occupano spazio, solo tempo.
+
+### Frasi
+[di seconda mano] Ha solo mobili {di seconda mano|second-hand} e opinioni di terza.
+[il mercatino] Al {mercatino|flea market} ho ricomprato il vaso che avevo regalato a Pia.
+[contrattare] Mia madre {contratta|to haggle} anche con il parroco, sulla durata della messa.
+[fare un affare] {Ho fatto un affare|to get a bargain}: un letto gratis. Con dentro mio cugino.
+[la soffitta] In {soffitta|attic} vive una famiglia di piccioni che non paga l'affitto.
+[il collezionista] Il {collezionista|collector} di farfalle ha paura delle falene.
+[il graffio] Un {graffio|scratch} sulla portiera, e nessuno in garage parla più.
+[le cianfrusaglie] La borsa di mia zia è piena di {cianfrusaglie|junk}, e una volta ci ha salvati.
+[il valore] Il {valore|value} di un amico si vede quando c'è da portare un frigorifero.
+[ingombrante] È un cugino {ingombrante|bulky}: occupa due sedie e tutta la conversazione.
+[l'antiquario] L'{antiquario|antique dealer} guarda il nonno e chiede: «È in vendita?»
+[autentico] Un sorriso {autentico|genuine} non ha bisogno di denti.
+
+### Riserva
+[di seconda mano] Un libro {di seconda mano|second-hand} con le lacrime di un altro a pagina trenta.
+[di seconda mano] Il vestito da sposa è {di seconda mano|second-hand}, il marito anche.
+[il mercatino] Il {mercatino|market} chiude all'una, i rimorsi restano aperti.
+[il mercatino] Ho perso mio padre al {mercatino|flea market}: era in vetrina, dormiva.
+[contrattare] Se non {contratti|to haggle}, il venditore si offende.
+[contrattare] {Abbiamo contrattato|to haggle} un'ora per un cucchiaio.
+[fare un affare] Chi vende e chi compra: tutti e due credono di {fare un affare|to get a bargain}.
+[fare un affare] {Hai fatto un affare|(tu) to get a bargain}! Ma che cos'è?
+[la soffitta] Dalla {soffitta|attic} arrivano passi, e siamo tutti in cucina.
+[la soffitta] Nella {soffitta|attic} ho trovato la mia infanzia e un topo in pensione.
+[il collezionista] Un {collezionista|collector} pagherebbe una fortuna per i tuoi calzini, uno pazzo.
+[il collezionista] È {collezionista|collector} di scontrini, ordinati per tristezza.
+[il graffio] Quel {graffio|scratch} sul disco è diventato il mio pezzo preferito.
+[il graffio] Ha {un graffio|a scratch} sul naso e una versione diversa per ogni parente.
+[le cianfrusaglie] Tra le {cianfrusaglie|junk} c'era un anello, e una dentiera che sorrideva.
+[le cianfrusaglie] Traslocare vuol dire portare {le cianfrusaglie|junk} in una casa più cara.
+[il valore] Senza {valore|value}, dice l'esperto. La nonna lo colpisce con l'oggetto.
+[il valore] La casa ha perso {valore|value} da quando il vicino studia la tromba.
+[ingombrante] L'orso di peluche è {ingombrante|bulky}: gli compriamo un biglietto?
+[ingombrante] Un segreto {ingombrante|bulky}, alto due metri, dietro la tenda.
+[l'antiquario] L'{antiquario|antique dealer} beve il tè in una tazza da mille euro, con la cannuccia.
+[l'antiquario] Dall'{antiquario|antique dealer} non si tocca niente, si respira a pagamento.
+[autentico] È {autentica|genuine} la ricetta, sono finti gli spaghetti.
+[autentico] Un documento {autentico|authentic}, con tre errori e un gatto disegnato.
+
+### Ripasso
+[80.permettersi] Non {posso permettermi/mi posso permettere|(io) can + to afford} l'armadio, mi sono fatta dare le maniglie.
+[79.la garanzia] L'unica {garanzia|guarantee} è che non funziona.
+[72.la clausola] Il contratto ha {una clausola|a clause} sul fantasma.
+[68.la polvere] La {polvere|dust} è compresa nel prezzo, da secoli.
+[59.valere] Quanto {vale|to be worth} un quadro senza quadro, solo chiodo?
+[46.arrugginito] Un elmo {arrugginito|rusty}, ideale per l'insalata.

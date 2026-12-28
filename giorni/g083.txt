@@ -1,0 +1,193 @@
+# Giorno 83
+img: etna
+minuti: 30
+
+## Grammatica: Ormai, ancora, addirittura
+sotto: Gli avverbi piccoli che cambiano tutto
+
+### Regola
+### Ormai, già, ancora
+| | |
+|---|---|
+| ***ormai*** | non si torna indietro: ***Ormai** è tardi.* |
+| ***già*** | prima del previsto: *È **già** qui!* |
+| ***ancora*** | «todavía»: *Dorme **ancora**.* · «otra vez»: *Canta **ancora**!* |
+| ***non… ancora*** | «todavía no»: *Non è **ancora** pronto.* |
+
+*Ormai* in spagnolo spesso è «ya», «a estas alturas». Non è *adesso*: ha dentro un sospiro.
+---
+### Addirittura, perfino, proprio
+- ***Perfino, persino*** = anche, e non me l'aspettavo: ***Perfino** il gatto ride.*
+- ***Addirittura*** = ancora più forte: *Ha pianto, **addirittura**. — **Addirittura!*** (= ma dai!)
+- ***Proprio*** = esattamente, davvero: *È **proprio** lui! Non mi piace **proprio**.*
+- ***Almeno*** = come minimo; ***soltanto, solo*** = e basta.
+---
+### Appena, pure, quasi
+- ***Appena***: «just» — *È **appena** uscito.* · «scarcely» — *Si vede **appena**.* · *non appena* = subito dopo che
+- ***Pure*** = anche; con l'imperativo, permesso gentile: ***Entra pure!***
+- ***Quasi***: *È **quasi** finito.* ***A malapena*** = con fatica: *Cammina **a malapena**.*
+
+> Il posto: con i tempi composti, di solito **tra** ausiliare e participio: *ho **già** mangiato, è **appena** arrivato, non ho **ancora** finito*.
+
+### Punti
+ormai: ***Ormai***: è così, non si torna indietro.
+anc: ***Ancora*** = continua, o di nuovo; ***già*** = prima del previsto.
+add: ***Perfino, addirittura***: non me l'aspettavo.
+prop: ***Proprio***: esattamente, davvero.
+app: ***Appena***: un momento fa, o quasi niente.
+pure: Imperativo + ***pure***: permesso gentile.
+
+### Frasi
+[ormai] Potevamo prendere il traghetto delle dieci, {ormai|non si torna indietro} nuotiamo.
+[anc] Il vulcano dorme {ancora|continua}, parlate piano.
+[add] In quel villaggio {perfino/persino/addirittura|non me l'aspettavo|anche} le mucche hanno la vista sul lago.
+[prop] La casa è {proprio|esattamente} sul confine: cucina in Italia, dorme in Svizzera.
+[app] Siamo {appena|un momento fa} partiti e il bambino chiede se siamo arrivati.
+[pure] Prenda {pure|permesso gentile} la cartina, tanto è di un altro continente.
+[anc] Sono le sei e il sole è {già|prima del previsto} sveglio, che ansia.
+[ormai] {Ormai|non si torna indietro} conosco ogni curva di questa strada, e tutte mi fanno vomitare.
+[add] È nevicato a Palermo, {addirittura/perfino/persino|più forte di «anche»|anche} sulla spiaggia.
+[app] Il lago si vede {appena|quasi niente}: è dietro la nebbia, dietro il pullman, dietro mio zio.
+[prop] Non è una collina, è {proprio|davvero} mio padre che dorme sotto la coperta.
+[pure] Fate {pure|permesso gentile} il bagno, il coccodrillo è una leggenda. Credo.
+[anc] Non abbiamo {ancora|fino a adesso no} capito se quest'isola è nostra.
+[ormai] La guida ha perso il gruppo, e {ormai|non si torna indietro} guida se stessa.
+[prop] È {proprio|esattamente} qui che nasce il fiume, sotto il lavandino del rifugio.
+[app] Non {appena|subito dopo che} scendi dalla nave, senti odore di limoni e di cugini.
+
+### Riserva
+[ormai] {Ormai|non si torna indietro} la barca è affondata, godiamoci la vista.
+[ormai] Abbiamo camminato nove ore, {ormai|non si torna indietro} la cima la vedo anche in sogno.
+[ormai] Il paese è vuoto da trent'anni: {ormai|non si torna indietro} vota solo il vento.
+[ormai] {Ormai|non si torna indietro} ho detto di sì: vado nel deserto, con i sandali buoni.
+[ormai] Non chiedere più la strada, {ormai|non si torna indietro} siamo noi i locali.
+[anc] Dopo tre valichi e due pecore, siamo {ancora|continua} in Molise. Esiste!
+[anc] È {già|prima del previsto} finita la pianura? L'avevo appena capita.
+[anc] Il faro funziona {ancora|continua}, il guardiano un po' meno.
+[anc] Raccontami {ancora|di nuovo} quella dell'orso e del formaggio.
+[anc] I miei hanno {già|prima del previsto} visto tutta la Sardegna, dal finestrino, di notte.
+[add] Sull'isola abitano in nove, e {perfino/persino/addirittura|non me l'aspettavo|anche} lì c'è traffico.
+[add] Le strade sono così strette che {perfino/persino/addirittura|non me l'aspettavo|anche} i gatti hanno il senso unico.
+[add] «Ha attraversato lo Stretto a nuoto.» «{Addirittura|ma dai!}!»
+[add] Il monte è così alto che {perfino/persino/addirittura|non me l'aspettavo|anche} le aquile prendono la seggiovia.
+[add] Ha piantato la tenda su un vulcano. {Addirittura|più forte di «anche»} con il barbecue.
+[prop] Questa pianura è {proprio|davvero} piatta: vedo arrivare mia suocera con due giorni di anticipo.
+[prop] Il sentiero passa {proprio|esattamente} attraverso il salotto della signora Ada.
+[prop] È {proprio|esattamente} come nella foto, ma con il cantiere.
+[prop] Non so {proprio|davvero} dove siamo, ma il gelato è buono.
+[prop] «Lei è di qui?» «{Proprio|esattamente} di qui no, della curva dopo.»
+[app] È {appena|un momento fa} passata una capra con la mia cartina.
+[app] Il ruscello bagna {appena|quasi niente} i piedi, eppure ha un ponte da imperatore.
+[app] {Appena|subito dopo che} finisce la nebbia, scopriamo se è una piazza o un porto.
+[app] Hanno {appena|un momento fa} scoperto un lago: era la cantina allagata.
+[app] Con questo vento sto {appena|quasi niente, con fatica|a malapena} in piedi, il cappello è in Croazia.
+[pure] Accomodatevi {pure|permesso gentile} sul sasso, è il più morbido.
+[pure] Ridi {pure|permesso gentile}, ma il GPS dice «gira nel mare».
+[pure] Mi chiami {pure|permesso gentile} alle cinque, l'alba non aspetta e io nemmeno.
+[pure] Assaggi {pure|permesso gentile} l'acqua della fonte: chi la beve torna. In bagno.
+[pure] Chiudete {pure|permesso gentile} la finestra, l'Etna ha finito.
+
+### Ripasso
+[82.parec] Il Po ha {parecchi|parecchio} ponti e una sola pazienza.
+[82.ogn] {Ogni|tutti i} regione ha un formaggio che le altre fingono di non conoscere.
+[81.ci] In Basilicata {ci|in Basilicata} andiamo da anni, e non l'abbiamo detto a nessuno.
+[76.rig] {Per quanto riguarda|introduco l'argomento (tre parole)|quanto a/riguardo a} il clima, portate tutto.
+[73.dato] {Data|dato} l'altezza, l'acqua bolle prima e i nonni pure.
+[68.ven] Il fiume {viene|venire} attraversato ogni mattina da un signore con il violoncello.
+[47.sup] Il Po è {il più lungo|più + lungo, il numero uno} dei fiumi italiani, e il più lento a rispondere.
+[25.isole] Vivo {in|una preposizione} Sardegna, ma le mie scarpe sono rimaste a Modena.
+
+## Parole: La geografia
+sotto: Uno stivale pieno di montagne
+
+### Elenco
+la penisola | peninsula | nome | Terra con il mare su tre lati. Da *quasi isola*, in latino.
+la pianura | plain | nome | *La Pianura Padana* è quella del Po: nebbia, mais, biciclette.
+la collina | hill | nome | Più bassa della montagna, più simpatica alle vigne.
+il capoluogo | regional or provincial capital | nome | *Il capoluogo della Toscana è Firenze.* Plurale: *i capoluoghi*.
+confinare con | to border on | verbo | *L'Italia confina **con** la Slovenia.*
+disabitato | uninhabited | aggettivo | Senza abitanti: un'isola, una casa, il mio frigorifero.
+la foce | river mouth | nome | Dove il fiume arriva al mare. Dove nasce: *la sorgente*.
+la valle | valley | nome | *A valle* = verso il basso. *La Valle d'Aosta*.
+estendersi | to stretch, to extend | verbo | *La pianura si estende fino al mare.* Participio *esteso*.
+la costa | coast | nome | *Lungo la costa*. Anche una parte di maiale, *la costina*.
+il clima | climate | nome | Maschile, come *il problema*. *Il tempo* è oggi, *il clima* è sempre.
+lo stretto | strait, narrows | nome | *Lo Stretto di Messina*. L'aggettivo lo conosci dai pantaloni.
+
+### Testo: Un Paese in salita
+Guardate la cartina: uno stivale che dà un calcio a un'isola. || Look at the map: a boot kicking an island.
+La *penisola=la penisola* italiana è lunga, sottile e quasi tutta in salita: la *pianura=la pianura* occupa meno di un quarto del territorio. || The Italian peninsula is long, thin and almost entirely uphill: plains take up less than a quarter of the land.
+Il resto sono *colline=la collina* e montagne, ed è per questo che le nonne hanno i polpacci d'acciaio. || The rest is hills and mountains, which is why grandmothers have calves of steel.
+
+A nord le Alpi fanno da muro: lì l'Italia *confina con=confinare con* la Francia, la Svizzera, l'Austria e la Slovenia. || To the north the Alps act as a wall: there Italy borders on France, Switzerland, Austria and Slovenia.
+Ma ha confini addirittura al suo interno: con San Marino e con il Vaticano. || But it even has borders inside itself: with San Marino and the Vatican.
+
+Il Po nasce sul Monviso, attraversa quattro regioni senza fretta e, dopo 652 chilometri, arriva alla *foce=la foce*, nell'Adriatico. || The Po rises on Monviso, crosses four regions in no hurry and, after 652 kilometres, reaches its mouth, on the Adriatic.
+La sua *valle=la valle* diventa una pianura che *si estende=estendersi* quasi da un mare all'altro. || Its valley becomes a plain that stretches almost from one sea to the other.
+
+Poi c'è la *costa=la costa*: più di settemila chilometri, ombrelloni compresi. || Then there's the coast: over seven thousand kilometres, beach umbrellas included.
+Tra la Calabria e la Sicilia lo *stretto=lo stretto* di Messina è largo, nel punto più vicino, circa tre chilometri. || Between Calabria and Sicily the Strait of Messina is, at its closest point, about three kilometres wide.
+Da più di un secolo si discute di un ponte. Intanto si mangia un arancino sul traghetto. || People have been discussing a bridge for over a century. Meanwhile they eat an arancino on the ferry.
+
+Il *clima=il clima* cambia più in fretta dei governi: nello stesso giorno si scia e si fa il bagno. || The climate changes faster than governments: on the same day you can ski and swim in the sea.
+Venti regioni, venti *capoluoghi=il capoluogo*, e molti borghi ormai *disabitati=disabitato*, dove l'ultimo a uscire ha lasciato la luce del campanile accesa. || Twenty regions, twenty capitals, and many villages by now uninhabited, where the last to leave left the bell-tower light on.
+
+### Scelte
+[confinare con] La Liguria confina ___ la Francia e con il mio ombrellone. | con | a ; di ; da || *Confinare **con***.
+[il clima] Quest'isola ha ___ clima perfetto e pessimi ristoranti. | un | una ; uno ; l' || *Il clima*, maschile: come *il problema, il tema*.
+[la foce] La barca seguì il fiume fino alla ___. | foce | focaccia ; feccia ; foca || *La foca* è un animale, e alla foce a volte c'è.
+[lo stretto] Il traghetto attraversa lo ___ in venti minuti. | stretto | strato ; strillo ; strumento || *Lo strato* è quello della torta.
+[la costa] Abbiamo guidato ___ la costa, con le orecchie al vento. | lungo | lunga ; largo ; alto || *Lungo la costa, lungo il fiume*: qui *lungo* è una preposizione, e non cambia.
+[la penisola] L'Italia è una ___, la Sicilia è un'isola. | penisola | periferia ; penosa ; pentola || *Penisola* = quasi isola.
+[estendersi] Il bosco si ___ fino al confine. | estende | intende ; attende ; sospende || *Estendersi* = occupare uno spazio, arrivare fino a.
+[disabitato] Un'isola ___: due capre e un pianoforte. | disabitata | disagiata ; abituata ; inabile || *Disabitato* = dove non vive nessuno.
+[il capoluogo] Qual è il ___ della Sardegna? Cagliari. | capoluogo | capitolo ; capitale ; capogiro || *La capitale* è una sola, Roma. Le regioni hanno *il capoluogo*.
+[la valle] Il fiume corre ___ valle e noi dietro, dietro il panino. | a | in ; per ; da || *A valle* = verso il basso; *a monte* = verso l'alto.
+
+### Frasi
+[la penisola] Ha disegnato {la penisola|the peninsula} con il sugo, dimenticando la Puglia.
+[la pianura] In {pianura|plain} la nebbia entra anche nelle tasche.
+[la collina] Dalla {collina|hill} si vedono tre campanili e un solo semaforo.
+[il capoluogo] Ha sbagliato {capoluogo|regional capital} e ha fatto il discorso nella regione accanto.
+[confinare con] Il mio giardino {confina con|to border on} un cimitero: vicini tranquilli.
+[disabitato] Un faro {disabitato|uninhabited} con la televisione accesa.
+[la foce] Alla {foce|river mouth} il fiume non sa più se è dolce o salato.
+[la valle] Nella {valle|valley} l'eco risponde in dialetto.
+[estendersi] Il sugo {si estende|to stretch, to spread} dalla cravatta alle ginocchia.
+[la costa] Lungo {la costa|the coast} vendono cocco, asciugamani e tramonti.
+[il clima] Il {clima|climate} in ufficio è polare, anche a luglio.
+[lo stretto] Nello {stretto|strait} passano navi, delfini e zie con la valigia legata.
+
+### Riserva
+[la penisola] Su questa {penisola|peninsula} si dice «vicino» e si guida tre ore.
+[la penisola] L'Iberia è {una penisola|a peninsula}, il mio divano pure: tre lati di briciole.
+[la pianura] Sulla {pianura|plain} il cielo comincia dalle scarpe.
+[la pianura] Tutta {pianura|plain}, disse il ciclista. Bugiardo.
+[la collina] La casa in cima alla {collina|hill} riceve la posta con il mulo.
+[la collina] Tra due {colline|hills} hanno steso le lenzuola di tutto il paese.
+[il capoluogo] Nel {capoluogo|regional capital} c'è l'ufficio, nell'ufficio c'è la fila.
+[il capoluogo] A scuola recitavamo i {capoluoghi|regional capitals} come una preghiera.
+[confinare con] L'arroganza {confina con|to border on} la stupidità, senza dogana.
+[confinare con] {Confiniamo con|to border on} il mare, e il mare guadagna terreno.
+[disabitato] Compra una casa {disabitata|uninhabited} per un euro, e trova un geco che la reclama.
+[disabitato] I due paesi {disabitati|uninhabited} festeggiano ancora il santo, da soli.
+[la foce] Il topo di fiume sogna {la foce|the river mouth}, il topo di mare la montagna.
+[la foce] Vicino alla {foce|river mouth} coltivano le cozze e il silenzio.
+[la valle] Una {valle|valley} senza campo: finalmente si parla.
+[la valle] Le mucche scendono a {valle|valley} con i campanelli e l'orgoglio.
+[estendersi] L'impero {si estendeva|to extend} dal bagno alla cucina, poi è nata la sorella.
+[estendersi] Le viti {si estendono|to stretch} fin dove finisce la sete.
+[la costa] Mio zio vende case sulla {costa|coast}, viste dal satellite.
+[la costa] Le {coste|coasts} della Sardegna hanno colori che la mia stampante rifiuta.
+[il clima] Un {clima|climate} mite, tranne quando arrivano i parenti.
+[il clima] Il {clima|climate} cambia e le zanzare hanno preso la residenza.
+[lo stretto] Il vento nello {stretto|strait} ruba parrucche e discorsi.
+[lo stretto] Chi soffre il mare, attraversa {lo stretto|the strait} a occhi chiusi, con un limone.
+
+### Ripasso
+[82.il divario] Il {divario|gap} fra la cartina e la montagna: ottocento metri in salita.
+[80.indossare] La montagna {indossa|to wear|porta} la neve come una stola.
+[73.di stagione] A ottobre i turisti sono {di stagione|in season}, come i funghi.
+[52.ripido] Il sentiero è {ripido|steep}, il mulo ci guarda con pietà.
+[41.la grandine] La {grandine|hail} ha bucato la mongolfiera, e l'orgoglio.
+[25.il pedaggio] Il {pedaggio|toll} del ponte lo riscuote un'oca.
