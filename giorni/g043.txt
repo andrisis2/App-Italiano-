@@ -1,0 +1,207 @@
+# Giorno 43
+img: pontevecchio
+minuti: 30
+
+## Grammatica: Ha detto che sarebbe venuto
+sotto: Il condizionale passato e il futuro nel passato
+
+### Regola
+### Come si fa
+*Avrei* o *sarei* + participio: *avrei parlato, sarei andat**a**, mi sarei lavat**a***. L'ausiliare è quello del passato prossimo.
+### 1. Quello che non è successo
+Volevi, potevi, dovevi, ma **no**:
+
+- ***Sarei venuta**, ma avevo la febbre.*
+- ***Avresti dovuto** dirmelo!*
+- *Mi **sarebbe piaciuto** conoscerlo.*
+
+In spagnolo «habría venido», in inglese «I would have come»: qui è uguale.
+---
+### 2. Il futuro visto dal passato
+Qui l'italiano è **diverso** da tutti! Un'azione futura rispetto a un momento passato vuole il condizionale **passato**, non presente.
+
+| | |
+|---|---|
+| spagnolo | «dijo que **vendría**» |
+| inglese | «he said he **would come**» |
+| italiano | *ha detto che **sarebbe venuto*** |
+
+Non importa se poi è venuto davvero o no:
+
+- *Sapevo che **avresti capito**.*
+- *Mi ha promesso che **avrebbe chiamato**.*
+- *Pensavo che **sarebbe stato** facile.*
+
+---
+### Presente o passato?
+| Se il verbo principale è… | | |
+|---|---|---|
+| al presente | *Dice che **verrà**.* | futuro |
+| al passato | *Ha detto che **sarebbe venuto**.* | condizionale passato |
+
+E con un'opinione su **adesso**, il condizionale presente: *Ha detto che **vorrebbe** un tè* (lo vuole adesso).
+
+> Con *dovere, potere, volere* e un infinito: ***avrei dovuto** studiare, **sarei dovuta** andare* (o *avrei dovuto andare*).
+
+### Punti
+non: Non è successo: **condizionale passato**. *Sarei venuta, ma…*
+fut: Futuro **visto dal passato**: *ha detto che **sarebbe venuto***, non *verrebbe*.
+ess: Con *andare, venire, restare* e i riflessivi: ***sarei*** + participio che si accorda.
+mod: *Avrei **dovuto**, avrei **potuto**, avrei **voluto*** + infinito.
+pres: Il verbo principale è al **presente**: dopo c'è il futuro: *dice che verrà*.
+ora: Un desiderio di **adesso**: condizionale presente: *vorrei, mi piacerebbe*.
+
+### Frasi
+[fut] Mi aveva giurato che {avrebbe smesso|smettere} di russare.
+[non] {Avrei risposto|(io) rispondere}, ma non sapevo la domanda.
+[ess] {Sarei partita/Sarei partito|(io) partire} con lui, ma il gatto non aveva il passaporto.
+[mod] {Avresti dovuto|(tu) dovere} dirmelo prima del matrimonio!
+[pres] Oggi dice che {cambierà|cambiare} vita, sul divano.
+[fut] Sapevo che prima o poi {saresti tornato/saresti tornata|(tu) tornare}.
+[non] Da ragazza {avrei sposato|(io) sposare} il cantante dei Pooh.
+[ora] Mi {piacerebbe|piacere} rivederlo, adesso che non ha più i baffi.
+[mod] Con quella voce {avrebbe potuto|potere} cantare, invece vende tappeti.
+[ess] Senza quella nebbia non {ci saremmo incontrati/ci saremmo incontrate|(noi) incontrarsi} mai.
+[fut] I miei erano sicuri che {avrei fatto|(io) fare} il medico.
+[non] Le {sarebbe piaciuto|piacere} vivere a Parigi, ma ha comprato casa a Rho.
+[pres] Promette che mi {scriverà|scrivere} ogni giorno, vediamo.
+[fut] Ha detto che {sarebbe arrivata|(lei) arrivare} alle otto: sono le undici.
+[mod] {Avrei voluto|(io) volere} abbracciarla, e invece ho detto «tutto bene?».
+[ora] {Vorrei|(io) volere} avere ancora vent'anni, solo dalle sei alle otto di sera.
+
+### Riserva
+[fut] Non immaginavo che un giorno {avrei vissuto|(io) vivere} qui.
+[fut] Hanno promesso che {avrebbero riparato|riparare} l'ascensore: era il 2019.
+[fut] Il dottore ci ha assicurato che non {avremmo sentito|(noi) sentire} niente.
+[fut] Mi hai scritto che {saresti passato/saresti passata|(tu) passare} a salutarmi.
+[fut] Credevo che dopo l'esame {avrei dormito|(io) dormire} tre giorni.
+[fut] Nel 1995 dicevano che nel 2020 {avremmo avuto|(noi) avere} le macchine volanti.
+[fut] Lei gli disse che lo {avrebbe aspettato|aspettare} per sempre, e aspettò fino a giovedì.
+[non] {Avrei comprato|(io) comprare} quella casa, ma ho comprato un cane.
+[non] Che peccato! Ti {avremmo invitato/avremmo invitata|(noi) invitare}, ma non avevamo il numero.
+[non] Al posto tuo {avrei riso|(io) ridere}, e poi avrei pianto.
+[non] Mio zio {avrebbe mangiato|mangiare} anche il secondo pollo, ma era finto.
+[non] Loro {avrebbero preferito|preferire} un maschio, e invece sono nata io.
+[ess] {Mi sarei alzata/Mi sarei alzato|(io) alzarsi} presto, ma il letto mi ha convinta.
+[ess] I nonni {sarebbero rimasti|rimanere} al paese, ma i figli erano in città.
+[ess] Marta {sarebbe diventata|diventare} famosa, con un po' di voce.
+[ess] {Saremmo andati/Saremmo andate|(noi) andare} al mare, ma hanno rubato la macchina.
+[ess] In un altro secolo {ti saresti fatta/ti saresti fatto|(tu) farsi} pirata.
+[mod] {Avremmo potuto|(noi) potere} vincere, se il portiere non fosse stato al bar.
+[mod] Non {avrei dovuto|(io) dovere} aprire quella lettera, era di mia suocera.
+[mod] {Avrebbero voluto|(loro) volere} chiamarmi Italo: li ringrazio ogni giorno.
+[mod] {Avreste potuto|(voi) potere} avvisarmi, ho cucinato per dodici!
+[mod] {Avrei dovuto|(io) dovere} imparare a ballare prima del matrimonio, non durante.
+[pres] È convinto che un giorno {avrà|avere} una barca.
+[pres] Dicono che la fabbrica {chiuderà|chiudere} a settembre.
+[pres] So già che {ti pentirai|(tu) pentirsi} di quel tatuaggio.
+[pres] Mia sorella giura che non {si sposerà|sposarsi} mai più. È la quarta volta.
+[ora] {Preferirei|(io) preferire} non parlarne, se non ti dispiace.
+[ora] Oggi come oggi non {rifarei|(io) rifare} niente, tranne la doccia.
+[ora] Non {cambieresti|(tu) cambiare} qualcosa della tua vita, adesso?
+[ora] Se potessi scegliere, ora {tornerei|(io) tornare} a quella sera.
+
+### Ripasso
+[42.cons] {Dovresti|(tu) dovere} scrivergli, siamo tutti grandi ormai.
+[42.gent] Mi {racconteresti|(tu) raccontare} com'è andata, quella notte a Rimini?
+[41.comp] Non è venuto all'appuntamento: {avrà avuto|avere} paura.
+[41.irr] Un giorno {vedremo|(noi) vedere} quelle foto e rideremo.
+[39.manc] Dopo trent'anni {mi manca|(lui) mancare + a me} ancora il suo modo di fischiare.
+[36.att] Era un segreto e ho promesso di non {dirglielo|dire + a lei + il segreto}.
+[20.prima] Quella sera non sapevo che lui {aveva comprato|comprare} due biglietti.
+[19.fatto] A vent'anni {ho perso|(io) perdere} un treno, e ho trovato mia moglie.
+
+## Parole: Rimpianti
+sotto: Le strade non prese
+
+### Elenco
+il rimpianto | regret (for what you didn't do) | nome | Per quello che **non** hai fatto. *Il rimorso* è per quello che hai fatto.
+pentirsi di | to regret, to repent | verbo | *Mi pento **di** averlo detto. Me ne sono pentita.*
+tornare indietro | to go back | espressione | Nello spazio e nel tempo: *se potessi tornare indietro…*
+il bivio | fork in the road | nome | Dove la strada si divide. Anche nella vita.
+cogliere l'occasione | to seize the opportunity | espressione | *Cogliere* anche un fiore: participio *colto*.
+sprecare | to waste | verbo | *Sprecare l'acqua, il tempo, il talento*. Il nome: *lo spreco*. In spagnolo «desperdiciar».
+ormai | by now, too late now | avverbio | *Ormai è tardi.* In spagnolo «ya, a estas alturas».
+altrimenti | otherwise | connettivo | *Sbrigati, altrimenti perdiamo il treno.* Anche *se no*.
+il destino | fate, destiny | nome | *Era destino!* In spagnolo «destino» è anche la meta di un viaggio: in italiano *la destinazione*.
+valere la pena | to be worth it | espressione | *Vale la pena **di** provarci. Ne è valsa la pena.* Ausiliare *essere*.
+rassegnarsi a | to resign oneself to | verbo | *Mi sono rassegnata **a** vivere senza ascensore.*
+sognare a occhi aperti | to daydream | espressione | *Ad occhi aperti*, si dice anche così.
+
+### Testo: Le tre vite di Ernesto
+Ernesto vende bottoni da quarant'anni, ma ha avuto altre due vite. || Ernesto has been selling buttons for forty years, but he has had two other lives.
+Le ha avute *a occhi aperti=sognare a occhi aperti*, tra un cliente e l'altro. || He had them daydreaming, between one customer and the next.
+
+Nella prima, a vent'anni, sale sul treno per Trieste. || In the first, at twenty, he gets on the train to Trieste.
+Quella mattina, davvero, era arrivato fino al *bivio=il bivio* della stazione. || That morning, in reality, he had got as far as the fork by the station.
+Una compagnia di teatro gli aveva detto che lo avrebbe aspettato fino alle nove. || A theatre company had told him they would wait for him until nine.
+Lui *era tornato indietro=tornare indietro* a prendere l'ombrello. *Ormai=ormai* è tardi, si era detto alle nove e cinque. || He had gone back for his umbrella. It's too late now, he had told himself at five past nine.
+
+Nella seconda chiede ad Alma di ballare, *altrimenti* la chiede un altro. || In the second he asks Alma to dance, otherwise someone else will.
+Nella vita vera ballò un altro: Ernesto non aveva saputo *cogliere l'occasione*. || In real life someone else danced: Ernesto had not managed to seize the opportunity.
+
+«Ti *sei pentito=pentirsi di*?» gli chiede la nipote. «Hai *rimpianti=il rimpianto*?» || «Are you sorry?» his granddaughter asks him. «Any regrets?»
+Ernesto conta sei bottoni di madreperla. || Ernesto counts out six mother-of-pearl buttons.
+«Forse ho *sprecato=sprecare* un po' di talento. Ma una mattina, nel '78, è entrata una signora che cercava un bottone verde. Ci ha messo tre ore a sceglierlo.» || «Maybe I've wasted a little talent. But one morning, in '78, a lady came in looking for a green button. She took three hours to choose it.»
+«La nonna!» || «Grandma!»
+«*È valsa la pena=valere la pena* di vendere bottoni. Al *destino=il destino* non *mi sono rassegnato=rassegnarsi a*: gli ho fatto lo sconto.» || «It was worth selling buttons. I didn't resign myself to fate: I gave it a discount.»
+
+### Scelte
+[pentirsi di] Mi sono pentita ___ aver tagliato i capelli da sola. | di | a ; per ; da || *Pentirsi di* + infinito passato.
+[valere la pena] Tre ore di fila, ma ne è ___ la pena. | valsa | valuta ; servita ; costata || *Valere*: participio *valso*. *La valuta* è la moneta di un Paese.
+[cogliere l'occasione] Ha ___ l'occasione e si è trasferita a Berlino. | colto | cotto ; scelto ; tolto || *Cogliere, colto*. *Cotto* viene da *cuocere*.
+[sprecare] Non ___ l'acqua mentre lavi i denti! | sprecare | spegnere ; spremere ; sperare || *Spremere* un'arancia, *sperare* in bene, *sprecare* l'acqua.
+[il rimpianto] Ho un solo ___: non aver imparato a suonare. | rimpianto | rimprovero ; pianto ; riparo || *Il rimpianto* è per quello che non hai fatto. *Un rimprovero* te lo fa tua madre.
+[ormai] È partito un'ora fa, ___ non lo raggiungi più. | ormai | mai ; giammai ; affatto || *Ormai* = a questo punto, e non si può cambiare.
+[altrimenti] Copriti, ___ ti ammali. | altrimenti | altrove ; altrui ; anzi || *Altrimenti* = se no. *Altrove* = in un altro posto.
+[rassegnarsi a] Non mi rassegno ___ perdere ogni partita. | a | di ; per ; da || *Rassegnarsi a* + infinito o nome.
+[tornare indietro] Abbiamo sbagliato strada: torniamo ___. | indietro | dietro ; dopo ; addietro || *Tornare indietro* = fare la strada al contrario.
+[il destino] Ci siamo incontrati per caso tre volte: era ___! | destino | destinazione ; destinato ; deserto || *La destinazione* è dove arriva il treno.
+
+### Frasi
+[il rimpianto] Non ho {rimpianti|regrets}, ho solo una lista lunga di cose non fatte.
+[pentirsi di] {Mi sono pentita di/Mi sono pentito di|to regret} aver invitato anche i cugini di Asti.
+[tornare indietro] Se potessi {tornare indietro|to go back}, comprerei più gelato e meno enciclopedie.
+[il bivio] Al {bivio|fork in the road} lui voleva andare a destra, lei a sinistra, il cane a casa.
+[cogliere l'occasione] {Ho colto l'occasione|to seize the opportunity} per scappare dalla finestra del bagno.
+[sprecare] In questa casa non si {spreca|to waste} niente: ieri era arrosto, oggi è polpetta.
+[ormai] {Ormai|by now} conosco i tuoi scherzi, ma rido per educazione.
+[altrimenti] Mettiti gli occhiali, {altrimenti|otherwise|se no/sennò} saluti la statua.
+[il destino] Il {destino|fate} ha un ottimo senso dell'umorismo e un pessimo orario.
+[valere la pena] Non {vale la pena|to be worth it} di arrabbiarsi per un parcheggio. O forse sì.
+[rassegnarsi a] {Mi sono rassegnata a/Mi sono rassegnato a|to resign oneself to} trovare sabbia nelle scarpe fino a dicembre.
+[sognare a occhi aperti] A scuola {sognavo a occhi aperti|to daydream} e a casa dormivo a occhi chiusi.
+
+### Riserva
+[il rimpianto] Il suo più grande {rimpianto|regret} è un panino lasciato a metà a Istanbul.
+[il rimpianto] Meglio un rimorso che {un rimpianto|a regret (for not doing)}, diceva mia zia, che aveva tre mariti.
+[pentirsi di] Non {ti pentirai di|to regret} avermi ascoltata.
+[pentirsi di] {Si è pentito del|to regret} tatuaggio prima della fine.
+[tornare indietro] {Torniamo indietro|to go back}, ho lasciato il ferro acceso!
+[tornare indietro] Il cane {è tornato indietro|to go back} da solo, più furbo di noi.
+[il bivio] La mia vita è a {un bivio|a fork in the road}: pizza o sushi?
+[il bivio] Al secondo {bivio|fork in the road} prenda la strada con le mucche.
+[cogliere l'occasione] {Cogli l'occasione|(tu) to seize the opportunity}, il capo oggi è di buon umore!
+[cogliere l'occasione] Non {ha colto l'occasione|to seize the opportunity} e il posto l'ha preso un altro.
+[sprecare] Che peccato {sprecare|to waste} una bella giornata in fila alle poste.
+[sprecare] Hai {sprecato|to waste} l'ultima cartuccia per stampare un cruciverba.
+[ormai] {Ormai|by now} fa buio alle cinque.
+[ormai] La torta è bruciata, {ormai|by now} chiamiamola «rustica».
+[altrimenti] Rispondi tu, {altrimenti|otherwise|se no/sennò} ci parlo io e litighiamo.
+[altrimenti] Sarà uscito, {altrimenti|otherwise|se no/sennò} avrebbe aperto.
+[il destino] Era {destino|fate} che perdessimo proprio quel treno.
+[il destino] Nessuno sfugge al suo {destino|fate}, o a mia zia.
+[valere la pena] {Vale la pena|to be worth it} di salire fin lassù, solo per la focaccia.
+[valere la pena] Mille scalini, ma ne {è valsa la pena|to be worth it}.
+[rassegnarsi a] Non {ti rassegnare a/rassegnarti a|to resign oneself to} una vita senza dolce.
+[rassegnarsi a] {Si è rassegnato al|to resign oneself to} rumore dei vicini e ha comprato una batteria.
+[sognare a occhi aperti] Smettila di {sognare a occhi aperti|to daydream|sognare ad occhi aperti}, il semaforo è verde.
+[sognare a occhi aperti] {Sogna a occhi aperti|to daydream|Sogna ad occhi aperti} una casa con una stanza solo per le scarpe.
+
+### Ripasso
+[42.licenziare] Avrei voluto {licenziarmi|to quit one's job}, ma mi hanno dato un aumento.
+[41.l'ombra] È cresciuto all'{ombra|shadow} di un fratello bravissimo in tutto.
+[39.la dichiarazione] Avrei fatto {la dichiarazione|the declaration}, ma è passato un camion.
+[36.ricambiare] Lei non {ha ricambiato|to return (feelings)}, ma gli ha regalato un cactus.
+[31.perdersi di vista] {Ci siamo persi di vista/Ci siamo perse di vista|to lose touch} per colpa di un numero sbagliato.
+[22.la nostalgia] La {nostalgia|longing} ha il sapore delle caramelle di mia nonna.

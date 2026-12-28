@@ -1,6 +1,6 @@
 # «Un giorno alla volta»: a che punto siamo
 
-**Scritti e pubblicati: i giorni da 1 a 40** (le prime cinque tappe). Il programma completo, 96 giorni in 12 tappe, è in
+**Scritti e pubblicati: i giorni da 1 a 48** (le prime sei tappe). Il programma completo, 96 giorni in 12 tappe, è in
 `PROGRAMMA.md`; i titoli delle tappe che si leggono nell'app sono in `tappe.txt` (l'ultimo numero è il totale dei giorni).
 Si scrive e si pubblica **una tappa alla volta**: finché mancano giorni, l'app dice «i prossimi arrivano presto».
 

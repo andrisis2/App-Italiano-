@@ -1,0 +1,206 @@
+# Giorno 44
+img: pantheon
+minuti: 30
+
+## Grammatica: Mi dica, si accomodi
+sotto: Il Lei, in ogni sua forma
+
+### Regola
+### Il Lei è una «lei»
+*Lei* = «usted». Si usa con chi non conosci, con chi è più anziano, negli uffici, nei negozi. Verbo, pronomi e possessivi sono quelli di **terza persona femminile**, anche per un uomo:
+
+| | tu | Lei |
+|---|---|---|
+| verbo | *come **stai**?* | *come **sta**?* |
+| diretto | ***ti** ringrazio* | ***La** ringrazio* |
+| indiretto | ***ti** scrivo* | ***Le** scrivo* |
+| riflessivo | *come **ti** chiami?* | *come **si** chiama?* |
+| possessivo | *il **tuo** nome* | *il **Suo** nome* |
+| dopo preposizione | *per **te*** | *per **Lei*** |
+
+La maiuscola (*La, Le, Suo*) è solo nelle lettere formali. L'**aggettivo** invece segue la persona vera: *Signore, Lei è molto gentil**e** e simpatic**o***.
+---
+### L'imperativo con il Lei
+È un congiuntivo, come in spagnolo («hable, coma, diga»):
+
+| | tu | Lei |
+|---|---|---|
+| -are | *parla!* | ***parli**!* |
+| -ere | *prendi!* | ***prenda**!* |
+| -ire | *senti! finisci!* | ***senta**! **finisca**!* |
+
+Gli irregolari vengono dalla prima persona: *vengo → **venga**, dico → **dica**, vado → **vada**, esco → **esca**, faccio → **faccia**, tengo → **tenga***.
+
+*Essere **sia**, avere **abbia**, dare **dia**, stare **stia**, sapere **sappia***.
+---
+### Pronomi e negazione
+Il pronome sta **prima**: ***mi** scusi, **si** accomodi, **me lo** dia, non **si** preoccupi*. La negazione è semplice: ***non** + la stessa forma*: *non **tocchi***.
+
+> Con più persone oggi si usa il **voi**: *Signori, **accomodatevi**.* Il *Loro* vive solo nei ristoranti molto eleganti. Per passare al tu: ***Possiamo darci del tu?***
+
+### Punti
+verb: Il verbo è alla **terza persona**: *Lei è, Lei ha, come sta*.
+imp: L'imperativo con il *Lei* è un congiuntivo: *-are* → **-i**, *-ere, -ire* → **-a**.
+irr: Irregolari: *venga, dica, vada, faccia, esca, sia, abbia, dia, stia*.
+pron: ***La*** se il verbo è diretto, ***Le*** se vuole *a*; *si* per i riflessivi. Sempre prima del verbo.
+poss: Il possessivo è ***Suo, Sua***; dopo una preposizione *Lei*.
+tu: Qui si dà del **tu** o del **voi**: cambia tutto.
+
+### Frasi
+[imp] Signora, {parli|parlare} pure, siamo soli. A parte il pappagallo.
+[irr] {Venga|venire} avanti, avvocato, il cane non morde.
+[pron] Gentile professore, {Le} scrivo per una questione delicata: ho perso la tesi.
+[poss] Dottoressa, ho ricevuto il {Suo|possessivo} messaggio alle tre di notte.
+[verb] Scusi, Lei {è|essere} il signore che cercava il gatto?
+[imp] {Prenda|prendere} la seconda porta, non la prima: è l'armadio.
+[pron] {La} disturbo se fumo? No, se smette.
+[tu] Ragazzi, {scrivete|scrivere} il vostro nome in stampatello.
+[irr] {Faccia|fare} con calma, l'ufficio chiude tra due minuti.
+[imp] Non {tocchi|toccare} quel bottone!
+[poss] Signor Riva, questo pacco è per {Lei|pronome}.
+[pron] Come {si} chiama il Suo cane, se posso?
+[irr] {Abbia|avere} pazienza, il direttore sta finendo il cruciverba.
+[verb] Dottore, {ha|avere} un minuto, o torno nel prossimo secolo?
+[tu] Mamma, {senti|sentire}, posso richiamarti dopo?
+[imp] {Aspetti|aspettare}, signora, ha dimenticato il marito!
+
+### Riserva
+[imp] {Firmi|firmare} qui, qui, qui, e anche sul retro.
+[imp] Signore, {scenda|scendere} dal tavolo, per cortesia.
+[imp] {Finisca|finire} pure il caffè, il treno può aspettare. Ah no.
+[imp] Non {si preoccupi|preoccuparsi}, il serpente è finto.
+[imp] {Chiuda|chiudere} gli occhi e mi dica che cosa sente.
+[imp] {Paghi|pagare} alla cassa e poi torni da me, piangendo.
+[imp] {Legga|leggere} bene prima di firmare, soprattutto in fondo.
+[irr] {Vada|andare} dritto e giri quando vede mia zia.
+[irr] Mi {dica|dire} tutto, dall'inizio, senza i cugini.
+[irr] {Stia|stare} fermo, ho quasi finito l'orecchio destro.
+[irr] {Esca|uscire} subito da quella fontana!
+[irr] {Sia|essere} gentile, mi tenga il posto.
+[irr] {Tenga|tenere} pure il resto, e anche l'ombrello.
+[irr] Mi {dia|dare} retta, quel vestito no.
+[pron] Signora, {La} accompagno alla porta, o alla macchina, o a casa.
+[pron] {Le} piace il mio nuovo taglio, signor preside?
+[pron] Ingegnere, {La} ringrazio infinitamente del ponte.
+[pron] {Le} dispiace spostare l'elefante? È in doppia fila.
+[pron] Signora, {si} sieda, le notizie sono due.
+[pron] {La} chiamo domani, o quando ritrovo il Suo numero.
+[poss] Signora, può ripetere il {Suo|possessivo} cognome? Più piano, senza ridere.
+[poss] La {Sua|possessivo} proposta è interessante, professore, ma illegale.
+[poss] Senza di {Lei|pronome}, signor Ugo, questo ufficio non sarebbe lo stesso: funzionerebbe.
+[poss] Le {Sue|possessivo} scarpe, avvocato, sono di due colori diversi.
+[verb] Signora, {vuole|volere} sedersi? No? Allora mi siedo io.
+[verb] Lei {conosce|conoscere} il detto «chi dorme non piglia pesci»?
+[verb] Professoressa, Lei mi {ha dato|dare (passato prossimo)} un voto o un numero di telefono?
+[verb] Signore, {si è seduto|sedersi (passato prossimo)} sul mio cappello.
+[tu] Paolo, {vieni|venire} qui un secondo, e porta uno straccio.
+[tu] Signori, {accomodatevi|accomodarsi}, il pranzo è in tavola.
+[tu] Tesoro, {fai/fa'|fare} attenzione, il pavimento è bagnato.
+[tu] Bambini, non {gridate|gridare}, la nonna sta vincendo a carte.
+
+### Ripasso
+[43.fut] Mi avevano detto che Lei {sarebbe arrivato/sarebbe arrivata|(Lei) arrivare} ieri.
+[43.mod] {Avrei dovuto|(io) dovere} darle del Lei, era la regina.
+[42.gent] {Potrebbe|(Lei) potere} dirmi l'ora, senza guardare male?
+[41.ipo] Quel signore elegante {sarà|essere} il direttore, o il cameriere.
+[40.comb] Il modulo {glielo|a Lei + il modulo} compilo io, signora.
+[37.corti] {Dammi|(tu) dare + a me} del tu, per favore, ho solo trent'anni!
+[33.cort] Signor sindaco, {La|(a Lei)} aspettano in piazza, arrabbiati.
+[8.pre] Il direttore è {in} ufficio, ma non per Lei.
+
+## Parole: Un'e-mail formale
+sotto: Dall'oggetto ai cordiali saluti
+
+### Elenco
+gentile | dear (formal); kind | aggettivo | *Gentile dottoressa Neri,* apre un'e-mail formale. *Egregio* è solo per uomini, e un po' antico.
+cordiali saluti | kind regards | espressione | Per finire. Più freddo: *distinti saluti*. Più caldo: *un caro saluto*.
+in allegato | attached | espressione | ***In** allegato trova il documento.* E poi si dimentica di metterlo.
+in merito a | regarding | espressione | *In merito **alla** Sua richiesta*. Anche *riguardo a*.
+la richiesta | request | nome | *Fare una richiesta*. Da *chiedere*.
+la disponibilità | availability; willingness | nome | *La ringrazio per la disponibilità.* L'aggettivo: *disponibile*.
+cortese | kind, courteous | aggettivo | *In attesa di un Suo cortese riscontro* = aspetto una risposta.
+il riscontro | reply, feedback | nome | Parola degli uffici: *attendo un Suo riscontro*.
+rivolgersi a | to turn to, to address | verbo | *Mi rivolgo **a** Lei per un consiglio. Per informazioni, rivolgersi **alla** portineria.*
+confermare | to confirm | verbo | *Confermo l'appuntamento.* Il nome: *la conferma*.
+sollecitare | to chase up, to urge | verbo | *Sollecitare una risposta* = chiederla di nuovo. Il nome: *un sollecito*.
+allegro | cheerful | aggettivo | Non c'entra niente con *allegato*, ma nelle e-mail succede.
+
+### Testo: Oggetto: richiesta di informazioni (terzo tentativo)
+*Gentile=gentile* dottoressa Bassi, || Dear Dr Bassi,
+*mi rivolgo a=rivolgersi a* Lei *in merito al=in merito a* corso di traduzione del mese prossimo. || I am writing to you regarding next month's translation course.
+Ho già inviato una *richiesta=la richiesta* il 3 e una il 10, ma non ho ancora avuto *riscontro=il riscontro*. || I already sent one request on the 3rd and one on the 10th, but have not yet had a reply.
+
+Le sarei grata se potesse *confermare* la mia iscrizione e l'orario delle lezioni. || I would be grateful if you could confirm my enrolment and the times of the lessons.
+*In allegato=in allegato* trova il modulo compilato e la copia del documento. || Please find attached the completed form and a copy of my ID.
+Mi scuso se *sollecito=sollecitare* una risposta, ma il treno costa ogni giorno di più. || I apologise for chasing a reply, but the train gets more expensive every day.
+
+La ringrazio per la *disponibilità=la disponibilità* e resto in attesa di un Suo *cortese* messaggio. || Thank you for your availability; I look forward to your kind reply.
+*Cordiali saluti=cordiali saluti*, || Kind regards,
+Sara Conti || Sara Conti
+
+= Risposta, dopo quattro minuti || Reply, four minutes later
+Gentile signora Conti, || Dear Ms Conti,
+confermo tutto. Le due richieste erano finite nella posta indesiderata, tra un principe in esilio e una crema miracolosa. || I confirm everything. Your two requests had ended up in the spam folder, between an exiled prince and a miracle cream.
+Nell'allegato, però, non c'è il modulo: c'è la foto di un cane *allegro* con un cappello da festa. || The attachment, however, isn't the form: it's a photo of a cheerful dog in a party hat.
+L'abbiamo iscritto. || We've enrolled him.
+Cordiali saluti || Kind regards
+
+### Scelte
+[in allegato] ___ allegato trova il mio curriculum. | In | Per ; Di ; Con || *In allegato*. E nella frase con il verbo: *Le allego il curriculum*.
+[rivolgersi a] Per informazioni rivolgersi ___ segreteria. | alla | dalla ; nella ; della || *Rivolgersi a*. Sui cartelli l'infinito vale come istruzione per tutti.
+[cordiali saluti] In attesa di un Suo riscontro, porgo ___ saluti. | cordiali | carini ; corti ; amorosi || *Cordiali saluti, distinti saluti*.
+[il riscontro] Non ho ancora ___ riscontro alla mia e-mail. | avuto | fatto ; detto ; messo || *Avere, ricevere, attendere un riscontro*.
+[in merito a] Le scrivo in merito ___ Suo annuncio. | al | del ; dal ; nel || *In merito a*, ma *a proposito **di***.
+[la disponibilità] La ringrazio ___ la disponibilità. | per | di ; a ; con || *Ringraziare per* o *di*; con l'articolo, *per la disponibilità* o *della disponibilità*.
+[sollecitare] Ho dovuto ___ il pagamento due volte. | sollecitare | solleticare ; sollevare ; soggiornare || *Solleticare* fa ridere, *sollecitare* un po' meno.
+[gentile] ___ professoressa, Le scrivo per la tesi. | Gentile | Amata ; Bella ; Simpatica || *Gentile* va bene per tutti. *Cara* solo se vi conoscete.
+[confermare] Le ___ l'appuntamento di giovedì alle dieci. | confermo | affermo ; fermo ; confesso || *Affermare* = dire con sicurezza; *confessare* = ammettere una colpa.
+[la richiesta] Abbiamo ricevuto la Sua ___ di rimborso. | richiesta | ricerca ; chiesta ; riserva || *La richiesta* viene da *richiedere*. *La ricerca* la fa lo scienziato.
+
+### Frasi
+[gentile] {Gentile|dear (formal)} signor Bianchi, il Suo pappagallo parla ancora di noi.
+[cordiali saluti] Ha chiuso la lettera d'amore con «{cordiali saluti|kind regards|distinti saluti}».
+[in allegato] {In allegato|attached} trova le foto, tranne quella con l'asino.
+[in merito a] Vorrei parlare con Lei {in merito al|regarding|riguardo al} rumore delle quattro di notte.
+[la richiesta] La Sua {richiesta|request} è stata accettata, respinta e accettata di nuovo.
+[la disponibilità] Mi può dare la Sua {disponibilità|availability} per la prossima settimana?
+[cortese] Il portiere è sempre {cortese|courteous|gentile}, anche quando dice di no.
+[il riscontro] Attendo {un riscontro|a reply} da marzo, e la barba cresce.
+[rivolgersi a] Per i reclami {si rivolga al|(Lei) to turn to} mio collega, quello sordo.
+[confermare] Il volo è {confermato|to confirm}, i bagagli forse.
+[sollecitare] {Sollecito|to chase up} la risposta ogni lunedì, come una preghiera.
+[allegro] È un ufficio triste con una pianta {allegra|cheerful}.
+
+### Riserva
+[gentile] È stato così {gentile|kind} da portarmi la spesa fino al quarto piano.
+[gentile] {Gentile|dear (formal)} direttrice, mio figlio non ha mangiato il compito, è stato il fratello.
+[cordiali saluti] «{Cordiali saluti|kind regards|Distinti saluti}», cioè «non scrivermi più».
+[cordiali saluti] Prima di «{cordiali saluti|kind regards|distinti saluti}» controlla di aver tolto le parolacce.
+[in allegato] Trova la fattura {in allegato|attached}: respiri profondamente.
+[in allegato] Ho scritto «{in allegato|attached}» e non ho allegato niente.
+[in merito a] {In merito alla|regarding|Riguardo alla} Sua offerta, abbiamo riso molto.
+[in merito a] Nessuna notizia {in merito allo|regarding|riguardo allo} sciopero.
+[la richiesta] Le {richieste|requests} si fanno solo di martedì, dalle nove alle nove e un quarto.
+[la richiesta] A grande {richiesta|request}, la zia canterà ancora.
+[la disponibilità] Grazie per {la disponibilità|your availability}, anche se non ha risposto.
+[la disponibilità] Cerchiamo una tata con {disponibilità|availability} la sera.
+[cortese] Una risposta {cortese|courteous|gentile} spegne metà degli incendi.
+[cortese] Siate {cortesi|courteous|gentili} con chi vi serve il pane.
+[il riscontro] Senza {un riscontro|a reply} entro venerdì, venderemo il divano.
+[il riscontro] Il libro ha avuto {un riscontro|(a) reception, response} ottimo, soprattutto tra i parenti.
+[rivolgersi a] Non so a chi {rivolgermi|to turn to}: il medico è anche il sindaco.
+[rivolgersi a] {Mi sono rivolta a/Mi sono rivolto a|to turn to} un avvocato, che si è rivolto a un altro avvocato.
+[confermare] Può {confermare|to confirm} la data di nascita? «Purtroppo sì.»
+[confermare] L'eccezione {conferma|to confirm} la regola, e in italiano le regole sono tutte confermate.
+[sollecitare] Ho {sollecitato|to chase up} l'idraulico con una torta.
+[sollecitare] Ci {sollecitano|to urge} a pagare, noi li sollecitiamo ad aspettare.
+[allegro] Che gente {allegra|cheerful}! Chi ha vinto?
+[allegro] Metti una musica {allegra|cheerful}, dobbiamo pulire il forno.
+
+### Ripasso
+[43.altrimenti] Rispondete entro lunedì, {altrimenti|otherwise|se no/sennò} mangiamo tutto noi.
+[42.il curriculum] Le invio {il curriculum|my CV|il mio curriculum} e una foto in cui rido poco.
+[42.candidarsi] Vorrei {candidarmi|to apply} per il posto di assaggiatore.
+[40.il bonifico] Per il {bonifico|bank transfer} mi serve il Suo codice, non la Sua storia.
+[33.inoltrare] Ho {inoltrato|to forward} la Sua lettera a chi può capirla.
+[28.disdire] Mi scusi, devo {disdire|to cancel|annullare} l'appuntamento con il destino.

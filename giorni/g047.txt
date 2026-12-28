@@ -1,0 +1,207 @@
+# Giorno 47
+img: ostia
+minuti: 30
+
+## Grammatica: Più di, più che
+sotto: Comparativi e superlativi
+
+### Regola
+### Di o che?
+In spagnolo è sempre «que», in inglese «than». In italiano bisogna scegliere:
+
+| | |
+|---|---|
+| ***di*** + nome, pronome, numero | *Ugo è più alto **di** Leo. **di** me. Più **di** cento.* |
+| ***che*** tra due aggettivi | *È più lungo **che** bello.* |
+| ***che*** tra due verbi | *Meglio ridere **che** piangere.* |
+| ***che*** davanti a una preposizione | *Si sta meglio qui **che** al cinema.* |
+| ***che*** tra due quantità | *Ci sono più attori **che** spettatori.* |
+
+**Il trucco**: due cose, una qualità → *di*. Una cosa, due qualità (o due azioni, due posti, due quantità) → *che*.
+
+*Di* si unisce all'articolo: *più bello **del** libro*. E davanti a un verbo coniugato: *più di quanto pensi*, *più di quello che credi*.
+---
+### Meglio o migliore?
+| | aggettivo (accanto a un nome, con *essere*) | avverbio (con un verbo) |
+|---|---|---|
+| buono / bene | ***migliore, migliori*** | ***meglio*** |
+| cattivo / male | ***peggiore, peggiori*** | ***peggio*** |
+
+- *È il **migliore** attore. I suoi film **migliori**.* — *Recita **meglio** di tutti.*
+- *È **meglio** aspettare.* (*essere* + verbo: *meglio*)
+
+*Maggiore* e *minore*: la sorella ***maggiore***, il figlio ***minore***. Non ~~più meglio~~, non ~~più migliore~~!
+---
+### Uguale, e il più di tutti
+**Uguale**: *alto **come** Leo* o *(tanto) alto **quanto** Leo*.
+
+**Superlativo**: *il film più bello **del** mondo*, non ~~nel mondo~~. L'articolo si dice **una volta sola**: ***il** film più bello* o ***il** più bel film*, mai ~~il film il più bello~~.
+
+**Assoluto**: *bell**issimo**, lungh**issimo**, antich**issimo***. Speciali: *ottimo, pessimo, massimo, minimo*.
+
+> *Sempre più* = «cada vez más»: *È **sempre più** difficile.* E *più… più*: ***Più** lo guardo, **più** mi piace.*
+
+### Punti
+di: *Di* + nome, pronome, numero: *più alto **di** Leo, più **di** cento*.
+che: *Che* tra due qualità, due verbi, due quantità, o davanti a una preposizione.
+mig: Accanto a un nome: ***migliore, peggiore***, al plurale in **-i**.
+meg: Con un verbo: ***meglio, peggio***; anche *è meglio* + infinito.
+sup: *Il più bello **di/del***, con un articolo solo.
+ugu: *Come, quanto* = uguale; *sempre più*; *più… più*.
+
+### Frasi
+[di] Il film dura più {di} tre ore, la mia pazienza una.
+[che] È un attore più bello {che} bravo.
+[mig] È uno dei suoi film {migliori|buono}, cioè dormo solo all'inizio.
+[meg] Questa attrice piange {meglio|bene} di tutte, sembra una fontana.
+[sup] È il peggior finale {della|preposizione + articolo} storia del cinema.
+[ugu] Il cattivo è bello {come/quanto} il buono, e veste con più gusto.
+[che] In sala c'erano più poltrone {che} spettatori.
+[di] Il libro è più lungo {del|preposizione + articolo} film, ma profuma di più.
+[meg] Il primo tempo va male, il secondo va {peggio|male}.
+[che] Mi piace di più vederli a casa {che} al cinema: ho la coperta.
+[mig] Mio fratello {maggiore|grande (superiore)} ha visto Titanic undici volte, e spera ancora.
+[sup] «La vita è bella» è {il} film più triste che mi abbia fatto ridere.
+[ugu] Più lo guardo, {più} mi sembra di conoscere l'assassino.
+[di] Quel regista parla più {di} noi, e noi siamo in sei.
+[che] Preferisco ridere {che/piuttosto che} piangere, ma ho sbagliato sala.
+[meg] È {meglio|bene} arrivare prima della pubblicità, o dopo?
+
+### Riserva
+[di] La colonna sonora è più famosa {del|preposizione + articolo} film.
+[di] Ho pagato meno {di} dieci euro, e per un'ora ho dormito benissimo.
+[di] Il cane recita meglio {dei|preposizione + articolo} protagonisti.
+[di] Nessuno conosce i dialoghi meglio {di} mia madre, li dice prima.
+[di] L'attore è più basso {di} quello che pensavo.
+[che] È più facile criticare un film {che} farlo.
+[che] È una storia più strana {che} interessante.
+[che] Abbiamo mangiato più popcorn {che} pane in tutta la settimana.
+[che] C'è più gente fuori {che} dentro: è uscito l'attore a fumare.
+[che] La parte è scritta più per lui {che} per lei.
+[che] Il regista è più simpatico {che} puntuale: aspettiamo dal 2018.
+[mig] Le scene {migliori|buono} sono quelle senza parole.
+[mig] È il {peggiore/peggior|cattivo} attore del paese, e tutti gli vogliono bene.
+[mig] La sorella {minore|piccola (inferiore)} fa la controfigura, cade per mestiere.
+[mig] Ha vinto il premio come {migliore/miglior|buono} attrice, e ha ringraziato il parrucchiere.
+[mig] Ho posti {peggiori|cattivo} dei tuoi: dietro una colonna.
+[meg] Dalla prima fila si vede {peggio|male}, ma si sente il profumo dell'attrice.
+[meg] Oggi sto {meglio|bene}, ho visto un film dove muoiono tutti.
+[meg] Doppiato o in lingua originale: come lo capisci {meglio|bene}?
+[meg] È {meglio|bene} non dire il finale a chi ha un coltello in mano.
+[meg] Più invecchia, {meglio|bene} recita, come il parmigiano.
+[sup] È la sala più piccola {d'|preposizione} Italia: otto posti e una stufa.
+[sup] È {la} commedia più divertente dell'anno, dice il cugino del regista.
+[sup] Il momento più bello {della|preposizione + articolo} serata è stato l'intervallo.
+[sup] Chi è {l'} attore più pagato del mondo? Non mio marito.
+[sup] Una fila {lunghissima|lungo (superlativo)}, e il film era quello sbagliato.
+[ugu] I biglietti sono sempre {più} cari e i popcorn anche.
+[ugu] Recita bene {come/quanto} canta, cioè poco.
+[ugu] {Meno|il contrario di «più»} capisco la trama, meno mi preoccupo.
+[ugu] La protagonista è furba {quanto/come} una volpe, ma con i tacchi.
+[ugu] Nessuno è bravo {come/quanto} lei a fingersi morta.
+
+### Ripasso
+[46.scel] Mia zia non {sa|sapere, potere o riuscire?} fischiare, ma imita Totò.
+[46.prob] La sala è vuota: {dobbiamo|(noi) dovere} aver sbagliato giorno.
+[45.finche] Finché ci {saranno/sono|essere} i popcorn, resterò sveglia.
+[42.ipo] {Andrei|(io) andare} al cinema ogni sera, ma il biglietto costa come una scarpa.
+[39.pl] Dei film francesi mi {piacciono|piacere} soprattutto le cucine.
+[36.se] Non vuole dire chi è l'assassino: {se lo|a sé + il nome} tiene per sé e ride.
+[23.reg] Fellini {girò|girare} «La dolce vita» nel 1959.
+[7.ista] {I registi|il regista} italiani amano le tavolate. :: Il plurale maschile di *-ista* è *-isti*.
+
+## Parole: Il cinema
+sotto: Le recensioni, i popcorn e chi parla durante il film
+
+### Elenco
+la trama | plot | nome | La storia di un film. In spagnolo «trama» o «argumento».
+il regista | director (film, theatre) | nome | *Il regista, la regista*. *Il direttore* dirige un ufficio, o un'orchestra.
+recitare | to act; to recite | verbo | *Recita bene*. E *recitare una poesia*. Falso amico: «actuar» è *recitare*, *agire* è fare qualcosa.
+la recensione | review | nome | Di un libro, di un film, di un albergo. In spagnolo «reseña».
+i sottotitoli | subtitles | nome | *Un film sottotitolato, con i sottotitoli*.
+doppiare | to dub | verbo | In Italia i film si doppiano quasi tutti. Il mestiere: *il doppiatore, la doppiatrice*.
+girare una scena | to shoot a scene | espressione | *Girare un film, una scena*. In spagnolo «rodar».
+il pubblico | audience | nome | *Il pubblico **applaude***: singolare. Falso amico: «audience» è il pubblico, *l'udienza* è in tribunale.
+annoiarsi | to get bored | verbo | *Mi sono annoiata a morte.* L'aggettivo: *noioso*. *Mi annoio*, non ~~sono noiosa~~.
+commovente | moving, touching | aggettivo | Che *commuove*. Con due *m* e una *v*.
+il capolavoro | masterpiece | nome | Plurale: *i capolavori*. Da *capo* e *lavoro*.
+il brivido | shiver, thrill | nome | *Mi sono venuti i brividi. Da brivido* = che fa paura.
+
+### Testo: Due stelle e mezzo
+Ieri sera, in una sala con più zanzare che *pubblico=il pubblico*, ho visto «La lavandaia di mezzanotte». || Last night, in a cinema with more mosquitoes than audience, I saw «The Midnight Washerwoman».
+La *trama=la trama*, per quello che ho capito: una donna lava lenzuola, un uomo la guarda, piove. || The plot, as far as I understood it: a woman washes sheets, a man watches her, it rains.
+Dopo un'ora e venti le lenzuola sono asciutte. || After an hour and twenty minutes the sheets are dry.
+
+Il *regista=il regista* *ha girato la scena=girare una scena* della finestra in un solo piano di undici minuti. || The director shot the window scene in a single eleven-minute take.
+È la più lunga del film, e la migliore: passa anche un gatto, che *recita=recitare* meglio di tutti. || It's the longest in the film, and the best: a cat walks by too, and acts better than anyone.
+
+La versione originale è in dialetto, con i *sottotitoli=i sottotitoli* bianchi sulle lenzuola bianche. || The original version is in dialect, with white subtitles on white sheets.
+Chi li ha scelti non ha mai letto niente. || Whoever chose them has never read anything.
+Per l'estero *l'hanno doppiato=doppiare*, e dicono che si capisca meno. || They dubbed it for foreign release, and apparently you understand less.
+
+*Mi sono annoiata=annoiarsi*? Sì, e poi no. || Was I bored? Yes, and then no.
+Quando lei stende l'ultimo lenzuolo e dietro non c'è più nessuno, ho sentito un *brivido=il brivido*. || When she hangs out the last sheet and there's no longer anyone behind it, I felt a shiver.
+È un finale *commovente*, e in sala qualcuno ha smesso di masticare. || It's a moving ending, and somebody in the cinema stopped chewing.
+
+Non è un *capolavoro=il capolavoro*, come dicono altre *recensioni=la recensione*. || It isn't a masterpiece, as other reviews say.
+Ma sono tornata a casa e ho fatto una lavatrice, piano, guardando fuori. || But I went home and put a wash on, slowly, looking out of the window.
+
+### Scelte
+[girare una scena] Il film è stato ___ a Matera in sei settimane. | girato | tirato ; sparato ; scattato || *Girare un film*. In inglese «to shoot», ma in italiano si *spara* solo con la pistola.
+[il regista] ___ del film è una giovane sarda. | La regista | La direttrice ; La regina ; La regia || *La regia* è il lavoro, *la regista* è la persona.
+[il pubblico] Alla fine il pubblico ___ applaudito per dieci minuti. | ha | hanno ; è ; sono || *Il pubblico, la gente, la famiglia*: singolare.
+[annoiarsi] Dopo mezz'ora ___ e guardavo le scarpe degli altri. | mi annoiavo | ero noiosa ; facevo noia ; mi annoiava || *Sono noiosa* vuol dire che annoi gli altri!
+[il brivido] Quella canzone mi fa venire i ___. | brividi | livelli ; fulmini ; bordi || *Mi vengono i brividi*: per il freddo, la paura o la bellezza.
+[i sottotitoli] Preferisco i film in lingua originale ___ i sottotitoli. | con | di ; in ; da || *Con i sottotitoli*, o *sottotitolati **in** italiano*.
+[recitare] In quel film ___ la parte di un prete che ruba. | recita | attua ; agisce ; gioca || *Recitare, fare, interpretare una parte*. Non *giocare*, come in inglese.
+[la recensione] Prima di prenotare leggo sempre le ___. | recensioni | recessioni ; revisioni ; rassegne || *La revisione* la fa la macchina, *la recessione* la fa l'economia.
+[doppiare] La voce che ___ l'attore americano è di un signore di Trastevere. | doppia | duplica ; raddoppia ; piega || *Raddoppiare* = moltiplicare per due.
+[commovente] Un discorso così ___ che piangeva anche il fotografo. | commovente | commosso ; mosso ; commosse || Il discorso è *commovente*, chi ascolta è *commosso*.
+
+### Frasi
+[la trama] La {trama|plot} è semplice: lui la perde, la cerca, si perde anche lui.
+[il regista] Il {regista|director} voleva la neve ad agosto, e gli hanno dato la farina.
+[recitare] Mio figlio {recita|to act} la parte dell'albero, ma parla.
+[la recensione] Una sola {recensione|review} positiva, scritta dalla nonna del protagonista.
+[i sottotitoli] Leggevo {i sottotitoli|the subtitles} e ho perso le facce.
+[doppiare] Il cartone è {doppiato|to dub} in napoletano ed è molto più bello.
+[girare una scena] Hanno {girato la scena|to shoot the scene} del bacio ventidue volte, che fatica.
+[il pubblico] Il {pubblico|audience} fischiava, l'attore ringraziava.
+[annoiarsi] Chi {si annoia|to get bored} può contare i lampadari.
+[commovente] È {commovente|moving} vedere mio zio piangere per un pinguino.
+[il capolavoro] La tua lasagna è {un capolavoro|a masterpiece}, firmala.
+[il brivido] Il conto dell'albergo mi ha dato {un brivido|a shiver}.
+
+### Riserva
+[la trama] Mi hai raccontato tutta {la trama|the plot} e adesso vuoi pure i popcorn?
+[la trama] Della {trama|plot} ricordo solo un cavallo.
+[il regista] La {regista|director} è salita sul palco con la figlia in braccio.
+[il regista] Tutti {i registi|the directors} dicono «ancora una volta, l'ultima».
+[recitare] {Recitavo|to recite} le poesie ai parenti in piedi su una sedia.
+[recitare] Non sta male, {recita|to act}: gli passa quando vede il gelato.
+[la recensione] Ha scritto {una recensione|a review} cattiva sulla cucina di sua suocera.
+[la recensione] Secondo {le recensioni|the reviews}, l'albergo ha «un carattere rustico», cioè topi.
+[i sottotitoli] Con mia nonna servirebbero {i sottotitoli|subtitles}, parla un dialetto tutto suo.
+[i sottotitoli] I {sottotitoli|subtitles} dicevano «ciao», ma lui parlava da un minuto.
+[doppiare] In Italia si {doppiano|to dub} anche i silenzi.
+[doppiare] La signora che {doppia|to dub} la strega vende fiori sotto casa mia.
+[girare una scena] {Girano una scena|to shoot a scene} sotto casa e non posso uscire col pigiama.
+[girare una scena] Per {girare la scena|to shoot the scene} della pioggia hanno aspettato il sole.
+[il pubblico] Tra {il pubblico|the audience} c'era anche il critico, dormiva con stile.
+[il pubblico] Parlare in {pubblico|public} gli piace, ascoltare un po' meno.
+[annoiarsi] {Ci siamo annoiati/Ci siamo annoiate|to get bored} a morte, ma con gli occhiali 3D.
+[annoiarsi] Con te non {mi annoio|to get bored} mai, purtroppo.
+[commovente] La scena più {commovente|moving} è quando il cane torna con la scarpa.
+[commovente] Mi hanno scritto due lettere {commoventi|touching}, tutte e due dalla banca.
+[il capolavoro] Al museo ho visto sei {capolavori|masterpieces} e un bellissimo estintore.
+[il capolavoro] Questo disegno è {il capolavoro|the masterpiece} di mia nipote: è un sole, o una frittata.
+[il brivido] È un film da {brivido|shiver (scary)}, l'ho visto dietro il cuscino.
+[il brivido] Ho la febbre e i {brividi|shivers}, e tu mi parli di tasse.
+
+### Ripasso
+[46.la corrente] Proprio durante il finale è andata via {la corrente|the power|la luce}.
+[45.stancante] Tre film di fila: bellissimo e {stancante|tiring|faticoso}.
+[43.il destino] Si ritrovano dopo vent'anni: è {il destino|destiny}, o lo sceneggiatore.
+[39.il colpo di fulmine] Nel film c'è {il colpo di fulmine|love at first sight}, nella vita c'è la coda.
+[32.consigliare] Mi {consigli|to recommend} un film breve, molto breve?
+[23.all'improvviso] {All'improvviso|suddenly|D'improvviso/Improvvisamente} si accende la luce e tutti fingono di non aver pianto.

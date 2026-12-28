@@ -1,0 +1,205 @@
+# Giorno 42
+img: galleria
+minuti: 30
+
+## Grammatica: Vorrei, potresti
+sotto: Il condizionale presente
+
+### Regola
+### Come si fa
+La stessa radice del futuro, con altre terminazioni. Se sai *verrò*, sai *verrei*.
+
+| | futuro | condizionale |
+|---|---|---|
+| io | *parler**ò*** | *parler**ei*** |
+| tu | *parler**ai*** | *parler**esti*** |
+| lui, lei | *parler**à*** | *parler**ebbe*** |
+| noi | *parler**emo*** | *parler**emmo*** |
+| voi | *parler**ete*** | *parler**este*** |
+| loro | *parler**anno*** | *parler**ebbero*** |
+
+Attenzione a **noi**: una **m** nel futuro, due nel condizionale: *andre**m**o* (è sicuro), *andre**mm**o* (se potessimo).
+
+Lo spagnolo aiuta: «hablaría, querría, podría».
+---
+### Quando si usa
+| | |
+|---|---|
+| chiedere con gentilezza | ***Potrebbe** aiutarmi? **Vorrei** un'informazione.* |
+| un desiderio | *Mi **piacerebbe** vivere al mare.* |
+| un consiglio | ***Dovresti** dormire. Al tuo posto **andrei** via.* |
+| un'opinione prudente | ***Direi** di no. **Sarebbe** meglio aspettare.* |
+| un'ipotesi | ***Verrei**, ma lavoro.* |
+| una notizia non sicura | *Il ladro **sarebbe** un vicino.* (dicono, ma non è certo) |
+
+---
+### Dove si sbaglia
+**1. Voglio o vorrei?** *Voglio un caffè* al bar suona come un ordine: *vorrei*. In spagnolo «quisiera» è un congiuntivo; in italiano è condizionale.
+
+**2. Mai dopo *se*.** *Se avessi tempo, **verrei**.* Non ~~se avrei~~: lo vediamo più avanti.
+
+**3. Ti dispiacerebbe + infinito**: *Ti dispiacerebbe chiudere?* Non ~~chiudendo~~, come in inglese.
+
+> *Avere, essere, fare, dare, stare*: *avrei, **sarei**, farei, darei, starei*.
+
+### Punti
+gent: Chiedi con **gentilezza**: *vorrei, potrebbe, le dispiacerebbe*.
+des: Un **desiderio**: *mi piacerebbe, vorrei, sarebbe bello*.
+cons: Un **consiglio** o un'opinione prudente: *dovresti, io direi, sarebbe meglio*.
+ipo: Un'**ipotesi** con un ostacolo: *verrei, ma lavoro*.
+irr: Irregolari come nel futuro: *verrei, berrei, saprei, vedrei, rimarrei*.
+fut: Qui è **sicuro**: futuro, non condizionale: *andremo*, con una **m** sola.
+
+### Frasi
+[gent] Buongiorno, {vorrei|(io) volere} parlare con la responsabile, se è sveglia.
+[des] Mi {piacerebbe|piacere} un lavoro con pochi colleghi e molte finestre.
+[cons] {Dovresti|(tu) dovere} togliere la foto al mare dal curriculum.
+[ipo] {Accetterei|(io) accettare} subito, ma lo stipendio è uno scherzo.
+[irr] {Verremmo|(noi) venire} volentieri alla cena aziendale, ma abbiamo la febbre, per fortuna.
+[gent] Mi {saprebbe|(Lei) sapere} dire dov'è l'ufficio del personale?
+[fut] Lunedì {firmeremo|(noi) firmare} il contratto: è tutto pronto.
+[cons] Io al tuo posto {chiederei|(io) chiedere} di più, almeno i buoni pasto.
+[ipo] I miei colleghi {lavorerebbero|lavorare} anche la notte, ma dormono di giorno.
+[des] Che bello {sarebbe|essere} andare in pensione a quarant'anni!
+[gent] {Potresti|(tu) potere} abbassare la voce? Sto facendo un colloquio.
+[irr] Con un capo così non {rimarrei|(io) rimanere} nemmeno un giorno.
+[ipo] {Avremmo|(noi) avere} bisogno di una segretaria, ma abbiamo solo una sedia.
+[cons] {Sarebbe|essere} meglio arrivare un po' prima, con la cravatta dritta.
+[gent] Le {dispiacerebbe|dispiacere} ripetere la domanda? Ero emozionata.
+[fut] Il mese prossimo {cominceremo|(noi) cominciare} il nuovo progetto, la data è già sul calendario.
+
+### Riserva
+[gent] {Potrei|(io) potere} avere un bicchiere d'acqua, prima della prossima domanda?
+[gent] Scusi, {avrebbe|(Lei) avere} una penna? La mia è rimasta al colloquio di ieri.
+[gent] {Vorremmo|(noi) volere} offrirle un posto, con vista sul parcheggio.
+[gent] Ragazzi, {potreste|(voi) potere} mandarmi i documenti entro venerdì?
+[gent] Mi {darebbe|(Lei) dare} un consiglio sincero, dottore?
+[des] Mio figlio {vorrebbe|volere} fare il pirata, con ferie pagate.
+[des] Ci {piacerebbe|piacere} aprire un agriturismo, ma abbiamo paura delle galline.
+[des] Dove ti {vedresti|(tu) vedere} tra cinque anni? Seduta, spero.
+[des] {Darei|(io) dare} qualsiasi cosa per un ufficio con la porta.
+[des] Le mie sorelle {lascerebbero|lasciare} tutto per un bar a Zanzibar.
+[cons] Secondo me {fareste|(voi) fare} bene a leggere il contratto.
+[cons] Io non {mi fiderei|(io) fidarsi} di un'azienda che cerca un «ninja dei social».
+[cons] {Bisognerebbe|bisognare} rispondere subito, ma con calma.
+[cons] Che cosa {diresti|(tu) dire} al mio posto?
+[cons] {Dovremmo|(noi) dovere} chiedere una pausa, il capo parla da due ore.
+[ipo] {Risponderei|(io) rispondere} al telefono, ma ho le mani nella farina.
+[ipo] Marta {farebbe|fare} carriera, ma preferisce la siesta.
+[ipo] Ti {assumerebbero|(loro) assumere}, ma vogliono uno che parli finlandese.
+[ipo] {Cambierei|(io) cambiare} lavoro domani, ma chi annaffia le piante?
+[ipo] Senza di te l'ufficio {chiuderebbe|chiudere}, o almeno la macchinetta.
+[irr] Un caffè? Ne {berrei|(io) bere} tre.
+[irr] Per quello stipendio {andremmo|(noi) andare} a lavorare anche sulla Luna.
+[irr] Se fosse per loro, {starebbero|stare} in riunione fino a Natale.
+[irr] {Vivrei|(io) vivere} benissimo senza e-mail, e anche tu.
+[irr] Non {saprei|(io) sapere}, chieda al signore con i baffi.
+[irr] Voi {verreste|(voi) venire} a lavorare in un faro?
+[fut] Domani {andremo|(noi) andare} in tribunale, l'udienza è alle nove. :: Sicuro: futuro, una *m* sola.
+[fut] Le {faremo|(noi) fare} sapere entro la fine della settimana. Cioè mai.
+[fut] Da settembre {lavoreremo|(noi) lavorare} quattro giorni, è scritto nel contratto.
+[fut] Vi {diremo|(noi) dire} il risultato venerdì, promesso.
+
+### Ripasso
+[41.ipo] Il candidato è pallido: {avrà|avere} fame o paura?
+[41.irr] La direttrice {verrà|venire} tra un attimo, intanto respiri.
+[40.sempl] Se il capo del personale chiama, {gli} dici che sono in doccia?
+[38.altri] {Ce l'ho messa|(io) metterci + la (passato prossimo)} tutta, ma ho chiamato «mamma» la direttrice.
+[37.lei] Prego, {mi parli|(Lei) parlare + a me} dei suoi difetti. Dei tre peggiori.
+[30.di] Ho dimenticato {di} spegnere il telefono durante il colloquio.
+[21.da] {Lavora|(Lei) lavorare} qui da molto?
+[8.agg] Cerchiamo persone {serie|serio}, puntuali e con il senso dell'umorismo.
+
+## Parole: Il colloquio di lavoro
+sotto: Cercare lavoro, e spiegare i propri difetti
+
+### Elenco
+il colloquio | (job) interview | nome | *Fare un colloquio*. *L'intervista* è quella dei giornalisti.
+assumere | to hire, to take on | verbo | *Mi hanno assunta!* Falso amico: «to assume» è *supporre*. Il nome: *l'assunzione*.
+licenziare | to fire, to dismiss | verbo | *L'hanno licenziato*. *Licenziarsi* = lasciare il lavoro.
+lo stipendio | salary | nome | *Lo stipendio lordo* e *netto*, con e senza tasse. In spagnolo «sueldo».
+il curriculum | CV | nome | *Mandare il curriculum*. Il plurale di solito non cambia.
+candidarsi | to apply (for a job); to stand (for election) | verbo | *Candidarsi **a** un posto*. Falso amico: *applicare* si fa con la crema.
+a tempo pieno | full-time | espressione | Il contrario è *part-time*, detto proprio così.
+la mansione | duty, task (at work) | nome | Quello che devi fare nel tuo lavoro.
+andare in pensione | to retire | espressione | *Essere in pensione*. *La pensione* è anche un piccolo albergo.
+il tirocinio | internship, traineeship | nome | Anche *lo stage*, alla francese. Spesso pagato poco, o in esperienza.
+la concorrenza | competition (rivals) | nome | *C'è molta concorrenza.* La gara sportiva è *la competizione*.
+all'altezza | up to (the task) | espressione | *Non mi sento all'altezza **di** questo lavoro.* Con i centimetri, *l'altezza* è un'altra cosa.
+
+### Testo: I suoi difetti
+@Selezionatrice: Buongiorno, si accomodi. Ho qui il suo *curriculum=il curriculum*. || Good morning, have a seat. I have your CV here.
+@Candidata: Grazie per il *colloquio=il colloquio*. || Thank you for the interview.
+@Selezionatrice: Perché *si è candidata=candidarsi* da noi? || Why did you apply to us?
+@Candidata: Perché siete a due fermate da casa mia. E perché mi piace il vostro lavoro. || Because you're two stops from my house. And because I like what you do.
+@Selezionatrice: Sincera. Vedo un *tirocinio=il tirocinio* di un anno. Che *mansioni=la mansione* aveva? || Honest. I see a one-year internship. What were your duties?
+@Candidata: All'inizio il caffè. Alla fine traducevo i contratti, e facevo ancora il caffè. || At first, the coffee. By the end I was translating contracts, and still making the coffee.
+@Selezionatrice: E poi l'hanno *licenziata=licenziare*? || And then they fired you?
+@Candidata: No, il titolare *è andato in pensione=andare in pensione* e ha chiuso. Aveva ottantun anni. || No, the owner retired and closed down. He was eighty-one.
+@Selezionatrice: Ci parli di un suo difetto. || Tell us about one of your faults.
+@Candidata: Rispondo alle domande. || I answer questions.
+@Selezionatrice: …Il posto è *a tempo pieno*. Lo *stipendio=lo stipendio* è questo. || …The job is full-time. This is the salary.
+@Candidata: Al mese o al giorno? Scusi, il difetto di prima. || Per month or per day? Sorry, that fault again.
+@Selezionatrice: C'è molta *concorrenza=la concorrenza*, sa? Si sente *all'altezza*? || There's a lot of competition, you know. Do you feel up to it?
+@Candidata: Direi di sì. E faccio un caffè molto buono. || I'd say so. And I make very good coffee.
+@Selezionatrice: Quando potremmo *assumerla=assumere*? Voglio dire: quando potrebbe cominciare? || When could we hire you? I mean: when could you start?
+
+### Scelte
+[candidarsi] Mi sono ___ a un posto in biblioteca. | candidata | applicata ; chiesta ; domandata || *Candidarsi a*. Falso amico: «to apply» non è *applicarsi*, che vuol dire studiare con impegno.
+[assumere] Dopo tre mesi di prova l'hanno ___. | assunto | presunto ; consumato ; riassunto || *Assumere* (assunto), *riassumere* un testo (riassunto).
+[andare in pensione] Mio padre va ___ pensione a giugno e ha già comprato le galline. | in | a ; alla ; per || *Andare in pensione*.
+[a tempo pieno] Cerco un lavoro a ___ pieno. | tempo | giorno ; ora ; corpo || *A tempo pieno*; *part-time* = metà giornata.
+[il colloquio] Domani ho un ___ di lavoro: mi presti la giacca? | colloquio | discorso ; dialogo ; esame || *Un colloquio di lavoro*. *Il discorso* lo fa il presidente.
+[lo stipendio] Il mio stipendio ___ è di millequattrocento euro. | netto | nudo ; secco ; vuoto || *Netto* = quello che arriva davvero; *lordo* = prima delle tasse.
+[licenziare] Si è ___ per aprire una scuola di tango. | licenziata | liberata ; congedo ; spedita || *Licenziarsi* = lasciare il lavoro; *essere licenziato* = perderlo.
+[all'altezza] Aveva paura di non essere all'___ del compito. | altezza | alto ; altitudine ; alba || *Essere all'altezza* = avere le capacità.
+[la concorrenza] In centro c'è troppa ___: sei bar in una via. | concorrenza | concorso ; coincidenza ; ricorrenza || *Il concorso* è l'esame per un posto pubblico, o quello di bellezza.
+[la mansione] Quali sono le sue ___ in azienda? | mansioni | mense ; missive ; emozioni || *La mensa* è dove si mangia, *la mansione* è che cosa si fa.
+
+### Frasi
+[il colloquio] Al {colloquio|interview} mi hanno chiesto che animale sarei.
+[assumere] Li {hanno assunti|to hire} tutti e due, uno per lavorare e uno per parlare.
+[licenziare] {Hanno licenziato|to fire} il cuoco e adesso i clienti piangono, di gioia.
+[lo stipendio] Il mio {stipendio|salary} arriva il 27 e muore il 3.
+[il curriculum] Nel {curriculum|CV} ha scritto «inglese ottimo», e saluta con «ciao».
+[candidarsi] {Si è candidato|to stand (for election)} a sindaco promettendo il mare a Torino.
+[a tempo pieno] Fare la mamma è un lavoro {a tempo pieno|full-time}, notti comprese.
+[la mansione] Tra le mie {mansioni|duties} c'è anche salutare il cane del direttore.
+[andare in pensione] Quando {va in pensione|to retire} lui, chi ripara la stampante?
+[il tirocinio] Durante {il tirocinio|the internship} ho imparato dove sono le graffette.
+[la concorrenza] La {concorrenza|competition} vende lo stesso pane, ma con il sorriso.
+[all'altezza] Il mio italiano non era {all'altezza|up to it}, il mio appetito sì.
+
+### Riserva
+[il colloquio] È arrivata al {colloquio|interview} con due scarpe diverse, e l'hanno presa.
+[il colloquio] Dopo {il colloquio|the interview} ho pensato a tutte le risposte giuste.
+[assumere] {Assumiamo|to hire} solo persone con dieci anni di esperienza e venti di età.
+[assumere] Non {assumono|to hire} nessuno fino a gennaio.
+[licenziare] Se arrivi tardi anche oggi, ti {licenziano|to fire}.
+[licenziare] {Mi sono licenziata/Mi sono licenziato|to quit one's job} con una canzone.
+[lo stipendio] Un aumento di {stipendio|salary}? Il capo ha riso per un minuto.
+[lo stipendio] Con il primo {stipendio|salary} ho portato i miei al ristorante.
+[il curriculum] Mi rileggi {il curriculum|the CV}? Ho scritto «esperta di formaggi».
+[il curriculum] Il suo {curriculum|CV} è lungo quattro pagine, due sono di hobby.
+[candidarsi] {Mi candido|to apply}, tanto non costa niente.
+[candidarsi] {Ci siamo candidati/Ci siamo candidate|to apply} in trecento per un posto da bagnino.
+[a tempo pieno] Lavora {a tempo pieno|full-time} e studia la notte: quando dorme?
+[a tempo pieno] Il gatto riposa {a tempo pieno|full-time}.
+[la mansione] La sua unica {mansione|duty} è premere un bottone. Quello sbagliato.
+[la mansione] Le {mansioni|duties} sono scritte nel contratto, il resto lo scopri.
+[andare in pensione] Mia zia {è andata in pensione|to retire} e adesso non ha un minuto libero.
+[andare in pensione] Voglio {andare in pensione|to retire} prima che inventino altre password.
+[il tirocinio] Il {tirocinio|internship} dura sei mesi e si paga in caffè.
+[il tirocinio] Ha fatto {un tirocinio|an internship} allo zoo, reparto elefanti.
+[la concorrenza] Contro tanta {concorrenza|competition} ci vuole un'idea, o uno zio.
+[la concorrenza] Lavora per {la concorrenza|the competition}, ma pranziamo insieme.
+[all'altezza] È {all'altezza|up to (it)} della situazione, anche se è alta un metro e cinquanta.
+[all'altezza] Non mi sento {all'altezza|up to (it)}: posso mandare mia sorella?
+
+### Ripasso
+[41.peggiorare] Il mercato del lavoro {peggiora|to get worse}, il mio curriculum pure.
+[40.il prestito] Mi serve una giacca in {prestito|(on) loan} per giovedì.
+[38.impappinarsi] Alla prima domanda {mi sono impappinata/mi sono impappinato|to get tongue-tied} e ho detto l'età del cane.
+[38.superare] {Ha superato|to pass|Ha passato} il colloquio perché conosceva la barzelletta del capo.
+[28.puntuale] Sia {puntuale|punctual} e porti una penna che scriva.
+[21.gli straordinari] Gli {straordinari|overtime} sono pagati in pacche sulla spalla.
