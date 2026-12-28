@@ -1,0 +1,206 @@
+# Giorno 25
+img: cretesenesi
+minuti: 30
+
+## Grammatica: In Sicilia, a Cuba, in macchina
+sotto: Ancora in e a: isole, mezzi, stagioni, modi
+
+### Regola
+### Isole, regioni, mezzi
+Il secondo giorno hai visto *a Roma, in Italia, in banca, al mare*. Adesso il resto.
+
+| | |
+|---|---|
+| isole grandi e regioni: **in** | *in Sicilia, in Sardegna, in Toscana* |
+| isole piccole, e nomi di isole senza articolo: **a** | *a Capri, a Ischia, a Cuba, a Malta* |
+| regioni maschili: **in** o **nel** | *in Piemonte, nel Lazio, nel Veneto* |
+| plurali: **negli, nelle** | *negli Stati Uniti, nelle Marche* |
+| con un aggettivo: torna l'articolo | *in Italia*, ma ***nell'**Italia del Nord* |
+
+**I mezzi: in**, senza articolo: *in macchina, in treno, in bici, in aereo*. Ma *a piedi, a cavallo*; e *con* se dici quale: *con la macchina di Sara, con il treno delle otto*.
+---
+### Il tempo
+| | |
+|---|---|
+| mesi | ***a** maggio* (anche *in maggio*) |
+| stagioni | ***in** estate, **in** primavera* (o *d'estate, d'inverno*) |
+| anni e secoli | ***nel** 1990, **nell'**Ottocento* |
+| ore | ***alle** otto, **a** mezzogiorno, **all'**una* |
+| feste | ***a** Natale, **a** Pasqua* |
+| quanto ci metti | ***in** dieci minuti* |
+
+---
+### Come: a o in
+**A** per il modo, il tipo, il disegno:
+
+- *a mano, a memoria, a voce bassa, a caso, a occhi chiusi*
+- *una camicia **a** righe, una barca **a** vela, la pasta **al** forno, i tortellini **alla** panna*
+
+**In** per lo stato o il gruppo:
+
+- *in fretta, in ritardo, in silenzio, in piedi, in ordine*
+- *siamo **in** quattro*; *in contanti*; *in italiano*
+
+> **A** per la distanza: *abito **a** due chilometri, **a** dieci minuti da qui*.
+
+### Punti
+isole: Isole grandi e regioni: **in**. Isole piccole, Cuba, Malta: **a**. Plurali: *negli Stati Uniti, nelle Marche*.
+mezzi: I mezzi: **in** senza articolo. *A piedi, a cavallo*. **Con** l'articolo se dici quale: *con la macchina di Sara*.
+tempo: Mesi, feste, ore: **a**. Stagioni e *quanto ci metti*: **in**. Anni e secoli: **nel**.
+modo: Il modo e il tipo: **a**. *A mano, a memoria, a righe, al forno*.
+stato: Lo stato, il gruppo, la lingua: **in**. *In fretta, in piedi, in quattro, in contanti*.
+dist: Quanto è lontano: **a** due chilometri, **a** dieci minuti.
+
+### Frasi
+[isole] Andiamo {in} Sardegna con il traghetto della notte.
+[mezzi] Vieni {in} macchina o prendi l'autobus?
+[tempo] La patente l'ho presa {nel} 2012, al terzo tentativo.
+[dist] Il distributore più vicino è {a} dodici chilometri.
+[stato] Siamo {in} cinque e il cane: ci stiamo?
+[modo] Conosco questa strada {a} memoria, buche comprese.
+[isole] {A} Capri le macchine dei turisti d'estate non entrano.
+[mezzi] Ci siamo andati {a} piedi, e siamo arrivati prima di voi.
+[tempo] {A/In} dicembre ci vogliono le gomme da neve.
+[stato] Il benzinaio vuole essere pagato {in} contanti.
+[mezzi] È venuto {con} la macchina di suo zio, quella senza specchietto.
+[tempo] Ha cambiato la ruota {in} otto minuti, sotto la pioggia.
+[isole] {Negli} Stati Uniti quasi tutte le macchine hanno il cambio automatico.
+[modo] Guida una macchina d'epoca {a} tre ruote.
+[dist] Abitiamo {a} mezz'ora dall'aeroporto, se non c'è traffico.
+[isole] {Nelle} Marche le strade salgono, scendono e poi risalgono.
+
+### Riserva
+[isole] Ha fatto il giro dell'isola in bici: era {a} Malta, era facile.
+[isole] {In} Toscana mi fermo a ogni curva per una foto.
+[isole] Mio cugino vende auto usate {nel} Lazio.
+[isole] {A} Cuba ho visto macchine del 1950 ancora in strada.
+[isole] {In} Calabria l'autostrada passa sopra il mare.
+[isole] {Nell'||In} Italia del Sud il clacson è un modo per salutare.
+[mezzi] La mattina vado al lavoro {in} bici, anche con la neve.
+[mezzi] Preferisci viaggiare {in} treno o in aereo?
+[mezzi] Siamo tornati {con} il treno delle undici.
+[mezzi] Il nonno andava a scuola {a} cavallo, o così racconta.
+[mezzi] {In} metropolitana ci metti la metà del tempo.
+[mezzi] Il giro del lago lo facciamo {in} barca.
+[tempo] {A} Pasqua le autostrade sono un parcheggio.
+[tempo] {In} inverno la batteria muore sempre di lunedì. :: Anche *d'inverno*, ma lì la preposizione è *di*.
+[tempo] Partiamo {a} mezzanotte per evitare il caldo.
+[tempo] {Nel} Novecento la macchina cambiò le città.
+[tempo] {Alle} sei di mattina la strada è tutta nostra.
+[tempo] Da Milano a Torino si arriva {in} un'ora.
+[modo] Lava la macchina {a} mano, ogni domenica, con lo spazzolino.
+[modo] Parla {a} voce bassa, il bambino dorme sul sedile.
+[modo] Ha i sedili {a} fiori, come il divano di mia nonna.
+[modo] Per il viaggio ho fatto la pasta {al} forno.
+[modo] Ha parcheggiato {a} occhi chiusi, e si vede.
+[stato] Ho fatto tutto il viaggio {in} piedi, vicino alla porta.
+[stato] Sbrigati, siamo già {in} ritardo!
+[stato] Abbiamo guidato {in} silenzio fino a casa.
+[stato] Chi lascia la macchina {in} doppia fila blocca tutti.
+[stato] Il libretto delle istruzioni è solo {in} tedesco.
+[dist] {A} cento metri gira a destra, dice il navigatore, e lì c'è il fiume.
+[dist] Il meccanico è {a} due passi da casa mia.
+[dist] La mia scuola guida era {a/ad} un chilometro dal mare.
+
+### Ripasso
+[24.aus] Quante volte {hai} cambiato macchina?
+[24.stare] Rallenta, il semaforo sta {per diventare|diventare, tra pochissimo} rosso.
+[23.dop] La macchina {cadde|cadere} nel lago, e nessuno la cercò mai.
+[20.pro] Le chiavi le {avevi messe|(tu) mettere} nel frigo.
+[17.av] Papà {ha guidato|guidare} per nove ore di fila.
+[9.quel] {Quello|quello} specchietto è rotto da un anno.
+[2.paese] I miei suoceri vivono {a} Verona da sempre.
+
+## Parole: La macchina
+sotto: Noleggiarla, guidarla, farla ripartire
+
+### Elenco
+la patente | driving licence | nome | *Prendere la patente*. In spagnolo «carné de conducir, licencia».
+il distributore | petrol station | nome | Nel parlato si dice *il benzinaio*, anche per la persona. *Il distributore automatico* è quello delle bibite.
+la benzina | petrol, gas | nome | *Fare benzina* = metterla nella macchina. *Il diesel* si chiama anche *gasolio*.
+la gomma | tyre; rubber | nome | *Avere una gomma a terra*. Anche *lo pneumatico*, più tecnico. La *gomma* cancella pure la matita.
+il parcheggio | parking space, car park | nome | *Trovare parcheggio*. Falso amico: «parking» in italiano non si usa.
+sorpassare | to overtake | verbo | Passare davanti a un'altra macchina. In spagnolo «adelantar».
+la cintura | belt, seat belt | nome | *Allacciarsi la cintura*. La stessa parola dei pantaloni.
+il volante | steering wheel | nome | *Essere al volante* = guidare. In inglese «wheel», ma *la ruota* è un'altra cosa.
+il cambio automatico | automatic transmission | nome | L'altro è *il cambio manuale*, con *la marcia* e *la frizione*.
+il pedaggio | toll | nome | Quello che paghi *al casello*, in autostrada.
+il guasto | breakdown, fault | nome | *Avere un guasto al motore*. L'aggettivo: *l'ascensore è guasto*.
+la rotonda | roundabout | nome | *Alla rotonda, prenda la seconda uscita.*
+
+### Testo: Una Panda, per favore
+@Impiegato: Buongiorno! Ha prenotato? || Good morning! Do you have a booking?
+@Cliente: Sì, una macchina piccola, con il *cambio automatico=il cambio automatico*. || Yes, a small car, with automatic transmission.
+@Impiegato: È rimasta solo una Panda, manuale. Ma ha un ottimo carattere. || There's only one Panda left, manual. But it has an excellent temperament.
+@Cliente: Va bene. Ecco la *patente=la patente*. || All right. Here's my driving licence.
+@Impiegato: Allora: il pieno di *benzina=la benzina* lo fa lei prima di riportarla. Il *distributore=il distributore* è qui a duecento metri. || So: you fill it up with petrol before bringing it back. The petrol station is two hundred metres from here.
+@Cliente: E il *pedaggio=il pedaggio*? || And the toll?
+@Impiegato: Lo paga al casello. In centro invece non entri: è zona a traffico limitato, e le multe arrivano anche in Nuova Zelanda. || You pay it at the toll booth. But don't go into the centre: it's a restricted traffic area, and the fines will reach you even in New Zealand.
+@Cliente: C'è *parcheggio=il parcheggio* fuori dalle mura? || Is there parking outside the walls?
+@Impiegato: Tantissimo. Lontanissimo. || Loads. Very far away.
+@Cliente: E se ho un *guasto=il guasto*, o una *gomma=la gomma* a terra? || And if I have a breakdown, or a flat tyre?
+@Impiegato: Chiama questo numero. Se rispondono in dialetto, parli piano. || You call this number. If they answer in dialect, speak slowly.
+@Cliente: Altri consigli? || Any other advice?
+@Impiegato: Tre. *Cintura=la cintura* sempre. Alla *rotonda=la rotonda*, chi è già dentro passa, in teoria. E se qualcuno la *sorpassa=sorpassare* suonando, non è arrabbiato: sta salutando. || Three. Seat belt always. At the roundabout, whoever is already on it goes first, in theory. And if someone overtakes you hooting, they're not angry: they're saying hello.
+@Cliente: E le due mani sul *volante=il volante*? || And both hands on the steering wheel?
+@Impiegato: Certo. Lei è straniera, può permetterselo. || Of course. You're a foreigner, you can afford to.
+
+### Scelte
+[la benzina] Fermiamoci a ___ benzina, la spia è rossa. | fare | mettersi ; dare ; prendersi || *Fare benzina*, *fare il pieno*.
+[la patente] Ho ___ la patente a trent'anni. | preso | tirato ; guadagnato ; trovato || La patente si *prende*, e poi si *rinnova*.
+[la gomma] Ho una gomma ___ terra: hai il numero del meccanico? | a | in ; per ; sulla || *Una gomma a terra* = senza aria. E *avere il morale a terra*.
+[la cintura] ___ la cintura, partiamo! | Allacciati | Attaccati ; Abbottonati ; Annodati || La cintura si *allaccia*. La camicia si *abbottona*, la cravatta si *annoda*.
+[il guasto] L'ascensore è ___, bisogna salire a piedi. | guasto | guastato ; malato ; guastafeste || L'aggettivo è *guasto*. Sul cartello leggi *fuori servizio*.
+[il parcheggio] In centro non si ___ parcheggio nemmeno di notte. | trova | cerca ; incontra ; vede || *Trovare parcheggio*, senza articolo.
+[la rotonda] Alla rotonda prenda la terza ___. | uscita | partenza ; fuga ; porta || Le rotonde e le autostrade hanno le *uscite*.
+[il pedaggio] Il ___ si paga al casello, anche con la carta. | pedaggio | pedale ; passaggio ; pedone || *Un passaggio* è quando qualcuno ti porta: *mi dai un passaggio?*
+[sorpassare] È vietato ___ in curva. | sorpassare | superarsi ; oltrepassare ; sorprendere || Tra macchine si dice *sorpassare* o *superare*.
+[il volante] Al ___ era tranquillo, a tavola litigava con tutti. | volante | volo ; ruota ; volantino || *Al volante* = mentre guida. *Il volantino* è il foglio di pubblicità.
+
+### Frasi
+[la patente] Mia nonna ha rinnovato {la patente|her driving licence} a ottantotto anni: state a casa.
+[il distributore] L'ultimo {distributore|petrol station|benzinaio} era quaranta chilometri fa, amore.
+[la benzina] Con quello che costa {la benzina|petrol}, conviene il cavallo.
+[la gomma] Quella {gomma|tyre|ruota} è vecchia: comprane una nuova prima delle vacanze.
+[il parcheggio] Ho trovato {parcheggio|a parking space} subito: oggi gioco al lotto.
+[sorpassare] Un signore in bicicletta mi {ha sorpassato/ha sorpassata|to overtake|ha superato/ha superata} e mi ha salutato.
+[la cintura] Mettiti {la cintura|the seat belt}, anche se sono solo due minuti.
+[il volante] Al {volante|steering wheel} mio padre canta l'opera.
+[il cambio automatico] Con il {cambio automatico|automatic transmission} la gamba sinistra va in vacanza.
+[il pedaggio] Tra Milano e Bologna {il pedaggio|the toll} costa più del panino.
+[il guasto] Il meccanico ha trovato {il guasto|the fault}: era il gatto nel motore.
+[la rotonda] Alla {rotonda|roundabout} abbiamo fatto tre giri prima di scegliere.
+
+### Riserva
+[la patente] Senza {patente|a driving licence} puoi guidare solo il carrello della spesa.
+[la patente] Gli hanno tolto {la patente|his driving licence} per sei mesi.
+[il distributore] Al {distributore|petrol station|benzinaio} vendono anche il pane e i fiori.
+[il distributore] Il {distributore|petrol station|benzinaio} di notte è solo automatico.
+[la benzina] Siamo rimasti senza {benzina|petrol} davanti a un ristorante: che sfortuna!
+[la benzina] Fai {benzina|petrol} tu? Io ho i guanti nuovi.
+[la gomma] Abbiamo bucato {una gomma|a tyre|una ruota} in mezzo alle pecore.
+[la gomma] D'inverno monta le {gomme|tyres|ruote} da neve.
+[il parcheggio] Il {parcheggio|car park} dell'ospedale costa più della visita.
+[il parcheggio] Ha litigato per {un parcheggio|a parking space}, e poi non ci entrava.
+[sorpassare] Non {sorpassare|to overtake|superare}, c'è la curva!
+[sorpassare] Il trattore va piano e nessuno riesce a {sorpassarlo|to overtake it|superarlo}.
+[la cintura] Anche il cane ha {la cintura|the seat belt} di sicurezza.
+[la cintura] La {cintura|belt} dei pantaloni mi va stretta dopo Natale.
+[il volante] Tieni le mani sul {volante|steering wheel} e lascia stare la radio.
+[il volante] Le macchine inglesi hanno {il volante|the steering wheel} a destra.
+[il cambio automatico] Hai mai guidato con {il cambio automatico|automatic transmission}?
+[il cambio automatico] Per l'esame non usano auto con {il cambio automatico|automatic transmission}.
+[il pedaggio] Prendiamo la statale, così non paghiamo {il pedaggio|the toll}.
+[il pedaggio] Per {il pedaggio|the toll} accettano solo monete, e io ho solo caramelle.
+[il guasto] Un {guasto|fault} al semaforo ha bloccato mezza città.
+[il guasto] La lavatrice ha {un guasto|a fault}: balla da sola in bagno.
+[la rotonda] Hanno messo una statua orribile in mezzo alla {rotonda|roundabout}.
+[la rotonda] In quel paese ci sono più {rotonde|roundabouts} che abitanti.
+
+### Ripasso
+[24.zoppicare] Dopo sei ore in macchina {zoppico|to limp} per un quarto d'ora.
+[23.trasformarsi in] La strada {si è trasformata in|to turn into|è diventata} un fiume.
+[21.la scadenza] La {scadenza|expiry date} della patente è domani!
+[15.la multa] Mi è arrivata {una multa|a fine} da una città dove non sono mai stata.
+[15.la coincidenza] In macchina non perdi {la coincidenza|the connection}, però perdi la pazienza.
+[8.la discesa] In {discesa|going downhill} usa il freno motore.

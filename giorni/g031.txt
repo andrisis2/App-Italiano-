@@ -1,0 +1,208 @@
+# Giorno 31
+img: elba
+minuti: 30
+
+## Grammatica: Vedo Anna, telefono ad Anna
+sotto: Che cosa vuole il verbo dopo di sé
+
+### Regola
+### Niente «a» davanti alle persone
+In spagnolo una persona vuole «a»: «veo **a** Ana». In italiano no: *vedo Anna, aspetto Anna, conosco Anna, chiamo Anna*.
+
+La *a* c'è solo se il verbo la vuole davvero: *telefono **ad** Anna, scrivo **ad** Anna*.
+
+| Senza niente | Con *a* |
+|---|---|
+| ***chiamare** Anna* | ***telefonare a** Anna* |
+| ***aiutare** Anna* | ***dare una mano a** Anna* |
+| ***ringraziare** Anna* | ***dire grazie a** Anna* |
+| ***ascoltare** Anna* | ***parlare a / con** Anna* |
+| ***aspettare, cercare, guardare** Anna* | ***rispondere, chiedere, piacere a** Anna* |
+| ***invitare, salutare, incontrare** Anna* | ***assomigliare, voler bene, mancare a** Anna* |
+
+In inglese attenzione: «wait **for**, look **for**, listen **to**»: *aspettare, cercare, ascoltare*, e basta.
+---
+### Con di, con, da, in, su
+| | |
+|---|---|
+| **di** | *innamorarsi, fidarsi, ricordarsi, accorgersi, aver bisogno **di** Anna* |
+| **con** | *parlare, litigare, uscire, arrabbiarsi, sposarsi, congratularsi **con** Anna* |
+| **da** | *dipendere, difendersi, separarsi, divorziare **da** Anna* |
+| **in** | *credere **in** Anna* (ho fiducia), *consistere **in*** |
+| **su** | *contare **su** Anna* |
+
+*Credere **a** Anna* = penso che dica la verità. *Credere **in** Anna* = penso che valga molto.
+---
+### Con l'oggetto e la persona
+Quando ci sono una cosa e una persona, la persona prende **a**:
+
+*Ho chiesto **un consiglio a** Marta. Ho rubato **un biscotto a** Luca.*
+
+> *Pagare*: *pago il conto, pago l'idraulico*. Tutti e due: *pago la riparazione **all'**idraulico*.
+> *Sposare* qualcuno, o *sposarsi **con*** qualcuno.
+
+### Punti
+zero: Questo verbo prende la persona **senza preposizione**: *vedo Anna, aiuto il vicino*. Scrivi solo l'articolo che serve.
+a: Questo verbo vuole **a**: *telefonare, rispondere, piacere, assomigliare, voler bene, chiedere*.
+di: Questo verbo vuole **di**: *innamorarsi, fidarsi, ricordarsi, aver bisogno, accorgersi*.
+con: Questo verbo vuole **con**: *litigare, arrabbiarsi, uscire, sposarsi, congratularsi*.
+da: Questo verbo vuole **da**: *dipendere, separarsi, divorziare, difendersi*.
+su: *Contare* **su**, *credere* **in**, *consistere* **in**.
+
+### Frasi
+[zero] Aspetto {la|l'articolo, e forse una preposizione} mia migliore amica da mezz'ora, come dal 1999.
+[a] Telefono {a} Sara ogni volta che brucio qualcosa.
+[con] Ho litigato {con} Bea per un pullover e siamo state zitte tre mesi.
+[di] Mi fido {di} te, per questo ti ho dato il gatto.
+[su] Puoi contare {su} di me, anche per i traslochi.
+[da] Dipende {dal} tuo umore se la serata va bene.
+[zero] Ho ringraziato {i|l'articolo, e forse una preposizione} vicini con una crostata.
+[a] Voglio bene {a} tutti i miei amici, ma non prima delle nove.
+[con] Mi sono arrabbiata {con} Luca perché ha detto la verità.
+[da] Laura si è separata {da} Pietro, ma hanno ancora lo stesso cane.
+[a] Il mio cane non assomiglia {a} nessuno, per fortuna.
+[zero] Devi aiutare {il|l'articolo, e forse una preposizione} mio amico a scrivere una lettera d'amore.
+[di] Ti ricordi {del} viaggio in tenda sotto la grandine?
+[su] Credo {nell'||all'} amicizia tra vicini di casa, se il muro è spesso.
+[a] Ho chiesto {a} Nina di essere sincera, e me ne sono pentita.
+[di] Si innamora sempre {degli} amici dei miei amici.
+
+### Riserva
+[zero] Hai salutato {la|l'articolo, e forse una preposizione} signora del terzo piano?
+[zero] Cerco {un|l'articolo, e forse una preposizione} amico con il furgone.
+[zero] Ho incontrato {il|l'articolo, e forse una preposizione} tuo ex e gli ho detto che sei felicissima.
+[zero] Perché non ascolti mai {i|l'articolo, e forse una preposizione} consigli di Marta?
+[zero] Ha sposato {il|l'articolo, e forse una preposizione} fratello della sua migliore amica.
+[zero] Conosco {la|l'articolo, e forse una preposizione} sua famiglia dai tempi dell'asilo.
+[a] Ho scritto {a} Irene dopo dieci anni, e mi ha risposto in dieci minuti.
+[a] Rispondi {al} telefono, potrebbe essere importante!
+[a] La sorpresa è piaciuta {a} tutti, tranne che al festeggiato.
+[a] Hai detto {agli} altri dove ci vediamo?
+[a] Una vera amica dà una mano {a} chi trasloca.
+[a] Ho rubato una patatina {a} Dario, e lui l'ha vista.
+[di] Mi sono accorta {dello} scherzo solo alla fine.
+[di] Aveva bisogno {di} un'amica, non di un avvocato.
+[di] Non dimenticarti {dei} vecchi amici quando sarai famosa.
+[di] Parliamo sempre {dei} soliti tre argomenti: amore, lavoro, mal di schiena.
+[di] Si sono presi gioco {di} Teo tutta la sera, e lui rideva più di loro.
+[con] Mi sono congratulata {con} Alice per la promozione.
+[con] Esco {con} le colleghe solo il venerdì.
+[con] Si è sposata {con} il suo compagno di banco.
+[con] Parlo volentieri {con} gli amici che sanno stare zitti.
+[da] Ha divorziato {dal} marito, non dagli amici del marito.
+[da] Come ti difendi {dalle} domande delle zie?
+[da] Tutto dipende {da} chi paga la cena.
+[da] Si è allontanata {dagli} amici quando ha cambiato città.
+[su] Non contare {su} Enzo per i soldi, chiedigli piuttosto una canzone.
+[su] Il segreto consiste {nel} telefonare senza motivo.
+[su] Crede {in} se stessa più di prima.
+[su] Contiamo {sul} bel tempo per il picnic.
+[su] La serata è consistita {in} quattro partite a carte e due litigi.
+
+### Ripasso
+[30.aqual] Ho consigliato {a} Marta di non rispondere subito.
+[30.emo] Sono felice {di} averti incontrata su quel treno.
+[29.a] Mi ha aiutata {a} montare un armadio: questo è amore.
+[29.niente] Con gli amici veri non bisogna {parlare|parlare} sempre.
+[28.fa] Ci siamo conosciute vent'anni {fa}, in fila per il bagno.
+[26.ruolo] Te lo dico {da} amica: quella giacca no.
+[21.da] {Siamo|(noi) essere} amiche da quando avevamo tre anni.
+[20.ess] Quando ho chiamato, lei {era già partita|già partire}. 
+
+## Parole: L'amicizia
+sotto: Tenersi in contatto, perdersi, ritrovarsi
+
+### Elenco
+fare amicizia con | to make friends with | espressione | *Ho fatto amicizia **con** la vicina.* Singolare, e senza articolo.
+confidarsi con | to confide in, to open up to | verbo | Raccontare le cose segrete. Falso amico: *fidarsi di* = to trust.
+tradire | to betray, to cheat on | verbo | *Tradire un amico, tradire il marito*. Il nome: *il tradimento*.
+andare d'accordo con | to get on with | espressione | In spagnolo «llevarse bien con».
+tenersi in contatto | to keep in touch | espressione | E *perdersi di vista* è il contrario.
+perdersi di vista | to lose touch | espressione | *Ci siamo persi di vista*, senza volerlo.
+sincero | sincere, honest | aggettivo | Dice quello che pensa. Il nome: *la sincerità*.
+il pettegolezzo | (piece of) gossip | nome | *Raccontare pettegolezzi*. Chi li racconta è *pettegolo*. In spagnolo «chisme».
+fare pace | to make up | espressione | Dopo un litigio. *Fare **la** pace* va bene lo stesso.
+la bugia | lie | nome | *Dire **una** bugia*. Chi le dice è *bugiardo*. In spagnolo «mentira».
+sopportare | to stand, to put up with | verbo | Falso amico: «to support» è *sostenere*. *Non sopporto il rumore.*
+sostenere | to support; to claim | verbo | Aiutare qualcuno. E anche *dire con sicurezza*: *sostiene di aver ragione*. Come *tenere*.
+
+### Testo: Cara Nina
+Cara Nina, || Dear Nina,
+ho trovato il tuo indirizzo dentro un libro di cucina, tra il risotto e il polpettone. || I found your address inside a cookbook, between the risotto and the meatloaf.
+*Ci siamo perse di vista=perdersi di vista* nel 2009, e non so nemmeno perché. || We lost touch in 2009, and I don't even know why.
+
+Ti ricordi come *abbiamo fatto amicizia=fare amicizia con*? || Do you remember how we became friends?
+Tu avevi detto alla prof che il mio tema l'aveva mangiato il cane, e io non avevo un cane. || You had told the teacher that the dog had eaten my essay, and I didn't have a dog.
+È stata la prima *bugia=la bugia* di molte. || It was the first lie of many.
+
+*Andavamo d'accordo=andare d'accordo con* su tutto, tranne che sugli uomini e sulle acciughe. || We got on about everything, except men and anchovies.
+*Mi confidavo=confidarsi con* con te anche alle tre di notte, e tu non mi hai mai *tradita=tradire*. || I confided in you even at three in the morning, and you never betrayed me.
+Be', una volta: quel *pettegolezzo=il pettegolezzo* sul bagnino lo avevi raccontato a tutta la spiaggia. || Well, once: you told that bit of gossip about the lifeguard to the whole beach.
+Ma *abbiamo fatto pace=fare pace* davanti a una granita. || But we made up over a granita.
+
+Quando è morto mio padre, tu mi *hai sostenuta=sostenere* senza dire una parola, e lavavi i piatti. || When my father died, you supported me without saying a word, and did the washing-up.
+Non te l'ho mai detto: grazie. || I never told you: thank you.
+
+Voglio essere *sincera=sincero*: le amiche nuove sono simpatiche, ma nessuna *sopporta=sopportare* le mie canzoni in macchina. || I want to be honest: my new friends are nice, but none of them can stand my singing in the car.
+Vieni a cena? Stavolta *teniamoci in contatto=tenersi in contatto*. || Will you come to dinner? This time, let's keep in touch.
+Il cane adesso ce l'ho davvero. Si chiama Tema. || I really do have a dog now. He's called Essay.
+
+### Scelte
+[andare d'accordo con] Con mia cognata vado ___ d'accordo, basta non parlare di politica. | abbastanza | poca ; tanta ; accordata || *Andare d'accordo* si gradua con un avverbio: *molto, abbastanza, poco*.
+[fare amicizia con] Al corso di nuoto ho ___ amicizia con due signore di ottant'anni. | fatto | preso ; dato ; trovato || *Fare amicizia con*, *stringere amicizia con*.
+[la bugia] Non ___ bugie, hai la marmellata sul naso. | dire | fare ; parlare ; mettere || Una bugia si *dice* o si *racconta*. In spagnolo «decir mentiras».
+[sopportare] Non ___ il rumore dei piatti la mattina. | sopporto | supporto ; suppongo ; riporto || *Non sopporto* = mi dà molto fastidio. In spagnolo «no soporto, no aguanto».
+[perdersi di vista] Dopo l'università ci siamo persi ___ vista. | di | dalla ; in ; a || *Perdersi di vista*; *conoscere **di** vista* = sapere solo chi è.
+[confidarsi con] Mio figlio non si confida più ___ me: ha tredici anni. | con | a ; di ; su || *Confidarsi **con***, ma *fidarsi **di***.
+[tenersi in contatto] Teniamoci ___ contatto, mi raccomando! | in | a ; di ; su || *Tenersi in contatto, restare in contatto*.
+[sostenere] Mio zio ___ di aver visto un lupo in ascensore. | sostiene | sopporta ; trattiene ; supporta || *Sostenere di* = dire una cosa con sicurezza, anche se gli altri dubitano.
+[il pettegolezzo] Dal parrucchiere ___ tutti i pettegolezzi del quartiere. | girano | giocano ; saltano ; volgono || Le voci e i pettegolezzi *girano*.
+[tradire] Mi ha ___: ha mangiato la carbonara senza di me. | tradita | tradotta ; trattata ; truccata || *Tradurre* (tradotto) un libro, *tradire* (tradito) un'amica. Ma *traduttore, traditore*.
+
+### Frasi
+[fare amicizia con] Il cane {ha fatto amicizia con|to make friends with} il postino, e noi non riceviamo più la posta.
+[confidarsi con] Mia nonna {si confida con|to confide in} il gatto, che sa tutto e tace.
+[tradire] Chi {tradisce|to betray} un segreto a carte paga il caffè.
+[andare d'accordo con] Mia madre {va d'accordo con|to get on with} tutti, perfino con l'amministratore.
+[tenersi in contatto] {Ci teniamo in contatto|to keep in touch} con una cartolina a Natale, come nel Novecento.
+[perdersi di vista] {Ci siamo persi di vista/Ci siamo perse di vista|to lose touch} quando lui si è trasferito in Canada.
+[sincero] Sii {sincera/sincero|honest}: ti piace davvero la mia frangia?
+[il pettegolezzo] Non è {un pettegolezzo|gossip}, è informazione di quartiere.
+[fare pace] {Abbiamo fatto pace|to make up|Abbiamo fatto la pace} con una pizza, senza parlarne più.
+[la bugia] «Sto arrivando» è {la bugia|the lie} più comune del mondo.
+[sopportare] Non {sopporto|to stand} chi parla durante il film. Zitto!
+[sostenere] Tutto il paese {ha sostenuto|to support} la famiglia dopo l'incendio.
+
+### Riserva
+[fare amicizia con] Da piccola {facevo amicizia con|to make friends with} chiunque avesse un pallone.
+[fare amicizia con] Non è facile {fare amicizia|to make friends} a quarant'anni.
+[confidarsi con] Con chi {ti confidi|to confide}, quando sei triste?
+[confidarsi con] {Si è confidata con|to confide in} me sull'autobus, davanti a trenta persone.
+[tradire] L'ha {tradita/tradito|to cheat on} con la maestra di tango.
+[tradire] Le parole mentono, ma le orecchie rosse ti {tradiscono|to betray}.
+[andare d'accordo con] I miei gatti non {vanno d'accordo|to get on}: hanno un divano solo.
+[andare d'accordo con] {Vado d'accordo con|to get on with} mio fratello da quando viviamo in due Paesi diversi.
+[tenersi in contatto] Dopo il corso {ci siamo tenuti in contatto/ci siamo tenute in contatto|to keep in touch} per anni.
+[tenersi in contatto] È importante {tenersi in contatto|to keep in touch} con chi parte.
+[perdersi di vista] Che peccato {perdersi di vista|to lose touch} così!
+[perdersi di vista] Se cambi numero, {ci perdiamo di vista|to lose touch}.
+[sincero] Un amico {sincero|honest} ti dice che hai il prezzemolo tra i denti.
+[sincero] Le sue scuse erano {sincere|sincere}, il regalo anche di più.
+[il pettegolezzo] In ufficio {i pettegolezzi|gossip} viaggiano più veloci delle e-mail.
+[il pettegolezzo] Ho {un pettegolezzo|a piece of gossip} freschissimo: siediti.
+[fare pace] I bambini {fanno pace|to make up|fanno la pace} in due minuti, gli adulti in due anni.
+[fare pace] {Facciamo pace|to make up|Facciamo la pace}? Porto io il gelato.
+[la bugia] Le {bugie|lies} hanno le gambe corte, dice il proverbio.
+[la bugia] Ha detto {una bugia|a lie} così bella che l'abbiamo ringraziato.
+[sopportare] Come fai a {sopportare|to put up with} tre adolescenti e una tromba?
+[sopportare] Mio padre {sopportava|to put up with} tutto, tranne le porte sbattute.
+[sostenere] Gli amici ti {sostengono|to support} quando la famiglia è lontana.
+[sostenere] {Sostiene|to claim} di avere trent'anni da almeno dieci.
+
+### Ripasso
+[30.tenere duro] La mia amica mi scrive «{tieni duro|(imperative) hang in there}» ogni lunedì mattina.
+[28.dare buca a] Non {dare buca a|to stand up} Nina: ha già cucinato.
+[23.furbo] È {furba/furbo|sly} e fa finta di dormire quando arriva il conto.
+[16.fidarsi di] {Mi fido di|to trust} chi arriva con una torta.
+[16.riservato] È {riservata/riservato|reserved}: ci ha detto del matrimonio dopo due anni.
+[3.portare rancore] Io non {porto rancore|to hold a grudge}, ma ho un'ottima memoria.

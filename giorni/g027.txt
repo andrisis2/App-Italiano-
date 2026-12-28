@@ -1,0 +1,203 @@
+# Giorno 27
+img: burano
+minuti: 30
+
+## Grammatica: Di o da?
+sotto: Un anello d'oro, un anello da uomo
+
+### Regola
+### Di: di che cosa, di chi
+*Di* unisce due nomi: il secondo dice **che cos'è** il primo.
+
+| | |
+|---|---|
+| di chi | *il laboratorio **di** Paola* |
+| di che materiale | *un anello **d'**oro, una sedia **di** legno* |
+| che cosa c'è dentro | *una bottiglia **di** vino* |
+| di che cosa parla | *un libro **di** storia* |
+| quanto, quanti anni | *un bambino **di** tre anni, un viaggio **di** due ore* |
+| di dove sei | *sono **di** Lecce* (ma *vengo **da** Lecce*) |
+| confronti | *più bello **di** te* |
+
+Per il materiale c'è anche **in**: *un tavolo **in** marmo*, più tecnico.
+---
+### Da: a che cosa serve, da dove
+| **Di** | **Da** |
+|---|---|
+| *un bicchiere **di** vino* (pieno) | *un bicchiere **da** vino* (per il vino) |
+| *un vestito **di** seta* | *un vestito **da** sposa* |
+| *un quadro **di** Morandi* | *un quadro **da** mille euro* |
+| *è **di** Napoli* (ci è nato) | *arriva **da** Napoli* |
+| *un uomo **di** trent'anni* | *un gelato **da** tre euro* |
+
+Attenzione ai verbi: *uscire **di** casa* è fisso, ma *uscire **dalla** stanza, **dall'**ufficio*.
+---
+### Con e senza articolo
+*Di* + nome **senza** articolo dice il **tipo**; con l'articolo parla di **quella** cosa.
+
+- *le chiavi **di** casa* (quelle di casa mia) — *il tetto **della** casa* (di quella casa)
+- *una lezione **di** storia* — *la storia **dell'**arte*
+- *un negozio **di** scarpe* — *il prezzo **delle** scarpe*
+
+> *Qualcosa **di** bello, qualcosa **da** fare*: aggettivo con *di*, infinito con *da*.
+
+### Punti
+mat: Il **materiale**, il contenuto, l'argomento: *di* senza articolo. *Un anello d'oro, un bicchiere di vino*.
+chi: **Di chi** è, chi l'ha fatto, di dove sei: *di Paola, un film di Fellini, sono di Lecce*.
+fun: **A che cosa serve**, per chi è, quanto vale: *da*. *Un vestito da sposa, da mille euro*.
+da: Il punto di **partenza**: *da*. *Arriva da Napoli, esce dalla stanza*.
+mis: **Quanto**: anni, ore, chili: *di*. *Un bambino di tre anni, un viaggio di due ore*.
+art: Una cosa **precisa**: *del, della, dei…*, con l'articolo.
+
+### Frasi
+[mat] Mi ha regalato un anello {d'/di/in} argento fatto da lei.
+[fun] Questi sono bicchieri {da} acqua, quelli piccoli sono per il liquore.
+[chi] Nella bottega {di} Ugo il tempo si è fermato nel 1970.
+[mis] È un vaso {di} due metri: dove lo mettiamo?
+[da] I marmi arrivano {da} Carrara.
+[art] Il prezzo {della} borsa comprende anche il suo nome sopra.
+[mat] Ho rotto un piatto {di/in} ceramica, e la nonna ha rotto il silenzio.
+[fun] Cerco delle scarpe {da} uomo, numero quarantasei.
+[chi] Questo violino è {di} un maestro di Cremona.
+[art] La porta {del} laboratorio è sempre aperta.
+[mis] Un ragazzo {di} vent'anni ha riaperto la vecchia fabbrica.
+[fun] Mia madre ha ancora il suo vestito {da} sposa nell'armadio.
+[mat] Vendono cinture {di/in} cuoio e consigli gratuiti.
+[da] Il maestro non esce mai {dalla} bottega prima delle otto.
+[chi] Siamo {di} Faenza, qui la ceramica la mangiamo a colazione.
+[fun] Ho comprato una lampada {da} tavolo che non sta in piedi.
+
+### Riserva
+[mat] Un tappeto {di} lana così costa come un'auto.
+[mat] Preferisco le finestre {di/in} legno, anche se scricchiolano.
+[mat] Mi porti un bicchiere {d'/di} acqua, per favore?
+[mat] Ho comprato un libro {di} cucina scritto da un sarto.
+[mat] Vuoi una tazza {di} tè? È già pronto.
+[chi] Le mani {di} mio nonno sapevano di colla.
+[chi] Hai visto l'ultimo film {di} Sorrentino?
+[chi] {Di} chi è questo cappello? Nessuno risponde.
+[chi] Il falegname è {di} Bolzano, ma parla con le mani come tutti.
+[chi] I consigli {di} mia suocera sono come le spezie: pochi alla volta.
+[fun] Mi servono degli occhiali {da} sole nuovi, questi li ha mangiati il cane.
+[fun] Nel cassetto ci sono i coltelli {da} pane e quelli da carne.
+[fun] Ha fatto un letto {da} bambola con una scatola di sigari.
+[fun] Un pranzo {da} dodici euro con il vino compreso: dove?
+[fun] È una crema {da} notte, non sul pane!
+[da] Il legno viene {dal} Trentino, l'idea da mia moglie.
+[da] Ho staccato il quadro {dal} muro e dietro c'era un altro quadro.
+[da] Questo colore si ottiene {dalle||con le} cipolle, giuro.
+[da] Il ladro è scappato {dalla} finestra del laboratorio.
+[da] È tornata {da} Murano con tre vasi e un cerotto.
+[mis] Serve un corso {di} sei mesi per imparare a soffiare il vetro.
+[mis] Ho una bambina {di} cinque anni che disegna meglio di me.
+[mis] La bottega è in cima a una scala {di} novanta gradini.
+[mis] È stato un lavoro {di} tre giorni e di molte parolacce.
+[mis] La pietra pesa dieci chili, quella più grande è {di} trenta.
+[art] Il colore {del} vetro cambia con il forno.
+[art] Ho dimenticato il nome {dell'} artigiano, ma non il conto.
+[art] Le mani {degli} orologiai non tremano mai.
+[art] La fiera {dell'} artigianato comincia sabato.
+[art] Il manico {dello} specchio è di osso.
+[art] La qualità {delle} scarpe si vede dopo dieci anni.
+
+### Ripasso
+[26.pers] Porta la sedia {dal} falegname, non buttarla.
+[26.temp] Questa bottega esiste {dal} 1890.
+[26.fare] C'è ancora una gamba {da} incollare.
+[25.modo] È tutto fatto {a} mano, anche gli errori.
+[23.nse] Il vecchio orologiaio {scelse|scegliere} il più giovane come erede.
+[16.quant] Non c'è niente {di} più bello del legno vecchio.
+[18.so] Ho {speso|spendere} troppo, ma guarda che manico!
+[11.mod] {Il suo|suo} vecchio maestro lavora ancora, a novant'anni.
+
+## Parole: Fatto a mano
+sotto: Materiali, botteghe e cose che durano
+
+### Elenco
+l'artigiano | craftsman | nome | Chi fa le cose a mano. La donna è *l'artigiana*. Il lavoro è *l'artigianato*.
+la bottega | workshop, small shop | nome | Dove l'artigiano lavora e vende. In spagnolo «bodega» è un'altra cosa: *la cantina*.
+il legno | wood (material) | nome | *Un tavolo di legno*. *La legna* è quella per il fuoco.
+il cuoio | leather (thick) | nome | Per cinture e scarpe. *La pelle* è anche quella morbida delle borse.
+il vetro | glass (material) | nome | Quello delle finestre. Per bere si usa *il bicchiere*.
+l'argento | silver | nome | *L'oro, l'argento, il bronzo*: anche alle Olimpiadi.
+la seta | silk | nome | *Una camicia di seta*. Altri tessuti: *il cotone, la lana, il lino*.
+cucire | to sew | verbo | *Cucio, cuci, cuciono*. *Il sarto* cuce, *la macchina da cucire* aiuta.
+incollare | to glue, to stick | verbo | Da *la colla*. *Copia e incolla* anche sul computer.
+resistente | sturdy, hard-wearing | aggettivo | Che non si rompe facilmente. Il contrario è *fragile*.
+tramandare | to hand down, to pass on | verbo | *Tramandare **di** padre **in** figlio*.
+pregiato | fine, valuable | aggettivo | Di qualità alta: *un vino pregiato, un legno pregiato*.
+
+### Testo: Le mani di Cremona
+Per fare un violino servono più di settanta pezzi di *legno=il legno* e circa duecento ore. || To make a violin you need more than seventy pieces of wood and about two hundred hours.
+A Cremona, la città di Stradivari, ci sono più di cento *botteghe=la bottega*, e in ognuna si sente lo stesso odore: vernice, colla, caffè. || In Cremona, Stradivari's city, there are more than a hundred workshops, and each has the same smell: varnish, glue, coffee.
+
+La liutaia che incontro ha trentun anni e viene da Seul. || The violin maker I meet is thirty-one and comes from Seoul.
+«L'abete per il davanti, l'acero per il fondo» spiega. «Il legno deve essere *pregiato*, leggero e *resistente*. E deve aspettare: almeno cinque anni.» || «Spruce for the front, maple for the back,» she explains. «The wood has to be fine, light and sturdy. And it has to wait: at least five years.»
+Non usa viti né chiodi: *incolla=incollare* tutto con una colla antica, così il violino si può riaprire. || She uses no screws or nails: she glues everything with an old kind of glue, so that the violin can be reopened.
+
+Una volta il mestiere si *tramandava=tramandare* di padre in figlio. || The trade used to be handed down from father to son.
+Oggi i giovani *artigiani=l'artigiano* arrivano da tutto il mondo, e i figli dei maestri studiano economia. || Today young craftspeople come from all over the world, and the masters' children study economics.
+È così anche altrove: chi soffia il *vetro=il vetro* a Murano, chi taglia il *cuoio=il cuoio* a Firenze, chi lavora l'*argento=l'argento* in Sardegna, chi *cuce=cucire* la *seta=la seta* a Como, cerca qualcuno a cui insegnare. || It's the same elsewhere: those who blow glass in Murano, cut leather in Florence, work silver in Sardinia or sew silk in Como are looking for someone to teach.
+
+«Quanto costa un tuo violino?» chiedo. || «How much does one of your violins cost?» I ask.
+Lei sorride. «Meno di una macchina. Ma tra trecento anni la macchina non suona.» || She smiles. «Less than a car. But in three hundred years the car won't play.»
+
+### Scelte
+[tramandare] È una ricetta tramandata ___ padre in figlio. | di | da ; per ; dal || Espressione fissa: *di padre in figlio*, *di generazione in generazione*.
+[il legno] Per il camino ci serve altra ___. | legna | legno ; lenza ; lana || ***La legna*** è per il fuoco, ***il legno*** è il materiale.
+[il vetro] Attenta, c'è un ___ rotto sul pavimento! | vetro | velo ; vento ; vizio || *Il vetro* è il materiale, e anche il pezzo che ti taglia il piede.
+[cucire] Mi si è staccato un bottone: me lo ___? | cuci | cuoci ; copri ; cogli || *Cucire: cuci. Cuocere: cuoci.* Una *o* e il bottone finisce in pentola.
+[la seta] Che bella camicia! È ___ seta? | di | da ; a ; con || Il materiale vuole *di*.
+[pregiato] Per le occasioni apre sempre un vino ___. | pregiato | apprensivo ; pregato ; prestato || *Pregato* viene da *pregare*, *prestato* da *prestare*.
+[resistente] Serve una stoffa ___: è per il divano, e abbiamo tre gatti. | resistente | residente ; esistente ; insistente || *Insistente* è chi chiede dieci volte la stessa cosa.
+[incollare] Ho ___ il vaso e adesso ha due manici dalla stessa parte. | incollato | incolpato ; colato ; incontrato || *Incolpare* = dire che è colpa di qualcuno.
+[la bottega] Da ragazzo stava ___ bottega da un orologiaio. | a | di ; alla ; per || *Stare a bottega da* qualcuno = imparare il mestiere lavorando con lui.
+[l'argento] Alle Olimpiadi ha vinto la medaglia ___ argento. | d' | da ; con ; a || Materiale: *d'argento, d'oro, di bronzo*.
+
+### Frasi
+[l'artigiano] Ogni {artigiano|craftsman} ha un segreto, e un cugino che non lo sa tenere.
+[la bottega] Nella {bottega|workshop} del restauratore dormiva un angelo senza ala.
+[il legno] Tocca {legno|wood}? In Italia tocchiamo ferro. :: In inglese e in spagnolo si tocca il legno, in italiano il ferro.
+[il cuoio] La cintura di {cuoio|leather} di mio nonno la porto io.
+[il vetro] Il {vetro|glass} della finestra è pieno di impronte: ciao, bambini.
+[l'argento] Lucidiamo {l'argento|the silver} solo quando viene la suocera.
+[la seta] Un foulard di {seta|silk} salva qualsiasi vestito.
+[cucire] Non so {cucire|to sew}: i miei pantaloni li tiene su la speranza.
+[incollare] Ho {incollato|to glue} le ali dell'angelo al contrario.
+[resistente] È una valigia {resistente|sturdy}: è caduta da due aerei.
+[tramandare] La nonna ha {tramandato|to hand down} a noi il ragù e la pressione alta.
+[pregiato] Il tartufo bianco è il più {pregiato|valuable}: costa come un gioiello.
+
+### Riserva
+[l'artigiano] Conosco {un artigiano|a craftsman} che ripara solo ombrelli.
+[l'artigiano] Gli {artigiani|craftsmen} del quartiere pranzano insieme il venerdì.
+[la bottega] Le vecchie {botteghe|workshops} chiudono e aprono bar tutti uguali.
+[la bottega] La {bottega|workshop} del ciabattino è larga due metri.
+[il legno] Il pavimento di {legno|wood} racconta quando torni tardi.
+[il legno] Ho una scultura di {legno|wood} che sembra mio zio.
+[il cuoio] La borsa profuma di {cuoio|leather|pelle}, il portafoglio non profuma di soldi.
+[il cuoio] Il {cuoio|leather} si taglia con un coltello speciale.
+[il vetro] A Murano ho comprato un cavallino di {vetro|glass}, e in treno ha perso la coda.
+[il vetro] Butta le bottiglie nel contenitore del {vetro|glass}.
+[l'argento] Ha i capelli d'{argento|silver} e uno sguardo da ragazza.
+[l'argento] Chi dice che la parola è d'{argento|silver} parla sempre lui.
+[la seta] La {seta|silk} non va in lavatrice, come ho scoperto ieri.
+[la seta] La Via della {Seta|silk} arrivava fino a Venezia.
+[cucire] Mia zia {cuce|to sew} i costumi per il teatro.
+[cucire] Ho {cucito|to sew} la tasca e adesso non si apre.
+[incollare] {Incolla|to stick, to glue} la foto qui e firma sotto.
+[incollare] Il gatto è {incollato|to glue} al termosifone da novembre.
+[resistente] Cerco una pianta {resistente|sturdy}: con me muoiono anche i cactus.
+[resistente] Questi bicchieri sono {resistenti|sturdy}, ma non lanciarli.
+[tramandare] Le leggende si {tramandano|to hand down} meglio davanti al fuoco.
+[tramandare] È un mestiere che si {tramanda|to hand down} con pazienza.
+[pregiato] Un tessuto così {pregiato|fine} non si taglia con le forbici da cucina!
+[pregiato] Mio zio nasconde le bottiglie {pregiate|valuable} dietro l'aceto.
+
+### Ripasso
+[26.il trapano] Con {il trapano|the drill} il falegname suona quasi il jazz.
+[26.il preventivo] Prima chiedi {un preventivo|an estimate|il preventivo}, poi sogna la cucina nuova.
+[22.il mestiere] Ha imparato {il mestiere|the trade} guardando, senza fare domande.
+[18.smontare] Ha {smontato|to take apart} l'orologio e gli sono avanzati tre pezzi.
+[16.affidabile] È un falegname {affidabile|reliable}: arriva solo una settimana dopo.
+[14.la mensola] La {mensola|shelf} l'ha fatta mio figlio: per questo pende.

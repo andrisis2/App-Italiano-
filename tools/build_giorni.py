@@ -173,7 +173,7 @@ def ortografia(giorni):
     pe = {}
     for s, f in en.items():
         for tk in TOKEN.findall(s.replace('’', "'")): pe.setdefault(tk.strip("'"), f)
-    for w in sorted(hunspell(list(pe), 'en_GB') - {'ragù', 'Sportello', 'Amico', 'dente', 'passata', 'deglaze', 'ladyfingers', 'mascarpone', 'moka', 'Veneto', 'Betta', 'Pasquale', 'Bice', 'Isotta', 'Raffaella', 'Carrà'}): avviso(pe[w], 0, f'«{w}» non è nel dizionario inglese')
+    for w in sorted(hunspell(list(pe), 'en_GB') - {'ragù', 'Sportello', 'Amico', 'dente', 'passata', 'deglaze', 'ladyfingers', 'mascarpone', 'moka', 'Veneto', 'Betta', 'Pasquale', 'Bice', 'Isotta', 'Raffaella', 'Carrà', 'Ancona', 'Como', 'Cremona', 'Murano', 'Uuh', 'granita'}): avviso(pe[w], 0, f'«{w}» non è nel dizionario inglese')
 
 def main():
     giorni = sorted((d for d in map(leggi, glob.glob(os.path.join(SRC, 'g[0-9]*.txt'))) if d), key=lambda d: d['g'])

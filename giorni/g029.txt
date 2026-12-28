@@ -1,0 +1,200 @@
+# Giorno 29
+img: cervino
+minuti: 30
+
+## Grammatica: Riuscire a, provare a
+sotto: I verbi che vogliono a
+
+### Regola
+### Perché è difficile
+Quando un verbo è seguito da un infinito, in mezzo può esserci **a**, **di** o niente. In spagnolo spesso non c'è niente: «consigo dormir», «intento dormir». In italiano: *riesco **a** dormire, provo **a** dormire*.
+
+Oggi la prima famiglia: **a**. C'è un'idea comune: **andare verso** qualcosa, cominciare, spingere, abituarsi.
+
+| Gruppo | Verbi |
+|---|---|
+| movimento | *andare, venire, correre, tornare **a** prendere* |
+| inizio e continuazione | *cominciare, mettersi, continuare **a** parlare* |
+| capacità, tentativo | *riuscire, provare, imparare **a** nuotare* |
+| spingere, aiutare | *aiutare, convincere, costringere, obbligare, invitare qualcuno **a** partire* |
+| abitudine, tempo | *abituarsi, metterci un'ora, passare la sera **a** leggere* |
+| decisione forte | *rinunciare, prepararsi, decidersi **a** cambiare* |
+
+---
+### Con un nome
+Alcuni vogliono **a** anche davanti a un nome:
+
+- *partecipare **a** una gara, abituarsi **al** freddo, rinunciare **al** dolce*
+- *pensare **a** qualcuno, tenere **a** qualcosa, credere **a** qualcuno*
+- *assistere **a** uno spettacolo, giocare **a** tennis*
+
+E alcuni aggettivi: *pronto **a**, abituato **a**, disposto **a**, bravo **a**, l'unica **a**, la prima **a***.
+---
+### Attenzione a questi
+| | |
+|---|---|
+| ***provare a*** + infinito | *Provo **a** chiamarlo.* («intento llamarlo») |
+| ***provare*** + nome | *Provo questo vestito.* (niente *a*) |
+| ***riuscire***: con *essere* | ***Sono** riuscita **a** finire.* |
+| ***decidere di*** e ***decidersi a*** | *Ho deciso **di** partire. Mi sono decisa **a** partire.* |
+| ***pensare a*** e ***pensare di*** | *Penso **a** te. Penso **di** uscire.* |
+
+> Niente preposizione dopo *volere, potere, dovere, sapere, preferire, desiderare, bisogna, basta*: *so nuotare, preferisco restare*.
+
+### Punti
+a: Verbi di inizio, tentativo, aiuto, abitudine: **a** + infinito.
+nome: *Partecipare, rinunciare, pensare, abituarsi, giocare* vogliono **a** anche davanti a un nome: attenzione all'articolo.
+agg: Dopo *pronto, bravo, abituato, disposto, l'unico, il primo*: **a** + infinito.
+niente: Qui **niente** preposizione: *so nuotare, preferisco restare, bisogna correre*. Scrivi solo l'infinito.
+rie: *Riuscire* + **a**, e al passato con **essere**: *sono riuscita a*.
+modo: *Decidere* **di**, ma *decidersi* **a**; *penso **a** te*, ma *penso **di** uscire*.
+
+### Frasi
+[a] Provo {a} toccarmi i piedi: li vedo, lontani.
+[rie] Ieri {sono riuscita/sono riuscito|(io) riuscire} a correre per venti minuti senza morire.
+[nome] Mio padre partecipa {alla} maratona, come spettatore.
+[niente] Preferisco {camminare|camminare}: correre mi rovina i pensieri.
+[agg] Sei pronta {a} perdere?
+[a] L'allenatore mi ha convinta {a} salire sulla bilancia.
+[modo] Penso {di} smettere con il pugilato: tengo ai miei denti.
+[nome] Non rinuncio {al} calcetto del giovedì, nemmeno per il matrimonio di mio fratello.
+[a] A cinquant'anni ha imparato {a} sciare, e a cadere con eleganza.
+[agg] Sono l'unica {a} non capire il fuorigioco.
+[niente] Non so {nuotare|nuotare}, ma galleggio benissimo.
+[a] Ci ho messo un mese {a} trovare le scarpe giuste e un giorno a perderle.
+[modo] Alla fine mi sono decisa {a} chiamare il medico.
+[nome] Da ragazza giocavo {a} pallavolo tutti i pomeriggi.
+[rie] Non {riesco|(io) riuscire} a guardare i rigori: dimmi tu.
+[a] Il cane ci ha costretti {a} fare il giro del parco due volte.
+
+### Riserva
+[a] Aiutami {a} spostare la cyclette: ci stendo i panni.
+[a] Vieni {a} vedere la partita da noi?
+[a] Dopo il quarantesimo minuto continuavano {a} correre solo in tre.
+[a] L'arbitro è andato {a} controllare al video.
+[a] Mia sorella mi ha invitata {a} provare il suo corso di danza.
+[a] Passa le serate {a} guardare vecchie partite.
+[a] Il medico mi ha obbligata {a} stare ferma dieci giorni.
+[a] Si prepara {a} scalare il Monte Bianco facendo le scale di casa.
+[rie] Mia figlia {è riuscita|riuscire} a fare tre canestri di fila.
+[rie] Come {riesci|(tu) riuscire} a sorridere dopo quaranta chilometri?
+[rie] Noi {siamo riusciti/siamo riuscite|riuscire} ad arrivare ultimi, ma insieme.
+[rie] I tifosi non {sono riusciti|riuscire} a entrare allo stadio.
+[nome] Penso già {alla} partita di domenica.
+[nome] Mi sono abituata {al} dolore alle gambe, quasi mi manca.
+[nome] Abbiamo assistito {a/ad} una gara di lumache, in Inghilterra.
+[nome] Tiene moltissimo {alla} sua maglia del 1982.
+[nome] Rinuncia {all'} ascensore per una settimana e poi dimmi.
+[nome] I nonni giocano {a} bocce, e guai a chi ride.
+[agg] Siamo abituati {a} perdere, ma con classe.
+[agg] È bravissimo {a} trovare scuse prima dell'allenamento.
+[agg] Marta è stata la prima {a} tagliare il traguardo.
+[agg] Non sono disposta {a} svegliarmi alle cinque per correre.
+[niente] Bisogna {bere|bere} molto, anche quando non hai sete.
+[niente] Basta {allenarsi|allenarsi} tre volte alla settimana, dicono quelli magri.
+[niente] Desidero solo {sedermi|(io) sedersi}.
+[niente] Sapete {giocare|giocare} a scacchi? È uno sport anche quello.
+[modo] Abbiamo deciso {di} iscriverci in palestra a gennaio, come tutti.
+[modo] Quando ti deciderai {a} buttare quelle scarpe?
+[modo] Durante la corsa penso {a} te, e accelero.
+[modo] Cosa pensi {di} fare dopo la gara? Dormire?
+
+### Ripasso
+[28.tra] La gara comincia {tra/fra} un'ora e piove a dirotto.
+[28.entro] Bisogna iscriversi {entro||per} la fine del mese.
+[27.fun] Ho dimenticato le scarpe {da} calcio e gioco con i mocassini.
+[26.orig] Il traguardo era ancora lontano {dal} mio cuore e dai miei piedi.
+[25.dist] Lo stadio è {a} dieci minuti a piedi.
+[24.pros] Domenica {abbiamo perso|(noi) perdere} cinque a zero, ma cantavamo.
+[20.gia] A metà gara {avevo già finito|(io) già finire} l'acqua.
+
+## Parole: Lo sport
+sotto: Allenarsi, tifare, arrivare ultimi con dignità
+
+### Elenco
+allenarsi | to train, to work out | verbo | Il nome è *l'allenamento*, la persona *l'allenatore*. In spagnolo «entrenar».
+la squadra | team | nome | *Una squadra di calcio*. In spagnolo «equipo».
+tifare per | to support (a team) | verbo | *Tifo **per** la Roma.* Chi tifa è *un tifoso*. Il tifo è anche una malattia: a volte si somigliano.
+pareggiare | to draw, to tie | verbo | *Due a due*: hanno *pareggiato*. Il risultato è *un pareggio*.
+la sconfitta | defeat | nome | Il contrario è *la vittoria*. Il verbo: *sconfiggere*.
+l'arbitro | referee | nome | Decide lui, e metà dello stadio non è d'accordo.
+la gara | race, competition | nome | Una corsa, una prova: *una gara di nuoto*. Una partita ha due squadre.
+sudare | to sweat | verbo | Il nome: *il sudore*. *Sudare freddo* = avere molta paura.
+stirarsi | to pull (a muscle); to stretch | verbo | *Mi sono stirata un muscolo*. *Stirare* una camicia si fa con il ferro.
+la palestra | gym | nome | *Andare **in** palestra, iscriversi in palestra*. In spagnolo «gimnasio».
+faticoso | tiring, hard | aggettivo | Da *la fatica*. *Fare fatica **a*** fare qualcosa = trovarla difficile.
+arrendersi | to give up, to surrender | verbo | *Mi arrendo!* In spagnolo «rendirse». Participio: *arreso*.
+
+### Testo: Come sopravvivere al primo mese di palestra
+A settembre in Italia succede una cosa misteriosa: milioni di persone si iscrivono in *palestra=la palestra*. || In September something mysterious happens in Italy: millions of people join a gym.
+A novembre la metà è sparita. Come si fa a non *arrendersi*? || By November half of them have vanished. How do you manage not to give up?
+
+- Comincia piano. Chi il primo giorno vuole *allenarsi* due ore, il secondo *si stira=stirarsi* un muscolo e il terzo si stira sul divano. || Start slowly. Those who want to train for two hours on day one pull a muscle on day two, and stretch out on the sofa on day three.
+- Scegli qualcosa di *faticoso*, ma non di odioso. Se odi correre, nuota. || Choose something tiring, but not hateful. If you hate running, swim.
+- Trova una *squadra*, o almeno un'amica: quando lei ti aspetta sotto la pioggia, ci vai. || Find a team, or at least a friend: when she's waiting for you in the rain, you go.
+- Non farne una *gara*. Quello accanto a te alza cento chili? Buon per lui. || Don't turn it into a race. Is the guy next to you lifting a hundred kilos? Good for him.
+- *Suda=sudare* senza vergogna: è per questo che siamo lì. || Sweat without shame: that's what we're there for.
+
+E se proprio lo sport non fa per te, puoi sempre *tifare per* qualcuno. || And if sport really isn't your thing, you can always support someone.
+Anche quello è impegnativo: si urla contro l'*arbitro=l'arbitro*, si soffre per una *sconfitta=la sconfitta*, si *pareggia=pareggiare* al novantesimo e si perde la voce. || That's demanding too: you shout at the referee, you suffer over a defeat, you equalise in the ninetieth minute and lose your voice.
+Calorie bruciate: più o meno come una passeggiata. Con il cane. Anziano. || Calories burned: about the same as a walk. With the dog. An old one.
+
+### Scelte
+[tifare per] Mio marito tifa ___ una squadra che non vince dal 1991. | per | a ; con ; da || *Tifare per*. Il nome: *fare il tifo per*.
+[la palestra] Mi sono iscritta ___ palestra e ci sono andata due volte. | in | per ; su ; a || *Iscriversi in palestra*, *andare in palestra*.
+[stirarsi] Durante il riscaldamento mi sono ___ un muscolo. | stirata | tirata ; storta ; allungata || *Stirarsi un muscolo* è l'espressione fissa; se è più grave, *strapparsi*.
+[faticoso] Faccio ___ a salire le scale con la spesa. | fatica | faticoso ; stanchezza ; difficile || *Fare fatica a* + infinito = trovare difficile.
+[pareggiare] La partita è finita due ___ due. | a | per ; con ; e || Il risultato si dice con *a*: *due a due, tre a zero*.
+[arrendersi] Mi ___: hai vinto tu, il divano va lì. | arrendo | rendo ; lascio ; perdo || *Arrendersi* = smettere di lottare. *Rendersi conto* è un'altra cosa.
+[la sconfitta] È stata una sconfitta ___: sei a zero. | pesante | grassa ; bassa ; salata || Una sconfitta può essere *pesante, netta, amara*.
+[sudare] Quando ho sentito la polizia alla porta, ho sudato ___. | freddo | caldo ; gelato ; ghiaccio || *Sudare freddo* = avere molta paura.
+[l'arbitro] L'arbitro ha ___ un rigore al novantesimo. | fischiato | soffiato ; suonato ; cantato || Un fallo e un rigore si *fischiano*.
+[la gara] Domani mia figlia ha una ___ di nuoto. | gara | partita ; corsa ; giocata || *Partita* con due squadre, *gara* quando ognuno è da solo.
+
+### Frasi
+[allenarsi] Mio nonno {si allena|to train} ogni mattina: alza il giornale venti volte.
+[la squadra] La mia {squadra|team} perde, però ha la maglia più bella.
+[tifare per] {Tifo per|to support} il Napoli da quando sono nato, non ho avuto scelta.
+[pareggiare] Hanno {pareggiato|to draw} all'ultimo secondo, e il vicino ha rotto una sedia.
+[la sconfitta] Dopo {la sconfitta|the defeat} l'autobus dei tifosi era silenzioso.
+[l'arbitro] L'{arbitro|referee} ha dimenticato il fischietto a casa.
+[la gara] Ho vinto {la gara|the race}: eravamo in due, e lui si è fermato al bar.
+[sudare] Non sono stanca, sto solo {sudando|to sweat} dagli occhi.
+[stirarsi] Il gatto {si stira|to stretch} per un minuto intero e poi torna a dormire.
+[la palestra] La tessera della {palestra|gym} mi guarda dal portafoglio.
+[faticoso] Lo yoga sembra tranquillo, invece è {faticoso|tiring}.
+[arrendersi] Dopo quattro tentativi {mi sono arresa/mi sono arreso|to give up}: leggo le istruzioni.
+
+### Riserva
+[allenarsi] {Mi alleno|to train} da un mese e il mio unico muscolo è la lingua.
+[allenarsi] Se non {ti alleni|to train}, a maggio non ce la fai.
+[la squadra] In ufficio abbiamo {una squadra|a team} di calcetto: siamo tutti portieri.
+[la squadra] Le due {squadre|teams} si sono scambiate le maglie sudate.
+[tifare per] {Tifiamo per|to support} la stessa squadra e litighiamo lo stesso.
+[tifare per] Alle Olimpiadi {tifo per|to support} chi arriva ultimo.
+[pareggiare] Se {pareggiamo|to draw}, andiamo ai rigori, e io dal cardiologo.
+[pareggiare] Le due nazionali {hanno pareggiato|to draw} zero a zero: ho dormito bene.
+[la sconfitta] Ogni {sconfitta|defeat} insegna qualcosa, dice chi vince.
+[la sconfitta] È la terza {sconfitta|defeat} in una settimana, e siamo solo a mercoledì.
+[l'arbitro] Tutta la curva cantava una canzone sull'{arbitro|referee} e su sua madre.
+[l'arbitro] Tra i miei figli faccio {l'arbitro|the referee} dalla mattina alla sera.
+[la gara] In paese c'è {una gara|a competition} di torte, e mia suocera si allena da maggio.
+[la gara] Prima della {gara|race} mangia solo pasta in bianco.
+[sudare] {Sudavo|to sweat} come una fontana e il treno non aveva l'aria condizionata.
+[sudare] Il formaggio {suda|to sweat} fuori dal frigo.
+[stirarsi] {Mi sono stirata/Mi sono stirato|to pull (a muscle)} la schiena prendendo una matita.
+[stirarsi] Prima di alzarti {stirati|(imperative) to stretch}, come fanno i gatti.
+[la palestra] In {palestra|the gym} tutti si guardano allo specchio e nessuno si saluta.
+[la palestra] La {palestra|gym} del quartiere è diventata un supermercato.
+[faticoso] Fare la nonna è bellissimo e {faticoso|tiring}.
+[faticoso] È stata una salita {faticosa|tiring}, ma dalla cima si vedevano due mari.
+[arrendersi] Non {arrenderti/ti arrendere|to give up}, manca solo un chilometro!
+[arrendersi] Chi {si arrende|to give up} lava i piatti.
+
+### Ripasso
+[28.avere fretta] Nel nuoto non {avere fretta|to be in a hurry}: respira.
+[28.l'impegno] Ha vinto con molto {impegno|effort, commitment} e un po' di fortuna.
+[24.la caviglia] Mi sono slogata {una caviglia|an ankle|la caviglia} scendendo dal podio.
+[24.i punti] Mancano due {punti|points} e siamo campioni del condominio.
+[16.testardo] È così {testardo|stubborn} che ha finito la maratona camminando all'indietro.
+[8.la pista] La {pista|ski run} nera la guardo volentieri, dal bar.

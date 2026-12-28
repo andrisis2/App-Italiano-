@@ -1,0 +1,199 @@
+# Giorno 26
+img: lanterna
+minuti: 30
+
+## Grammatica: Dal medico, da bambina, da letto
+sotto: Da, la preposizione con mille mestieri
+
+### Regola
+### Da dove? Da chi?
+In spagnolo «de» copre quasi tutto. In italiano *da* ha lavori suoi, e il primo è il **punto di partenza**.
+
+- **origine del movimento**: *vengo **da** Siviglia, esco **dall'**ufficio, scendo **dal** treno*
+- **allontanarsi, essere lontani o diversi**: *lontano **da** casa, diverso **da** te*
+- **chi fa l'azione**, nel passivo: *un libro scritto **da** una donna*
+
+**Da + una persona** = nel posto dove sta. Per andare e per restare:
+
+- *Vado **dal** dentista. Sono **da** Marta. Ceniamo **dai** miei.*
+
+In spagnolo «al dentista», «en casa de Marta»: in italiano basta *da*. (*A casa di Marta* è giusto, ma più lungo.)
+---
+### Da quando, e in che ruolo
+| | |
+|---|---|
+| da quanto tempo | *Aspetto **da** un'ora.* |
+| un'età, una fase | ***Da** bambina avevo le trecce.* |
+| il modo di comportarsi | *Mangi **da** lupo. Vestito **da** pirata.* |
+| come consiglio di chi ha un ruolo | *Te lo dico **da** amica.* |
+
+---
+### A che cosa serve, quanto vale, che cosa resta da fare
+- **la funzione**: *le scarpe **da** ginnastica, la camera **da** letto, lo spazzolino **da** denti, un costume **da** bagno*
+- **il valore**: *un gelato **da** due euro, un biglietto **da** dieci*
+- **qualcosa da fare**: *una casa **da** vendere, niente **da** bere*
+- **una caratteristica fisica** (elegante): *una ragazza **dai** capelli rossi*
+
+> *Una tazza **da** tè* serve per il tè, ed è vuota. *Una tazza **di** tè* è piena: bevila.
+
+### Punti
+orig: Il punto di **partenza**, la distanza, la differenza: *vengo da, lontano da, diverso da*.
+pers: **Da** + persona = nel posto dove sta: *dal dentista, da Marta, dai miei*.
+temp: **Da quanto tempo** o da quando: *aspetto da un'ora*.
+ruolo: L'età, il ruolo, il costume: *da bambina, da amica, vestito da pirata*.
+funz: A che cosa **serve** o quanto **vale**: *scarpe da ginnastica, un biglietto da dieci*.
+fare: Qualcosa che si può o si deve **fare**: *niente da bere, una casa da vendere*.
+
+### Frasi
+[pers] Domani vado {dal} dentista e già oggi non dormo.
+[funz] Mi compri uno spazzolino {da} denti morbido?
+[ruolo] {Da} piccola credevo alla fata dei denti, adesso credo alle fatture.
+[temp] Ho mal di denti {da} sabato: naturalmente era chiuso.
+[orig] Il mio dentista viene {da} Siviglia e lavora ascoltando il flamenco.
+[fare] C'è molto {da} fare in quella bocca, ha detto.
+[funz] Ho pagato con una banconota {da} cinquanta.
+[pers] Stasera ceniamo {da||con} Giulia: solo zuppa, per via del dente.
+[orig] Il dentista ti chiama {dallo} studio, rispondi!
+[ruolo] Si è vestito {da} vampiro, con i denti di plastica.
+[fare] Non ho niente {da} dichiarare, solo una carie.
+[orig] Lo studio è lontano {dalla} metro, vado in bici.
+[temp] Non mangio torrone {dal} 2009.
+[pers] Porto mia figlia {dalla} dottoressa Neri: con lei non piange.
+[ruolo] Te lo dico {da} amica: cambia dentista.
+[funz] Ho comprato un dentifricio {da} viaggio: dura due sorrisi.
+
+### Riserva
+[orig] Sono scesa {dalla} poltrona e le gambe non mi tenevano.
+[orig] Il suo sorriso è molto diverso {dal} mio: è vero.
+[orig] Questo dolore non dipende {dal} dente, dipende dallo stress.
+[orig] Esco {dall'} ufficio alle sei e corro all'appuntamento.
+[orig] Il quadro in sala d'attesa è stato dipinto {da} suo figlio, si vede.
+[orig] Togliti le mani {dalla} bocca!
+[pers] Sono {dal} parrucchiere, ti richiamo.
+[pers] Le vacanze le passiamo sempre {dai} nonni.
+[pers] Lascio le chiavi {dalla} vicina del secondo piano.
+[pers] Vieni {da} me o vengo io da te?
+[pers] Perché non torni {dallo} psicologo?
+[temp] {Da} quanto tempo non fai un controllo?
+[temp] Porto l'apparecchio {da} due anni e tre mesi.
+[temp] Mio nonno ha la dentiera {dagli} anni Ottanta.
+[temp] {Da} domani, niente zucchero. L'ho detto anche ieri.
+[ruolo] {Da} giovane mio padre voleva fare il dentista, poi ha visto un dente.
+[ruolo] Il bambino si è comportato {da} campione.
+[ruolo] {Da} grande voglio fare la fata dei denti.
+[ruolo] Mi ha parlato {da} padre, non da medico.
+[funz] Cerco un paio di scarpe {da} ginnastica bianche.
+[funz] La macchina {da} caffè dello studio fa più rumore del trapano.
+[funz] Mi dà due francobolli {da} un euro?
+[funz] In camera {da} letto tiene un acquario.
+[funz] Hai portato il costume {da} bagno?
+[fare] Mi dai qualcosa {da} bere? Ho la bocca secca.
+[fare] Abbiamo due denti {da} togliere e nessun coraggio.
+[fare] È una storia {da} raccontare a cena, o forse no.
+[fare] C'è poco {da} ridere, ho la faccia gonfia.
+[fare] Ho una lista di domande {da} fare al dottore, ma con la bocca aperta è difficile.
+[temp] Il numero dello studio è occupato {da} stamattina.
+[pers] Dopo la visita siamo andati {da} mia sorella a mangiare la polenta.
+
+### Ripasso
+[25.modo] La dentista ha un camice {a} fiori.
+[25.stato] Siamo {in} tre ad aspettare, e io sono la più pallida.
+[25.tempo] {A} Natale mi si è rotto un dente con il torrone.
+[24.trap] Il dente faceva male perché {avevo mangiato|(io) mangiare} del ghiaccio.
+[21.da] {Aspettiamo|(noi) aspettare} da quaranta minuti e il dottore è al bar.
+[19.senso] Non {sapevo|(io) sapere} che anche i conigli vanno dal dentista.
+[18.lto] Mi hanno {tolto|togliere} il dente del giudizio, e forse anche il giudizio.
+[5.cia] Togli la crema dalle {guance|guancia}!
+
+## Parole: Dal dentista
+sotto: Aprire bene la bocca, e saper dire che cosa fa male
+
+### Elenco
+il dente del giudizio | wisdom tooth | nome | In spagnolo «muela del juicio». I denti in fondo sono *i molari*.
+la carie | cavity, tooth decay | nome | Non cambia al plurale: *una carie, tre carie*. In spagnolo «caries».
+l'otturazione | filling | nome | Il dentista *ottura* o *cura* il dente. In spagnolo «empaste».
+la gengiva | gum | nome | Quella rosa intorno ai denti. *Le gengive sanguinano*.
+sanguinare | to bleed | verbo | Da *sangue*.
+la pulizia dei denti | teeth cleaning | nome | La fa *l'igienista*. *Fare la pulizia dei denti*.
+il trapano | drill | nome | Quello del dentista e quello per il muro. Il rumore è lo stesso.
+l'anestesia | anaesthetic | nome | *Fare l'anestesia*. In italiano è femminile: *l'anestesia **locale***.
+sciacquare | to rinse | verbo | *Sciacquarsi la bocca, sciacquare i piatti*. In spagnolo «enjuagar».
+masticare | to chew | verbo | *Masticare bene*. *Mastico un po' di russo* = ne so un po'.
+il preventivo | estimate, quote | nome | *Fare un preventivo*: quanto costerà il lavoro. In spagnolo «presupuesto».
+il filo interdentale | dental floss | nome | Tutti dicono al dentista che lo usano.
+
+### Testo: Apra bene
+@Dentista: Allora, che cosa succede? || So, what's going on?
+@Paziente: Mi fa male qui dietro quando *mastico=masticare*. E quando bevo freddo. E quando penso a lei. || It hurts back here when I chew. And when I drink something cold. And when I think of you.
+@Dentista: Apra bene… Il *dente del giudizio=il dente del giudizio* è storto, ma il problema è quello accanto: ha una *carie=la carie*. || Open wide… The wisdom tooth is crooked, but the problem is the one next to it: it has a cavity.
+@Paziente: Uuh? || Uuh?
+@Dentista: Anche le *gengive=la gengiva* sono rosse. Le *sanguinano=sanguinare* quando lava i denti? || Your gums are red as well. Do they bleed when you brush?
+@Paziente: Uh-uh. || Uh-huh.
+@Dentista: E il *filo interdentale=il filo interdentale* lo usa? || And do you use dental floss?
+@Paziente: …Uh. || …Uh.
+@Dentista: Capisco. Si *sciacqui=sciacquare*. Facciamo così: oggi l'*otturazione=l'otturazione*, tra un mese la *pulizia dei denti=la pulizia dei denti*. || I see. Have a rinse. Let's do this: a filling today, and teeth cleaning in a month.
+@Paziente: Oggi? Con il *trapano=il trapano*? || Today? With the drill?
+@Dentista: Con il trapano e con l'*anestesia=l'anestesia*. Non sentirà niente, solo la mia musica. || With the drill and with an anaesthetic. You won't feel a thing, only my music.
+@Paziente: E quanto mi costa? || And how much will it cost me?
+@Dentista: Ecco il *preventivo=il preventivo*. || Here's the estimate.
+@Paziente: Dottore, l'anestesia può farmela adesso? Prima di leggere. || Doctor, could I have the anaesthetic now? Before reading it.
+
+### Scelte
+[il preventivo] Prima di decidere mi faccio ___ un preventivo. | fare | dire ; mettere ; prendere || *Fare un preventivo*. E *chiedere un preventivo*.
+[la carie] Il dentista mi ha trovato due ___. | carie | cariche ; carriere ; caviglie || *Carie* è invariabile: *una carie, due carie*.
+[sciacquare] Dopo il dentifricio, ___ la bocca con l'acqua. | sciacquati | asciugati ; svuotati ; innaffiati || *Sciacquare* con l'acqua, *asciugare* con l'asciugamano, *innaffiare* le piante.
+[il trapano] Il vicino usa il ___ alle otto di domenica. | trapano | tappo ; trapianto ; trapasso || *Il trapianto* è quello di cuore.
+[l'anestesia] È un'operazione piccola, in anestesia ___. | locale | vicina ; piccola ; provinciale || *Locale* o *totale*.
+[il dente del giudizio] Mi hanno tolto un dente del ___. | giudizio | giudice ; saggio ; sapere || In inglese «wisdom», in italiano *giudizio*.
+[la gengiva] Mi ___ le gengive quando mangio una mela. | sanguinano | sudano ; arrossiscono ; piovono || *Le gengive sanguinano*. La faccia *arrossisce*.
+[masticare] Non parla bene il tedesco, ma lo ___ un po'. | mastica | assaggia ; morde ; inghiotte || *Masticare un po' di* una lingua = saperne qualcosa.
+[la pulizia dei denti] Una volta all'anno vado a ___ la pulizia dei denti. | fare | prendere ; lavare ; mettere || *Fare la pulizia dei denti*. A casa invece *ti lavi* i denti.
+[l'otturazione] Mi è saltata un'___ mangiando il torrone. | otturazione | ostruzione ; ottusità ; osservazione || *Otturazione*: il dentista ha riempito il buco.
+
+### Frasi
+[il dente del giudizio] Mi è spuntato {il dente del giudizio|my wisdom tooth} a quarant'anni: meglio tardi.
+[la carie] Zero {carie|cavities}! Vado a festeggiare con un gelato.
+[l'otturazione] Dopo {l'otturazione|the filling} non mangiare per due ore.
+[la gengiva] Ho una {gengiva|gum} infiammata e mangio solo purè.
+[sanguinare] Il naso gli {sanguina|to bleed} ogni volta che prende l'aereo.
+[la pulizia dei denti] Dopo {la pulizia dei denti|the teeth cleaning} sorrido anche al postino.
+[il trapano] Mi presti {il trapano|the drill}? Devo appendere uno specchio.
+[l'anestesia] Con {l'anestesia|the anaesthetic} non riuscivo a dire «mozzarella».
+[sciacquare] {Sciacqua|to rinse|Lava} l'insalata tre volte: c'era una lumaca.
+[masticare] {Mastica|to chew} piano, nessuno ti ruba il piatto.
+[il preventivo] Il {preventivo|estimate} per il tetto mi ha tolto il sonno.
+[il filo interdentale] Ho finito {il filo interdentale|the dental floss}. Cioè, l'ho perso nel 2020.
+
+### Riserva
+[il dente del giudizio] Il {dente del giudizio|wisdom tooth} non serve a niente, dicono: tipico.
+[il dente del giudizio] Dopo che mi hanno tolto {il dente del giudizio|my wisdom tooth} sembravo un criceto.
+[la carie] Una {carie|cavity} non passa da sola, purtroppo.
+[la carie] Lo zucchero dà {la carie|tooth decay}, e molta felicità.
+[l'otturazione] Ho perso {l'otturazione|the filling} dentro un panino.
+[l'otturazione] Il dentista ha sbagliato dente: {l'otturazione|the filling} è in quello sano.
+[la gengiva] Lo spazzolino duro rovina {le gengive|the gums}.
+[la gengiva] Quando ride le si vedono tutte {le gengive|her gums}.
+[sanguinare] Il ginocchio {sanguinava|to bleed}, ma lui correva ancora.
+[sanguinare] Premi qui finché non smette di {sanguinare|to bleed}.
+[la pulizia dei denti] Quanto costa {la pulizia dei denti|teeth cleaning} in questo studio?
+[la pulizia dei denti] Il dentista ti ricorda {la pulizia dei denti|the teeth cleaning} con un messaggio minaccioso.
+[il trapano] Quando sento {il trapano|the drill}, stringo la mano dell'infermiera.
+[il trapano] Con {il trapano|the drill} mio marito ha fatto sei buchi per un quadro.
+[l'anestesia] Preferisco {l'anestesia|the anaesthetic}, grazie, non sono un'eroina.
+[l'anestesia] L'effetto dell'{anestesia|anaesthetic} passa dopo due ore.
+[sciacquare] Hai {sciacquato|to rinse} i bicchieri? Sanno di sapone.
+[sciacquare] {Sciacquati|(reflexive, imperative) to rinse|Lavati} le mani prima di toccare il pane.
+[masticare] Il cane non {mastica|to chew} niente: ingoia e aspetta.
+[masticare] {Masticava|to chew} una gomma durante il funerale.
+[il preventivo] Ho chiesto tre {preventivi|estimates} e ho pianto tre volte.
+[il preventivo] Nel {preventivo|estimate} non c'erano le porte: «Ah, voleva anche le porte?»
+[il filo interdentale] Per legare l'arrosto ho usato {il filo interdentale|dental floss}.
+[il filo interdentale] Tra i denti usa {il filo interdentale|dental floss}, non il biglietto dell'autobus!
+
+### Ripasso
+[25.il parcheggio] Davanti al dentista {il parcheggio|the parking space} si trova sempre, chissà perché.
+[24.gonfio] Ho una guancia {gonfia|swollen} e parlo da sola con la zuppa.
+[24.svenire] {Sono svenuta/Sono svenuto|to faint} prima ancora di sedermi.
+[23.il coraggio] Mi è mancato {il coraggio|courage} di aprire la porta dello studio.
+[19.la gita] Oggi la classe va in {gita|school trip} e io vado dal dentista.
+[6.la ricetta] Il dentista mi ha fatto {la ricetta|the prescription} per l'antibiotico.
